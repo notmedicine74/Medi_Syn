@@ -29,4 +29,5 @@ export interface Topic {
   sources?: { book: string; ed?: string; page?: string }[]
   notes: NoteSec[]; lens?: Partial<Record<Lens, string>>; saq?: Saq[]; mcq?: Mcq[]; viva?: VivaNode[]
   cards?: { f: string; b: string }[]; images?: ImageSlot[]; teacherNotes?: TeacherNote[]
+  diagrams?: { slot: number; svg: string; title: string }[]
 }

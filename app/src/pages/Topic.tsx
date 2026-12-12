@@ -8,6 +8,7 @@ import type { Lens, TeacherNote } from '../lib/types'
 import { addCard } from '../lib/srs'
 import { Back, Md, PrPill, toast } from '../components/ui'
 import { McqPlayer } from '../components/Mcq'
+import { cleanSvg } from '../lib/md'
 import { InkLayer } from '../components/Ink'
 
 type Tab = 'notes' | 'past' | 'viva' | 'mcq' | 'cards' | 'teacher'
@@ -65,6 +66,10 @@ export default function TopicPage() {
         {topic ? topic.notes.map((s, k) => (
           <div className="card" key={k}><div className="sechead">{s.h}</div><Md md={s.md} />{s.src && <div className="src">Source: {s.src}</div>}</div>
         )) : <div className="card read">Notes for this topic are not written yet. Practise its past questions and viva questions meanwhile; notes arrive system by system.</div>}
+        {topic?.diagrams?.map(d => (
+          <div className="card" key={d.slot}><div className="sechead">Diagram</div>
+            <div style={{ width: '100%' }} dangerouslySetInnerHTML={{ __html: cleanSvg(d.svg).replace('<svg ', '<svg width="100%" ') }} /></div>
+        ))}
         <div className="card">
           <div className="sechead">What examiners ask most</div>
           <div className="bars">{t.parts.map(p => <div className="bar" key={p.part}><span>{p.part}</span><span className="track"><i style={{ width: `${p.pct}%` }} /></span><span className="small">{p.pct}%</span></div>)}</div>

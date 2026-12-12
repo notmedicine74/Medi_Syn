@@ -69,8 +69,16 @@ const cases = sm.LC.map(s => ({
 const core = { built: new Date().toISOString(), counts: sm.TC, topics, systems, cases, syllabus: sm.SYL };
 fs.writeFileSync(path.join(OUT, 'core.json'), JSON.stringify(core));
 
+// drawn diagrams: content/diagrams/<topic-id>--<slot>.svg
+const dDir = C('diagrams');
+const diagrams = {};
+for (const f of fs.existsSync(dDir) ? fs.readdirSync(dDir) : []) {
+  const m = f.match(/^(.+)--(\d+)\.svg$/); if (!m) continue;
+  (diagrams[m[1]] = diagrams[m[1]] || []).push({ slot: +m[2], svg: fs.readFileSync(path.join(dDir, f), 'utf8') });
+}
 for (const [id, t] of Object.entries(authored)) {
-  fs.writeFileSync(path.join(OUT, 'topics', `${id}.json`), JSON.stringify({ ...t, teacherNotes: teachers[id] || [] }));
+  const dg = (diagrams[id] || []).sort((a, b) => a.slot - b.slot).map(d => ({ ...d, title: (t.images || []).find(i => i.slot === d.slot)?.shows || '' }));
+  fs.writeFileSync(path.join(OUT, 'topics', `${id}.json`), JSON.stringify({ ...t, diagrams: dg, teacherNotes: teachers[id] || [] }));
 }
 // teacher notes for topics without authored content
 const tOnly = {};
