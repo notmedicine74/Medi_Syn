@@ -10,6 +10,15 @@ export default function Cards() {
   const [flip, setFlip] = useState(false)
   const c: CardRow | undefined = due[0]
 
+  async function exportAnki() {
+    const all = await db.cards.toArray()
+    const esc = (s: string) => s.replace(/\t/g, ' ').replace(/\n/g, '<br>')
+    const lines = ['#separator:tab', '#html:true', '#tags column:3', '#deck:Medi Syn',
+      ...all.map(c => `${esc(c.front)}\t${esc(c.back)}\tmedisyn ${c.source} ${c.topicId.replace(/[^A-Za-z0-9-]/g, '_')}`)]
+    const a = document.createElement('a')
+    a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/plain' }))
+    a.download = `medisyn-anki-${new Date().toISOString().slice(0, 10)}.txt`; a.click()
+  }
   async function grade(g: Grade) { if (!c) return; setFlip(false); await review(c, g) }
   const G: [Grade, string, string][] = [[Rating.Again, 'Again', 'g1'], [Rating.Hard, 'Hard', 'g2'], [Rating.Good, 'Good', 'g3'], [Rating.Easy, 'Easy', 'g4']]
 
@@ -24,6 +33,7 @@ export default function Cards() {
         </button>
         {flip && <div className="grades">{G.map(([g, label, cls]) => <button key={label} className={cls} onClick={() => grade(g)}>{label}<small>{intervalLabel(c, g)}</small></button>)}</div>}
       </>}
+      {total > 0 && <button className="btn ghost sm" onClick={exportAnki}>Export all {total} cards for Anki (File → Import)</button>}
     </div>
   )
 }
