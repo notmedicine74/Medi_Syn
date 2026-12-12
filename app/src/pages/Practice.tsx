@@ -1,5 +1,4 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Link } from 'react-router-dom'
 import { useCore } from '../lib/hooks'
 import { db } from '../lib/db'
 import { Icon, Row } from '../components/ui'
@@ -38,10 +37,11 @@ export default function Practice() {
         </div>
       ))}
 
-      <h2 className="sec">Coming next</h2>
-      <div className="card read small">
-        <b>Exam mode</b> (timed MBBS written papers, FCPS Part-I 2024 and 2027 patterns, MD Part-1) and the <b>data gym</b> (ECG, X-ray, ABG) arrive in week 3. <Link to="/more" style={{ color: 'var(--rose)' }}>See progress</Link>
+      <h2 className="sec">Exam mode</h2>
+      <div className="list">
+        <Row to="/exam" tile={Icon.practice} title="MBBS written mock" sub="Timed past questions, marked afterwards, 60% pass line" />
       </div>
+      <div className="card read small">FCPS Part-I and MD Part-1 timed MCQ papers arrive with their question packs; the data gym (ECG, X-ray, ABG) comes after.</div>
     </div>
   )
 }

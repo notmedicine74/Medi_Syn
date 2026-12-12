@@ -14,6 +14,7 @@ import CaseViva from './pages/CaseViva'
 import Cards from './pages/Cards'
 import More from './pages/More'
 import Search from './pages/Search'
+import Exam from './pages/Exam'
 
 function ScrollTop() {
   const { pathname } = useLocation()
@@ -37,6 +38,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/cards" element={<Cards />} />
           <Route path="/more" element={<More />} />
           <Route path="/search" element={<Search />} />
+          <Route path="/exam" element={<Exam />} />
         </Routes>
       </div>
       <Nav />

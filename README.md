@@ -29,7 +29,7 @@ npm run build      # production build in app/dist
 2. Build command: `cd app && npm ci && npm run build` · Output directory: `app/dist`.
 3. Optional login gate: Zero Trust → Access → add an application for your pages.dev address, allow only your and friends' emails.
 
-No GitHub? Drag the `app/dist` folder into Cloudflare Pages → Upload assets.
+Or build locally and drag the `app/dist` folder into Cloudflare Pages → Upload assets.
 
 ## Install on Android
 
