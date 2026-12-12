@@ -1,0 +1,46 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { HashRouter, Route, Routes, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
+import './styles.css'
+import { Nav, Toaster } from './components/ui'
+import Today from './pages/Today'
+import Library from './pages/Library'
+import TopicPage from './pages/Topic'
+import Written from './pages/Written'
+import Practice from './pages/Practice'
+import Viva from './pages/Viva'
+import CaseViva from './pages/CaseViva'
+import Cards from './pages/Cards'
+import More from './pages/More'
+import Search from './pages/Search'
+
+function ScrollTop() {
+  const { pathname } = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
+  return null
+}
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <HashRouter>
+      <ScrollTop />
+      <div className="app">
+        <Routes>
+          <Route path="/" element={<Today />} />
+          <Route path="/library" element={<Library />} />
+          <Route path="/topic/:id" element={<TopicPage />} />
+          <Route path="/write/:id/:n" element={<Written />} />
+          <Route path="/practice" element={<Practice />} />
+          <Route path="/viva/:id" element={<Viva />} />
+          <Route path="/case/:caseId" element={<CaseViva />} />
+          <Route path="/cards" element={<Cards />} />
+          <Route path="/more" element={<More />} />
+          <Route path="/search" element={<Search />} />
+        </Routes>
+      </div>
+      <Nav />
+      <Toaster />
+    </HashRouter>
+  </StrictMode>,
+)

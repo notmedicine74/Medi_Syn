@@ -1,0 +1,7 @@
+node_modules/
+app/dist/
+app/public/packs/
+*.log
+.DS_Store
+private/
+docs/sample_inputs.json
