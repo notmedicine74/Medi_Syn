@@ -8,6 +8,7 @@ import type { Lens, TeacherNote } from '../lib/types'
 import { addCard } from '../lib/srs'
 import { Back, Md, PrPill, toast } from '../components/ui'
 import { McqPlayer } from '../components/Mcq'
+import { InkLayer } from '../components/Ink'
 
 type Tab = 'notes' | 'past' | 'viva' | 'mcq' | 'cards' | 'teacher'
 
@@ -59,7 +60,7 @@ export default function TopicPage() {
         {tabs.map(([k, label]) => <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{label}</button>)}
       </div>
 
-      {tab === 'notes' && <>
+      {tab === 'notes' && <InkLayer page={`topic:${id}:${lens}`}><div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
         {lens !== 'FINAL' && topic?.lens?.[lens] && <div className="callout"><div className="sechead">{LENSES.find(l => l.id === lens)?.label} lens</div><Md md={topic.lens[lens]!} /></div>}
         {topic ? topic.notes.map((s, k) => (
           <div className="card" key={k}><div className="sechead">{s.h}</div><Md md={s.md} />{s.src && <div className="src">Source: {s.src}</div>}</div>
@@ -79,7 +80,7 @@ export default function TopicPage() {
           {draft != null && <div className="btns" style={{ marginTop: 8 }}><button className="btn sm" onClick={saveNote}>Save note</button></div>}
         </div>
         {topic?.sources?.length ? <div className="src">Sources: {topic.sources.map(s => `${s.book}${s.ed ? ` ${s.ed}e` : ''}${s.page ? `, ${s.page}` : ''}`).join(' · ')}</div> : null}
-      </>}
+      </div></InkLayer>}
 
       {tab === 'past' && <div className="list">
         {t.qs.map(q => { const b = best(q.n); return (
