@@ -28,6 +28,16 @@
    "slug": "clinical-physiology",
    "name": "Clinical Physiology",
    "file": "clinical-physiology.md"
+  },
+  {
+   "slug": "dermatology",
+   "name": "Dermatology",
+   "file": "dermatology.md"
+  },
+  {
+   "slug": "endocrinology-diabetes-and-metabolic-medicine",
+   "name": "Endocrinology, Diabetes and Metabolic Medicine",
+   "file": "endocrinology-diabetes-and-metabolic-medicine.md"
   }
  ]
 }
