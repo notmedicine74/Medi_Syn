@@ -58,6 +58,16 @@
    "slug": "haematology",
    "name": "Haematology",
    "file": "haematology.md"
+  },
+  {
+   "slug": "immunology",
+   "name": "Immunology",
+   "file": "immunology.md"
+  },
+  {
+   "slug": "medical-ophthalmology",
+   "name": "Medical Ophthalmology",
+   "file": "medical-ophthalmology.md"
   }
  ]
 }
