@@ -1,0 +1,9080 @@
+[
+ {
+  "id": "fq-p1-c01-0063-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of weight loss despite good appetite are:",
+  "items": [
+   {
+    "t": "thyrotoxicosis",
+    "ok": true
+   },
+   {
+    "t": "kala-azar",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false
+   },
+   {
+    "t": "diabetes mellitus",
+    "ok": true
+   },
+   {
+    "t": "malignancy",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0063",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0064-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Generalized oedema develops in-",
+  "items": [
+   {
+    "t": "Nephrotic syndrome.",
+    "ok": true
+   },
+   {
+    "t": "Filariasis.",
+    "ok": false
+   },
+   {
+    "t": "Congestive heart failure.",
+    "ok": true
+   },
+   {
+    "t": "Systemic hypertension.",
+    "ok": false
+   },
+   {
+    "t": "Cirrhosis of liver.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0064",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c01-0065-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "JVP will be raised in:",
+  "items": [
+   {
+    "t": "CCF",
+    "ok": true
+   },
+   {
+    "t": "pregnancy",
+    "ok": true
+   },
+   {
+    "t": "hydrocortisone therapy",
+    "ok": false
+   },
+   {
+    "t": "acute glomerulonephritis",
+    "ok": false
+   },
+   {
+    "t": "dehydration",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0065",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0066-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Factors influencing test result other than disease:",
+  "items": [
+   {
+    "t": "Age",
+    "ok": true
+   },
+   {
+    "t": "Ethnicity",
+    "ok": true
+   },
+   {
+    "t": "Obesity",
+    "ok": false
+   },
+   {
+    "t": "Sex",
+    "ok": true
+   },
+   {
+    "t": "Spurious (in vitro results)",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0066",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c01-0067-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Unilateral leg swelling is found in-",
+  "items": [
+   {
+    "t": "deep vein thrombosis",
+    "ok": true
+   },
+   {
+    "t": "right heart failure",
+    "ok": false
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": false
+   },
+   {
+    "t": "cellulitis",
+    "ok": true
+   },
+   {
+    "t": "chronic liver disease",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0067",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0068-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common causes of finger clubbing are:",
+  "items": [
+   {
+    "t": "bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "acyanotic congenital heart disease",
+    "ok": false
+   },
+   {
+    "t": "lung cancer",
+    "ok": true
+   },
+   {
+    "t": "IBS",
+    "ok": false
+   },
+   {
+    "t": "lung abscess",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0068",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c01-0069-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Leukonychia occurs in-",
+  "items": [
+   {
+    "t": "psoriasis",
+    "ok": false
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": true
+   },
+   {
+    "t": "CCF",
+    "ok": false
+   },
+   {
+    "t": "cirrhosis of liver",
+    "ok": true
+   },
+   {
+    "t": "eczema",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0069",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0070-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of clubbing are:",
+  "items": [
+   {
+    "t": "Bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "Bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "Bronchial carcinoma",
+    "ok": true
+   },
+   {
+    "t": "DPLD",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0070",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0071-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "General examination of a 40-year-old man revealed non-pitting oedema. The causes of this finding are-",
+  "items": [
+   {
+    "t": "cirrhosis of the liver",
+    "ok": false
+   },
+   {
+    "t": "deep vein thrombosis",
+    "ok": false
+   },
+   {
+    "t": "filariasis",
+    "ok": true
+   },
+   {
+    "t": "hypothyroidism",
+    "ok": true
+   },
+   {
+    "t": "right ventricular failure",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0071",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0072-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following conditions may responsible for raised JVP:",
+  "items": [
+   {
+    "t": "Constrictive pericarditis",
+    "ok": true
+   },
+   {
+    "t": "Chronic liver disease",
+    "ok": false
+   },
+   {
+    "t": "Nephrotic syndrome",
+    "ok": false
+   },
+   {
+    "t": "Right heart failure",
+    "ok": true
+   },
+   {
+    "t": "Pericardial effusion",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0072",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0074-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of superior vena cava obstruction are:",
+  "items": [
+   {
+    "t": "Ascites",
+    "ok": false
+   },
+   {
+    "t": "Clubbing",
+    "ok": false
+   },
+   {
+    "t": "Cyanosis",
+    "ok": false
+   },
+   {
+    "t": "Engorge non-pulsatile neck veins",
+    "ok": true
+   },
+   {
+    "t": "Plethora of face",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0074",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0075-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Leuconychia occurs in:",
+  "items": [
+   {
+    "t": "Iron def. anaemia",
+    "ok": false
+   },
+   {
+    "t": "Nephrotic syndrome",
+    "ok": true
+   },
+   {
+    "t": "Mitral stenosis",
+    "ok": false
+   },
+   {
+    "t": "Chronic liver disease",
+    "ok": true
+   },
+   {
+    "t": "Eczema",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0075",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0076-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of central cyanosis are:",
+  "items": [
+   {
+    "t": "nephrotic syndrome",
+    "ok": false
+   },
+   {
+    "t": "type-II respiratory failure",
+    "ok": true
+   },
+   {
+    "t": "chronic liver disease",
+    "ok": false
+   },
+   {
+    "t": "acute left ventricular failure",
+    "ok": true
+   },
+   {
+    "t": "tetralogy of Fallot",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0076",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "19M"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0077-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of superior vena caval obstruction are:",
+  "items": [
+   {
+    "t": "Elevated non-pulsatile jugular venous pulse",
+    "ok": true
+   },
+   {
+    "t": "Cyanosis",
+    "ok": true
+   },
+   {
+    "t": "Ascites",
+    "ok": false
+   },
+   {
+    "t": "Caput medusa",
+    "ok": false
+   },
+   {
+    "t": "Plethoric face",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0077",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0078-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Leuconychia occurs in:",
+  "items": [
+   {
+    "t": "iron deficiency anaemia",
+    "ok": false
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": true
+   },
+   {
+    "t": "CCF",
+    "ok": false
+   },
+   {
+    "t": "cirrhosis of liver",
+    "ok": true
+   },
+   {
+    "t": "eczema",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0078",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "18J",
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0079-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of significant weight loss in adult:",
+  "items": [
+   {
+    "t": "diabetes insipidus",
+    "ok": false
+   },
+   {
+    "t": "phaeochromocytoma",
+    "ok": true
+   },
+   {
+    "t": "myocardial infarction",
+    "ok": false
+   },
+   {
+    "t": "hyperthyroidism",
+    "ok": true
+   },
+   {
+    "t": "pulmonary tuberculosis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0079",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0080-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are causes of clubbing:",
+  "items": [
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "infective endocarditis",
+    "ok": true
+   },
+   {
+    "t": "severe acute asthma",
+    "ok": false
+   },
+   {
+    "t": "chronic liver disease",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0080",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0081-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Tremor is caused by:",
+  "items": [
+   {
+    "t": "Stroke",
+    "ok": false
+   },
+   {
+    "t": "Parkinsonism",
+    "ok": true
+   },
+   {
+    "t": "Cerebellar lesion",
+    "ok": true
+   },
+   {
+    "t": "Salbutamol treatment",
+    "ok": true
+   },
+   {
+    "t": "Myaesthenia gravis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0081",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0082-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Regarding effective communication skills:",
+  "items": [
+   {
+    "t": "Improves patient's satisfaction.",
+    "ok": true
+   },
+   {
+    "t": "Improves doctor's satisfaction.",
+    "ok": true
+   },
+   {
+    "t": "Wastage of time of doctors.",
+    "ok": false
+   },
+   {
+    "t": "Improves health by positive support and empathy.",
+    "ok": true
+   },
+   {
+    "t": "Is not essential to ask personal or sensitive questions.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0082",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c01-0083-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Weight loss despite of good appetite:",
+  "items": [
+   {
+    "t": "Thyrotoxicosis.",
+    "ok": true
+   },
+   {
+    "t": "Kala-azar.",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease.",
+    "ok": false
+   },
+   {
+    "t": "Diabetes mellitus.",
+    "ok": true
+   },
+   {
+    "t": "Malignancy.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0083",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c01-0084-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Jugular venous pressure rises in:",
+  "items": [
+   {
+    "t": "acute glomerulonephritis",
+    "ok": true
+   },
+   {
+    "t": "pregnancy",
+    "ok": true
+   },
+   {
+    "t": "cor pulmonale",
+    "ok": true
+   },
+   {
+    "t": "acute pulmonary oedema",
+    "ok": true
+   },
+   {
+    "t": "diuretic therapy",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0084",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "14Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0085-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of flapping tremor include:",
+  "items": [
+   {
+    "t": "hepatic encephalopathy",
+    "ok": true
+   },
+   {
+    "t": "CO2 narcosis",
+    "ok": true
+   },
+   {
+    "t": "transient ischaemic attack",
+    "ok": false
+   },
+   {
+    "t": "thyrotoxicosis",
+    "ok": false
+   },
+   {
+    "t": "parietal lobe lesion",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0085",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "14Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0086-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Leukonychia occurs in:",
+  "items": [
+   {
+    "t": "iron deficiency anaemia",
+    "ok": false
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": true
+   },
+   {
+    "t": "congestive cardiac failure",
+    "ok": false
+   },
+   {
+    "t": "cirrhosis of liver",
+    "ok": true
+   },
+   {
+    "t": "kwashiorkor",
+    "ok": true
+   }
+  ],
+  "src": "p1-c01-0086",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "14Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0087-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Finger clubbing is a typical findings in-",
+  "items": [
+   {
+    "t": "Chronic bronchitis.",
+    "ok": false
+   },
+   {
+    "t": "Bronchiectasis.",
+    "ok": true
+   },
+   {
+    "t": "Primary biliary cirrhosis.",
+    "ok": true
+   },
+   {
+    "t": "Cryptic fibrosing alveolitis.",
+    "ok": true
+   },
+   {
+    "t": "VSD.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0087",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "12J"
+  ]
+ },
+ {
+  "id": "fq-p1-c01-0089-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Clubbing is the most common feature of following respiratory disease-",
+  "opts": [
+   {
+    "t": "bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "bronchial carcinoma",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "consolidation",
+    "ok": false
+   },
+   {
+    "t": "pulmonary TB",
+    "ok": false
+   }
+  ],
+  "src": "p1-c01-0089",
+  "chapter": "p1-c01",
+  "section": "Temperature and Fever",
+  "du": [
+   "24N",
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c02-0036-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are autoimmune diseases:",
+  "items": [
+   {
+    "t": "pernicious anaemia",
+    "ok": true
+   },
+   {
+    "t": "Grave's disease",
+    "ok": true
+   },
+   {
+    "t": "phaeochromocytoma",
+    "ok": false
+   },
+   {
+    "t": "type-1 diabetes mellitus",
+    "ok": true
+   },
+   {
+    "t": "De Quervain's thyroiditis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c02-0036",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c02-0037-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Followings are autoimmune diseases:",
+  "items": [
+   {
+    "t": "Addisonian pernicious anaemia",
+    "ok": true
+   },
+   {
+    "t": "Vitiligo",
+    "ok": true
+   },
+   {
+    "t": "Hashimoto's thyroiditis",
+    "ok": true
+   },
+   {
+    "t": "De Quairvain's thyroiditis",
+    "ok": false
+   },
+   {
+    "t": "AIDS",
+    "ok": false
+   }
+  ],
+  "src": "p1-c02-0037",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": [
+   "15J"
+  ]
+ },
+ {
+  "id": "fq-p1-c02-0038-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common microorganisms that cause infection in complement deficiency are-",
+  "items": [
+   {
+    "t": "Haemophilus influenza",
+    "ok": true
+   },
+   {
+    "t": "Mycobacterium tuberculosis",
+    "ok": false
+   },
+   {
+    "t": "Neisseria gonorrhoeae",
+    "ok": true
+   },
+   {
+    "t": "Staphylococcus aureus",
+    "ok": false
+   },
+   {
+    "t": "Streptococcus pneumoniae",
+    "ok": true
+   }
+  ],
+  "src": "p1-c02-0038",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c02-0039-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Followings are autoimmune disease.",
+  "items": [
+   {
+    "t": "Pernicious anaemia.",
+    "ok": true
+   },
+   {
+    "t": "Grave's disease.",
+    "ok": true
+   },
+   {
+    "t": "Pheochromocytoma.",
+    "ok": false
+   },
+   {
+    "t": "Type-1 DM.",
+    "ok": true
+   },
+   {
+    "t": "Astrocytoma.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c02-0039",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": [
+   "13J"
+  ]
+ },
+ {
+  "id": "fq-p1-c02-0041-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Differential diagnosis of anaphylaxis-",
+  "opts": [
+   {
+    "t": "Cardiogenic shock",
+    "ok": false
+   },
+   {
+    "t": "Pulmonary embolism",
+    "ok": false
+   },
+   {
+    "t": "Status asthmaticus",
+    "ok": true
+   },
+   {
+    "t": "Heat stroke",
+    "ok": false
+   },
+   {
+    "t": "Scabies",
+    "ok": false
+   }
+  ],
+  "src": "p1-c02-0041",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c02-0042-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Best treatment option of management of anaphylaxis:",
+  "opts": [
+   {
+    "t": "IM adrenaline",
+    "ok": true
+   },
+   {
+    "t": "IV anti-histamine",
+    "ok": false
+   },
+   {
+    "t": "IV glucocorticoid",
+    "ok": false
+   },
+   {
+    "t": "IV antibiotic",
+    "ok": false
+   },
+   {
+    "t": "IV atropine",
+    "ok": false
+   }
+  ],
+  "src": "p1-c02-0042",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c02-0043-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Type III hypersensitivity is?",
+  "opts": [
+   {
+    "t": "Antibody mediated",
+    "ok": false
+   },
+   {
+    "t": "IgE mediated",
+    "ok": false
+   },
+   {
+    "t": "Immune complex mediated",
+    "ok": true
+   },
+   {
+    "t": "Delayed type hypersensitivity",
+    "ok": false
+   },
+   {
+    "t": "Antigen mediated",
+    "ok": false
+   }
+  ],
+  "src": "p1-c02-0043",
+  "chapter": "p1-c02",
+  "section": "Immunosuppressive therapy",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c04-0007-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of septic shock are:",
+  "items": [
+   {
+    "t": "pulmonary oedema",
+    "ok": false
+   },
+   {
+    "t": "warm peripheries",
+    "ok": true
+   },
+   {
+    "t": "multi-organ failure",
+    "ok": true
+   },
+   {
+    "t": "tachycardia",
+    "ok": true
+   },
+   {
+    "t": "hypertension",
+    "ok": false
+   }
+  ],
+  "src": "p1-c04-0007",
+  "chapter": "p1-c04",
+  "section": "Recognition and Assessment of critically ill patient",
+  "du": [
+   "18J",
+   "15J"
+  ]
+ },
+ {
+  "id": "fq-p1-c05-0018-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Heat stroke may cause-",
+  "items": [
+   {
+    "t": "disseminated intravascular coagulation",
+    "ok": true
+   },
+   {
+    "t": "hepatic failure",
+    "ok": true
+   },
+   {
+    "t": "hypokalaemia",
+    "ok": true
+   },
+   {
+    "t": "metabolic alkalosis",
+    "ok": false
+   },
+   {
+    "t": "rhabdomyolysis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c05-0018",
+  "chapter": "p1-c05",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c05-0019-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complications of heat stroke are:",
+  "items": [
+   {
+    "t": "Disseminated intravascular coagulation",
+    "ok": true
+   },
+   {
+    "t": "Hepatic failure",
+    "ok": true
+   },
+   {
+    "t": "Hypokalaemia",
+    "ok": true
+   },
+   {
+    "t": "Metabolic alkalosis",
+    "ok": false
+   },
+   {
+    "t": "Rhabdomyolysis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c05-0019",
+  "chapter": "p1-c05",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c05-0020-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "The most important diagnostic feature of heat stroke is-",
+  "opts": [
+   {
+    "t": "headache",
+    "ok": false
+   },
+   {
+    "t": "temperature 38°C",
+    "ok": false
+   },
+   {
+    "t": "hot and dry skin",
+    "ok": true
+   },
+   {
+    "t": "muscle cramp",
+    "ok": false
+   },
+   {
+    "t": "tachycardia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c05-0020",
+  "chapter": "p1-c05",
+  "section": "Single Best Answer (SBA) Questions",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0292-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common causes of atrial fibrillation are:",
+  "items": [
+   {
+    "t": "coronary artery disease",
+    "ok": true
+   },
+   {
+    "t": "chronic kidney disease",
+    "ok": false
+   },
+   {
+    "t": "mitral valvular disease",
+    "ok": true
+   },
+   {
+    "t": "hypothyroidism",
+    "ok": false
+   },
+   {
+    "t": "hypertension",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0292",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0293-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral regurgitation are-",
+  "items": [
+   {
+    "t": "thrusting apex beat",
+    "ok": true
+   },
+   {
+    "t": "3rd heart sound",
+    "ok": false
+   },
+   {
+    "t": "soft 1st heart sound",
+    "ok": true
+   },
+   {
+    "t": "soft 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "diastolic thrill",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0293",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0294-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Choice of antihypertensive drug therapy:",
+  "items": [
+   {
+    "t": "Beta blocker in diabetes mellitus",
+    "ok": false
+   },
+   {
+    "t": "Calcium channel blocker in heart failure",
+    "ok": false
+   },
+   {
+    "t": "ACEi in stroke",
+    "ok": false
+   },
+   {
+    "t": "Alpha blocker in benign hyperplasia of prostate",
+    "ok": true
+   },
+   {
+    "t": "Calcium channel blockers in older patient",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0294",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0295-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Cause(s) of atrial fibrillation is/are -",
+  "items": [
+   {
+    "t": "mitral valvular disease",
+    "ok": true
+   },
+   {
+    "t": "coronary artery disease",
+    "ok": true
+   },
+   {
+    "t": "hypothyroidism",
+    "ok": false
+   },
+   {
+    "t": "chest infection",
+    "ok": true
+   },
+   {
+    "t": "pancreatitis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0295",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0296-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Feature (s) of aortic regurgitation include/s-",
+  "items": [
+   {
+    "t": "slow rising pulse",
+    "ok": false
+   },
+   {
+    "t": "tapping apex beat",
+    "ok": false
+   },
+   {
+    "t": "shifted apex beat",
+    "ok": true
+   },
+   {
+    "t": "loud 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "early diastolic murmur",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0296",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0297-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of atrial fibrillation are:",
+  "items": [
+   {
+    "t": "Hypertension",
+    "ok": true
+   },
+   {
+    "t": "Hyperparathyroidism",
+    "ok": false
+   },
+   {
+    "t": "Chest infection",
+    "ok": true
+   },
+   {
+    "t": "Mitral valvular disease",
+    "ok": true
+   },
+   {
+    "t": "Hyperthyroidism",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0297",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0298-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Major manifestations of Jones criteria for the diagnosis of acute rheumatic fever:",
+  "items": [
+   {
+    "t": "Carditis",
+    "ok": true
+   },
+   {
+    "t": "Arthralgia",
+    "ok": false
+   },
+   {
+    "t": "Erythema marginatum",
+    "ok": true
+   },
+   {
+    "t": "Erythema nodosum",
+    "ok": false
+   },
+   {
+    "t": "Raised ESR",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0298",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0299-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Mid-diastolic murmur may be heard in-",
+  "items": [
+   {
+    "t": "acute rheumatic fever",
+    "ok": true
+   },
+   {
+    "t": "aortic stenosis",
+    "ok": false
+   },
+   {
+    "t": "mitral stenosis",
+    "ok": true
+   },
+   {
+    "t": "patent ductus arteriosus",
+    "ok": false
+   },
+   {
+    "t": "ventricular septal defect",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0299",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0300-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Radiological left border of the heart is formed by-",
+  "items": [
+   {
+    "t": "ascending aorta",
+    "ok": false
+   },
+   {
+    "t": "arch of the aorta",
+    "ok": true
+   },
+   {
+    "t": "right atrium",
+    "ok": false
+   },
+   {
+    "t": "part of the right ventricle",
+    "ok": false
+   },
+   {
+    "t": "left atrial appendage",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0300",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0301-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Feature (s) of aortic stenosis include/s:",
+  "items": [
+   {
+    "t": "slow rising pulse",
+    "ok": true
+   },
+   {
+    "t": "tapping apex beat",
+    "ok": false
+   },
+   {
+    "t": "shifted apex beat",
+    "ok": false
+   },
+   {
+    "t": "loud 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "mid diastolic murmur",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0301",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0302-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Feature (s) of mitral regurgitation include/s:",
+  "items": [
+   {
+    "t": "low volume pulse",
+    "ok": false
+   },
+   {
+    "t": "tapping apex beat",
+    "ok": false
+   },
+   {
+    "t": "shifted apex beat",
+    "ok": true
+   },
+   {
+    "t": "loud 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "pansystolic murmur",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0302",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0303-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following drugs are used in the treatment of heart failure-",
+  "items": [
+   {
+    "t": "Losartan",
+    "ok": true
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false
+   },
+   {
+    "t": "Spironolactone",
+    "ok": true
+   },
+   {
+    "t": "Salbutamol",
+    "ok": false
+   },
+   {
+    "t": "Bisoprolol",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0303",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0304-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Regarding acute limb ischaemia-",
+  "items": [
+   {
+    "t": "Frequently caused by acute thrombotic action of a preexisting stenotic arterial segment",
+    "ok": true
+   },
+   {
+    "t": "Trauma may be one of the causes",
+    "ok": true
+   },
+   {
+    "t": "Typical presentation is paralysis, paresthesia",
+    "ok": false
+   },
+   {
+    "t": "Heparin is contraindicated",
+    "ok": false
+   },
+   {
+    "t": "Intravenous fluid, high dose statins are contraindicated",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0304",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0305-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Regarding infective endocarditis-",
+  "items": [
+   {
+    "t": "Predisposing valvular disease is a major criterion for diagnosing infective endocarditis.",
+    "ok": false
+   },
+   {
+    "t": "Typical organism from two cultures is a minor criterion.",
+    "ok": false
+   },
+   {
+    "t": "Cardiac or renal failure can develop from infective endocarditis.",
+    "ok": true
+   },
+   {
+    "t": "A multi-disciplinary approach with physician, surgeon, microbiologist gives better outcome.",
+    "ok": true
+   },
+   {
+    "t": "Heart failure due to valve damage is one of the indications for surgery.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0305",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0306-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Acute coronary syndrome includes:",
+  "items": [
+   {
+    "t": "Acute MI",
+    "ok": true
+   },
+   {
+    "t": "Stable angina",
+    "ok": false
+   },
+   {
+    "t": "Crescendo angina",
+    "ok": true
+   },
+   {
+    "t": "New onset angina",
+    "ok": true
+   },
+   {
+    "t": "Acute LVF",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0306",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0307-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of aortic stenosis:",
+  "items": [
+   {
+    "t": "Tapping apex beat",
+    "ok": false
+   },
+   {
+    "t": "Austin-Flint murmur",
+    "ok": false
+   },
+   {
+    "t": "Left parasternal heave",
+    "ok": false
+   },
+   {
+    "t": "Ejection systolic murmur",
+    "ok": true
+   },
+   {
+    "t": "Irregular pulse",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0307",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0308-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Cause of sudden cardiac death are:",
+  "items": [
+   {
+    "t": "acute MI",
+    "ok": true
+   },
+   {
+    "t": "mitral stenosis",
+    "ok": false
+   },
+   {
+    "t": "long QT syndrome",
+    "ok": true
+   },
+   {
+    "t": "WPW syndrome",
+    "ok": false
+   },
+   {
+    "t": "restrictive cardiomyopathy",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0308",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0309-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of aortic regurgitation include:",
+  "items": [
+   {
+    "t": "High volume pulse",
+    "ok": true
+   },
+   {
+    "t": "Tapping apex beat",
+    "ok": false
+   },
+   {
+    "t": "Shifted apex beat",
+    "ok": true
+   },
+   {
+    "t": "Loud 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "Mid-diastolic murmur",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0309",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0310-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of elevated serum troponin level:",
+  "items": [
+   {
+    "t": "Myocardial infarction",
+    "ok": true
+   },
+   {
+    "t": "Subarachnoid haemorrhage",
+    "ok": true
+   },
+   {
+    "t": "Severe sepsis",
+    "ok": false
+   },
+   {
+    "t": "Pulmonary embolism",
+    "ok": true
+   },
+   {
+    "t": "Myocarditis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0310",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0311-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral stenosis include:",
+  "items": [
+   {
+    "t": "High volume pulse",
+    "ok": false
+   },
+   {
+    "t": "Tapping apex beat",
+    "ok": true
+   },
+   {
+    "t": "Shifted apex beat",
+    "ok": false
+   },
+   {
+    "t": "Loud 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "Mid-diastolic murmur",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0311",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0312-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common causes of atrial fibrillation are:",
+  "items": [
+   {
+    "t": "Coronary artery disease",
+    "ok": true
+   },
+   {
+    "t": "Mitral valvular disease",
+    "ok": true
+   },
+   {
+    "t": "Hyperthyroidism",
+    "ok": true
+   },
+   {
+    "t": "Chronic liver disease",
+    "ok": false
+   },
+   {
+    "t": "Bronchial asthma",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0312",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0313-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral regurgitation include:",
+  "items": [
+   {
+    "t": "mid diastolic murmur",
+    "ok": false
+   },
+   {
+    "t": "early diastolic murmur",
+    "ok": false
+   },
+   {
+    "t": "soft 1st heart sound",
+    "ok": true
+   },
+   {
+    "t": "pansystolic murmur",
+    "ok": true
+   },
+   {
+    "t": "soft 2nd heart sound",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0313",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0314-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of hypertension are:",
+  "items": [
+   {
+    "t": "Cushing's syndrome",
+    "ok": true
+   },
+   {
+    "t": "phaeochromocytoma",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false
+   },
+   {
+    "t": "panhypopituitarism",
+    "ok": false
+   },
+   {
+    "t": "thyrotoxicosis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0314",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0315-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of aortic stenosis include:",
+  "items": [
+   {
+    "t": "irregular pulse",
+    "ok": false
+   },
+   {
+    "t": "heaving apex beat",
+    "ok": true
+   },
+   {
+    "t": "left parasternal lift",
+    "ok": false
+   },
+   {
+    "t": "soft 2nd heart sound",
+    "ok": true
+   },
+   {
+    "t": "mid diastolic murmur",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0315",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0316-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of aortic regurgitation include:",
+  "items": [
+   {
+    "t": "Mid diastolic murmur",
+    "ok": false
+   },
+   {
+    "t": "Collapsing pulse",
+    "ok": true
+   },
+   {
+    "t": "Loud 1st heart sound",
+    "ok": false
+   },
+   {
+    "t": "Early diastolic murmur",
+    "ok": true
+   },
+   {
+    "t": "Left parasternal lift",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0316",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0317-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are causes of secondary hypertension:",
+  "items": [
+   {
+    "t": "Chronic glomerulonephritis",
+    "ok": true
+   },
+   {
+    "t": "Bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "Renal artery stenosis",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false
+   },
+   {
+    "t": "Phaeochromocytoma",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0317",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0318-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral stenosis include:",
+  "items": [
+   {
+    "t": "early systolic murmur",
+    "ok": false
+   },
+   {
+    "t": "high volume pulse",
+    "ok": false
+   },
+   {
+    "t": "loud first heart sound",
+    "ok": true
+   },
+   {
+    "t": "diffuse apex beat",
+    "ok": false
+   },
+   {
+    "t": "bibasal crepitation",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0318",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0319-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of benign or innocent murmur are:",
+  "items": [
+   {
+    "t": "soft",
+    "ok": true
+   },
+   {
+    "t": "heard left sternal edge",
+    "ok": true
+   },
+   {
+    "t": "mid-diastolic",
+    "ok": false
+   },
+   {
+    "t": "no radiation",
+    "ok": true
+   },
+   {
+    "t": "associated with thrill",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0319",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0320-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common causes of atrial fibrillation are:",
+  "items": [
+   {
+    "t": "coronary artery disease",
+    "ok": true
+   },
+   {
+    "t": "mitral valvular disease",
+    "ok": true
+   },
+   {
+    "t": "hypothyroidism",
+    "ok": false
+   },
+   {
+    "t": "DM",
+    "ok": false
+   },
+   {
+    "t": "chest infection",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0320",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0321-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Secondary hypertension occurs in following conditions:",
+  "items": [
+   {
+    "t": "phaeochromocytoma",
+    "ok": true
+   },
+   {
+    "t": "polycystic kidney disease",
+    "ok": true
+   },
+   {
+    "t": "dilated cardiomyopathy",
+    "ok": false
+   },
+   {
+    "t": "Cushing's syndrome",
+    "ok": true
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0321",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0322-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Bradycardia occurs in following conditions:",
+  "items": [
+   {
+    "t": "cholestatic jaundice",
+    "ok": true
+   },
+   {
+    "t": "inferior MI",
+    "ok": true
+   },
+   {
+    "t": "anaemia",
+    "ok": false
+   },
+   {
+    "t": "severe acute asthma",
+    "ok": false
+   },
+   {
+    "t": "phaeochromocytoma",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0322",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0323-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "ST segment may be elevated in following conditions:",
+  "items": [
+   {
+    "t": "acute MI",
+    "ok": true
+   },
+   {
+    "t": "hypokalaemia",
+    "ok": false
+   },
+   {
+    "t": "hypercalcaemia",
+    "ok": false
+   },
+   {
+    "t": "pericarditis",
+    "ok": true
+   },
+   {
+    "t": "left ventricular aneurysm",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0323",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0324-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common arrhythmias in acute myocardial infarction are:",
+  "items": [
+   {
+    "t": "ventricular ectopics",
+    "ok": true
+   },
+   {
+    "t": "atrial ectopics",
+    "ok": false
+   },
+   {
+    "t": "atrial tachycardia",
+    "ok": true
+   },
+   {
+    "t": "sinus tachycardia",
+    "ok": true
+   },
+   {
+    "t": "sinus bradycardia",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0324",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0325-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Disorders associated with aortic regurgitation are:",
+  "items": [
+   {
+    "t": "osteomalacia",
+    "ok": false
+   },
+   {
+    "t": "hypothyroidism",
+    "ok": false
+   },
+   {
+    "t": "ankylosing spondylitis",
+    "ok": true
+   },
+   {
+    "t": "Marfan's syndrome",
+    "ok": true
+   },
+   {
+    "t": "syphilitic aortitis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0325",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0326-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of secondary hypertension include:",
+  "items": [
+   {
+    "t": "acute glomerulonephritis",
+    "ok": true
+   },
+   {
+    "t": "polycystic kidney disease",
+    "ok": true
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": false
+   },
+   {
+    "t": "phaeochromocytoma",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0326",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0327-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common causes of atrial fibrillation are:",
+  "items": [
+   {
+    "t": "coronary artery disease",
+    "ok": true
+   },
+   {
+    "t": "mitral valvular disease",
+    "ok": true
+   },
+   {
+    "t": "hyperthyroidism",
+    "ok": true
+   },
+   {
+    "t": "CKD",
+    "ok": false
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0327",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0328-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral stenosis include:",
+  "items": [
+   {
+    "t": "Soft 1st heart sound",
+    "ok": false
+   },
+   {
+    "t": "Opening snap",
+    "ok": true
+   },
+   {
+    "t": "Pansystolic murmur",
+    "ok": false
+   },
+   {
+    "t": "Mid-diastolic murmur",
+    "ok": true
+   },
+   {
+    "t": "High volume pulse",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0328",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0329-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "The causative organism for infective endocarditis in elderly patient include:",
+  "items": [
+   {
+    "t": "Streptococcus bovis",
+    "ok": false
+   },
+   {
+    "t": "Streptococcus viridens",
+    "ok": true
+   },
+   {
+    "t": "Enterococcus",
+    "ok": true
+   },
+   {
+    "t": "Staphylococcus",
+    "ok": true
+   },
+   {
+    "t": "Pseudomonas",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0329",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0330-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complications of hypertension include:",
+  "items": [
+   {
+    "t": "Peripheral neuropathy.",
+    "ok": false
+   },
+   {
+    "t": "Chronic kidney disease.",
+    "ok": true
+   },
+   {
+    "t": "Respiratory failure.",
+    "ok": false
+   },
+   {
+    "t": "Joint pain.",
+    "ok": false
+   },
+   {
+    "t": "Retinopathy.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0330",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0331-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of sinus bradycardia:",
+  "items": [
+   {
+    "t": "phaeochromocytoma.",
+    "ok": false
+   },
+   {
+    "t": "cholestatic jaundice.",
+    "ok": true
+   },
+   {
+    "t": "hypothermia.",
+    "ok": true
+   },
+   {
+    "t": "raised intracranial pressure.",
+    "ok": true
+   },
+   {
+    "t": "beta agonists.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0331",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0332-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of secondary hypertension:",
+  "items": [
+   {
+    "t": "pregnancy.",
+    "ok": true
+   },
+   {
+    "t": "alcohol.",
+    "ok": true
+   },
+   {
+    "t": "NSAIDs.",
+    "ok": true
+   },
+   {
+    "t": "Cannabis",
+    "ok": false
+   },
+   {
+    "t": "Conn's syndrome.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0332",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0333-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Secondary causes of hypertension:",
+  "items": [
+   {
+    "t": "Addison's disease.",
+    "ok": false
+   },
+   {
+    "t": "Cushing's syndrome.",
+    "ok": true
+   },
+   {
+    "t": "Coarctation of aorta.",
+    "ok": true
+   },
+   {
+    "t": "Pulmonary embolism.",
+    "ok": false
+   },
+   {
+    "t": "Chronic kidney disease.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0333",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0334-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Pansystolic murmur is present in:",
+  "items": [
+   {
+    "t": "Mitral stenosis.",
+    "ok": false
+   },
+   {
+    "t": "Aortic regurgitation.",
+    "ok": false
+   },
+   {
+    "t": "Ventricular septal defect.",
+    "ok": true
+   },
+   {
+    "t": "Atrial septal defect.",
+    "ok": false
+   },
+   {
+    "t": "Mitral regurgitation.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0334",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0335-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral regurgitation are:",
+  "items": [
+   {
+    "t": "loud 1st heart sound",
+    "ok": false
+   },
+   {
+    "t": "loud 2nd heart sound",
+    "ok": false
+   },
+   {
+    "t": "pansystolic apical murmur",
+    "ok": true
+   },
+   {
+    "t": "opening snap",
+    "ok": false
+   },
+   {
+    "t": "double right heart border on X-ray",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0335",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0336-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of atrial fibrillation are:",
+  "items": [
+   {
+    "t": "irregularly irregular pulse",
+    "ok": true
+   },
+   {
+    "t": "high volume pulse",
+    "ok": false
+   },
+   {
+    "t": "T-inversion on ECG",
+    "ok": false
+   },
+   {
+    "t": "RR interval variable on ECG",
+    "ok": true
+   },
+   {
+    "t": "PR interval variable on ECG",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0336",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0337-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of mitral stenosis are:",
+  "items": [
+   {
+    "t": "early diastolic murmur",
+    "ok": false
+   },
+   {
+    "t": "irregular pulse",
+    "ok": true
+   },
+   {
+    "t": "loud first heart sound",
+    "ok": true
+   },
+   {
+    "t": "mid-diastolic murmur",
+    "ok": true
+   },
+   {
+    "t": "left parasternal lift",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0337",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0338-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of secondary hypertension include:",
+  "items": [
+   {
+    "t": "hyperthyroidism",
+    "ok": true
+   },
+   {
+    "t": "hypothyroidism",
+    "ok": true
+   },
+   {
+    "t": "acromegaly",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0338",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "14Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0339-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of mid-diastolic murmur are:",
+  "items": [
+   {
+    "t": "mitral stenosis",
+    "ok": true
+   },
+   {
+    "t": "Carey-Coomb's murmur",
+    "ok": true
+   },
+   {
+    "t": "Austin-Flint murmur",
+    "ok": true
+   },
+   {
+    "t": "left atrial myxoma",
+    "ok": true
+   },
+   {
+    "t": "aortic stenosis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0339",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "14Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0340-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Atrial fibrillation is caused by -",
+  "items": [
+   {
+    "t": "Coronary artery disease.",
+    "ok": true
+   },
+   {
+    "t": "Mitral valve disease.",
+    "ok": true
+   },
+   {
+    "t": "Hypothyroidism.",
+    "ok": false
+   },
+   {
+    "t": "Chest infection.",
+    "ok": true
+   },
+   {
+    "t": "Hypopituitarism.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0340",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0341-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complications of MI include -",
+  "items": [
+   {
+    "t": "Arrhythmia.",
+    "ok": true
+   },
+   {
+    "t": "Pericarditis.",
+    "ok": true
+   },
+   {
+    "t": "Aortic regurgitation.",
+    "ok": false
+   },
+   {
+    "t": "Ventricular aneurism.",
+    "ok": true
+   },
+   {
+    "t": "Pericardial effusion.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0341",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0342-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Beta blockers are indicated in -",
+  "items": [
+   {
+    "t": "Heart failure.",
+    "ok": true
+   },
+   {
+    "t": "Complete heart block.",
+    "ok": true
+   },
+   {
+    "t": "Bronchial asthma.",
+    "ok": false
+   },
+   {
+    "t": "Angina pectoris.",
+    "ok": true
+   },
+   {
+    "t": "Acute MI.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0342",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0344-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Major manifestation in Jones criteria-",
+  "items": [
+   {
+    "t": "Fever.",
+    "ok": false
+   },
+   {
+    "t": "Carditis.",
+    "ok": true
+   },
+   {
+    "t": "Polyarthritis.",
+    "ok": true
+   },
+   {
+    "t": "Erythema nodosum.",
+    "ok": false
+   },
+   {
+    "t": "Chorea.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0344",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0345-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of bradycardia-",
+  "items": [
+   {
+    "t": "Acute MI.",
+    "ok": true
+   },
+   {
+    "t": "Cholestatic jaundice.",
+    "ok": true
+   },
+   {
+    "t": "Hypothyroidism.",
+    "ok": true
+   },
+   {
+    "t": "Pheochromocytoma.",
+    "ok": false
+   },
+   {
+    "t": "Anaemia.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0345",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0346-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "ACE inhibitors are given in-",
+  "items": [
+   {
+    "t": "Acute MI.",
+    "ok": true
+   },
+   {
+    "t": "Heart failure.",
+    "ok": true
+   },
+   {
+    "t": "Pregnancy.",
+    "ok": false
+   },
+   {
+    "t": "Bilateral renal artery stenosis.",
+    "ok": false
+   },
+   {
+    "t": "Hyperkalaemia.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0346",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0347-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of secondary hypertension-",
+  "items": [
+   {
+    "t": "Pregnancy.",
+    "ok": true
+   },
+   {
+    "t": "Polycystic kidney disease.",
+    "ok": true
+   },
+   {
+    "t": "Acromegaly.",
+    "ok": true
+   },
+   {
+    "t": "Phaeochromocytoma.",
+    "ok": true
+   },
+   {
+    "t": "OCP.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0347",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13J"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0348-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 45 year old woman is known to have type-II DM. Her BP is found 160/100 mmHg, HbA1c is 7.5%. What is the most appropriate drug for this patient to treat?",
+  "opts": [
+   {
+    "t": "bisoprolol",
+    "ok": false
+   },
+   {
+    "t": "amiloride",
+    "ok": false
+   },
+   {
+    "t": "amlodipine",
+    "ok": false
+   },
+   {
+    "t": "ramipril",
+    "ok": true
+   },
+   {
+    "t": "chlorthiazide",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0348",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0349-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 70 year old woman is admitted with heart failure. The underlying cause is determined to be aortic stenosis. Which sign is most likely to be present?",
+  "opts": [
+   {
+    "t": "high volume pulse",
+    "ok": false
+   },
+   {
+    "t": "shifted apex beat",
+    "ok": false
+   },
+   {
+    "t": "raised JVP",
+    "ok": false
+   },
+   {
+    "t": "bilateral pedal oedema",
+    "ok": false
+   },
+   {
+    "t": "basal crepitations",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0349",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0350-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 50-year-old diabetic & hypertensive man presents in the medicine OPD for routine follow-up. His urine report shows 2+ proteinuria and serum creatinine is 1 mg/dl. Choice of antihypertensive in this is-",
+  "opts": [
+   {
+    "t": "angiotensin-converting enzyme inhibitor",
+    "ok": true
+   },
+   {
+    "t": "amlodipine",
+    "ok": false
+   },
+   {
+    "t": "hydrochlorothiazide",
+    "ok": false
+   },
+   {
+    "t": "bisoprolol",
+    "ok": false
+   },
+   {
+    "t": "diltiazem",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0350",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0351-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 60 years old diabetic lady presented with central chest pain, radiation to neck and left upper limb, profuse sweating and hypotension. Which one is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Community acquired pneumonia",
+    "ok": false
+   },
+   {
+    "t": "Massive pulmonary embolism",
+    "ok": false
+   },
+   {
+    "t": "Acute myocardial infarction",
+    "ok": true
+   },
+   {
+    "t": "Tension pneumothorax",
+    "ok": false
+   },
+   {
+    "t": "Dissecting aortic aneurysm",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0351",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0352-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Left parasternal heave is diagnostic of:",
+  "opts": [
+   {
+    "t": "Left ventricular hypertrophy",
+    "ok": false
+   },
+   {
+    "t": "Right atrial hypertrophy",
+    "ok": false
+   },
+   {
+    "t": "Right ventricular hypertrophy",
+    "ok": true
+   },
+   {
+    "t": "Hypertrophic cardiomyopathy",
+    "ok": false
+   },
+   {
+    "t": "Patent ductus arteriosus",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0352",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0353-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 50-year-old man presented with breathlessness and leg oedema. The most important sign of right heart failure is-",
+  "opts": [
+   {
+    "t": "hepatomegaly",
+    "ok": false
+   },
+   {
+    "t": "raised JVP",
+    "ok": true
+   },
+   {
+    "t": "clubbing",
+    "ok": false
+   },
+   {
+    "t": "cyanosis",
+    "ok": false
+   },
+   {
+    "t": "flapping tremor",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0353",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0354-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 55 years old man has just arrived in A & E department complaining of 20 minutes of central chest pain. Which feature is most indicative of MI at this moment?",
+  "opts": [
+   {
+    "t": "Inverted T wave.",
+    "ok": false
+   },
+   {
+    "t": "ST depression.",
+    "ok": false
+   },
+   {
+    "t": "ST elevation.",
+    "ok": true
+   },
+   {
+    "t": "Q wave.",
+    "ok": false
+   },
+   {
+    "t": "Tall T wave.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0354",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0355-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 35-year-old alcoholic man presented with sudden onset of painful swelling of 1st metatarsal joint of left great toe. On query he stated that he prescribed a new drug for hypertension recently. Which drug is responsible for this condition?",
+  "opts": [
+   {
+    "t": "ACE inhibitor",
+    "ok": false
+   },
+   {
+    "t": "beta blocker",
+    "ok": false
+   },
+   {
+    "t": "CCB",
+    "ok": false
+   },
+   {
+    "t": "alpha blocker",
+    "ok": false
+   },
+   {
+    "t": "hydrochlorothiazide",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0355",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0356-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following is not clinical sign associated with mitral stenosis?",
+  "opts": [
+   {
+    "t": "Malar flash.",
+    "ok": false
+   },
+   {
+    "t": "Atrial fibrillation.",
+    "ok": false
+   },
+   {
+    "t": "Pansystolic murmur which radiate to axilla.",
+    "ok": true
+   },
+   {
+    "t": "Tapping un-displaced apex beat.",
+    "ok": false
+   },
+   {
+    "t": "Right ventricular heave.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0356",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0357-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Mention the murmur found in mitral stenosis in apical area of precordium-",
+  "opts": [
+   {
+    "t": "Ejection systolic murmur",
+    "ok": false
+   },
+   {
+    "t": "Mid diastolic murmur",
+    "ok": true
+   },
+   {
+    "t": "Pan systolic murmur",
+    "ok": false
+   },
+   {
+    "t": "Diastolic murmur",
+    "ok": false
+   },
+   {
+    "t": "Continuous machinery murmur",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0357",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0358-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 60 year old woman presents with a 24-hour history of palpitations. An ECG revealed atrial fibrillation with a ventricular rate of 130 beats per minute. Which drug is most likely to restore sinus rhythm?",
+  "opts": [
+   {
+    "t": "adenosine",
+    "ok": false
+   },
+   {
+    "t": "bisoprolol",
+    "ok": false
+   },
+   {
+    "t": "digoxin",
+    "ok": false
+   },
+   {
+    "t": "flecainide",
+    "ok": true
+   },
+   {
+    "t": "verapamil",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0358",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0359-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Acute coronary syndrome include-",
+  "opts": [
+   {
+    "t": "Stable angina",
+    "ok": false
+   },
+   {
+    "t": "Unstable angina",
+    "ok": true
+   },
+   {
+    "t": "Cardiomyopathy",
+    "ok": false
+   },
+   {
+    "t": "Syndrome X",
+    "ok": false
+   },
+   {
+    "t": "Old MI",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0359",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0360-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 30 year old man has splitting of the second heart sound on examination. Which of the following conditions is appropriate for his clinical diagnosis?",
+  "opts": [
+   {
+    "t": "atrial septal defect",
+    "ok": true
+   },
+   {
+    "t": "pulmonary regurgitation",
+    "ok": false
+   },
+   {
+    "t": "aortic stenosis",
+    "ok": false
+   },
+   {
+    "t": "left bundle branch block",
+    "ok": false
+   },
+   {
+    "t": "ventricular septal defect",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0360",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0362-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common cause of exertional dyspnea-",
+  "opts": [
+   {
+    "t": "Aortic stenosis",
+    "ok": true
+   },
+   {
+    "t": "HOCM",
+    "ok": false
+   },
+   {
+    "t": "Sick sinus syndrome",
+    "ok": false
+   },
+   {
+    "t": "Coronary artery disease (left main)",
+    "ok": false
+   },
+   {
+    "t": "Pulmonary syndrome",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0362",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0363-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following drug is contraindicated in pregnancy?",
+  "opts": [
+   {
+    "t": "Labetalol",
+    "ok": false
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false
+   },
+   {
+    "t": "Alpha methyldopa",
+    "ok": false
+   },
+   {
+    "t": "Nifedipine",
+    "ok": false
+   },
+   {
+    "t": "Captopril",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0363",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0364-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 45 year old woman is known to have type-2 diabetes mellitus. Her blood pressure is found 160/100 mmHg. HbA1c is 7.5%. What is the most appropriate drug to be prescribed?",
+  "opts": [
+   {
+    "t": "Bisoprolol",
+    "ok": false
+   },
+   {
+    "t": "Bendroflumethiazide",
+    "ok": false
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false
+   },
+   {
+    "t": "Ramipril",
+    "ok": true
+   },
+   {
+    "t": "Clorthiazide",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0364",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0365-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which is the most appropriate treatment of a patient of acute anterior MI (STEMI) in a dedicated cardiac unit?",
+  "opts": [
+   {
+    "t": "Thrombolytic therapy with tenecteplase",
+    "ok": false
+   },
+   {
+    "t": "Anticoagulation with LMWH",
+    "ok": false
+   },
+   {
+    "t": "Reperfusion therapy with percutaneous coronary intervention (PCI)",
+    "ok": true
+   },
+   {
+    "t": "Intravenous opiates",
+    "ok": false
+   },
+   {
+    "t": "Oral aspirin and clopidogrel",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0365",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0366-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which is the diagnostic ECG finding of pulmonary embolism?",
+  "opts": [
+   {
+    "t": "RBBB",
+    "ok": false
+   },
+   {
+    "t": "S1Q3T3",
+    "ok": true
+   },
+   {
+    "t": "Sinus tachycardia",
+    "ok": false
+   },
+   {
+    "t": "RV hypertrophy",
+    "ok": false
+   },
+   {
+    "t": "RV strain",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0366",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0367-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which is not the cause of diastolic murmur:",
+  "opts": [
+   {
+    "t": "MS",
+    "ok": false
+   },
+   {
+    "t": "AR",
+    "ok": false
+   },
+   {
+    "t": "Left atrial myxoma",
+    "ok": false
+   },
+   {
+    "t": "AS",
+    "ok": true
+   },
+   {
+    "t": "Austin Flint murmur",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0367",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0368-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which investigation will confirm pericardial effusion?",
+  "opts": [
+   {
+    "t": "chest X-ray",
+    "ok": false
+   },
+   {
+    "t": "echocardiogram",
+    "ok": true
+   },
+   {
+    "t": "CBC",
+    "ok": false
+   },
+   {
+    "t": "cardiac enzyme",
+    "ok": false
+   },
+   {
+    "t": "ECG",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0368",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0369-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 50-year-old man presented with severe central chest pain. Which feature is most indicative for myocardial infarction?",
+  "opts": [
+   {
+    "t": "inverted T wave",
+    "ok": false
+   },
+   {
+    "t": "ST depression",
+    "ok": false
+   },
+   {
+    "t": "ST elevation",
+    "ok": false
+   },
+   {
+    "t": "Q wave",
+    "ok": false
+   },
+   {
+    "t": "raised troponin",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0369",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0370-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 60 year old man presents with features of left heart failure. Which one is suggestive of left heart failure?",
+  "opts": [
+   {
+    "t": "Ascites",
+    "ok": false
+   },
+   {
+    "t": "Bilateral basal crackles",
+    "ok": true
+   },
+   {
+    "t": "Jaundice",
+    "ok": false
+   },
+   {
+    "t": "Splenomegaly",
+    "ok": false
+   },
+   {
+    "t": "Raised JVP",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0370",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0371-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following is most likely to lead to a pericardial effusion?",
+  "opts": [
+   {
+    "t": "Hypothyroidism",
+    "ok": true
+   },
+   {
+    "t": "Hyperthyroidism",
+    "ok": false
+   },
+   {
+    "t": "Type 2 diabetes mellitus",
+    "ok": false
+   },
+   {
+    "t": "Cushing's syndrome",
+    "ok": false
+   },
+   {
+    "t": "Panhypopituitarism",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0371",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0372-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 60-year-old man presented with right heart failure. Which one is suggestive of right heart failure?",
+  "opts": [
+   {
+    "t": "Ascites",
+    "ok": false
+   },
+   {
+    "t": "Bilateral basal crackles",
+    "ok": false
+   },
+   {
+    "t": "Jaundice",
+    "ok": false
+   },
+   {
+    "t": "Splenomegaly",
+    "ok": false
+   },
+   {
+    "t": "Raised JVP",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0372",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0373-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following pulse suggests aortic regurgitation?",
+  "opts": [
+   {
+    "t": "pulsus paradoxus",
+    "ok": false
+   },
+   {
+    "t": "pulsus bisferiens",
+    "ok": false
+   },
+   {
+    "t": "water hammer pulse",
+    "ok": true
+   },
+   {
+    "t": "high volume pulse",
+    "ok": false
+   },
+   {
+    "t": "pulsus bigeminus",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0373",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0374-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 50 years old man presents with severe crushing chest pain. His ECG showed inferior MI. Which artery is most likely to be occluded?",
+  "opts": [
+   {
+    "t": "right coronary artery",
+    "ok": true
+   },
+   {
+    "t": "septal branch of left anterior descending artery",
+    "ok": false
+   },
+   {
+    "t": "circumflex artery",
+    "ok": false
+   },
+   {
+    "t": "posterior descending artery",
+    "ok": false
+   },
+   {
+    "t": "left main artery",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0374",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0375-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "In a patient with chest pain with some 'T' wave flattening, which investigation will confirm an NSTEMI?",
+  "opts": [
+   {
+    "t": "Troponin I",
+    "ok": true
+   },
+   {
+    "t": "LDH",
+    "ok": false
+   },
+   {
+    "t": "AST",
+    "ok": false
+   },
+   {
+    "t": "CK-MB",
+    "ok": false
+   },
+   {
+    "t": "Inflammatory markers",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0375",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0376-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 65 year old hypertensive woman presented with shortness of breath on exertion. She has woken up during the night gasping for air. On examination there is bilateral crackles. The CXR shows small pleural effusions and perihillar opacity. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "cryptogenic fibrosing alveolitis",
+    "ok": false
+   },
+   {
+    "t": "interstitial lung disease",
+    "ok": false
+   },
+   {
+    "t": "pulmonary oedema",
+    "ok": true
+   },
+   {
+    "t": "pneumonia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0376",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c06-0377-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following pulse suggests acute left ventricular failure:",
+  "opts": [
+   {
+    "t": "Pulsus paradoxus",
+    "ok": false
+   },
+   {
+    "t": "Pulsus bisferiens",
+    "ok": false
+   },
+   {
+    "t": "Water hammer pulse",
+    "ok": false
+   },
+   {
+    "t": "Pulsus alternans",
+    "ok": true
+   },
+   {
+    "t": "Pulsus bigeminus",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0377",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0378-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 70 year old female has history of repeated syncopal attacks. On auscultation there is an ejection systolic murmur radiating to the carotids. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Aortic stenosis",
+    "ok": true
+   },
+   {
+    "t": "Mitral regurgitation",
+    "ok": false
+   },
+   {
+    "t": "Aortic regurgitation",
+    "ok": false
+   },
+   {
+    "t": "Simple vasovagal episodes",
+    "ok": false
+   },
+   {
+    "t": "Systemic hypertension",
+    "ok": false
+   }
+  ],
+  "src": "p1-c06-0378",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c06-0379-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which one of the following is a major criteria of rheumatic fever?",
+  "opts": [
+   {
+    "t": "Raised ASO titre",
+    "ok": false
+   },
+   {
+    "t": "High ESR",
+    "ok": false
+   },
+   {
+    "t": "Dystonia",
+    "ok": false
+   },
+   {
+    "t": "Tremor",
+    "ok": false
+   },
+   {
+    "t": "Chorea",
+    "ok": true
+   }
+  ],
+  "src": "p1-c06-0379",
+  "chapter": "p1-c06",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0279-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Diminished breath sound found in:",
+  "items": [
+   {
+    "t": "lung fibrosis",
+    "ok": false
+   },
+   {
+    "t": "pneumothorax",
+    "ok": true
+   },
+   {
+    "t": "consolidation",
+    "ok": false
+   },
+   {
+    "t": "mass lesion",
+    "ok": true
+   },
+   {
+    "t": "lung collapse",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0279",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0280-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Type-I respiratory failure occurs in:",
+  "items": [
+   {
+    "t": "pneumothorax",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "respiratory muscle paralysis",
+    "ok": false
+   },
+   {
+    "t": "pneumonia",
+    "ok": true
+   },
+   {
+    "t": "pulmonary oedema",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0280",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0281-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Exudative pleural effusion is found in-",
+  "items": [
+   {
+    "t": "pneumonia",
+    "ok": true
+   },
+   {
+    "t": "tuberculosis",
+    "ok": true
+   },
+   {
+    "t": "nephrotic syndrome",
+    "ok": false
+   },
+   {
+    "t": "chronic liver disease",
+    "ok": false
+   },
+   {
+    "t": "bronchogenic carcinoma",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0281",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0282-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of left sided pneumothorax:",
+  "items": [
+   {
+    "t": "Reduced chest movement on left side",
+    "ok": true
+   },
+   {
+    "t": "Breath sound reduced on the affected side",
+    "ok": true
+   },
+   {
+    "t": "Mediastinal shifting towards left side",
+    "ok": false
+   },
+   {
+    "t": "Vocal resonance increased on left side",
+    "ok": false
+   },
+   {
+    "t": "Percussion note dull over the affected side",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0282",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0283-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of exudative pleural effusion are:",
+  "items": [
+   {
+    "t": "Congestive cardiac failure",
+    "ok": false
+   },
+   {
+    "t": "Tuberculosis",
+    "ok": true
+   },
+   {
+    "t": "Pneumonia",
+    "ok": true
+   },
+   {
+    "t": "Pulmonary infarction",
+    "ok": true
+   },
+   {
+    "t": "Cirrhosis of liver",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0283",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0284-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Signs of consolidation are:",
+  "items": [
+   {
+    "t": "Bronchial breath sound",
+    "ok": true
+   },
+   {
+    "t": "Vesicular breath sound",
+    "ok": false
+   },
+   {
+    "t": "Ronchi",
+    "ok": false
+   },
+   {
+    "t": "Crepitations",
+    "ok": true
+   },
+   {
+    "t": "Decrease vocal resonance",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0284",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0285-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Paraneoplastic syndromes of lung cancer are-",
+  "items": [
+   {
+    "t": "clubbing",
+    "ok": true
+   },
+   {
+    "t": "eosinophilia",
+    "ok": false
+   },
+   {
+    "t": "hypercalcaemia",
+    "ok": true
+   },
+   {
+    "t": "palmar erythema",
+    "ok": false
+   },
+   {
+    "t": "spider naevi",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0285",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0286-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of exudative pleural effusion are-",
+  "items": [
+   {
+    "t": "Congestive Cardiac Failure.",
+    "ok": false
+   },
+   {
+    "t": "Tuberculosis.",
+    "ok": true
+   },
+   {
+    "t": "Pneumonia.",
+    "ok": true
+   },
+   {
+    "t": "Pulmonary infarction.",
+    "ok": true
+   },
+   {
+    "t": "Cirrhosis of liver",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0286",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0287-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Radiological feature (s) of bronchial carcinoma is/are:",
+  "items": [
+   {
+    "t": "peripheral pulmonary opacity",
+    "ok": true
+   },
+   {
+    "t": "collapse",
+    "ok": true
+   },
+   {
+    "t": "fibrosis",
+    "ok": false
+   },
+   {
+    "t": "bilateral hilar lymphadenopathy",
+    "ok": false
+   },
+   {
+    "t": "pleural effusion",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0287",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0288-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Cause (s) of bronchiectasis is/are:",
+  "items": [
+   {
+    "t": "Pulmonary tuberculosis",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "Allergic bronchopulmonary aspergillosis",
+    "ok": true
+   },
+   {
+    "t": "ARDS",
+    "ok": false
+   },
+   {
+    "t": "Cystic fibrosis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0288",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0290-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Cause of exudative pleural effusion:",
+  "items": [
+   {
+    "t": "Heart failure",
+    "ok": false
+   },
+   {
+    "t": "Carcinoma lungs",
+    "ok": true
+   },
+   {
+    "t": "Nephrotic syndrome",
+    "ok": false
+   },
+   {
+    "t": "SLE",
+    "ok": true
+   },
+   {
+    "t": "Pneumonia",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0290",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0291-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "CURB-65 criteria are:",
+  "items": [
+   {
+    "t": "age < 65 years",
+    "ok": false
+   },
+   {
+    "t": "confusion",
+    "ok": true
+   },
+   {
+    "t": "respiratory rate > 30/min",
+    "ok": true
+   },
+   {
+    "t": "BP > 90/60 mm of Hg",
+    "ok": false
+   },
+   {
+    "t": "urea level > 7 mmol/L",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0291",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0292-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are features of acute severe asthma:",
+  "items": [
+   {
+    "t": "PEF < 33% predicted (< 100 L/min)",
+    "ok": false
+   },
+   {
+    "t": "Respiratory rate > 25 breaths/min",
+    "ok": true
+   },
+   {
+    "t": "Inability to complete sentence in one breath",
+    "ok": true
+   },
+   {
+    "t": "SpO2 < 92% or PaO2 < 8 Kpa (60 mmHg)",
+    "ok": false
+   },
+   {
+    "t": "Silent chest",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0292",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0293-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common causes of pulmonary nodule are:",
+  "items": [
+   {
+    "t": "bronchial carcinoma",
+    "ok": true
+   },
+   {
+    "t": "localized pneumonia",
+    "ok": true
+   },
+   {
+    "t": "lymphoma",
+    "ok": false
+   },
+   {
+    "t": "rheumatoid nodule",
+    "ok": false
+   },
+   {
+    "t": "aspergiloma",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0293",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0294-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of type 1 respiratory failure are:",
+  "items": [
+   {
+    "t": "pneumothorax",
+    "ok": true
+   },
+   {
+    "t": "pulmonary oedema",
+    "ok": true
+   },
+   {
+    "t": "kyphoscoliosis",
+    "ok": false
+   },
+   {
+    "t": "sleep apnoea",
+    "ok": false
+   },
+   {
+    "t": "ARDS",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0294",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0295-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Factors that predispose to pneumonia:",
+  "items": [
+   {
+    "t": "cigarette smoking",
+    "ok": true
+   },
+   {
+    "t": "BMI > 25",
+    "ok": false
+   },
+   {
+    "t": "hyperkalaemia",
+    "ok": false
+   },
+   {
+    "t": "corticosteroid therapy",
+    "ok": true
+   },
+   {
+    "t": "recent influenza infection",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0295",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0296-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are causes of productive cough:",
+  "items": [
+   {
+    "t": "bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "pulmonary fibrosis",
+    "ok": false
+   },
+   {
+    "t": "DPLD",
+    "ok": false
+   },
+   {
+    "t": "bronchial asthma",
+    "ok": true
+   },
+   {
+    "t": "pulmonary tuberculosis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0296",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0297-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of chronic type II respiratory failure are:",
+  "items": [
+   {
+    "t": "Bradycardia",
+    "ok": false
+   },
+   {
+    "t": "Anaemia",
+    "ok": false
+   },
+   {
+    "t": "Warm periphery",
+    "ok": true
+   },
+   {
+    "t": "Bounding pulse",
+    "ok": true
+   },
+   {
+    "t": "Flapping tremor",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0297",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0298-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Acute type-II respiratory failure occur in:",
+  "items": [
+   {
+    "t": "pneumothorax",
+    "ok": false
+   },
+   {
+    "t": "myasthenia gravis",
+    "ok": false
+   },
+   {
+    "t": "COPD",
+    "ok": true
+   },
+   {
+    "t": "pneumonia",
+    "ok": false
+   },
+   {
+    "t": "obesity",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0298",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0299-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Feature of superior venacava obstruction:",
+  "items": [
+   {
+    "t": "cyanosis",
+    "ok": false
+   },
+   {
+    "t": "elevated but non-pulsatile jugular venous pulse",
+    "ok": true
+   },
+   {
+    "t": "plethora of face",
+    "ok": true
+   },
+   {
+    "t": "capute medusae",
+    "ok": false
+   },
+   {
+    "t": "gynaecomastia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0299",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0300-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are causes of community acquired pneumonia:",
+  "items": [
+   {
+    "t": "legionella",
+    "ok": true
+   },
+   {
+    "t": "Strept. pneumoniae",
+    "ok": true
+   },
+   {
+    "t": "Mycoplasma pneumoniae",
+    "ok": true
+   },
+   {
+    "t": "pseudomonas",
+    "ok": false
+   },
+   {
+    "t": "E. coli",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0300",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0301-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Rifampicin causes following adverse effects:",
+  "items": [
+   {
+    "t": "arthralgia",
+    "ok": false
+   },
+   {
+    "t": "rash",
+    "ok": true
+   },
+   {
+    "t": "hepatitis",
+    "ok": true
+   },
+   {
+    "t": "photosensitivity",
+    "ok": false
+   },
+   {
+    "t": "fever",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0301",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0302-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are non-metastatic extrapulmonary manifestations of bronchogenic carcinoma:",
+  "items": [
+   {
+    "t": "polyneuropathy",
+    "ok": true
+   },
+   {
+    "t": "clubbing",
+    "ok": true
+   },
+   {
+    "t": "SVC obstruction",
+    "ok": false
+   },
+   {
+    "t": "hypercalcaemia",
+    "ok": true
+   },
+   {
+    "t": "haemoptysis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0302",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0303-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Rifampicin causes following adverse effects:",
+  "items": [
+   {
+    "t": "arthralgia",
+    "ok": false
+   },
+   {
+    "t": "rash",
+    "ok": true
+   },
+   {
+    "t": "hepatitis",
+    "ok": true
+   },
+   {
+    "t": "photosensitivity",
+    "ok": false
+   },
+   {
+    "t": "fever",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0303",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0304-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Recognized adverse effects of antitubercular drugs include:",
+  "items": [
+   {
+    "t": "Rifampicin - renal failure",
+    "ok": false
+   },
+   {
+    "t": "INH - optic neuritis",
+    "ok": false
+   },
+   {
+    "t": "Ethambutol - vestibular neuronitis",
+    "ok": false
+   },
+   {
+    "t": "Pyrazinamide - hepatitis",
+    "ok": true
+   },
+   {
+    "t": "Streptomycin - ototoxicity",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0304",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0305-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are recognized causes of haemoptysis:",
+  "items": [
+   {
+    "t": "pulmonary tuberculosis",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "mitral stenosis",
+    "ok": true
+   },
+   {
+    "t": "bronchial asthma",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0305",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0306-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of pulmonary consolidation include:",
+  "items": [
+   {
+    "t": "tracheal deviation",
+    "ok": false
+   },
+   {
+    "t": "pleural rub always present",
+    "ok": false
+   },
+   {
+    "t": "woody dull percussion note",
+    "ok": true
+   },
+   {
+    "t": "bronchial breath sound",
+    "ok": true
+   },
+   {
+    "t": "decreased vocal resonance",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0306",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0307-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of bronchial breath sound include:",
+  "items": [
+   {
+    "t": "Fibrosis",
+    "ok": true
+   },
+   {
+    "t": "Pneumothorax",
+    "ok": false
+   },
+   {
+    "t": "Pneumonia",
+    "ok": true
+   },
+   {
+    "t": "Collapse with patent bronchus",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0307",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0308-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Pneumothorax is characterized by:",
+  "items": [
+   {
+    "t": "Bronchial breath sound",
+    "ok": false
+   },
+   {
+    "t": "Reduced breath sound",
+    "ok": true
+   },
+   {
+    "t": "Hyper-resonant breath sound",
+    "ok": false
+   },
+   {
+    "t": "Ronchi",
+    "ok": false
+   },
+   {
+    "t": "Mediastinal shifting with large pneumothorax",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0308",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0309-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Drugs used in bronchial asthma include:",
+  "items": [
+   {
+    "t": "Propranolol",
+    "ok": false
+   },
+   {
+    "t": "Beclomethasone",
+    "ok": true
+   },
+   {
+    "t": "Doxyfyline",
+    "ok": true
+   },
+   {
+    "t": "Methotrexate",
+    "ok": true
+   },
+   {
+    "t": "Prednisolone",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0309",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0310-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "COPD is featured by:",
+  "items": [
+   {
+    "t": "Dull percussion note",
+    "ok": false
+   },
+   {
+    "t": "Vesicular breathing with prolonged expiration",
+    "ok": true
+   },
+   {
+    "t": "Clubbing",
+    "ok": false
+   },
+   {
+    "t": "Bronchial breath sound",
+    "ok": false
+   },
+   {
+    "t": "Obliteration of liver dullness",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0310",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0311-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Regarding bronchogenic carcinoma:",
+  "items": [
+   {
+    "t": "Pneumonia may be first presentation.",
+    "ok": true
+   },
+   {
+    "t": "Patient may develop pleural effusion.",
+    "ok": true
+   },
+   {
+    "t": "Inappropriate ADH secretion usually associated with small cell carcinoma.",
+    "ok": true
+   },
+   {
+    "t": "Radiotherapy has no palliative role.",
+    "ok": false
+   },
+   {
+    "t": "Overall prognosis is very good.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0311",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0312-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are the causes of haemoptysis:",
+  "items": [
+   {
+    "t": "bronchiectasis.",
+    "ok": true
+   },
+   {
+    "t": "bronchial asthma.",
+    "ok": false
+   },
+   {
+    "t": "sarcoidosis.",
+    "ok": false
+   },
+   {
+    "t": "mycetoma.",
+    "ok": true
+   },
+   {
+    "t": "polyarteritis nodosa.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0312",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0313-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "In bronchial asthma:",
+  "items": [
+   {
+    "t": "Implies no causative agent.",
+    "ok": false
+   },
+   {
+    "t": "Occurs in atopic individual.",
+    "ok": true
+   },
+   {
+    "t": "Is often seen with eczema in childhood.",
+    "ok": true
+   },
+   {
+    "t": "Positive skin test to inhaled allergen in adult than children.",
+    "ok": true
+   },
+   {
+    "t": "Good response to steroid.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0313",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0314-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Severity scores of community acquired pneumonia:",
+  "items": [
+   {
+    "t": "Confusion.",
+    "ok": true
+   },
+   {
+    "t": "Respiratory rate > 20 per min.",
+    "ok": false
+   },
+   {
+    "t": "Diastolic blood pressure < 60 mmHg.",
+    "ok": true
+   },
+   {
+    "t": "Age > 55 years.",
+    "ok": false
+   },
+   {
+    "t": "Urea > 04 mmol/l.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0314",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0315-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Pleural fluid is an exudate if:",
+  "items": [
+   {
+    "t": "Pleural fluid protein: serum protein ratio > 1",
+    "ok": false
+   },
+   {
+    "t": "Pleural fluid LDH: serum LDH ratio > 0.6",
+    "ok": true
+   },
+   {
+    "t": "Pleural fluid LDH > two-thirds of the upper limit of normal serum LDH",
+    "ok": true
+   },
+   {
+    "t": "Pleural fluid ADA > 30 U/L.",
+    "ok": true
+   },
+   {
+    "t": "Pleural fluid glucose < two-third of plasma glucose",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0315",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0316-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of diminished breath sound are:",
+  "items": [
+   {
+    "t": "fibrosis",
+    "ok": false
+   },
+   {
+    "t": "pneumothorax",
+    "ok": true
+   },
+   {
+    "t": "consolidation",
+    "ok": false
+   },
+   {
+    "t": "mass lesion",
+    "ok": true
+   },
+   {
+    "t": "lung collapse",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0316",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0317-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Bronchial carcinoma causes:",
+  "items": [
+   {
+    "t": "Horner's syndrome",
+    "ok": true
+   },
+   {
+    "t": "lung collapse",
+    "ok": true
+   },
+   {
+    "t": "lung fibrosis",
+    "ok": false
+   },
+   {
+    "t": "gynaecomastia",
+    "ok": true
+   },
+   {
+    "t": "SIADH",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0317",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0318-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of consolidation are:",
+  "items": [
+   {
+    "t": "crepitation",
+    "ok": true
+   },
+   {
+    "t": "bronchial breath sound",
+    "ok": true
+   },
+   {
+    "t": "diminished breath sound",
+    "ok": false
+   },
+   {
+    "t": "diminished vocal resonance",
+    "ok": false
+   },
+   {
+    "t": "mediastinal shifting",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0318",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0319-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of superior venacaval obstruction are:",
+  "items": [
+   {
+    "t": "leg oedema",
+    "ok": false
+   },
+   {
+    "t": "engorged neck vein",
+    "ok": true
+   },
+   {
+    "t": "hepatomegaly",
+    "ok": false
+   },
+   {
+    "t": "caput medusae",
+    "ok": false
+   },
+   {
+    "t": "puffy face",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0319",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0320-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Type-I respiratory failure occurs in:",
+  "items": [
+   {
+    "t": "pneumothorax",
+    "ok": true
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "respiratory muscle paralysis",
+    "ok": false
+   },
+   {
+    "t": "pneumonia",
+    "ok": true
+   },
+   {
+    "t": "pulmonary oedema",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0320",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "15J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0321-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of nocturnal cough are:",
+  "items": [
+   {
+    "t": "left ventricular failure",
+    "ok": true
+   },
+   {
+    "t": "fibrosing alveolitis",
+    "ok": false
+   },
+   {
+    "t": "ACE inhibitors",
+    "ok": true
+   },
+   {
+    "t": "bronchial asthma",
+    "ok": true
+   },
+   {
+    "t": "pneumonia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0321",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "14Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0322-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of exudative pleural effusion:",
+  "items": [
+   {
+    "t": "Heart failure.",
+    "ok": false
+   },
+   {
+    "t": "Tuberculosis.",
+    "ok": true
+   },
+   {
+    "t": "Nephrotic syndrome.",
+    "ok": false
+   },
+   {
+    "t": "SLE.",
+    "ok": true
+   },
+   {
+    "t": "Pneumonia.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c07-0322",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "13Ju/J"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0323-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 55 year old woman, non-smoker presented with a history of weight loss, decrease appetite and finger clubbing. Her chest X-ray revealed opacity in the hilar region of the right lung suggesting a bronchogenic carcinoma. The most likely diagnosis is?",
+  "opts": [
+   {
+    "t": "squamous cell carcinoma of the lung",
+    "ok": false
+   },
+   {
+    "t": "adenocarcinoma of the lung",
+    "ok": true
+   },
+   {
+    "t": "small cell carcinoma of the lung",
+    "ok": false
+   },
+   {
+    "t": "large cell carcinoma of the lung",
+    "ok": false
+   },
+   {
+    "t": "carcinoid tumour of the lung",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0323",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0324-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "The most common cell type in lung cancer is-",
+  "opts": [
+   {
+    "t": "adenocarcinoma",
+    "ok": true
+   },
+   {
+    "t": "squamous cell",
+    "ok": false
+   },
+   {
+    "t": "small cell",
+    "ok": false
+   },
+   {
+    "t": "large cell",
+    "ok": false
+   },
+   {
+    "t": "alveolar cell",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0324",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0325-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Life threatening feature of bronchial asthma:",
+  "opts": [
+   {
+    "t": "Cyanosis",
+    "ok": true
+   },
+   {
+    "t": "Tachycardia",
+    "ok": false
+   },
+   {
+    "t": "Hypertension",
+    "ok": false
+   },
+   {
+    "t": "Respiratory rate > 25 breaths/min",
+    "ok": false
+   },
+   {
+    "t": "Inability to complete sentence in one breath",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0325",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0326-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 60 year old man presents with cough and occasional haemoptysis for 6 weeks with significant weight loss. The patient has 10 pack-years smoking history. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "Bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "Lung cancer",
+    "ok": true
+   },
+   {
+    "t": "Pneumonia",
+    "ok": false
+   },
+   {
+    "t": "Pulmonary tuberculosis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0326",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0327-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which respiratory illness is associated with clubbing?",
+  "opts": [
+   {
+    "t": "bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "consolidation",
+    "ok": false
+   },
+   {
+    "t": "lung abscess",
+    "ok": true
+   },
+   {
+    "t": "pneumothorax",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0327",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0328-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 30-year-old man was advised cat-1 antitubercular drug. Which one of the following adverse reactions is attributed to ethambutol?",
+  "opts": [
+   {
+    "t": "pigmentation",
+    "ok": false
+   },
+   {
+    "t": "hyperuricemia",
+    "ok": false
+   },
+   {
+    "t": "photosensitivity",
+    "ok": false
+   },
+   {
+    "t": "optic neuritis",
+    "ok": true
+   },
+   {
+    "t": "oedema",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0328",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0329-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 55-year-old woman presented with shortness of breath and productive cough for few months. She has a past medical history of pulmonary tuberculosis diagnosed ten years earlier. She is normotensive. On respiratory examination, there are bi-basal crackles on auscultation. What is the most likely cause of her symptoms?",
+  "opts": [
+   {
+    "t": "pulmonary edema",
+    "ok": false
+   },
+   {
+    "t": "pneumothorax",
+    "ok": false
+   },
+   {
+    "t": "pulmonary nodules",
+    "ok": false
+   },
+   {
+    "t": "bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "pneumonia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0329",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0330-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 15 year old boy was found in infancy to have an elevated sweat chloride, indicative of cystic fibrosis. This puts him at a greater risk for development of-",
+  "opts": [
+   {
+    "t": "Adenocarcinoma of the lung",
+    "ok": false
+   },
+   {
+    "t": "Bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "Lymphangiectasis",
+    "ok": false
+   },
+   {
+    "t": "Pleural plaques",
+    "ok": false
+   },
+   {
+    "t": "Pneumocystis carinii pneumonia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0330",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0331-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 35-year-old woman presented in the medicine outpatient department with recurrent haemoptysis for the last 10 years. General examination revealed clubbing. The most likely diagnosis is-",
+  "opts": [
+   {
+    "t": "bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "interstitial lung disease",
+    "ok": false
+   },
+   {
+    "t": "lung cancer",
+    "ok": false
+   },
+   {
+    "t": "mitral stenosis",
+    "ok": false
+   },
+   {
+    "t": "pulmonary tuberculosis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0331",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0332-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 50 year old woman presents with Cushingoid facies and hyperpigmentation of the skin of her face. She smoked 20 cigarettes per day for 20 years. Her chest X-ray reveals a 3 cm mass in the right upper lobe. A CT guided needle biopsy of the lung lesion is performed. Which is the likely diagnosis?",
+  "opts": [
+   {
+    "t": "adenocarcinoma",
+    "ok": false
+   },
+   {
+    "t": "small cell carcinoma",
+    "ok": true
+   },
+   {
+    "t": "large cell carcinoma",
+    "ok": false
+   },
+   {
+    "t": "squamous cell carcinoma",
+    "ok": false
+   },
+   {
+    "t": "teratoma",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0332",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0333-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 40 year old woman presented for review of her asthma. Her current treatment was inhaled beclomethasone 800 micrograms per day and inhaled salbutamol as required via a metered-dose inhaler. She used the salbutamol two or three times a day and woke at night wheezing once or twice a week. What is the most appropriate further management step you recommend for her?",
+  "opts": [
+   {
+    "t": "add montelukast",
+    "ok": false
+   },
+   {
+    "t": "add salmeterol",
+    "ok": true
+   },
+   {
+    "t": "change to a powder inhaler",
+    "ok": false
+   },
+   {
+    "t": "double the dose of beclomethasone",
+    "ok": false
+   },
+   {
+    "t": "maintain current treatment",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0333",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0334-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Most common cell types of bronchial carcinoma-",
+  "opts": [
+   {
+    "t": "Adenocarcinoma",
+    "ok": true
+   },
+   {
+    "t": "Squamous cell carcinoma",
+    "ok": false
+   },
+   {
+    "t": "Small cell carcinoma",
+    "ok": false
+   },
+   {
+    "t": "Large cell carcinoma",
+    "ok": false
+   },
+   {
+    "t": "Oat cell carcinoma",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0334",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0335-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A man presents with symptoms and CXR suggestive of a pneumonia. Which one of the following features suggest poor prognosis?",
+  "opts": [
+   {
+    "t": "Age 60.",
+    "ok": false
+   },
+   {
+    "t": "Temperature 38°C.",
+    "ok": false
+   },
+   {
+    "t": "Respiratory rate of 20 breaths/min.",
+    "ok": false
+   },
+   {
+    "t": "Serum sodium of 128 mmol/L.",
+    "ok": true
+   },
+   {
+    "t": "Blood urea of 10 mmol/L.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0335",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0336-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "18 year old girl with bronchial asthma presented to outdoor clinic. Which option is appropriate for preventive therapy?",
+  "opts": [
+   {
+    "t": "LABA",
+    "ok": false
+   },
+   {
+    "t": "ICS",
+    "ok": true
+   },
+   {
+    "t": "Oral bronchodilator",
+    "ok": false
+   },
+   {
+    "t": "Oral corticosteroid",
+    "ok": false
+   },
+   {
+    "t": "LAMA",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0336",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0337-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following clinical sign best describe pneumonic consolidation?",
+  "opts": [
+   {
+    "t": "Bronchial breathing",
+    "ok": true
+   },
+   {
+    "t": "Increased vocal resonance",
+    "ok": false
+   },
+   {
+    "t": "Dull percussion note",
+    "ok": false
+   },
+   {
+    "t": "Restricted chest movement",
+    "ok": false
+   },
+   {
+    "t": "Crepitation",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0337",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0338-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "The characteristic radiological feature of COPD is?",
+  "opts": [
+   {
+    "t": "shifting of trachea",
+    "ok": false
+   },
+   {
+    "t": "low flat diaphragm",
+    "ok": true
+   },
+   {
+    "t": "cardiomegaly",
+    "ok": false
+   },
+   {
+    "t": "narrowing of air column",
+    "ok": false
+   },
+   {
+    "t": "overcrowding of ribs",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0338",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0339-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 25-year-old woman has been suffering from asthma for 5 years. Her breathlessness is not controlled with inhaled β2 -agonists. Which of the following treatment option is the most appropriate for her?",
+  "opts": [
+   {
+    "t": "Regular inhaled corticosteroid",
+    "ok": true
+   },
+   {
+    "t": "Inhaled long acting β2 -agonist",
+    "ok": false
+   },
+   {
+    "t": "Leukotriene receptor antagonists",
+    "ok": false
+   },
+   {
+    "t": "Short course of ‘rescue’ glucocorticoids (prednisolone 30-60 mg daily)",
+    "ok": false
+   },
+   {
+    "t": "Theophyllines",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0339",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0340-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "In which clinical condition percussion note will be dull?",
+  "opts": [
+   {
+    "t": "Bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "Pleural effusion",
+    "ok": true
+   },
+   {
+    "t": "Intestinal obstruction",
+    "ok": false
+   },
+   {
+    "t": "Pneumothorax",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0340",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c07-0341-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which one of the following is the extrapulmonary manifestation of bronchial carcinoma:",
+  "opts": [
+   {
+    "t": "SVC obstruction",
+    "ok": false
+   },
+   {
+    "t": "Polyneuropathy",
+    "ok": true
+   },
+   {
+    "t": "Pleural effusion",
+    "ok": false
+   },
+   {
+    "t": "Haemoptysis",
+    "ok": false
+   },
+   {
+    "t": "Ascites",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0341",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0342-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 30-year-old man was advised cat-1 antitubercular drug. Which one of the following adverse reactions is attributed to rifampicin?",
+  "opts": [
+   {
+    "t": "Pigmentation",
+    "ok": false
+   },
+   {
+    "t": "Hyperuricaemia",
+    "ok": false
+   },
+   {
+    "t": "Photosensitivity",
+    "ok": false
+   },
+   {
+    "t": "Hepatitis",
+    "ok": true
+   },
+   {
+    "t": "Oedema",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0342",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0343-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A patient presented with a history suggestive of asthma. Which investigation would you advise?",
+  "opts": [
+   {
+    "t": "pulmonary function tests",
+    "ok": true
+   },
+   {
+    "t": "chest X-ray",
+    "ok": false
+   },
+   {
+    "t": "serum IgE level",
+    "ok": false
+   },
+   {
+    "t": "peak flow",
+    "ok": false
+   },
+   {
+    "t": "sputum for cytology",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0343",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0344-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Which of the following is a cause of transudative pleural effusion?",
+  "opts": [
+   {
+    "t": "cardiac failure",
+    "ok": true
+   },
+   {
+    "t": "pneumonia",
+    "ok": false
+   },
+   {
+    "t": "pulmonary tuberculosis",
+    "ok": false
+   },
+   {
+    "t": "lymphoma",
+    "ok": false
+   },
+   {
+    "t": "pulmonary embolism",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0344",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19M"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0345-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 24 year old man presents with history of recurrent episodes of cough with purulent sputum since childhood and occasional haemoptysis. On examination he has clubbing and bibasal coarse crackles. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Bronchiectasis",
+    "ok": true
+   },
+   {
+    "t": "Bronchial asthma",
+    "ok": false
+   },
+   {
+    "t": "COPD",
+    "ok": false
+   },
+   {
+    "t": "Pulmonary embolus",
+    "ok": false
+   },
+   {
+    "t": "Pneumonia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0345",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c07-0346-1",
+  "type": "SBA",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "A 45 year old man presents to you with chronic cough for 5 years. He smokes 20 cigarettes per day. Your clinical diagnosis is chronic bronchitis. What is the best initial step in management for him?",
+  "opts": [
+   {
+    "t": "Smoking cessation",
+    "ok": true
+   },
+   {
+    "t": "Salbutamol",
+    "ok": false
+   },
+   {
+    "t": "Oral steroid",
+    "ok": false
+   },
+   {
+    "t": "Tiotropium",
+    "ok": false
+   },
+   {
+    "t": "Doxiphylline",
+    "ok": false
+   }
+  ],
+  "src": "p1-c07-0346",
+  "chapter": "p1-c07",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "18N"
+  ]
+ },
+ {
+  "id": "fq-p1-c08-0161-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of anaemia in CKD:",
+  "items": [
+   {
+    "t": "Deficiency of erythropoietin",
+    "ok": true
+   },
+   {
+    "t": "Haematuria",
+    "ok": false
+   },
+   {
+    "t": "Reduced red cell survival",
+    "ok": true
+   },
+   {
+    "t": "Folate deficiency",
+    "ok": false
+   },
+   {
+    "t": "Toxic effect of uraemia on bone marrow",
+    "ok": true
+   }
+  ],
+  "src": "p1-c08-0161",
+  "chapter": "p1-c08",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c08-0162-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Common features of nephrotic syndrome:",
+  "items": [
+   {
+    "t": "Hypertension",
+    "ok": false
+   },
+   {
+    "t": "Hypercholesterolemia",
+    "ok": true
+   },
+   {
+    "t": "Haematuria",
+    "ok": false
+   },
+   {
+    "t": "Hypoalbuminaemia",
+    "ok": true
+   },
+   {
+    "t": "Oliguria",
+    "ok": false
+   }
+  ],
+  "src": "p1-c08-0162",
+  "chapter": "p1-c08",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c08-0163-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Components of nephrotic syndrome are-",
+  "items": [
+   {
+    "t": "generalized oedema",
+    "ok": true
+   },
+   {
+    "t": "haematuria",
+    "ok": false
+   },
+   {
+    "t": "hypoalbuminaemia",
+    "ok": true
+   },
+   {
+    "t": "hyperlipidaemia",
+    "ok": true
+   },
+   {
+    "t": "hypertension",
+    "ok": false
+   }
+  ],
+  "src": "p1-c08-0163",
+  "chapter": "p1-c08",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c08-0164-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Nephrotic syndrome is characterized by-",
+  "items": [
+   {
+    "t": "Microscopic haematuria.",
+    "ok": false
+   },
+   {
+    "t": "Generalized oedema.",
+    "ok": true
+   },
+   {
+    "t": "Massive proteinuria.",
+    "ok": true
+   },
+   {
+    "t": "Hypertension.",
+    "ok": false
+   },
+   {
+    "t": "Hypoalbuminaemia.",
+    "ok": true
+   }
+  ],
+  "src": "p1-c08-0164",
+  "chapter": "p1-c08",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c08-0165-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of painless haematuria-",
+  "items": [
+   {
+    "t": "Neoplasm of kidney.",
+    "ok": true
+   },
+   {
+    "t": "Tuberculosis of genitourinary system.",
+    "ok": true
+   },
+   {
+    "t": "Blood dyscrasias.",
+    "ok": true
+   },
+   {
+    "t": "Acute UTI.",
+    "ok": false
+   },
+   {
+    "t": "Urolithiasis.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c08-0165",
+  "chapter": "p1-c08",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c08-0166-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Nephritic syndrome is characterized by-",
+  "items": [
+   {
+    "t": "Heavy proteinuria (> 3.5 gm/24 hours).",
+    "ok": false
+   },
+   {
+    "t": "Haematuria.",
+    "ok": true
+   },
+   {
+    "t": "Hypertension.",
+    "ok": true
+   },
+   {
+    "t": "Generalized oedema.",
+    "ok": false
+   },
+   {
+    "t": "Oliguria",
+    "ok": true
+   }
+  ],
+  "src": "p1-c08-0166",
+  "chapter": "p1-c08",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0100-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Hypercalcaemia occurs in:",
+  "items": [
+   {
+    "t": "sarcoidosis",
+    "ok": true
+   },
+   {
+    "t": "hyperventilation",
+    "ok": false
+   },
+   {
+    "t": "metabolic alkalosis",
+    "ok": false
+   },
+   {
+    "t": "chronic kidney disease",
+    "ok": false
+   },
+   {
+    "t": "malignancy",
+    "ok": true
+   }
+  ],
+  "src": "p1-c09-0100",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p1-c09-0101-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of hypercalcaemia are-",
+  "items": [
+   {
+    "t": "Multiple myeloma.",
+    "ok": true
+   },
+   {
+    "t": "Thiazide diuretics.",
+    "ok": true
+   },
+   {
+    "t": "Sarcoidosis.",
+    "ok": true
+   },
+   {
+    "t": "Glucocorticoids.",
+    "ok": false
+   },
+   {
+    "t": "Pseudohypoparathyroidism.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c09-0101",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0102-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Metabolic acidosis occurs in:",
+  "items": [
+   {
+    "t": "Aspirin poisoning",
+    "ok": true
+   },
+   {
+    "t": "Vomiting",
+    "ok": false
+   },
+   {
+    "t": "Methanol poisoning",
+    "ok": true
+   },
+   {
+    "t": "Acute renal failure",
+    "ok": true
+   },
+   {
+    "t": "Diarrhoea",
+    "ok": true
+   }
+  ],
+  "src": "p1-c09-0102",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0103-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "ECG changes in hypokalaemia-",
+  "items": [
+   {
+    "t": "Flattened T wave.",
+    "ok": true
+   },
+   {
+    "t": "ST depression.",
+    "ok": true
+   },
+   {
+    "t": "Appearance of U wave.",
+    "ok": true
+   },
+   {
+    "t": "Broad QRS complex.",
+    "ok": false
+   },
+   {
+    "t": "Loss of P wave.",
+    "ok": false
+   }
+  ],
+  "src": "p1-c09-0103",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0104-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of euvolaemic hyponatraemia are:",
+  "items": [
+   {
+    "t": "Primary polydipsia",
+    "ok": true
+   },
+   {
+    "t": "Adrenocortical failure",
+    "ok": false
+   },
+   {
+    "t": "Chronic renal failure",
+    "ok": false
+   },
+   {
+    "t": "Hypothyroidism",
+    "ok": true
+   },
+   {
+    "t": "SIADH",
+    "ok": true
+   }
+  ],
+  "src": "p1-c09-0104",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0105-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "The ECG changes in hyperkalaemia are:",
+  "items": [
+   {
+    "t": "ST elevation",
+    "ok": true
+   },
+   {
+    "t": "narrow QRS complex",
+    "ok": false
+   },
+   {
+    "t": "T inversion",
+    "ok": false
+   },
+   {
+    "t": "prolonged PR interval",
+    "ok": true
+   },
+   {
+    "t": "tall peaked P wave",
+    "ok": false
+   }
+  ],
+  "src": "p1-c09-0105",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0106-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Causes of normal anion gap metabolic acidosis are-",
+  "items": [
+   {
+    "t": "end-stage renal disease",
+    "ok": false
+   },
+   {
+    "t": "diabetic ketoacidosis",
+    "ok": false
+   },
+   {
+    "t": "methanol poisoning",
+    "ok": false
+   },
+   {
+    "t": "renal tubular acidosis",
+    "ok": true
+   },
+   {
+    "t": "severe diarrhea",
+    "ok": true
+   }
+  ],
+  "src": "p1-c09-0106",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p1-c09-0107-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Hyponatraemia occurs in:",
+  "items": [
+   {
+    "t": "Addison's disease",
+    "ok": true
+   },
+   {
+    "t": "gastric outlet obstruction",
+    "ok": true
+   },
+   {
+    "t": "hyperthyroidism",
+    "ok": false
+   },
+   {
+    "t": "furosemide therapy",
+    "ok": true
+   },
+   {
+    "t": "hyperosmolar state",
+    "ok": false
+   }
+  ],
+  "src": "p1-c09-0107",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p1-c09-0108-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "What are the causes of elevated serum creatinine phosphokinase?",
+  "items": [
+   {
+    "t": "Muscular hypertrophy",
+    "ok": false
+   },
+   {
+    "t": "Viral myositis",
+    "ok": true
+   },
+   {
+    "t": "MND",
+    "ok": false
+   },
+   {
+    "t": "Trauma",
+    "ok": true
+   },
+   {
+    "t": "GBS",
+    "ok": false
+   }
+  ],
+  "src": "p1-c09-0108",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c09-0109-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Hypokalaemia occurs in:",
+  "items": [
+   {
+    "t": "Cushing's syndrome",
+    "ok": true
+   },
+   {
+    "t": "Acute gastroenteritis",
+    "ok": true
+   },
+   {
+    "t": "Chronic renal failure",
+    "ok": false
+   },
+   {
+    "t": "Insulin therapy",
+    "ok": true
+   },
+   {
+    "t": "Hyperthyroidism",
+    "ok": false
+   }
+  ],
+  "src": "p1-c09-0109",
+  "chapter": "p1-c09",
+  "section": "Metabolic Alkalosis",
+  "du": [
+   "22M"
+  ]
+ },
+ {
+  "id": "fq-p1-c11-0098-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Autonomic features of hypoglycaemia are-",
+  "items": [
+   {
+    "t": "sweating",
+    "ok": true
+   },
+   {
+    "t": "dehydration",
+    "ok": false
+   },
+   {
+    "t": "abdominal pain",
+    "ok": false
+   },
+   {
+    "t": "hunger",
+    "ok": true
+   },
+   {
+    "t": "trembling",
+    "ok": true
+   }
+  ],
+  "src": "p1-c11-0098",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c11-0099-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of diabetic ketoacidosis:",
+  "items": [
+   {
+    "t": "Occurs in older age",
+    "ok": false
+   },
+   {
+    "t": "Duration of onsethours to days",
+    "ok": true
+   },
+   {
+    "t": "Abdominal pain is common",
+    "ok": true
+   },
+   {
+    "t": "Relative deficiency of insulin occurs",
+    "ok": true
+   },
+   {
+    "t": "Glucose is usually > 30 mmol/L",
+    "ok": true
+   }
+  ],
+  "src": "p1-c11-0099",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c11-0100-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are rapidly acting insulin analogue-",
+  "items": [
+   {
+    "t": "Lispro",
+    "ok": true
+   },
+   {
+    "t": "Aspart",
+    "ok": true
+   },
+   {
+    "t": "Liraglutide",
+    "ok": false
+   },
+   {
+    "t": "Glargine",
+    "ok": false
+   },
+   {
+    "t": "Detemir",
+    "ok": false
+   }
+  ],
+  "src": "p1-c11-0100",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c11-0101-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are oral antidiabetic agents:",
+  "items": [
+   {
+    "t": "Dapagliflozin",
+    "ok": true
+   },
+   {
+    "t": "Semaglutide",
+    "ok": false
+   },
+   {
+    "t": "Glitazones",
+    "ok": true
+   },
+   {
+    "t": "Metformin",
+    "ok": true
+   },
+   {
+    "t": "Glargine",
+    "ok": false
+   }
+  ],
+  "src": "p1-c11-0101",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c11-0102-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Hypoglycaemia may occur in:",
+  "items": [
+   {
+    "t": "Panhypopituitarism",
+    "ok": true
+   },
+   {
+    "t": "Hypothyroidism",
+    "ok": true
+   },
+   {
+    "t": "Glucagonoma",
+    "ok": false
+   },
+   {
+    "t": "Prolactinoma",
+    "ok": false
+   },
+   {
+    "t": "Addison's disease",
+    "ok": true
+   }
+  ],
+  "src": "p1-c11-0102",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c11-0103-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Side effects of insulin therapy:",
+  "items": [
+   {
+    "t": "Weight loss",
+    "ok": false
+   },
+   {
+    "t": "Peripheral oedema",
+    "ok": true
+   },
+   {
+    "t": "Joint pain",
+    "ok": false
+   },
+   {
+    "t": "Local allergy",
+    "ok": true
+   },
+   {
+    "t": "Anaphylaxis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c11-0103",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c11-0104-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of diabetic neuropathy are:",
+  "items": [
+   {
+    "t": "asymmetrical polyneuropathy",
+    "ok": false
+   },
+   {
+    "t": "mononeuropathy",
+    "ok": true
+   },
+   {
+    "t": "asymmetrical motor neuropathy",
+    "ok": true
+   },
+   {
+    "t": "symmetrical sensory polyneuropathy",
+    "ok": true
+   },
+   {
+    "t": "symmetrical motor neuropathy",
+    "ok": false
+   }
+  ],
+  "src": "p1-c11-0104",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p1-c11-0105-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following conditions may cause hyperglycaemia:",
+  "items": [
+   {
+    "t": "acromegaly",
+    "ok": true
+   },
+   {
+    "t": "acute pancreatitis",
+    "ok": true
+   },
+   {
+    "t": "hypopituitarism",
+    "ok": false
+   },
+   {
+    "t": "adrenal hormone deficiency",
+    "ok": false
+   },
+   {
+    "t": "pulmonary tuberculosis",
+    "ok": false
+   }
+  ],
+  "src": "p1-c11-0105",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "17J"
+  ]
+ },
+ {
+  "id": "fq-p1-c11-0106-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following conditions may cause DM:",
+  "items": [
+   {
+    "t": "chronic pancreatitis",
+    "ok": true
+   },
+   {
+    "t": "pneumonia",
+    "ok": false
+   },
+   {
+    "t": "acromegaly",
+    "ok": true
+   },
+   {
+    "t": "Addison's disease",
+    "ok": true
+   },
+   {
+    "t": "haemochromatosis",
+    "ok": true
+   }
+  ],
+  "src": "p1-c11-0106",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c11-0107-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Long term complications of diabetes mellitus include:",
+  "items": [
+   {
+    "t": "hypoglycaemia",
+    "ok": false
+   },
+   {
+    "t": "lactic acidosis",
+    "ok": false
+   },
+   {
+    "t": "retinopathy",
+    "ok": true
+   },
+   {
+    "t": "neuropathy",
+    "ok": true
+   },
+   {
+    "t": "stroke",
+    "ok": true
+   }
+  ],
+  "src": "p1-c11-0107",
+  "chapter": "p1-c11",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p1-c13-0159-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Crohn's disease-",
+  "items": [
+   {
+    "t": "have a slight male predominance",
+    "ok": false
+   },
+   {
+    "t": "more common in smokers",
+    "ok": true
+   },
+   {
+    "t": "mostly have bloody diarrhoea",
+    "ok": false
+   },
+   {
+    "t": "is commonly associated with perianal disease",
+    "ok": true
+   },
+   {
+    "t": "is associated with skip lesions",
+    "ok": true
+   }
+  ],
+  "src": "p1-c13-0159",
+  "chapter": "p1-c13",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c13-0160-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Alarming features of dyspepsia:",
+  "items": [
+   {
+    "t": "Intentional weight loss",
+    "ok": false
+   },
+   {
+    "t": "Dysphagia",
+    "ok": true
+   },
+   {
+    "t": "Occasional vomiting",
+    "ok": true
+   },
+   {
+    "t": "Anaemia",
+    "ok": true
+   },
+   {
+    "t": "Melaena",
+    "ok": true
+   }
+  ],
+  "src": "p1-c13-0160",
+  "chapter": "p1-c13",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c13-0161-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Bloody diarrhoea occurs in-",
+  "items": [
+   {
+    "t": "giardiasis",
+    "ok": false
+   },
+   {
+    "t": "amoebiasis",
+    "ok": true
+   },
+   {
+    "t": "shigellosis",
+    "ok": true
+   },
+   {
+    "t": "irritable bowel syndrome",
+    "ok": false
+   },
+   {
+    "t": "cholera",
+    "ok": false
+   }
+  ],
+  "src": "p1-c13-0161",
+  "chapter": "p1-c13",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c13-0162-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complication(s) of acute pancreatitis-",
+  "items": [
+   {
+    "t": "hypercalcemia",
+    "ok": false
+   },
+   {
+    "t": "hyperglycemia",
+    "ok": true
+   },
+   {
+    "t": "ARDS",
+    "ok": true
+   },
+   {
+    "t": "ascites",
+    "ok": true
+   },
+   {
+    "t": "pneumothorax",
+    "ok": false
+   }
+  ],
+  "src": "p1-c13-0162",
+  "chapter": "p1-c13",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p1-c13-0163-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "What are the alarm features in dyspepsia?",
+  "items": [
+   {
+    "t": "weight loss",
+    "ok": true
+   },
+   {
+    "t": "anaemia",
+    "ok": true
+   },
+   {
+    "t": "dysphagia",
+    "ok": true
+   },
+   {
+    "t": "weight gain",
+    "ok": false
+   },
+   {
+    "t": "anorexia",
+    "ok": false
+   }
+  ],
+  "src": "p1-c13-0163",
+  "chapter": "p1-c13",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p1-c14-0195-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Markers of Child-Pugh classification of prognosis in cirrhosis are-",
+  "items": [
+   {
+    "t": "encephalopathy",
+    "ok": true
+   },
+   {
+    "t": "ascites",
+    "ok": true
+   },
+   {
+    "t": "renal failure",
+    "ok": false
+   },
+   {
+    "t": "high bilirubin",
+    "ok": true
+   },
+   {
+    "t": "raised SGPT",
+    "ok": false
+   }
+  ],
+  "src": "p1-c14-0195",
+  "chapter": "p1-c14",
+  "section": "Diseases of gall bladder",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c14-0196-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Drug-induced cholestatic hepatitis is due to-",
+  "items": [
+   {
+    "t": "non-steroidal anti-inflammatory drugs",
+    "ok": false
+   },
+   {
+    "t": "methotrexate",
+    "ok": true
+   },
+   {
+    "t": "statins",
+    "ok": true
+   },
+   {
+    "t": "co-amoxiclav",
+    "ok": false
+   },
+   {
+    "t": "isoniazid",
+    "ok": true
+   }
+  ],
+  "src": "p1-c14-0196",
+  "chapter": "p1-c14",
+  "section": "Diseases of gall bladder",
+  "du": [
+   "24M"
+  ]
+ },
+ {
+  "id": "fq-p1-c14-0197-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Sign (s) of portal hypertension is/are-",
+  "items": [
+   {
+    "t": "splenomegaly",
+    "ok": true
+   },
+   {
+    "t": "testicular atrophy",
+    "ok": false
+   },
+   {
+    "t": "leukonychia",
+    "ok": false
+   },
+   {
+    "t": "ascites",
+    "ok": true
+   },
+   {
+    "t": "parotid enlargement",
+    "ok": false
+   }
+  ],
+  "src": "p1-c14-0197",
+  "chapter": "p1-c14",
+  "section": "Diseases of gall bladder",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p2-c18-0103-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of organophosphorus poisoning:",
+  "items": [
+   {
+    "t": "Moist tongue",
+    "ok": false
+   },
+   {
+    "t": "Hyperthermia",
+    "ok": false
+   },
+   {
+    "t": "Bradycardia",
+    "ok": true
+   },
+   {
+    "t": "Pinpointed pupil",
+    "ok": true
+   },
+   {
+    "t": "Dry skin",
+    "ok": false
+   }
+  ],
+  "src": "p2-c18-0103",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p2-c18-0104-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Miosis occurs in:",
+  "items": [
+   {
+    "t": "Atropine overdose",
+    "ok": false
+   },
+   {
+    "t": "Pontine haemorrhage",
+    "ok": true
+   },
+   {
+    "t": "Horner’s syndrome",
+    "ok": true
+   },
+   {
+    "t": "3rd nerve palsy",
+    "ok": false
+   },
+   {
+    "t": "OPC poisoning",
+    "ok": true
+   }
+  ],
+  "src": "p2-c18-0104",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c18-0105-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Muscarinic features of OPC poisoning:",
+  "items": [
+   {
+    "t": "bradycardia",
+    "ok": true
+   },
+   {
+    "t": "hypertension",
+    "ok": false
+   },
+   {
+    "t": "fasciculation",
+    "ok": false
+   },
+   {
+    "t": "miosis",
+    "ok": true
+   },
+   {
+    "t": "sweating",
+    "ok": true
+   }
+  ],
+  "src": "p2-c18-0105",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c18-0106-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Chronic arsenicosis is:",
+  "items": [
+   {
+    "t": "Characterized by raindrop pigmentation, palmo-plater keratosis",
+    "ok": true
+   },
+   {
+    "t": "It is a contagious disease",
+    "ok": false
+   },
+   {
+    "t": "Diagnosed by arsenic estimation in terminal hair",
+    "ok": true
+   },
+   {
+    "t": "Squamous cell carcinoma is an important complication",
+    "ok": true
+   },
+   {
+    "t": "Aplastic anemia may be a complication",
+    "ok": true
+   }
+  ],
+  "src": "p2-c18-0106",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c18-0107-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Small pupil occurs in following poisoning:",
+  "items": [
+   {
+    "t": "Opioids",
+    "ok": true
+   },
+   {
+    "t": "Cocaine",
+    "ok": false
+   },
+   {
+    "t": "OPC",
+    "ok": true
+   },
+   {
+    "t": "Tricyclic antidepressant",
+    "ok": false
+   },
+   {
+    "t": "Amphetamine",
+    "ok": false
+   }
+  ],
+  "src": "p2-c18-0107",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p2-c18-0108-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "In OPC poisoning:",
+  "items": [
+   {
+    "t": "Dialted pupil in moderate poisoning",
+    "ok": false
+   },
+   {
+    "t": "Vomiting and excessive salivation are common symptoms",
+    "ok": true
+   },
+   {
+    "t": "Gastric lavage may be considered after 24 hours",
+    "ok": false
+   },
+   {
+    "t": "Pralidoxime is specific antidotes",
+    "ok": true
+   },
+   {
+    "t": "Intermediate syndrome generally occurs 1 to 4 days after exposure",
+    "ok": true
+   }
+  ],
+  "src": "p2-c18-0108",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c18-0109-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complications of arsenicosis are:",
+  "items": [
+   {
+    "t": "Peripheral neuropathy",
+    "ok": true
+   },
+   {
+    "t": "Thyrotoxicosis",
+    "ok": false
+   },
+   {
+    "t": "Leukaemia",
+    "ok": false
+   },
+   {
+    "t": "Squamous cell carcinoma",
+    "ok": true
+   },
+   {
+    "t": "Bronchial carcinoma",
+    "ok": true
+   }
+  ],
+  "src": "p2-c18-0109",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "19N"
+  ]
+ },
+ {
+  "id": "fq-p2-c18-0110-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of OPC poisoning:",
+  "items": [
+   {
+    "t": "Bronchorrhoea, bronchoconstriction",
+    "ok": true
+   },
+   {
+    "t": "Tachycardia",
+    "ok": true
+   },
+   {
+    "t": "Mydriasis",
+    "ok": false
+   },
+   {
+    "t": "Constipation",
+    "ok": false
+   },
+   {
+    "t": "Muscle fasciculation",
+    "ok": true
+   }
+  ],
+  "src": "p2-c18-0110",
+  "chapter": "p2-c18",
+  "section": "Multiple choice questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c20-0111-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "AIDS defining diseases are:",
+  "items": [
+   {
+    "t": "Molluscum contagiosum",
+    "ok": false
+   },
+   {
+    "t": "Esophageal candidiasis",
+    "ok": true
+   },
+   {
+    "t": "Kaposi sarcoma",
+    "ok": true
+   },
+   {
+    "t": "Cryptococcal meningitis",
+    "ok": true
+   },
+   {
+    "t": "Pneumococcal pneumonia",
+    "ok": true
+   }
+  ],
+  "src": "p2-c20-0111",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c20-0112-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are the causative agents of non gonococcal urethritis:",
+  "items": [
+   {
+    "t": "Chlamydia",
+    "ok": true
+   },
+   {
+    "t": "Trichomonas vaginalis",
+    "ok": true
+   },
+   {
+    "t": "Candida",
+    "ok": false
+   },
+   {
+    "t": "Salmonella",
+    "ok": false
+   },
+   {
+    "t": "Treponema pallidum",
+    "ok": false
+   }
+  ],
+  "src": "p2-c20-0112",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c20-0113-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Regarding HIV/AIDS:",
+  "items": [
+   {
+    "t": "It may occurs without sexual contact",
+    "ok": true
+   },
+   {
+    "t": "Southern blot is a confirmatory test",
+    "ok": false
+   },
+   {
+    "t": "Zidovudine may be safely use in pregnancy",
+    "ok": true
+   },
+   {
+    "t": "Handshake is not allowed with HIV patient",
+    "ok": false
+   },
+   {
+    "t": "HIV is an DNA virus",
+    "ok": false
+   }
+  ],
+  "src": "p2-c20-0113",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c20-0114-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complications of gonorrhea are:",
+  "items": [
+   {
+    "t": "Acute prostatitis",
+    "ok": true
+   },
+   {
+    "t": "Epididymo-orchitis",
+    "ok": true
+   },
+   {
+    "t": "Bartholin gland abscess",
+    "ok": true
+   },
+   {
+    "t": "Myocarditis",
+    "ok": false
+   },
+   {
+    "t": "Hepatitis",
+    "ok": false
+   }
+  ],
+  "src": "p2-c20-0114",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": [
+   "20M"
+  ]
+ },
+ {
+  "id": "fq-p2-c20-0116-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Complications of gonorrhea are:",
+  "items": [
+   {
+    "t": "Acute prostatitis",
+    "ok": true
+   },
+   {
+    "t": "Epididymo-orchitis",
+    "ok": true
+   },
+   {
+    "t": "Bartholin gland abscess",
+    "ok": true
+   },
+   {
+    "t": "Pericarditis",
+    "ok": false
+   },
+   {
+    "t": "Hepatitis",
+    "ok": false
+   }
+  ],
+  "src": "p2-c20-0116",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": [
+   "18Ju"
+  ]
+ },
+ {
+  "id": "fq-p2-c20-0117-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are the features of AIDS:",
+  "items": [
+   {
+    "t": "Kaposi sarcoma",
+    "ok": true
+   },
+   {
+    "t": "Inflammatory bowel disease",
+    "ok": false
+   },
+   {
+    "t": "Oesophageal candidiasis",
+    "ok": true
+   },
+   {
+    "t": "Reactive arthritis",
+    "ok": true
+   },
+   {
+    "t": "Hypothyroidism",
+    "ok": false
+   }
+  ],
+  "src": "p2-c20-0117",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p2-c20-0118-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following drugs are used in the treatment of gonorrhea:",
+  "items": [
+   {
+    "t": "Gentamicin",
+    "ok": false
+   },
+   {
+    "t": "Cefixime",
+    "ok": true
+   },
+   {
+    "t": "Ceftriaxone",
+    "ok": true
+   },
+   {
+    "t": "Ciprofloxacine",
+    "ok": true
+   },
+   {
+    "t": "Linezolide",
+    "ok": false
+   }
+  ],
+  "src": "p2-c20-0118",
+  "chapter": "p2-c20",
+  "section": "General consideration",
+  "du": [
+   "18J"
+  ]
+ },
+ {
+  "id": "fq-p2-c21-0175-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Drugs exacerbating psoriasis are:",
+  "items": [
+   {
+    "t": "anti-malarials",
+    "ok": true
+   },
+   {
+    "t": "NSAID",
+    "ok": true
+   },
+   {
+    "t": "calcium channel blocker",
+    "ok": false
+   },
+   {
+    "t": "alpha blockers",
+    "ok": false
+   },
+   {
+    "t": "TNF-alpha",
+    "ok": true
+   }
+  ],
+  "src": "p2-c21-0175",
+  "chapter": "p2-c21",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p2-c21-0176-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "In case of acne vulgaris:",
+  "items": [
+   {
+    "t": "Is a disorder of sweat gland",
+    "ok": false
+   },
+   {
+    "t": "Follicular hyperkeratosis leading to portal occlusion is the primary pathogenic factor",
+    "ok": true
+   },
+   {
+    "t": "Oily food aggravate acne",
+    "ok": false
+   },
+   {
+    "t": "Topical potent steroid is main treatment of acne",
+    "ok": false
+   },
+   {
+    "t": "Comedone is the basic lesion of acne",
+    "ok": true
+   }
+  ],
+  "src": "p2-c21-0176",
+  "chapter": "p2-c21",
+  "section": "Multiple choice questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c21-0177-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Generalized pigmentation occurs in:",
+  "items": [
+   {
+    "t": "Chronic arsenicosis",
+    "ok": true
+   },
+   {
+    "t": "Hyperthyroidism",
+    "ok": false
+   },
+   {
+    "t": "Acromegaly",
+    "ok": false
+   },
+   {
+    "t": "Addison disease",
+    "ok": true
+   },
+   {
+    "t": "Kala azar",
+    "ok": true
+   }
+  ],
+  "src": "p2-c21-0177",
+  "chapter": "p2-c21",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "23N"
+  ]
+ },
+ {
+  "id": "fq-p2-c21-0178-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Drugs used in treatment of scabies are:",
+  "items": [
+   {
+    "t": "permethrine",
+    "ok": true
+   },
+   {
+    "t": "Ivermectine",
+    "ok": true
+   },
+   {
+    "t": "crotamiton",
+    "ok": true
+   },
+   {
+    "t": "diethyl carbamazine",
+    "ok": false
+   },
+   {
+    "t": "cephalosporin",
+    "ok": false
+   }
+  ],
+  "src": "p2-c21-0178",
+  "chapter": "p2-c21",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "23N",
+   "16Ju"
+  ]
+ },
+ {
+  "id": "fq-p2-c21-0179-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Scabies in adults usually involves in-",
+  "items": [
+   {
+    "t": "finger webs",
+    "ok": true
+   },
+   {
+    "t": "genitalia",
+    "ok": true
+   },
+   {
+    "t": "hairline",
+    "ok": false
+   },
+   {
+    "t": "knuckles",
+    "ok": false
+   },
+   {
+    "t": "wrist",
+    "ok": false
+   }
+  ],
+  "src": "p2-c21-0179",
+  "chapter": "p2-c21",
+  "section": "Multiple choice questions (MCQ)",
+  "du": [
+   "23M"
+  ]
+ },
+ {
+  "id": "fq-p2-c22-0193-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of Parkinson disease are:",
+  "items": [
+   {
+    "t": "bradykinesia",
+    "ok": true
+   },
+   {
+    "t": "hypotonia",
+    "ok": false
+   },
+   {
+    "t": "rigidity",
+    "ok": true
+   },
+   {
+    "t": "waddling gait",
+    "ok": false
+   },
+   {
+    "t": "resting tremor",
+    "ok": true
+   }
+  ],
+  "src": "p2-c22-0193",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "24N"
+  ]
+ },
+ {
+  "id": "fq-p2-c22-0194-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Signs of upper motor neuron lesion are:",
+  "items": [
+   {
+    "t": "Flaccid paralysis",
+    "ok": false
+   },
+   {
+    "t": "Increased tendon reflexes",
+    "ok": true
+   },
+   {
+    "t": "Wasting of muscles",
+    "ok": false
+   },
+   {
+    "t": "Extensor plantar response",
+    "ok": true
+   },
+   {
+    "t": "Fasciculation",
+    "ok": false
+   }
+  ],
+  "src": "p2-c22-0194",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c22-0195-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Signs of cerebellar disease include:",
+  "items": [
+   {
+    "t": "glabellar tap",
+    "ok": false
+   },
+   {
+    "t": "past pointing",
+    "ok": true
+   },
+   {
+    "t": "intention tremor",
+    "ok": true
+   },
+   {
+    "t": "fasciculation",
+    "ok": false
+   },
+   {
+    "t": "dysdiadochokinesia",
+    "ok": true
+   }
+  ],
+  "src": "p2-c22-0195",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c22-0196-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of cerebellar lesion:",
+  "items": [
+   {
+    "t": "absent jerk",
+    "ok": false
+   },
+   {
+    "t": "bradykinesia",
+    "ok": true
+   },
+   {
+    "t": "hypotonia",
+    "ok": true
+   },
+   {
+    "t": "intention tremor",
+    "ok": true
+   },
+   {
+    "t": "nystigmus",
+    "ok": true
+   }
+  ],
+  "src": "p2-c22-0196",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22N"
+  ]
+ },
+ {
+  "id": "fq-p2-c22-0197-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are triggering factors for seizure:",
+  "items": [
+   {
+    "t": "alcohol withdrawal",
+    "ok": true
+   },
+   {
+    "t": "physical amd mental exhaustion",
+    "ok": true
+   },
+   {
+    "t": "day light",
+    "ok": false
+   },
+   {
+    "t": "hot bath",
+    "ok": true
+   },
+   {
+    "t": "sleep deprivation",
+    "ok": true
+   }
+  ],
+  "src": "p2-c22-0197",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c22-0198-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Following are features of syncope:",
+  "items": [
+   {
+    "t": "occurs due to reduced blood supply to a part of brain",
+    "ok": true
+   },
+   {
+    "t": "presence of focal neurological deficit",
+    "ok": false
+   },
+   {
+    "t": "sudden loss of consciousness occurs",
+    "ok": true
+   },
+   {
+    "t": "persist for seconds to minutes",
+    "ok": true
+   },
+   {
+    "t": "amnesia is common after recovery",
+    "ok": false
+   }
+  ],
+  "src": "p2-c22-0198",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": []
+ },
+ {
+  "id": "fq-p2-c22-0199-1",
+  "type": "MTF",
+  "exam": [
+   "FINAL",
+   "FCPS1"
+  ],
+  "stem": "Features of upper motor lesion is /are:",
+  "items": [
+   {
+    "t": "hypotonia.",
+    "ok": false
+   },
+   {
+    "t": "bradykinesia.",
+    "ok": false
+   },
+   {
+    "t": "brisk jerk.",
+    "ok": true
+   },
+   {
+    "t": "extensor planter response.",
+    "ok": true
+   },
+   {
+    "t": "nystigmus",
+    "ok": false
+   }
+  ],
+  "src": "p2-c22-0199",
+  "chapter": "p2-c22",
+  "section": "Multiple Choice Questions (MCQ)",
+  "du": [
+   "22M"
+  ]
+ }
+]

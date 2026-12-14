@@ -142,5 +142,24 @@ for (const book of fs.existsSync(qDir) ? fs.readdirSync(qDir) : []) {
   console.log(`qa book ${book}: ${JSON.parse(fs.readFileSync(path.join(src, 'index.json'), 'utf8')).length} chapters`);
 }
 
+// ---------- crosswalk + MCQ bank ----------
+const cwP = C('crosswalk.json');
+const cw = fs.existsSync(cwP) ? JSON.parse(fs.readFileSync(cwP, 'utf8')) : { qaTopic: {}, qaSystem: {}, chapterSystems: {}, notesTopic: {} };
+fs.writeFileSync(path.join(OUT, 'crosswalk.json'), JSON.stringify({ qaTopic: cw.qaTopic, qaSystem: cw.qaSystem, chapterSystems: cw.chapterSystems, notesTopic: cw.notesTopic }));
+const sidOf = Object.fromEntries(sm.D.map(d => [d.id, d.sid]));
+const bank = [];
+const mDir = C('mcq');
+for (const f of fs.existsSync(mDir) ? fs.readdirSync(mDir) : []) {
+  if (!f.endsWith('.json')) continue;
+  for (const m of JSON.parse(fs.readFileSync(path.join(mDir, f), 'utf8'))) {
+    const topic = cw.qaTopic[m.src] || null;
+    bank.push({ ...m, bank: f.replace(/\.json$/, ''), topic, system: topic ? sidOf[topic] : (cw.qaSystem[m.src] || null) });
+  }
+}
+for (const [id, t] of Object.entries(authored)) for (const m of t.mcq || []) bank.push({ ...m, id: `${id}:${m.id}`, bank: 'medisyn', topic: id, system: sidOf[id] || null });
+fs.mkdirSync(path.join(OUT, 'mcq'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'mcq', 'bank.json'), JSON.stringify(bank));
+console.log(`mcq bank ${bank.length}`);
+
 console.log(`topics ${topics.length} · authored ${Object.keys(authored).length} · teacher files ${Object.values(teachers).flat().length} · case systems ${cases.length}`);
 if (errors.length) { console.error('ERRORS:\n' + errors.join('\n')); process.exitCode = 1; }

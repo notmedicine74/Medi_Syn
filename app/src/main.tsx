@@ -16,6 +16,7 @@ import More from './pages/More'
 import Search from './pages/Search'
 import { QaChapter, TopicRead } from './pages/Read'
 import Exam from './pages/Exam'
+import McqPractice from './pages/McqPractice'
 import { NotesHome, NotesSubjectPage, NotesReader } from './pages/Notes'
 
 function ScrollTop() {
@@ -33,11 +34,13 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/" element={<Today />} />
           <Route path="/library" element={<Library />} />
           <Route path="/library/:section" element={<Library />} />
+          <Route path="/library/:section/:system" element={<Library />} />
           <Route path="/topic/:id" element={<TopicPage />} />
           <Route path="/read/qa/:slug" element={<QaChapter />} />
           <Route path="/read/topic/:id" element={<TopicRead />} />
           <Route path="/write/:id/:n" element={<Written />} />
           <Route path="/practice" element={<Practice />} />
+          <Route path="/practice/mcq" element={<McqPractice />} />
           <Route path="/practice/:mode" element={<Practice />} />
           <Route path="/viva/:id" element={<Viva />} />
           <Route path="/case/:caseId" element={<CaseViva />} />
