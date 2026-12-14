@@ -1,0 +1,1083 @@
+{
+ "id": "P1-myocardial-infarction-mi",
+ "title": "Myocardial infarction (MI)",
+ "status": "unchecked",
+ "author": "ai",
+ "updated": "2026-12-13",
+ "sources": [
+  {
+   "book": "Davidson's Principles & Practice of Medicine",
+   "ed": "24",
+   "page": "p. ?"
+  },
+  {
+   "book": "ESC Guidelines for the management of acute coronary syndromes",
+   "ed": "2023",
+   "page": "p. ?"
+  },
+  {
+   "book": "ESC Guidelines for the management of acute MI in patients presenting with ST-segment elevation",
+   "ed": "2017",
+   "page": "p. ?"
+  },
+  {
+   "book": "Fourth Universal Definition of Myocardial Infarction",
+   "ed": "2018",
+   "page": "p. ?"
+  },
+  {
+   "book": "NICE NG185 Acute coronary syndromes",
+   "ed": "2020",
+   "page": "n/a"
+  },
+  {
+   "book": "Robbins & Cotran Pathologic Basis of Disease",
+   "ed": "10",
+   "page": "p. ?"
+  },
+  {
+   "book": "British National Formulary (BNF)",
+   "ed": "current",
+   "page": "n/a"
+  }
+ ],
+ "notes": [
+  {
+   "h": "Definition",
+   "md": "- **Acute coronary syndrome (ACS)**: the spectrum of acute myocardial ischaemia, usually caused by an acute coronary plaque event with thrombosis. It comprises:\n  - **Unstable angina**: ischaemic symptoms at rest or crescendo, **troponin not raised**.\n  - **NSTEMI**: ischaemic symptoms + **troponin rise**, without persistent ST elevation.\n  - **STEMI**: ischaemic symptoms + **persistent ST elevation** (or equivalent) + troponin rise.\n  - ESC 2023 groups the first two as **NSTE-ACS**.\n- **Myocardial infarction (Fourth Universal Definition, 2018)**: **acute myocardial injury** with clinical evidence of acute ischaemia.\n  - Injury means a **rise and/or fall of cardiac troponin** with at least one value **above the 99th percentile upper reference limit**.\n  - Plus at least one of:\n    - Ischaemic symptoms.\n    - New ischaemic ECG changes.\n    - New pathological Q waves.\n    - Imaging evidence of new loss of viable myocardium or new regional wall-motion abnormality.\n    - Coronary thrombus on angiography or autopsy.\n- **Types of MI**:\n  - **Type 1**: atherothrombotic (plaque rupture/erosion).\n  - **Type 2**: oxygen supply/demand mismatch (anaemia, tachyarrhythmia, hypotension, hypoxia, coronary spasm).\n  - **Type 3**: cardiac death before biomarkers are available.\n  - **Type 4a/4b/4c**: PCI-related / stent thrombosis / restenosis.\n  - **Type 5**: CABG-related.\n- **STEMI ECG criteria** (new ST elevation at the J point in ≥2 contiguous leads):\n  - **≥1 mm** in all leads other than V2–V3.\n  - In V2–V3: **≥2 mm in men ≥40 y**, **≥2.5 mm in men <40 y**, **≥1.5 mm in women**.\n  - New/presumed new LBBB, RBBB or paced rhythm with ischaemic symptoms is managed like STEMI.",
+   "src": "Fourth Universal Definition of MI (ESC/ACC/AHA/WHF 2018) p. ?; ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  },
+  {
+   "h": "Causes and risk factors",
+   "md": "**Causes**\n- **Atherosclerotic plaque rupture or erosion with thrombosis** (type 1): the vast majority.\n- **Non-atherosclerotic**:\n  - Coronary spasm (cocaine, amphetamine).\n  - Coronary embolism (infective endocarditis, AF, prosthetic valve, LV thrombus).\n  - **Spontaneous coronary artery dissection** (young women, peripartum).\n  - Coronary arteritis (Takayasu, polyarteritis nodosa, Kawasaki in children).\n  - Congenital coronary anomalies; aortic dissection involving a coronary ostium.\n  - Hypercoagulable states.\n- **Type 2 MI (supply/demand)**: severe anaemia, tachyarrhythmia, hypotension/shock, hypoxaemia, severe hypertension, thyrotoxicosis.\n\n**Risk factors for coronary artery disease**\n- **Non-modifiable**:\n  - Age; male sex (women after menopause).\n  - **Family history of premature CAD** (first-degree male <55 y, female <65 y).\n  - **South Asian ethnicity**.\n- **Modifiable (major)**:\n  - **Smoking** and smokeless tobacco; **hypertension**; **diabetes mellitus**.\n  - **Dyslipidaemia**: high LDL, low HDL, high triglycerides, raised lipoprotein(a).\n- **Modifiable (other)**:\n  - Central obesity, physical inactivity, diet high in saturated/trans fat.\n  - Psychosocial stress, CKD, excess alcohol, air pollution.\n\n**How to search for risk factors** (past question)\n- **History**: smoking (pack-years) and betel quid with zarda; known HTN/DM/lipids and their control; family history of premature CAD/sudden death; diet, activity, alcohol, stress; drug use (cocaine); previous angina/MI/stroke/PAD.\n- **Examination**: BMI and waist circumference; BP; xanthelasma, arcus (<50 y), tendon xanthomata (familial hypercholesterolaemia); acanthosis nigricans; peripheral pulses and bruits.\n- **Investigations**: fasting lipid profile (within 24 h of admission), fasting glucose/HbA1c, creatinine/eGFR, urine ACR; ± lipoprotein(a).",
+   "src": "Davidson's 24e p. ?; ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  },
+  {
+   "h": "Pathophysiology (brief)",
+   "md": "- **Mechanism**:\n  - A vulnerable plaque (thin fibrous cap, large lipid core, inflammation) **ruptures or erodes**.\n  - Exposed collagen and tissue factor trigger **platelet adhesion and aggregation** (via the GP IIb/IIIa receptor, TXA2, ADP) and the **coagulation cascade**, forming a thrombus.\n- **Degree of occlusion**:\n  - **Complete, persistent occlusion** → transmural ischaemia → **STEMI**.\n  - **Partial or intermittent occlusion** (or distal microemboli) → subendocardial ischaemia → **NSTE-ACS**.\n- **Necrosis** begins after about 20–40 min of severe ischaemia. It spreads as a **wavefront from subendocardium to epicardium** over hours (\"**time is muscle**\"), so early reperfusion saves myocardium.\n- **Culprit artery → territory → typical ECG leads**:\n  | Artery | Territory | ECG leads |\n  |---|---|---|\n  | LAD | Anterior wall, anterior septum, apex | V1–V4 (± I, aVL, V5–V6 if extensive) |\n  | Left circumflex | Lateral wall | I, aVL, V5–V6 |\n  | RCA (in most people) | Inferior wall, RV, SA and AV nodes | II, III, aVF; V4R for RV involvement |\n  | Posterior wall | Posterior | ST depression and tall R waves in V1–V3; ST elevation in V7–V9 |\n- This explains why **inferior MI** often causes bradycardia/AV block (AV nodal artery from the RCA) and RV infarction.",
+   "src": "Davidson's 24e p. ?; Robbins 10e p. ?"
+  },
+  {
+   "h": "Clinical features and differential diagnosis",
+   "md": "**Chest pain suggesting MI**\n- **Site**: central/retrosternal, poorly localised (the patient may place a clenched fist on the sternum: Levine's sign).\n- **Character**: crushing, heavy, tight, pressing, constricting.\n- **Severity**: usually severe.\n- **Duration**: prolonged, **>20 minutes**.\n- **Radiation**: left arm/both arms, neck, jaw, epigastrium, between the shoulder blades.\n- **Onset**: often at rest or early morning; may follow exertion or emotion.\n- **Relief**: **not relieved by rest or sublingual nitrate** (unlike stable angina).\n- **Associated**: profuse sweating, nausea/vomiting, breathlessness, palpitation, presyncope/syncope, sense of impending death.\n- **Atypical/silent presentations** (elderly, diabetics, women): breathlessness, epigastric pain, fatigue, confusion.\n\n**Signs**\n- **General**: anxious, pale, **cold clammy sweaty** skin; low-grade fever after 24–48 h.\n- **Pulse**: tachycardia (sympathetic), or **bradycardia** (vagal, especially in inferior MI); arrhythmias.\n- **BP**: high (pain/anxiety) or low (shock, RV infarction).\n- **Heart**: often normal. Possible findings:\n  - **S4**; **S3** (LV dysfunction).\n  - New **pansystolic murmur**: MR from papillary muscle dysfunction/rupture, or VSD.\n  - Pericardial rub (day 2–3).\n- **Lungs**: basal crackles if LVF.\n- **RV infarction**: hypotension + raised JVP + clear lungs (+ Kussmaul's sign).\n\n**Killip classification**\n- I: no heart failure.\n- II: crackles / S3.\n- III: frank pulmonary oedema.\n- IV: cardiogenic shock.\n\n**Differential diagnosis of acute chest pain**\n| Condition | Distinguishing features |\n|---|---|\n| **Aortic dissection** | Sudden tearing pain to the back, maximal at onset; unequal arm BP/pulses; AR murmur; widened mediastinum |\n| **Pulmonary embolism** | Pleuritic pain, dyspnoea, haemoptysis, DVT risk, tachycardia, hypoxia |\n| **Pericarditis** | Sharp pain relieved by sitting forward, worse lying/inspiration; rub; saddle-shaped ST elevation with PR depression |\n| **Pneumothorax** | Sudden pleuritic pain, dyspnoea, reduced breath sounds, hyper-resonance |\n| **Oesophageal** (reflux, spasm, rupture) | Burning, related to food/posture, relieved by antacid; rupture after vomiting |\n| **Peptic ulcer / pancreatitis / biliary** | Epigastric pain, tenderness, food relation |\n| **Musculoskeletal** | See next table |\n\n**MI vs musculoskeletal chest pain** (a past question)\n| Feature | MI | Musculoskeletal |\n|---|---|---|\n| Site | Central, diffuse, poorly localised | Localised; the patient points with one finger |\n| Character | Crushing, heavy | Sharp, aching, stabbing |\n| Relation to movement/posture/breathing | None | Worse with movement, twisting, deep breathing |\n| Local tenderness | Absent | **Reproduced by palpation** |\n| History | Risk factors, at rest/exertion | Trauma, strain, unusual exercise, cough |\n| Autonomic features | Sweating, nausea, pallor | Absent |\n| Duration | >20 min, persistent | Fleeting or days; varies with movement |\n| ECG / troponin | Abnormal | Normal |",
+   "src": "Davidson's 24e p. ?; ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  },
+  {
+   "h": "Investigations (how to confirm MI)",
+   "md": "**1. 12-lead ECG within 10 minutes of first contact**; repeat if non-diagnostic.\n- **Evolution of STEMI**:\n  1. Hyperacute tall T waves (minutes).\n  2. **Convex ST elevation** (minutes to hours).\n  3. **Pathological Q waves** (hours to days).\n  4. ST returns to baseline with **T inversion** (days to weeks).\n  5. Q waves usually persist.\n- **NSTE-ACS**: ST depression, T inversion, or a normal ECG.\n- **Right-sided leads (V4R)** in inferior MI; **V7–V9** if posterior MI is suspected.\n- Persistent ST elevation weeks later suggests **LV aneurysm**.\n\n**2. Cardiac biomarkers**\n- **High-sensitivity cardiac troponin (hs-cTnT or hs-cTnI)**: the biomarker of choice.\n  - Measure at presentation and repeat at 1 h (or 2 h) using the ESC 0/1-h algorithm.\n  - It rises within hours of onset, peaks around 24 h, and stays raised for about 1–2 weeks. This makes it poor for detecting early re-infarction.\n  - Also raised in myocarditis, PE, HF, sepsis, CKD, tachyarrhythmia, cardiac contusion and after cardioversion.\n- **CK-MB**: rises about 4–6 h, peaks around 24 h, normalises within 2–3 days. Useful for diagnosing **re-infarction**.\n- **Older markers** (past question \"enzymes raised in MI\"):\n  - **CK (CK-MB)**.\n  - **AST** (rises in about 12 h; non-specific).\n  - **LDH** (rises later, around 24 h; stays raised for 1–2 weeks).\n  - Myoglobin (earliest but non-specific).\n- *Biomarker timings are approximate; verify the figures in Davidson's.*\n\n**3. Other tests**\n- **Echocardiography**: regional wall-motion abnormality, LVEF, mechanical complications (MR, VSD, tamponade, free-wall rupture), LV thrombus.\n- **CXR**: pulmonary oedema, cardiomegaly; widened mediastinum points to dissection (exclude before lysis if suspected).\n- **Blood**: FBC (anaemia, leucocytosis), U&E/creatinine (before contrast/ACEi), glucose/HbA1c, **lipid profile within 24 h**, electrolytes (K+, Mg2+), coagulation, ABG if shocked.\n- **Coronary angiography**: defines anatomy and allows PCI.\n- Later: exercise testing or cardiac MRI where indicated.\n- **Risk scores**: GRACE (NSTE-ACS); Killip class.",
+   "src": "ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?; Fourth Universal Definition of MI (ESC/ACC/AHA/WHF 2018) p. ?; Davidson's 24e p. ?"
+  },
+  {
+   "h": "Management",
+   "md": "**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion in STEMI (ESC 2023)** (symptoms <12 h, or ongoing ischaemia)\n- **Primary PCI** is preferred if it can be done **≤120 min from diagnosis**.\n- If not, give **fibrinolysis within 10 min of diagnosis** (when there is no contraindication).\n  - Then transfer to a PCI centre for **angiography 2–24 h** after successful lysis.\n  - Do **rescue PCI** if lysis fails (<50% ST resolution at 60–90 min, or ongoing pain/instability).\n- **Fibrinolytic agents**:\n  - **Streptokinase 1.5 million units IV over 30–60 min** (cheap, widely used in Bangladesh). It is antigenic, so do not repeat it; it can cause hypotension and allergy.\n  - **Tenecteplase**: single weight-based IV bolus (30–50 mg); consider half dose at age ≥75.\n  - **Alteplase** accelerated regimen: 15 mg bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg).\n  - Fibrin-specific agents (tenecteplase, alteplase) are preferred by ESC where available (ESC 2017 table).\n- **Anticoagulation**:\n  - **With fibrinolysis**: enoxaparin 30 mg IV bolus then 1 mg/kg SC 15 min later and every 12 h (age <75). At age ≥75: no IV bolus, 0.75 mg/kg SC 12-hourly. Continue until revascularisation or for up to 8 days.\n  - **With primary PCI**: unfractionated heparin 70–100 IU/kg IV bolus.\n\n**Contraindications to fibrinolysis** (ESC 2017)\n- **Absolute**:\n  - Previous intracranial haemorrhage or stroke of unknown origin at any time.\n  - Ischaemic stroke in the preceding 6 months.\n  - CNS damage, neoplasm or AV malformation.\n  - Major trauma, surgery or head injury within 1 month.\n  - GI bleeding within 1 month; known bleeding disorder (excluding menses).\n  - **Aortic dissection**.\n  - Non-compressible punctures in the past 24 h (e.g. liver biopsy, lumbar puncture).\n- **Relative**:\n  - TIA in the preceding 6 months; oral anticoagulant therapy.\n  - Pregnancy or within 1 week post-partum.\n  - Refractory hypertension (SBP >180 and/or DBP >110 mmHg).\n  - Advanced liver disease; infective endocarditis; active peptic ulcer.\n  - Prolonged or traumatic CPR.\n\n**Signs of successful reperfusion**: relief of pain, **≥50% ST-segment resolution at 60–90 min**, reperfusion arrhythmia (accelerated idioventricular rhythm), early peak of biomarkers.\n\n**STEMI in a Medical College / district hospital without a cath lab** (Bangladesh scenario)\n- Do the immediate measures above.\n- Give **streptokinase 1.5 MU IV over 60 min** (or tenecteplase if available) plus **enoxaparin** plus aspirin + clopidogrel (300 mg; 75 mg if age >75).\n- Monitor in CCU for arrhythmias, bleeding and hypotension. Check the ECG at 60–90 min.\n- Refer for angiography (pharmaco-invasive strategy). Refer urgently for rescue PCI if lysis fails.\n\n**NSTE-ACS** (no fibrinolysis)\n- Aspirin + P2Y12 inhibitor; anticoagulant (fondaparinux 2.5 mg SC OD, or enoxaparin 1 mg/kg SC BD).\n- **Invasive strategy** depends on risk (ESC 2023):\n  - **Immediate (<2 h)** if very high risk: haemodynamic instability/cardiogenic shock, refractory pain, life-threatening arrhythmia, mechanical complication, acute HF, recurrent dynamic ST changes.\n  - **Early (<24 h)** if high risk: confirmed NSTEMI, dynamic ST/T changes, GRACE >140.\n  - Otherwise selective.\n\n**In-hospital and secondary prevention**\n- **Dual antiplatelet therapy** (aspirin + P2Y12 inhibitor) for **12 months** by default, then single antiplatelet lifelong.\n- **High-intensity statin early**, regardless of baseline cholesterol: atorvastatin 40–80 mg or rosuvastatin 20–40 mg. Target **LDL <1.4 mmol/L (<55 mg/dL) and ≥50% reduction**; add ezetimibe if needed.\n- **β-blocker** (e.g. bisoprolol, metoprolol) when stable, especially if **LVEF ≤40%**. Avoid in HF, hypotension, bradycardia/heart block, or cocaine-related MI.\n- **ACE inhibitor** (e.g. ramipril, titrated up to 10 mg daily) within 24 h if HF, LVEF ≤40%, diabetes, hypertension or anterior MI; ARB if intolerant.\n- **MRA (eplerenone/spironolactone)** if LVEF ≤40% with HF or diabetes.\n- **PPI** with DAPT if at high risk of GI bleeding.\n- **Lifestyle**: stop smoking and all tobacco; diet; cardiac rehabilitation and graded exercise.\n- Control BP, diabetes and weight; influenza vaccine.\n- **Avoid NSAIDs.**",
+   "src": "ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?; ESC STEMI Guidelines 2017 (fibrinolysis doses/contraindications table) p. ?; BNF (current); Davidson's 24e p. ?"
+  },
+  {
+   "h": "Complications",
+   "md": "**Early (first hours to days)**\n- **Arrhythmias**:\n  - **Ventricular fibrillation**: the commonest cause of early death, often before hospital.\n  - VT, AF.\n  - Sinus bradycardia and **AV block**, especially in inferior MI.\n- **Acute LVF / pulmonary oedema; cardiogenic shock** (large infarcts).\n- **RV infarction** (inferior MI): hypotension, raised JVP, clear lungs. Give fluids and avoid nitrates/diuretics.\n- **Recurrent ischaemia / re-infarction**.\n- **Mechanical complications** (typically the first days to 2 weeks):\n  - **Papillary muscle rupture**: acute MR with pulmonary oedema; often after inferior MI.\n  - **Ventricular septal rupture**: new harsh pansystolic murmur with thrill, shock.\n  - **Free-wall rupture**: tamponade, PEA, sudden death.\n- **Early pericarditis** (day 1–3).\n- **Complications of treatment**: bleeding, intracranial haemorrhage after lysis, streptokinase-induced hypotension/allergy.\n- DVT/PE from immobility; stress hyperglycaemia.\n\n**Late (weeks to months)**\n- **Dressler's syndrome**: autoimmune pericarditis weeks after MI; fever, pericardial pain, effusion.\n- **LV aneurysm**: persistent ST elevation, HF, VT, mural thrombus with systemic embolism.\n- **Chronic heart failure / ischaemic cardiomyopathy.**\n- Post-infarction angina; late ventricular arrhythmias and sudden death.\n- Depression; shoulder–hand syndrome.\n\n**Managing dyspnoea the day after STEMI** (a past question)\n- **Look for the cause**: acute LVF, mechanical complication (new murmur), arrhythmia, PE, pneumonia/aspiration, pericardial effusion/tamponade.\n- **Investigate**: urgent echo, CXR, ECG, ABG, troponin.\n- **Treat**:\n  - Sit up; O2 if SpO2 <90%; IV furosemide; nitrate if SBP >110.\n  - If shocked: inotropes, urgent angiography/revascularisation, and surgery for a mechanical defect.",
+   "src": "Davidson's 24e p. ?; ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  },
+  {
+   "h": "Bangladesh context",
+   "md": "- **Patient profile**: South Asians develop CAD **earlier**, often with diabetes, low HDL, high triglycerides and central obesity. MI in a man in his 40s is common in the exam (\"45-year-old smoker\").\n- **Tobacco**: ask about **smokeless tobacco** (zarda, sadapata/gul with betel quid) as well as cigarettes and bidi.\n- **Reperfusion**:\n  - Many Medical College and district hospitals have **no cath lab**, so **fibrinolysis with streptokinase** is the realistic reperfusion therapy there.\n  - Refer to tertiary cardiac centres (e.g. NICVD, Dhaka) for angiography and PCI.\n  - Late arrival and cost are major barriers; stress \"time is muscle\" and early referral.\n- **Drug availability**:\n  - Aspirin, clopidogrel, ticagrelor, enoxaparin, atorvastatin/rosuvastatin, bisoprolol, ramipril and streptokinase are available locally.\n  - Prefer affordable generics to improve adherence to 12-month DAPT and lifelong statin.\n- **Exam writing tip**: answer \"manage in a Medical College Hospital\" in this order: immediate measures, then reperfusion choice (SK if no PCI), then CCU monitoring, then complications, then secondary prevention and referral.",
+   "src": "Davidson's 24e p. ? (principles; no local statistics quoted)"
+  },
+  {
+   "h": "Viva points",
+   "md": "- **Most common cause of death in early MI**: ventricular fibrillation.\n- **Most specific biomarker**: cardiac troponin. **Best for re-infarction**: CK-MB (returns to normal sooner).\n- **Door-to-needle time**: ≤10 min from diagnosis to fibrinolytic bolus (ESC 2023). **Diagnosis to PCI**: ≤120 min, otherwise lyse.\n- **Streptokinase**: 1.5 MU over 30–60 min. Do not repeat it (antibodies form).\n- **RV infarction**: inferior STE + hypotension + raised JVP + clear lungs. Give IV fluids; **avoid nitrates and diuretics**; check V4R.\n- **Posterior MI**: ST depression with tall R waves in V1–V3. Confirm with V7–V9.\n- **Why inferior MI causes bradycardia**: the RCA supplies the SA/AV nodes, and there is vagal (Bezold–Jarisch) reflex activation.\n- **Mechanical complications by murmur**:\n  - Apical pansystolic murmur + pulmonary oedema: papillary muscle rupture.\n  - Left sternal edge pansystolic murmur + thrill + O2 step-up in the RV: VSR.\n- **Dressler's** = post-MI autoimmune pericarditis (weeks). Treat with aspirin; avoid other NSAIDs early after MI.\n- **Nitrates are contraindicated** within 24 h of sildenafil (48 h for tadalafil).\n- **ECG at 60–90 min after lysis**: <50% ST resolution means rescue PCI.",
+   "src": "Davidson's 24e p. ?; ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  }
+ ],
+ "lens": {
+  "FCPS1": "- **Coronary anatomy**: LAD supplies the anterior LV, anterior two-thirds of the septum and apex; LCx the lateral wall. RCA supplies the RV, inferior wall and posterior third of the septum; it gives the AV nodal artery in right-dominant hearts (the majority) and the SA nodal artery in most.\n- **Pathology (Robbins) – early**: no light-microscope change <4 h; wavy fibres and early coagulative necrosis 4–12 h; contraction-band necrosis with reperfusion.\n- **Pathology (Robbins) – later**: neutrophils 1–3 days; macrophages 3–7 days (wall weakest, rupture risk); granulation tissue 1–2 weeks; fibrous scar by about 2 months.\n- **Troponin complex**: TnC binds Ca2+, TnI inhibits actin–myosin, TnT anchors to tropomyosin; cardiac TnI and TnT isoforms are cardiac-specific.\n- **Pharmacology (antiplatelets)**: aspirin irreversibly acetylates COX-1 (↓TXA2); clopidogrel is a prodrug activated by CYP2C19 (irreversible P2Y12 block); ticagrelor is a direct, reversible P2Y12 blocker.\n- **Pharmacology (lytics/anticoagulants)**: streptokinase forms an activator complex with plasminogen; alteplase/tenecteplase are fibrin-specific; heparin potentiates antithrombin.",
+  "MD": "- **Definitions**: UDMI 2018 (troponin >99th percentile plus ischaemia evidence) and the MI types 1–5.\n- **STEMI thresholds**: ≥1 mm in limb leads; V2–V3 ≥2 mm men ≥40, ≥2.5 mm men <40, ≥1.5 mm women.\n- **Time targets**: ECG ≤10 min; lysis ≤10 min from diagnosis; PCI ≤120 min.\n- **Lysis contraindication favourites**: previous haemorrhagic stroke (absolute at any time), aortic dissection (absolute), BP >180/110 (relative).\n- **Complications by timing**: VF in hours; pericarditis day 1–3; rupture and VSR in the first days to 2 weeks; Dressler's and aneurysm weeks later.\n- **Statin**: high intensity regardless of LDL; LDL target <1.4 mmol/L (55 mg/dL).",
+  "MRCP": "- **NICE NG185 (STEMI)**: primary PCI if within 12 h of onset and deliverable within 120 min of the time fibrinolysis could be given; otherwise fibrinolysis, then ECG at 60–90 min.\n- **NICE antiplatelets**: prasugrel as part of DAPT for PPCI (if not on an oral anticoagulant); ticagrelor with aspirin after fibrinolysis (clopidogrel if high bleeding risk).\n- **NICE NSTEMI/UA**: estimate 6-month mortality (GRACE); if >3.0%, offer angiography within 72 h; immediate angiography if clinically unstable.\n- Offer cardiac rehabilitation, and an ACEi, β-blocker, high-intensity statin and DAPT.\n- Exam traps: oxygen only if hypoxic; posterior MI on V1–V3; RV infarct fluids; cocaine chest pain (benzodiazepines, avoid β-blockers acutely).\n- SI units: hs-troponin ng/L; LDL mmol/L.",
+  "USMLE": "- **Next best step**: chest pain → ECG within 10 min → aspirin → reperfusion (PCI ≤90–120 min) for STE; hypotensive inferior STE with clear lungs → IV fluids.\n- **Complication timeline**: arrhythmia <24 h; papillary muscle rupture 2–7 days; free-wall rupture and VSR 3–14 days; Dressler's / LV aneurysm weeks to months.\n- **Pathology timeline**: neutrophils 1–3 d; macrophages 3–7 d (rupture risk); granulation tissue 1–3 wk; scar >2 months.\n- **Drug mechanisms**: aspirin (COX-1), clopidogrel/ticagrelor (P2Y12), abciximab (GP IIb/IIIa), heparin (antithrombin), alteplase (tPA).\n- **Cocaine MI**: benzodiazepines, nitrates, CCB; avoid β-blockers acutely.\n- US units: LDL goal <55–70 mg/dL in very high risk; troponin ng/mL or ng/L by assay."
+ },
+ "saq": [
+  {
+   "id": "saq1",
+   "past": 1,
+   "q": "A middle-aged smoker is admitted with acute central chest pain for 2 hours. His ECG shows ST elevation in V1–V4. [Source stem truncated; parts reconstructed] (a) What is the likely diagnosis? (b) How will you manage him?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Diagnosis: acute anterior STEMI (LAD territory)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Monitor, IV access, defibrillator, O2 only if SpO2 <90%, bloods incl. troponin",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Aspirin 150–300 mg chewed + P2Y12 inhibitor loading (ticagrelor 180 mg / clopidogrel 300–600 mg)",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Analgesia: IV morphine + antiemetic; SL GTN if no hypotension",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Reperfusion: primary PCI ≤120 min or fibrinolysis (SK 1.5 MU / tenecteplase) within 10 min if PCI not timely",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Anticoagulation (enoxaparin / UFH)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "CCU monitoring; β-blocker, ACEi, high-intensity statin; secondary prevention, smoking cessation",
+     "m": 1,
+     "must": false
+    }
+   ],
+   "model": "**(a)** Acute **anterior STEMI** (LAD occlusion).\n\n**(b) Management**\n**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion in STEMI (ESC 2023)** (symptoms <12 h, or ongoing ischaemia)\n- **Primary PCI** is preferred if it can be done **≤120 min from diagnosis**.\n- If not, give **fibrinolysis within 10 min of diagnosis** (when there is no contraindication).\n  - Then transfer to a PCI centre for **angiography 2–24 h** after successful lysis.\n  - Do **rescue PCI** if lysis fails (<50% ST resolution at 60–90 min, or ongoing pain/instability).\n- **Fibrinolytic agents**:\n  - **Streptokinase 1.5 million units IV over 30–60 min** (cheap, widely used in Bangladesh). It is antigenic, so do not repeat it; it can cause hypotension and allergy.\n  - **Tenecteplase**: single weight-based IV bolus (30–50 mg); consider half dose at age ≥75.\n  - **Alteplase** accelerated regimen: 15 mg bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg).\n  - Fibrin-specific agents (tenecteplase, alteplase) are preferred by ESC where available (ESC 2017 table).\n- **Anticoagulation**:\n  - **With fibrinolysis**: enoxaparin 30 mg IV bolus then 1 mg/kg SC 15 min later and every 12 h (age <75). At age ≥75: no IV bolus, 0.75 mg/kg SC 12-hourly. Continue until revascularisation or for up to 8 days.\n  - **With primary PCI**: unfractionated heparin 70–100 IU/kg IV bolus.\n\n**Then**: CCU monitoring for arrhythmias; β-blocker, ACEi and high-intensity statin within 24 h when stable; DAPT for 12 months; stop smoking; cardiac rehabilitation."
+  },
+  {
+   "id": "saq2",
+   "past": 2,
+   "q": "A 45-year-old male smoker presented with chest pain. (a) Mention the important characteristics of pain which will suggest MI. (b) Give an outline of management of acute myocardial infarction.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Site central/retrosternal with typical radiation (arm, jaw, neck)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Character crushing/heavy; severe; >20 min; at rest",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Not relieved by rest or SL nitrate; associated sweating, nausea, dyspnoea, impending doom",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Immediate: ECG ≤10 min, monitor, O2 if hypoxic, aspirin + P2Y12, analgesia",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Reperfusion: PPCI or fibrinolysis with time targets",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Anticoagulant, CCU care, secondary prevention (β-blocker, ACEi, statin, DAPT, lifestyle)",
+     "m": 1.5,
+     "must": true
+    }
+   ],
+   "model": "**(a)**\n**Chest pain suggesting MI**\n- **Site**: central/retrosternal, poorly localised (the patient may place a clenched fist on the sternum: Levine's sign).\n- **Character**: crushing, heavy, tight, pressing, constricting.\n- **Severity**: usually severe.\n- **Duration**: prolonged, **>20 minutes**.\n- **Radiation**: left arm/both arms, neck, jaw, epigastrium, between the shoulder blades.\n- **Onset**: often at rest or early morning; may follow exertion or emotion.\n- **Relief**: **not relieved by rest or sublingual nitrate** (unlike stable angina).\n- **Associated**: profuse sweating, nausea/vomiting, breathlessness, palpitation, presyncope/syncope, sense of impending death.\n- **Atypical/silent presentations** (elderly, diabetics, women): breathlessness, epigastric pain, fatigue, confusion.\n\n**(b) Outline of management**\n**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion (STEMI)**\n- Primary PCI if achievable ≤120 min from diagnosis.\n- Otherwise fibrinolysis within 10 min: streptokinase 1.5 MU IV over 30–60 min, or tenecteplase. Then angiography at 2–24 h; rescue PCI if lysis fails (ESC 2023).\n- Add enoxaparin or UFH.\n\n**Subsequent care**\n- CCU monitoring; treat complications.\n- β-blocker, ACEi, high-intensity statin (atorvastatin 40–80 mg), DAPT for 12 months.\n- Smoking cessation, cardiac rehabilitation, control of risk factors."
+  },
+  {
+   "id": "saq3",
+   "past": 3,
+   "q": "(a) How would you manage a case of acute myocardial infarction? (b) What are the early complications of acute myocardial infarction?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Immediate measures (ECG, monitor, O2 if hypoxic, aspirin, P2Y12, analgesia, nitrate)",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Reperfusion strategy with time targets and lytic regimen",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Anticoagulation + in-hospital drugs (β-blocker, ACEi, statin)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Early complications: arrhythmias (VF, VT, AF, heart block)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Acute LVF, cardiogenic shock, RV infarction",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Mechanical complications, pericarditis, re-infarction, bleeding/thromboembolism",
+     "m": 1,
+     "must": false
+    }
+   ],
+   "model": "**(a)**\n**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion in STEMI (ESC 2023)** (symptoms <12 h, or ongoing ischaemia)\n- **Primary PCI** is preferred if it can be done **≤120 min from diagnosis**.\n- If not, give **fibrinolysis within 10 min of diagnosis** (when there is no contraindication).\n  - Then transfer to a PCI centre for **angiography 2–24 h** after successful lysis.\n  - Do **rescue PCI** if lysis fails (<50% ST resolution at 60–90 min, or ongoing pain/instability).\n- **Fibrinolytic agents**:\n  - **Streptokinase 1.5 million units IV over 30–60 min** (cheap, widely used in Bangladesh). It is antigenic, so do not repeat it; it can cause hypotension and allergy.\n  - **Tenecteplase**: single weight-based IV bolus (30–50 mg); consider half dose at age ≥75.\n  - **Alteplase** accelerated regimen: 15 mg bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg).\n  - Fibrin-specific agents (tenecteplase, alteplase) are preferred by ESC where available (ESC 2017 table).\n- **Anticoagulation**:\n  - **With fibrinolysis**: enoxaparin 30 mg IV bolus then 1 mg/kg SC 15 min later and every 12 h (age <75). At age ≥75: no IV bolus, 0.75 mg/kg SC 12-hourly. Continue until revascularisation or for up to 8 days.\n  - **With primary PCI**: unfractionated heparin 70–100 IU/kg IV bolus.\n\n**In-hospital**: β-blocker when stable; ACEi within 24 h; high-intensity statin; DAPT; PPI if at bleeding risk; early mobilisation; secondary prevention.\n\n**(b) Early complications**\n- **Arrhythmias**: VF (commonest cause of early death), VT, AF, bradycardia/AV block (especially inferior MI).\n- **Pump failure**: acute LVF/pulmonary oedema, cardiogenic shock.\n- **RV infarction**.\n- **Mechanical**: papillary muscle rupture (acute MR), ventricular septal rupture, free-wall rupture with tamponade.\n- Early pericarditis; recurrent ischaemia/re-infarction.\n- Bleeding/ICH after lysis; DVT/PE; mural thrombus with embolism."
+  },
+  {
+   "id": "saq4",
+   "past": 4,
+   "q": "A patient presents with acute chest pain suspected to be ischaemic. [Source stem truncated; parts reconstructed] (a) How will you clinically differentiate it from musculoskeletal chest pain? (b) Write down the risk factors of the above (coronary artery disease).",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Site/localisation and character contrast",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Relation to movement/posture/breathing and local tenderness (reproducible on palpation)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Autonomic features, duration, history (trauma/strain vs risk factors); ECG/troponin normal in MSK",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Non-modifiable risk factors: age, male sex, family history of premature CAD, South Asian ethnicity",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Modifiable: smoking/smokeless tobacco, HTN, DM, dyslipidaemia",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Others: obesity, inactivity, diet, stress, CKD, alcohol",
+     "m": 1.5,
+     "must": false
+    }
+   ],
+   "model": "**(a) MI vs musculoskeletal chest pain**\n| Feature | Ischaemic (MI) | Musculoskeletal |\n|---|---|---|\n| Site | Central, diffuse | Localised, pointed with a finger |\n| Character | Crushing, heavy, tight | Sharp, stabbing, aching |\n| Movement/posture/breathing | No effect | Worse with movement, twisting, deep breath |\n| Palpation | Not tender | **Tenderness reproduces the pain** |\n| Autonomic features | Sweating, nausea, pallor, dyspnoea | Absent |\n| Precipitant/history | At rest or after exertion; risk factors | Trauma, strain, coughing, unusual exercise |\n| Duration | >20 min, constant | Variable, fleeting, or days |\n| ECG / troponin | Abnormal / raised | Normal |\n\n**(b) Risk factors of coronary artery disease**\n- **Non-modifiable**: increasing age, male sex, family history of premature CAD (male relative <55 y, female <65 y), South Asian ethnicity.\n- **Modifiable**:\n  - Smoking and smokeless tobacco, hypertension, diabetes, dyslipidaemia (high LDL, low HDL, high triglycerides).\n  - Central obesity, physical inactivity, unhealthy diet (saturated/trans fat), psychosocial stress, CKD, excess alcohol."
+  },
+  {
+   "id": "saq5",
+   "past": 5,
+   "q": "A 45-year-old male presents with sudden severe chest pain for 1 hour. (a) Make a checklist of history and physical signs to find out the causes. (b) How would you manage this case?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "History for ACS: character, radiation, duration, sweating, risk factors",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "History for dissection, PE, pericarditis, pneumothorax, oesophageal/GI causes, MSK",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Signs: pulse/BP both arms, JVP, murmurs (AR, MR), rub, chest signs, calf (DVT), chest wall tenderness",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Immediate: ECG ≤10 min, monitor, IV access, troponin, CXR, O2 if hypoxic",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "If ACS: aspirin, P2Y12, analgesia, nitrate, reperfusion with time targets, anticoagulant",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Treat alternative diagnoses appropriately (e.g. no lysis/antiplatelets in dissection)",
+     "m": 1,
+     "must": false
+    }
+   ],
+   "model": "**(a) Checklist for causes of acute chest pain**\n\n**History**\n- **ACS**: central crushing pain >20 min radiating to arm/jaw, sweating, nausea; risk factors (smoking, DM, HTN, lipids, family history); previous angina.\n- **Aortic dissection**: sudden tearing pain to the back, maximal at onset; hypertension; Marfanoid habitus.\n- **Pulmonary embolism**: pleuritic pain, dyspnoea, haemoptysis; immobility, surgery, OCP, leg swelling.\n- **Pericarditis**: sharp pain eased by sitting forward; recent viral illness.\n- **Pneumothorax**: sudden pleuritic pain with dyspnoea; tall thin smoker, COPD.\n- **Oesophageal/GI**: burning, related to meals, after vomiting (rupture); epigastric pain (ulcer, pancreatitis).\n- **Musculoskeletal**: trauma, strain, pain on movement.\n\n**Signs**\n- General: sweating, pallor, cyanosis.\n- Pulse and **BP in both arms** (dissection); JVP (RV infarct, PE, tamponade).\n- Heart: S3/S4, new murmur (MR, AR), pericardial rub, muffled heart sounds.\n- Chest: crackles, reduced breath sounds/hyper-resonance (pneumothorax), pleural rub.\n- Calf swelling (DVT); chest-wall tenderness; abdominal tenderness.\n\n**(b) Management** (assuming ECG/troponin confirm ACS)\n**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion in STEMI (ESC 2023)** (symptoms <12 h, or ongoing ischaemia)\n- **Primary PCI** is preferred if it can be done **≤120 min from diagnosis**.\n- If not, give **fibrinolysis within 10 min of diagnosis** (when there is no contraindication).\n  - Then transfer to a PCI centre for **angiography 2–24 h** after successful lysis.\n  - Do **rescue PCI** if lysis fails (<50% ST resolution at 60–90 min, or ongoing pain/instability).\n- **Fibrinolytic agents**:\n  - **Streptokinase 1.5 million units IV over 30–60 min** (cheap, widely used in Bangladesh). It is antigenic, so do not repeat it; it can cause hypotension and allergy.\n  - **Tenecteplase**: single weight-based IV bolus (30–50 mg); consider half dose at age ≥75.\n  - **Alteplase** accelerated regimen: 15 mg bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg).\n  - Fibrin-specific agents (tenecteplase, alteplase) are preferred by ESC where available (ESC 2017 table).\n- **Anticoagulation**:\n  - **With fibrinolysis**: enoxaparin 30 mg IV bolus then 1 mg/kg SC 15 min later and every 12 h (age <75). At age ≥75: no IV bolus, 0.75 mg/kg SC 12-hourly. Continue until revascularisation or for up to 8 days.\n  - **With primary PCI**: unfractionated heparin 70–100 IU/kg IV bolus.\n\nIf dissection is suspected (widened mediastinum, unequal pulses), **withhold antithrombotics and lysis**; arrange CT aortography and a surgical opinion."
+  },
+  {
+   "id": "saq6",
+   "past": 6,
+   "q": "Mention the principles of management of acute coronary syndrome.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Rapid diagnosis and risk stratification (ECG ≤10 min, hs-troponin 0/1 h, GRACE)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Relieve pain and ischaemia (nitrates, opioid, β-blocker; O2 only if hypoxic)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Antiplatelet therapy: aspirin + P2Y12 inhibitor",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Anticoagulation (UFH/enoxaparin/fondaparinux)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Restore coronary flow: STEMI → PPCI or lysis; NSTE-ACS → invasive strategy by risk, no lysis",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Detect and treat complications (CCU monitoring)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Secondary prevention: statin, ACEi, β-blocker, DAPT 12 months, lifestyle, rehabilitation",
+     "m": 1.5,
+     "must": true
+    }
+   ],
+   "model": "1. **Early diagnosis and risk stratification**: ECG within 10 min (STEMI vs NSTE-ACS); hs-troponin 0/1-h algorithm; GRACE score.\n2. **General measures and symptom relief**: monitor, defibrillator; O2 if SpO2 <90%; SL/IV nitrate; IV morphine + antiemetic; β-blocker if no HF/hypotension.\n3. **Antiplatelet therapy**: aspirin 150–300 mg load then 75–100 mg; plus ticagrelor 180 mg (or clopidogrel 300–600 mg / prasugrel 60 mg for PCI) (ESC 2023).\n4. **Anticoagulation**: UFH for PCI; enoxaparin with lysis; fondaparinux 2.5 mg SC OD or enoxaparin in NSTE-ACS.\n5. **Reperfusion / revascularisation**:\n   - STEMI: primary PCI ≤120 min, or fibrinolysis ≤10 min then angiography.\n   - NSTE-ACS: immediate (<2 h), early (<24 h) or selective invasive strategy by risk. **No fibrinolysis.**\n6. **Monitor and treat complications**: arrhythmias, HF, shock, mechanical complications.\n7. **Secondary prevention**: DAPT for 12 months, high-intensity statin, ACEi, β-blocker (especially LVEF ≤40%), MRA if LVEF ≤40% with HF/DM; risk-factor control; cardiac rehabilitation; stop tobacco."
+  },
+  {
+   "id": "saq7",
+   "past": 7,
+   "q": "(a) What is acute coronary syndrome? How do you confirm acute myocardial infarction? (b) Mention the immediate management of this condition.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "ACS definition: spectrum of acute ischaemia from plaque disruption/thrombosis: UA, NSTEMI, STEMI",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "MI confirmed by troponin rise/fall >99th percentile with ischaemic evidence (UDMI 2018)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "ECG criteria (ST elevation thresholds / new Q / ST depression)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Echo RWMA / angiography as supporting evidence",
+     "m": 0.5,
+     "must": false
+    },
+    {
+     "t": "Immediate: monitor, ECG, O2 if hypoxic, aspirin, P2Y12, analgesia, nitrate",
+     "m": 3,
+     "must": true
+    },
+    {
+     "t": "Reperfusion and anticoagulation",
+     "m": 2,
+     "must": true
+    }
+   ],
+   "model": "**(a) Acute coronary syndrome**\n- An acute imbalance of myocardial oxygen supply caused by **plaque rupture/erosion with superimposed thrombus**.\n- It includes **unstable angina** (no troponin rise), **NSTEMI** (troponin rise, no persistent ST elevation) and **STEMI** (persistent ST elevation + troponin rise).\n\n**Confirming acute MI** (Fourth Universal Definition, 2018)\n- A **rise and/or fall in cardiac troponin**, with ≥1 value **>99th percentile URL**, plus at least one of:\n  - Ischaemic symptoms.\n  - **New ischaemic ECG changes**: ST elevation ≥1 mm in two contiguous leads (V2–V3 ≥2 mm men ≥40 y, ≥2.5 mm men <40 y, ≥1.5 mm women), or new ST depression/T inversion.\n  - New pathological Q waves.\n  - Echo: new regional wall-motion abnormality.\n  - Thrombus at angiography.\n- In practice: **typical pain + ECG + serial hs-troponin (0/1 h or 0/2 h)**.\n\n**(b) Immediate management**\n**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion in STEMI (ESC 2023)** (symptoms <12 h, or ongoing ischaemia)\n- **Primary PCI** is preferred if it can be done **≤120 min from diagnosis**.\n- If not, give **fibrinolysis within 10 min of diagnosis** (when there is no contraindication).\n  - Then transfer to a PCI centre for **angiography 2–24 h** after successful lysis.\n  - Do **rescue PCI** if lysis fails (<50% ST resolution at 60–90 min, or ongoing pain/instability).\n- **Fibrinolytic agents**:\n  - **Streptokinase 1.5 million units IV over 30–60 min** (cheap, widely used in Bangladesh). It is antigenic, so do not repeat it; it can cause hypotension and allergy.\n  - **Tenecteplase**: single weight-based IV bolus (30–50 mg); consider half dose at age ≥75.\n  - **Alteplase** accelerated regimen: 15 mg bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg).\n  - Fibrin-specific agents (tenecteplase, alteplase) are preferred by ESC where available (ESC 2017 table).\n- **Anticoagulation**:\n  - **With fibrinolysis**: enoxaparin 30 mg IV bolus then 1 mg/kg SC 15 min later and every 12 h (age <75). At age ≥75: no IV bolus, 0.75 mg/kg SC 12-hourly. Continue until revascularisation or for up to 8 days.\n  - **With primary PCI**: unfractionated heparin 70–100 IU/kg IV bolus."
+  },
+  {
+   "id": "saq8",
+   "past": 8,
+   "q": "A 60-year-old man has been admitted with severe central chest pain. His ECG shows ST elevation. (a) How do you manage the patient in a Medical College Hospital? (b) The patient developed dyspnoea on the following day. What additional measures will you take?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Immediate measures in emergency/CCU (monitor, O2 if hypoxic, IV line, bloods)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Aspirin + clopidogrel (dose adjusted for age) / ticagrelor; morphine + antiemetic; nitrate",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Fibrinolysis with streptokinase 1.5 MU over 30–60 min (no cath lab) within 10 min; check contraindications",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Enoxaparin; ECG at 60–90 min; refer for rescue PCI / angiography (pharmaco-invasive)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Next-day dyspnoea: assess for LVF, mechanical complication, arrhythmia, PE, pneumonia; echo, CXR, ECG, ABG",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Treat: sit up, O2, IV furosemide, nitrate if SBP >110; ACEi; inotropes/urgent revascularisation/surgery if shock or mechanical defect",
+     "m": 2.5,
+     "must": true
+    }
+   ],
+   "model": "**(a) STEMI in a Medical College Hospital (usually no primary PCI facility)**\n1. Admit to the **CCU**; continuous ECG monitoring with a defibrillator; IV access; bloods (hs-troponin, FBC, U&E, glucose, lipids).\n2. O2 only if SpO2 <90%.\n3. **Aspirin 300 mg chewed**, then 75 mg daily.\n4. **Clopidogrel 300 mg loading** (75 mg if age >75), then 75 mg daily (ESC: clopidogrel is the P2Y12 inhibitor with lysis).\n5. **IV morphine 2.5–5 mg + metoclopramide 10 mg**; SL GTN if SBP >90 and no RV infarct.\n6. **Fibrinolysis** within 10 min of diagnosis (if <12 h and no contraindication): **streptokinase 1.5 million units in 100 mL normal saline IV over 30–60 min**, or tenecteplase if available. Watch for hypotension and allergy.\n7. **Enoxaparin**: 30 mg IV + 1 mg/kg SC 12-hourly (no IV bolus and 0.75 mg/kg if ≥75 y).\n8. **ECG at 60–90 min**: if <50% ST resolution, arrange urgent transfer for **rescue PCI**. Otherwise refer for angiography within 2–24 h (pharmaco-invasive).\n9. β-blocker (if no HF/hypotension/block), ACEi within 24 h, atorvastatin 80 mg. Stool softener, bed rest for the first 12–24 h then early mobilisation.\n\n**(b) Dyspnoea on day 2: additional measures**\n- **Find the cause**:\n  - Acute LVF (crackles, S3).\n  - Mechanical complication: new pansystolic murmur (MR/VSR).\n  - Arrhythmia (AF); RV infarction; pericardial effusion.\n  - PE; aspiration pneumonia; streptokinase reaction.\n- **Investigate**: urgent **echo**, CXR, ECG, ABG, troponin, U&E.\n- **Treat acute LVF**: sit up; O2 if SpO2 <90%; **IV furosemide 40 mg**; **IV GTN** if SBP >110; ACEi once stable; continue antithrombotics.\n- **If hypotensive/shocked**: dobutamine ± noradrenaline; urgent transfer for angiography/PCI; urgent cardiac surgery for papillary muscle or septal rupture.\n- **Arrhythmia**: rate/rhythm control or DC cardioversion."
+  },
+  {
+   "id": "saq9",
+   "past": 9,
+   "q": "A 50-year-old smoker presents with acute central chest pain. (a) What historical features and physical signs will suggest acute coronary syndrome? (b) Mention the immediate management measures in this case.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Pain characteristics (central, crushing, radiation, >20 min, at rest, not relieved by nitrate)",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Associated features and risk factors (sweating, nausea, dyspnoea; smoking, DM, HTN, family history, prior angina)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Signs: anxious, sweaty, cold clammy, tachy/bradycardia, BP change, S3/S4, new murmur, crackles",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "ECG ≤10 min, monitor, defibrillator, IV access, troponin; O2 if hypoxic",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Aspirin + P2Y12 loading; analgesia (morphine + antiemetic), nitrate",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Reperfusion if STEMI / risk-based invasive strategy if NSTE-ACS; anticoagulation",
+     "m": 1.5,
+     "must": true
+    }
+   ],
+   "model": "**(a)**\n**Chest pain suggesting MI**\n- **Site**: central/retrosternal, poorly localised (the patient may place a clenched fist on the sternum: Levine's sign).\n- **Character**: crushing, heavy, tight, pressing, constricting.\n- **Severity**: usually severe.\n- **Duration**: prolonged, **>20 minutes**.\n- **Radiation**: left arm/both arms, neck, jaw, epigastrium, between the shoulder blades.\n- **Onset**: often at rest or early morning; may follow exertion or emotion.\n- **Relief**: **not relieved by rest or sublingual nitrate** (unlike stable angina).\n- **Associated**: profuse sweating, nausea/vomiting, breathlessness, palpitation, presyncope/syncope, sense of impending death.\n- **Atypical/silent presentations** (elderly, diabetics, women): breathlessness, epigastric pain, fatigue, confusion.\n\n**Risk factors to note**: smoking/smokeless tobacco, diabetes, hypertension, dyslipidaemia, family history of premature CAD, previous angina/MI.\n\n**Physical signs suggesting ACS**\n- Anxious, distressed, pale, **cold, clammy and sweating**.\n- Tachycardia or bradycardia; BP high or low.\n- S4/S3, new MR murmur; basal crackles (LVF).\n- Hypotension with raised JVP (RV infarct).\n- Often no specific signs.\n\n**(b) Immediate management**\n**Immediate management (first 10–30 minutes)**\n1. **Assess and monitor**: ABC; cardiac monitor with **defibrillator at hand**; IV cannula; **12-lead ECG within 10 min**; bloods (hs-troponin, FBC, U&E, glucose, lipids, coagulation).\n2. **Oxygen** only if SpO2 <90% (ESC 2023).\n3. **Aspirin 150–300 mg chewed** (non-enteric-coated), then 75–100 mg daily (ESC 2023).\n4. **Pain relief**:\n   - **SL GTN** 0.3–0.5 mg (400 µg), unless SBP <90, RV infarction, or a PDE-5 inhibitor taken recently.\n   - **IV morphine 2.5–5 mg** titrated, with **metoclopramide 10 mg IV** (ESC: IV opioids may be considered; BNF).\n5. **Second antiplatelet (P2Y12 inhibitor)**:\n   - **Ticagrelor 180 mg** loading then 90 mg BD, **or** prasugrel 60 mg then 10 mg OD (for PCI).\n   - **Clopidogrel 300–600 mg** then 75 mg OD if those are unavailable or with fibrinolysis (ESC 2023).\n6. **Reperfusion** for STEMI (see below) — the single most important step.\n\n**Reperfusion in STEMI (ESC 2023)** (symptoms <12 h, or ongoing ischaemia)\n- **Primary PCI** is preferred if it can be done **≤120 min from diagnosis**.\n- If not, give **fibrinolysis within 10 min of diagnosis** (when there is no contraindication).\n  - Then transfer to a PCI centre for **angiography 2–24 h** after successful lysis.\n  - Do **rescue PCI** if lysis fails (<50% ST resolution at 60–90 min, or ongoing pain/instability).\n- **Fibrinolytic agents**:\n  - **Streptokinase 1.5 million units IV over 30–60 min** (cheap, widely used in Bangladesh). It is antigenic, so do not repeat it; it can cause hypotension and allergy.\n  - **Tenecteplase**: single weight-based IV bolus (30–50 mg); consider half dose at age ≥75.\n  - **Alteplase** accelerated regimen: 15 mg bolus, then 0.75 mg/kg over 30 min (max 50 mg), then 0.5 mg/kg over 60 min (max 35 mg).\n  - Fibrin-specific agents (tenecteplase, alteplase) are preferred by ESC where available (ESC 2017 table).\n- **Anticoagulation**:\n  - **With fibrinolysis**: enoxaparin 30 mg IV bolus then 1 mg/kg SC 15 min later and every 12 h (age <75). At age ≥75: no IV bolus, 0.75 mg/kg SC 12-hourly. Continue until revascularisation or for up to 8 days.\n  - **With primary PCI**: unfractionated heparin 70–100 IU/kg IV bolus."
+  }
+ ],
+ "mcq": [
+  {
+   "id": "m1",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MD",
+    "USMLE"
+   ],
+   "stem": "A 58-year-old man has 2 h of chest pain. ECG shows ST elevation in II, III and aVF. BP 84/56 mmHg, JVP raised, lungs clear. What is the most appropriate immediate step while arranging reperfusion?",
+   "opts": [
+    {
+     "t": "IV 0.9% saline bolus",
+     "ok": true,
+     "why": "Correct. Hypotension with raised JVP and clear lungs in inferior STEMI suggests RV infarction. The RV is preload-dependent, so give cautious fluid boluses (and check V4R)."
+    },
+    {
+     "t": "Sublingual glyceryl trinitrate",
+     "ok": false,
+     "why": "Nitrates reduce preload and can cause profound hypotension in RV infarction."
+    },
+    {
+     "t": "IV furosemide",
+     "ok": false,
+     "why": "Diuresis lowers preload further and worsens hypotension; the lungs are clear."
+    },
+    {
+     "t": "IV metoprolol",
+     "ok": false,
+     "why": "β-blockers are contraindicated with hypotension or shock."
+    },
+    {
+     "t": "High-dose IV morphine",
+     "ok": false,
+     "why": "Opioid venodilatation lowers preload and BP; use small doses only, with care."
+    }
+   ],
+   "flip": "If he had bilateral crackles to the mid-zones with the same BP (LV cardiogenic shock), fluids would be withheld and inotropes with urgent PCI chosen."
+  },
+  {
+   "id": "m2",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MD",
+    "MRCP"
+   ],
+   "stem": "A 52-year-old man with anterior STEMI of 3 h duration arrives at a district Medical College Hospital without a cath lab. Transfer to the nearest PCI centre would take about 4 hours. There are no contraindications. What is the best reperfusion strategy?",
+   "opts": [
+    {
+     "t": "Fibrinolysis within 10 minutes of diagnosis, then transfer for angiography",
+     "ok": true,
+     "why": "Correct. When primary PCI cannot be done within 120 min of diagnosis, give fibrinolysis promptly, followed by rescue or routine angiography (pharmaco-invasive strategy, ESC 2023)."
+    },
+    {
+     "t": "Transfer for primary PCI without fibrinolysis",
+     "ok": false,
+     "why": "A delay of more than 120 min loses the advantage of PCI over lysis."
+    },
+    {
+     "t": "Heparin alone and observe",
+     "ok": false,
+     "why": "Anticoagulation alone is not reperfusion; myocardium is lost."
+    },
+    {
+     "t": "Wait for a raised troponin before deciding on fibrinolysis",
+     "ok": false,
+     "why": "STEMI is diagnosed from the clinical picture and ECG; never delay reperfusion for biomarkers."
+    },
+    {
+     "t": "Arrange elective CABG",
+     "ok": false,
+     "why": "CABG is not a first-line reperfusion strategy for acute STEMI."
+    }
+   ],
+   "flip": "If a PCI centre could take him within 120 minutes of diagnosis, primary PCI would be preferred."
+  },
+  {
+   "id": "m3",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "FCPS1",
+    "MD"
+   ],
+   "stem": "What is the commonest cause of death in the first few hours after acute myocardial infarction?",
+   "opts": [
+    {
+     "t": "Ventricular fibrillation",
+     "ok": true,
+     "why": "Correct. Most early deaths are from VF, often before reaching hospital. Hence early monitoring with a defibrillator."
+    },
+    {
+     "t": "Cardiogenic shock",
+     "ok": false,
+     "why": "A major cause of in-hospital death, but not the commonest very early cause."
+    },
+    {
+     "t": "Free-wall rupture",
+     "ok": false,
+     "why": "Occurs typically in the first days to 2 weeks, causing tamponade and PEA."
+    },
+    {
+     "t": "Ventricular septal rupture",
+     "ok": false,
+     "why": "A mechanical complication of the first days to 2 weeks."
+    },
+    {
+     "t": "Complete heart block",
+     "ok": false,
+     "why": "Common in inferior MI but usually transient and treatable (atropine/pacing)."
+    }
+   ],
+   "flip": "If asked for the commonest cause of in-hospital death after reaching a CCU, cardiogenic shock/pump failure is the usual answer."
+  },
+  {
+   "id": "m4",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MRCP",
+    "USMLE"
+   ],
+   "stem": "Four days after an anterior STEMI, a patient becomes hypotensive. He has a new loud pansystolic murmur at the left lower sternal edge with a palpable thrill. Right-heart catheter shows an oxygen saturation step-up in the right ventricle. What is the diagnosis?",
+   "opts": [
+    {
+     "t": "Ventricular septal rupture",
+     "ok": true,
+     "why": "Correct. A new harsh LSE pansystolic murmur with thrill and an RV oxygen step-up (left-to-right shunt) after anterior MI points to VSR. It needs urgent surgery/closure."
+    },
+    {
+     "t": "Papillary muscle rupture",
+     "ok": false,
+     "why": "Gives an apical pansystolic murmur (often soft) with flash pulmonary oedema, usually after inferior MI; there is no RV oxygen step-up."
+    },
+    {
+     "t": "Free-wall rupture",
+     "ok": false,
+     "why": "Presents with tamponade/PEA and sudden death, not a new murmur with thrill."
+    },
+    {
+     "t": "Dressler's syndrome",
+     "ok": false,
+     "why": "Autoimmune pericarditis weeks later with fever and rub; no murmur or shunt."
+    },
+    {
+     "t": "Left ventricular aneurysm",
+     "ok": false,
+     "why": "Develops weeks later: persistent ST elevation, HF, VT, emboli."
+    }
+   ],
+   "flip": "If the new murmur were apical with sudden pulmonary oedema after inferior MI, the answer would be papillary muscle rupture."
+  },
+  {
+   "id": "m5",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MD",
+    "MRCP"
+   ],
+   "stem": "Which of the following is an ABSOLUTE contraindication to fibrinolysis in STEMI?",
+   "opts": [
+    {
+     "t": "Intracerebral haemorrhage 2 years ago",
+     "ok": true,
+     "why": "Correct. Previous intracranial haemorrhage at any time is an absolute contraindication (ESC 2017)."
+    },
+    {
+     "t": "Transient ischaemic attack 4 months ago",
+     "ok": false,
+     "why": "TIA in the preceding 6 months is a relative contraindication."
+    },
+    {
+     "t": "BP 170/100 mmHg on arrival",
+     "ok": false,
+     "why": "Only refractory hypertension (SBP >180 and/or DBP >110) is listed, and even that is relative."
+    },
+    {
+     "t": "Current warfarin therapy",
+     "ok": false,
+     "why": "Oral anticoagulation is a relative contraindication."
+    },
+    {
+     "t": "Active peptic ulcer",
+     "ok": false,
+     "why": "Relative contraindication; GI bleeding within the past month is absolute."
+    }
+   ],
+   "flip": "If the stroke had been ischaemic 3 months ago, it would also be absolute (ischaemic stroke within 6 months)."
+  },
+  {
+   "id": "m6",
+   "type": "MTF",
+   "exam": [
+    "FINAL",
+    "FCPS1",
+    "MD"
+   ],
+   "stem": "Regarding ECG criteria for STEMI (Fourth Universal Definition):",
+   "items": [
+    {
+     "t": "ST elevation ≥1 mm in two contiguous limb leads qualifies",
+     "ok": true,
+     "why": "This is the threshold for all leads other than V2–V3."
+    },
+    {
+     "t": "In V2–V3 a 35-year-old man needs ≥2.5 mm",
+     "ok": true,
+     "why": "Men <40 y: ≥2.5 mm; men ≥40 y: ≥2 mm; women: ≥1.5 mm."
+    },
+    {
+     "t": "ST elevation of 1 mm in V2–V3 in a 50-year-old man meets the criterion",
+     "ok": false,
+     "why": "He needs ≥2 mm in V2–V3."
+    },
+    {
+     "t": "ST elevation in aVR with widespread ST depression excludes ischaemia",
+     "ok": false,
+     "why": "It suggests left main or multivessel ischaemia: a high-risk pattern."
+    },
+    {
+     "t": "Posterior MI shows ST depression with dominant R waves in V1–V3",
+     "ok": true,
+     "why": "This is the reciprocal of posterior ST elevation; confirm with V7–V9."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "type": "MTF",
+   "exam": [
+    "FINAL",
+    "FCPS1",
+    "USMLE"
+   ],
+   "stem": "Regarding cardiac biomarkers in MI:",
+   "items": [
+    {
+     "t": "Cardiac troponin is more specific for myocardial injury than CK-MB",
+     "ok": true,
+     "why": "Troponin I/T cardiac isoforms are highly cardiac-specific; it is the biomarker of choice."
+    },
+    {
+     "t": "Troponin can be raised in pulmonary embolism, myocarditis and CKD",
+     "ok": true,
+     "why": "Myocardial injury is not always type 1 MI; interpret with the clinical context."
+    },
+    {
+     "t": "CK-MB is more useful than troponin for detecting early re-infarction",
+     "ok": true,
+     "why": "CK-MB returns to normal in 2–3 days, while troponin stays raised for about 1–2 weeks."
+    },
+    {
+     "t": "A single normal troponin within 1 hour of pain onset excludes MI",
+     "ok": false,
+     "why": "Very early presenters need serial testing (0/1-h or 0/2-h algorithm); a single early value cannot exclude MI."
+    },
+    {
+     "t": "Troponin C is the isoform measured clinically",
+     "ok": false,
+     "why": "TnT and TnI are measured; TnC is shared with skeletal muscle."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "type": "MTF",
+   "exam": [
+    "FINAL",
+    "MRCP",
+    "MD"
+   ],
+   "stem": "Regarding secondary prevention after MI:",
+   "items": [
+    {
+     "t": "A high-intensity statin is indicated regardless of baseline cholesterol",
+     "ok": true,
+     "why": "ESC 2023: start early; target LDL <1.4 mmol/L and ≥50% reduction."
+    },
+    {
+     "t": "NSAIDs such as ibuprofen are preferred for post-MI pericarditis pain",
+     "ok": false,
+     "why": "Avoid non-aspirin NSAIDs after MI (impaired healing, rupture risk, CV events); use aspirin."
+    },
+    {
+     "t": "A β-blocker is strongly indicated if LVEF ≤40%",
+     "ok": true,
+     "why": "Clear benefit in reduced LVEF; benefit with preserved LVEF is debated."
+    },
+    {
+     "t": "Long-acting nitrates improve long-term survival",
+     "ok": false,
+     "why": "Nitrates relieve angina but do not reduce mortality."
+    },
+    {
+     "t": "Eplerenone is indicated if LVEF ≤40% with heart failure or diabetes",
+     "ok": true,
+     "why": "An MRA reduces mortality in this group (ESC)."
+    }
+   ]
+  }
+ ],
+ "viva": [
+  {
+   "id": "v1",
+   "lvl": 1,
+   "q": "What is acute coronary syndrome? Define myocardial infarction.",
+   "pts": [
+    {
+     "t": "ACS = unstable angina, NSTEMI, STEMI, from plaque rupture with thrombus",
+     "must": true
+    },
+    {
+     "t": "MI = troponin rise/fall >99th percentile with evidence of acute ischaemia (UDMI 2018)",
+     "must": true
+    },
+    {
+     "t": "Types 1–5 of MI",
+     "must": false
+    }
+   ],
+   "if_missed": "How does unstable angina differ from NSTEMI?"
+  },
+  {
+   "id": "v2",
+   "lvl": 1,
+   "q": "Describe the chest pain of acute MI.",
+   "pts": [
+    {
+     "t": "Central crushing pain >20 min radiating to arm/jaw/neck",
+     "must": true
+    },
+    {
+     "t": "Not relieved by rest or nitrate; sweating, nausea, dyspnoea, impending doom",
+     "must": true
+    },
+    {
+     "t": "Silent/atypical in elderly, diabetics, women",
+     "must": false
+    }
+   ],
+   "if_missed": "How would you distinguish it from angina and from musculoskeletal pain?"
+  },
+  {
+   "id": "v3",
+   "lvl": 2,
+   "q": "What are the ECG criteria for STEMI and how do you localise the infarct?",
+   "pts": [
+    {
+     "t": "ST elevation ≥1 mm in two contiguous leads; V2–V3 thresholds by age/sex",
+     "must": true
+    },
+    {
+     "t": "Anterior V1–V4 (LAD); lateral I, aVL, V5–V6 (LCx); inferior II, III, aVF (RCA)",
+     "must": true
+    },
+    {
+     "t": "Posterior: ST depression with tall R waves in V1–V3; RV: V4R",
+     "must": false
+    }
+   ],
+   "if_missed": "Which leads would you add in an inferior MI with hypotension?"
+  },
+  {
+   "id": "v4",
+   "lvl": 2,
+   "q": "Which biomarkers rise in MI, and when?",
+   "pts": [
+    {
+     "t": "hs-troponin: rises within hours, stays raised about 1–2 weeks; serial 0/1 h",
+     "must": true
+    },
+    {
+     "t": "CK-MB: rises about 4–6 h, normal by 2–3 days; useful for re-infarction",
+     "must": true
+    },
+    {
+     "t": "Older: AST, LDH (late); myoglobin early but non-specific",
+     "must": false
+    }
+   ],
+   "if_missed": "If chest pain recurs on day 5, which marker helps?"
+  },
+  {
+   "id": "v5",
+   "lvl": 3,
+   "q": "How will you manage STEMI in the first 30 minutes?",
+   "pts": [
+    {
+     "t": "Monitor, defibrillator, ECG ≤10 min, O2 only if SpO2 <90%",
+     "must": true
+    },
+    {
+     "t": "Aspirin 150–300 mg + P2Y12 inhibitor loading; morphine + antiemetic; nitrate",
+     "must": true
+    },
+    {
+     "t": "Reperfusion: PPCI ≤120 min or lysis ≤10 min; anticoagulation",
+     "must": true
+    }
+   ],
+   "if_missed": "Your hospital has no cath lab and the PCI centre is 4 hours away. What now?"
+  },
+  {
+   "id": "v6",
+   "lvl": 3,
+   "q": "Tell me about fibrinolysis: agent, dose, contraindications, and how you know it worked.",
+   "pts": [
+    {
+     "t": "Streptokinase 1.5 MU IV over 30–60 min (or tenecteplase/alteplase)",
+     "must": true
+    },
+    {
+     "t": "Absolute contraindications: previous ICH, ischaemic stroke <6 months, dissection, recent bleeding/trauma/surgery",
+     "must": true
+    },
+    {
+     "t": "Success: pain relief, ≥50% ST resolution at 60–90 min, reperfusion arrhythmia; else rescue PCI",
+     "must": true
+    }
+   ],
+   "if_missed": "Why can you not give streptokinase twice?"
+  },
+  {
+   "id": "v7",
+   "lvl": 4,
+   "q": "A patient with inferior STEMI is hypotensive with a raised JVP and clear lungs. What is happening and how will you treat?",
+   "pts": [
+    {
+     "t": "RV infarction (RCA): check V4R, echo",
+     "must": true
+    },
+    {
+     "t": "IV fluids; avoid nitrates, diuretics, opioid excess; urgent reperfusion",
+     "must": true
+    },
+    {
+     "t": "Watch for AV block: atropine/pacing",
+     "must": false
+    }
+   ],
+   "if_missed": "Why are nitrates dangerous here?"
+  },
+  {
+   "id": "v8",
+   "lvl": 4,
+   "q": "On day 4 a new pansystolic murmur appears with hypotension. What are the possibilities?",
+   "pts": [
+    {
+     "t": "Papillary muscle rupture (apical, pulmonary oedema, often inferior MI)",
+     "must": true
+    },
+    {
+     "t": "Ventricular septal rupture (LSE, thrill, O2 step-up)",
+     "must": true
+    },
+    {
+     "t": "Urgent echo; vasodilator/inotrope support, mechanical support, surgery",
+     "must": false
+    }
+   ],
+   "if_missed": "How does echo distinguish them?"
+  },
+  {
+   "id": "v9",
+   "lvl": 5,
+   "q": "Do all MI patients need oxygen and morphine? What about routine pre-loading with a P2Y12 inhibitor?",
+   "pts": [
+    {
+     "t": "Oxygen only if SpO2 <90%: trials (e.g. DETO2X) showed no benefit in normoxic patients",
+     "must": true
+    },
+    {
+     "t": "Opioids delay absorption of oral P2Y12 inhibitors; use for pain but be aware",
+     "must": true
+    },
+    {
+     "t": "ESC 2023: routine P2Y12 pre-treatment before angiography is not routinely recommended in NSTE-ACS; may be considered in STEMI going to PPCI",
+     "must": false
+    }
+   ],
+   "if_missed": "Which ESC recommendation on oxygen changed compared with the old MONA teaching?"
+  },
+  {
+   "id": "v10",
+   "lvl": 5,
+   "q": "Should every post-MI patient get a long-term β-blocker?",
+   "pts": [
+    {
+     "t": "Clear benefit if LVEF ≤40% or HF",
+     "must": true
+    },
+    {
+     "t": "With preserved LVEF after reperfusion, recent trials (e.g. REDUCE-AMI 2024) questioned routine use and later trials gave mixed results; an area of active debate",
+     "must": true
+    }
+   ],
+   "if_missed": "Why might β-blocker benefit seen in the pre-reperfusion era not apply now?"
+  }
+ ],
+ "cards": [
+  {
+   "f": "UDMI 2018 definition of MI",
+   "b": "Troponin rise/fall with ≥1 value >99th percentile URL + evidence of acute ischaemia"
+  },
+  {
+   "f": "STEMI ST threshold in V2–V3",
+   "b": "≥2 mm men ≥40 y; ≥2.5 mm men <40 y; ≥1.5 mm women (other leads ≥1 mm)"
+  },
+  {
+   "f": "Time to first ECG",
+   "b": "≤10 minutes from first medical contact"
+  },
+  {
+   "f": "Primary PCI vs lysis decision (ESC 2023)",
+   "b": "PPCI if achievable ≤120 min from diagnosis; else lysis within 10 min"
+  },
+  {
+   "f": "Aspirin loading dose in ACS (ESC 2023)",
+   "b": "150–300 mg orally (chewed), then 75–100 mg daily"
+  },
+  {
+   "f": "Ticagrelor dosing",
+   "b": "180 mg loading, then 90 mg twice daily"
+  },
+  {
+   "f": "Clopidogrel dosing in ACS",
+   "b": "300–600 mg loading, then 75 mg daily (with lysis: 300 mg; 75 mg if >75 y)"
+  },
+  {
+   "f": "Streptokinase regimen",
+   "b": "1.5 million units IV over 30–60 min; do not repeat (antibodies)"
+  },
+  {
+   "f": "Enoxaparin with fibrinolysis (<75 y)",
+   "b": "30 mg IV bolus, then 1 mg/kg SC 15 min later and every 12 h"
+  },
+  {
+   "f": "Successful lysis marker",
+   "b": "≥50% ST resolution at 60–90 min; else rescue PCI"
+  },
+  {
+   "f": "Commonest early cause of death after MI",
+   "b": "Ventricular fibrillation"
+  },
+  {
+   "f": "Biomarker for re-infarction",
+   "b": "CK-MB (normalises in 2–3 days)"
+  },
+  {
+   "f": "RV infarction triad",
+   "b": "Hypotension + raised JVP + clear lungs (inferior MI); give fluids, avoid nitrates"
+  },
+  {
+   "f": "Posterior MI ECG",
+   "b": "ST depression with tall R waves in V1–V3; ST elevation in V7–V9"
+  },
+  {
+   "f": "Killip class IV",
+   "b": "Cardiogenic shock"
+  },
+  {
+   "f": "LDL target after ACS (ESC)",
+   "b": "<1.4 mmol/L (55 mg/dL) and ≥50% reduction"
+  },
+  {
+   "f": "Default DAPT duration after ACS",
+   "b": "12 months"
+  },
+  {
+   "f": "Dressler's syndrome",
+   "b": "Autoimmune pericarditis weeks after MI: fever, pleuritic pain, rub, effusion"
+  },
+  {
+   "f": "Pain of MI vs musculoskeletal",
+   "b": "MI: diffuse, crushing, >20 min, sweating, not tender; MSK: localised, positional, reproduced by palpation"
+  }
+ ],
+ "images": [
+  {
+   "slot": 1,
+   "route": "real",
+   "shows": "12-lead ECG of acute anterior STEMI (ST elevation V1–V4 with reciprocal inferior depression)",
+   "prompt": "Open-licensed ECG (LITFL under its licence terms or Wikimedia Commons). Record licence and attribution.",
+   "check": "Davidson's 24e p. ?"
+  },
+  {
+   "slot": 2,
+   "route": "real",
+   "shows": "12-lead ECG of inferior STEMI with right-sided lead V4R elevation (RV infarction) if available",
+   "prompt": "Open-licensed ECG (LITFL / Wikimedia Commons). Record licence.",
+   "check": "Davidson's 24e p. ?"
+  },
+  {
+   "slot": 3,
+   "route": "svg",
+   "shows": "Evolution of ECG changes in STEMI over time: normal → hyperacute T → ST elevation → Q wave development → T inversion → persistent Q",
+   "prompt": "Horizontal strip of 6 single-beat ECG complexes with time labels beneath (minutes, hours, days, weeks).",
+   "check": "Davidson's 24e p. ?"
+  },
+  {
+   "slot": 4,
+   "route": "svg",
+   "shows": "Biomarker kinetics after MI: troponin, CK-MB, LDH curves (rise, peak, return) with x-axis in days; annotate 'approximate'",
+   "prompt": "Line chart, x-axis days 0–14, y-axis multiples of the upper reference limit; three coloured curves; use timings only after owner verifies them against Davidson's.",
+   "check": "Davidson's 24e p. ?; ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  },
+  {
+   "slot": 5,
+   "route": "svg",
+   "shows": "STEMI reperfusion decision algorithm: diagnosis → PCI ≤120 min? yes → PPCI; no → lysis ≤10 min → ECG at 60–90 min → <50% ST resolution → rescue PCI / success → angiography 2–24 h",
+   "prompt": "Top-down flowchart with time-target badges; colour the Bangladesh district-hospital path.",
+   "check": "ESC Guidelines for the management of acute coronary syndromes 2023 (Byrne et al.) p. ?"
+  },
+  {
+   "slot": 6,
+   "route": "flow",
+   "shows": "Pathology of plaque rupture with occlusive thrombus in a coronary artery",
+   "prompt": "Detailed cross-sectional medical illustration of a coronary artery with a lipid-rich atherosclerotic plaque whose thin fibrous cap has ruptured; platelets and a red fibrin-rich thrombus occluding the lumen; downstream pale ischaemic heart muscle; clean scientific style, soft lighting, neutral background. No text, no labels, no arrows with letters, no numbers anywhere in the image.",
+   "check": "Davidson's 24e p. ?; Robbins 10e p. ?"
+  }
+ ]
+}
