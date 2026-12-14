@@ -115,27 +115,43 @@ export function TopicRead() {
   const [tOnly, setTOnly] = useState<TeacherNote[]>([])
   const [qas, setQas] = useState<QaItem[] | null>(null)
   const [mrcp, setMrcp] = useState<MrcpNote[] | null>(null)
+  const [cw, setCw] = useState<Awaited<ReturnType<typeof loadCrosswalk>> | null>(null)
   useEffect(() => { loadTeacherOnly().then(t => setTOnly(t[id] || [])) }, [id])
+  useEffect(() => { let live = true; setCw(null); loadCrosswalk().then(c => { if (live) setCw(c) }); return () => { live = false } }, [id])
+  const qaIds = useMemo(() => new Set(cw ? Object.entries(cw.qaTopic).filter(([, t]) => t === id).map(([k]) => k) : []), [cw, id])
+  const noteKeys = useMemo(() => cw ? Object.entries(cw.notesTopic).filter(([, t]) => t === id).map(([k]) => k) : [], [cw, id])
+  const teacher = [...(topic?.teacherNotes || []), ...tOnly]
+  const hasNotes = !!topic && (topic.notes.length > 0 || !!topic.diagrams?.length)
+  const avail = (l: Lens) => l === 'FINAL' ? (hasNotes || teacher.length > 0 || qaIds.size > 0)
+    : l === 'MRCP' ? (!!topic?.lens?.MRCP || noteKeys.length > 0) : !!topic?.lens?.[l]
+  const eff: Lens = cw && topic !== undefined && !avail(lens) && avail('FINAL') ? 'FINAL' : lens
+  const showQa = eff === 'FINAL', showMrcp = eff === 'MRCP'
   useEffect(() => {
+    setQas(null)
+    if (!cw || !showQa) return
     let live = true
-    setQas(null); setMrcp(null)
     ;(async () => {
-      const cw = await loadCrosswalk()
-      const ids = new Set(Object.entries(cw.qaTopic).filter(([, t]) => t === id).map(([k]) => k))
       const out: QaItem[] = []
-      if (ids.size) {
+      if (qaIds.size) {
         const idx = await loadQaIndex()
         for (const c of idx) {
           const ch = await loadQaChapter(c.slug)
-          ch?.sections.forEach(s => s.qa.forEach(x => { if (ids.has(x.id)) out.push(x) }))
+          ch?.sections.forEach(s => s.qa.forEach(x => { if (qaIds.has(x.id)) out.push(x) }))
           if (!live) return
         }
       }
       if (live) setQas(out)
-      const keys = Object.entries(cw.notesTopic).filter(([, t]) => t === id).map(([k]) => k)
+    })()
+    return () => { live = false }
+  }, [cw, showQa, qaIds])
+  useEffect(() => {
+    setMrcp(null)
+    if (!cw || !showMrcp) return
+    let live = true
+    ;(async () => {
       const libs = await loadNotesIndex()
       const notes: MrcpNote[] = []
-      for (const k of keys) {
+      for (const k of noteKeys) {
         const [lib, slug, n] = k.split('/')
         const sub = await loadNotesSubject(lib, slug)
         const t = sub?.topics.find(x => String(x.n) === n)
@@ -146,21 +162,25 @@ export function TopicRead() {
       if (live) setMrcp(notes)
     })()
     return () => { live = false }
-  }, [id])
+  }, [cw, showMrcp, noteKeys])
   const t = core?.topics.find(x => x.id === id)
   if (!core || topic === undefined) return <div className="page"><div className="empty">Loading…</div></div>
   if (!t) return <div className="page"><Back /><div className="empty">Topic not found.</div></div>
-  const teacher = [...(topic?.teacherNotes || []), ...tOnly]
   const pn = t.paper === 'P1' ? 1 : 2
   const sec = `paper-${pn}`
-  const hasNotes = !!topic && (topic.notes.length > 0 || !!topic.diagrams?.length)
-  const go = (a: string) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  const sum: [string, string, number][] = [
+  const lensLabel = LENSES.find(l => l.id === eff)?.label || eff
+  const authored = eff !== 'FINAL' ? topic?.lens?.[eff] : undefined
+  const others = LENSES.filter(l => l.id !== eff && avail(l.id as Lens))
+  const empty = !!cw && !avail(eff)
+  const sum: [string, string, number][] = eff === 'FINAL' ? [
     ['sec-notes', 'Notes', hasNotes ? topic!.notes.length : 0],
     ['sec-teacher', 'Teacher', teacher.length],
-    ['sec-qa', 'Q&As', qas?.length || 0],
-    ['sec-mrcp', 'MRCP', mrcp?.length || 0],
-  ]
+    ['sec-qa', 'Q&As', qas ? qas.length : qaIds.size],
+  ] : eff === 'MRCP' ? [
+    ['sec-lens', 'Lens', authored ? 1 : 0],
+    ['sec-mrcp', 'MRCP', noteKeys.length],
+  ] : [['sec-lens', 'Lens', authored ? 1 : 0]]
+  const go = (a: string) => document.getElementById(a)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   return (
     <div className="page">
       <Back to={`/library/${sec}/${t.sid}`} label={t.system} />
@@ -169,30 +189,36 @@ export function TopicRead() {
       <div className="chips"><PrPill pr={t.pr} />
         {sum.filter(x => x[2] > 0).map(x => <button key={x[0]} className="chip" onClick={() => go(x[0])}>{x[1]} {x[2]}</button>)}
       </div>
-      {hasNotes && <div className="seg" role="tablist" aria-label="Exam lens">
-        {LENSES.map(l => <button key={l.id} role="tab" aria-selected={lens === l.id} className={lens === l.id ? 'on' : ''} onClick={() => setLens(l.id as Lens)}>{l.label}</button>)}
-      </div>}
-      <InkLayer page={`topicread:${id}:${lens}`}>
+      <div className="seg" role="tablist" aria-label="Exam lens">
+        {LENSES.map(l => <button key={l.id} role="tab" aria-selected={eff === l.id} className={eff === l.id ? 'on' : ''} onClick={() => setLens(l.id as Lens)}>{l.label}</button>)}
+      </div>
+      <InkLayer page={`topicread:${id}:${eff}`}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-          {hasNotes && <section id="sec-notes" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {empty && <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+            <div>No {lensLabel} material for this topic yet. It will appear here when those files are added.</div>
+            {others.length > 0 && <div className="chips"><span className="small muted">Available in:</span>
+              {others.map(l => <button key={l.id} className="chip" onClick={() => setLens(l.id as Lens)}>{l.label}</button>)}</div>}
+          </div>}
+          {authored && <section id="sec-lens" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div className="callout"><div className="sechead">{lensLabel} lens</div><Md md={authored} /></div>
+          </section>}
+          {eff === 'FINAL' && hasNotes && <section id="sec-notes" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <h2 className="sec">Final Prof notes</h2>
-            {lens !== 'FINAL' && topic!.lens?.[lens] && <div className="callout"><div className="sechead">{LENSES.find(l => l.id === lens)?.label} lens</div><Md md={topic!.lens[lens]!} /></div>}
             {topic!.notes.map((s, k) => <div className="card" key={k}><div className="sechead">{s.h}</div><Md md={s.md} />{s.src && <div className="src">Source: {s.src}</div>}</div>)}
             {topic!.diagrams?.map(d => (
               <div className="card" key={d.slot}><div className="sechead">Diagram</div>
                 <div style={{ width: '100%' }} dangerouslySetInnerHTML={{ __html: cleanSvg(d.svg).replace('<svg ', '<svg width="100%" ') }} /></div>
             ))}
           </section>}
-          {teacher.length > 0 && <section id="sec-teacher" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {eff === 'FINAL' && teacher.length > 0 && <section id="sec-teacher" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <h2 className="sec">Teacher notes</h2>
             {teacher.map((n, k) => <div className="card" key={k}><div className="sechead">{n.title}{n.teacher ? ` · ${n.teacher}` : ''}</div><Md md={n.md} /></div>)}
           </section>}
-          <TopicQa paper={pn} id={id} items={qas} />
-          {mrcp && mrcp.length > 0 && <section id="sec-mrcp" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {eff === 'FINAL' && qaIds.size > 0 && <TopicQa paper={pn} id={id} items={qas} />}
+          {eff === 'MRCP' && noteKeys.length > 0 && (mrcp === null ? <div className="small muted">Loading notes…</div> : mrcp.length > 0 && <section id="sec-mrcp" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <h2 className="sec">MRCP Part 1 notes <span className="small muted">({mrcp.length})</span></h2>
             {mrcp.map(n => <MrcpCard key={n.key} n={n} />)}
-          </section>}
-          {!hasNotes && !teacher.length && qas && !qas.length && !(mrcp && mrcp.length) && <div className="small muted">Notes for this topic are on the way.</div>}
+          </section>)}
         </div>
       </InkLayer>
       <Link className="btn" to={`/topic/${id}`}>Practise this topic</Link>
