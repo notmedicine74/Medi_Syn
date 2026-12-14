@@ -48,3 +48,18 @@ export function loadNotesSubject(src: string, slug: string): Promise<NotesSubjec
   return notesSub.get(k)!
 }
 export const EXAM_LABEL: Record<string, string> = { FINAL: 'Final Prof', FCPS1: 'FCPS Part-I', MD: 'MD Part-1', MRCP1: 'MRCP Part 1', MRCP2: 'MRCP Part 2', USMLE: 'USMLE' }
+
+export interface QaItem { id: string; q: string[]; a: string; tags: string[]; topics: string[] }
+export interface QaSection { h: string; qa: QaItem[] }
+export interface QaChapter { paper: number; ch: number; title: string; sections: QaSection[] }
+export interface QaIndexItem { slug: string; paper: number; ch: number; title: string; sections: number; qas: number }
+let qaIdx: Promise<QaIndexItem[]> | null = null
+const qaCh = new Map<string, Promise<QaChapter | null>>()
+export function loadQaIndex(): Promise<QaIndexItem[]> {
+  if (!qaIdx) qaIdx = fetch('./packs/qa/finalprof/index.json').then(r => (r.ok ? r.json() : [])).catch(() => [])
+  return qaIdx
+}
+export function loadQaChapter(slug: string): Promise<QaChapter | null> {
+  if (!qaCh.has(slug)) qaCh.set(slug, fetch(`./packs/qa/finalprof/${slug}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null))
+  return qaCh.get(slug)!
+}

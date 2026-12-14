@@ -14,6 +14,7 @@ import CaseViva from './pages/CaseViva'
 import Cards from './pages/Cards'
 import More from './pages/More'
 import Search from './pages/Search'
+import { QaChapter, TopicRead } from './pages/Read'
 import Exam from './pages/Exam'
 import { NotesHome, NotesSubjectPage, NotesReader } from './pages/Notes'
 
@@ -33,6 +34,8 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/library" element={<Library />} />
           <Route path="/library/:section" element={<Library />} />
           <Route path="/topic/:id" element={<TopicPage />} />
+          <Route path="/read/qa/:slug" element={<QaChapter />} />
+          <Route path="/read/topic/:id" element={<TopicRead />} />
           <Route path="/write/:id/:n" element={<Written />} />
           <Route path="/practice" element={<Practice />} />
           <Route path="/practice/:mode" element={<Practice />} />

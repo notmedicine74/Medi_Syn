@@ -1,8 +1,11 @@
+import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useCore } from '../lib/hooks'
 import { db } from '../lib/db'
-import { Back, Icon, Row } from '../components/ui'
+import { Back, Icon, PrPill, Row } from '../components/ui'
+import { PR_ORDER } from '../lib/content'
+import type { Priority } from '../lib/types'
 import { Scene } from '../components/Mascot'
 
 const MODES = ['written', 'viva', 'long', 'short', 'osce', 'ospe'] as const
@@ -48,6 +51,8 @@ export default function Practice() {
     )
   }
 
+  if (mode === 'topics') return <TopicPicker core={core} />
+
   if (!(MODES as readonly string[]).includes(mode)) {
     return <div className="page"><Back to="/practice" label="Practice" /><div className="empty">Not found</div></div>
   }
@@ -63,8 +68,7 @@ export default function Practice() {
         <div className="list">
           {nextW && <Row to={`/write/${nextW.t.id}/${nextW.q.n}`} tile={Icon.pen} title="Next past question by priority" sub={`${nextW.t.name} · ${nf(done.size)} of ${nf(all.length)} done`} />}
           <Row to="/exam" tile={Icon.practice} title="Timed MBBS written mock" sub="Timed past questions, marked afterwards, 60% pass line" />
-          <Row to="/library/paper-1" tile={Icon.library} title="Pick a topic: Paper 1" sub="Library → topic → Past Qs" />
-          <Row to="/library/paper-2" tile={Icon.library} title="Pick a topic: Paper 2" sub="Library → topic → Past Qs" />
+          <Row to="/practice/topics" tile={Icon.library} title="Pick a topic" sub="Past questions, viva, MCQ and cards by topic" />
         </div>
       </div>
     )
@@ -134,6 +138,29 @@ export default function Practice() {
           : '10 stations × 5 marks, with instruments, specimens, X-rays, ECGs and lab reports.'}
         <div className="kicker" style={{ marginTop: 8 }}>Coming soon</div>
       </div>
+    </div>
+  )
+}
+
+function TopicPicker({ core }: { core: NonNullable<ReturnType<typeof useCore>> }) {
+  const [q, setQ] = useState('')
+  const [paper, setPaper] = useState<'all' | 'P1' | 'P2'>('all')
+  const [prs, setPrs] = useState<Priority[]>([])
+  const ql = q.trim().toLowerCase()
+  const list = core.topics.filter(t => (paper === 'all' || t.paper === paper) && (!prs.length || prs.includes(t.pr)) &&
+    (!ql || t.name.toLowerCase().includes(ql) || t.system.toLowerCase().includes(ql)))
+    .sort((a, b) => PR_ORDER[a.pr] - PR_ORDER[b.pr] || b.qc - a.qc)
+  return (
+    <div className="page">
+      <Back to="/practice/written" label="Written" />
+      <h1 className="title">PICK A TOPIC</h1>
+      <input className="input" placeholder="Search topics" value={q} onChange={e => setQ(e.target.value)} aria-label="Search topics" />
+      <div className="chips">
+        {(['all', 'P1', 'P2'] as const).map(p => <button key={p} className={`chip ${paper === p ? 'on' : ''}`} onClick={() => setPaper(p)}>{p === 'all' ? 'Both papers' : p === 'P1' ? 'Paper I' : 'Paper II'}</button>)}
+        {(['MUST', 'HIGH', 'MODERATE', 'LOW'] as Priority[]).map(p => <button key={p} className={`chip ${prs.includes(p) ? 'on' : ''}`} onClick={() => setPrs(prs.includes(p) ? prs.filter(x => x !== p) : [...prs, p])}>{p[0] + p.slice(1).toLowerCase()}</button>)}
+      </div>
+      <div className="list">{list.map(t => <Row key={t.id} to={`/topic/${t.id}`} title={t.name} sub={`${t.qc} past Qs · last ${t.last}`} right={<PrPill pr={t.pr} />} />)}</div>
+      {!list.length && <div className="empty">No topics match.</div>}
     </div>
   )
 }

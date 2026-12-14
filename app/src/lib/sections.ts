@@ -4,8 +4,8 @@ import type { SceneId } from '../components/Mascot'
 export interface Shelf { id: string; title: string; note?: string }
 export interface Section { id: string; title: string; sub: string; scene: SceneId; kind: 'paper' | 'shelves'; paper?: 'P1' | 'P2'; shelves?: Shelf[] }
 export const SECTIONS: Section[] = [
-  { id: 'paper-1', title: 'Paper I', sub: 'Final Prof Medicine · written, viva, cases', scene: 'finalprof', kind: 'paper', paper: 'P1' },
-  { id: 'paper-2', title: 'Paper II', sub: 'Final Prof Medicine and allied', scene: 'finalprof', kind: 'paper', paper: 'P2' },
+  { id: 'paper-1', title: 'Paper I', sub: 'Final Prof Q&A and topic notes', scene: 'finalprof', kind: 'paper', paper: 'P1' },
+  { id: 'paper-2', title: 'Paper II', sub: 'Final Prof Q&A and topic notes', scene: 'finalprof', kind: 'paper', paper: 'P2' },
   { id: 'mrcp-1', title: 'MRCP Part 1', sub: 'Notes and question banks', scene: 'mrcp', kind: 'shelves', shelves: [
     { id: 'pashtaste1', title: 'PashTaste 1 · Notes' }, { id: 'pashmedisyn1', title: 'PashMediSyn 1 · Notes' }] },
   { id: 'mrcp-2', title: 'MRCP Part 2', sub: 'Notes and question banks', scene: 'mrcp', kind: 'shelves', shelves: [

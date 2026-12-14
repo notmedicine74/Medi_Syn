@@ -45,7 +45,7 @@ export default function TopicPage() {
 
   return (
     <div className="page">
-      <Back to="/library" label="Library" />
+      <Back to="/practice/topics" label="Practice" />
       <div className="kicker">{t.paper === 'P1' ? 'Paper I' : 'Paper II'} · {t.system}</div>
       <h1 className="title">{t.name.toUpperCase()}</h1>
       <div className="chips">

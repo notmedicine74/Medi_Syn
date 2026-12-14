@@ -9,3 +9,5 @@ export function mdToHtml(md: string): string {
 export function cleanSvg(svg: string): string {
   return DOMPurify.sanitize(svg, { USE_PROFILES: { svg: true, svgFilters: true } })
 }
+
+export function cleanHtml(h: string): string { return DOMPurify.sanitize(h) }
