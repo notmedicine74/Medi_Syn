@@ -53,6 +53,11 @@
    "slug": "geriatric-medicine",
    "name": "Geriatric Medicine",
    "file": "geriatric-medicine.md"
+  },
+  {
+   "slug": "haematology",
+   "name": "Haematology",
+   "file": "haematology.md"
   }
  ]
 }
