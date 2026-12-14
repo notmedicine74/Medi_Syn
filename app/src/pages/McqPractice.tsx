@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useCore } from '../lib/hooks'
 import { db } from '../lib/db'
@@ -37,9 +38,10 @@ export default function McqPractice() {
   const [bank, setBank] = useState<BankMcq[] | null>(null)
   const [err, setErr] = useState(false)
   const attempts = useLiveQuery(() => db.attempts.where('kind').equals('mcq').toArray(), []) || []
-  const [exam, setExam] = useState('FINAL')
+  const [qp] = useSearchParams()
+  const [exam, setExam] = useState(EXAMS.some(e => e[0] === qp.get('exam')) ? qp.get('exam')! : 'FINAL')
   const [paper, setPaper] = useState<'all' | 'P1' | 'P2'>('all')
-  const [sys, setSys] = useState('all')
+  const [sys, setSys] = useState(qp.get('sys') || 'all')
   const [type, setType] = useState<'all' | 'SBA' | 'MTF'>('all')
   const [src, setSrc] = useState('all')
   const [du, setDu] = useState(false)
@@ -60,7 +62,7 @@ export default function McqPractice() {
   const matched = useMemo(() => sys === 'all' ? base : base.filter(m => m.system === sys), [base, sys])
   const banks = useMemo(() => [...new Set((bank || []).map(m => m.bank))], [bank])
 
-  if (run) return <div className="page"><button className="btn ghost" onClick={() => setRun(null)}>Back to setup</button>
+  if (run) return <div className="page"><button className="btn ghost sm" style={{ marginBottom: 8, alignSelf: 'flex-start', display: 'inline-flex' }} onClick={() => setRun(null)}>Back to setup</button>
     {mode === 'practice' ? <McqPlayer items={run} /> : <ExamRunner items={run} onExit={() => setRun(null)} />}</div>
 
   const nq = num === 0 ? matched.length : Math.min(num, matched.length)
@@ -93,9 +95,9 @@ export default function McqPractice() {
         <h2 className="sec">Number of questions</h2>
         <Chips opts={[['10', '10'], ['20', '20'], ['50', '50'], ['0', 'All']]} val={String(num)} set={v => setNum(+v)} />
         <h2 className="sec">Mode</h2>
-        <Chips opts={[['practice', 'Practice'], ['exam', 'Exam (timed)']]} val={mode} set={setMode} />
+        <div className="seg4"><button className={mode === 'practice' ? 'on' : ''} onClick={() => setMode('practice')}>Practice</button><button className={mode === 'exam' ? 'on' : ''} onClick={() => setMode('exam')}>Exam (timed)</button></div>
         <div className="small muted" style={{ margin: '10px 0' }}>{matched.length} question{matched.length === 1 ? '' : 's'} match</div>
-        <button className="btn" disabled={!nq} onClick={() => setRun(shuffle(matched).slice(0, nq))}>Start{nq ? ` (${nq})` : ''}</button>
+        <button className="btn" style={{ width: '100%' }} disabled={!nq} onClick={() => setRun(shuffle(matched).slice(0, nq))}>Start{nq ? ` (${nq})` : ''}</button>
       </>}
     </div>
   )

@@ -19,6 +19,7 @@ const SECS: { id: string; title: string; scene: SceneId; sub?: string }[] = [
   { id: 'usmle', title: 'USMLE', scene: 'usmle' },
 ]
 const L = 'ABCDEFGH'
+const EXAM: Record<string, string> = { final: 'FINAL', postgrad: 'FCPS1', mrcp1: 'MRCP', usmle: 'USMLE' }
 
 export default function McqRead() {
   const { section, group } = useParams()
@@ -51,7 +52,7 @@ function Home({ all }: { all: M[] }) {
           )
         })}
       </div>
-      <Link className="card" to="/practice/mcq" style={{ display: 'block', marginTop: 14 }}>Practise MCQs as a quiz or timed exam</Link>
+      <Link className="card" to="/practice/mcq" style={{ display: 'block', marginTop: 14, textAlign: 'center', fontFamily: 'var(--ui)', fontWeight: 600, minHeight: 48 }}>Practise MCQs as a quiz or timed exam</Link>
     </div>
   )
 }
@@ -92,6 +93,8 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
   const [type, setType] = useState<'All' | 'SBA' | 'MTF'>('All')
   const [du, setDu] = useState(false)
   const [show, setShow] = useState(true)
+  const [view, setView] = useState<'read' | 'tf' | 'written'>('read')
+  const [pk, setPk] = useState<Record<string, boolean>>({})
   const [n, setN] = useState(30)
   const [open, setOpen] = useState<Record<string, boolean>>({})
   const name = group === 'other' ? 'Other' : core?.systems.find(s => s.id === group)?.name || group
@@ -107,7 +110,12 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
       <h1 className="title">{name}</h1>
       <div className="mq-ctl">
         <input placeholder="Search MCQs" value={q} onChange={e => setQ(e.target.value)} />
-        <button className="btn" onClick={() => setShow(!show)}>{show ? 'Hide answers' : 'Show answers'}</button>
+        {view === 'read' && <button className="btn sm" onClick={() => setShow(!show)}>{show ? 'Hide answers' : 'Show answers'}</button>}
+      </div>
+      <div className="seg4" role="group" aria-label="Study mode">
+        {([['read', 'Read'], ['tf', 'True/False'], ['written', 'Written']] as const).map(([v, l]) =>
+          <button key={v} aria-pressed={view === v} className={view === v ? 'on' : ''} onClick={() => { setView(v); setOpen({}); setPk({}) }}>{l}</button>)}
+        <Link to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${group}`}>Quiz</Link>
       </div>
       <div className="chips">
         {(['All', 'SBA', 'MTF'] as const).map(t => <button key={t} className={`chip ${type === t ? 'on' : ''}`} onClick={() => setType(t)}>{t}</button>)}
@@ -116,7 +124,42 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
       <p className="muted">{list.length} MCQs</p>
       <InkLayer page={'mcq:' + sec.id + ':' + group}>
         {list.slice(0, n).map(m => {
-          const sh = show || open[m.id]
+          const sh = view === 'read' ? (show || open[m.id]) : !!open[m.id]
+          if (view !== 'read') {
+            const sts = m.type === 'SBA' ? (m.opts || []) : (m.items || [])
+            return (
+              <div key={m.id} className="mqc">
+                <p className="mq-stem">{m.stem}</p>
+                {view === 'tf' ? sts.map((o, i) => {
+                  const k = `${m.id}:${i}`, a = pk[k + 'v'] as unknown as boolean | undefined, done = k in pk
+                  const right = done && (pk[k] === o.ok)
+                  return (
+                    <div key={i}>
+                      <div className={`mq-o ${open[m.id] ? (o.ok ? 'ok' : '') : done ? (right ? 'ok' : 'bad') : ''}`}>
+                        <span className="mq-l">{(m.type === 'SBA' ? L[i] : L[i].toLowerCase())}</span><span style={{ flex: 1 }}>{o.t}</span>
+                        <span className="tfp">
+                          {[true, false].map(v => <button key={String(v)} aria-label={v ? 'True' : 'False'} className={(open[m.id] ? o.ok === v : done && pk[k] === v) ? 'on' : ''} onClick={() => setPk({ ...pk, [k]: v })}>{v ? 'T' : 'F'}</button>)}
+                        </span>
+                      </div>
+                      {(done || open[m.id]) && <div className="mq-why"><b>{o.ok ? 'True' : 'False'}.</b> {o.why || (m.type === 'SBA' && o.ok ? 'Best answer.' : '')}</div>}
+                      {a === undefined ? null : null}
+                    </div>
+                  )
+                }) : (
+                  open[m.id] ? <>
+                    {sts.map((o, i) => (
+                      <div key={i}>
+                        <div className={`mq-o ${o.ok ? 'ok' : ''}`}><span className="mq-l">{m.type === 'SBA' ? L[i] : L[i].toLowerCase()}</span><span style={{ flex: 1 }}>{o.t}</span><span className={`mq-b ${o.ok ? 't' : ''}`}>{m.type === 'SBA' ? (o.ok ? 'Answer' : '') : o.ok ? 'T' : 'F'}</span></div>
+                        {o.why && <div className="mq-why">{o.why}</div>}
+                      </div>))}
+                    {m.flip && <div className="mq-why" style={{ marginLeft: 0 }}>{m.flip}</div>}
+                  </> : <p className="muted small" style={{ margin: 0 }}>Answer in your head or on paper, then reveal.</p>
+                )}
+                {view === 'tf' && !open[m.id] && <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: true })}>Reveal all</button>}
+                {view === 'written' && <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: !open[m.id] })}>{open[m.id] ? 'Hide answer' : 'Reveal answer'}</button>}
+              </div>
+            )
+          }
           return (
             <div key={m.id} className="mqc">
               <p className="mq-stem">{m.stem}</p>
@@ -144,8 +187,8 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
           )
         })}
       </InkLayer>
-      {n < list.length && <button className="btn" onClick={() => setN(n + 30)}>Show more</button>}
-      <Link className="btn" to="/practice/mcq" style={{ display: 'block', textAlign: 'center', marginTop: 14 }}>Practise these as a quiz</Link>
+      {n < list.length && <button className="btn" style={{ width: '100%' }} onClick={() => setN(n + 30)}>Show more</button>}
+      <Link className="btn" to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${group}`} style={{ marginTop: 14, width: '100%' }}>Practise these as a quiz</Link>
     </div>
   )
 }

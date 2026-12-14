@@ -225,3 +225,20 @@ details.fold[open] > summary { margin-bottom: 8px; }
 .pill { padding: 5px 10px 7px; }
 .nav a { padding-bottom: 3px; }
 .nav a span { line-height: 1; padding-bottom: 2px; }
+
+/* mode switch: equal-width segmented control */
+.seg4 { display: flex; gap: 4px; background: var(--beige); padding: 4px; border-radius: 12px; }
+.seg4 > button, .seg4 > a { flex: 1 1 0; min-width: 0; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; text-align: center; padding: 0 6px 2px; border: 0; border-radius: 9px; background: transparent; color: var(--plum); font: 500 14.5px/1 var(--ui); text-decoration: none; white-space: nowrap; box-sizing: border-box; }
+.seg4 > button.on { background: var(--rose); color: #fff; font-weight: 600; }
+.seg4 > a { color: var(--plum); border: 1.5px solid var(--plum); background: var(--white); font-weight: 600; }
+.mq-ctl { display: flex; gap: 8px; align-items: stretch; margin: 10px 0; }
+.mq-ctl input { flex: 1; min-width: 0; min-height: 44px; box-sizing: border-box; }
+.mq-ctl .btn { flex: none; white-space: nowrap; }
+.tfp { margin-left: auto; display: inline-flex; gap: 6px; flex: none; }
+.tfp button { width: 44px; height: 44px; border-radius: 10px; border: 1.5px solid var(--grey); background: var(--white); color: var(--char); font: 600 15px/1 var(--ui); padding-bottom: 2px; }
+.tfp button.on { background: var(--plum); border-color: var(--plum); color: #fff; }
+.mqc .mq-o.bad { background: var(--soft); border-color: var(--err); }
+.mqc .qa-show { min-height: 44px; }
+.opt .chips { flex-wrap: nowrap; gap: 6px; margin-left: auto; }
+.opt .chip { min-width: 44px; padding: 0 4px 2px; justify-content: center; }
+.mqc .mq-why { margin-left: 4px; }
