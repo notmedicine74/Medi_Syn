@@ -48,6 +48,11 @@
    "slug": "genetics",
    "name": "Genetics",
    "file": "genetics.md"
+  },
+  {
+   "slug": "geriatric-medicine",
+   "name": "Geriatric Medicine",
+   "file": "geriatric-medicine.md"
   }
  ]
 }
