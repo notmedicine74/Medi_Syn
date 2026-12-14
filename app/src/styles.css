@@ -119,11 +119,12 @@ textarea.answer { width: 100%; min-height: 180px; resize: vertical; padding: 12p
 .point .mk { font: 600 14px/1.4 var(--ui); white-space: nowrap; }
 .must { font: 600 10.5px/1 var(--ui); letter-spacing: .08em; background: var(--sand); color: var(--plum); padding: 3px 6px; border-radius: 8px; margin-left: 6px; vertical-align: 2px; }
 
-.opt { display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--white); font: 400 16px/1.4 var(--read); }
+.opt { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--white); font: 400 16px/1.4 var(--read); }
 .opt.sel { border-color: var(--rose); box-shadow: inset 0 0 0 1px var(--rose); }
 .opt.right { border-color: var(--ok); background: #EEF4EF; }
 .opt.wrong { border-color: var(--err); background: var(--soft); }
-.opt .k { font: 700 14px/1.4 var(--ui); color: var(--plum); width: 18px; flex-shrink: 0; }
+.opt .k { font: 700 14px/1 var(--ui); color: var(--plum); width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; padding-bottom: 2px; flex-shrink: 0; }
+.opt > span:not(.k):not(.chips) { text-align: left; }
 .why { font: 400 14.5px/1.45 var(--read); color: var(--char); margin: 4px 0 0 28px; }
 
 .input { width: 100%; height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--white); }
@@ -215,3 +216,12 @@ details.fold[open] > summary { margin-bottom: 8px; }
 .mq-h{font-size:13px;font-weight:700;opacity:.7;margin:16px 0 8px;text-transform:uppercase;letter-spacing:.04em}
 .mq-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
 .mq-ctl input{flex:1;min-width:140px;padding:9px 12px;border-radius:10px;border:1px solid rgba(128,128,128,.3);background:transparent;color:inherit;font:inherit}
+
+/* optical alignment: Oswald/Anton caps sit low in the line box; nudge up */
+.chip, .btn, .pill, .tabs button, .nav a, .tile { line-height: 1; }
+.chip, .btn, .tabs button { padding-bottom: 2px; box-sizing: border-box; }
+.chip { justify-content: center; }
+.btn.link { padding-bottom: 2px; }
+.pill { padding: 5px 10px 7px; }
+.nav a { padding-bottom: 3px; }
+.nav a span { line-height: 1; padding-bottom: 2px; }
