@@ -64,7 +64,7 @@ export default function Cards() {
         <button className="card flash" onClick={() => setFlip(true)} style={{ cursor: 'pointer' }} aria-label="Show answer">
           <span className="kicker">{c.source === 'miss' ? 'From a miss' : c.source === 'viva' ? 'Spoken answer' : 'Topic card'}</span>
           <span className="front">{c.front}</span>
-          {flip ? <span className="back" style={{ whiteSpace: 'pre-wrap' }}>{c.back}</span> : <span className="small muted">Tap to show the answer</span>}
+          {flip ? <span className="flipback" style={{ whiteSpace: 'pre-wrap' }}>{c.back}</span> : <span className="small muted">Tap to show the answer</span>}
         </button>
         {flip && <div className="grades">{G.map(([g, label, cls]) => <button key={label} className={cls} onClick={() => grade(g)}>{label}<small>{intervalLabel(c, g)}</small></button>)}</div>}
       </> : filtered.length === 0 ? (
@@ -80,7 +80,7 @@ export default function Cards() {
       )}
 
       <details className="card box">
-        <summary>Browse {filtered.length} cards</summary>
+        <summary>Browse {filtered.length === 1 ? '1 card' : `${filtered.length} cards`}</summary>
         <ul>
           {[...filtered].sort((a, b) => a.due - b.due).slice(0, 100).map(x => (
             <li key={x.id}>

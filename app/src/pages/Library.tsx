@@ -9,7 +9,7 @@ import { QaCard } from './Read'
 import { SECTIONS } from '../lib/sections'
 import { Mascot, Scene } from '../components/Mascot'
 import type { Priority, TopicIndex } from '../lib/types'
-import { Back, Icon, PrPill, Row } from '../components/ui'
+import { Back, Icon, PrPill, Row, pl } from '../components/ui'
 
 const PRS: Priority[] = ['MUST', 'HIGH', 'MODERATE', 'LOW']
 
@@ -36,7 +36,7 @@ function Shelves({ sec }: { sec: (typeof SECTIONS)[number] }) {
         if (lib) return (
           <section key={sh.id} style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <h2 className="sec">{sh.title}</h2>
-            <div className="list">{lib.subjects.map(s => <Row key={s.slug} to={`/notes/${lib.id}/${s.slug}`} title={s.name} sub={`${s.topics.length} topics`} />)}</div>
+            <div className="list">{lib.subjects.map(s => <Row key={s.slug} to={`/notes/${lib.id}/${s.slug}`} title={s.name} sub={pl(s.topics.length, 'topic')} />)}</div>
             {lib.credit && <div className="small muted">{lib.credit}</div>}
           </section>
         )
@@ -99,7 +99,7 @@ function Topics({ paper: fixed, sec }: { paper?: 'P1' | 'P2'; sec?: (typeof SECT
       {search}
       <div className="tiles">
         {SECTIONS.map(s => {
-          const sub = s.kind === 'paper' ? `${core.topics.filter(t => t.paper === s.paper).length} topics`
+          const sub = s.kind === 'paper' ? pl(core.topics.filter(t => t.paper === s.paper).length, 'topic')
             : `${(s.shelves || []).filter(sh => libs.some(l => l.id === sh.id)).length} of ${(s.shelves || []).length} ready`
           return (
             <Link key={s.id} to={`/library/${s.id}`} className="tilecard">
@@ -139,7 +139,7 @@ function Topics({ paper: fixed, sec }: { paper?: 'P1' | 'P2'; sec?: (typeof SECT
         <section style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           <h2 className="sec">Final Prof Q&amp;A</h2>
           <div className="list">{qa.filter(c => c.paper === (paper === 'P1' ? 1 : 2)).map(c => (
-            <Row key={c.slug} to={`/read/qa/${c.slug}`} title={<>{c.ch}. {c.title}{readSet.has(c.slug) && <span style={{ color: 'var(--ok)', marginLeft: 6 }}>✓</span>}</>} sub={`${c.qas} questions · ${c.sections} sections`} />))}</div>
+            <Row key={c.slug} to={`/read/qa/${c.slug}`} title={<>{c.ch}. {c.title}{readSet.has(c.slug) && <span style={{ color: 'var(--okt)', marginLeft: 6 }}>✓</span>}</>} sub={`${c.qas} questions · ${c.sections} sections`} />))}</div>
         </section>
       )}
       <h2 className="sec">Topic notes</h2>
@@ -186,7 +186,7 @@ function PaperPage({ sec }: { sec: (typeof SECTIONS)[number] }) {
             <Link key={s.id} to={`/library/${sec.id}/${s.id}`} className="systile">
               <span className="tile">{Icon.book}</span>
               <div className="tt">{s.name}</div>
-              <div className="ts">{n} topics{cw ? ` · ${qaCount[s.id] || 0} Q&As` : ''}</div>
+              <div className="ts">{pl(n, 'topic')}{cw ? ` · ${pl(qaCount[s.id] || 0, 'Q&A')}` : ''}</div>
             </Link>
           )
         })}
@@ -195,7 +195,7 @@ function PaperPage({ sec }: { sec: (typeof SECTIONS)[number] }) {
         <details className="fold">
           <summary>Read Final Prof Q&amp;A by chapter</summary>
           <div className="list">{chapters.map(c => (
-            <Row key={c.slug} to={`/read/qa/${c.slug}`} title={<>{c.ch}. {c.title}{readSet.has(c.slug) && <span style={{ color: 'var(--ok)', marginLeft: 6 }}>✓</span>}</>} sub={`${c.qas} questions`} />))}</div>
+            <Row key={c.slug} to={`/read/qa/${c.slug}`} title={<>{c.ch}. {c.title}{readSet.has(c.slug) && <span style={{ color: 'var(--okt)', marginLeft: 6 }}>✓</span>}</>} sub={`${c.qas} questions`} />))}</div>
         </details>
       )}
     </div>
@@ -258,7 +258,7 @@ function SystemPage({ sec, systemId }: { sec: (typeof SECTIONS)[number]; systemI
   const back = `/library/${sec.id}`
   if (!sys) return <div className="page"><Back to={back} label={sec.title} /><div className="empty">System not found.</div></div>
   const card = (t: TopicIndex) => {
-    const bits = [counts.qaN[t.id] && `${counts.qaN[t.id]} Q&As`, counts.nN[t.id] && `${counts.nN[t.id]} MRCP notes`, t.authored && 'notes'].filter(Boolean).join(' · ')
+    const bits = [counts.qaN[t.id] && pl(counts.qaN[t.id], 'Q&A'), counts.nN[t.id] && pl(counts.nN[t.id], 'MRCP note'), t.authored && 'notes'].filter(Boolean).join(' · ')
     return (
       <Link key={t.id} to={`/read/topic/${t.id}`} className="systile">
         <div className="tt">{t.name}</div>
@@ -277,7 +277,7 @@ function SystemPage({ sec, systemId }: { sec: (typeof SECTIONS)[number]; systemI
       <input className="input" placeholder="Search this system" value={q} onChange={e => setQ(e.target.value)} aria-label="Search" />
       {topics.length > 12
         ? <div className="list">{topics.map(t => <Row key={t.id} to={`/read/topic/${t.id}`} title={t.name}
-            sub={[counts.qaN[t.id] && `${counts.qaN[t.id]} Q&As`, counts.nN[t.id] && `${counts.nN[t.id]} MRCP notes`, t.authored && 'notes'].filter(Boolean).join(' · ') || undefined} right={<PrPill pr={t.pr} />} />)}</div>
+            sub={[counts.qaN[t.id] && pl(counts.qaN[t.id], 'Q&A'), counts.nN[t.id] && pl(counts.nN[t.id], 'MRCP note'), t.authored && 'notes'].filter(Boolean).join(' · ') || undefined} right={<PrPill pr={t.pr} />} />)}</div>
         : <div className="tiles">{topics.map(card)}</div>}
       {!topics.length && <div className="empty">No topics match.</div>}
       {groups === null ? <div className="small muted">Loading more Q&amp;As…</div> : shownGroups.length > 0 && (

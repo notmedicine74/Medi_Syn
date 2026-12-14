@@ -48,6 +48,8 @@ export function Md({ md, className = 'read' }: { md: string; className?: string 
   return <div className={className} dangerouslySetInnerHTML={{ __html: mdToHtml(md) }} />
 }
 
+export const pl = (n: number, one: string, many = one + 's') => `${n} ${n === 1 ? one : many}`
+
 export const PrPill = ({ pr }: { pr: Priority }) => <span className={`pill pr-${pr}`}>{PR_LABEL[pr]}</span>
 
 export function Back({ to, label = 'Back' }: { to?: string; label?: string }) {

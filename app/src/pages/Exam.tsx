@@ -103,10 +103,10 @@ export default function Exam() {
     <div className="page">
       <h1 className="title">RESULT</h1>
       <div className="card" style={{ textAlign: 'center' }}>
-        <div style={{ font: '400 52px/1 var(--display)', color: pct >= 60 ? 'var(--okt)' : 'var(--err)' }}>{pct}%</div>
+        <div className="num xl" style={{ color: pct >= 60 ? 'var(--okt)' : 'var(--err)' }}>{pct}%</div>
         <div className="muted">{got} / {of} · {pct >= 60 ? `would pass by ${pct - 60} points` : `${60 - pct} points short of the 60% pass line`}</div>
       </div>
-      <div className="list">{items.map((it, k) => <Link key={k} className="row" to={`/topic/${it.t.id}`}><span className="grow"><span className="t" style={{ fontSize: 15 }}>{it.t.name}</span><span className="s">{marks[k]?.got}/{marks[k]?.of}</span></span><PrPill pr={it.q.priority} /></Link>)}</div>
+      <div className="list">{items.map((it, k) => <Link key={k} className="row" to={`/topic/${it.t.id}`}><span className="grow"><span className="t">{it.t.name}</span><span className="s">{marks[k]?.got}/{marks[k]?.of}</span></span><PrPill pr={it.q.priority} /></Link>)}</div>
       <div className="btns"><button className="btn" onClick={() => setPhase('setup')}>New mock</button></div>
     </div>
   )

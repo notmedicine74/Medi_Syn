@@ -51,6 +51,7 @@ export default function Written() {
   return (
     <div className="page">
       <div className="head"><Back to={`/topic/${id}`} label={t.name} /><span className="small muted">{revealed ? 'Self-marking' : `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`}</span></div>
+      <h1 className="sr-only">Written study: {t.name}</h1>
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
         <div className="stat"><span className="kicker">Written study · {saq ? `${total} marks` : 'past question'}</span><PrPill pr={q.priority} /></div>
         <div className="q">{q.text}</div>
@@ -76,7 +77,7 @@ export default function Written() {
         {!saq && topic && <details className="card box" open><summary className="sechead" style={{ margin: 0 }}>Topic notes ›</summary>{topic.notes.map((s, k) => <div key={k}><b className="kicker">{s.h}</b><Md md={s.md} /></div>)}</details>}
         {!saq && <div className="card"><div className="stat"><span>Your mark</span><b>{self} / 10</b></div><input type="range" min={0} max={10} step={0.5} value={self} onChange={e => setSelf(+e.target.value)} style={{ width: '100%', accentColor: 'var(--rose)' }} aria-label="Self mark" /></div>}
         <div className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span><span className="small muted">Your mark</span><br /><span style={{ font: '400 32px/1 var(--display)' }}>{got}</span><span className="muted"> / {total}</span></span>
+          <span><span className="small muted">Your mark</span><br /><span className="num" style={{ color: 'var(--ink)' }}>{got}</span><span className="muted"> / {total}</span></span>
           <span className="small muted" style={{ textAlign: 'right' }}>{topic?.sources?.[0] ? `${topic.sources[0].book}, ${topic.sources[0].page || 'p. ?'}` : ''}</span>
         </div>
         <div className="btns"><button className="btn" onClick={save}>Save and next</button><Link className="btn ghost" to={`/topic/${id}`}>Topic</Link></div>

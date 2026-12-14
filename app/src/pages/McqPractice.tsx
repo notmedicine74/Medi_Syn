@@ -68,7 +68,7 @@ export default function McqPractice() {
   return (
     <div className="page">
       <Back to="/practice" label="Practice" />
-      {empty ? <div className="empty"><Mascot pose="empty" h={130} /><div>No questions match these choices. Try widening the filters.</div></div>
+      {empty ? <div className="empty"><h1 className="sr-only">MCQ practice</h1><Mascot pose="empty" h={130} /><div>No questions match these choices. Try widening the filters.</div></div>
         : <Scene id="written" title="MCQ" sub="Single best answer and true/false" />}
       {err && <div className="empty">Could not load the MCQ bank.</div>}
       {!bank && !err && <div className="empty">Loading…</div>}
@@ -130,8 +130,9 @@ function ExamRunner({ items, onExit }: { items: BankMcq[]; onExit: () => void })
     const pct = Math.round(100 * got / (of || 1))
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <h1 className="title">MCQ RESULT</h1>
         <div className="card" style={{ textAlign: 'center' }}>
-          <b>{got} / {of} · {pct}%</b>
+          <b className="num lg" style={{ color: "var(--ink)" }}>{got} / {of} · {pct}%</b>
           <div className="small muted">{pct >= line ? 'Above' : 'Below'} the {line}% line</div>
           <div className="chips" style={{ justifyContent: 'center', marginTop: 8 }}>
             <button className={`chip ${line === 70 ? 'on' : ''}`} onClick={() => setLine(70)}>FCPS 70%</button>
@@ -160,6 +161,7 @@ function ExamRunner({ items, onExit }: { items: BankMcq[]; onExit: () => void })
   const set = (x: Ans) => setAns(p => p.map((v, k) => k === i ? x : v))
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+      <h1 className="sr-only">MCQ practice</h1>
       <div className="stat"><span className="kicker">{m.type === 'SBA' ? 'Single best answer' : 'Multiple true/false'} · {i + 1} of {items.length}</span><b style={{ color: left < 60 ? 'var(--err)' : undefined }}>{fmt(Math.max(left, 0))}</b></div>
       <div className="mcqpal">{items.map((_, k) => <button key={k} className={`${answered(k) ? 'done' : ''} ${flags[k] ? 'flag' : ''} ${k === i ? 'cur' : ''}`} onClick={() => setI(k)}>{k + 1}</button>)}</div>
       <Md md={m.stem} className="read q" />

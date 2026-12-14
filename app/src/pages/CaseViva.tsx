@@ -41,7 +41,7 @@ export default function CaseViva() {
   if (done) return (
     <div className="page"><Back to="/practice" label="Practice" />
       <h1 className="title">CASE DONE</h1>
-      <div className="card" style={{ textAlign: 'center' }}><div style={{ font: '400 44px/1 var(--display)' }}>{tally.got}/{tally.of}</div><div className="muted">questions you could answer</div></div>
+      <div className="card" style={{ textAlign: 'center' }}><div className="num lg" style={{ color: 'var(--ink)' }}>{tally.got}/{tally.of}</div><div className="muted">questions you could answer</div></div>
       <div className="btns"><button className="btn" onClick={() => { setI(0); setTally({ got: 0, of: 0 }) }}>Run again</button><Link className="btn ghost" to="/cards">Review cards</Link></div>
     </div>)
 
@@ -52,7 +52,7 @@ export default function CaseViva() {
       <div className="track"><i style={{ width: `${(100 * i) / items.length}%`, background: 'var(--rose)' }} /></div>
       <div className="small muted">{it.sec.title} · {TAG_LABEL[it.tag] || it.tag}</div>
       <div style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-        <span style={{ width: 38, height: 38, borderRadius: 19, background: 'var(--plum)', color: '#fff', display: 'grid', placeItems: 'center', font: '600 13px var(--ui)', flexShrink: 0 }}>EX</span>
+        <span className="avatar">EX</span>
         <div className="card" style={{ borderRadius: '4px 16px 16px 16px', flex: 1 }}><div className="q" style={{ fontSize: 18 }}>{it.q}</div></div>
       </div>
       {!shown ? <button className="btn" onClick={() => setShown(true)}>I've answered out loud</button> : <>

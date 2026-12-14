@@ -39,7 +39,7 @@ export default function TopicPage() {
 
   async function addAllCards() {
     for (const [k, c] of (topic?.cards || []).entries()) await addCard({ id: `t:${id}:${k}`, topicId: id, front: c.f, back: c.b, source: 'topic' })
-    toast(`${topic?.cards?.length || 0} cards added to Anki mode`)
+    toast(`${(topic?.cards?.length || 0) === 1 ? '1 card' : `${topic?.cards?.length || 0} cards`} added to Anki mode`)
   }
   async function saveNote() { await db.notes.put({ id: `note:${id}`, topicId: id, text: draft ?? '', updated: Date.now() }); setDraft(null); toast('Note saved') }
 
@@ -90,24 +90,24 @@ export default function TopicPage() {
       {tab === 'past' && <div className="list">
         {t.qs.map(q => { const b = best(q.n); return (
           <Link key={q.n} to={`/write/${id}/${q.n}`} className="row" style={{ alignItems: 'flex-start' }}>
-            <span className="grow"><span className="read" style={{ whiteSpace: 'pre-wrap', fontSize: 15.5 }}>{q.text}</span>
+            <span className="grow"><span className="read" style={{ whiteSpace: 'pre-wrap' }}>{q.text}</span>
               <span className="yrs">Asked {q.times}× · {q.years.join(', ')}</span></span>
             <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 6 }}><PrPill pr={q.priority} />{b && <span className="small" style={{ color: 'var(--okt)' }}>{b.score}/{b.of}</span>}</span>
           </Link>) })}
       </div>}
 
       {tab === 'viva' && <>
-        {topic?.viva?.length ? <Link className="btn" to={`/viva/${id}`}>Start viva chain · {topic.viva.length} questions</Link>
+        {topic?.viva?.length ? <Link className="btn" to={`/viva/${id}`}>Start viva chain · {topic.viva.length === 1 ? '1 question' : `${topic.viva.length} questions`}</Link>
           : <div className="card read">The viva chain for this topic is not written yet.</div>}
         {caseItems.length > 0 && <><h2 className="sec">Asked in long and short cases</h2>
           <div className="list">{caseItems.map((it, k) => (
-            <Link key={k} to={`/case/${it.c.id}`} className="row"><span className="grow"><span className="read" style={{ fontSize: 15.5 }}>{it.q}</span><span className="s">{TAG_LABEL[it.tag] || it.tag} · {it.c.t}</span></span></Link>))}</div></>}
+            <Link key={k} to={`/case/${it.c.id}`} className="row"><span className="grow"><span className="read">{it.q}</span><span className="s">{TAG_LABEL[it.tag] || it.tag} · {it.c.t}</span></span></Link>))}</div></>}
       </>}
 
       {tab === 'mcq' && (topic ? <McqPlayer key={lens} items={mcqs} topicId={id} /> : <div className="empty">MCQs arrive with this topic's notes.</div>)}
 
       {tab === 'cards' && (topic?.cards?.length ? <>
-        <button className="btn" onClick={addAllCards}>Add {topic.cards.length} cards to Anki mode</button>
+        <button className="btn" onClick={addAllCards}>Add {topic.cards.length === 1 ? '1 card' : `${topic.cards.length} cards`} to Anki mode</button>
         <div className="list">{topic.cards.map((c, k) => <div className="row" key={k}><span className="grow"><span className="read" style={{ fontWeight: 700 }}>{c.f}</span><span className="read small" style={{ color: 'var(--char)' }}>{c.b}</span></span></div>)}</div>
       </> : <div className="empty">Cards arrive with this topic's notes.</div>)}
 

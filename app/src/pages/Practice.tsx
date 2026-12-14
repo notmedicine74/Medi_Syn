@@ -34,7 +34,7 @@ export default function Practice() {
   if (!mode) {
     const status: Record<Mode, string> = {
       written: `${nf(done.size)} of ${nf(all.length)} past Qs done`,
-      viva: `${authored.length} viva chain${authored.length === 1 ? '' : 's'}`,
+      viva: `${core.cases.reduce((a, s) => a + s.cases.reduce((b, c) => b + c.sec.reduce((x, y) => x + y.items.filter(i => i.tag === 'V').length, 0), 0), 0)} examiner viva questions`,
       long: `${nCases} cases`,
       short: `${core.cases.reduce((a, s) => a + s.cases.reduce((b, c) => b + shortN(c), 0), 0)} short-case questions`,
       osce: 'Coming soon',
@@ -54,10 +54,10 @@ export default function Practice() {
           <Link to="/practice/mcq" className="tilecard">
             <Scene id="written" small />
             <div className="tt">MCQ quiz</div>
-            <div className="ts">{nMcq == null ? 'Single best answer and true/false' : `${nf(nMcq)} questions`}</div>
+            <div className="ts">{nMcq == null ? 'Single best answer and true/false' : `${nf(nMcq)} ${nMcq === 1 ? 'question' : 'questions'}`}</div>
           </Link>
           <Link to="/practice/cards" className="tilecard">
-            <div style={{ width: '100%', aspectRatio: '4 / 3', background: 'var(--soft)', borderRadius: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', font: '400 44px var(--display)', color: 'var(--rose)' }}>{nf(dueCards)}</div>
+            <div className="num lg" style={{ width: '100%', aspectRatio: '4 / 3', background: 'var(--soft)', borderRadius: 12, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{nf(dueCards)}</div>
             <div className="tt">Cards</div>
             <div className="ts">{nf(dueCards)} due</div>
           </Link>

@@ -43,7 +43,7 @@ export default function Viva() {
         <Back to={`/topic/${id}`} label={t?.name} />
         <h1 className="title">VIVA DONE</h1>
         <div className="card" style={{ textAlign: 'center' }}>
-          <div style={{ font: '400 48px/1 var(--display)', color: pct >= 60 ? 'var(--okt)' : 'var(--rose)' }}>{pct}%</div>
+          <div className="num lg" style={{ color: pct >= 60 ? 'var(--okt)' : 'var(--rose)' }}>{pct}%</div>
           <div className="muted">{tally.got} of {tally.of} expected points · about {Math.round((pct / 100) * 30)}/30 on a BMDC oral board</div>
           <div className="small muted" style={{ marginTop: 6 }}>{tally.blanked} blanked · missed points are now flashcards</div>
         </div>
@@ -55,12 +55,13 @@ export default function Viva() {
   return (
     <div className="page">
       <div className="head"><Back to={`/topic/${id}`} label={t?.name} /><span className="small muted">Board style · {tally.got}/{tally.of}</span></div>
+      <h1 className="sr-only">Viva: {t?.name}</h1>
       <div style={{ display: 'grid', gridTemplateColumns: `repeat(${chain.length}, 1fr)`, gap: 4 }} aria-label={`Question ${i + 1} of ${chain.length}`}>
         {chain.map((_, k) => <span key={k} style={{ height: 6, borderRadius: 3, background: k < i ? 'var(--rose)' : k === i ? 'var(--plum)' : 'var(--line)' }} />)}
       </div>
       <div className="small muted">Level {node.lvl} of 5 · question {i + 1} of {chain.length}</div>
       <div style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-        <span style={{ width: 38, height: 38, borderRadius: 19, background: 'var(--plum)', color: '#fff', display: 'grid', placeItems: 'center', font: '600 13px var(--ui)', flexShrink: 0 }}>EX</span>
+        <span className="avatar">EX</span>
         <div className="card" style={{ borderRadius: '4px 16px 16px 16px', flex: 1 }}><div className="small muted">Examiner</div><div className="q" style={{ fontSize: 18 }}>{node.q}</div></div>
       </div>
       {!shown ? <>

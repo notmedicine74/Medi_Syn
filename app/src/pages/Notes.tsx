@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { EXAM_LABEL, loadCrosswalk, loadNotesIndex, loadNotesSubject, type NotesLib, type NotesSubject } from '../lib/content'
 import { db } from '../lib/db'
 import { useCore, useFlag } from '../lib/hooks'
-import { Back, Md, Row, Icon } from '../components/ui'
+import { Back, Md, Row, Icon, pl } from '../components/ui'
 import { InkLayer } from '../components/Ink'
 
 function useNotesIndex() {
@@ -23,7 +23,7 @@ export function NotesHome() {
       {libs.map(l => (
         <section key={l.id} style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           <h2 className="sec">{l.title} <span className="pill tag">{EXAM_LABEL[l.exam] || l.exam}</span></h2>
-          <div className="list">{l.subjects.map(s => <Row key={s.slug} to={`/notes/${l.id}/${s.slug}`} tile={Icon.book} title={s.name} sub={`${s.topics.length} topics`} />)}</div>
+          <div className="list">{l.subjects.map(s => <Row key={s.slug} to={`/notes/${l.id}/${s.slug}`} tile={Icon.book} title={s.name} sub={pl(s.topics.length, 'topic')} />)}</div>
           <div className="src">{l.credit}</div>
         </section>
       ))}
@@ -48,8 +48,8 @@ export function NotesSubjectPage() {
       <div><div className="kicker">{lib.title} · {EXAM_LABEL[lib.exam] || lib.exam}</div><h1 className="title">{sub.name.toUpperCase()}</h1></div>
       <div className="stat"><span className="small muted">{done.size} of {sub.topics.length} read</span></div>
       <div className="track"><i style={{ width: `${(100 * done.size) / sub.topics.length}%`, background: 'var(--rose)' }} /></div>
-      <input className="input" placeholder={`Search ${sub.topics.length} topics`} value={q} onChange={e => setQ(e.target.value)} />
-      <div className="list">{list.map(t => <Row key={t.n} to={`/notes/${src}/${slug}/${t.n}`} title={<>{t.title}{done.has(`read:${src}:${slug}:${t.n}`) && <span style={{ color: 'var(--ok)', marginLeft: 6 }}>●</span>}</>} />)}</div>
+      <input className="input" placeholder={`Search ${pl(sub.topics.length, 'topic')}`} value={q} onChange={e => setQ(e.target.value)} />
+      <div className="list">{list.map(t => <Row key={t.n} to={`/notes/${src}/${slug}/${t.n}`} title={<>{t.title}{done.has(`read:${src}:${slug}:${t.n}`) && <span style={{ color: 'var(--okt)', marginLeft: 6 }}>●</span>}</>} />)}</div>
       <div className="src">{lib.credit}</div>
     </div>
   )

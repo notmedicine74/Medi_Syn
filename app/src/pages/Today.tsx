@@ -5,7 +5,7 @@ import { db } from '../lib/db'
 import { useCore, useSetting } from '../lib/hooks'
 import { readiness } from '../lib/stats'
 import { loadNotesIndex, type NotesLib } from '../lib/content'
-import { Icon, Row, PrPill } from '../components/ui'
+import { Icon, Row, PrPill, pl } from '../components/ui'
 import { Mascot } from '../components/Mascot'
 
 
@@ -66,7 +66,7 @@ export default function Today() {
         <div style={{ flex: 1, minWidth: 0 }}>
           <div className="brand">MEDI <b>SYN</b></div>
           <div className="small muted" style={{ marginTop: 6 }}>{date}</div>
-          <h1 className="title" style={{ fontSize: 30 }}>{greet.toUpperCase()}</h1>
+          <h1 className="title">{greet.toUpperCase()}</h1>
           <div className="small muted">Prescribe yourself a MediSyn.</div>
         </div>
         <Mascot pose="home_greeting" h={120} eager />
@@ -79,14 +79,14 @@ export default function Today() {
             {days == null ? 'Set exam date' : days >= 0 ? `${days} days left` : 'Exam passed'}
           </Link>
         </div>
-        <div className="big">{covered} of {core?.topics.length ?? 230} topics started</div>
+        <div className="big">{covered} of {pl(core?.topics.length ?? 230, 'topic')} started</div>
         <div className="track"><i style={{ width: `${core ? (100 * covered) / core.topics.length : 0}%` }} /></div>
       </div>
 
       <div className="grid2" style={{ gridTemplateColumns: 'repeat(4, minmax(0,1fr))' }}>
         {[[String(streak), streak === 1 ? 'day streak' : 'day streak'], [String(todayCount), 'done today'], [String(due), 'cards due'], [`${notesRead}`, 'notes read']].map(([n, l]) => (
           <div className="card tight" key={l} style={{ textAlign: 'center', padding: '10px 4px' }}>
-            <div style={{ font: '400 24px/1 var(--display)', color: 'var(--rose)' }}>{n}</div>
+            <div className="num">{n}</div>
             <div className="small muted" style={{ lineHeight: 1.2, marginTop: 4 }}>{l}</div>
           </div>))}
       </div>
@@ -98,7 +98,7 @@ export default function Today() {
 
       <h2 className="sec">Today's plan</h2>
       <div className="list">
-        {due > 0 && <Row to="/cards" tile={Icon.cards} tileClass="cream" title={`${due} cards due`} sub="Do these first" />}
+        {due > 0 && <Row to="/cards" tile={Icon.cards} tileClass="cream" title={`${pl(due, 'card')} due`} sub="Do these first" />}
         {nextViva && <Row to={`/viva/${nextViva.id}`} tile={Icon.viva} title={`Viva: ${nextViva.name}`} sub="Viva chain · level 1 to 5" />}
         {nextWrite && <Row to={`/write/${nextWrite.t.id}/${nextWrite.q.n}`} tile={Icon.pen} title={`Written: ${nextWrite.t.name}`} sub={<>Past question · asked {nextWrite.q.times}× · <PrPill pr={nextWrite.q.priority} /></>} />}
         {nextCase && <Row to={`/case/${nextCase.id}`} tile={Icon.person} title={`Long case: ${nextCase.t}`} sub="Examiner questions" />}

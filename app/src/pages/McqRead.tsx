@@ -1,9 +1,11 @@
+import '../qa.css'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useCore } from '../lib/hooks'
 import { Back } from '../components/ui'
 import { Mascot, Scene } from '../components/Mascot'
 import type { SceneId } from '../components/Mascot'
+import { sitting } from './Read'
 import { InkLayer } from '../components/Ink'
 import { loadBank } from './McqPractice'
 import type { BankMcq } from './McqPractice'
@@ -36,7 +38,7 @@ function Home({ all }: { all: M[] }) {
   return (
     <div className="page">
       <div className="kicker">Read and revise</div>
-      <h1>MCQ</h1>
+      <h1 className="title">MCQ</h1>
       <div className="tiles">
         {SECS.map(s => {
           const n = all.filter(m => m.section === s.id).length
@@ -59,7 +61,7 @@ function Sec({ sec, items }: { sec: typeof SECS[0]; items: M[] }) {
   const counts = useMemo(() => { const c: Record<string, number> = {}; items.forEach(m => { const k = m.system || 'other'; c[k] = (c[k] || 0) + 1 }); return c }, [items])
   if (!items.length) return (
     <div className="page"><Back to="/mcq" />
-      <h1>{sec.title}</h1>
+      <h1 className="title">{sec.title}</h1>
       <div className="empty-m"><Mascot pose="empty" h={130} /><p>MCQs for this exam are coming. Send the files and they will appear here.</p></div>
     </div>
   )
@@ -102,7 +104,7 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
   useEffect(() => setN(30), [q, type, du])
   return (
     <div className="page"><Back to={`/mcq/${sec.id}`} />
-      <h1>{name}</h1>
+      <h1 className="title">{name}</h1>
       <div className="mq-ctl">
         <input placeholder="Search MCQs" value={q} onChange={e => setQ(e.target.value)} />
         <button className="btn" onClick={() => setShow(!show)}>{show ? 'Hide answers' : 'Show answers'}</button>
@@ -116,12 +118,12 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
         {list.slice(0, n).map(m => {
           const sh = show || open[m.id]
           return (
-            <div key={m.id} className="card mq">
+            <div key={m.id} className="mqc">
               <p className="mq-stem">{m.stem}</p>
               {m.type === 'SBA'
                 ? (m.opts || []).map((o, i) => (
                   <div key={i}>
-                    <div className={`mq-o ${sh && o.ok ? 'ok' : ''}`}><span className="mq-l">{L[i]}</span><span>{o.t}</span>{sh && o.ok && <span className="mq-tick">✓</span>}</div>
+                    <div className={`mq-o ${sh && o.ok ? 'ok' : ''}`}><span className="mq-l">{L[i]}</span><span>{o.t}</span>{sh && o.ok && <span className="mq-tick">Correct</span>}</div>
                     {sh && o.why && <div className="mq-why">{o.why}</div>}
                   </div>))
                 : (m.items || []).map((o, i) => (
@@ -131,11 +133,12 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
                     {sh && o.why && <div className="mq-why">{o.why}</div>}
                   </div>))}
               {sh && m.flip && <div className="mq-why" style={{ marginLeft: 0 }}>{m.flip}</div>}
-              {!show && !open[m.id] && <button className="btn" onClick={() => setOpen({ ...open, [m.id]: true })}>Show answer</button>}
+              {!show && !open[m.id] && <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: true })}>Show answer</button>}
               {((m.du && m.du.length > 0) || m.topic) && (
-                <div className="chips" style={{ marginTop: 8 }}>
-                  {(m.du || []).map(d => <span key={d} className="pill">{d}</span>)}
-                  {m.topic && <Link className="chip" to={`/read/topic/${m.topic}`}>{topics.get(m.topic) || m.topic}</Link>}
+                <div className="qa-top" style={{ marginTop: 4 }}>
+                  {m.du && m.du.length > 0 && <span className="qa-du">DU</span>}
+                  {(m.du || []).filter(d => d !== 'DU').map(d => <span key={d} className="qa-sit">{sitting(d)}</span>)}
+                  {m.topic && <Link className="qa-topics" style={{ display: 'inline-flex', fontFamily: 'var(--ui)', fontSize: 12, color: 'var(--plum)', border: '1px solid var(--line)', borderRadius: 999, padding: '3px 10px', textDecoration: 'none' }} to={`/read/topic/${m.topic}`}>{topics.get(m.topic) || m.topic}</Link>}
                 </div>)}
             </div>
           )

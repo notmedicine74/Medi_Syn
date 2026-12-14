@@ -37,7 +37,7 @@ export default function Search() {
       <div className="list">
         {res.map(r => (
           <Link key={r.id} to={r.to as string} className="row" style={{ alignItems: 'flex-start' }}>
-            <span className="grow"><span className="s">{r.kind as string} · {r.title as string}</span><span className="read" style={{ fontSize: 15 }}>{(r.text as string).slice(0, 220)}</span></span>
+            <span className="grow"><span className="s">{r.kind as string} · {r.title as string}</span><span className="read">{(r.text as string).slice(0, 220)}</span></span>
           </Link>))}
         {q.trim().length > 1 && !res.length && <div className="row"><span className="grow s">No results.</span></div>}
       </div>

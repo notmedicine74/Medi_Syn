@@ -40,11 +40,11 @@ export default function More() {
 
       <h2 className="sec">By system</h2>
       <div className="list">{bySystem.map(({ s, n, total, pct }) => (
-        <div className="row" key={s.id}><span className="grow"><span className="t" style={{ fontSize: 15 }}>{s.name}</span><span className="s">{s.paper === 'P1' ? 'Paper I' : 'Paper II'} · {n}/{total} topics started</span></span><b className="small">{n ? `${pct}%` : '—'}</b></div>))}</div>
+        <div className="row" key={s.id}><span className="grow"><span className="t">{s.name}</span><span className="s">{s.paper === 'P1' ? 'Paper I' : 'Paper II'} · {n}/{total} topics started</span></span><b className="small">{n ? `${pct}%` : '—'}</b></div>))}</div>
 
       <h2 className="sec">Error notebook</h2>
       <div className="list">
-        {misses.map(a => <Link key={a.id} className="row" to={`/topic/${a.topicId}`}><span className="grow"><span className="t" style={{ fontSize: 15 }}>{name(a.topicId)}</span><span className="s">{a.kind.toUpperCase()} · {a.score}/{a.of}{a.confidence === 'sure' ? ' · sure but wrong' : ''} · {new Date(a.at).toLocaleDateString('en-GB')}</span></span></Link>)}
+        {misses.map(a => <Link key={a.id} className="row" to={`/topic/${a.topicId}`}><span className="grow"><span className="t">{name(a.topicId)}</span><span className="s">{a.kind.toUpperCase()} · {a.score}/{a.of}{a.confidence === 'sure' ? ' · sure but wrong' : ''} · {new Date(a.at).toLocaleDateString('en-GB')}</span></span></Link>)}
         {!misses.length && <div className="row"><span className="grow s">Misses land here automatically.</span></div>}
       </div>
 

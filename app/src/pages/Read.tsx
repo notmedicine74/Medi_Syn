@@ -1,3 +1,4 @@
+import '../qa.css'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useCore, useFlag, useSetting, useTopic } from '../lib/hooks'
@@ -8,21 +9,46 @@ import { Back, Md, PrPill } from '../components/ui'
 import { InkLayer } from '../components/Ink'
 import { cleanHtml, cleanSvg } from '../lib/md'
 
-export function QaCard({ qa, hideAll }: { qa: QaItem; hideAll: boolean }) {
+const MON: Record<string, string> = { J: 'Jan', M: 'May', N: 'Nov' }
+export function sitting(t: string) {
+  const m = /^(\d{2})([JMN])$/.exec(t)
+  return m ? `${MON[m[2]]} 20${m[1]}` : t
+}
+function prep(html: string) {
+  return cleanHtml(html)
+    .replace(/<(p|li)(\s[^>]*)?>(\s*)<b>([^<]{1,45}:)\s*<\/b>/g, '<$1>$3<b class="qa-lbl">$4</b>')
+    .replace(/<table/g, '<div class="tw"><table').replace(/<\/table>/g, '</table></div>')
+}
+
+export function QaCard({ qa, hideAll, n }: { qa: QaItem; hideAll: boolean; n?: number }) {
   const core = useCore()
   const nameOf = (id: string) => core?.topics.find(t => t.id === id)?.name || id
   const [hid, setHid] = useState<boolean | null>(null)
+  const [full, setFull] = useState(false)
   const hidden = hid ?? hideAll
   useEffect(() => { setHid(null) }, [hideAll])
   const du = qa.tags.filter(t => t !== 'DU')
+  const isDu = qa.tags.includes('DU')
+  const html = useMemo(() => hidden ? '' : prep(qa.a), [hidden, qa.a])
+  const long = qa.a.length > 1200
   return (
-    <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-      <div>{qa.q.map((x, i) => <div key={i} className="read" style={{ fontWeight: 700, fontSize: 16.5 }}>{x}</div>)}</div>
-      {qa.tags.includes('DU') && <div className="chips"><span className="pill tag">DU</span>{du.map(t => <span key={t} className="pill tag">{t}</span>)}</div>}
-      {qa.topics.length > 0 && <div className="chips">{qa.topics.map(id => <Link key={id} className="chip" to={`/read/topic/${id}`}>{nameOf(id)}</Link>)}</div>}
-      {!hidden && <div className="read" dangerouslySetInnerHTML={{ __html: cleanHtml(qa.a) }} />}
-      <div className="btns"><button className="btn sm" onClick={() => setHid(!hidden)}>{hidden ? 'Show answer' : 'Hide answer'}</button></div>
-    </div>
+    <article className="qa-card">
+      <div className="qa-top">
+        {n != null && <span className="qa-num">Q {n}</span>}
+        {isDu && <span className="qa-du">DU</span>}
+        {du.map(t => <span key={t} className="qa-sit">{sitting(t)}</span>)}
+      </div>
+      <h3 className="qa-q">{qa.q[0]}</h3>
+      {qa.q.slice(1).map((x, i) => <p key={i} className="qa-also"><b>Also asked as:</b>{x}</p>)}
+      {hidden
+        ? <button className="qa-show" onClick={() => setHid(false)}>Show answer</button>
+        : <div className="qa-ans">
+          <div className="qa-ah"><span>Answer</span><button className="qa-txt" onClick={() => setHid(true)}>Hide</button></div>
+          <div className={`qa-body ${long && !full ? 'clamp' : ''}`} dangerouslySetInnerHTML={{ __html: html }} />
+          {long && <button className="qa-more" aria-expanded={full} onClick={() => setFull(!full)}>{full ? 'Show less' : 'Read full answer'}</button>}
+        </div>}
+      {qa.topics.length > 0 && <div className="qa-topics">{qa.topics.map(id => <Link key={id} to={`/read/topic/${id}`}>{nameOf(id)}</Link>)}</div>}
+    </article>
   )
 }
 
@@ -70,8 +96,8 @@ export function QaChapter() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {visible.map(s => (
             <section key={s.i} id={`qs-${s.i}`} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              <h2 className="sec">{s.h}</h2>
-              {s.qa.map(x => <QaCard key={x.id} qa={x} hideAll={hideAll} />)}
+              <h2 className="qa-h"><span>{s.h}</span><small>{s.qa.length} question{s.qa.length === 1 ? '' : 's'}</small></h2>
+              {s.qa.map((x, k) => <QaCard key={x.id} qa={x} hideAll={hideAll} n={k + 1} />)}
             </section>
           ))}
           {!filtering && shown < secs.length && <button className="btn" onClick={() => setShown(shown + 3)}>Show more sections ({secs.length - shown} left)</button>}

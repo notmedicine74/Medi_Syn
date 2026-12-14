@@ -54,7 +54,7 @@ export function Scene({ id, title, sub, small = false }: { id: SceneId; title?: 
     <div className={`scene ${small ? 'small' : ''}`} style={{ aspectRatio: footer ? '16 / 9' : small ? '4 / 3' : '4 / 3' }}>
       <img src={`./mascot/scenes/${SCENES[id]}`} width={footer ? 1344 : 1152} height={footer ? 756 : 864} alt="" loading="lazy" decoding="async"
         style={{ objectPosition: small ? 'left center' : footer ? 'right bottom' : 'center' }} />
-      {title && <div className="scene-text"><div className="scene-title">{title}</div>{sub && <div className="scene-sub">{sub}</div>}</div>}
+      {title && <div className="scene-text">{small ? <div className="scene-title">{title}</div> : <h1 className="scene-title">{title}</h1>}{sub && <p className="scene-sub">{sub}</p>}</div>}
     </div>
   )
 }
