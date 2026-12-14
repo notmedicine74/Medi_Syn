@@ -21,6 +21,7 @@ export default function Practice() {
   const [nMcq, setNMcq] = useState<number | null>(null)
   useEffect(() => { loadBank().then(b => setNMcq(b.length)).catch(() => {}) }, [])
   const attempts = useLiveQuery(() => db.attempts.toArray(), []) || []
+  const dueCards = useLiveQuery(() => db.cards.filter(x => !x.suspended && x.due <= Date.now()).count(), []) ?? 0
   if (!core) return <div className="page"><div className="empty">Loading…</div></div>
 
   const done = new Set(attempts.filter(a => a.kind === 'saq').map(a => a.ref))
@@ -52,8 +53,13 @@ export default function Practice() {
           ))}
           <Link to="/practice/mcq" className="tilecard">
             <Scene id="written" small />
-            <div className="tt">MCQ</div>
+            <div className="tt">MCQ quiz</div>
             <div className="ts">{nMcq == null ? 'Single best answer and true/false' : `${nf(nMcq)} questions`}</div>
+          </Link>
+          <Link to="/practice/cards" className="tilecard">
+            <div style={{ width: '100%', aspectRatio: '4 / 3', background: 'var(--soft)', borderRadius: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', font: '400 44px var(--display)', color: 'var(--rose)' }}>{nf(dueCards)}</div>
+            <div className="tt">Cards</div>
+            <div className="ts">{nf(dueCards)} due</div>
           </Link>
         </div>
       </div>

@@ -11,6 +11,7 @@ import Written from './pages/Written'
 import Practice from './pages/Practice'
 import Viva from './pages/Viva'
 import CaseViva from './pages/CaseViva'
+import McqRead from './pages/McqRead'
 import Cards from './pages/Cards'
 import More from './pages/More'
 import Search from './pages/Search'
@@ -40,6 +41,10 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/read/topic/:id" element={<TopicRead />} />
           <Route path="/write/:id/:n" element={<Written />} />
           <Route path="/practice" element={<Practice />} />
+          <Route path="/mcq" element={<McqRead />} />
+          <Route path="/mcq/:section" element={<McqRead />} />
+          <Route path="/mcq/:section/:group" element={<McqRead />} />
+          <Route path="/practice/cards" element={<Cards />} />
           <Route path="/practice/mcq" element={<McqPractice />} />
           <Route path="/practice/:mode" element={<Practice />} />
           <Route path="/viva/:id" element={<Viva />} />

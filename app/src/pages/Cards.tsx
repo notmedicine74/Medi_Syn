@@ -4,6 +4,7 @@ import { db, type CardRow } from '../lib/db'
 import { Rating, intervalLabel, review } from '../lib/srs'
 import type { Grade } from 'ts-fsrs'
 import { Mascot, type Pose } from '../components/Mascot'
+import { Back } from '../components/ui'
 
 type Deck = 'all' | 'topic' | 'miss' | 'viva'
 const DECKS: [Deck, string][] = [['all', 'All'], ['topic', 'Topic cards'], ['miss', 'From misses'], ['viva', 'Viva answers']]
@@ -46,7 +47,8 @@ export default function Cards() {
 
   return (
     <div className="page">
-      <div className="head"><div><div className="kicker">Medi Syn cards · FSRS</div><h1 className="title">CARDS</h1></div><span className="small muted">{dueList.length} due · {filtered.length} total</span></div>
+      <Back to="/practice" label="Practice" />
+      <div className="head"><div><div className="kicker">Practice · Medi Syn cards (FSRS)</div><h1 className="title">CARDS</h1></div><span className="small muted">{dueList.length} due · {filtered.length} total</span></div>
 
       <div className="chips" role="group" aria-label="Deck filter">
         {DECKS.map(([id, label]) => <button key={id} className={`chip${deck === id ? ' on' : ''}`} aria-pressed={deck === id}

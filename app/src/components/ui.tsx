@@ -9,6 +9,7 @@ export const Icon = {
   today: <svg width="22" height="22" viewBox="0 0 24 24" {...P}><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></svg>,
   library: <svg width="22" height="22" viewBox="0 0 24 24" {...P}><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z" /></svg>,
   practice: <svg width="22" height="22" viewBox="0 0 24 24" {...P}><path d="M9 11l3 3 8-8" /><path d="M20 12v7H4V5h11" /></svg>,
+  mcq: <svg width="22" height="22" viewBox="0 0 24 24" {...P}><circle cx="5.5" cy="7" r="1.8" /><path d="M10 7h10" /><circle cx="5.5" cy="17" r="1.8" /><path d="M9 15.5l1.5 1.5 3-3M17 17h3" /></svg>,
   cards: <svg width="22" height="22" viewBox="0 0 24 24" {...P}><rect x="4" y="5" width="16" height="14" rx="2" /><path d="M4 10h16" /></svg>,
   more: <svg width="22" height="22" viewBox="0 0 24 24" {...P}><path d="M5 19V11M12 19V5M19 19v-6" /></svg>,
   viva: <svg width="19" height="19" viewBox="0 0 24 24" {...P}><path d="M4 5h16v10H9l-5 4z" /></svg>,
@@ -27,7 +28,7 @@ export function Nav() {
     { to: '/', label: 'Today', icon: Icon.today, end: true },
     { to: '/library', label: 'Library', icon: Icon.library },
     { to: '/practice', label: 'Practice', icon: Icon.practice },
-    { to: '/cards', label: 'Cards', icon: Icon.cards },
+    { to: '/mcq', label: 'MCQ', icon: Icon.mcq },
     { to: '/more', label: 'Progress', icon: Icon.more },
   ]
   return (
