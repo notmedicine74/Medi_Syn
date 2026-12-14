@@ -8,15 +8,6 @@ import { loadNotesIndex, type NotesLib } from '../lib/content'
 import { Icon, Row, PrPill } from '../components/ui'
 import { Mascot } from '../components/Mascot'
 
-const TIPS = [
-  'In a viva, open with a one-line definition, then classify. Examiners mark structure before detail.',
-  'For a written SAQ, write the headings first (definition, causes, features, investigations, management), then fill them in.',
-  'Answer out loud before you reveal viva points. Ticking what you only thought is cheating yourself.',
-  'Short cases: inspection first, then palpation, then a single most likely diagnosis with two differentials.',
-  'Do your due cards before new material. Ten minutes of reviews protects hours of earlier work.',
-  'Mark a topic "checked" only after you have compared it with your textbook page.',
-  'When you miss a must-say point, say the full answer aloud once. Spoken answers stick better for vivas.',
-]
 
 function dayKey(t: number) { const d = new Date(t); return `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}` }
 
@@ -68,7 +59,6 @@ export default function Today() {
   }
 
   const W = readiness(attempts, 'saq'), V = readiness(attempts, 'viva'), CL = readiness(attempts, 'case'), M = readiness(attempts, 'mcq')
-  const tip = TIPS[Math.floor(Date.now() / 86400000) % TIPS.length]
 
   return (
     <div className="page">
@@ -152,7 +142,6 @@ export default function Today() {
         </Link>
       </>}
 
-      <div className="callout"><div className="sechead">Study tip</div><div className="read" style={{ fontSize: 15.5 }}>{tip}</div></div>
     </div>
   )
 }
