@@ -1,47 +1,139 @@
+import { Link, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useCore } from '../lib/hooks'
 import { db } from '../lib/db'
-import { Icon, Row } from '../components/ui'
+import { Back, Icon, Row } from '../components/ui'
+import { Scene } from '../components/Mascot'
+
+const MODES = ['written', 'viva', 'long', 'short', 'osce', 'ospe'] as const
+type Mode = typeof MODES[number]
+const NAMES: Record<Mode, string> = { written: 'Written', viva: 'Viva', long: 'Long case', short: 'Short case', osce: 'OSCE', ospe: 'OSPE' }
+const nf = (n: number) => n.toLocaleString('en-US')
 
 export default function Practice() {
+  const { mode } = useParams()
   const core = useCore()
   const attempts = useLiveQuery(() => db.attempts.toArray(), []) || []
   if (!core) return <div className="page"><div className="empty">Loading…</div></div>
+
   const done = new Set(attempts.filter(a => a.kind === 'saq').map(a => a.ref))
   const all = core.topics.flatMap(t => t.qs.map(q => ({ t, q })))
-  const nextW = all.find(({ t, q }) => !done.has(`${t.id}#${q.n}`))
   const authored = core.topics.filter(t => t.authored)
   const caseDone = new Set(attempts.filter(a => a.kind === 'case').map(a => a.ref.split('#')[0]))
+  const nCases = core.cases.reduce((a, s) => a + s.cases.length, 0)
+  const shortN = (c: { sec: { items: { tag: string }[] }[] }) => c.sec.reduce((a, x) => a + x.items.filter(i => i.tag === 'S').length, 0)
 
+  if (!mode) {
+    const status: Record<Mode, string> = {
+      written: `${nf(done.size)} of ${nf(all.length)} past Qs done`,
+      viva: `${authored.length} viva chain${authored.length === 1 ? '' : 's'}`,
+      long: `${nCases} cases`,
+      short: `${core.cases.reduce((a, s) => a + s.cases.reduce((b, c) => b + shortN(c), 0), 0)} short-case questions`,
+      osce: 'Coming soon',
+      ospe: 'Coming soon',
+    }
+    return (
+      <div className="page">
+        <h1 className="title">PRACTICE</h1>
+        <div className="tiles">
+          {MODES.map(m => (
+            <Link key={m} to={`/practice/${m}`} className="tilecard">
+              <Scene id={m} small />
+              <div className="tt">{NAMES[m]}</div>
+              <div className="ts">{status[m]}</div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    )
+  }
+
+  if (!(MODES as readonly string[]).includes(mode)) {
+    return <div className="page"><Back to="/practice" label="Practice" /><div className="empty">Not found</div></div>
+  }
+  const m = mode as Mode
+  const back = <Back to="/practice" label="Practice" />
+
+  if (m === 'written') {
+    const nextW = all.find(({ t, q }) => !done.has(`${t.id}#${q.n}`))
+    return (
+      <div className="page">
+        {back}
+        <Scene id="written" title="WRITTEN" sub="Past Final Prof questions with marking points" />
+        <div className="list">
+          {nextW && <Row to={`/write/${nextW.t.id}/${nextW.q.n}`} tile={Icon.pen} title="Next past question by priority" sub={`${nextW.t.name} · ${nf(done.size)} of ${nf(all.length)} done`} />}
+          <Row to="/exam" tile={Icon.practice} title="Timed MBBS written mock" sub="Timed past questions, marked afterwards, 60% pass line" />
+          <Row to="/library/paper-1" tile={Icon.library} title="Pick a topic: Paper 1" sub="Library → topic → Past Qs" />
+          <Row to="/library/paper-2" tile={Icon.library} title="Pick a topic: Paper 2" sub="Library → topic → Past Qs" />
+        </div>
+      </div>
+    )
+  }
+
+  if (m === 'viva') {
+    return (
+      <div className="page">
+        {back}
+        <Scene id="viva" title="VIVA" sub="Examiner chains, level 1 to 5" />
+        <div className="list">
+          {authored.map(t => <Row key={t.id} to={`/viva/${t.id}`} tile={Icon.viva} title={t.name} sub="Viva chain · level 1 to 5" />)}
+          {!authored.length && <div className="row"><span className="grow s">Viva chains arrive with each topic's notes.</span></div>}
+        </div>
+        <h2 className="sec">Examiner questions from long cases</h2>
+        <div className="list">
+          {core.cases.filter(s => s.cases.length).map(s => (
+            <Row key={s.id} to={`/case/${s.cases[0].id}`} tile={Icon.person} title={s.name} sub={`${s.cases.length} case${s.cases.length === 1 ? '' : 's'} · starts with ${s.cases[0].t}`} />
+          ))}
+        </div>
+      </div>
+    )
+  }
+
+  if (m === 'long') {
+    return (
+      <div className="page">
+        {back}
+        <Scene id="long" title="LONG CASE" sub="Examiner questions for every case" />
+        {core.cases.map(s => (
+          <div className="list" key={s.id}>
+            {s.cases.map(c => { const n = c.sec.reduce((a, x) => a + x.items.length, 0); return (
+              <Row key={c.id} to={`/case/${c.id}`} tile={Icon.person} title={c.t} sub={`${s.name} · ${n} examiner questions${caseDone.has(c.id) ? ' · started' : ''}`} />) })}
+          </div>
+        ))}
+      </div>
+    )
+  }
+
+  if (m === 'short') {
+    const groups = core.cases.map(s => ({ s, cs: s.cases.map(c => ({ c, n: shortN(c) })).filter(x => x.n > 0) })).filter(g => g.cs.length)
+    return (
+      <div className="page">
+        {back}
+        <Scene id="short" title="SHORT CASE" sub="Focused examination and quick questions" />
+        {groups.map(g => (
+          <div key={g.s.id}>
+            <h2 className="sec">{g.s.name}</h2>
+            <div className="list">
+              {g.cs.map(({ c, n }) => <Row key={c.id} to={`/case/${c.id}`} tile={Icon.person} title={c.t} sub={`${n} short-case question${n === 1 ? '' : 's'}`} />)}
+            </div>
+          </div>
+        ))}
+        {!groups.length && <div className="card read small">No short-case questions yet. They will appear here as cases are tagged.</div>}
+      </div>
+    )
+  }
+
+  const osce = m === 'osce'
   return (
     <div className="page">
-      <div><div className="kicker">Study modes</div><h1 className="title">PRACTICE</h1></div>
-
-      <h2 className="sec">Written study mode</h2>
-      <div className="list">
-        {nextW && <Row to={`/write/${nextW.t.id}/${nextW.q.n}`} tile={Icon.pen} title="Next past question by priority" sub={`${nextW.t.name} · ${done.size} of ${all.length} done`} />}
-        <Row to="/library" tile={Icon.library} title="Pick a topic" sub="Library → topic → Past Qs" />
+      {back}
+      <Scene id={m} title={osce ? 'OSCE' : 'OSPE'} sub={osce ? 'Timed stations with checklists' : 'Ten stations, five marks each'} />
+      <div className="card read small">
+        {osce
+          ? 'Timed stations with marking checklists for history taking, examination, counselling and procedures.'
+          : '10 stations × 5 marks, with instruments, specimens, X-rays, ECGs and lab reports.'}
+        <div className="kicker" style={{ marginTop: 8 }}>Coming soon</div>
       </div>
-
-      <h2 className="sec">Viva study mode</h2>
-      <div className="list">
-        {authored.map(t => <Row key={t.id} to={`/viva/${t.id}`} tile={Icon.viva} title={t.name} sub="Viva chain · level 1 to 5" />)}
-        {!authored.length && <div className="row"><span className="grow s">Viva chains arrive with each topic's notes.</span></div>}
-      </div>
-
-      <h2 className="sec">Long and short cases</h2>
-      {core.cases.map(s => (
-        <div className="list" key={s.id}>
-          {s.cases.map(c => { const n = c.sec.reduce((a, x) => a + x.items.length, 0); return (
-            <Row key={c.id} to={`/case/${c.id}`} tile={Icon.person} title={c.t} sub={`${s.name} · ${n} examiner questions${caseDone.has(c.id) ? ' · started' : ''}`} />) })}
-        </div>
-      ))}
-
-      <h2 className="sec">Exam mode</h2>
-      <div className="list">
-        <Row to="/exam" tile={Icon.practice} title="MBBS written mock" sub="Timed past questions, marked afterwards, 60% pass line" />
-      </div>
-      <div className="card read small">FCPS Part-I and MD Part-1 timed MCQ papers arrive with their question packs; the data gym (ECG, X-ray, ABG) comes after.</div>
     </div>
   )
 }
