@@ -25,8 +25,9 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
-        globIgnores: ['**/*.woff', 'packs/notes/**/img/**'],
-        runtimeCaching: [{ urlPattern: /\/packs\/notes\/.*\/img\//, handler: 'CacheFirst', options: { cacheName: 'note-images', expiration: { maxEntries: 2000 } } }],
+        globIgnores: ['**/*.woff', 'packs/notes/**/img/**', 'mascot/**'],
+        additionalManifestEntries: [{ url: 'mascot/07_pose_welcome-splash_wave-rx-wink.webp', revision: '1' }, { url: 'mascot/12_error-oops.webp', revision: '1' }, { url: 'mascot/12_empty-state-shrug.webp', revision: '1' }],
+        runtimeCaching: [{ urlPattern: /\/mascot\//, handler: 'CacheFirst', options: { cacheName: 'mascot', expiration: { maxEntries: 100 } } }, { urlPattern: /\/packs\/notes\/.*\/img\//, handler: 'CacheFirst', options: { cacheName: 'note-images', expiration: { maxEntries: 2000 } } }],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),

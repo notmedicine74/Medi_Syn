@@ -31,9 +31,11 @@ createRoot(document.getElementById('root')!).render(
         <Routes>
           <Route path="/" element={<Today />} />
           <Route path="/library" element={<Library />} />
+          <Route path="/library/:section" element={<Library />} />
           <Route path="/topic/:id" element={<TopicPage />} />
           <Route path="/write/:id/:n" element={<Written />} />
           <Route path="/practice" element={<Practice />} />
+          <Route path="/practice/:mode" element={<Practice />} />
           <Route path="/viva/:id" element={<Viva />} />
           <Route path="/case/:caseId" element={<CaseViva />} />
           <Route path="/cards" element={<Cards />} />

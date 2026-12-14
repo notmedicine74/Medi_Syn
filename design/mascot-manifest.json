@@ -1,0 +1,232 @@
+{
+  "note": "Paths are relative to the web/ folder. Use the transparent WebP files in UI. Originals are in originals/.",
+  "poses": [
+    {
+      "id": "splash",
+      "file": "web/07_pose_welcome-splash_wave-rx-wink.webp",
+      "where": "Splash / first-launch welcome screen",
+      "size": "max-height 280px, centered above the app name",
+      "notes": "Winking pose. Only the splash, reminder and hero may wink."
+    },
+    {
+      "id": "onboarding_plan",
+      "file": "web/06_pose_onboarding-plan_pointing-clipboard.webp",
+      "where": "Onboarding step 1 (what the app does / your plan)",
+      "size": "max-height 240px",
+      "notes": "Points right. Mirror layout so she points at the text or next button, do NOT flip the image horizontally (the Rx patch would mirror)."
+    },
+    {
+      "id": "onboarding_goals",
+      "file": "web/08_pose_onboarding-goals_checklist-pencil.webp",
+      "where": "Onboarding step 2 (choose exam / set goals / pick year)",
+      "size": "max-height 240px",
+      "notes": ""
+    },
+    {
+      "id": "home_greeting",
+      "file": "web/09_home-greeting-coffee.webp",
+      "where": "Home / dashboard greeting header",
+      "size": "max-height 120px beside the greeting text",
+      "notes": "Half body. Good with a time-of-day line."
+    },
+    {
+      "id": "study_focus",
+      "file": "web/09_study-focus-glasses.webp",
+      "where": "Focus or study-session start, empty reading list, 'ready to study' cards",
+      "size": "max-height 160px",
+      "notes": ""
+    },
+    {
+      "id": "quiz_correct",
+      "file": "web/10_quiz-correct.webp",
+      "where": "Positive feedback: right answer, flashcard 'got it', viva step cleared",
+      "size": "max-height 180px",
+      "notes": "Short pop-in animation, 200ms."
+    },
+    {
+      "id": "quiz_wrong",
+      "file": "web/10_quiz-wrong.webp",
+      "where": "Gentle feedback: wrong answer, flashcard 'missed', weak topic",
+      "size": "max-height 180px",
+      "notes": "Never use red or error styling with her, she is encouraging."
+    },
+    {
+      "id": "achievement",
+      "file": "web/11_pose_achievement_trophy.webp",
+      "where": "Streak, milestone, topic mastered, readiness goal reached",
+      "size": "max-height 260px",
+      "notes": "Use sparingly so it stays special."
+    },
+    {
+      "id": "loading",
+      "file": "web/12_loading-listening.webp",
+      "where": "Loading / syncing / first data load",
+      "size": "max-height 140px",
+      "notes": "Subtle bob animation only."
+    },
+    {
+      "id": "empty",
+      "file": "web/12_empty-state-shrug.webp",
+      "where": "Empty states: no bookmarks, no notes, no search results, no history",
+      "size": "max-height 160px",
+      "notes": ""
+    },
+    {
+      "id": "error",
+      "file": "web/12_error-oops.webp",
+      "where": "Error, offline, 404, failed to load",
+      "size": "max-height 180px",
+      "notes": "Pair with a calm retry button."
+    },
+    {
+      "id": "reminder",
+      "file": "web/13_daily-reminder-wink.webp",
+      "where": "Daily reminder card or in-app nudge ('time to study')",
+      "size": "max-height 200px",
+      "notes": "Winking pose."
+    },
+    {
+      "id": "break",
+      "file": "web/13_break-nap-on-books.webp",
+      "where": "Break reminder after a long session, 'rest' or good-night card",
+      "size": "max-height 180px",
+      "notes": ""
+    },
+    {
+      "id": "premium",
+      "file": "web/14_pose_premium_treasure-chest.webp",
+      "where": "Upgrade / premium / unlock screen",
+      "size": "max-height 240px",
+      "notes": "Warm glow stays inside the artwork."
+    },
+    {
+      "id": "tip",
+      "file": "web/16_pose_study-tip_lightbulb_wide.webp",
+      "where": "Study tip / 'did you know' / mnemonic cards",
+      "size": "max-height 200px",
+      "notes": ""
+    },
+    {
+      "id": "exam",
+      "file": "web/17_pose_exam-countdown_calendar.webp",
+      "where": "Exam countdown, exam-date setting, final-weeks banner",
+      "size": "max-height 200px",
+      "notes": ""
+    },
+    {
+      "id": "thanks",
+      "file": "web/18_pose_thank-you_half-body.webp",
+      "where": "Thank-you, feedback sent, about page footer, sign-out goodbye",
+      "size": "max-height 160px",
+      "notes": ""
+    },
+    {
+      "id": "master",
+      "file": "web/01_master_leaning-on-hammer_full-body.webp",
+      "where": "About / brand page, login header",
+      "size": "max-height 340px",
+      "notes": "The reference pose."
+    }
+  ],
+  "stickers_split": [
+    "split/05_celebrate.png",
+    "split/05_study-glasses.png",
+    "split/05_oops.png",
+    "split/05_nap-on-book.png",
+    "split/05_rx-approved-stamp.png",
+    "split/05_cheeky-wink.png",
+    "split/05_heart-eyes.png",
+    "split/05_coffee-sleepy.png"
+  ],
+  "banners": {
+    "hero_v2": "originals/15_hero-banner_v2_wink_ivory.jpg",
+    "hero_v1": "originals/02_hero-banner_v1_wink_pink-circles.jpg"
+  },
+  "social": "originals/04_social-poster_square_rose-bg_thumbs-up.jpg",
+  "scenes": [
+    {
+      "id": "bsmmu_postgraduate",
+      "file": "web/scenes/scene_bsmmu-bangladesh_postgraduate.webp",
+      "ratio": "4:3",
+      "where": "Postgraduate track header (FCPS / MD lens), landing or login hero on mobile",
+      "notes": "Top 20% empty for headline. Contains a Bangladesh map and the university building."
+    },
+    {
+      "id": "mbbs_final_prof",
+      "file": "web/scenes/scene_mbbs-final-prof_exam-ward.webp",
+      "ratio": "4:3",
+      "where": "Default Final Prof / MBBS track header, exam-prep home banner",
+      "notes": "Calm exam-ward mood."
+    },
+    {
+      "id": "mrcp_uk",
+      "file": "web/scenes/scene_mrcp_uk-map.webp",
+      "ratio": "4:3",
+      "where": "MRCP lens header",
+      "notes": "Passport shows tiny illustrative lettering, avoid enlarging beyond 100%."
+    },
+    {
+      "id": "usmle_usa",
+      "file": "web/scenes/scene_usmle_usa-map.webp",
+      "ratio": "4:3",
+      "where": "USMLE lens header",
+      "notes": ""
+    },
+    {
+      "id": "progress_tracker",
+      "file": "web/scenes/scene_progress-tracker_journey-path.webp",
+      "ratio": "4:3",
+      "where": "Readiness / progress screen header",
+      "notes": "Badges are in an unlit state. Overlay progress. Badge centers (% of width, % of height): book 46,74; clipboard 79,58; flashcards 54,43; stethoscope 69,32; graduation cap 85,23."
+    },
+    {
+      "id": "footer_banner",
+      "file": "web/scenes/scene_footer-banner_evening-signoff.webp",
+      "ratio": "16:9 (1344x756)",
+      "where": "Site or app footer background",
+      "notes": "Left ~60% is empty for footer text. Use object-fit: cover and object-position: right bottom; on mobile show only the right 45%."
+    },
+    {
+      "id": "long_case",
+      "file": "web/scenes/scene_long-case_patient-in-bed.webp",
+      "ratio": "4:3",
+      "where": "Long Case section header and landing card",
+      "notes": "Patient in bed, bedside pulse check. Top ~15% is empty for a headline."
+    },
+    {
+      "id": "short_case",
+      "file": "web/scenes/scene_short-case_sitting-patient.webp",
+      "ratio": "4:3",
+      "where": "Short Case section header and landing card",
+      "notes": "Sitting patient, reflex exam. Top ~15% is empty for a headline."
+    },
+    {
+      "id": "viva",
+      "file": "web/scenes/scene_viva_examiner-board.webp",
+      "ratio": "4:3",
+      "where": "Viva section header and landing card",
+      "notes": "Four kind examiners, Medi mid-answer. Top ~15% is empty for a headline."
+    },
+    {
+      "id": "written",
+      "file": "web/scenes/scene_written_exam-hall.webp",
+      "ratio": "4:3",
+      "where": "Written section header (past written questions)",
+      "notes": "Exam hall with other students. Top ~15% is empty for a headline."
+    },
+    {
+      "id": "osce",
+      "file": "web/scenes/scene_osce_stations.webp",
+      "ratio": "4:3",
+      "where": "OSCE section header and landing card",
+      "notes": "Three skill stations. Top ~15% is empty for a headline."
+    },
+    {
+      "id": "ospe",
+      "file": "web/scenes/scene_ospe_lab-stations-crowd.webp",
+      "ratio": "4:3",
+      "where": "OSPE section header and landing card",
+      "notes": "Lab stations with many students. Top ~15% is empty for a headline."
+    }
+  ]
+}
