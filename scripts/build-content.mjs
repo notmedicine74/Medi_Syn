@@ -134,5 +134,13 @@ fs.mkdirSync(path.join(OUT, 'notes'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'notes', 'index.json'), JSON.stringify(notesIndex));
 console.log(`notes libraries ${notesIndex.length} · topics ${notesIndex.reduce((a, l) => a + l.subjects.reduce((b, s) => b + s.topics.length, 0), 0)}`);
 
+// ---------- Q&A books (content/qa/<book>/index.json + <slug>.json) ----------
+const qDir = C('qa');
+for (const book of fs.existsSync(qDir) ? fs.readdirSync(qDir) : []) {
+  const src = path.join(qDir, book); if (!fs.existsSync(path.join(src, 'index.json'))) continue;
+  fs.cpSync(src, path.join(OUT, 'qa', book), { recursive: true });
+  console.log(`qa book ${book}: ${JSON.parse(fs.readFileSync(path.join(src, 'index.json'), 'utf8')).length} chapters`);
+}
+
 console.log(`topics ${topics.length} · authored ${Object.keys(authored).length} · teacher files ${Object.values(teachers).flat().length} · case systems ${cases.length}`);
 if (errors.length) { console.error('ERRORS:\n' + errors.join('\n')); process.exitCode = 1; }

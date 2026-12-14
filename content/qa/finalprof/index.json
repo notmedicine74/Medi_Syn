@@ -1,0 +1,210 @@
+[
+ {
+  "slug": "p1-c01",
+  "paper": 1,
+  "ch": 1,
+  "title": "Clinical Decision Making, Good Prescribing, History Taking & General Examination",
+  "sections": 6,
+  "qas": 89
+ },
+ {
+  "slug": "p1-c02",
+  "paper": 1,
+  "ch": 2,
+  "title": "Clinical Immunology",
+  "sections": 5,
+  "qas": 43
+ },
+ {
+  "slug": "p1-c03",
+  "paper": 1,
+  "ch": 3,
+  "title": "Oncology",
+  "sections": 5,
+  "qas": 7
+ },
+ {
+  "slug": "p1-c04",
+  "paper": 1,
+  "ch": 4,
+  "title": "Acute Medicine & Critical Illness",
+  "sections": 2,
+  "qas": 7
+ },
+ {
+  "slug": "p1-c05",
+  "paper": 1,
+  "ch": 5,
+  "title": "Environmental Medicine",
+  "sections": 4,
+  "qas": 20
+ },
+ {
+  "slug": "p1-c06",
+  "paper": 1,
+  "ch": 6,
+  "title": "Cardiology",
+  "sections": 16,
+  "qas": 379
+ },
+ {
+  "slug": "p1-c07",
+  "paper": 1,
+  "ch": 7,
+  "title": "Respiratory Medicine",
+  "sections": 13,
+  "qas": 346
+ },
+ {
+  "slug": "p1-c08",
+  "paper": 1,
+  "ch": 8,
+  "title": "Nephrology & Urology",
+  "sections": 12,
+  "qas": 166
+ },
+ {
+  "slug": "p1-c09",
+  "paper": 1,
+  "ch": 9,
+  "title": "Clinical Biochemistry & Metabolism",
+  "sections": 8,
+  "qas": 109
+ },
+ {
+  "slug": "p1-c10",
+  "paper": 1,
+  "ch": 10,
+  "title": "Endocrinology",
+  "sections": 11,
+  "qas": 160
+ },
+ {
+  "slug": "p1-c11",
+  "paper": 1,
+  "ch": 11,
+  "title": "Diabetes Mellitus",
+  "sections": 11,
+  "qas": 108
+ },
+ {
+  "slug": "p1-c12",
+  "paper": 1,
+  "ch": 12,
+  "title": "Nutritional Problems",
+  "sections": 6,
+  "qas": 58
+ },
+ {
+  "slug": "p1-c13",
+  "paper": 1,
+  "ch": 13,
+  "title": "Gastroenterology",
+  "sections": 20,
+  "qas": 163
+ },
+ {
+  "slug": "p1-c14",
+  "paper": 1,
+  "ch": 14,
+  "title": "Hepatology",
+  "sections": 8,
+  "qas": 198
+ },
+ {
+  "slug": "p1-c15",
+  "paper": 1,
+  "ch": 15,
+  "title": "Haemato-oncology & Transfusion Medicine",
+  "sections": 20,
+  "qas": 244
+ },
+ {
+  "slug": "p1-c16",
+  "paper": 1,
+  "ch": 16,
+  "title": "Rheumatology",
+  "sections": 12,
+  "qas": 172
+ },
+ {
+  "slug": "p2-c17",
+  "paper": 2,
+  "ch": 17,
+  "title": "Clinical Genetics",
+  "sections": 3,
+  "qas": 46
+ },
+ {
+  "slug": "p2-c18",
+  "paper": 2,
+  "ch": 18,
+  "title": "Poisoning",
+  "sections": 7,
+  "qas": 111
+ },
+ {
+  "slug": "p2-c19",
+  "paper": 2,
+  "ch": 19,
+  "title": "Infectious Diseases",
+  "sections": 14,
+  "qas": 297
+ },
+ {
+  "slug": "p2-c20",
+  "paper": 2,
+  "ch": 20,
+  "title": "Sexually Transmitted Infections",
+  "sections": 1,
+  "qas": 119
+ },
+ {
+  "slug": "p2-c21",
+  "paper": 2,
+  "ch": 21,
+  "title": "Dermatology",
+  "sections": 14,
+  "qas": 180
+ },
+ {
+  "slug": "p2-c22",
+  "paper": 2,
+  "ch": 22,
+  "title": "Neurology",
+  "sections": 18,
+  "qas": 200
+ },
+ {
+  "slug": "p2-c23",
+  "paper": 2,
+  "ch": 23,
+  "title": "Stroke Medicine",
+  "sections": 2,
+  "qas": 60
+ },
+ {
+  "slug": "p2-c24",
+  "paper": 2,
+  "ch": 24,
+  "title": "Medical Psychiatry",
+  "sections": 10,
+  "qas": 250
+ },
+ {
+  "slug": "p2-c25",
+  "paper": 2,
+  "ch": 25,
+  "title": "Geriatric Problems",
+  "sections": 7,
+  "qas": 20
+ },
+ {
+  "slug": "p2-c26",
+  "paper": 2,
+  "ch": 26,
+  "title": "Paediatrics",
+  "sections": 31,
+  "qas": 906
+ }
+]
