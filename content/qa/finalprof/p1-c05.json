@@ -27,9 +27,12 @@
     {
      "id": "p1-c05-0003",
      "q": [
-      "This winter season, a 78-year-old man presented in a drowsy and semiconscious state. His core body temperature was found 31°C (87.8°F)."
+      "This winter season, a 78-year-old man presented in a drowsy and semiconscious state. His core body temperature was found 31°C (87.8°F).",
+      "In what stage of hypothermia, the patient belongs?",
+      "Write down some investigations along with findings in this patient.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>In what stage of hypothermia, the patient belongs?</li><li>Write down some investigations along with findings in this patient.</li><li>Give an outline of management of this patient.</li></ul>\n\n<p><b>Stage of hypothermia:</b> Moderate hypothermia.</p>\n<p><b>Investigations with findings:</b> Please see above.</p>\n<p><b>Outline of management:</b></p>\n<ul><li>Insulating whole body, wind and vapour barrier.</li><li>External rewarming (warming blanket or chemical packs around axilla and groin).</li><li>Warm fluids administration (this prevents further cooling but doesn't actively warm).</li><li>Reduction of movement to avoid arrhythmias.</li><li>Keeping horizontal.</li></ul>",
+     "a": "<p><b>Stage of hypothermia:</b> Moderate hypothermia.</p>\n<p><b>Investigations with findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Outline of management:</b></p>\n<ul><li>Insulating whole body, wind and vapour barrier.</li><li>External rewarming (warming blanket or chemical packs around axilla and groin).</li><li>Warm fluids administration (this prevents further cooling but doesn't actively warm).</li><li>Reduction of movement to avoid arrhythmias.</li><li>Keeping horizontal.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -63,7 +66,7 @@
      "q": [
       "Name heat related illness and their management."
      ],
-     "a": "<p>Heat related illness: Please see above.</p>\n<p><b>Management:</b></p>\n<ul><li>Immediate cooling should begin at the scene, before transfer to hospital.</li><li>The aim should be to reduce core temperature to approximately 39°C.</li><li>A patient should be removed from the heat source and put into shade to reduce radiant heat gain.</li><li>Resting in an air-conditioned room has cooling rates of 0.03-0.06°C/min.</li><li>Clothes should be removed, high-flow oxygen administered, intravenous access established and a rectal temperature taken.</li><li>A number of cooling strategies exist <i>e.g.</i> ice water immersion, wet towels, air conditioned rooms, IV cold saline, IV room temperature saline.</li><li>The placement of ice/cold packs in the axillae, groin and neck has been recommended as an easy method to use in the field.</li><li>Evaporative cooling involves the removal of clothing, spraying tepid or cool water over the patient, and facilitating evaporation and convection with the use of a fan.</li></ul>",
+     "a": "<p>Heat related illness: <a data-see=\"p1-c05-0004\" href=\"#\">See the answer: Mention different heat-related illnesses?</a></p>\n<p><b>Management:</b></p>\n<ul><li>Immediate cooling should begin at the scene, before transfer to hospital.</li><li>The aim should be to reduce core temperature to approximately 39°C.</li><li>A patient should be removed from the heat source and put into shade to reduce radiant heat gain.</li><li>Resting in an air-conditioned room has cooling rates of 0.03-0.06°C/min.</li><li>Clothes should be removed, high-flow oxygen administered, intravenous access established and a rectal temperature taken.</li><li>A number of cooling strategies exist <i>e.g.</i> ice water immersion, wet towels, air conditioned rooms, IV cold saline, IV room temperature saline.</li><li>The placement of ice/cold packs in the axillae, groin and neck has been recommended as an easy method to use in the field.</li><li>Evaporative cooling involves the removal of clothing, spraying tepid or cool water over the patient, and facilitating evaporation and convection with the use of a fan.</li></ul>",
      "tags": [
       "DU",
       "22M"
@@ -93,7 +96,7 @@
      "q": [
       "A 25 year-old rickshaw puller presented with acute confusional state and on examination he was dehydrated, skin was dry and core body temperature was 40 degree Celsius."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Make a management plan for him. Answer</li><li><b>Most likely diagnosis:</b> Heat stroke.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>Make a management plan for him. Answer</li><li><b>Most likely diagnosis:</b> Heat stroke.</li><li><b>Management:</b> <a data-see=\"p1-c05-0003\" href=\"#\">See the answer: This winter season, a 78-year-old man presented in a drowsy and semiconscious s…</a></li></ul>",
      "tags": [
       "DU",
       "24N"
@@ -103,9 +106,13 @@
     {
      "id": "p1-c05-0008",
      "q": [
-      "A 60-year-old cultivator was working in a paddy field in a sunny day, suddenly developed tremor followed by confusion and unconsciousness. Ambient temperature was very high. In hospital emergency his body temperature was found 105°F."
+      "A 60-year-old cultivator was working in a paddy field in a sunny day, suddenly developed tremor followed by confusion and unconsciousness. Ambient temperature was very high. In hospital emergency his body temperature was found 105°F.",
+      "What is your diagnosis?",
+      "What are the other features he may have?",
+      "Give an outline of management for him.",
+      "What are the complications he may develop?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the other features he may have?</li><li>Give an outline of management for him.</li><li>What are the complications he may develop?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Heat stroke</li><li><b>Other features:</b> Please see above</li><li><b>Management:</b> Please see above</li><li><b>Complications:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Heat stroke</li><li><b>Other features:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c05-0003\" href=\"#\">See the answer: This winter season, a 78-year-old man presented in a drowsy and semiconscious s…</a></li><li><b>Complications:</b> <a data-see=\"p1-c05-0009\" href=\"#\">See the answer: A 35 year-old rickshaw puller presented with unconsciousness state with hyperpy…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-tremor"
@@ -114,18 +121,23 @@
     {
      "id": "p1-c05-0009",
      "q": [
-      "A 35 year-old rickshaw puller presented with unconsciousness state with hyperpyrexia and absent of sweating preceded by headache, nausea and vomiting following prolonged exertion in a hot humid weather."
+      "A 35 year-old rickshaw puller presented with unconsciousness state with hyperpyrexia and absent of sweating preceded by headache, nausea and vomiting following prolonged exertion in a hot humid weather.",
+      "What are the complications of this state?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What are the complications of this state?</li><li>How will you treat this patient?</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is heat stroke.</p>\n<ul><li><b>Complications:</b> Please see above</li><li><b>Treatment:</b> Please see above</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is heat stroke.</p>\n<ul><li><b>Complications:</b> <a data-see=\"p1-c05-0008\" href=\"#\">See the answer: A 60-year-old cultivator was working in a paddy field in a sunny day, suddenly…</a></li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c05-0010",
      "q": [
-      "A 35 years old male person presented with unconsciousness state with hyperpyrexia & absence of sweating preceded by headache, nausea & vomiting following prolonged exertion in a hot humid weather."
+      "A 35 years old male person presented with unconsciousness state with hyperpyrexia & absence of sweating preceded by headache, nausea & vomiting following prolonged exertion in a hot humid weather.",
+      "What is the possible diagnosis?",
+      "What are the complications of this state?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is the possible diagnosis?</li><li>What are the complications of this state?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Heat stroke</li><li><b>Complications:</b> Please see above</li><li><b>Management:</b> Please see above Viva Q: What is the mechanism of heat cramp?</li></ul>\n\n<p><b>Mechanism of heat cramp:</b></p>\n<p>The mechanism is considered to be extracellular sodium depletion as a result of persistent sweating exacerbated by replacement of water but not salt.</p>\n<p><b>Viva Q:</b> In which environment heat stroke and heat exhaustion occur?</p>\n\n<ul><li><b>Heat stroke:</b> Occurs in hot but non-humid weather <i>e.g.</i> in the countries of middle east.</li><li><b>Heat exhaustion:</b> Occurs in hot and humid weather <i>e.g.</i> in our country.</li></ul>\n\n<p>Differences between heat stroke and heat exhaustion:</p>\n<p>Traits Heat stroke Heat exhaustion</p>\n<ul><li>Unconsciousness Occurs. Does not occur.</li><li>Excessive sweating Does not occur. Occurs.</li><li>Environment Hot but not humid. Hot and humid.</li></ul>\n<p>Disease in high altitude</p>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Heat stroke</li><li><b>Complications:</b> <a data-see=\"p1-c05-0009\" href=\"#\">See the answer: A 35 year-old rickshaw puller presented with unconsciousness state with hyperpy…</a></li><li><b>Management:</b> <a data-see=\"p1-c05-0008\" href=\"#\">See the answer: A 60-year-old cultivator was working in a paddy field in a sunny day, suddenly…</a>Viva Q: What is the mechanism of heat cramp?</li></ul>\n\n<p><b>Mechanism of heat cramp:</b></p>\n<p>The mechanism is considered to be extracellular sodium depletion as a result of persistent sweating exacerbated by replacement of water but not salt.</p>\n<p><b>Viva Q:</b> In which environment heat stroke and heat exhaustion occur?</p>\n\n<ul><li><b>Heat stroke:</b> Occurs in hot but non-humid weather <i>e.g.</i> in the countries of middle east.</li><li><b>Heat exhaustion:</b> Occurs in hot and humid weather <i>e.g.</i> in our country.</li></ul>\n\n<p>Differences between heat stroke and heat exhaustion:</p>\n<p>Traits Heat stroke Heat exhaustion</p>\n<ul><li>Unconsciousness Occurs. Does not occur.</li><li>Excessive sweating Does not occur. Occurs.</li><li>Environment Hot but not humid. Hot and humid.</li></ul>\n<p>Disease in high altitude</p>",
      "tags": [],
      "topics": []
     },
@@ -175,9 +187,12 @@
     {
      "id": "p1-c05-0015",
      "q": [
-      "A 21-year-old man brought to the emergency department with the history of drowning 1 hour back."
+      "A 21-year-old man brought to the emergency department with the history of drowning 1 hour back.",
+      "What is drowning and near drowning?",
+      "How will you assess this patient clinically?",
+      "Give the plan of management of this patient."
      ],
-     "a": "<ul><li>What is drowning and near drowning?</li><li>How will you assess this patient clinically?</li><li>Give the plan of management of this patient.</li></ul>\n\n<ul><li><b>Drowning &amp; near drowning:</b> Please see above.</li><li><b>Assessment of the patient:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>\n\n<p>Vulnerable / target / sensitive organs of radiation exposure:</p>\n<p>Tissues with actively dividing cells are particularly sensitive to ionizing radiation such as:</p>\n<ul><li>Bone marrow</li><li>Gastrointestinal mucosa</li><li>Gonads</li><li>Skin</li></ul>",
+     "a": "<ul><li><b>Drowning &amp; near drowning:</b> <a data-see=\"p1-c05-0012\" href=\"#\">See the answer: Define drowning, dry drowning and near drowning.</a></li><li><b>Assessment of the patient:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c05-0008\" href=\"#\">See the answer: A 60-year-old cultivator was working in a paddy field in a sunny day, suddenly…</a></li></ul>\n\n<p>Vulnerable / target / sensitive organs of radiation exposure:</p>\n<p>Tissues with actively dividing cells are particularly sensitive to ionizing radiation such as:</p>\n<ul><li>Bone marrow</li><li>Gastrointestinal mucosa</li><li>Gonads</li><li>Skin</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -196,9 +211,10 @@
      "q": [
       "Write short note on: Radiation hazards."
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<p>Systemic effects of radiations exposure:</p>\n<ul><li><b>Acute effects:</b><ul><li><b>Haemopoietic syndrome:</b> Bone marrow aplasia.</li><li><b>Gastrointestinal syndrome:</b> Nausea, vomiting, profound diarrhea, dehydration, secondary infection.</li><li><b>CNS syndrome:</b><ul><li>Nausea, vomiting, disorientation and coma.</li><li>Death due to cerebral oedema.</li></ul></li><li><b>Radiation dermatitis:</b><ul><li>Skin erythema, purpura, blistering and secondary infection occur.</li><li>Total loss of body hair is a bad prognostic sign.</li></ul></li></ul></li><li><b>Delayed effects:</b><ul><li>Infertility.</li><li>Teratogenesis.</li><li>Cataract.</li><li><b>Neoplasia:</b> Acute myeloid leukaemia, neoplasia of thyroid, salivary glands, skin and others.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1493</i></p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c05-0016"
     }
    ]
   },

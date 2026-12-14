@@ -43,9 +43,10 @@
      "q": [
       "Write short note on: Critical illness."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Sepsis: Sepsis is defined by the following criteria – Patients with suspected infection who have 2 or more of:</p>\n<ul><li>Hypotension – systolic blood pressure &lt; 100 mmHg</li><li>Altered mental status – Glasgow Coma Scale score ≤ 14</li><li>Tachypnoea – respiratory rate ≥ 22 breaths/min</li></ul>\n<p><b>Pathophysiology:</b></p>\n<ul><li>Inflammatory response &gt; Activation of coagulation system &gt; Organ damage Risk factors for sepsis:</li><li>Diabetes mellitus.</li><li>Immunodeficiency.</li><li>Trauma.</li><li>Burns.</li><li>Alcohol &amp; substance abuse.</li><li>Chronic disease (heart, lungs, kidneys, liver).</li><li>Haematological disorders.</li><li>Recent surgery / invasive procedure.</li><li><b>Invasive lines:</b> I/V or arterial, urinary catheters, nasogastric tubes.</li></ul>\n<p><b>Management:</b></p>\n<ul><li><b>Immediate resuscitation:</b> Sepsis ‘six’<ul><li>High-flow oxygen<ul><li>Blood cultures</li><li>Intravenous antibiotics</li><li>Measurement of serum lactate and blood is sent for blood count</li><li>Intravenous fluid replacement (colloid and crystalloid)</li><li>Monitoring of urinary output</li></ul></li></ul></li><li><b>Other therapy:</b><ul><li>Early source control.</li><li><b>Inotropic agent:</b> <i>e.g.</i> noradrenaline (norepinephrine).</li></ul></li></ul>\n\n<ul><li><b>Infection:</b> Invasion of normally sterile host tissue by microorganisms.</li><li><b>Bacteraemia:</b> Viable bacteria in the blood.</li><li><b>Sepsis:</b> Systemic inflammatory response caused by documented infection.</li><li><b>Severe sepsis / SIRS:</b> Sepsis / SIRS with evidence of early organ dysfunction or hypotension.</li><li><b>Septic / SIRS shock:</b> Sepsis associated with organ failure and hypotension (systolic BP &lt; 90 mmHg or &gt; 40 mmHg fall from baseline) unresponsive to fluid resuscitation.</li><li><b>Multiple organ dysfunction syndrome (MODS):</b> Development of impaired organ function in critically ill patients with SIRS. If prompt treatment of underlying cause and suitable organ support are not achieved, then multiple organ failure (MOF) will ensue.</li></ul>\n<p>Multiple Choice Questions (MCQ)</p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c04-0006"
     },
     {
      "id": "p1-c04-0005",

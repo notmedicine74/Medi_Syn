@@ -57,7 +57,7 @@
       "Mention the deficiency manifestations of water soluble vitamins.",
       "Write down the features of vitamin B12 deficiency."
      ],
-     "a": "<p>Features of vitamin deficiency:</p>\n<p><b>Vitamin Deficiency Fat-soluble vitamins:</b> Please see above.</p>\n<p><b>Water-soluble vitamins Thiamin (Vitamin B1) Beriberi:</b> neuropathy, muscle weakness and wasting, cardiomegaly, edema, ophthalmoplegia, confabulation.</p>\n<p>Riboflavin (Vitamin B2) Glossitis, angular stomatitis, cheilosis.</p>\n<p><b>Niacin (Nicotinic acid, nicotinamide, vitamin B3) Pellagra:</b> Dermatitis, diarrhoea, dementia.</p>\n<table><thead><tr><th>Vitamin</th><th>Deficiency features</th></tr></thead><tbody><tr><td>Vitamin B6 (Pyridoxine)</td><td>Seborrhea, glossitis, convulsions, neuropathy, depression, confusion, microcytic anemia</td></tr><tr><td>Biotin (Vitamin B7)</td><td>Dermatitis, alopecia, paraesthesiae</td></tr><tr><td>Folate</td><td>Megaloblastic anemia, atrophic glossitis, depression, increased homocysteine</td></tr><tr><td>Vitamin B12 (Cobalamin)</td><td>Megaloblastic anaemia, peripheral neuropathy, subacute combined degeneration of spinal cord</td></tr><tr><td>Vitamin C (Ascorbic acid)</td><td><b>Scurvy:</b> Petechiae, ecchymosis, coiled hairs, inflamed and bleeding gums, joint effusion, poor wound healing, fatigue</td></tr></tbody></table>",
+     "a": "<p>Features of vitamin deficiency:</p>\n<p><b>Vitamin Deficiency Fat-soluble vitamins:</b> <a data-see=\"p1-c12-0004\" href=\"#\">See the answer: Mention the water soluble vitamins with their dietary sources.</a></p>\n<p><b>Water-soluble vitamins Thiamin (Vitamin B1) Beriberi:</b> neuropathy, muscle weakness and wasting, cardiomegaly, edema, ophthalmoplegia, confabulation.</p>\n<p>Riboflavin (Vitamin B2) Glossitis, angular stomatitis, cheilosis.</p>\n<p><b>Niacin (Nicotinic acid, nicotinamide, vitamin B3) Pellagra:</b> Dermatitis, diarrhoea, dementia.</p>\n<table><thead><tr><th>Vitamin</th><th>Deficiency features</th></tr></thead><tbody><tr><td>Vitamin B6 (Pyridoxine)</td><td>Seborrhea, glossitis, convulsions, neuropathy, depression, confusion, microcytic anemia</td></tr><tr><td>Biotin (Vitamin B7)</td><td>Dermatitis, alopecia, paraesthesiae</td></tr><tr><td>Folate</td><td>Megaloblastic anemia, atrophic glossitis, depression, increased homocysteine</td></tr><tr><td>Vitamin B12 (Cobalamin)</td><td>Megaloblastic anaemia, peripheral neuropathy, subacute combined degeneration of spinal cord</td></tr><tr><td>Vitamin C (Ascorbic acid)</td><td><b>Scurvy:</b> Petechiae, ecchymosis, coiled hairs, inflamed and bleeding gums, joint effusion, poor wound healing, fatigue</td></tr></tbody></table>",
      "tags": [
       "DU",
       "15J",
@@ -96,7 +96,7 @@
      "q": [
       "A young girl has been suffering from vitamin-A deficiency."
      ],
-     "a": "<ul><li>Mention WHO classification of xerophthalmia by ocular signs of her.</li><li>Mention the treatment plan of this young girl.</li></ul>\n\n<ul><li><b>WHO classification of xerophthalmia:</b> Please see above.</li><li><b>Treatment plan of this young girl:</b> Please see above.</li></ul>",
+     "a": "<ul><li>Mention WHO classification of xerophthalmia by ocular signs of her.</li><li>Mention the treatment plan of this young girl.</li></ul>\n\n<ul><li><b>WHO classification of xerophthalmia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment plan of this young girl:</b> <a data-see=\"p1-c12-0045\" href=\"#\">See the answer: A young girl presented with obesity with a BMI 30.</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -241,16 +241,20 @@
      "q": [
       "Write short note on: Vitamin B12."
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<p>Features of vitamin B12 deficiency:</p>\n<ul><li>Macrocytic megaloblastic anaemia.</li><li>Glossitis.</li></ul>\n<p><b>Neurological manifestations:</b></p>\n<ul><li><b>Peripheral nerves:</b><ul><li>Glove and stocking paraesthesiae</li><li>Loss of ankle refexes</li></ul></li><li><b>Spinal cord:</b><ul><li>Subacute combined degeneration of the cord</li><li>Posterior columns – diminished vibration sensation and proprioception</li><li>Corticospinal tracts – upper motor neuron signs</li></ul></li><li><b>Cerebrum:</b><ul><li>Dementia</li><li>Optic atrophy</li><li>Autonomic neuropathy</li></ul></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c12-0018"
     },
     {
      "id": "p1-c12-0021",
      "q": [
-      "A 40-year-old vegetarian woman presented with malaise, paraesthesia and poor memory for six months. On examination she had smooth tongue and skin pigmentation."
+      "A 40-year-old vegetarian woman presented with malaise, paraesthesia and poor memory for six months. On examination she had smooth tongue and skin pigmentation.",
+      "What is the likely diagnosis?",
+      "How will you investigate her?",
+      "What are the neurological features of this condition?"
      ],
-     "a": "<ul><li>What is the likely diagnosis?</li><li>How will you investigate her?</li><li>What are the neurological features of this condition?</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Megaloblastic anaemia due to vitamin B12 deficiency.</li><li><b>Investigations:</b> Please see above.</li><li><b>Neurological features:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Megaloblastic anaemia due to vitamin B12 deficiency.</li><li><b>Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Neurological features:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -410,7 +414,7 @@
      "q": [
       "A 45-year-old mechanic working abroad was brought to the medicine department with history of frequent loose motions and progressive weight loss for last 6 months. He also complains of having extreme weakness and leg swelling for last 15 days, for which he could not continue his job and was sent back to Bangladesh for treatment."
      ],
-     "a": "<ul><li>What examination clues you will search to assess his nutritional status?</li><li>List 4 differential diagnoses.</li><li>Write down specific investigations assessing his nutritional status. Answer</li><li><b>Assessment of nutritional status:</b> Please see above.</li><li><b>4 D/D:</b><ul><li>Giardiasis.</li><li>HIV infection.</li><li>Intestinal tuberculosis.</li><li>Cryptosporidiosis.</li></ul></li><li><b>Investigations to assess nutritional status:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What examination clues you will search to assess his nutritional status?</li><li>List 4 differential diagnoses.</li><li>Write down specific investigations assessing his nutritional status. Answer</li><li><b>Assessment of nutritional status:</b> <a data-see=\"p1-c12-0032\" href=\"#\">See the answer: How can you clinically assess nutritional status of a patient?</a></li><li><b>4 D/D:</b><ul><li>Giardiasis.</li><li>HIV infection.</li><li>Intestinal tuberculosis.</li><li>Cryptosporidiosis.</li></ul></li><li><b>Investigations to assess nutritional status:</b> <a data-see=\"p1-c12-0032\" href=\"#\">See the answer: How can you clinically assess nutritional status of a patient?</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -497,7 +501,7 @@
      "q": [
       "How you clinically assess a case of obesity?"
      ],
-     "a": "<p>Assessment of obesity:</p>\n<p><b>Aims of assessment:</b> Severity of obesity can be quantified using the BMI (please see below). A waist circumference of &gt; 102 cm in men or &gt; 88 cm in women indicates that the risk of metabolic and cardiovascular complications of obesity is high. The aims of assessment of degree of obesity are:</p>\n<ul><li>Quantify the problem.</li><li>Exclude an underlying cause.</li><li>Identify complications.</li><li>Reach a management plan.</li></ul>\n<p><b>Clinical assessment:</b></p>\n<ul><li>A complete history of food habit, life style &amp; work description.</li><li>History of alcohol consumption.</li><li><b>Evaluation or identifying the pathological eating behaviour:</b> <i>e.g.</i> Binge eating, nocturnal eating or Bulimia.</li><li><b>Identifying the secondary causes of obesity:</b><ul><li>Hypothyroidism.</li><li>Cushing syndrome.</li><li>Insulinoma.</li><li><b>Drugs:</b> OCP, TCA, Corticosteroids <i>etc.</i></li></ul></li><li><b>Physical signs:</b><ul><li>Weight.</li><li>BMI.</li><li>Girth of abdomen.</li><li>Striae in different sites of the body (shoulder, abdomen, lateral chest <i>etc.</i>).</li><li>Blood pressure.</li><li>Pulse.</li><li>Ophthalmoscopy.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>ECG.</li><li>RBS.</li><li>Serum fasting lipid profile.</li><li>Serum creatinine.</li><li>Urine examination for microalbuminuria (24 hours urinary total protein).</li></ul>",
+     "a": "<p>Assessment of obesity:</p>\n<p><b>Aims of assessment:</b> Severity of obesity can be quantified using the BMI <span class=\"see-miss\">(covered earlier in this chapter)</span>. A waist circumference of &gt; 102 cm in men or &gt; 88 cm in women indicates that the risk of metabolic and cardiovascular complications of obesity is high. The aims of assessment of degree of obesity are:</p>\n<ul><li>Quantify the problem.</li><li>Exclude an underlying cause.</li><li>Identify complications.</li><li>Reach a management plan.</li></ul>\n<p><b>Clinical assessment:</b></p>\n<ul><li>A complete history of food habit, life style &amp; work description.</li><li>History of alcohol consumption.</li><li><b>Evaluation or identifying the pathological eating behaviour:</b> <i>e.g.</i> Binge eating, nocturnal eating or Bulimia.</li><li><b>Identifying the secondary causes of obesity:</b><ul><li>Hypothyroidism.</li><li>Cushing syndrome.</li><li>Insulinoma.</li><li><b>Drugs:</b> OCP, TCA, Corticosteroids <i>etc.</i></li></ul></li><li><b>Physical signs:</b><ul><li>Weight.</li><li>BMI.</li><li>Girth of abdomen.</li><li>Striae in different sites of the body (shoulder, abdomen, lateral chest <i>etc.</i>).</li><li>Blood pressure.</li><li>Pulse.</li><li>Ophthalmoscopy.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>ECG.</li><li>RBS.</li><li>Serum fasting lipid profile.</li><li>Serum creatinine.</li><li>Urine examination for microalbuminuria (24 hours urinary total protein).</li></ul>",
      "tags": [],
      "topics": [
       "P1-obesity"
@@ -545,47 +549,60 @@
      "q": [
       "Write short note on: Obesity."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Weight in Kg / Height in m2 = 90 Kg / (1.32) 2 = 51.65 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Endocrine complications of obesity:</b> <a data-see=\"p1-c12-0043\" href=\"#\">See the answer: A 36-years-old female of body weight 90 kg, Height 1.37 meter.</a></li><li><b>Pharmacological treatment:</b> <a data-see=\"p1-c12-0044\" href=\"#\">See the answer: A 30 years old female of body weight 90 kg, Height 1.32 meter.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-obesity"
-     ]
+     ],
+     "see": "p1-c12-0044"
     },
     {
      "id": "p1-c12-0043",
      "q": [
-      "A 36-years-old female of body weight 90 kg, Height 1.37 meter."
+      "A 36-years-old female of body weight 90 kg, Height 1.37 meter.",
+      "How will you calculate BMI and categorize the obesity?",
+      "Mention the Endocrine complications of obesity.",
+      "Outline the management principles."
      ],
-     "a": "<ul><li>How will you calculate BMI and categorize the obesity?</li><li>Mention the Endocrine complications of obesity.</li><li>Outline the management principles.</li></ul>\n\n<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Weight in Kg / Height in m2 = 90 Kg / (1.37) 2 = 47.95 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Endocrine complications of obesity:</b> Please see above.</li><li><b>Principles of management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Weight in Kg / Height in m2 = 90 Kg / (1.37) 2 = 47.95 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Endocrine complications of obesity:</b> <a data-see=\"p1-c12-0044\" href=\"#\">See the answer: A 30 years old female of body weight 90 kg, Height 1.32 meter.</a></li><li><b>Principles of management:</b> <a data-see=\"p1-c12-0047\" href=\"#\">See the answer: A 46-year-old man presented with gaining weight for last one year. His height i…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0044",
      "q": [
-      "A 30 years old female of body weight 90 kg, Height 1.32 meter."
+      "A 30 years old female of body weight 90 kg, Height 1.32 meter.",
+      "How will you calculate BMI and categorize the obesity?",
+      "Mention the endocrine complications of obesity.",
+      "Write down the pharmacological treatment of this patient."
      ],
-     "a": "<ul><li>How will you calculate BMI and categorize the obesity?</li><li>Mention the endocrine complications of obesity.</li><li>Write down the pharmacological treatment of this patient.</li></ul>\n\n<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Weight in Kg / Height in m2 = 90 Kg / (1.32) 2 = 51.65 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Endocrine complications of obesity:</b> Please see above.</li><li><b>Pharmacological treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Weight in Kg / Height in m2 = 90 Kg / (1.32) 2 = 51.65 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Endocrine complications of obesity:</b> <a data-see=\"p1-c12-0043\" href=\"#\">See the answer: A 36-years-old female of body weight 90 kg, Height 1.37 meter.</a></li><li><b>Pharmacological treatment:</b> <a data-see=\"p1-c12-0056\" href=\"#\">See the answer: What are the clinical manifestations of hyperlipidaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0045",
      "q": [
-      "A young girl presented with obesity with a BMI 30."
+      "A young girl presented with obesity with a BMI 30.",
+      "Mention some medical cause of obesity.",
+      "Give a treatment plan for her."
      ],
-     "a": "<ul><li>Mention some medical cause of obesity.</li><li>Give a treatment plan for her.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Weight in Kg / Height in m2 = 90 Kg / (1.32) 2 = 51.65 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Endocrine complications of obesity:</b> <a data-see=\"p1-c12-0044\" href=\"#\">See the answer: A 30 years old female of body weight 90 kg, Height 1.32 meter.</a></li><li><b>Pharmacological treatment:</b> <a data-see=\"p1-c12-0044\" href=\"#\">See the answer: A 30 years old female of body weight 90 kg, Height 1.32 meter.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-obesity"
-     ]
+     ],
+     "see": "p1-c12-0044"
     },
     {
      "id": "p1-c12-0046",
      "q": [
-      "A 35-year-old diabetic lady presents in the outpatient department for a routine health checkup. Her BMI is 41 kg/m2."
+      "A 35-year-old diabetic lady presents in the outpatient department for a routine health checkup. Her BMI is 41 kg/m2.",
+      "Classify obesity according to BMI.",
+      "Mention some potentially reversible causes of obesity.",
+      "Mention complications of obesity."
      ],
-     "a": "<ul><li>Classify obesity according to BMI.</li><li>Mention some potentially reversible causes of obesity.</li><li>Mention complications of obesity.</li></ul>\n\n<ul><li><b>Classification of obesity in this patient:</b> Morbid obesity.</li><li><b>Some potentially reversible causes of obesity:</b> Please see above.</li><li><b>Complications of obesity:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Classification of obesity in this patient:</b> Morbid obesity.</li><li><b>Some potentially reversible causes of obesity:</b> <a data-see=\"p1-c12-0037\" href=\"#\">See the answer: What are the causes of obesity?</a></li><li><b>Complications of obesity:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -595,36 +612,48 @@
     {
      "id": "p1-c12-0047",
      "q": [
-      "A 46-year-old man presented with gaining weight for last one year. His height is 1.7 meter and weight is 110 kilograms."
+      "A 46-year-old man presented with gaining weight for last one year. His height is 1.7 meter and weight is 110 kilograms.",
+      "In what class of obesity, the patient belongs?",
+      "What are the management options available for him?",
+      "What are the obesity related complications he may develop?"
      ],
-     "a": "<ul><li>In what class of obesity, the patient belongs?</li><li>What are the management options available for him?</li><li>What are the obesity related complications he may develop?</li></ul>\n\n<ul><li><b>Calculation of obesity:</b></li></ul>\n<p>BMI = Body weight in Kg/ (Height in meter) 2 = 110/ (1.7) 2 = 110/ 2.89 = 38 kg/m2 Class of obesity: Morbid obesity.</p>\n<ul><li><b>Management options:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Calculation of obesity:</b></li></ul>\n<p>BMI = Body weight in Kg/ (Height in meter) 2 = 110/ (1.7) 2 = 110/ 2.89 = 38 kg/m2 Class of obesity: Morbid obesity.</p>\n<ul><li><b>Management options:</b> <a data-see=\"p1-c12-0038\" href=\"#\">See the answer: What are the therapeutic options for treatment of obesity?</a></li><li><b>Complications:</b> <a data-see=\"p1-c12-0046\" href=\"#\">See the answer: A 35-year-old diabetic lady presents in the outpatient department for a routine…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0048",
      "q": [
-      "A 30-year-old female with body weight 85 kg. Height is 1.37 meter."
+      "A 30-year-old female with body weight 85 kg. Height is 1.37 meter.",
+      "How will you calculate BMI & categorize the obesity?",
+      "Mention the cardiovascular complication of obesity.",
+      "Outline principles of management."
      ],
-     "a": "<ul><li>How will you calculate BMI &amp; categorize the obesity?</li><li>Mention the cardiovascular complication of obesity.</li><li>Outline principles of management.</li></ul>\n\n<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Body weight in Kg/ (Height in meter) 2 = 85/ (1.37) 2 = 85/ 1.8769 = 45.29 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Cardiovascular complication:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Body weight in Kg/ (Height in meter) 2 = 85/ (1.37) 2 = 85/ 1.8769 = 45.29 kg/m2 Category of obesity: Morbid obesity.</p>\n<ul><li><b>Cardiovascular complication:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c12-0047\" href=\"#\">See the answer: A 46-year-old man presented with gaining weight for last one year. His height i…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0049",
      "q": [
-      "A 50-years-old female of body weight 87 kg, height 1.38 meter."
+      "A 50-years-old female of body weight 87 kg, height 1.38 meter.",
+      "How will you calculate BMI and categorize the obesity?",
+      "Mention the cardiovascular complications of obesity.",
+      "Give an outline of management."
      ],
-     "a": "<ul><li>How will you calculate BMI and categorize the obesity?</li><li>Mention the cardiovascular complications of obesity.</li><li>Give an outline of management.</li></ul>\n\n<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Body weight in Kg/ (Height in meter)²</p>\n<p>= 87 / (1.38)²</p>\n<p>= 87 / 1.9044</p>\n<p>= 45.7 kg/m²</p>\n<p><b>Category of obesity:</b> Morbid obesity.</p>\n<ul><li><b>Cardiovascular complication:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = Body weight in Kg/ (Height in meter)²</p>\n<p>= 87 / (1.38)²</p>\n<p>= 87 / 1.9044</p>\n<p>= 45.7 kg/m²</p>\n<p><b>Category of obesity:</b> Morbid obesity.</p>\n<ul><li><b>Cardiovascular complication:</b> <a data-see=\"p1-c12-0048\" href=\"#\">See the answer: A 30-year-old female with body weight 85 kg. Height is 1.37 meter.</a></li><li><b>Management:</b> <a data-see=\"p1-c12-0048\" href=\"#\">See the answer: A 30-year-old female with body weight 85 kg. Height is 1.37 meter.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0050",
      "q": [
-      "A 40 years old female presented to OPD with hypertension and DM. Her BMI is 38 kg/m²."
+      "A 40 years old female presented to OPD with hypertension and DM. Her BMI is 38 kg/m².",
+      "Classify obesity according to BMI.",
+      "Mention 5 complications of obesity.",
+      "Name 4 reversible causes of weight gain."
      ],
-     "a": "<ul><li>Classify obesity according to BMI.</li><li>Mention 5 complications of obesity.</li><li>Name 4 reversible causes of weight gain.</li></ul>\n\n<ul><li><b>Classification of obesity according to BMI:</b> Obesity.</li><li><b>5 complications:</b> Please see above.</li><li><b>4 reversible causes:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Classification of obesity according to BMI:</b> Obesity.</li><li><b>5 complications:</b> <a data-see=\"p1-c12-0049\" href=\"#\">See the answer: A 50-years-old female of body weight 87 kg, height 1.38 meter.</a></li><li><b>4 reversible causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypertension"
@@ -633,27 +662,36 @@
     {
      "id": "p1-c12-0051",
      "q": [
-      "A 30 years old female of body weight 85 kg, height 1.37 meter."
+      "A 30 years old female of body weight 85 kg, height 1.37 meter.",
+      "How will you calculate BMI and categorize the obesity?",
+      "Mention the cardiovascular complications of obesity.",
+      "Give principles of management outline."
      ],
-     "a": "<ul><li>How will you calculate BMI and categorize the obesity?</li><li>Mention the cardiovascular complications of obesity.</li><li>Give principles of management outline.</li></ul>\n\n<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = 85 kg / (1.37 m)²</p>\n<p>= 85 / 1.8769 kg/m²</p>\n<p>= 45.28 kg/m²</p>\n<p><b>Categorization of obesity:</b> Morbid obesity.</p>\n<ul><li><b>Cardiovascular complications of obesity:</b> Please see above.</li><li><b>Management outline:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Calculation of BMI:</b></li></ul>\n<p>BMI = 85 kg / (1.37 m)²</p>\n<p>= 85 / 1.8769 kg/m²</p>\n<p>= 45.28 kg/m²</p>\n<p><b>Categorization of obesity:</b> Morbid obesity.</p>\n<ul><li><b>Cardiovascular complications of obesity:</b> <a data-see=\"p1-c12-0049\" href=\"#\">See the answer: A 50-years-old female of body weight 87 kg, height 1.38 meter.</a></li><li><b>Management outline:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0052",
      "q": [
-      "A 35 year old diabetic lady presents in the outpatient department for routine follow up. Her blood pressure is 160/100 mmHg and BMI is 41 kg/m²."
+      "A 35 year old diabetic lady presents in the outpatient department for routine follow up. Her blood pressure is 160/100 mmHg and BMI is 41 kg/m².",
+      "Classify obesity according to BMI.",
+      "Mention some potentially reversible causes of obesity.",
+      "Mention other complications of obesity."
      ],
-     "a": "<ul><li>Classify obesity according to BMI.</li><li>Mention some potentially reversible causes of obesity.</li><li>Mention other complications of obesity.</li></ul>\n\n<ul><li><b>Classification of obesity according to BMI:</b> Morbid obesity.</li><li><b>Causes of obesity:</b> Please see above.</li><li><b>Complications of obesity:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Classification of obesity according to BMI:</b> Morbid obesity.</li><li><b>Causes of obesity:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Complications of obesity:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c12-0053",
      "q": [
-      "A 40 years old obese female presented to OPD with hypertension & diabetes mellitus. Her BMI is 38 kg/m²."
+      "A 40 years old obese female presented to OPD with hypertension & diabetes mellitus. Her BMI is 38 kg/m².",
+      "Classify obesity according to BMI.",
+      "Mention five complications of obesity.",
+      "Give the principles of management of obesity."
      ],
-     "a": "<ul><li>Classify obesity according to BMI.</li><li>Mention five complications of obesity.</li><li>Give the principles of management of obesity.</li></ul>\n\n<ul><li><b>Classification of obesity according to BMI:</b> Please see above.</li><li><b>Complications of obesity:</b> Please see above.</li><li><b>Management of obesity:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Classification of obesity according to BMI:</b> <a data-see=\"p1-c12-0052\" href=\"#\">See the answer: A 35 year old diabetic lady presents in the outpatient department for routine f…</a></li><li><b>Complications of obesity:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management of obesity:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypertension",
@@ -700,9 +738,11 @@
     {
      "id": "p1-c12-0058",
      "q": [
-      "A 55 years old man presented with total cholesterol-220 mg/dl, HDL- 32 mg/dl, LDL-162 mg/dl and TG-220 mg/dl."
+      "A 55 years old man presented with total cholesterol-220 mg/dl, HDL- 32 mg/dl, LDL-162 mg/dl and TG-220 mg/dl.",
+      "What are the co-morbid risk factors you will look for?",
+      "Name the drugs used for treating predominant hypertriglyceridaemia."
      ],
-     "a": "<ul><li>What are the co-morbid risk factors you will look for?</li><li>Name the drugs used for treating predominant hypertriglyceridaemia.</li></ul>\n\n<p>Co-morbid risk factors:</p>\n<ul><li>Obesity.</li><li>Hypertension.</li><li>Diabetes mellitus.</li><li>Smoking.</li><li>Alcohol intake.</li></ul>\n<p><b>Drugs for hypertriglyceridaemia:</b></p>\n<ul><li>Statins.</li><li>Fibrates.</li><li><b>Highly polyunsaturated long-chain n-3 fatty acids:</b><ul><li>Eicosapentaenoic acid (EPA)</li><li>Docosahexaenoic acid (DHA)</li></ul></li></ul>",
+     "a": "<p>Co-morbid risk factors:</p>\n<ul><li>Obesity.</li><li>Hypertension.</li><li>Diabetes mellitus.</li><li>Smoking.</li><li>Alcohol intake.</li></ul>\n<p><b>Drugs for hypertriglyceridaemia:</b></p>\n<ul><li>Statins.</li><li>Fibrates.</li><li><b>Highly polyunsaturated long-chain n-3 fatty acids:</b><ul><li>Eicosapentaenoic acid (EPA)</li><li>Docosahexaenoic acid (DHA)</li></ul></li></ul>",
      "tags": [],
      "topics": []
     }

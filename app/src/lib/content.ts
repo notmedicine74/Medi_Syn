@@ -49,7 +49,7 @@ export function loadNotesSubject(src: string, slug: string): Promise<NotesSubjec
 }
 export const EXAM_LABEL: Record<string, string> = { FINAL: 'Final Prof', FCPS1: 'FCPS Part-I', MD: 'MD Part-1', MRCP1: 'MRCP Part 1', MRCP2: 'MRCP Part 2', USMLE: 'USMLE' }
 
-export interface QaItem { id: string; q: string[]; a: string; tags: string[]; topics: string[] }
+export interface QaItem { id: string; q: string[]; a: string; see?: string; noAnswer?: boolean; tags: string[]; topics: string[] }
 export interface QaSection { h: string; qa: QaItem[] }
 export interface QaChapter { paper: number; ch: number; title: string; sections: QaSection[] }
 export interface QaIndexItem { slug: string; paper: number; ch: number; title: string; sections: number; qas: number }

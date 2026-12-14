@@ -11,9 +11,10 @@
      "q": [
       "What are the physiological changes of aging?"
      ],
-     "a": "<p>Physiological changes of aging:</p>\n<p>Please see in the figure below –</p>",
+     "a": "<p>Investigations done in acute illness of a geriatric patient:</p>\n<ul><li>Full blood count.</li><li>Urea and electrolytes</li><li>Liver function tests.</li><li>Serum calcium.</li><li>Blood glucose.</li><li>Chest X-ray.</li><li>Electrocardiogram (ECG).</li><li>Urinalysis for leucocytes and nitrites; if positive, urine culture.</li><li><b>C-reactive protein:</b> useful marker for occult infection.</li><li><b>Procalcitonin:</b> inflammatory marker more to bacterial infection.</li><li><b>Lactate:</b> Non-specific marker of severe illness.</li><li>Blood cultures if pyrexial.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c25-0002"
     },
     {
      "id": "p2-c25-0002",
@@ -72,18 +73,21 @@
      "id": "p2-c25-0007",
      "q": [
       "What are the risk factors for falls in geriatric patients?",
-      "An 85 years old man presented with history of recurrent fall."
+      "An 85 years old man presented with history of recurrent fall.",
+      "Name five common causes of fall in old age."
      ],
-     "a": "<ul><li>Name five common causes of fall in old age.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c25-0008",
      "q": [
-      "A 82-year-old nondiabetic man presents with recurrent attacks of fall for the last 3 months."
+      "A 82-year-old nondiabetic man presents with recurrent attacks of fall for the last 3 months.",
+      "Mention some common causes of fall in this patient. [SUST-20N]"
      ],
-     "a": "<p>Mention some common causes of fall in this patient. [SUST-20N]</p>\n\n<p>Risk factors for falls in geriatric patients:</p>\n<ul><li>Muscle weakness</li><li>History of falls</li><li>Gait or balance abnormality</li><li>Use of a walking aid</li><li>Visual impairment</li><li>Arthritis</li><li>Impaired activity of daily living</li><li>Depression</li><li>Cognitive impairment</li><li>Age over 80 years</li><li>Psychotropic medication</li></ul>",
+     "a": "<p>Risk factors for falls in geriatric patients:</p>\n<ul><li>Muscle weakness</li><li>History of falls</li><li>Gait or balance abnormality</li><li>Use of a walking aid</li><li>Visual impairment</li><li>Arthritis</li><li>Impaired activity of daily living</li><li>Depression</li><li>Cognitive impairment</li><li>Age over 80 years</li><li>Psychotropic medication</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -99,45 +103,60 @@
     {
      "id": "p2-c25-0010",
      "q": [
-      "80 year old man presents with history of recurrent falls."
+      "80 year old man presents with history of recurrent falls.",
+      "Write down the risk factors for fall in this age.",
+      "Write the interventions to reduce the risk of falls in this age.",
+      "Write down the screening investigations for acute illness in this age group."
      ],
-     "a": "<ul><li>Write down the risk factors for fall in this age.</li><li>Write the interventions to reduce the risk of falls in this age.</li><li>Write down the screening investigations for acute illness in this age group.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Risk factors for falls in geriatric patients:</p>\n<ul><li>Muscle weakness</li><li>History of falls</li><li>Gait or balance abnormality</li><li>Use of a walking aid</li><li>Visual impairment</li><li>Arthritis</li><li>Impaired activity of daily living</li><li>Depression</li><li>Cognitive impairment</li><li>Age over 80 years</li><li>Psychotropic medication</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c25-0008"
     },
     {
      "id": "p2-c25-0011",
      "q": [
-      "An 83 year old male came to medicine OPD with history of recurrent fall."
+      "An 83 year old male came to medicine OPD with history of recurrent fall.",
+      "What are the risk factors of fall in geriatric patient?",
+      "What are the measures you will take to reduce this risk of fall?"
      ],
-     "a": "<ul><li>What are the risk factors of fall in geriatric patient?</li><li>What are the measures you will take to reduce this risk of fall?</li></ul>\n\n<p>Risk factors:</p>\n<p>Please see above.</p>\n<p><b>Measures to take:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Risk factors:</p>\n<p>Please see above.</p>\n<p><b>Measures to take:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c25-0012",
      "q": [
-      "An 89 year old non-diabetic man presented with recurrent fall for two months."
+      "An 89 year old non-diabetic man presented with recurrent fall for two months.",
+      "Mention some common causes of his fall.",
+      "What is syncope?",
+      "Enumerate the causes of syncope.",
+      "How will you differentiate between syncope and seizure bed side?"
      ],
-     "a": "<ul><li>Mention some common causes of his fall.</li><li>What is syncope?</li><li>Enumerate the causes of syncope.</li><li>How will you differentiate between syncope and seizure bed side?</li></ul>\n\n<p>Common causes of fall: Please see above risk factors of fall.</p>\n<p><b>Syncope:</b> Transient loss of consciousness due to reduced cerebral perfusion is called syncope.</p>\n<p><b>Causes of syncope:</b></p>\n<ul><li><b>Cardiac:</b><ul><li><b>Ventricular outflow obstruction:</b> Aortic stenosis, hypertrophic obstructive cardiomyopathy.</li><li><b>Cardiac arrhythmia:</b> SVT, VT, AF, complete heart block.</li><li>Heart failure.</li></ul></li><li><b>Neurocardiogenic:</b> (also known as vasovagal or reflex syncope) ➢ Postural syncope.<ul><li>Cough syncope.</li><li>Micturition syncope.</li><li>Sudden painful stimuli.</li></ul></li><li><b>Postural hypotension:</b><ul><li>Autonomic neuropathy (as in DM).</li><li>Old age.</li><li>Drugs <i>e.g.</i> alpha blocker, diuretics, ACE inhibitor, direct vasodilator.</li></ul></li></ul>\n<p><b>Difference between syncope and seizure:</b> Please write from neurology chapter.</p>",
+     "a": "<p>Common causes of fall: <a data-see=\"p2-c25-0008\" href=\"#\">See the answer: A 82-year-old nondiabetic man presents with recurrent attacks of fall for the l…</a>risk factors of fall.</p>\n<p><b>Syncope:</b> Transient loss of consciousness due to reduced cerebral perfusion is called syncope.</p>\n<p><b>Causes of syncope:</b></p>\n<ul><li><b>Cardiac:</b><ul><li><b>Ventricular outflow obstruction:</b> Aortic stenosis, hypertrophic obstructive cardiomyopathy.</li><li><b>Cardiac arrhythmia:</b> SVT, VT, AF, complete heart block.</li><li>Heart failure.</li></ul></li><li><b>Neurocardiogenic:</b> (also known as vasovagal or reflex syncope) ➢ Postural syncope.<ul><li>Cough syncope.</li><li>Micturition syncope.</li><li>Sudden painful stimuli.</li></ul></li><li><b>Postural hypotension:</b><ul><li>Autonomic neuropathy (as in DM).</li><li>Old age.</li><li>Drugs <i>e.g.</i> alpha blocker, diuretics, ACE inhibitor, direct vasodilator.</li></ul></li></ul>\n<p><b>Difference between syncope and seizure:</b> Please write from neurology chapter.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c25-0013",
      "q": [
-      "A 70 years old man presented with recurrent fall."
+      "A 70 years old man presented with recurrent fall.",
+      "How will you evaluate him?",
+      "Write down the measure to prevent such type of fall?"
      ],
-     "a": "<ul><li>How will you evaluate him?</li><li>Write down the measure to prevent such type of fall?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c25-0014",
      "q": [
-      "An 80 years old male presented with recurrent fall in last one month."
+      "An 80 years old male presented with recurrent fall in last one month.",
+      "What history you will take for assessment of fall?",
+      "What intervention you will do to reduce the risk of fall?"
      ],
-     "a": "<ul><li>What history you will take for assessment of fall?</li><li>What intervention you will do to reduce the risk of fall?</li></ul>\n\n<p>History for assessment of fall:</p>\n<ul><li>History of visual problem (cataract)</li><li>Past history of stroke or balance problem</li><li>History of joint pain (osteoarthritis)</li><li>Any cardiovascular symptom (chest pain, palpitation, breathlessness) - IHD, Aortic stenosis</li><li>Drug history - to look drug induced postural hypotension.</li><li>Memory problem or cognitive impairment</li></ul>\n<p><b>Intervention to reduce risk of fall:</b> Please see above.</p>",
+     "a": "<p>History for assessment of fall:</p>\n<ul><li>History of visual problem (cataract)</li><li>Past history of stroke or balance problem</li><li>History of joint pain (osteoarthritis)</li><li>Any cardiovascular symptom (chest pain, palpitation, breathlessness) - IHD, Aortic stenosis</li><li>Drug history - to look drug induced postural hypotension.</li><li>Memory problem or cognitive impairment</li></ul>\n<p><b>Intervention to reduce risk of fall:</b> <a data-see=\"p2-c25-0011\" href=\"#\">See the answer: An 83 year old male came to medicine OPD with history of recurrent fall.</a></p>",
      "tags": [],
      "topics": []
     }
@@ -165,9 +184,12 @@
      "q": [
       "What are the causes of transient urinary incontinence in geriatric patients?",
       "Write short notes on: Urinary Incontinence.",
-      "A 75 years old lady presented with H/O urinary incontinence."
+      "A 75 years old lady presented with H/O urinary incontinence.",
+      "What are the possible causes of her illness?",
+      "How will you investigate the lady?",
+      "What are the treatment options of this lady?"
      ],
-     "a": "<ul><li>What are the possible causes of her illness?</li><li>How will you investigate the lady?</li><li>What are the treatment options of this lady?</li></ul>\n\n<p>Causes of urinary incontinence in geriatric patients:</p>\n<ul><li>Urinary tract infection.</li><li>Severe constipation.</li><li>Diuretics</li><li>Hyperglycaemia.</li><li>Hypercalcaemia.</li><li>Restricted mobility.</li><li>Acute delirium.</li></ul>\n<p><b>Investigations of urinary incontinence:</b></p>\n<ul><li>Full blood count with inflammatory marker - look for any evidence of infection.</li><li>Urine for R/E - look for urinary tract infection</li><li>RBS - to exclude diabetes</li><li>Serum Calcium level - to exclude hypercalcaemia.</li><li>USG of kidney uterer and bladder with MCC (maximum cytometric capacity) post voidal residue.</li></ul>\n<p><b>Treatment:</b> Treatment depends on type of incontinence.</p>\n<ul><li>Urge incontinence - bladder retraining, antimuscarinic drugs (Solifenacin, tolterodine)</li><li>Stress incontinence - pelvic floor muscle training, if unsuccessful then surgical intervention.</li><li>Overflow incontinence - if obstruction - surgical relief, if no obstruction - intermittent catheterization.</li></ul>",
+     "a": "<p>Causes of urinary incontinence in geriatric patients:</p>\n<ul><li>Urinary tract infection.</li><li>Severe constipation.</li><li>Diuretics</li><li>Hyperglycaemia.</li><li>Hypercalcaemia.</li><li>Restricted mobility.</li><li>Acute delirium.</li></ul>\n<p><b>Investigations of urinary incontinence:</b></p>\n<ul><li>Full blood count with inflammatory marker - look for any evidence of infection.</li><li>Urine for R/E - look for urinary tract infection</li><li>RBS - to exclude diabetes</li><li>Serum Calcium level - to exclude hypercalcaemia.</li><li>USG of kidney uterer and bladder with MCC (maximum cytometric capacity) post voidal residue.</li></ul>\n<p><b>Treatment:</b> Treatment depends on type of incontinence.</p>\n<ul><li>Urge incontinence - bladder retraining, antimuscarinic drugs (Solifenacin, tolterodine)</li><li>Stress incontinence - pelvic floor muscle training, if unsuccessful then surgical intervention.</li><li>Overflow incontinence - if obstruction - surgical relief, if no obstruction - intermittent catheterization.</li></ul>",
      "tags": [],
      "topics": []
     }

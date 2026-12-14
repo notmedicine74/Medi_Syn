@@ -20,9 +20,10 @@
      "q": [
       "Name 2 symptoms and 4 signs of hypovolaemia."
      ],
-     "a": "<p>Please see above.</p>\n<p>Viva</p>",
+     "a": "<p>Important causes of extracellular volume depletion / sodium and water depletion:</p>\n<ul><li>Inadequate intake.</li></ul>\n<p><b>GIT loss:</b></p>\n<ul><li>Vomiting</li><li>Diarrhoea</li><li>Nasogastric suction</li><li>External fistula</li></ul>\n<p><b>Skin loss:</b></p>\n<ul><li>Excessive sweating</li><li>Burns</li></ul>\n<p><b>Renal loss:</b></p>\n<ul><li>Diuretic therapy</li><li>Mineralocorticoid deficiency</li><li>Tubulointerstitial disease (sometimes)</li></ul>\n<p><b>Internal sequestration:</b></p>\n<ul><li>Bowel obstruction</li><li>Peritonitis</li><li>Pancreatitis</li><li>Crush injury</li></ul>\n<p><b>Reduced blood volume:</b></p>\n<ul><li>Acute blood loss</li></ul>\n\n<p>For more curiosity</p>\n<ul><li><b>Clinical features of hypovolaemia and hypervolaemia:</b></li></ul>\n<p>Clinical featuresHypovolaemiaHypervolaemia Symptoms</p>\n<ul><li>Thirst</li><li>Dizziness on standing</li><li>Weakness</li><li>Ankle swelling</li><li>Abdominal swelling</li><li>Breathlessness</li></ul>\n<p>Signs</p>\n<ul><li>Low JVP.</li><li>Postural hypotension.</li><li>Tachycardia.</li><li>Dry mouth.</li><li>Reduced skin turgor.</li><li>Reduced urine output.</li><li>Weight loss.</li><li>Delirium, stupor.</li><li>Peripheral oedema.</li><li>Raised JVP.</li><li>Pulmonary crepitations.</li><li>Pleural effusion.</li><li>Ascites.</li><li>Weight gain.</li><li>Hypertension (sometimes).</li></ul>\n\n<ul><li>Adverse effects of diuretic therapy (loop-acting and thiazide classes):</li></ul>\n<p><b>Renal side-effects:</b></p>\n<ul><li>Hypovolaemia.</li><li>Hyponatraemia.</li><li>Hypokalaemia.</li><li>Metabolic alkalosis.</li><li>Hyperuricaemia.</li><li>Hypomagnesaemia.</li><li>Hypercalciuria (loop).</li><li>Hypocalciuria (thiazide).</li></ul>\n<p><b>Metabolic side-effects:</b></p>\n<ul><li>Glucose intolerance/hyperglycaemia.</li><li>Hyperlipidaemia.</li></ul>\n<p><b>Miscellaneous side-effects:</b></p>\n<ul><li>Hypersensitivity reactions.</li><li>Acute pancreatitis/cholecystitis (thiazides).</li><li>Erectile dysfunction.</li></ul>\n\n<p><b>♦ Normal level of serum electrolytes:</b></p>\n<table><thead><tr><th>Serum electrolytes</th><th>Average normal value</th><th>Range</th></tr></thead><tbody><tr><td>Na+</td><td>140 mmol/L</td><td>136 - 145 mmol/L</td></tr><tr><td>K+</td><td>4 mmol/L</td><td>3.5 - 5 mmol/L</td></tr><tr><td>Ca2+ (Free)</td><td>2.5 mmol/L</td><td>1.05 - 1.3 mmol/L</td></tr><tr><td>Mg2+</td><td>1.5 mmol/L</td><td>0.75 - 1.25 mmol/L</td></tr><tr><td>Cl-</td><td>100 mmol/L</td><td>96 - 106 mmol/L</td></tr><tr><td>HCO3-</td><td>28 mmol/L</td><td>24 - 28 mmol/L</td></tr></tbody></table>\n<p><b>♦ Extra-cellular &amp; intra-cellular electrolytes:</b></p>\n<p>Extra-cellular electrolytes Intracellular electrolytes</p>\n<ul><li>Sodium (Na +).</li><li>Chlorine (Cl -).</li><li>Bicarbonate (HCO3 -).</li><li>Potassium (K +).</li><li>Phosphate (PO4 3-).</li><li>Magnesium (Mg 2+).</li></ul>\n<p><b>♦ Composition of some isotonic I/V fluids (mmol/L):</b></p>\n<p>Fluid (in 1L)D-glucoseCaloriesNa +Cl -Other 5% Dextrose 50 gm 200 0 0 0 Normal (0.9%) saline 0 0 154 0 Hartman's solution 0 0 131 111 K + → 5; Ca 2+ → 2; Lactate - → 29. 3% NaCl 0 0 512 0</p>\n<p><b>♦ Basic daily water &amp; electrolyte requirements:</b></p>\n<p>Requirement per kgTypical 70 kg adult Water 35-45 ml/kg. 2.5-3.0 L/day.</p>\n<p>Sodium 1.5-2.0 mmol/kg. 100-140 mmol/day.</p>\n<p>Potassium 1.0-1.5 mmol/kg. 70-100 mmol/day.</p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0001"
     },
     {
      "id": "p1-c09-0003",
@@ -146,39 +147,50 @@
     {
      "id": "p1-c09-0013",
      "q": [
-      "A 70-years-old male presented with several episodes of vomiting followed by deterioration of consciousness since last 10 hours. His Na+ - 118 mmol/L, K+ - 3.1 mmol/L. Body weight- 60 kg."
+      "A 70-years-old male presented with several episodes of vomiting followed by deterioration of consciousness since last 10 hours. His Na+ - 118 mmol/L, K+ - 3.1 mmol/L. Body weight- 60 kg.",
+      "What is your diagnosis?",
+      "Mention two other conditions that cause this imbalance.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention two other conditions that cause this imbalance.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Loop or thiazide diuretics.</li></ul></li><li><b>Management:</b><ul><li><b>Correction of hyponatraemia:</b> By 3% NaCl.</li><li><b>Calculation of Na + deficit:</b> 0.6 x (weight in kg) x (desired sodium - actual sodium).</li><li>= 0.6 x (60) x (135 - 118).</li><li>= 612 mmol.</li><li><b>Correction of hypokalaemia:</b> Potassium containing foods <i>e.g.</i> banana, fresh fruit juices.</li></ul></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Loop or thiazide diuretics.</li></ul></li><li><b>Management:</b><ul><li><b>Correction of hyponatraemia:</b> By 3% NaCl.</li><li><b>Calculation of Na + deficit:</b> 0.6 x (weight in kg) x (desired sodium - actual sodium).</li><li>= 0.6 x (60) x (135 - 118).</li><li>= 612 mmol.</li><li><b>Correction of hypokalaemia:</b> Potassium containing foods <i>e.g.</i> banana, fresh fruit juices.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0014",
      "q": [
-      "A 60-year-old man presented with hyponatraemia with serum Na+ level 108 mmol/L."
+      "A 60-year-old man presented with hyponatraemia with serum Na+ level 108 mmol/L.",
+      "What clinical information would you search for it's underlying etiology?",
+      "How would you manage this case?"
      ],
-     "a": "<ul><li>What clinical information would you search for it's underlying etiology?</li><li>How would you manage this case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Loop or thiazide diuretics.</li></ul></li><li><b>Management:</b><ul><li><b>Correction of hyponatraemia:</b> By 3% NaCl.</li><li><b>Calculation of Na + deficit:</b> 0.6 x (weight in kg) x (desired sodium - actual sodium).</li><li>= 0.6 x (60) x (135 - 118).</li><li>= 612 mmol.</li><li><b>Correction of hypokalaemia:</b> Potassium containing foods <i>e.g.</i> banana, fresh fruit juices.</li></ul></li></ul>",
      "tags": [
       "DU",
       "22M"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0013"
     },
     {
      "id": "p1-c09-0015",
      "q": [
-      "An old man presented with loss of consciousness. His plasma Sodium is 110 mmol/L."
+      "An old man presented with loss of consciousness. His plasma Sodium is 110 mmol/L.",
+      "How will you manage him?",
+      "What are the causes of hyponatraemia?"
      ],
-     "a": "<ul><li>How will you manage him?</li><li>What are the causes of hyponatraemia?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Loop or thiazide diuretics.</li></ul></li><li><b>Management:</b><ul><li><b>Correction of hyponatraemia:</b> By 3% NaCl.</li><li><b>Calculation of Na + deficit:</b> 0.6 x (weight in kg) x (desired sodium - actual sodium).</li><li>= 0.6 x (60) x (135 - 118).</li><li>= 612 mmol.</li><li><b>Correction of hypokalaemia:</b> Potassium containing foods <i>e.g.</i> banana, fresh fruit juices.</li></ul></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0014"
     },
     {
      "id": "p1-c09-0016",
      "q": [
-      "A 40-year-old man has presented with acute watery diarrhoea for 2 days and reduced consciousness level for 6 hours. Serum electrolyte shows Na+ 110 mmol/L."
+      "A 40-year-old man has presented with acute watery diarrhoea for 2 days and reduced consciousness level for 6 hours. Serum electrolyte shows Na+ 110 mmol/L.",
+      "How would you treat the patient?",
+      "Mention other causes of this electrolyte abnormality."
      ],
-     "a": "<ul><li>How would you treat the patient?</li><li>Mention other causes of this electrolyte abnormality.</li></ul>\n\n<ul><li><b>Treatment:</b><ul><li>Infusion 3% NaCl.</li><li>Maintenance of fluid balance.</li><li>Treatment of diarrhoea by appropriate antimicrobial.</li><li>General management of unconscious patient.</li></ul></li><li><b>Other causes of hyponatraemia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Treatment:</b><ul><li>Infusion 3% NaCl.</li><li>Maintenance of fluid balance.</li><li>Treatment of diarrhoea by appropriate antimicrobial.</li><li>General management of unconscious patient.</li></ul></li><li><b>Other causes of hyponatraemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "21M"
@@ -188,18 +200,24 @@
     {
      "id": "p1-c09-0017",
      "q": [
-      "A 72-year-old man presented with delirium for three days. His investigations reveals, serum electrolytes: Na+ - 114 mmol/l, K+ - 4 mmol/l, HCO3- 24 mmol/l, TC of WBC- 18000/l, N- 82%, L- 16%, M- 1%, B- 0%."
+      "A 72-year-old man presented with delirium for three days. His investigations reveals, serum electrolytes: Na+ - 114 mmol/l, K+ - 4 mmol/l, HCO3- 24 mmol/l, TC of WBC- 18000/l, N- 82%, L- 16%, M- 1%, B- 0%.",
+      "What are the points you should look for during history and clinical examination?",
+      "How will you further investigate the patient?",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What are the points you should look for during history and clinical examination?</li><li>How will you further investigate the patient?</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>History and clinical examination:</b><ul><li>History of diarrhoea, vomiting, diuretic overdose.</li><li>History of seizure, fever.</li><li>Level of consciousness, dehydration, temperature, pulse, BP, urine output.</li><li>Examination of respiratory system, renal system, meningeal irritation.</li></ul></li><li><b>Further investigations:</b><ul><li>Plasma osmolality.</li><li>Urine electrolytes.</li><li>Urine osmolality.</li><li>Routine examination of urine.</li><li>Chest X-ray.</li><li>CSF study.</li></ul></li><li><b>Management:</b><ul><li>Correction of hyponatraemia by 3% NaCl.</li><li>Control of infection by antibiotic.</li><li>Treatment of cause.</li><li>General management.</li></ul></li></ul>",
+     "a": "<ul><li><b>History and clinical examination:</b><ul><li>History of diarrhoea, vomiting, diuretic overdose.</li><li>History of seizure, fever.</li><li>Level of consciousness, dehydration, temperature, pulse, BP, urine output.</li><li>Examination of respiratory system, renal system, meningeal irritation.</li></ul></li><li><b>Further investigations:</b><ul><li>Plasma osmolality.</li><li>Urine electrolytes.</li><li>Urine osmolality.</li><li>Routine examination of urine.</li><li>Chest X-ray.</li><li>CSF study.</li></ul></li><li><b>Management:</b><ul><li>Correction of hyponatraemia by 3% NaCl.</li><li>Control of infection by antibiotic.</li><li>Treatment of cause.</li><li>General management.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0018",
      "q": [
-      "A 60-years-old man was admitted with confusion following vomiting & diarrhoea for two days."
+      "A 60-years-old man was admitted with confusion following vomiting & diarrhoea for two days.",
+      "How will you evaluate him clinically?",
+      "What biochemical abnormality will you expect in this patient?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>How will you evaluate him clinically?</li><li>What biochemical abnormality will you expect in this patient?</li><li>How will you manage the case?</li></ul>\n\n<ul><li><b>Clinical evaluation:</b><ul><li>Level of consciousness.</li><li>Any convulsion.</li><li>Level of dehydration.</li><li>Pulse, BP, urine output.</li></ul></li><li><b>Biochemical abnormality:</b><ul><li>Hyponatraemia.</li><li>Hypokalaemia.</li><li>Metabolic alkalosis (from vomiting) or acidosis (from diarrhoea).</li><li>Uraemia from AKI.</li></ul></li><li><b>Management:</b><ul><li>Correction of dehydration.</li><li>Correction of electrolyte imbalance.</li><li>Correction of metabolic acidosis or alkalosis.</li></ul></li></ul>",
+     "a": "<ul><li><b>Clinical evaluation:</b><ul><li>Level of consciousness.</li><li>Any convulsion.</li><li>Level of dehydration.</li><li>Pulse, BP, urine output.</li></ul></li><li><b>Biochemical abnormality:</b><ul><li>Hyponatraemia.</li><li>Hypokalaemia.</li><li>Metabolic alkalosis (from vomiting) or acidosis (from diarrhoea).</li><li>Uraemia from AKI.</li></ul></li><li><b>Management:</b><ul><li>Correction of dehydration.</li><li>Correction of electrolyte imbalance.</li><li>Correction of metabolic acidosis or alkalosis.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -208,7 +226,7 @@
      "q": [
       "How will you manage hyponatraemia in a 40-year-old woman who had severe vomiting due to aspirin induced acute gastritis?"
      ],
-     "a": "<p>Management of hyponatraemia due to severe vomiting due to aspirin induced gastritis:</p>\n<ul><li>Aspirin to be stopped.</li><li><b>Treatment of hypovolaemic hyponatraemia:</b> Please see above.</li><li>Injectable proton pump inhibitor.</li></ul>\n<p>Viva</p>",
+     "a": "<p>Management of hyponatraemia due to severe vomiting due to aspirin induced gastritis:</p>\n<ul><li>Aspirin to be stopped.</li><li><b>Treatment of hypovolaemic hyponatraemia:</b> <a data-see=\"p1-c09-0006\" href=\"#\">See the answer: Define hyponatraemia.</a></li><li>Injectable proton pump inhibitor.</li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
@@ -263,12 +281,13 @@
      "q": [
       "How will you manage a patient with sodium level 115 mmol/L?"
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Loop or thiazide diuretics.</li></ul></li><li><b>Management:</b><ul><li><b>Correction of hyponatraemia:</b> By 3% NaCl.</li><li><b>Calculation of Na + deficit:</b> 0.6 x (weight in kg) x (desired sodium - actual sodium).</li><li>= 0.6 x (60) x (135 - 118).</li><li>= 612 mmol.</li><li><b>Correction of hypokalaemia:</b> Potassium containing foods <i>e.g.</i> banana, fresh fruit juices.</li></ul></li></ul>",
      "tags": [
       "DU",
       "15J"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0015"
     },
     {
      "id": "p1-c09-0026",
@@ -282,54 +301,70 @@
     {
      "id": "p1-c09-0027",
      "q": [
-      "A 70 years old male presented with several episodes of vomiting followed by deterioration of consciousness since last 10 hours. His Na+ - 118 mmol/L, K+ - 3.1 mmol/L."
+      "A 70 years old male presented with several episodes of vomiting followed by deterioration of consciousness since last 10 hours. His Na+ - 118 mmol/L, K+ - 3.1 mmol/L.",
+      "What is your diagnosis?",
+      "Mention two other conditions that cause this imbalance.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention two other conditions that cause this imbalance.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Renal loss (loop or thiazide diuretics).</li></ul></li><li><b>Management:</b><ul><li>Correction of Na+ by IV 3% NaCl.</li><li>Correction of K+ by potassium supplementation.</li><li>Correction of dehydration.</li><li>General treatment of unconscious patient.</li><li>Antiemetic.</li></ul></li><li>Write down four important causes of this problem.</li><li><b>Note</b> down principle of treatment of this condition.</li><li>What will be the consequence of rapid correction of this condition?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> Severe hyponatraemia with mild hypokalaemia.</li><li><b>2 other causes:</b><ul><li>Diarrhoea.</li><li>Renal loss (loop or thiazide diuretics).</li></ul></li><li><b>Management:</b><ul><li>Correction of Na+ by IV 3% NaCl.</li><li>Correction of K+ by potassium supplementation.</li><li>Correction of dehydration.</li><li>General treatment of unconscious patient.</li><li>Antiemetic.</li></ul></li><li>Write down four important causes of this problem.</li><li><b>Note</b> down principle of treatment of this condition.</li><li>What will be the consequence of rapid correction of this condition?</li></ul>\n\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0028",
      "q": [
-      "A 50 years old man complains of weakness and lethargy. His serum electrolytes show Na- 118 mmol/L."
+      "A 50 years old man complains of weakness and lethargy. His serum electrolytes show Na- 118 mmol/L.",
+      "Write down five important causes of this condition.",
+      "What clinical signs will you look for this patient?",
+      "Write down the outline of treatment of this patient."
      ],
-     "a": "<ul><li>Write down five important causes of this condition.</li><li>What clinical signs will you look for this patient?</li><li>Write down the outline of treatment of this patient.</li></ul>\n\n<ul><li><b>Important causes:</b> Please see above.</li><li><b>Clinical signs:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Important causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Clinical signs:</b> <a data-see=\"p1-c09-0034\" href=\"#\">See the answer: A man of 54 years complains of feeling weakness &amp; lethargy. His serum Na+ is 12…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0004\" href=\"#\">See the answer: Write down the possible electrolyte disturbances of a patient with severe acute…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0029",
      "q": [
-      "A 25 years male presented with plasma Na+ 120 mmol/L."
+      "A 25 years male presented with plasma Na+ 120 mmol/L.",
+      "What is your diagnosis?",
+      "Mention 4 important causes of this condition.",
+      "How will you treat such a case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention 4 important causes of this condition.</li><li>How will you treat such a case?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hyponatraemia.</li><li><b>4 important causes:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hyponatraemia.</li><li><b>4 important causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0028\" href=\"#\">See the answer: A 50 years old man complains of weakness and lethargy. His serum electrolytes s…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0030",
      "q": [
-      "A 45 years old male with H/O repeated vomiting and diarrhoea for 2 days presented with confusion, lethargy and seizures."
+      "A 45 years old male with H/O repeated vomiting and diarrhoea for 2 days presented with confusion, lethargy and seizures.",
+      "What is the possible diagnosis?",
+      "How will you manage this patient?",
+      "Write down the treatment of severe hyperkalaemia."
      ],
-     "a": "<ul><li>What is the possible diagnosis?</li><li>How will you manage this patient?</li><li>Write down the treatment of severe hyperkalaemia.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Hyponatraemia.</li><li><b>Management:</b> Please see above.</li><li><b>Treatment of severe hyperkalaemia:</b> Please see in the portion \"Hyperkalaemia\".</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Hyponatraemia.</li><li><b>Management:</b> <a data-see=\"p1-c09-0017\" href=\"#\">See the answer: A 72-year-old man presented with delirium for three days. His investigations re…</a></li><li><b>Treatment of severe hyperkalaemia:</b> Please see in the portion \"Hyperkalaemia\".</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0031",
      "q": [
-      "A 55 years old lady presents with loss of consciousness. Her plasma sodium level is 109 mmol/L."
+      "A 55 years old lady presents with loss of consciousness. Her plasma sodium level is 109 mmol/L.",
+      "What are the causes of hyponatraemia?",
+      "How will you manage her?"
      ],
-     "a": "<ul><li>What are the causes of hyponatraemia?</li><li>How will you manage her?</li></ul>\n\n<ul><li><b>Causes of hyponatraemia:</b> Please see above.</li><li><b>Management of hyponatraemia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Causes of hyponatraemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management of hyponatraemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0032",
      "q": [
-      "A 40 year old female patient presents in comatose state. Her electrolyte estimation reveals serum sodium 110 mmol/L."
+      "A 40 year old female patient presents in comatose state. Her electrolyte estimation reveals serum sodium 110 mmol/L.",
+      "How do you correct the electrolyte disturbance in this patient?",
+      "Mention possible causes of this condition in this patient."
      ],
-     "a": "<ul><li>How do you correct the electrolyte disturbance in this patient?</li><li>Mention possible causes of this condition in this patient.</li></ul>\n\n<ul><li><b>Correction of severe hyponatraemia:</b> Please see above.</li><li><b>Causes:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Correction of severe hyponatraemia:</b> <a data-see=\"p1-c09-0023\" href=\"#\">See the answer: What complication may develop following rapid correction of hyponatraemia by in…</a></li><li><b>Causes:</b> <a data-see=\"p1-c09-0031\" href=\"#\">See the answer: A 55 years old lady presents with loss of consciousness. Her plasma sodium leve…</a></li></ul>",
      "tags": [
       "DU",
       "14Ju"
@@ -341,7 +376,7 @@
      "q": [
       "A 50 years woman admitted in a disoriented state. Her Na+ level is found to be 109 mmol/L (weight is 60 kg). How will you manage her?"
      ],
-     "a": "<p>Management: (For details please see above).</p>\n<ul><li>Immediately IV correction (upto 126 mmol/L) followed by oral correction. Expected Na + correction in IV route is 120-126 mmol/L.</li></ul>\n<p>Total Na + deficit = 0.6 × (weight in kg) × (Desired sodium - Actual sodium) = 0.6 × 60 × (126-109) = 0.6 × 60 × 15 = 612 mmol</p>\n<ul><li>Treatment of the cause.</li></ul>",
+     "a": "<p>Management: (For details <span class=\"see-miss\">(covered earlier in this chapter)</span>.</p>\n<ul><li>Immediately IV correction (upto 126 mmol/L) followed by oral correction. Expected Na + correction in IV route is 120-126 mmol/L.</li></ul>\n<p>Total Na + deficit = 0.6 × (weight in kg) × (Desired sodium - Actual sodium) = 0.6 × 60 × (126-109) = 0.6 × 60 × 15 = 612 mmol</p>\n<ul><li>Treatment of the cause.</li></ul>",
      "tags": [
       "DU",
       "14J"
@@ -351,9 +386,12 @@
     {
      "id": "p1-c09-0034",
      "q": [
-      "A man of 54 years complains of feeling weakness & lethargy. His serum Na+ is 120 mmol/L."
+      "A man of 54 years complains of feeling weakness & lethargy. His serum Na+ is 120 mmol/L.",
+      "Mention 5 important causes.",
+      "What clinical signs you look for?",
+      "Give outline of treatment."
      ],
-     "a": "<ul><li>Mention 5 important causes.</li><li>What clinical signs you look for?</li><li>Give outline of treatment.</li></ul>\n\n<ul><li><b>5 important causes:</b><ul><li>Diarrhoea.</li><li>Vomiting.</li><li>Diuretic therapy.</li><li>CCF.</li><li>SIADH</li></ul></li><li><b>Clinical signs I will look for:</b></li></ul>\n<p><b>Ø Signs of dehydration:</b> Dry skin, dry tongue, sunken eyeball, skin pinch test <i>etc.</i></p>\n<p><b>Ø Signs of impaired cerebral function:</b> Confusion, lethargy, seizures, coma.</p>\n<ul><li>Signs of oedema.</li><li><b>Treatment:</b></li><li>Immediately IV correction (upto 126 mmol/L) followed by oral correction. Expected Na + correction in IV route is 120-126 mmol/L.</li></ul>\n<p>Total Na + deficit = 0.6 × (weight in kg) × (Desired sodium - Actual sodium) = 0.6 × 60 × (126-120) = 0.6 × 60 × 6 = 216 mmol</p>\n<ul><li>Treatment of the cause.</li></ul>\n<p>Syndrome of inappropriate ADH secretion / SIADH</p>",
+     "a": "<ul><li><b>5 important causes:</b><ul><li>Diarrhoea.</li><li>Vomiting.</li><li>Diuretic therapy.</li><li>CCF.</li><li>SIADH</li></ul></li><li><b>Clinical signs I will look for:</b></li></ul>\n<p><b>Ø Signs of dehydration:</b> Dry skin, dry tongue, sunken eyeball, skin pinch test <i>etc.</i></p>\n<p><b>Ø Signs of impaired cerebral function:</b> Confusion, lethargy, seizures, coma.</p>\n<ul><li>Signs of oedema.</li><li><b>Treatment:</b></li><li>Immediately IV correction (upto 126 mmol/L) followed by oral correction. Expected Na + correction in IV route is 120-126 mmol/L.</li></ul>\n<p>Total Na + deficit = 0.6 × (weight in kg) × (Desired sodium - Actual sodium) = 0.6 × 60 × (126-120) = 0.6 × 60 × 6 = 216 mmol</p>\n<ul><li>Treatment of the cause.</li></ul>\n<p>Syndrome of inappropriate ADH secretion / SIADH</p>",
      "tags": [],
      "topics": []
     },
@@ -427,9 +465,11 @@
       "How do you correct serum K+ 1.8 mmol/L in such a patient?",
       "Write down the clinical features & investigation findings & treatment of hypokalaemia.",
       "Write down the treatment of hypokalaemia.",
-      "A 25 year-old-man presented with a report of serum electrolyte showing potassium level 2.2 mmol/L."
+      "A 25 year-old-man presented with a report of serum electrolyte showing potassium level 2.2 mmol/L.",
+      "What clinical information would you search for it’s underlying aetiology?",
+      "How would you manage this case?"
      ],
-     "a": "<ul><li>What clinical information would you search for it’s underlying aetiology?</li><li>How would you manage this case?</li></ul>\n\n<p>Clinical features of hypokalaemia:</p>\n<ul><li>Muscular weakness.</li><li>Tiredness.</li><li>Fatigue.</li><li>Myalgia.</li><li>Abdominal distention due to paralytic ileus.</li><li><b>Features of arrhythmia:</b> Palpitation, irregular pulse, hypotension.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of plasma electrolytes.</li><li>Plasma bicarbonate.</li><li>Urine potassium and sometimes calcium and magnesium.</li></ul>\n<p>Urine chloride concentration if associated with metabolic alkalosis:</p>\n<ul><li>A low urine chloride (less than 30 mmol/l) is characteristic of vomiting (spontaneous or self-induced).</li><li>Chloride above 40 mmol/l suggests diuretic therapy (acute phase) or a tubular disorder such as Bartter’s or Gitelman’s syndrome.</li><li>Differentiation between these latter possibilities can be assisted by performing a screen of urine for diuretic drugs.</li><li>ECG.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Correction of hypokalaemia:</b><ul><li><b>Mild hypokalaemia (3.5-3 mmol/L):</b> Potassium containing diet; <i>e.g.</i> fruits and fruit juices.</li><li><b>Moderate hypokalaemia (3-2.5 mmol/L):</b> Oral K+ supplementation; <i>e.g.</i> KCl tablet or syrup.</li><li><b>Severe hypokalaemia (K+ &lt; 2.5 mmol/L):</b></li><li>Intravenous potassium diluted in normal saline.</li><li>Not more than 10 mmol /hour.</li><li>1 ampoule contains 20 mmol of potassium.</li><li>1 litre of normal saline should not be mixed with more than 40 mmol (<i>i.e.</i> 2 ampoules).</li></ul></li><li>Treatment of underlying condition.</li></ul>\n\n<p>Must to remember</p>\n<p>Never give potassium directly in IV route (It will cause cardiac arrhythmia, arrest &amp; ultimately death)</p>",
+     "a": "<p>Clinical features of hypokalaemia:</p>\n<ul><li>Muscular weakness.</li><li>Tiredness.</li><li>Fatigue.</li><li>Myalgia.</li><li>Abdominal distention due to paralytic ileus.</li><li><b>Features of arrhythmia:</b> Palpitation, irregular pulse, hypotension.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of plasma electrolytes.</li><li>Plasma bicarbonate.</li><li>Urine potassium and sometimes calcium and magnesium.</li></ul>\n<p>Urine chloride concentration if associated with metabolic alkalosis:</p>\n<ul><li>A low urine chloride (less than 30 mmol/l) is characteristic of vomiting (spontaneous or self-induced).</li><li>Chloride above 40 mmol/l suggests diuretic therapy (acute phase) or a tubular disorder such as Bartter’s or Gitelman’s syndrome.</li><li>Differentiation between these latter possibilities can be assisted by performing a screen of urine for diuretic drugs.</li><li>ECG.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Correction of hypokalaemia:</b><ul><li><b>Mild hypokalaemia (3.5-3 mmol/L):</b> Potassium containing diet; <i>e.g.</i> fruits and fruit juices.</li><li><b>Moderate hypokalaemia (3-2.5 mmol/L):</b> Oral K+ supplementation; <i>e.g.</i> KCl tablet or syrup.</li><li><b>Severe hypokalaemia (K+ &lt; 2.5 mmol/L):</b></li><li>Intravenous potassium diluted in normal saline.</li><li>Not more than 10 mmol /hour.</li><li>1 ampoule contains 20 mmol of potassium.</li><li>1 litre of normal saline should not be mixed with more than 40 mmol (<i>i.e.</i> 2 ampoules).</li></ul></li><li>Treatment of underlying condition.</li></ul>\n\n<p>Must to remember</p>\n<p>Never give potassium directly in IV route (It will cause cardiac arrhythmia, arrest &amp; ultimately death)</p>",
      "tags": [
       "DU",
       "16Ju",
@@ -467,9 +507,10 @@
      "q": [
       "Write short note on: Hypokalaemia."
      ],
-     "a": "<p>Please write from above.</p>\n<p>Viva</p>",
+     "a": "<p>ECG changes in hypokalaemia:</p>\n<ul><li>Flattened T wave.</li><li>ST-depression.</li><li>Appearance of U wave.</li></ul>\n<p><b>Figure:</b> ECG changes in hypokalaemia.</p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0042"
     },
     {
      "id": "p1-c09-0044",
@@ -501,18 +542,24 @@
     {
      "id": "p1-c09-0047",
      "q": [
-      "A 25-years-old male patient with acute watery diarrhoea for last 3 days presented with inability to move all four limbs for last 24 hrs."
+      "A 25-years-old male patient with acute watery diarrhoea for last 3 days presented with inability to move all four limbs for last 24 hrs.",
+      "What is your possible diagnosis?",
+      "What physical findings will you expect?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your possible diagnosis?</li><li>What physical findings will you expect?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Hypokalaemia.</li><li><b>Physical findings:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Hypokalaemia.</li><li><b>Physical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0040\" href=\"#\">See the answer: How would you manage hypokalaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0048",
      "q": [
-      "A 35-year-old woman was admitted to the medicine ward with acute watery diarrhoea for 2 days. Her electrolytes showed K+ is 1.9 meq/l."
+      "A 35-year-old woman was admitted to the medicine ward with acute watery diarrhoea for 2 days. Her electrolytes showed K+ is 1.9 meq/l.",
+      "Mention complications that might develop if she is left untreated.",
+      "What are the expected ECG changes with such a potassium level?",
+      "How would you correct her potassium level?"
      ],
-     "a": "<ul><li>Mention complications that might develop if she is left untreated.</li><li>What are the expected ECG changes with such a potassium level?</li><li>How would you correct her potassium level?</li></ul>\n\n<ul><li><b>Complications of hypokalaemia:</b> Please see above.</li><li><b>ECG changes of hypokalaemia:</b> Please see above.</li><li><b>Correction of severe hypokalaemia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Complications of hypokalaemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>ECG changes of hypokalaemia:</b> <a data-see=\"p1-c09-0042\" href=\"#\">See the answer: Write down the ECG changes of hypokalaemia.</a></li><li><b>Correction of severe hypokalaemia:</b> <a data-see=\"p1-c09-0046\" href=\"#\">See the answer: How we correct K+ level in case of mild, moderate &amp; severe hypokalaemia?</a></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -522,51 +569,64 @@
     {
      "id": "p1-c09-0049",
      "q": [
-      "A 60 year old man presented with serum electrolyte report showing S. K+ level 2.3 mmol/L."
+      "A 60 year old man presented with serum electrolyte report showing S. K+ level 2.3 mmol/L.",
+      "What clinical information will you search for identification of underlying etiology?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What clinical information will you search for identification of underlying etiology?</li><li>How will you manage this case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Clinical features of hypokalaemia:</p>\n<ul><li>Muscular weakness.</li><li>Tiredness.</li><li>Fatigue.</li><li>Myalgia.</li><li>Abdominal distention due to paralytic ileus.</li><li><b>Features of arrhythmia:</b> Palpitation, irregular pulse, hypotension.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of plasma electrolytes.</li><li>Plasma bicarbonate.</li><li>Urine potassium and sometimes calcium and magnesium.</li></ul>\n<p>Urine chloride concentration if associated with metabolic alkalosis:</p>\n<ul><li>A low urine chloride (less than 30 mmol/l) is characteristic of vomiting (spontaneous or self-induced).</li><li>Chloride above 40 mmol/l suggests diuretic therapy (acute phase) or a tubular disorder such as Bartter’s or Gitelman’s syndrome.</li><li>Differentiation between these latter possibilities can be assisted by performing a screen of urine for diuretic drugs.</li><li>ECG.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Correction of hypokalaemia:</b><ul><li><b>Mild hypokalaemia (3.5-3 mmol/L):</b> Potassium containing diet; <i>e.g.</i> fruits and fruit juices.</li><li><b>Moderate hypokalaemia (3-2.5 mmol/L):</b> Oral K+ supplementation; <i>e.g.</i> KCl tablet or syrup.</li><li><b>Severe hypokalaemia (K+ &lt; 2.5 mmol/L):</b></li><li>Intravenous potassium diluted in normal saline.</li><li>Not more than 10 mmol /hour.</li><li>1 ampoule contains 20 mmol of potassium.</li><li>1 litre of normal saline should not be mixed with more than 40 mmol (<i>i.e.</i> 2 ampoules).</li></ul></li><li>Treatment of underlying condition.</li></ul>\n\n<p>Must to remember</p>\n<p>Never give potassium directly in IV route (It will cause cardiac arrhythmia, arrest &amp; ultimately death)</p>",
      "tags": [
       "DU",
       "22N"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0040"
     },
     {
      "id": "p1-c09-0050",
      "q": [
-      "A 28 years old man presented with progressive weakness of all four limbs following an episode of acute diarrhoea and vomiting. Investigation revealed serum K+ 2.2 mmol/L."
+      "A 28 years old man presented with progressive weakness of all four limbs following an episode of acute diarrhoea and vomiting. Investigation revealed serum K+ 2.2 mmol/L.",
+      "What other symptoms you will look for this condition?",
+      "What relevant investigations you will carry out in this case?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What other symptoms you will look for this condition?</li><li>What relevant investigations you will carry out in this case?</li><li>How will you treat the case?</li></ul>\n\n<ul><li><b>Other symptoms:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Other symptoms:</b> <a data-see=\"p1-c09-0002\" href=\"#\">See the answer: Name 2 symptoms and 4 signs of hypovolaemia.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c09-0017\" href=\"#\">See the answer: A 72-year-old man presented with delirium for three days. His investigations re…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0040\" href=\"#\">See the answer: How would you manage hypokalaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0051",
      "q": [
-      "A 40-year-old man presented with hypokalaemia with S. K+ level 2.5 mmol/L."
+      "A 40-year-old man presented with hypokalaemia with S. K+ level 2.5 mmol/L.",
+      "What clinical information would you search for it’s underlying aetiology?",
+      "How would you manage this case?"
      ],
-     "a": "<ul><li>What clinical information would you search for it’s underlying aetiology?</li><li>How would you manage this case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Clinical features of hypokalaemia:</p>\n<ul><li>Muscular weakness.</li><li>Tiredness.</li><li>Fatigue.</li><li>Myalgia.</li><li>Abdominal distention due to paralytic ileus.</li><li><b>Features of arrhythmia:</b> Palpitation, irregular pulse, hypotension.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of plasma electrolytes.</li><li>Plasma bicarbonate.</li><li>Urine potassium and sometimes calcium and magnesium.</li></ul>\n<p>Urine chloride concentration if associated with metabolic alkalosis:</p>\n<ul><li>A low urine chloride (less than 30 mmol/l) is characteristic of vomiting (spontaneous or self-induced).</li><li>Chloride above 40 mmol/l suggests diuretic therapy (acute phase) or a tubular disorder such as Bartter’s or Gitelman’s syndrome.</li><li>Differentiation between these latter possibilities can be assisted by performing a screen of urine for diuretic drugs.</li><li>ECG.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Correction of hypokalaemia:</b><ul><li><b>Mild hypokalaemia (3.5-3 mmol/L):</b> Potassium containing diet; <i>e.g.</i> fruits and fruit juices.</li><li><b>Moderate hypokalaemia (3-2.5 mmol/L):</b> Oral K+ supplementation; <i>e.g.</i> KCl tablet or syrup.</li><li><b>Severe hypokalaemia (K+ &lt; 2.5 mmol/L):</b></li><li>Intravenous potassium diluted in normal saline.</li><li>Not more than 10 mmol /hour.</li><li>1 ampoule contains 20 mmol of potassium.</li><li>1 litre of normal saline should not be mixed with more than 40 mmol (<i>i.e.</i> 2 ampoules).</li></ul></li><li>Treatment of underlying condition.</li></ul>\n\n<p>Must to remember</p>\n<p>Never give potassium directly in IV route (It will cause cardiac arrhythmia, arrest &amp; ultimately death)</p>",
      "tags": [
       "DU",
       "20M"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0049"
     },
     {
      "id": "p1-c09-0052",
      "q": [
-      "A 30 years old man presented with loose motion and vomiting for 3 days. His urine volume is reduced and muscle power is 3/5."
+      "A 30 years old man presented with loose motion and vomiting for 3 days. His urine volume is reduced and muscle power is 3/5.",
+      "What necessary investigation you will do and mention the interpretation.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What necessary investigation you will do and mention the interpretation.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Investigations with interpretation:</b><ul><li>S. creatinine &amp; blood urea → Increased due to AKI.</li><li>S. electrolytes → Hypokalaemia, hyponatraemia.</li></ul></li><li><b>Treatment:</b><ul><li>Correction of dehydration.</li><li>Correction of electrolyte imbalance.</li></ul></li></ul>",
+     "a": "<ul><li><b>Investigations with interpretation:</b><ul><li>S. creatinine &amp; blood urea → Increased due to AKI.</li><li>S. electrolytes → Hypokalaemia, hyponatraemia.</li></ul></li><li><b>Treatment:</b><ul><li>Correction of dehydration.</li><li>Correction of electrolyte imbalance.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0053",
      "q": [
-      "A 40 year old male presents with weakness of all four limbs for 2 days. His blood report shows serum potassium level 1.5 mmol/L."
+      "A 40 year old male presents with weakness of all four limbs for 2 days. His blood report shows serum potassium level 1.5 mmol/L.",
+      "What clinical information will you search for aetiology?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What clinical information will you search for aetiology?</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Clinical information for aetiology:</b> Please see above – Causes of hypokalaemia.</li><li><b>Management:</b> Please see above – Management of severe hypokalaemia.</li></ul>",
+     "a": "<ul><li><b>Clinical information for aetiology:</b> <a data-see=\"p1-c09-0051\" href=\"#\">See the answer: A 40-year-old man presented with hypokalaemia with S. K+ level 2.5 mmol/L.</a>– Causes of hypokalaemia.</li><li><b>Management:</b> <a data-see=\"p1-c09-0040\" href=\"#\">See the answer: How would you manage hypokalaemia?</a>– Management of severe hypokalaemia.</li></ul>",
      "tags": [
       "DU",
       "18N"
@@ -576,36 +636,47 @@
     {
      "id": "p1-c09-0054",
      "q": [
-      "A 25 years old male presents with weakness of limbs for 2 days following acute watery diarrhoea. His serum electrolytes report shows Na+ - 132 meq/l, K+ - 2 meq/l, Cl- - 99 meq/l, PCO2 - 31 mmHg."
+      "A 25 years old male presents with weakness of limbs for 2 days following acute watery diarrhoea. His serum electrolytes report shows Na+ - 132 meq/l, K+ - 2 meq/l, Cl- - 99 meq/l, PCO2 - 31 mmHg.",
+      "Mention complications that may arise in such case.",
+      "What additional investigations would you suggest for him along with reasons for selection?",
+      "How would you correct his electrolyte disturbance?"
      ],
-     "a": "<ul><li>Mention complications that may arise in such case.</li><li>What additional investigations would you suggest for him along with reasons for selection?</li><li>How would you correct his electrolyte disturbance?</li></ul>\n\n<ul><li><b>Complications of hypokalaemia:</b> Please see above.</li><li><b>Additional investigations with reasons:</b><ul><li>ECG To see features and complications of hypokalaemia.</li><li><b>X-ray abdomen in erect posture:</b> To see features of paralytic ileus.</li><li><b>Serum HCO3 - level, pH:</b> To see acid-base status.</li></ul></li><li><b>Correction of severe hypokalaemia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Complications of hypokalaemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Additional investigations with reasons:</b><ul><li>ECG To see features and complications of hypokalaemia.</li><li><b>X-ray abdomen in erect posture:</b> To see features of paralytic ileus.</li><li><b>Serum HCO3 - level, pH:</b> To see acid-base status.</li></ul></li><li><b>Correction of severe hypokalaemia:</b> <a data-see=\"p1-c09-0046\" href=\"#\">See the answer: How we correct K+ level in case of mild, moderate &amp; severe hypokalaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0055",
      "q": [
-      "A 32 years male admitted to hospital with sudden development of severe muscular weakness following 2 days acute watery diarrhoea. Lab investigations reveal Na+ 140 mmol/L, K+ 1.9 mmol/L, Cl- 94 mmol/L."
+      "A 32 years male admitted to hospital with sudden development of severe muscular weakness following 2 days acute watery diarrhoea. Lab investigations reveal Na+ 140 mmol/L, K+ 1.9 mmol/L, Cl- 94 mmol/L.",
+      "What is your diagnosis?",
+      "What are the complications can occur in this case?",
+      "Write down the management of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the complications can occur in this case?</li><li>Write down the management of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hypokalaemia due to acute watery diarrhoea.</li><li><b>Complications:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypokalaemia due to acute watery diarrhoea.</li><li><b>Complications:</b> <a data-see=\"p1-c09-0054\" href=\"#\">See the answer: A 25 years old male presents with weakness of limbs for 2 days following acute…</a></li><li><b>Management:</b> <a data-see=\"p1-c09-0040\" href=\"#\">See the answer: How would you manage hypokalaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0056",
      "q": [
-      "A 35 years old male presented with quadriparesis for 12 hours. His serum electrolytes shows Na+ - 135 mmol/L, K+ - 2.2 mmol/L, Cl- - 105 mmol/L."
+      "A 35 years old male presented with quadriparesis for 12 hours. His serum electrolytes shows Na+ - 135 mmol/L, K+ - 2.2 mmol/L, Cl- - 105 mmol/L.",
+      "What is your diagnosis & what may be the ECG findings?",
+      "Write down important causes for developing such condition.",
+      "How would you treat this case?"
      ],
-     "a": "<ul><li>What is your diagnosis &amp; what may be the ECG findings?</li><li>Write down important causes for developing such condition.</li><li>How would you treat this case?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hypokalaemic paralysis.</li></ul>\n<p><b>ECG findings:</b> Please see above.</p>\n<ul><li><b>Cause:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>\n<p>Viva</p>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypokalaemic paralysis.</li></ul>\n<p><b>ECG findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Cause:</b> <a data-see=\"p1-c09-0027\" href=\"#\">See the answer: A 70 years old male presented with several episodes of vomiting followed by det…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0040\" href=\"#\">See the answer: How would you manage hypokalaemia?</a></li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0057",
      "q": [
-      "A hospital admitted patient complains about inability to stand from squatting position. He is in NBM for 3 days."
+      "A hospital admitted patient complains about inability to stand from squatting position. He is in NBM for 3 days.",
+      "What is the probable diagnosis?",
+      "What may be the probable cause?"
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>What may be the probable cause?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Hypokalaemia.</li><li><b>Probable cause:</b> Excess I/V glucose containing fluid infusion.</li></ul>\n<p><b>SAQ:</b> A cachectic malnourished patient died after NG feeding for several days in the ward.</p>\n<ul><li>What is the diagnosis?</li><li>If the patient becomes unconscious what will be the diagnosis?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Refeeding syndrome. Malnourished patient has a tendency to develop hypokalaemic &amp; carbohydrate based NG feeding (in our country) causes further hypokalaemia → cardiac arrhythmia &amp; death.</li><li><b>Diagnosis of the patient if he becomes unconscious:</b> Wernicke's encephalopathy (due to thiamine deficiency).</li></ul>\n<p>Viva</p>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Hypokalaemia.</li><li><b>Probable cause:</b> Excess I/V glucose containing fluid infusion.</li></ul>\n<p><b>SAQ:</b> A cachectic malnourished patient died after NG feeding for several days in the ward.</p>\n<ul><li>What is the diagnosis?</li><li>If the patient becomes unconscious what will be the diagnosis?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Refeeding syndrome. Malnourished patient has a tendency to develop hypokalaemic &amp; carbohydrate based NG feeding (in our country) causes further hypokalaemia → cardiac arrhythmia &amp; death.</li><li><b>Diagnosis of the patient if he becomes unconscious:</b> Wernicke's encephalopathy (due to thiamine deficiency).</li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
@@ -680,139 +751,181 @@
      "q": [
       "Write short note on: Hyperkalaemia."
      ],
-     "a": "<p>Please write from above.</p>",
+     "a": "<p>ECG changes in hyperkalaemia:</p>\n<ul><li>Peaked T waves</li><li>Widened QRS complex</li><li>Loss of P wave</li></ul>\n<p><b>Figure:</b> ECG changes in hyperkalaemia.</p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0061"
     },
     {
      "id": "p1-c09-0064",
      "q": [
-      "A 45-year-old man presented with hyperkalaemia with serum potassium level 6.7 mmol/L."
+      "A 45-year-old man presented with hyperkalaemia with serum potassium level 6.7 mmol/L.",
+      "Write down 5 (five) important causes of this condition.",
+      "How would you manage this case?"
      ],
-     "a": "<ul><li>Write down 5 (five) important causes of this condition.</li><li>How would you manage this case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>ECG changes in hyperkalaemia:</p>\n<ul><li>Peaked T waves</li><li>Widened QRS complex</li><li>Loss of P wave</li></ul>\n<p><b>Figure:</b> ECG changes in hyperkalaemia.</p>",
      "tags": [
       "DU",
       "23N"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0063"
     },
     {
      "id": "p1-c09-0065",
      "q": [
-      "A 44-year-old woman presented with muscular weakness for three days. Her serum potassium was found 7 mmol/l."
+      "A 44-year-old woman presented with muscular weakness for three days. Her serum potassium was found 7 mmol/l.",
+      "What are the findings you expect on her ECG?",
+      "Name some causes of her high serum potassium.",
+      "What are the complications she may develop if remain untreated?",
+      "Give an outline of management for her."
      ],
-     "a": "<ul><li>What are the findings you expect on her ECG?</li><li>Name some causes of her high serum potassium.</li><li>What are the complications she may develop if remain untreated?</li><li>Give an outline of management for her.</li></ul>\n\n<ul><li><b>ECG findings of hyperkalaemia:</b> Please see above.</li><li><b>Causes of hyperkalaemia:</b> Please see above.</li><li><b>Complications of hyperkalaemia:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>ECG findings of hyperkalaemia:</b> <a data-see=\"p1-c09-0061\" href=\"#\">See the answer: Mention the typical ECG changes in a patient with hyperkalaemia.</a></li><li><b>Causes of hyperkalaemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Complications of hyperkalaemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c09-0060\" href=\"#\">See the answer: Mention the management of hyperkalaemia / severe hyperkalaemia / emergency mana…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0066",
      "q": [
-      "A 35-year-old man presented with potassium level 6 mmol/L."
+      "A 35-year-old man presented with potassium level 6 mmol/L.",
+      "Write down the common causes of this condition.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>Write down the common causes of this condition.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Common causes:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Common causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0060\" href=\"#\">See the answer: Mention the management of hyperkalaemia / severe hyperkalaemia / emergency mana…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0067",
      "q": [
-      "A 50 years woman admitted in medicine ward with weakness & decreased urine output. Her electrolytes report reveals potassium level 7 mmol/L."
+      "A 50 years woman admitted in medicine ward with weakness & decreased urine output. Her electrolytes report reveals potassium level 7 mmol/L.",
+      "Write down an important bedside investigation with their expected findings.",
+      "What immediate measure you will take first for her?",
+      "How will you manage her subsequently?",
+      "What complication may develop if you not treat her immediately?"
      ],
-     "a": "<ul><li>Write down an important bedside investigation with their expected findings.</li><li>What immediate measure you will take first for her?</li><li>How will you manage her subsequently?</li><li>What complication may develop if you not treat her immediately?</li></ul>\n\n<ul><li><b>Important bedside investigation:</b> ECG.</li></ul>\n<p><b>Findings:</b> Please see above.</p>\n<ul><li><b>Immediate measure:</b> Inj. Calcium gluconate 10%, 10 ml IV slowly over 10 minutes.</li><li><b>Subsequent management:</b> Please see above.</li><li><b>Complication:</b> Cardiac arrhythmia.</li></ul>",
+     "a": "<ul><li><b>Important bedside investigation:</b> ECG.</li></ul>\n<p><b>Findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Immediate measure:</b> Inj. Calcium gluconate 10%, 10 ml IV slowly over 10 minutes.</li><li><b>Subsequent management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Complication:</b> Cardiac arrhythmia.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0068",
      "q": [
-      "Serum K+ level of an admitted patient is found to be 6.5 mmol/L."
+      "Serum K+ level of an admitted patient is found to be 6.5 mmol/L.",
+      "What clinical information would you search for it's underlying etiology?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What clinical information would you search for it's underlying etiology?</li><li>How will you manage this case?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20N"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c09-0069",
      "q": [
       "A 40 year old man presents with a report having serum potassium level 6.8 mmol/L. What clinical information you would search for its aetiology? How would you manage this case?"
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<ul><li>What clinical information would you search for it's underlying etiology?</li><li>How will you manage this case?</li></ul>",
      "tags": [
       "DU",
       "19N"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0068"
     },
     {
      "id": "p1-c09-0070",
      "q": [
-      "A 20-year-old woman has a potassium level 6.2 mEq/L."
+      "A 20-year-old woman has a potassium level 6.2 mEq/L.",
+      "Write down four important causes.",
+      "Mention four ways of treating it.",
+      "Name one ECG change."
      ],
-     "a": "<ul><li>Write down four important causes.</li><li>Mention four ways of treating it.</li><li>Name one ECG change.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li>What clinical information would you search for it's underlying etiology?</li><li>How will you manage this case?</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0069"
     },
     {
      "id": "p1-c09-0071",
      "q": [
-      "A 55-year-old patient presented with serum K+ level 6.5."
+      "A 55-year-old patient presented with serum K+ level 6.5.",
+      "Mention the causes of hyperkalaemia.",
+      "Mention the ECG changes of hyperkalaemia.",
+      "How will you treat a case of severe hyperkalaemia?"
      ],
-     "a": "<ul><li>Mention the causes of hyperkalaemia.</li><li>Mention the ECG changes of hyperkalaemia.</li><li>How will you treat a case of severe hyperkalaemia?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li>What clinical information would you search for it's underlying etiology?</li><li>How will you manage this case?</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0070"
     },
     {
      "id": "p1-c09-0072",
      "q": [
-      "A 48 years old male was admitted in medicine ward for extreme weakness for last 7 days. Serum electrolyte report showed serum potassium is 7.5 mmol/L."
+      "A 48 years old male was admitted in medicine ward for extreme weakness for last 7 days. Serum electrolyte report showed serum potassium is 7.5 mmol/L.",
+      "Mention four important causes of this condition.",
+      "What may be the ECG findings of this patient?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>Mention four important causes of this condition.</li><li>What may be the ECG findings of this patient?</li><li>How will you manage this patient?</li></ul>\n\n<p>Please see above.</p>\n<ul><li>What is your clinical diagnosis? How will you assess this patient clinically?</li><li>What ECG change you will expect from this patient?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute diarrhoea with AKI with hyponatraemia with hyperkalaemia. Clinical assessment:<ul><li>Status of hydration.</li><li>Pulse.</li><li>BP.</li><li>Urinary output.</li></ul></li><li><b>ECG change of hyperkalaemia:</b> Please see above.</li><li><b>Treatment:</b><ul><li>Adequate hydration by ORS or IV fluid.</li><li>Avoidance of high potassium containing foods.</li><li>Treatment of hyponatraemia by IV normal saline or 3% NaCl.</li><li>Correction of hyperkalaemia.</li><li>Control of diarrhoea.</li></ul></li></ul>",
+     "a": "<p>Please see above.</p>\n<ul><li>What is your clinical diagnosis? How will you assess this patient clinically?</li><li>What ECG change you will expect from this patient?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute diarrhoea with AKI with hyponatraemia with hyperkalaemia. Clinical assessment:<ul><li>Status of hydration.</li><li>Pulse.</li><li>BP.</li><li>Urinary output.</li></ul></li><li><b>ECG change of hyperkalaemia:</b> <a data-see=\"p1-c09-0070\" href=\"#\">See the answer: A 20-year-old woman has a potassium level 6.2 mEq/L.</a></li><li><b>Treatment:</b><ul><li>Adequate hydration by ORS or IV fluid.</li><li>Avoidance of high potassium containing foods.</li><li>Treatment of hyponatraemia by IV normal saline or 3% NaCl.</li><li>Correction of hyperkalaemia.</li><li>Control of diarrhoea.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0073",
      "q": [
-      "A 40 year old male presents with a report of S. Potassium level 6.5 mmol/L."
+      "A 40 year old male presents with a report of S. Potassium level 6.5 mmol/L.",
+      "Mention 5 (five) common causes of this condition.",
+      "How would you manage this case?"
      ],
-     "a": "<ul><li>Mention 5 (five) common causes of this condition.</li><li>How would you manage this case?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "19M"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c09-0074",
      "q": [
-      "A 40 year old male presents with serum potassium level 6.5 mmol/L."
+      "A 40 year old male presents with serum potassium level 6.5 mmol/L.",
+      "What clinical information will you search for its aetiology?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What clinical information will you search for its aetiology?</li><li>How will you manage this case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li>Mention 5 (five) common causes of this condition.</li><li>How would you manage this case?</li></ul>",
      "tags": [
       "DU",
       "18Ju"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c09-0073"
     },
     {
      "id": "p1-c09-0075",
      "q": [
-      "A 42 year old man has presented with acute onset oliguria, fatigue and muscle weakness following a 3 days episode of acute watery diarrhoea. Investigation shows potassium 7.6 mmol/L, creatinine 4 mg/dl."
+      "A 42 year old man has presented with acute onset oliguria, fatigue and muscle weakness following a 3 days episode of acute watery diarrhoea. Investigation shows potassium 7.6 mmol/L, creatinine 4 mg/dl.",
+      "What is your diagnosis?",
+      "Which ECG changes do you expect to find in this patient?",
+      "What will be the general management of this patient?",
+      "Give the outline of treatment of the electrolyte imbalance of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Which ECG changes do you expect to find in this patient?</li><li>What will be the general management of this patient?</li><li>Give the outline of treatment of the electrolyte imbalance of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> AKI with hyperkalaemia.</li><li><b>ECG changes:</b> Please see above.</li><li><b>General management:</b><ul><li>Adequate hydration by ORS or IV fluid.</li><li>Avoidance of high potassium containing foods.</li><li>Antibiotic for diarrhoea.</li></ul></li><li><b>Treatment of hyperkalaemia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> AKI with hyperkalaemia.</li><li><b>ECG changes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>General management:</b><ul><li>Adequate hydration by ORS or IV fluid.</li><li>Avoidance of high potassium containing foods.</li><li>Antibiotic for diarrhoea.</li></ul></li><li><b>Treatment of hyperkalaemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0076",
      "q": [
-      "A 70 years old male admitted to your hospital with decreased urine output and weakness. His electrolytes report reveals serum K+ > 7 mmol/L."
+      "A 70 years old male admitted to your hospital with decreased urine output and weakness. His electrolytes report reveals serum K+ > 7 mmol/L.",
+      "Mention four important differential diagnoses.",
+      "What are the steps of management?",
+      "What may be his ECG findings?"
      ],
-     "a": "<ul><li>Mention four important differential diagnoses.</li><li>What are the steps of management?</li><li>What may be his ECG findings?</li></ul>\n\n<ul><li><b>4 D/D:</b> Please see above.</li><li><b>Steps of management:</b> Please see above.</li><li><b>ECG findings:</b> Please see above.</li></ul>\n<p>Disorders of Calcium Balance</p>",
+     "a": "<ul><li><b>4 D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Steps of management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>ECG findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p>Disorders of Calcium Balance</p>",
      "tags": [],
      "topics": []
     },
@@ -904,25 +1017,31 @@
      "q": [
       "A young female after having quarrel with her husband got admitted with hyperventilation and tetany."
      ],
-     "a": "<ul><li>What type of acid-base disorder will be found on ABG?</li><li>What are the causes of tetany?</li><li>How will you manage a case of tetany?</li></ul>\n\n<ul><li><b>Acid-base disorder:</b> Respiratory alkalosis.</li><li><b>Causes of tetany:</b> Please see above.</li><li><b>Management of tetany:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What type of acid-base disorder will be found on ABG?</li><li>What are the causes of tetany?</li><li>How will you manage a case of tetany?</li></ul>\n\n<ul><li><b>Acid-base disorder:</b> Respiratory alkalosis.</li><li><b>Causes of tetany:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management of tetany:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0086",
      "q": [
-      "A 40 years old female got admitted into the medicine department with the complaints of carpal spasm, stridor and seizure. She has history of thyroidectomy 2 months back."
+      "A 40 years old female got admitted into the medicine department with the complaints of carpal spasm, stridor and seizure. She has history of thyroidectomy 2 months back.",
+      "What is the underlying cause of her presentation?",
+      "What are the bed side tests for latent tetany?",
+      "How will you treat such a case?"
      ],
-     "a": "<ul><li>What is the underlying cause of her presentation?</li><li>What are the bed side tests for latent tetany?</li><li>How will you treat such a case?</li></ul>\n\n<ul><li><b>Underlying cause:</b> Hypocalcaemia due to removal of parathyroid gland during thyroidectomy.</li><li><b>Bed side tests for latent tetany:</b><ul><li>Trousseau's sign</li><li>Chvostek's sign</li></ul></li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Underlying cause:</b> Hypocalcaemia due to removal of parathyroid gland during thyroidectomy.</li><li><b>Bed side tests for latent tetany:</b><ul><li>Trousseau's sign</li><li>Chvostek's sign</li></ul></li><li><b>Treatment:</b> <a data-see=\"p1-c09-0040\" href=\"#\">See the answer: How would you manage hypokalaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c09-0087",
      "q": [
-      "A 30 years old lady presented with frequent vomiting followed by carpopedal spasm."
+      "A 30 years old lady presented with frequent vomiting followed by carpopedal spasm.",
+      "What is your possible diagnosis?",
+      "Write down the investigations.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your possible diagnosis?</li><li>Write down the investigations.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Hypocalcaemic tetany.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Hypocalcaemic tetany.</li><li><b>Investigations:</b> <a data-see=\"p1-c09-0078\" href=\"#\">See the answer: How do you diagnose and manage a case of tetany?</a></li><li><b>Management:</b> <a data-see=\"p1-c09-0075\" href=\"#\">See the answer: A 42 year old man has presented with acute onset oliguria, fatigue and muscle w…</a></li></ul>",
      "tags": [],
      "topics": []
     }

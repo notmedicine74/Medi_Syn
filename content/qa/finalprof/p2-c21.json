@@ -38,9 +38,10 @@
      "q": [
       "What are the primary and secondary lesions in skin disease?"
      ],
-     "a": "<p>Primary and secondary skin lesions:</p>\n<p>Please see above.</p>",
+     "a": "<p>Functions of skin:</p>\n<ul><li><b>Protective function:</b> Protection against –<ul><li>Chemicals, particles, dessication</li><li>Ultraviolet radiation</li><li>Antigens, haptens</li><li>Microbes</li></ul></li><li><b>Maintenance of fluid balance:</b><ul><li>Prevents loss of water, electrolytes and macromolecules.</li></ul></li><li><b>Shock absorber:</b><ul><li>Strong, elastic and compliant covering.</li></ul></li><li>Sensation.</li><li>Vitamin D synthesis.</li><li>Temperature regulation.</li><li>Protection, and fine manipulation of small objects.</li><li><b>Hormonal:</b><ul><li>Testosterone synthesis.</li><li>Testosterone conversion to other androgenic steroids.</li></ul></li><li>Pheromonal (of unknown importance in humans).</li><li>Psychosocial, grooming and sexual behavior.</li></ul>\n\n<p><b>Terms used to describe skin lesions Primary lesions:</b></p>\n<ul><li><b>Abscess:</b> A localized collection of pus in a cavity, &gt; 1 cm in diameter.</li><li><b>Burrow:</b> A linear or curvilinear papule, caused by a burrowing scabies mite.</li><li><b>Comedone:</b> A plug of keratin and sebum wedged in a dilated pilosebaceous orifice.</li><li><b>Macule:</b> A circumscribed flat area of colour change ≤ 1 cm.</li><li><b>Patch:</b> Circumscribed flat area of colour change &gt; 1 cm.</li><li><b>Papilloma:</b> A projecting nipple-like mass, <i>e.g.</i> skin tag.</li><li><b>Papule:</b> Discrete elevation ≤ 1 cm diameter.</li><li><b>Nodules:</b> Like papule but deeper (into dermis or subcutaneous tissue) &gt; 1 cm diameter.</li><li><b>Petechiae:</b> Tiny macules due to extravascular blood in dermis.</li><li><b>Purpura:</b> Larger, may be palpable macules of extravascular blood in the dermis.</li><li><b>Ecchymosis (bruise):</b> Is where bleeding involves deeper structures.</li><li><b>Plaque:</b> A raised area of skin with a flat top, several cm in diameter, <i>e.g.</i> psoriasis.</li><li><b>Pustule:</b> A visible accumulation of pus in a blister.</li><li><b>Scale:</b> A flake arising from the stratum corneum, <i>e.g.</i> psoriasis.</li><li><b>Telangiectasia:</b> Visible dilatation of small cutaneous blood vessels.</li><li><b>Vesicle and bulla:</b> A small (~ several mm) and a larger (~ several cm) fluid filled blisters respectively, <i>e.g.</i> pemphigoid.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c21-0003"
     },
     {
      "id": "p2-c21-0005",
@@ -116,20 +117,22 @@
       "Write down 5 medical causes of generalized pruritus.",
       "Name four dermatological diseases presented with itching."
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p>Genetic diseases of skin:</p>\n<ul><li><b>Neurofibromatosis:</b> Features –<ul><li>Cutaneous neurofibroma.</li><li>Cafe-au-lait spot.</li><li>Axillary freckling.</li><li>Iris hamartoma.</li></ul></li><li><b>Tuberous sclerosis:</b> The classic triad of clinical features –<ul><li>Epilepsy.</li><li>Mental retardation / low intelligence.</li><li>Skin lesions – adenoma sebaceum, shagreen patch, depigmented ash leaf macule, periand subungual fibroma.</li></ul></li></ul>\n<p>Presenting problems in skin disease</p>",
      "tags": [
       "DU",
       "21M"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p2-c21-0010"
     },
     {
      "id": "p2-c21-0013",
      "q": [
       "A 25 year old man presents with generalized itching with some skin manifestations. What clinical features would you search for diagnosis?",
-      "A 25 year old male presents with generalized itching without any skin manifestation."
+      "A 25 year old male presents with generalized itching without any skin manifestation.",
+      "What clinical information will you search for its aetiology?"
      ],
-     "a": "<ul><li>What clinical information will you search for its aetiology?</li></ul>\n\n<p>From above discussion my differential diagnosis is:</p>\n<ul><li><b>Liver disease:</b> Obstructive jaundice.</li><li>Renal failure.</li><li><b>Blood disease:</b> Anaemia, polycythaemia rubra vera, lymphoma, leukaemia, myeloma.</li><li><b>Endocrine disease:</b> Diabetes mellitus, thyrotoxicosis, hypothyroidism, carcinoid syndrome.</li><li>Psychogenic.</li><li>Pregnancy.</li></ul>\n<p><b>Physical finding:</b></p>\n<ul><li><b>Liver disease:</b> Obstructive jaundice associated with pale stool, malnutriotion.</li><li><b>Renal failure:</b> Anemia, hypertention, proteinuria are the classic features of CKD.</li><li><b>Blood disease:</b><ul><li><b>Polycythaemia rubra vera:</b> Hypertension, spenomegaly, ulcer, features of CVD. ✓ Lymphoma: Fever, lymphadenopathy, hepatosplenobomegaly.</li><li><b>Leukaemia:</b> High fever, bleeding manifestation, lymphadenopathy, bony tenderness hepatosplenomegaly.</li><li><b>Myeloma:</b> fever, generalized body ache or tenderness, proteinuria.</li></ul></li><li><b>Endocrine disease:</b> Diabetes mellitus, thyrotoxicosis, hypothyroidism, carcinoid syndrom</li><li>Psychogenic.</li><li>Pregnancy.</li></ul>",
+     "a": "<p>From above discussion my differential diagnosis is:</p>\n<ul><li><b>Liver disease:</b> Obstructive jaundice.</li><li>Renal failure.</li><li><b>Blood disease:</b> Anaemia, polycythaemia rubra vera, lymphoma, leukaemia, myeloma.</li><li><b>Endocrine disease:</b> Diabetes mellitus, thyrotoxicosis, hypothyroidism, carcinoid syndrome.</li><li>Psychogenic.</li><li>Pregnancy.</li></ul>\n<p><b>Physical finding:</b></p>\n<ul><li><b>Liver disease:</b> Obstructive jaundice associated with pale stool, malnutriotion.</li><li><b>Renal failure:</b> Anemia, hypertention, proteinuria are the classic features of CKD.</li><li><b>Blood disease:</b><ul><li><b>Polycythaemia rubra vera:</b> Hypertension, spenomegaly, ulcer, features of CVD. ✓ Lymphoma: Fever, lymphadenopathy, hepatosplenobomegaly.</li><li><b>Leukaemia:</b> High fever, bleeding manifestation, lymphadenopathy, bony tenderness hepatosplenomegaly.</li><li><b>Myeloma:</b> fever, generalized body ache or tenderness, proteinuria.</li></ul></li><li><b>Endocrine disease:</b> Diabetes mellitus, thyrotoxicosis, hypothyroidism, carcinoid syndrom</li><li>Psychogenic.</li><li>Pregnancy.</li></ul>",
      "tags": [
       "DU",
       "18J",
@@ -172,14 +175,16 @@
     {
      "id": "p2-c21-0017",
      "q": [
-      "A patient presented to you scaly rashes."
+      "A patient presented to you scaly rashes.",
+      "How will you examine him/her to reach a clinical diagnosis?"
      ],
-     "a": "<ul><li>How will you examine him/her to reach a clinical diagnosis?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>5 important / common scaly rash or papulosquamous eruptions:</p>\n<ul><li>Eczema.</li><li>Psoriasis.</li><li>Pityriasis rosea.</li><li>Pityriasis versicolor.</li><li>Drug eruption.</li><li>Lichen planus.</li><li>Tinea corporis.</li><li>Secondary syphilis</li></ul>\n\n<p>Type of rash Distribution Morphology Associated clinical signs Atopic eczema Face / flexures. Poorly defined erythema and scaling. Lichenification. Shiny nails. Infraorbital crease. 'Dirty neck' (grey-brown discolouration).</p>\n<p>Psoriasis Extensor surfaces. Well-defined plaques with a silvery scale. Nail pitting and onycholysis. Scalp involvement. Axillae and genital areas often affected.</p>\n<p>Pityriasis Rosacea 'Fir tree' pattern on torso. Well-defined erythematous papules and plaques with collarette of scale.</p>\n<p>Drug eruption Widespread. Maculo-papular erythematous scaly areas which merge and are followed by exfoliation.</p>\n<p>Pityriasis versicolor Upper torso and upper shoulders. Hypoand hyperpigmented scaly patches.</p>\n<p>Type of rash Distribution Morphology Associated clinical signs Lichen planus Distal limbs, especially volar aspect of wrists. Lower back. Shiny, flat-topped violaceous papules with Wickham's striae. White lacy network buccal mucosa. Rarely, nail changes.</p>\n<p>Tinea corporis Asymmetrical, often isolated, red scaly lesions. Scaly plaques which expand with central healing. Nail involvement.</p>\n<p>Secondary syphilis Torso and proximal limbs. Palms and soles. Red macules and papules which change to a 'gun-metal' grey. Systemic symptoms, <i>e.g.</i> malaise and fever.</p>",
      "tags": [
       "DU",
       "13Ju"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p2-c21-0016"
     }
    ]
   },
@@ -326,36 +331,49 @@
     {
      "id": "p2-c21-0028",
      "q": [
-      "A 55 years old man presented with multiple thin walled flaccid, easily ruptured bullae on the face, trunk, oral mucosa and extremities for last 05 months."
+      "A 55 years old man presented with multiple thin walled flaccid, easily ruptured bullae on the face, trunk, oral mucosa and extremities for last 05 months.",
+      "What is your diagnosis?",
+      "Write down 4 differential diagnoses.",
+      "Write down 2 investigations to confirm the diagnosis."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Write down 4 differential diagnoses.</li><li>Write down 2 investigations to confirm the diagnosis.</li></ul>\n\n<p>My diagnosis:</p>\n<p>Pemphigus vulgaris.</p>\n<p>4 differential diagnoses:</p>\n<ul><li>Bullous pemphigoid</li><li>Stevens-Jhonson syndrome</li><li>Dermatitis herpetiformis</li><li>Epidermolysis bullosa acquisita.</li></ul>\n<p>2 confirmatory investigations:</p>\n<ul><li>Skin biopsy, which shows intra-epidermal blistering and acantholysis.</li><li>Direct immunofluorescence for IgG.</li></ul>",
+     "a": "<p>My diagnosis:</p>\n<p>Pemphigus vulgaris.</p>\n<p>4 differential diagnoses:</p>\n<ul><li>Bullous pemphigoid</li><li>Stevens-Jhonson syndrome</li><li>Dermatitis herpetiformis</li><li>Epidermolysis bullosa acquisita.</li></ul>\n<p>2 confirmatory investigations:</p>\n<ul><li>Skin biopsy, which shows intra-epidermal blistering and acantholysis.</li><li>Direct immunofluorescence for IgG.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c21-0029",
      "q": [
-      "A 55 years old man presented with multiple thin walled flaccid, easily ruptured bullae on the face, trunk and extremities for last 03 months."
+      "A 55 years old man presented with multiple thin walled flaccid, easily ruptured bullae on the face, trunk and extremities for last 03 months.",
+      "What is your diagnosis?",
+      "What are the other possibilities?",
+      "Write down of the management of such case."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the other possibilities?</li><li>Write down of the management of such case.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0030",
      "q": [
-      "A Patient of 60 years old came to you with multiple flaccid blisters on trunk and face and also involving oral and genital mucosa."
+      "A Patient of 60 years old came to you with multiple flaccid blisters on trunk and face and also involving oral and genital mucosa.",
+      "What is your diagnosis?",
+      "What is the differential diagnosis?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is the differential diagnosis?</li><li>How will you manage the case?</li></ul>\n\n<p>Diagnosis: Pemphigus vulgaris.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Bullous pemphigoid</li><li>Stevens-Jhonson syndrome</li><li><b>Pemphigus foliaceus Management:</b> Please see above.</li></ul>",
+     "a": "<p>Diagnosis: Pemphigus vulgaris.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Bullous pemphigoid</li><li>Stevens-Jhonson syndrome</li><li><b>Pemphigus foliaceus Management:</b> <a data-see=\"p2-c21-0032\" href=\"#\">See the answer: Characteristics of bulla of pemphigus vulgaris and bullous pemphigoid?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c21-0031",
      "q": [
-      "A woman of 50 years old admitted to the hospital with flaccid bullous eruption on the body with involvement of oral cavity for 15 days due to autoimmune cause."
+      "A woman of 50 years old admitted to the hospital with flaccid bullous eruption on the body with involvement of oral cavity for 15 days due to autoimmune cause.",
+      "What is your provisional diagnosis?",
+      "What are its differential diagnoses?",
+      "What investigations will you do?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are its differential diagnoses?</li><li>What investigations will you do?</li></ul>\n\n<p>Provisional diagnosis: Pemphigus vulgaris.</p>\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Bullous pemphigoid</li><li>Stevens-Jhonson syndrome</li><li><b>Pemphigus foliaceus Investigations:</b></li><li>Tzanck smear examination</li><li>Biopsy for histopathology taken from the edge of Bulla.</li><li>Direct immunofluorescence shows intracellular deposit of IgG</li></ul>",
+     "a": "<p>Provisional diagnosis: Pemphigus vulgaris.</p>\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Bullous pemphigoid</li><li>Stevens-Jhonson syndrome</li><li><b>Pemphigus foliaceus Investigations:</b></li><li>Tzanck smear examination</li><li>Biopsy for histopathology taken from the edge of Bulla.</li><li>Direct immunofluorescence shows intracellular deposit of IgG</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -392,9 +410,11 @@
     {
      "id": "p2-c21-0034",
      "q": [
-      "A 50 years old patient presented with leg ulcers."
+      "A 50 years old patient presented with leg ulcers.",
+      "What are the causes of this condition?",
+      "What history will you take from this patient?"
      ],
-     "a": "<ul><li>What are the causes of this condition?</li><li>What history will you take from this patient?</li></ul>\n\n<ul><li><b>Causes of leg ulcer:</b><ul><li><b>Venous hypertension:</b> Sometimes following deep vein thrombosis (DVT).</li><li><b>Arterial disease:</b> Atherosclerosis, Buerger's disease, vasculitis.</li><li><b>Small vessel disease:</b> DM, vasculitis.</li><li><b>Haematological disorders:</b> Sickle-cell disease, cryoglobulinaemia, spherocytosis, polycythaemia, myeloma, Waldenström's macroglobulinaemia, immune complex disease.</li><li><b>Neuropathy:</b> DM, leprosy, syphilis.</li><li><b>T u m o u r:</b> S q u a m o u s c e l l c a r cin o m a, b a s a l c e l l c a r cin o m a, m a lig n a n t m e l a n o m a, Kaposi's sarcoma.</li></ul></li><li><b>History:</b><ul><li>Onset and course of leg ulceration.<ul><li>History of predisposing factors.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Causes of leg ulcer:</b><ul><li><b>Venous hypertension:</b> Sometimes following deep vein thrombosis (DVT).</li><li><b>Arterial disease:</b> Atherosclerosis, Buerger's disease, vasculitis.</li><li><b>Small vessel disease:</b> DM, vasculitis.</li><li><b>Haematological disorders:</b> Sickle-cell disease, cryoglobulinaemia, spherocytosis, polycythaemia, myeloma, Waldenström's macroglobulinaemia, immune complex disease.</li><li><b>Neuropathy:</b> DM, leprosy, syphilis.</li><li><b>T u m o u r:</b> S q u a m o u s c e l l c a r cin o m a, b a s a l c e l l c a r cin o m a, m a lig n a n t m e l a n o m a, Kaposi's sarcoma.</li></ul></li><li><b>History:</b><ul><li>Onset and course of leg ulceration.<ul><li>History of predisposing factors.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -415,9 +435,12 @@
     {
      "id": "p2-c21-0036",
      "q": [
-      "A 06 years old boy reported you with patchy loss of hair from his scalp for 01 month."
+      "A 06 years old boy reported you with patchy loss of hair from his scalp for 01 month.",
+      "What is your probable diagnosis?",
+      "How will you confirm your diagnosis?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How will you confirm your diagnosis?</li><li>How will you treat this case?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Alopecia areata</li><li><b>Confirmation of diagnosis:</b> Please see above (Investigations)</li><li><b>Treatment:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Alopecia areata</li><li><b>Confirmation of diagnosis:</b> <a data-see=\"p2-c21-0093\" href=\"#\">See the answer: A middle aged man presented to you silver shiny scale on extensor surfaces of t…</a>(Investigations)</li><li><b>Treatment:</b> <a data-see=\"p2-c21-0078\" href=\"#\">See the answer: A 30 year old patient reported with multiple well circumscribed erythematous pl…</a></li></ul>",
      "tags": [
       "DU",
       "18J"
@@ -427,9 +450,12 @@
     {
      "id": "p2-c21-0037",
      "q": [
-      "A school boy presented with patchy alopecia in the scalp."
+      "A school boy presented with patchy alopecia in the scalp.",
+      "Write down two differential diagnoses.",
+      "Mention two important investigations for diagnosis.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>Write down two differential diagnoses.</li><li>Mention two important investigations for diagnosis.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Two differential diagnosis:</b><ul><li>Taenia capitis</li><li>Thyrotoxicosis</li></ul></li><li><b>Two important investigations:</b><ul><li>Thyroid function test</li><li>Hair pluck test</li></ul></li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Two differential diagnosis:</b><ul><li>Taenia capitis</li><li>Thyrotoxicosis</li></ul></li><li><b>Two important investigations:</b><ul><li>Thyroid function test</li><li>Hair pluck test</li></ul></li><li><b>Management:</b> <a data-see=\"p2-c21-0056\" href=\"#\">See the answer: How will you manage a case of eczema?</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -574,9 +600,10 @@
      "id": "p2-c21-0050",
      "q": [
       "Mention clinical features of eczema.",
-      "A 30 years old cement worker presented with hands and feet eczema."
+      "A 30 years old cement worker presented with hands and feet eczema.",
+      "What are the clinical features of this patient?"
      ],
-     "a": "<ul><li>What are the clinical features of this patient?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "23N",
@@ -584,7 +611,8 @@
      ],
      "topics": [
       "P2-eczema"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0051",
@@ -680,16 +708,19 @@
     {
      "id": "p2-c21-0057",
      "q": [
-      "A 30 year old man presented with eczema in both feet."
+      "A 30 year old man presented with eczema in both feet.",
+      "Mention the differing points between acute and chronic eczema.",
+      "Write down the treatment of this patient."
      ],
-     "a": "<ul><li>Mention the differing points between acute and chronic eczema.</li><li>Write down the treatment of this patient.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Treatment / management of eczema / atopic eczema:</p>\n<ul><li><b>General management for all types of eczema:</b><ul><li>Explanation &amp; reassurance.</li><li>Regular use bland emollients (<i>e.g.</i> emulsifying ointment).</li><li><b>Topical corticosteroids:</b><ul><li>Lotions and creams are preferable in acute eczema and ointments in chronic cases. They are usually applied once or twice daily.</li><li>The drugs are – ➢ 1% hydrocortisone.</li><li>0.05 clobetasone butyrate.</li><li>0.1% betamethasone valerate. ➢ 0.1% mometasone furoate.</li></ul></li></ul></li><li><b>Specific management:</b></li></ul>\n<p><b>I. Atopic eczema:</b></p>\n<ul><li>Regular use of emollients and the least possible use of topical steroids.</li><li>Topical steroids are needed for inflamed areas and can be used with a variety of types of dressing, such as tar and ichthammol paste bandages.</li><li>Allergen avoidance.</li><li>Pimecrolimus cream and tacrolimus ointment are used as second-line treatments.</li><li>Phototherapy is useful as a temporary third-line measure.</li><li>Rarely systemic therapy such as – intermittent cyclosporin A, oral steroids, azathioprine.</li></ul>\n<p><b>II. Seborrhoeic eczema:</b></p>\n<ul><li>Antipityrosporal agents such as ketoconazole shampoo and creams.</li><li>Weak corticosteroids if needed.</li></ul>\n<p><b>III. Irritant eczema:</b></p>\n<ul><li>Regular use of emollients.</li><li>Protective clothing, <i>e.g.</i> gloves.</li><li>Avoidance of irritants.</li></ul>\n<p><b>IV. Contact allergic eczema:</b></p>\n<ul><li>Avoidance of the culprit allergen.</li><li>Lifestyle modifications such as a change in occupation or hobbies.</li><li>Measures used for irritant eczema are also helpful.</li></ul>\n<p><b>V. Gravitational eczema:</b></p>\n<ul><li>Topical corticosteroids (should be avoided on ulcers).</li><li>Sensitisation to topical antibiotics (neomycin) and preservatives <i>e.g.</i> chlorocresol.</li><li>Associated peripheral oedema is treated by elevation of the leg and graded compression bandages.</li></ul>",
      "tags": [
       "DU",
       "24N"
      ],
      "topics": [
       "P2-eczema"
-     ]
+     ],
+     "see": "p2-c21-0056"
     },
     {
      "id": "p2-c21-0058",
@@ -738,9 +769,12 @@
     {
      "id": "p2-c21-0062",
      "q": [
-      "A mother of bronchial asthma presents her baby to you with facial erythema and severe generalized pruritus since two months after birth."
+      "A mother of bronchial asthma presents her baby to you with facial erythema and severe generalized pruritus since two months after birth.",
+      "What is your provisional diagnosis? Give example of type 1 hypersensitivity reaction?",
+      "What type of hypersensitivity reaction is involved in allergic contact dermatitis?",
+      "Mention four life threatening dermatological condition."
      ],
-     "a": "<ul><li>What is your provisional diagnosis? Give example of type 1 hypersensitivity reaction?</li><li>What type of hypersensitivity reaction is involved in allergic contact dermatitis?</li><li>Mention four life threatening dermatological condition.</li></ul>\n\n<p><b>Provisional diagnosis:</b></p>\n<p>Infantile atopic dermatitis / atopic dermatitis</p>\n<p><b>Example of type 1 hypersensitivity reaction:</b></p>\n<ul><li>Skin allergy</li><li>Allergic rhinitis</li><li>Bronchial asthma</li><li>Penicillin hypersensitivity</li></ul>\n<p><b>Reaction in allergic contact hypersensitivity:</b></p>\n<p>Cell mediated hypersensitivity is responsible for allergic contact dermatitis.</p>\n<p><b>Four life threatening dermatological condition:</b></p>\n<ul><li>Toxic epidermal necrolysis</li><li>Erytroderma</li><li>Bullous pemphigoid</li><li>Pemphigus vulgaris</li></ul>",
+     "a": "<p><b>Provisional diagnosis:</b></p>\n<p>Infantile atopic dermatitis / atopic dermatitis</p>\n<p><b>Example of type 1 hypersensitivity reaction:</b></p>\n<ul><li>Skin allergy</li><li>Allergic rhinitis</li><li>Bronchial asthma</li><li>Penicillin hypersensitivity</li></ul>\n<p><b>Reaction in allergic contact hypersensitivity:</b></p>\n<p>Cell mediated hypersensitivity is responsible for allergic contact dermatitis.</p>\n<p><b>Four life threatening dermatological condition:</b></p>\n<ul><li>Toxic epidermal necrolysis</li><li>Erytroderma</li><li>Bullous pemphigoid</li><li>Pemphigus vulgaris</li></ul>",
      "tags": [],
      "topics": [
       "P2-eczema",
@@ -750,9 +784,12 @@
     {
      "id": "p2-c21-0063",
      "q": [
-      "A 10 years old boy presented with itching, erythema, papule, pustule vesicle and crusted skin lesion over both antecubital and popliteal fossa. He had H/O allergic rhinitis and bronchial asthma."
+      "A 10 years old boy presented with itching, erythema, papule, pustule vesicle and crusted skin lesion over both antecubital and popliteal fossa. He had H/O allergic rhinitis and bronchial asthma.",
+      "What is the diagnosis?",
+      "What investigations will you advise to confirm the diagnosis?",
+      "How will you treat such a case?"
      ],
-     "a": "<ul><li>What is the diagnosis?</li><li>What investigations will you advise to confirm the diagnosis?</li><li>How will you treat such a case?</li></ul>\n\n<p>Diagnosis: Atopic eczema.</p>\n<p><b>Investigations:</b></p>\n<ul><li>Patch test.</li><li>IgE and specific IgE.</li><li>Prick tests.</li><li>Bacterial and viral swabs for microscopy &amp; culture.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Atopic eczema.</p>\n<p><b>Investigations:</b></p>\n<ul><li>Patch test.</li><li>IgE and specific IgE.</li><li>Prick tests.</li><li>Bacterial and viral swabs for microscopy &amp; culture.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0057\" href=\"#\">See the answer: A 30 year old man presented with eczema in both feet.</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema",
@@ -937,23 +974,28 @@
     {
      "id": "p2-c21-0076",
      "q": [
-      "A 25 year old man presented to the dermatology outpatient with scaly plaques over the knuckles, elbow and knees for the last 3 years with a history of relapsing and remitting nature."
+      "A 25 year old man presented to the dermatology outpatient with scaly plaques over the knuckles, elbow and knees for the last 3 years with a history of relapsing and remitting nature.",
+      "Mention exacerbating factors of this disease.",
+      "How would you treat this disease?"
      ],
-     "a": "<ul><li>Mention exacerbating factors of this disease.</li><li>How would you treat this disease?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "23M"
      ],
      "topics": [
       "P2-eczema"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0077",
      "q": [
-      "A 25 year old man complaints of erythematous, sharply demarcated papules and plaques with overlying silvery scales."
+      "A 25 year old man complaints of erythematous, sharply demarcated papules and plaques with overlying silvery scales.",
+      "What is your probable diagnosis? Name four exacerbating factors of this condition.",
+      "Write down management plan of the case."
      ],
-     "a": "<ul><li>What is your probable diagnosis? Name four exacerbating factors of this condition.</li><li>Write down management plan of the case.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Psoriasis.</li></ul>\n<p><b>Four exacerbating factors:</b> Please see above.</p>\n<ul><li><b>Management plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Psoriasis.</li></ul>\n<p><b>Four exacerbating factors:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "22M"
@@ -965,9 +1007,12 @@
     {
      "id": "p2-c21-0078",
      "q": [
-      "A 30 year old patient reported with multiple well circumscribed erythematous plaque covered with silvery white scales over the extensor surface of extremities, scalp and trunks."
+      "A 30 year old patient reported with multiple well circumscribed erythematous plaque covered with silvery white scales over the extensor surface of extremities, scalp and trunks.",
+      "What is the most likely diagnosis?",
+      "Mention 2 important clinical signs of the disease and how will you confirm the diagnosis?",
+      "Write down the treatment modalities of your diagnosis."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention 2 important clinical signs of the disease and how will you confirm the diagnosis?</li><li>Write down the treatment modalities of your diagnosis.</li></ul>\n\n<p>Diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Clinical signs:</b> Koebner phenomenon, auspitz sign.</p>\n<p><b>Confirmation:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Clinical signs:</b> Koebner phenomenon, auspitz sign.</p>\n<p><b>Confirmation:</b> <a data-see=\"p2-c21-0093\" href=\"#\">See the answer: A middle aged man presented to you silver shiny scale on extensor surfaces of t…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0070\" href=\"#\">See the answer: How will you manage a case of psoriasis?</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -976,9 +1021,13 @@
     {
      "id": "p2-c21-0079",
      "q": [
-      "A 30 year old man presents with multiple plaques with thick scales in the extensor of knee, elbow and scalp."
+      "A 30 year old man presents with multiple plaques with thick scales in the extensor of knee, elbow and scalp.",
+      "What is your diagnosis?",
+      "Name 2 differential diagnosis.",
+      "How will you treat this case?",
+      "What are the complications he may develop?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Name 2 differential diagnosis.</li><li>How will you treat this case?</li><li>What are the complications he may develop?</li></ul>\n\n<p>Diagnosis: Psoriasis.</p>\n<p>2 differential diagnosis:</p>\n<ul><li>Eczema.</li><li>Seborrhoeic dermatitis.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Psoriasis.</p>\n<p>2 differential diagnosis:</p>\n<ul><li>Eczema.</li><li>Seborrhoeic dermatitis.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0078\" href=\"#\">See the answer: A 30 year old patient reported with multiple well circumscribed erythematous pl…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c21-0087\" href=\"#\">See the answer: A middle aged man presented with silvery shiny scales especially over the exten…</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -987,9 +1036,12 @@
     {
      "id": "p2-c21-0080",
      "q": [
-      "A 50 year old male presented with well defined erythematous rash, dry plaque of various size covered with silvery white lamellar scale on scalp, extensor surface of limbs, umbilical region and sacrum."
+      "A 50 year old male presented with well defined erythematous rash, dry plaque of various size covered with silvery white lamellar scale on scalp, extensor surface of limbs, umbilical region and sacrum.",
+      "What is your provisional diagnosis?",
+      "What are the types of this disease?",
+      "How will you diagnose and manage the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the types of this disease?</li><li>How will you diagnose and manage the case?</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Types of the diseases:</b> Please see above.</p>\n<p><b>Diagnosis and management:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Types of the diseases:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Diagnosis and management:</b> <a data-see=\"p2-c21-0079\" href=\"#\">See the answer: A 30 year old man presents with multiple plaques with thick scales in the exten…</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -998,9 +1050,13 @@
     {
      "id": "p2-c21-0081",
      "q": [
-      "A male patient of 40 years presented to you with erythematous plaques covered by silvery scale on his both shin for last 2 years with remission and exacerbation."
+      "A male patient of 40 years presented to you with erythematous plaques covered by silvery scale on his both shin for last 2 years with remission and exacerbation.",
+      "What is your diagnosis?",
+      "What clinical signs will you elicit in favour of your diagnosis?",
+      "Write down the histological hallmark for diagnosis of this disease.",
+      "Write down treatment options of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What clinical signs will you elicit in favour of your diagnosis?</li><li>Write down the histological hallmark for diagnosis of this disease.</li><li>Write down treatment options of this patient.</li></ul>\n\n<p>Diagnosis: Psoriasis.</p>\n<p><b>Two clinical signs:</b></p>\n<ul><li>Auspitz sign</li><li>Koebner phenomenon</li></ul>\n<p><b>Histological hallmark:</b> Please see above.</p>\n<p><b>Treatment options:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Psoriasis.</p>\n<p><b>Two clinical signs:</b></p>\n<ul><li>Auspitz sign</li><li>Koebner phenomenon</li></ul>\n<p><b>Histological hallmark:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Treatment options:</b> <a data-see=\"p2-c21-0022\" href=\"#\">See the answer: A young boy of 20 years experiences recurrent urticaria. Enumerate treatment op…</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1009,9 +1065,12 @@
     {
      "id": "p2-c21-0082",
      "q": [
-      "A University student presented with plaque type of lesions & silvery white scales over extensor surfaces with multiple joint pain for last 5 years."
+      "A University student presented with plaque type of lesions & silvery white scales over extensor surfaces with multiple joint pain for last 5 years.",
+      "What is your provisional diagnosis?",
+      "What dermalogical findings will you search to reach your diagnosis?",
+      "Write down the management of such condition."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What dermalogical findings will you search to reach your diagnosis?</li><li>Write down the management of such condition.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Dermatological findings:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Dermatological findings:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1020,9 +1079,11 @@
     {
      "id": "p2-c21-0083",
      "q": [
-      "A 40 years old male presented with multiple plaques covered by silvery scale, joint pain and nail dystrophy."
+      "A 40 years old male presented with multiple plaques covered by silvery scale, joint pain and nail dystrophy.",
+      "What is your diagnosis?",
+      "How will you investigate the patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate the patient?</li></ul>\n\n<p>Diagnosis: Psoriasis.</p>\n<p><b>Investigations:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Psoriasis.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c21-0063\" href=\"#\">See the answer: A 10 years old boy presented with itching, erythema, papule, pustule vesicle an…</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1031,9 +1092,13 @@
     {
      "id": "p2-c21-0084",
      "q": [
-      "A young lady came to you with erythematous patches with silvery white scale on extensor surface of limbs and mild itching."
+      "A young lady came to you with erythematous patches with silvery white scale on extensor surface of limbs and mild itching.",
+      "What is your diagnosis?",
+      "What other manifestation will you search in this patient beside skin lesion?",
+      "Write down two differential diagnoses for this condition.",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What other manifestation will you search in this patient beside skin lesion?</li><li>Write down two differential diagnoses for this condition.</li><li>How will you manage the patient?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Other manifestation:</b></p>\n<ul><li>Nail involvement – Horiozontal ridging, onycholysis, subungual hyperkeratosis, pitting.</li><li>Joint involvement – may cause symmetrical or asymmetrical arthritis, dactylytis or arthritis mutilans.</li><li>Lung involvement – may cause pulmonary fibrosis.</li><li>Heart involvement – Aortic regurgitation.</li></ul>\n<p><b>Differential diagnosis:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Other manifestation:</b></p>\n<ul><li>Nail involvement – Horiozontal ridging, onycholysis, subungual hyperkeratosis, pitting.</li><li>Joint involvement – may cause symmetrical or asymmetrical arthritis, dactylytis or arthritis mutilans.</li><li>Lung involvement – may cause pulmonary fibrosis.</li><li>Heart involvement – Aortic regurgitation.</li></ul>\n<p><b>Differential diagnosis:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1042,9 +1107,12 @@
     {
      "id": "p2-c21-0085",
      "q": [
-      "A 30 years old man presented with silver shiny scales especially over extensor surface of the body with itching and swelling of small and large joints."
+      "A 30 years old man presented with silver shiny scales especially over extensor surface of the body with itching and swelling of small and large joints.",
+      "What is your diagnosis?",
+      "Mention the nail changes that can occur in this patient.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention the nail changes that can occur in this patient.</li><li>How will you treat this patient?</li></ul>\n\n<p>Diagnosis: Psoriasis.</p>\n<p><b>Nail changes in psoriasis:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Psoriasis.</p>\n<p><b>Nail changes in psoriasis:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1053,9 +1121,11 @@
     {
      "id": "p2-c21-0086",
      "q": [
-      "A 50 year old man presented with well defined erythematous, dry scaling plaques of varying sizes, covered by silvery white lamellar scale on scalp, extensor surface of limbs, umbilical region and sacrum."
+      "A 50 year old man presented with well defined erythematous, dry scaling plaques of varying sizes, covered by silvery white lamellar scale on scalp, extensor surface of limbs, umbilical region and sacrum.",
+      "What is your provisional diagnosis? What are the types of this disease?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis? What are the types of this disease?</li><li>How will you manage the case?</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Types of psoriasis:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Types of psoriasis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c21-0082\" href=\"#\">See the answer: A University student presented with plaque type of lesions &amp; silvery white scal…</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1064,9 +1134,12 @@
     {
      "id": "p2-c21-0087",
      "q": [
-      "A middle aged man presented with silvery shiny scales especially over the extensor surface of the body and joints with itching."
+      "A middle aged man presented with silvery shiny scales especially over the extensor surface of the body and joints with itching.",
+      "What is your diagnosis and mention two pathonomic signs?",
+      "How will you treat the case?",
+      "What are the complications of such disease?"
      ],
-     "a": "<ul><li>What is your diagnosis and mention two pathonomic signs?</li><li>How will you treat the case?</li><li>What are the complications of such disease?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Two pathonomic signs:</b></p>\n<ul><li>Auspitz sign</li><li><b>Koebner phenomenon Treatment:</b></li></ul>\n<p>Please see above.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis:</p>\n<p>Psoriasis.</p>\n<p><b>Two pathonomic signs:</b></p>\n<ul><li>Auspitz sign</li><li><b>Koebner phenomenon Treatment:</b></li></ul>\n<p>Please see above.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1075,9 +1148,12 @@
     {
      "id": "p2-c21-0088",
      "q": [
-      "A middle aged man came to you with silver shiny scales especially over extensor surfaces of the body and joint and itching and history of recurrence along joint swelling and deformity."
+      "A middle aged man came to you with silver shiny scales especially over extensor surfaces of the body and joint and itching and history of recurrence along joint swelling and deformity.",
+      "What is your diagnosis?",
+      "How will you treat the case?",
+      "What are the complications of such disease?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you treat the case?</li><li>What are the complications of such disease?</li></ul>\n\n<p>Diagnosis: Psoriasis.</p>\n<p><b>Treatment:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Psoriasis.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0081\" href=\"#\">See the answer: A male patient of 40 years presented to you with erythematous plaques covered b…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c21-0087\" href=\"#\">See the answer: A middle aged man presented with silvery shiny scales especially over the exten…</a></p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1086,9 +1162,12 @@
     {
      "id": "p2-c21-0089",
      "q": [
-      "A 40 years old patient presented with multiple erythematous plaques with silvery white scales on extensor area of both limbs."
+      "A 40 years old patient presented with multiple erythematous plaques with silvery white scales on extensor area of both limbs.",
+      "What is your provisional diagnosis?",
+      "What are the differential diagnoses?",
+      "Name 3 specific topical and systemic agents used for this case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the differential diagnoses?</li><li>Name 3 specific topical and systemic agents used for this case.</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Differential diagnoses:</b> Please see above.</p>\n<p><b>Topical and systemic agents used for treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Differential diagnoses:</b> <a data-see=\"p2-c21-0084\" href=\"#\">See the answer: A young lady came to you with erythematous patches with silvery white scale on…</a></p>\n<p><b>Topical and systemic agents used for treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1097,9 +1176,12 @@
     {
      "id": "p2-c21-0090",
      "q": [
-      "A male patient of 40 years presented to you with erythematous plaques covered by silvery scale on his both shin for last 2 years with remission and exacerbation."
+      "A male patient of 40 years presented to you with erythematous plaques covered by silvery scale on his both shin for last 2 years with remission and exacerbation.",
+      "What is your diagnosis?",
+      "Name two other possibilities.",
+      "Name three modalities of treatments with one example in each modality."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Name two other possibilities.</li><li>Name three modalities of treatments with one example in each modality.</li></ul>\n\n<p>Diagnosis: Psoriasis.</p>\n<p><b>Two other possibilities:</b></p>\n<p>Please see above.</p>\n<p><b>Three treatment modalities:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Psoriasis.</p>\n<p><b>Two other possibilities:</b></p>\n<p>Please see above.</p>\n<p><b>Three treatment modalities:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1108,20 +1190,25 @@
     {
      "id": "p2-c21-0091",
      "q": [
-      "A 50 years old man presented with well defined erythematous, dry scaling plaque of varying sizes, covered by silvery white lamellar scale on scalp, extensor surface of limbs, umbilical region and sacrum."
+      "A 50 years old man presented with well defined erythematous, dry scaling plaque of varying sizes, covered by silvery white lamellar scale on scalp, extensor surface of limbs, umbilical region and sacrum.",
+      "What is your provisional diagnosis? What are the types of this disease?",
+      "How will you diagnose and manage the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis? What are the types of this disease?</li><li>How will you diagnose and manage the case?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-eczema"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0092",
      "q": [
-      "A 30 year old patient presented with multiple violaceous, itchy scaly papules on flexor surfaces of extremities for 06 months."
+      "A 30 year old patient presented with multiple violaceous, itchy scaly papules on flexor surfaces of extremities for 06 months.",
+      "What is your diagnosis?",
+      "How will you manage such a case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you manage such a case?</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Types of the disease:</b> Please see above.</p>\n<p><b>Diagnosis and management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Types of the disease:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Diagnosis and management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1130,9 +1217,12 @@
     {
      "id": "p2-c21-0093",
      "q": [
-      "A middle aged man presented to you silver shiny scale on extensor surfaces of the body with generalized itching."
+      "A middle aged man presented to you silver shiny scale on extensor surfaces of the body with generalized itching.",
+      "What is your provisional diagnosis?",
+      "What is Auspitz sign? What is koebner phenomenon?",
+      "Mention one important investigation with findings for confirmation of your diagnosis."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What is Auspitz sign? What is koebner phenomenon?</li><li>Mention one important investigation with findings for confirmation of your diagnosis.</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Auspitz sign:</b> Please see below.</p>\n<p><b>Koebner phenomenon:</b> Please see below.</p>\n<p><b>One investigation:</b> Skin biopsy.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Auspitz sign:</b> <a data-see=\"p2-c21-0074\" href=\"#\">See the answer: What is Auspitz sign?</a></p>\n<p><b>Koebner phenomenon:</b> <a data-see=\"p2-c21-0073\" href=\"#\">See the answer: What is Koebner phenomenon?</a></p>\n<p><b>One investigation:</b> Skin biopsy.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1141,9 +1231,12 @@
     {
      "id": "p2-c21-0094",
      "q": [
-      "A 30 years old patient presented with multiple silvery white scaling patches over sacrum, knee joints and extensor surface of extremities for 06 months."
+      "A 30 years old patient presented with multiple silvery white scaling patches over sacrum, knee joints and extensor surface of extremities for 06 months.",
+      "What is your probable diagnosis?",
+      "How will you confirm your diagnosis?",
+      "Write down two topical and two systemic treatments."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How will you confirm your diagnosis?</li><li>Write down two topical and two systemic treatments.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Psoriasis</li><li><b>Confirmation of Diagnosis:</b> Skin biopsy</li><li><b>Two topical and two systemic treatment option:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Psoriasis</li><li><b>Confirmation of Diagnosis:</b> Skin biopsy</li><li><b>Two topical and two systemic treatment option:</b> <a data-see=\"p2-c21-0133\" href=\"#\">See the answer: A 15-year-old boy living in a hostel presented to you with pruritic, papule, ve…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1152,9 +1245,12 @@
     {
      "id": "p2-c21-0095",
      "q": [
-      "A middle aged man presented with erythematous silvery scaly lesions over the scalp, elbows and knees for 01 year."
+      "A middle aged man presented with erythematous silvery scaly lesions over the scalp, elbows and knees for 01 year.",
+      "What is the most likely diagnosis? Name 02 physical signs of the disease.",
+      "How will you confirm your diagnosis?",
+      "Write down the treatment modalities of your diagnosis."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? Name 02 physical signs of the disease.</li><li>How will you confirm your diagnosis?</li><li>Write down the treatment modalities of your diagnosis.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Psoriasis</li><li><b>02 physical signs:</b><ul><li>Auspitz sign</li><li>Koebner phenomenon</li></ul></li><li><b>Confirmation of diagnosis:</b> Please see above</li><li><b>Treatment option:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Psoriasis</li><li><b>02 physical signs:</b><ul><li>Auspitz sign</li><li>Koebner phenomenon</li></ul></li><li><b>Confirmation of diagnosis:</b> <a data-see=\"p2-c21-0093\" href=\"#\">See the answer: A middle aged man presented to you silver shiny scale on extensor surfaces of t…</a></li><li><b>Treatment option:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1163,9 +1259,13 @@
     {
      "id": "p2-c21-0096",
      "q": [
-      "A 40 years old patient with erythematous plaques with silvery white scales on extensor area of limbs."
+      "A 40 years old patient with erythematous plaques with silvery white scales on extensor area of limbs.",
+      "What is your provisional diagnosis?",
+      "What are the differential diagnoses?",
+      "What is the confirmatory test?",
+      "Name 3 specific topical and systemic agent used for this case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the differential diagnoses?</li><li>What is the confirmatory test?</li><li>Name 3 specific topical and systemic agent used for this case.</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Differential diagnosis:</b> Please see above.</p>\n<p><b>Confirmatory test:</b></p>\n<p>Skin biopsy.</p>\n<p><b>3 topical and systemic agents:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Differential diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Confirmatory test:</b></p>\n<p>Skin biopsy.</p>\n<p><b>3 topical and systemic agents:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1174,9 +1274,10 @@
     {
      "id": "p2-c21-0097",
      "q": [
-      "A university student presents to you with plaque type lesion and silver white scale over elbows and knees with relapse and remission for last five years."
+      "A university student presents to you with plaque type lesion and silver white scale over elbows and knees with relapse and remission for last five years.",
+      "What is your provisional diagnosis?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Psoriasis.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Psoriasis.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1185,9 +1286,13 @@
     {
      "id": "p2-c21-0098",
      "q": [
-      "A 30 years old man presented with white silvery shiny scale over both elbows and knees for long period with relapse and remission."
+      "A 30 years old man presented with white silvery shiny scale over both elbows and knees for long period with relapse and remission.",
+      "What is your provisional diagnosis?",
+      "What sign will you elicit for diagnosis?",
+      "Mention 4 important complications of this disease.",
+      "What is the histopathological hallmark for diagnosis of this disease?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What sign will you elicit for diagnosis?</li><li>Mention 4 important complications of this disease.</li><li>What is the histopathological hallmark for diagnosis of this disease?</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Sign for psoriasis:</b> Auspitz sign.</p>\n<p>4 important complications:</p>\n<p>Please see above.</p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p><b>Sign for psoriasis:</b> Auspitz sign.</p>\n<p>4 important complications:</p>\n<p>Please see above.</p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1196,9 +1301,13 @@
     {
      "id": "p2-c21-0099",
      "q": [
-      "A 50 years old farmer presented to you with palmo-plantar punctatae hyperkeratosis with patchy pigmentation in the trunk."
+      "A 50 years old farmer presented to you with palmo-plantar punctatae hyperkeratosis with patchy pigmentation in the trunk.",
+      "Mention your provisional diagnosis.",
+      "Mention 2 important differential diagnoses.",
+      "Mention one important investigation for this patient.",
+      "Mention one topical drug and one systemic drug for this patient."
      ],
-     "a": "<ul><li>Mention your provisional diagnosis.</li><li>Mention 2 important differential diagnoses.</li><li>Mention one important investigation for this patient.</li><li>Mention one topical drug and one systemic drug for this patient.</li></ul>\n\n<p>Provisional diagnosis: Psoriasis.</p>\n<p>2 differential diagnoses:</p>\n<ul><li>Arsenicosis ✓ Seborrheic dermatitis One important investigation:</li><li><b>Skin biopsy One topical drug:</b></li><li><b>Topical corticosteroid One systemic drug:</b></li><li>Methotrexate</li></ul>",
+     "a": "<p>Provisional diagnosis: Psoriasis.</p>\n<p>2 differential diagnoses:</p>\n<ul><li>Arsenicosis ✓ Seborrheic dermatitis One important investigation:</li><li><b>Skin biopsy One topical drug:</b></li><li><b>Topical corticosteroid One systemic drug:</b></li><li>Methotrexate</li></ul>",
      "tags": [],
      "topics": [
       "P2-eczema"
@@ -1241,11 +1350,12 @@
      "q": [
       "Write short note on: Acne."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Clinical features of acne:</p>\n<ul><li>The lesions are comedones (open and closed), papules, nodules, cysts and often scar.</li><li>The lesions are usually limited to face, shoulders, upper chest and back, but may extend to the buttocks.</li><li>Seborrhoea (greasy skin) is often obvious.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Rarely required.</li><li>Diagnosis is mainly clinical.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Mild to moderate disease:</b><ul><li>Topical agents such as benzoyl peroxide or tretinoin.</li><li>Washes, soaps and antiseptics (but there is little evidence of effectiveness).</li><li>Topical antibiotics, <i>e.g.</i> clindamycin or erythromycin.</li><li>Oral antibiotics, <i>e.g.</i> oxytetracycline in an empty stomach, in a dose of up to 1.5 gm a day if tolerated.</li><li>Oral erythromycin up to 1 gm per day in divided doses.</li><li>In women, estrogen-containing oral contraceptives can be a useful adjunct (reduces sebum secretion).</li><li>Anti-androgen such as cyproterone acetate may be used.</li><li>If above measures fail to produce a response within 3 – 6 months, treatment with isotretinoin should be considered.</li></ul></li><li><b>Moderate to severe disease:</b><ul><li>Isotretinoin, when used at a dose of 0.5 – 1 mg/kg, it inhibits sebum excretion by &gt; 90% over 4 months. It is highly teratogenic, and should be avoided in pregnancy.</li></ul></li><li><b>Physical measures:</b><ul><li>Inflamed nodules can be incised and drained under local anaesthesia.</li><li>Cysts should be excised.</li><li>Intralesional injections of triamcinolone acetonide (0.1 – 0.2 ml of a 10 mg/ml solution) hasten the resolution of stubborn inflamed nodules.</li><li>Small deep acne scars can be excised.</li><li>Other forms of more extensive but shallower scars can be treated by carbon dioxide laser.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P2-acne-vulgaris"
-     ]
+     ],
+     "see": "p2-c21-0110"
     },
     {
      "id": "p2-c21-0103",
@@ -1424,31 +1534,43 @@
     {
      "id": "p2-c21-0117",
      "q": [
-      "A 16 year old girl presented with comedones and papulo-pustular lesions on her face for about one year. Her face is greasy."
+      "A 16 year old girl presented with comedones and papulo-pustular lesions on her face for about one year. Her face is greasy.",
+      "What is your provisional diagnosis?",
+      "Write down the pathogenesis of the disease.",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write down the pathogenesis of the disease.</li><li>How will you manage the case?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-acne-vulgaris"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0118",
      "q": [
-      "A 16 years old girl presented with comedones and papulo-pustular lesions on her face for about 1 year. Her face is greasy."
+      "A 16 years old girl presented with comedones and papulo-pustular lesions on her face for about 1 year. Her face is greasy.",
+      "What is your provisional diagnosis?",
+      "Describe the pathogenesis of your diagnosis.",
+      "What is the management of the disease?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Describe the pathogenesis of your diagnosis.</li><li>What is the management of the disease?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-acne-vulgaris"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0119",
      "q": [
-      "A young adolescent boy presented to you with papulo-pustular, nodular lesions on the back and white head on the face."
+      "A young adolescent boy presented to you with papulo-pustular, nodular lesions on the back and white head on the face.",
+      "What is your provisional diagnosis?",
+      "How will you confirm diagnosis clinically?",
+      "Write down etiopathogenesis of such lesion.",
+      "How will you treat such case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you confirm diagnosis clinically?</li><li>Write down etiopathogenesis of such lesion.</li><li>How will you treat such case?</li></ul>\n\n<p><b>Provisional diagnosis:</b> Acne Vulgaris.</p>\n<p><b>How to confirm clinically:</b> To find out Comedones. Etiopathogenesis: Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>\n<p>Failed to generate content</p>",
+     "a": "<p><b>Provisional diagnosis:</b> Acne Vulgaris.</p>\n<p><b>How to confirm clinically:</b> To find out Comedones. Etiopathogenesis: <a data-see=\"p2-c21-0053\" href=\"#\">See the answer: How you diagnose atopic eczema clinically?</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0110\" href=\"#\">See the answer: Write short note on: Acne Vulgaris.</a></p>\n<p>Failed to generate content</p>",
      "tags": [],
      "topics": [
       "P2-acne-vulgaris"
@@ -1464,11 +1586,12 @@
      "q": [
       "Write short note on: Scabies."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Pathogenesis of scabies:</p>\n<p>Sarcoptes scabiei enters into the body → Antigen (excreta, saliva and dead body of organisms) → Identified by Langerhans cell (skin macrophage) → Engulfment of antigen by Langerhans cell → Processing and present it to regional lymph node by Langerhans cell → Activation of T-lymphocytes → Liberation of lymphokines → Circulation → Reach to the skin → Local reaction and itching.</p>",
      "tags": [],
      "topics": [
       "P2-scabies"
-     ]
+     ],
+     "see": "p2-c21-0123"
     },
     {
      "id": "p2-c21-0121",
@@ -1543,7 +1666,7 @@
       "Outline the plan of treatment of scabies of one of your family members.",
       "How will you manage a patient with scabies?"
      ],
-     "a": "<p>Treatment of scabies:</p>\n<ul><li><b>Principles of treatment:</b><ul><li>Treatment of affected individual.</li><li>Treatment of all asymptomatic family members.</li><li>Treatment of all physical contacts.</li></ul></li><li><b>Scabicidal drugs:</b><ul><li>Two applications 1 week apart of an aqueous solution of either permethrin (5%) or benzyl benzoate lotion or malathion to the whole body, excluding the head, are usually successful.</li><li>If there is poor compliance, immunocompromise or heavy infestations – Systemic treatment with ivermectin (200 µg / kg) as a single dose is appropriate.</li></ul></li><li><b>Symptomatic treatment:</b> Antihistamine or topical steroid for itching.</li><li>Treatment of complications.</li><li><b>Treatment of clothing:</b> Washing or cleaning of recently worn clothes (preferably at 60°C is recommended to avoid re-infection).</li></ul>\n<p><b>Treatment of infected scabies:</b></p>\n<ul><li>Treatment of infection at first with appropriate antibiotics. ✓ Then treatment of scabies (see above).</li></ul>\n\n<p>Chup 257</p>",
+     "a": "<p>Treatment of scabies:</p>\n<ul><li><b>Principles of treatment:</b><ul><li>Treatment of affected individual.</li><li>Treatment of all asymptomatic family members.</li><li>Treatment of all physical contacts.</li></ul></li><li><b>Scabicidal drugs:</b><ul><li>Two applications 1 week apart of an aqueous solution of either permethrin (5%) or benzyl benzoate lotion or malathion to the whole body, excluding the head, are usually successful.</li><li>If there is poor compliance, immunocompromise or heavy infestations – Systemic treatment with ivermectin (200 µg / kg) as a single dose is appropriate.</li></ul></li><li><b>Symptomatic treatment:</b> Antihistamine or topical steroid for itching.</li><li>Treatment of complications.</li><li><b>Treatment of clothing:</b> Washing or cleaning of recently worn clothes (preferably at 60°C is recommended to avoid re-infection).</li></ul>\n<p><b>Treatment of infected scabies:</b></p>\n<ul><li>Treatment of infection at first with appropriate antibiotics. ✓ Then treatment of scabies <span class=\"see-miss\">(covered earlier in this chapter)</span>.</li></ul>\n\n<p>Chup 257</p>",
      "tags": [
       "DU",
       "21M",
@@ -1588,9 +1711,12 @@
     {
      "id": "p2-c21-0129",
      "q": [
-      "A 16 year old boy presented with multiple papulo-vesicular eruptions on his finger webs, wrist and genitalia with severe nocturnal itching."
+      "A 16 year old boy presented with multiple papulo-vesicular eruptions on his finger webs, wrist and genitalia with severe nocturnal itching.",
+      "What is the most likely diagnosis?",
+      "How would you treat him?",
+      "Mention complications of this disease."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you treat him?</li><li>Mention complications of this disease.</li></ul>\n\n<p>Diagnosis: Scabies.</p>\n<p><b>Treatment:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Scabies.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0110\" href=\"#\">See the answer: Write short note on: Acne Vulgaris.</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c21-0098\" href=\"#\">See the answer: A 30 years old man presented with white silvery shiny scale over both elbows an…</a></p>",
      "tags": [
       "DU",
       "24M"
@@ -1602,9 +1728,12 @@
     {
      "id": "p2-c21-0130",
      "q": [
-      "An 8 years old boy presented with intensely pruritic papules on web of fingers, axillae, umbilicus and genitalia which is worse at night. His family members are affected."
+      "An 8 years old boy presented with intensely pruritic papules on web of fingers, axillae, umbilicus and genitalia which is worse at night. His family members are affected.",
+      "What is your clinical diagnosis?",
+      "Name other three pruritic skin disease.",
+      "Mention the complications of this disease. How will you manage the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Name other three pruritic skin disease.</li><li>Mention the complications of this disease. How will you manage the case?</li></ul>\n\n<p>Clinical diagnosis: Scabies.</p>\n<p><b>Three pruritic skin lesion:</b></p>\n<ul><li>Eczema</li><li>Psoriasis</li><li><b>Lichen Planus Complications of scabies:</b> Please see above.</li></ul>\n<p><b>Management of scabies:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis: Scabies.</p>\n<p><b>Three pruritic skin lesion:</b></p>\n<ul><li>Eczema</li><li>Psoriasis</li><li><b>Lichen Planus Complications of scabies:</b> <a data-see=\"p2-c21-0101\" href=\"#\">See the answer: Write short note on: Lichen planus.</a></li></ul>\n<p><b>Management of scabies:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1613,20 +1742,27 @@
     {
      "id": "p2-c21-0131",
      "q": [
-      "A 17 years college student presents with itchy papulopustular lesion on hands, axilla, periumbilical area and papulonodular lesion on genitalia. He also gives history of more intense itching at night and same type of symptoms found in his roommates also."
+      "A 17 years college student presents with itchy papulopustular lesion on hands, axilla, periumbilical area and papulonodular lesion on genitalia. He also gives history of more intense itching at night and same type of symptoms found in his roommates also.",
+      "What is your provisional diagnosis?",
+      "How will you diagnose such a patient?",
+      "How will you manage such a patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you diagnose such a patient?</li><li>How will you manage such a patient?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-scabies"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0132",
      "q": [
-      "A 15 years old school going boy presented with itchy papulo-pustular eruption in hands, feet and genitalia with family history of similar eruption."
+      "A 15 years old school going boy presented with itchy papulo-pustular eruption in hands, feet and genitalia with family history of similar eruption.",
+      "What is your provisional diagnosis?",
+      "How will you confirm your diagnosis?",
+      "How will you manage such a case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you confirm your diagnosis?</li><li>How will you manage such a case?</li></ul>\n\n<p>Provisional diagnosis: Scabies.</p>\n<p><b>Confirmation:</b> Please see above investigations.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Scabies.</p>\n<p><b>Confirmation:</b> <a data-see=\"p2-c21-0093\" href=\"#\">See the answer: A middle aged man presented to you silver shiny scale on extensor surfaces of t…</a>investigations.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1635,9 +1771,12 @@
     {
      "id": "p2-c21-0133",
      "q": [
-      "A 15-year-old boy living in a hostel presented to you with pruritic, papule, vesicles and pustules on finger webs, umbilicus, and genitalia; pruritus is more marked at night."
+      "A 15-year-old boy living in a hostel presented to you with pruritic, papule, vesicles and pustules on finger webs, umbilicus, and genitalia; pruritus is more marked at night.",
+      "What is your diagnosis?",
+      "What topical and systemic treatment will you give to the patient and his family?",
+      "What immediate and late complication may arise from this condition?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What topical and systemic treatment will you give to the patient and his family?</li><li>What immediate and late complication may arise from this condition?</li></ul>\n\n<p>Provisional diagnosis: Infected scabies.</p>\n<p><b>Treatment:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Infected scabies.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0126\" href=\"#\">See the answer: How do you treat a case of scabies?</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c21-0130\" href=\"#\">See the answer: An 8 years old boy presented with intensely pruritic papules on web of fingers,…</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1646,9 +1785,12 @@
     {
      "id": "p2-c21-0134",
      "q": [
-      "A 17 year old boy presented with tensely papulo pustular lesion on the hands, axillae, periumbilical region and genitalia. He also gave the history of intense itching at night. His family members are also affected."
+      "A 17 year old boy presented with tensely papulo pustular lesion on the hands, axillae, periumbilical region and genitalia. He also gave the history of intense itching at night. His family members are also affected.",
+      "What is your provisional diagnosis?",
+      "Write down the plan of management of this patient.",
+      "Write down the complications of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write down the plan of management of this patient.</li><li>Write down the complications of this patient.</li></ul>\n\n<p>Provisional diagnosis: Infected scabies.</p>\n<p><b>Plan of management:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Infected scabies.</p>\n<p><b>Plan of management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c21-0130\" href=\"#\">See the answer: An 8 years old boy presented with intensely pruritic papules on web of fingers,…</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1657,9 +1799,12 @@
     {
      "id": "p2-c21-0135",
      "q": [
-      "A 20 years old boy came to you with the complaints of itchy papular lesion in the hands, periumbilical and genital region. One of his family members has been suffering similar type of illness."
+      "A 20 years old boy came to you with the complaints of itchy papular lesion in the hands, periumbilical and genital region. One of his family members has been suffering similar type of illness.",
+      "What is your probable diagnosis?",
+      "What is the etiological agent responsible for this conditiom?",
+      "How will you manage the boy?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>What is the etiological agent responsible for this conditiom?</li><li>How will you manage the boy?</li></ul>\n\n<p>Probable diagnosis: Scabies.</p>\n<p><b>Etiological agent:</b> Sarcoptes scabiei hominis.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Probable diagnosis: Scabies.</p>\n<p><b>Etiological agent:</b> Sarcoptes scabiei hominis.</p>\n<p><b>Management:</b> <a data-see=\"p2-c21-0134\" href=\"#\">See the answer: A 17 year old boy presented with tensely papulo pustular lesion on the hands, a…</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1668,9 +1813,12 @@
     {
      "id": "p2-c21-0136",
      "q": [
-      "An 8 years old boy presented with intensely pruritic papules on web of fingers, axillae, umbilicus and genitalia. His family members are affected."
+      "An 8 years old boy presented with intensely pruritic papules on web of fingers, axillae, umbilicus and genitalia. His family members are affected.",
+      "What is your clinical diagnosis?",
+      "Name other three pruritic skin disease.",
+      "Mention the complications of this disease. How will you manage the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Name other three pruritic skin disease.</li><li>Mention the complications of this disease. How will you manage the case?</li></ul>\n\n<p>Clinical diagnosis: Scabies.</p>\n<p><b>Three pruritic skin lesion:</b></p>\n<ul><li>Eczema</li><li>Psoriasis</li><li><b>Lichen Planus Complications of scabies:</b> Please see above.</li></ul>\n<p><b>Management of scabies:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis: Scabies.</p>\n<p><b>Three pruritic skin lesion:</b></p>\n<ul><li>Eczema</li><li>Psoriasis</li><li><b>Lichen Planus Complications of scabies:</b> <a data-see=\"p2-c21-0101\" href=\"#\">See the answer: Write short note on: Lichen planus.</a></li></ul>\n<p><b>Management of scabies:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1679,9 +1827,12 @@
     {
      "id": "p2-c21-0137",
      "q": [
-      "A college going student age about 17 years presented to you with itchy papulopustular lesions on the hands, axillae, periumbilical regions and papulo-nodular lesion on the genitalia. He also gave the history of more intense itching at night and same type of symptoms found in his other roommates also."
+      "A college going student age about 17 years presented to you with itchy papulopustular lesions on the hands, axillae, periumbilical regions and papulo-nodular lesion on the genitalia. He also gave the history of more intense itching at night and same type of symptoms found in his other roommates also.",
+      "What is your provisional diagnosis?",
+      "How will you diagnose such a case?",
+      "How will you treat such a case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you diagnose such a case?</li><li>How will you treat such a case?</li></ul>\n\n<p>Provisional diagnosis: Scabies.</p>\n<p><b>Diagnosis:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Scabies.</p>\n<p><b>Diagnosis:</b> <a data-see=\"p2-c21-0136\" href=\"#\">See the answer: An 8 years old boy presented with intensely pruritic papules on web of fingers,…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0133\" href=\"#\">See the answer: A 15-year-old boy living in a hostel presented to you with pruritic, papule, ve…</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1692,7 +1843,7 @@
      "q": [
       "A female patient presented with intense itching specially at night, with history of similar symptoms in other family members who shared bed with her."
      ],
-     "a": "<ul><li>What is your diagnosis? Name the organism causing the disease?</li><li>Name 05 sites of the lesion and 02 drugs used for the treatment of the disease. Answer</li><li><b>Diagnosis:</b> Scabies Name of organism: Sarcoptes scabiei</li><li><b>5 sites of lesion and 2 drug treatment:</b> Please see above</li></ul>",
+     "a": "<ul><li>What is your diagnosis? Name the organism causing the disease?</li><li>Name 05 sites of the lesion and 02 drugs used for the treatment of the disease. Answer</li><li><b>Diagnosis:</b> Scabies Name of organism: Sarcoptes scabiei</li><li><b>5 sites of lesion and 2 drug treatment:</b> <a data-see=\"p2-c21-0070\" href=\"#\">See the answer: How will you manage a case of psoriasis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1701,9 +1852,12 @@
     {
      "id": "p2-c21-0139",
      "q": [
-      "A child of 4 years came to you with papulovesicular eruption on finger webs, wrist, antecubital fossa and umbilicus for 3 days with intense itching at night."
+      "A child of 4 years came to you with papulovesicular eruption on finger webs, wrist, antecubital fossa and umbilicus for 3 days with intense itching at night.",
+      "What is your provisional diagnosis?",
+      "What are the differential diagnoses?",
+      "Write down its management."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the differential diagnoses?</li><li>Write down its management.</li></ul>\n\n<p>Provisional diagnosis: Scabies.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Eczema</li><li>Urticaria</li><li><b>Pediculosis corporis Management:</b> Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis: Scabies.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Eczema</li><li>Urticaria</li><li><b>Pediculosis corporis Management:</b> <a data-see=\"p2-c21-0149\" href=\"#\">See the answer: Write short note on: Tinea corporis.</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1712,9 +1866,11 @@
     {
      "id": "p2-c21-0140",
      "q": [
-      "A 12 years old boy is presented with intensely pruritic papule in web of fingers, umbilicus and genitalia. Itching is severe and worse at night. His family members are affected."
+      "A 12 years old boy is presented with intensely pruritic papule in web of fingers, umbilicus and genitalia. Itching is severe and worse at night. His family members are affected.",
+      "What is your diagnosis? Name three other causes of itching.",
+      "Give the complications of the disease. How will you treat the case?"
      ],
-     "a": "<ul><li>What is your diagnosis? Name three other causes of itching.</li><li>Give the complications of the disease. How will you treat the case?</li></ul>\n\n<p>Diagnosis: Scabies.</p>\n<p><b>Three other cause of itching:</b></p>\n<ul><li>Eczema</li><li>Urticaria</li><li><b>Pediculosis corpis Complications and treatment:</b></li></ul>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Scabies.</p>\n<p><b>Three other cause of itching:</b></p>\n<ul><li>Eczema</li><li>Urticaria</li><li><b>Pediculosis corpis Complications and treatment:</b></li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1725,7 +1881,7 @@
      "q": [
       "A mother came to you with her baby suffering from scabies."
      ],
-     "a": "<ul><li>Mention the affected sites and clinical features of scabies.</li><li>Write down the complications and treatment plan of scabies.</li></ul>\n\n<p>Affected sites and clinical features of scabies: Please see above.</p>\n<p><b>Complications and treatment:</b> Please see above.</p>",
+     "a": "<ul><li>Mention the affected sites and clinical features of scabies.</li><li>Write down the complications and treatment plan of scabies.</li></ul>\n\n<p>Affected sites and clinical features of scabies: <a data-see=\"p2-c21-0124\" href=\"#\">See the answer: Three children of a family came with untreated scabies. Mention the affected si…</a></p>\n<p><b>Complications and treatment:</b> <a data-see=\"p2-c21-0145\" href=\"#\">See the answer: A boy of 2 years came to you with his mother complaining of multiple papulo ves…</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1734,9 +1890,12 @@
     {
      "id": "p2-c21-0142",
      "q": [
-      "A boy of 5 years presented with severe itching with scratch marks and papular, vesicular and pustular lesion involving circle of Hebra."
+      "A boy of 5 years presented with severe itching with scratch marks and papular, vesicular and pustular lesion involving circle of Hebra.",
+      "What is your provisional diagnosis?",
+      "Mention 4 important diagnostic criteria.",
+      "Outline the treatment of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 4 important diagnostic criteria.</li><li>Outline the treatment of this patient.</li></ul>\n\n<p>Provisional diagnosis: Scabies.</p>\n<p><b>Four Diagnostic criteria:</b></p>\n<ul><li>Burrows ➢ Papules and papulovesicular lesion ➢ Eczematous changes ➢ Secondary infections Treatment: Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis: Scabies.</p>\n<p><b>Four Diagnostic criteria:</b></p>\n<ul><li>Burrows ➢ Papules and papulovesicular lesion ➢ Eczematous changes ➢ Secondary infections Treatment: <a data-see=\"p2-c21-0139\" href=\"#\">See the answer: A child of 4 years came to you with papulovesicular eruption on finger webs, wr…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1745,9 +1904,12 @@
     {
      "id": "p2-c21-0143",
      "q": [
-      "A 5 years boy presented with multiple itchy papular and papulo-vesicular lesions in finger webs, flexor extremities and genitalia with night aggravation."
+      "A 5 years boy presented with multiple itchy papular and papulo-vesicular lesions in finger webs, flexor extremities and genitalia with night aggravation.",
+      "What is your provisional diagnosis?",
+      "Write down three important complications.",
+      "Give the management plan for this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write down three important complications.</li><li>Give the management plan for this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Scabies</li><li><b>Three important complications:</b> Please see above</li><li><b>Management Plan:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Scabies</li><li><b>Three important complications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management Plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1758,7 +1920,7 @@
      "q": [
       "Three children of a family have been suffering from scabies."
      ],
-     "a": "<ul><li>What clinical symptoms, signs and complications will you look for?</li><li>Outline the management of these children.</li></ul>\n\n<p><b>Clinical symptoms, signs and complications of scabies:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<ul><li>What clinical symptoms, signs and complications will you look for?</li><li>Outline the management of these children.</li></ul>\n\n<p><b>Clinical symptoms, signs and complications of scabies:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c21-0126\" href=\"#\">See the answer: How do you treat a case of scabies?</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1767,9 +1929,12 @@
     {
      "id": "p2-c21-0145",
      "q": [
-      "A boy of 2 years came to you with his mother complaining of multiple papulo vesicular lesion on his finger webs, wrist and genitalia and nocturnal itching."
+      "A boy of 2 years came to you with his mother complaining of multiple papulo vesicular lesion on his finger webs, wrist and genitalia and nocturnal itching.",
+      "What is your diagnosis?",
+      "What will be your treatment and advice?",
+      "Write its complications."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What will be your treatment and advice?</li><li>Write its complications.</li></ul>\n\n<p>Diagnosis: Scabies.</p>\n<p><b>Treatment and advice:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Scabies.</p>\n<p><b>Treatment and advice:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c21-0143\" href=\"#\">See the answer: A 5 years boy presented with multiple itchy papular and papulo-vesicular lesion…</a></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1790,9 +1955,12 @@
     {
      "id": "p2-c21-0147",
      "q": [
-      "A school going boy presents to you with severe itching with scratch marks and papular and pustular lesion affecting circle of Hebra."
+      "A school going boy presents to you with severe itching with scratch marks and papular and pustular lesion affecting circle of Hebra.",
+      "What is your provisional diagnosis?",
+      "Mention 4 diagnostic criteria of this disease.",
+      "Write down the topical treatment."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 4 diagnostic criteria of this disease.</li><li>Write down the topical treatment.</li></ul>\n\n<p>Provisional diagnosis: Scabies.</p>\n<p><b>Four diagnostic criteria:</b> Please see above.</p>\n<p><b>Topical treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Scabies.</p>\n<p><b>Four diagnostic criteria:</b> <a data-see=\"p2-c21-0142\" href=\"#\">See the answer: A boy of 5 years presented with severe itching with scratch marks and papular,…</a></p>\n<p><b>Topical treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-scabies"
@@ -1866,9 +2034,12 @@
     {
      "id": "p2-c21-0152",
      "q": [
-      "A 25 year old women presented to dermatology outpatient department with a history of pruritic erythematous, annular and scaly lesions with a well defined central clearing over the lower abdomen."
+      "A 25 year old women presented to dermatology outpatient department with a history of pruritic erythematous, annular and scaly lesions with a well defined central clearing over the lower abdomen.",
+      "What is the most likely diagnosis?",
+      "Mention an investigation to confirm the diagnosis.",
+      "How would you treat the case?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention an investigation to confirm the diagnosis.</li><li>How would you treat the case?</li></ul>\n\n<p>Most likely diagnosis: Tinea corporis.</p>\n<p><b>One investigation for confirmation:</b> Wood light examination.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Tinea corporis.</p>\n<p><b>One investigation for confirmation:</b> Wood light examination.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c21-0149\" href=\"#\">See the answer: Write short note on: Tinea corporis.</a></p>",
      "tags": [
       "DU",
       "23M"
@@ -1878,18 +2049,23 @@
     {
      "id": "p2-c21-0153",
      "q": [
-      "A 40 years old female presented with several ring-shaped lesions on lower abdomen and buttock. She complained of severe itching specially during sweating."
+      "A 40 years old female presented with several ring-shaped lesions on lower abdomen and buttock. She complained of severe itching specially during sweating.",
+      "What is your clinical diagnosis?",
+      "Name two investigations to confirm diagnosis?",
+      "Name two topical and systemic drugs for the treatment."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Name two investigations to confirm diagnosis?</li><li>Name two topical and systemic drugs for the treatment.</li></ul>\n\n<p>Clinical diagnosis: Tinea corporis.</p>\n<p><b>Two investigations:</b> Please see above Two topical and systemic drugs: Please see above</p>",
+     "a": "<p>Clinical diagnosis: Tinea corporis.</p>\n<p><b>Two investigations:</b> <a data-see=\"p2-c21-0063\" href=\"#\">See the answer: A 10 years old boy presented with itching, erythema, papule, pustule vesicle an…</a>Two topical and systemic drugs: <a data-see=\"p2-c21-0164\" href=\"#\">See the answer: Name the oral and topical antifungal drug.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c21-0154",
      "q": [
-      "A 40 years old male presented with several ring sized lesion with severe itching."
+      "A 40 years old male presented with several ring sized lesion with severe itching.",
+      "What are the provisional diagnoses?",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>What are the provisional diagnoses?</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Tinea corporis.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Tinea corporis.</li><li><b>Management:</b> <a data-see=\"p2-c21-0143\" href=\"#\">See the answer: A 5 years boy presented with multiple itchy papular and papulo-vesicular lesion…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1905,9 +2081,13 @@
     {
      "id": "p2-c21-0156",
      "q": [
-      "A woman of 25 years old presented with multiple circular dry scaly patch especially near the waist line. She is obese and diabetic. On examination, there is an active border with central clearing."
+      "A woman of 25 years old presented with multiple circular dry scaly patch especially near the waist line. She is obese and diabetic. On examination, there is an active border with central clearing.",
+      "What is your diagnosis?",
+      "Mention other 2 possibilities.",
+      "How will you confirm the diagnosis?",
+      "How will you treat such a case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention other 2 possibilities.</li><li>How will you confirm the diagnosis?</li><li>How will you treat such a case?</li></ul>\n\n<p>Diagnosis: DM with tinea corporis.</p>\n<p><b>Two possibilities:</b></p>\n<ul><li>Discoid eczema</li><li><b>Pityriasis rosea To confirm the diagnosis:</b> Please see above.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Control of diabetes.</li><li>Topical terbinafine or miconazole cream.</li></ul>",
+     "a": "<p>Diagnosis: DM with tinea corporis.</p>\n<p><b>Two possibilities:</b></p>\n<ul><li>Discoid eczema</li><li><b>Pityriasis rosea To confirm the diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Control of diabetes.</li><li>Topical terbinafine or miconazole cream.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1985,7 +2165,7 @@
       "Name the oral and topical antifungal drug.",
       "Write four topical and systemic antifungal drugs."
      ],
-     "a": "<p>Four topical and systemic antifungal drugs: Please see above.</p>\n<p>Oral candidiasis</p>",
+     "a": "<p>Four topical and systemic antifungal drugs: <a data-see=\"p2-c21-0162\" href=\"#\">See the answer: Mention the name of 4 commonly used systemic antifungal drugs.</a></p>\n<p>Oral candidiasis</p>",
      "tags": [],
      "topics": []
     },
@@ -2001,18 +2181,26 @@
     {
      "id": "p2-c21-0166",
      "q": [
-      "A woman of 50 years old came to you with indolent whitish plaque on buccal mucosa."
+      "A woman of 50 years old came to you with indolent whitish plaque on buccal mucosa.",
+      "What is your diagnosis?",
+      "What are the differential diagnoses?",
+      "What investigations will you do?",
+      "Write down its complications.",
+      "How will you treat it?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the differential diagnoses?</li><li>What investigations will you do?</li><li>Write down its complications.</li><li>How will you treat it?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Oral candidiasis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Diptheria ✓ Aphthous ulcer ✓ Bechcet's syndrome Investigations:</li><li><b>CBC ✓ RBS ✓ Biopsy from the lesion Complications:</b></li><li>Extension of the lesion into pharynx and oesophagus ✓ Dysphagia Treatment:</li><li>Nystatin or ampbotericin suspention or lozenges ✓ In resistant case oral fluconazole</li></ul>",
+     "a": "<p>Diagnosis:</p>\n<p>Oral candidiasis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Diptheria ✓ Aphthous ulcer ✓ Bechcet's syndrome Investigations:</li><li><b>CBC ✓ RBS ✓ Biopsy from the lesion Complications:</b></li><li>Extension of the lesion into pharynx and oesophagus ✓ Dysphagia Treatment:</li><li>Nystatin or ampbotericin suspention or lozenges ✓ In resistant case oral fluconazole</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c21-0167",
      "q": [
-      "A woman of 60 years old came to you with whitish plaque on buccal mucosa."
+      "A woman of 60 years old came to you with whitish plaque on buccal mucosa.",
+      "What is your diagnosis?",
+      "What is your differential diagnosis?",
+      "What investigation will you do?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is your differential diagnosis?</li><li>What investigation will you do?</li></ul>\n\n<p>Diagnosis: Oral candidiasis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Aphthous ulcer</li><li>Viral ulcer</li><li>Vincent angina</li><li>Diptheria</li><li><b>Bechcet's syndrome Investigations:</b></li><li>CBC</li><li>RBS</li><li>Biopsy from the lesion</li></ul>",
+     "a": "<p>Diagnosis: Oral candidiasis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Aphthous ulcer</li><li>Viral ulcer</li><li>Vincent angina</li><li>Diptheria</li><li><b>Bechcet's syndrome Investigations:</b></li><li>CBC</li><li>RBS</li><li>Biopsy from the lesion</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -2033,11 +2221,15 @@
     {
      "id": "p2-c21-0169",
      "q": [
-      "A pregnant woman presented to you with erythema multiforme major."
+      "A pregnant woman presented to you with erythema multiforme major.",
+      "What cardinal cutaneous signs will you look for diagnosis?",
+      "Mention two severe form of drug reaction.",
+      "What are roles of systemic corticosteroids in this patient?"
      ],
-     "a": "<ul><li>What cardinal cutaneous signs will you look for diagnosis?</li><li>Mention two severe form of drug reaction.</li><li>What are roles of systemic corticosteroids in this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c21-0170",
@@ -2071,9 +2263,12 @@
     {
      "id": "p2-c21-0172",
      "q": [
-      "A 30 year old man has been suffering from multiple erythemas, vesiculo-bullous lesions all over the body with erosions in oral mucosa and genitalia for 3 days. He had a history of taking non steroidal anti-inflammatory drugs (NSAID) 7 days back."
+      "A 30 year old man has been suffering from multiple erythemas, vesiculo-bullous lesions all over the body with erosions in oral mucosa and genitalia for 3 days. He had a history of taking non steroidal anti-inflammatory drugs (NSAID) 7 days back.",
+      "What is your provisional diagnosis?",
+      "Write two differential diagnoses.",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write two differential diagnoses.</li><li>How will you manage the case?</li></ul>\n\n<p>Diagnosis: Stevens Johnson syndrome.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Toxic epidermal necrolysis</li><li><b>Pemphigus vulgaris Management:</b> Please see above.</li></ul>",
+     "a": "<p>Diagnosis: Stevens Johnson syndrome.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Toxic epidermal necrolysis</li><li><b>Pemphigus vulgaris Management:</b> <a data-see=\"p2-c21-0032\" href=\"#\">See the answer: Characteristics of bulla of pemphigus vulgaris and bullous pemphigoid?</a></li></ul>",
      "tags": [],
      "topics": []
     },

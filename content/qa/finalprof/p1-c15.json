@@ -122,80 +122,105 @@
      "id": "p1-c15-0012",
      "q": [
       "How will you evaluate a case of generalized lymphadenopathy?",
-      "A 29-year-old man presented with fever for one month. On examination he has lymphadenopathy involving cervical, axillary and inguinal regions on both sides."
+      "A 29-year-old man presented with fever for one month. On examination he has lymphadenopathy involving cervical, axillary and inguinal regions on both sides.",
+      "What are your differential diagnoses?",
+      "What are other points you look on history and examination?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>What are other points you look on history and examination?</li></ul>\n<p>How will you investigate him?</p>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0013",
      "q": [
-      "A 40-year-old male presented with fever for 1 month. On examination, there was generalized lymphadenopathy and hepatosplenomegaly."
+      "A 40-year-old male presented with fever for 1 month. On examination, there was generalized lymphadenopathy and hepatosplenomegaly.",
+      "What are the differential diagnoses?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you investigate him?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0014",
      "q": [
-      "A 58-year-old male presented with hepato-splenomegaly along with generalized lymphadenopathy."
+      "A 58-year-old male presented with hepato-splenomegaly along with generalized lymphadenopathy.",
+      "Mention 04 differential diagnoses.",
+      "How will you proceed to diagnose the case?"
      ],
-     "a": "<ul><li>Mention 04 differential diagnoses.</li><li>How will you proceed to diagnose the case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0015",
      "q": [
-      "A 35 years woman presented with fever, generalized lymphadenopathy and hepatosplenomegaly."
+      "A 35 years woman presented with fever, generalized lymphadenopathy and hepatosplenomegaly.",
+      "What are the differential diagnoses?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you proceed to diagnose her?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0016",
      "q": [
-      "A 30 year old lady presented with fever and generalized lymphadenopathy for 3 months."
+      "A 30 year old lady presented with fever and generalized lymphadenopathy for 3 months.",
+      "What are the differential diagnoses?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you proceed to diagnose her?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0017",
      "q": [
-      "A 58 years old male presented with hepato-splenomegaly and generalized lymphadenopathy."
+      "A 58 years old male presented with hepato-splenomegaly and generalized lymphadenopathy.",
+      "Mention 04 differential diagnoses.",
+      "How will you proceed to diagnose the case?"
      ],
-     "a": "<ul><li>Mention 04 differential diagnoses.</li><li>How will you proceed to diagnose the case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0018",
      "q": [
-      "A 30 years old woman presents with fever, generalized lymphadenopathy and hepatosplenomegaly."
+      "A 30 years old woman presents with fever, generalized lymphadenopathy and hepatosplenomegaly.",
+      "What are your differential diagnoses?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you proceed to diagnose her?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0019",
      "q": [
-      "A 45 years old patient presented with fever and generalized lymphadenopathy for 3 months."
+      "A 45 years old patient presented with fever and generalized lymphadenopathy for 3 months.",
+      "What are your differential diagnoses?",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you investigate this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0020",
@@ -209,45 +234,57 @@
     {
      "id": "p1-c15-0021",
      "q": [
-      "A 60 year old male presented with 01 month history of irregular fever, loss of appetite. He has generalized lymphadenopathy with hepatomegaly."
+      "A 60 year old male presented with 01 month history of irregular fever, loss of appetite. He has generalized lymphadenopathy with hepatomegaly.",
+      "Write down differential diagnosis."
      ],
-     "a": "<ul><li>Write down differential diagnosis.</li></ul>\n\n<p>D/D: Please see above.</p>",
+     "a": "<ul><li><b>Differential diagnoses:</b><ul><li>Lymphoma.</li><li>Leukaemia.</li><li>Disseminated TB.</li><li>Sarcoidosis.</li><li>SLE.</li><li><b>Others:</b> Infectious mononucleosis, brucellosis, toxoplasmosis, HIV infection <i>etc.</i></li></ul></li><li><b>Diagnosis:</b></li></ul>\n<p><b>History:</b></p>\n<ul><li>Weight loss, evening rise of temperature, night sweats, cough, haemoptysis – Tuberculosis.</li><li>Weight loss, night sweats, generalized itching – Lymphoma.</li><li>Bleeding manifestation, bone pain – Acute leukaemia.</li><li>Cough, respiratory distress, skin nodules, arthritis – Sarcoidosis.</li><li>Oral ulcer, malar rash, photophobia, joint pain – SLE.</li></ul>\n<p><b>Clinical examination:</b></p>\n<ul><li>Cachectic – TB, HIV.</li><li>Butterfly rash, oral ulcer, features of arthritis – SLE.</li><li>Characters of lymph nodes – ➢ Matted, firm, non-tender – TB.</li><li>Discrete, rubbery, non-tender – Lymphoma.</li><li>Purpura, bony tenderness – Acute leukaemia.</li><li>Features of arthritis, erythema nodosum – Sarcoidosis.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Complete blood count with ESR.</li><li>PBF.</li><li>Chest X-ray P/A view.</li><li>Lymph node biopsy.</li><li>USG of whole abdomen.</li><li>ANA, anti-dDNA.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0020"
     },
     {
      "id": "p1-c15-0022",
      "q": [
-      "A 30 years old female patient came to you with the complaints of bilateral multiple lymph nodes swelling in the neck for the last 1 month."
+      "A 30 years old female patient came to you with the complaints of bilateral multiple lymph nodes swelling in the neck for the last 1 month.",
+      "Write 3 important differential diagnoses.",
+      "What other clinical information would you help you to reach a diagnosis?",
+      "What investigations you will consider in this case?"
      ],
-     "a": "<ul><li>Write 3 important differential diagnoses.</li><li>What other clinical information would you help you to reach a diagnosis?</li><li>What investigations you will consider in this case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Differential diagnoses:</b><ul><li>Lymphoma.</li><li>Leukaemia.</li><li>Disseminated TB.</li><li>Sarcoidosis.</li><li>SLE.</li><li><b>Others:</b> Infectious mononucleosis, brucellosis, toxoplasmosis, HIV infection <i>etc.</i></li></ul></li><li><b>Diagnosis:</b></li></ul>\n<p><b>History:</b></p>\n<ul><li>Weight loss, evening rise of temperature, night sweats, cough, haemoptysis – Tuberculosis.</li><li>Weight loss, night sweats, generalized itching – Lymphoma.</li><li>Bleeding manifestation, bone pain – Acute leukaemia.</li><li>Cough, respiratory distress, skin nodules, arthritis – Sarcoidosis.</li><li>Oral ulcer, malar rash, photophobia, joint pain – SLE.</li></ul>\n<p><b>Clinical examination:</b></p>\n<ul><li>Cachectic – TB, HIV.</li><li>Butterfly rash, oral ulcer, features of arthritis – SLE.</li><li>Characters of lymph nodes – ➢ Matted, firm, non-tender – TB.</li><li>Discrete, rubbery, non-tender – Lymphoma.</li><li>Purpura, bony tenderness – Acute leukaemia.</li><li>Features of arthritis, erythema nodosum – Sarcoidosis.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Complete blood count with ESR.</li><li>PBF.</li><li>Chest X-ray P/A view.</li><li>Lymph node biopsy.</li><li>USG of whole abdomen.</li><li>ANA, anti-dDNA.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0021"
     },
     {
      "id": "p1-c15-0023",
      "q": [
-      "A 40-year-old man presented with fever, weight loss, cervical lymphadenopathy and drenching night sweats for last 2 months."
+      "A 40-year-old man presented with fever, weight loss, cervical lymphadenopathy and drenching night sweats for last 2 months.",
+      "What are your differential diagnoses? How will you investigate the case?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What are your differential diagnoses? How will you investigate the case?</li><li>How will you treat him?</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Lymphoma.</li><li>Tuberculosis.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC with ESR.</li><li>Chest X-ray PA view.</li><li>Lymph node biopsy.</li><li>USG of whole abdomen → To find organomegaly.</li><li>MT.</li><li><b>Treatment:</b> According to cause.</li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Lymphoma.</li><li>Tuberculosis.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC with ESR.</li><li>Chest X-ray PA view.</li><li>Lymph node biopsy.</li><li>USG of whole abdomen → To find organomegaly.</li><li>MT.</li><li><b>Treatment:</b> According to cause.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0024",
      "q": [
-      "A 30 years old lady presented with cervical lymphadenopathy."
+      "A 30 years old lady presented with cervical lymphadenopathy.",
+      "What are the possibilities and what other physical findings will you look for?",
+      "How will you investigate such a case?"
      ],
-     "a": "<ul><li>What are the possibilities and what other physical findings will you look for?</li><li>How will you investigate such a case?</li></ul>\n\n<ul><li><b>Causes of cervical lymphadenopathy:</b><ul><li>Infections in the draining areas.</li><li>Tuberculosis.</li><li>Lymphoma.</li><li>Acute and chronic lymphatic leukaemia.</li><li><b>Viral infections:</b> EBV, CMV.</li><li>Metastatic – From lungs, stomach (in left side) <i>etc.</i></li></ul></li></ul>\n<p><b>Physical findings to be looked for:</b></p>\n<ul><li>Anaemia</li><li>Temperature</li><li>Purpura</li><li>Bony tenderness</li><li>Features of enlarged lymph nodes</li><li>Hepatomegaly</li><li>Splenomegaly</li><li>Examination of draining areas, especially oral cavity &amp; tonsils</li><li>Respiratory system examination – Features of mass lesion in lungs</li><li>GIT e x a min a tio n – A n y e pig a s t ric l u m p</li><li><b>Investigations:</b></li><li>Complete blood count</li><li>ESR</li><li>PBF</li><li>Chest X-ray P/A view</li><li>Lymph node biopsy &amp; histopathology</li><li>Other investigations according to clinical suspicion &amp; preliminary investigation findings</li></ul>",
+     "a": "<ul><li><b>Causes of cervical lymphadenopathy:</b><ul><li>Infections in the draining areas.</li><li>Tuberculosis.</li><li>Lymphoma.</li><li>Acute and chronic lymphatic leukaemia.</li><li><b>Viral infections:</b> EBV, CMV.</li><li>Metastatic – From lungs, stomach (in left side) <i>etc.</i></li></ul></li></ul>\n<p><b>Physical findings to be looked for:</b></p>\n<ul><li>Anaemia</li><li>Temperature</li><li>Purpura</li><li>Bony tenderness</li><li>Features of enlarged lymph nodes</li><li>Hepatomegaly</li><li>Splenomegaly</li><li>Examination of draining areas, especially oral cavity &amp; tonsils</li><li>Respiratory system examination – Features of mass lesion in lungs</li><li>GIT e x a min a tio n – A n y e pig a s t ric l u m p</li><li><b>Investigations:</b></li><li>Complete blood count</li><li>ESR</li><li>PBF</li><li>Chest X-ray P/A view</li><li>Lymph node biopsy &amp; histopathology</li><li>Other investigations according to clinical suspicion &amp; preliminary investigation findings</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0025",
      "q": [
-      "A young man presented with cervical lymphadenopathy."
+      "A young man presented with cervical lymphadenopathy.",
+      "Mention 5 important causes.",
+      "How will you differentiate tuberculosis lymphadenopathy from malignant lymphadenopathy?"
      ],
-     "a": "<ul><li>Mention 5 important causes.</li><li>How will you differentiate tuberculosis lymphadenopathy from malignant lymphadenopathy?</li></ul>\n\n<ul><li>5 important causes of cervical lymphadenopathy in a young man:<ul><li>Infections in the draining areas.</li><li>Tuberculosis.</li><li>Metastatic.</li><li>Lymphoma.</li><li>As a part of generalized lymphadenopathy such as leukaemia, viral infections, sarcoidosis <i>etc.</i></li></ul></li><li><b>Differences between different types of lymphadenopathy:</b></li></ul>\n<p>Character of lymph nodes Acute bacterial or viral infection Tuberculosis Lymphoma Metastatic cancer</p>\n<ul><li>Consistency Soft to firm. Firm (hard if there is calcification). Rubbery. Hard.</li><li>Tenderness Tender. Non-tender. Non-tender. Non-tender.</li><li>Fixity Mobile. Mobile, but matted with one another. Mobile. Fixed with overlying skin or underlying structures.</li><li>Discharging sinus Absent. May be present. Absent. Absent.</li></ul>",
+     "a": "<ul><li>5 important causes of cervical lymphadenopathy in a young man:<ul><li>Infections in the draining areas.</li><li>Tuberculosis.</li><li>Metastatic.</li><li>Lymphoma.</li><li>As a part of generalized lymphadenopathy such as leukaemia, viral infections, sarcoidosis <i>etc.</i></li></ul></li><li><b>Differences between different types of lymphadenopathy:</b></li></ul>\n<p>Character of lymph nodes Acute bacterial or viral infection Tuberculosis Lymphoma Metastatic cancer</p>\n<ul><li>Consistency Soft to firm. Firm (hard if there is calcification). Rubbery. Hard.</li><li>Tenderness Tender. Non-tender. Non-tender. Non-tender.</li><li>Fixity Mobile. Mobile, but matted with one another. Mobile. Fixed with overlying skin or underlying structures.</li><li>Discharging sinus Absent. May be present. Absent. Absent.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -267,20 +304,27 @@
     {
      "id": "p1-c15-0027",
      "q": [
-      "A 35 year old male presented with fever and generalized lymphadenopathy for 2 months."
+      "A 35 year old male presented with fever and generalized lymphadenopathy for 2 months.",
+      "Write down differential diagnosis in such case.",
+      "Mention clinical information that would help you to evaluate him.",
+      "Write down investigations for him."
      ],
-     "a": "<ul><li>Write down differential diagnosis in such case.</li><li>Mention clinical information that would help you to evaluate him.</li><li>Write down investigations for him.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0028",
      "q": [
-      "A 20 years old lady presented with generalized lymphadenopathy."
+      "A 20 years old lady presented with generalized lymphadenopathy.",
+      "Mention 5 important differential diagnoses.",
+      "How will you investigate such a case?"
      ],
-     "a": "<ul><li>Mention 5 important differential diagnoses.</li><li>How will you investigate such a case?</li></ul>\n\n<p>Please write from above.</p>",
+     "a": "<ul><li>Write down differential diagnosis in such case.</li><li>Mention clinical information that would help you to evaluate him.</li><li>Write down investigations for him.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0027"
     }
    ]
   },
@@ -318,22 +362,27 @@
      "id": "p1-c15-0032",
      "q": [
       "How will you evaluate and manage a case of anaemia?",
-      "A 35-years-old farmer presented with easy fatigability, weakness and pallor for 4 months."
+      "A 35-years-old farmer presented with easy fatigability, weakness and pallor for 4 months.",
+      "Write down clinical information you would search during history and physical examination to find out the causes.",
+      "How would you investigate him to find out the cause?"
      ],
-     "a": "<ul><li>Write down clinical information you would search during history and physical examination to find out the causes.</li><li>How would you investigate him to find out the cause?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20M"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0033",
      "q": [
       "A 45 years old woman presents to you with generalized weakness and palpitation. Her Hb is 7.5 gm/dl. Make a checklist of clinical signs to find out the cause.",
-      "A 30 years farmer presents with easy fatigability, weakness & pallor for 3 months."
+      "A 30 years farmer presents with easy fatigability, weakness & pallor for 3 months.",
+      "Mention the clinical information which would suggest the underlying aetiology.",
+      "Name the investigations you would suggest to find out the cause."
      ],
-     "a": "<ul><li>Mention the clinical information which would suggest the underlying aetiology.</li><li>Name the investigations you would suggest to find out the cause.</li></ul>\n\n<p>Evaluation of a patient with anaemia:</p>\n<p><b>History to find out cause:</b></p>\n<ul><li>Any chronic bleeding <i>e.g.</i> per-rectal bleeding, haematemesis, melaena, haemoptysis, menorrhagia (in female).</li><li>Dietary history- Megaloblastic anaemia is common in strict vegans.</li><li>Gastric or intestinal surgery.</li><li>Abdominal lump.</li><li>Fever, bleeding manifestation- Haematological malignancy, bone marrow failure.</li><li>Drug history- Immunosuppressive drugs.</li><li>Any chronic disease.</li><li>History of repeated blood transfusion- Hereditary haemolytic anaemia.</li></ul>\n<p><b>Clinical features of anaemia:</b> Depends on the degree of anaemia and severity of the causative disorder.</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Fatigue, tiredness, effort intolerance.</li><li>Effort dyspnoea.</li><li>Palpitations.</li><li>Effort angina.</li><li>Headaches.</li><li>Faintness, giddiness.</li><li>Pounding in the ear.</li><li>Symptoms of the cause.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Pallor.</li><li>Tachycardia.</li><li><b>Koilonychia:</b> Iron deficiency anaemia.</li><li><b>Jaundice:</b> Haemolytic anaemia.</li><li><b>Haemolytic facies:</b> Haemolytic anaemia.</li><li><b>Bleeding manifestation:</b> Aplastic anaemia, anaemia due to bone marrow infiltration such as leukaemia.</li><li><b>Temperature:</b> Aplastic anaemia, anaemia due to bone marrow infiltration such as leukaemia.</li><li><b>Lymphadenopathy:</b> Anaemia due to leukaemia, lymphoma <i>etc.</i></li><li>Systolic flow murmur.</li><li>High cardiac output state.</li><li>Features of congestive cardiac failure.</li><li><b>Leg ulcer:</b> Sickle cell anaemia.</li><li>Rarely papilloedema.</li><li><b>Hypertension:</b> CKD.</li><li><b>Abdomen:</b> Hepatomegaly, splenomegaly, any lump (stomach, colon).</li><li>Hb%, CBC with ESR.</li><li>PBF.</li><li>Bone marrow examination- In suspected aplastic anaemia, leukaemia <i>etc.</i></li><li><b>Other tests:</b> (Done in particular situations) ➢ Serum iron profile.</li><li>Haemoglobin electrophoresis.</li><li>Serum vitamin B12 and folic acid assay.</li></ul>\n<p><b>Treatment plan:</b></p>\n<ul><li><b>Correction of anaemia by:</b><ul><li>Oral iron therapy ➢ Parenteral iron therapy ➢ Blood transfusion ➢ Folic acid and vitamin B12 therapy <i>etc.</i></li></ul></li><li>Treatment of underlying disease.</li></ul>\n<p>For viva ➢ Hb will increase 1gm/dl in every 7-10 days.</p>\n<ul><li>Reticulocyte count will increase after 1 week.</li><li>Treatment should be continued upto 3 months after correction of anaemia to replenish the total iron store in the body.</li></ul>\n<p>Viva</p>",
+     "a": "<p>Evaluation of a patient with anaemia:</p>\n<p><b>History to find out cause:</b></p>\n<ul><li>Any chronic bleeding <i>e.g.</i> per-rectal bleeding, haematemesis, melaena, haemoptysis, menorrhagia (in female).</li><li>Dietary history- Megaloblastic anaemia is common in strict vegans.</li><li>Gastric or intestinal surgery.</li><li>Abdominal lump.</li><li>Fever, bleeding manifestation- Haematological malignancy, bone marrow failure.</li><li>Drug history- Immunosuppressive drugs.</li><li>Any chronic disease.</li><li>History of repeated blood transfusion- Hereditary haemolytic anaemia.</li></ul>\n<p><b>Clinical features of anaemia:</b> Depends on the degree of anaemia and severity of the causative disorder.</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Fatigue, tiredness, effort intolerance.</li><li>Effort dyspnoea.</li><li>Palpitations.</li><li>Effort angina.</li><li>Headaches.</li><li>Faintness, giddiness.</li><li>Pounding in the ear.</li><li>Symptoms of the cause.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Pallor.</li><li>Tachycardia.</li><li><b>Koilonychia:</b> Iron deficiency anaemia.</li><li><b>Jaundice:</b> Haemolytic anaemia.</li><li><b>Haemolytic facies:</b> Haemolytic anaemia.</li><li><b>Bleeding manifestation:</b> Aplastic anaemia, anaemia due to bone marrow infiltration such as leukaemia.</li><li><b>Temperature:</b> Aplastic anaemia, anaemia due to bone marrow infiltration such as leukaemia.</li><li><b>Lymphadenopathy:</b> Anaemia due to leukaemia, lymphoma <i>etc.</i></li><li>Systolic flow murmur.</li><li>High cardiac output state.</li><li>Features of congestive cardiac failure.</li><li><b>Leg ulcer:</b> Sickle cell anaemia.</li><li>Rarely papilloedema.</li><li><b>Hypertension:</b> CKD.</li><li><b>Abdomen:</b> Hepatomegaly, splenomegaly, any lump (stomach, colon).</li><li>Hb%, CBC with ESR.</li><li>PBF.</li><li>Bone marrow examination- In suspected aplastic anaemia, leukaemia <i>etc.</i></li><li><b>Other tests:</b> (Done in particular situations) ➢ Serum iron profile.</li><li>Haemoglobin electrophoresis.</li><li>Serum vitamin B12 and folic acid assay.</li></ul>\n<p><b>Treatment plan:</b></p>\n<ul><li><b>Correction of anaemia by:</b><ul><li>Oral iron therapy ➢ Parenteral iron therapy ➢ Blood transfusion ➢ Folic acid and vitamin B12 therapy <i>etc.</i></li></ul></li><li>Treatment of underlying disease.</li></ul>\n<p>For viva ➢ Hb will increase 1gm/dl in every 7-10 days.</p>\n<ul><li>Reticulocyte count will increase after 1 week.</li><li>Treatment should be continued upto 3 months after correction of anaemia to replenish the total iron store in the body.</li></ul>\n<p>Viva</p>",
      "tags": [
       "DU",
       "19N",
@@ -375,29 +424,39 @@
     {
      "id": "p1-c15-0037",
      "q": [
-      "A 35-year-old lady presented with microcytic hypochromic anaemia."
+      "A 35-year-old lady presented with microcytic hypochromic anaemia.",
+      "What are the possibilities?",
+      "How the history and clinical findings will help you to reach the diagnosis?",
+      "How will you investigate her to confirm the diagnosis?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How the history and clinical findings will help you to reach the diagnosis?</li><li>How will you investigate her to confirm the diagnosis?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0038",
      "q": [
-      "A 25 years old lady presented with weakness, lethargy and postural dizziness for 2 months. Her Hb was 8 gm/dl and MCV 65 fl."
+      "A 25 years old lady presented with weakness, lethargy and postural dizziness for 2 months. Her Hb was 8 gm/dl and MCV 65 fl.",
+      "Mention 2 differential diagnoses.",
+      "What history and clinical examination you will do for diagnosis?",
+      "Write down the investigation with interpretation to reach your diagnosis."
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>What history and clinical examination you will do for diagnosis?</li><li>Write down the investigation with interpretation to reach your diagnosis.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0039",
      "q": [
       "How will you investigate a 45-year-old housewife who has presented to you with a blood report of microcytic anaemia?",
       "Write down the causes of microcytic hypochromic anaemia?",
-      "A 60 year-old male being evaluated for anaemia, haemoglobin- 5.5 gm/dl, MCV- 65 fl, PBF shows microcytic hypochromic anaemia."
+      "A 60 year-old male being evaluated for anaemia, haemoglobin- 5.5 gm/dl, MCV- 65 fl, PBF shows microcytic hypochromic anaemia.",
+      "What are the possible causes of this condition?",
+      "How will you investigate him further?"
      ],
-     "a": "<ul><li>What are the possible causes of this condition?</li><li>How will you investigate him further?</li></ul>\n\n<ul><li><b>Possibilities of microcytic hypochromic anaemia:</b><ul><li>Iron deficiency anaemia.</li><li>Hereditary haemolytic anaemia.</li><li>Sideroblastic anaemia.</li><li>Anaemia of chronic disease.</li></ul></li><li><b>History and clinical examination:</b></li></ul>\n<p><b>History:</b></p>\n<ul><li>&gt; H/O blood loss, abdominal pain, chronic NSAIDs intake, hookworm infestation → Iron deficiency anaemia.</li><li>&gt; H/O repeated blood transfusion, family history, H/O consanguinity of marriage of parents → Hereditary haemolytic anaemia.</li><li>&gt; Positive family history, alcohol, anti-TB drugs, immunosuppressive drugs → Sideroblastic anaemia.</li><li>&gt; Features of RA or SLE <i>e.g.</i> joint pain &amp; swelling, skin rash, oral ulcer → Anaemia of chronic disease.</li></ul>\n<p><b>Clinical examination:</b></p>\n<ul><li>&gt; Koilonychia → Iron deficiency anaemia.</li><li>&gt; Jaundice, hepatosplenomegaly, haemolytic facies → Hereditary haemolytic anaemia.</li><li>&gt; Joint swelling or deformity, oral ulcer, malar rash, alopecia, oedema → RA or SLE.</li><li><b>Investigations with interpretation:</b></li><li><b>PBF:</b></li></ul>\n<p>Microcytic hypochromic anaemia → Iron deficiency anaemia, thalassaemia. Plenty of target cells → Thalassaemia.</p>\n<ul><li><b>Iron profile:</b></li></ul>\n<p>Reduced iron, reduced ferritin, reduced percent saturation, increased TIBC → Iron deficiency anaemia.</p>\n<p>Increased iron, increased ferritin, increased percent saturation, reduced TIBC → Thalassaemia.</p>\n<ul><li><b>Hb electrophoresis:</b></li></ul>\n<p>Reduced HbA1, increased HbA2, HbF → Beta thalassaemia major.</p>\n<p>Normal in iron deficiency anaemia.</p>\n<ul><li><b>Bone marrow examination:</b></li></ul>\n<p>Ring sideroblasts are seen in sideroblastic anaemia.</p>\n<ul><li><b>Other specific examination:</b></li></ul>\n<p>If there is specific clinical clue for a chronic disease.</p>",
+     "a": "<ul><li><b>Possibilities of microcytic hypochromic anaemia:</b><ul><li>Iron deficiency anaemia.</li><li>Hereditary haemolytic anaemia.</li><li>Sideroblastic anaemia.</li><li>Anaemia of chronic disease.</li></ul></li><li><b>History and clinical examination:</b></li></ul>\n<p><b>History:</b></p>\n<ul><li>&gt; H/O blood loss, abdominal pain, chronic NSAIDs intake, hookworm infestation → Iron deficiency anaemia.</li><li>&gt; H/O repeated blood transfusion, family history, H/O consanguinity of marriage of parents → Hereditary haemolytic anaemia.</li><li>&gt; Positive family history, alcohol, anti-TB drugs, immunosuppressive drugs → Sideroblastic anaemia.</li><li>&gt; Features of RA or SLE <i>e.g.</i> joint pain &amp; swelling, skin rash, oral ulcer → Anaemia of chronic disease.</li></ul>\n<p><b>Clinical examination:</b></p>\n<ul><li>&gt; Koilonychia → Iron deficiency anaemia.</li><li>&gt; Jaundice, hepatosplenomegaly, haemolytic facies → Hereditary haemolytic anaemia.</li><li>&gt; Joint swelling or deformity, oral ulcer, malar rash, alopecia, oedema → RA or SLE.</li><li><b>Investigations with interpretation:</b></li><li><b>PBF:</b></li></ul>\n<p>Microcytic hypochromic anaemia → Iron deficiency anaemia, thalassaemia. Plenty of target cells → Thalassaemia.</p>\n<ul><li><b>Iron profile:</b></li></ul>\n<p>Reduced iron, reduced ferritin, reduced percent saturation, increased TIBC → Iron deficiency anaemia.</p>\n<p>Increased iron, increased ferritin, increased percent saturation, reduced TIBC → Thalassaemia.</p>\n<ul><li><b>Hb electrophoresis:</b></li></ul>\n<p>Reduced HbA1, increased HbA2, HbF → Beta thalassaemia major.</p>\n<p>Normal in iron deficiency anaemia.</p>\n<ul><li><b>Bone marrow examination:</b></li></ul>\n<p>Ring sideroblasts are seen in sideroblastic anaemia.</p>\n<ul><li><b>Other specific examination:</b></li></ul>\n<p>If there is specific clinical clue for a chronic disease.</p>",
      "tags": [],
      "topics": []
     },
@@ -406,16 +465,18 @@
      "q": [
       "A 20-year-old lady presented with microcytic hypochromic blood picture with Hb%- 09 gm/dl."
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How you will investigate her?</li><li>How you will manage the case?</li><li><b>Possibilities:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b><ul><li><b>Iron deficiency anaemia:</b> Iron supplementation (oral / parenteral), treatment of the cause.</li><li><b>Hereditary haemolytic anaemia:</b> Blood transfusion, folic acid, vitamin C, iron chelating agent, allogenic bone marrow transplantation.</li><li><b>Anaemia of chronic disease:</b> Treatment of the cause.</li></ul></li></ul>",
+     "a": "<ul><li>What are the possibilities?</li><li>How you will investigate her?</li><li>How you will manage the case?</li><li><b>Possibilities:</b> <a data-see=\"p1-c15-0024\" href=\"#\">See the answer: A 30 years old lady presented with cervical lymphadenopathy.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li><li><b>Management:</b><ul><li><b>Iron deficiency anaemia:</b> Iron supplementation (oral / parenteral), treatment of the cause.</li><li><b>Hereditary haemolytic anaemia:</b> Blood transfusion, folic acid, vitamin C, iron chelating agent, allogenic bone marrow transplantation.</li><li><b>Anaemia of chronic disease:</b> Treatment of the cause.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0041",
      "q": [
-      "A 25-year-old woman presents to you with generalized weakness and palpitation. Her haemoglobin level is 7.5 gm/dl."
+      "A 25-year-old woman presents to you with generalized weakness and palpitation. Her haemoglobin level is 7.5 gm/dl.",
+      "Write down 5 (five) important clinical features to find out the underlying causes.",
+      "How would you treat a case of iron deficiency anaemia?"
      ],
-     "a": "<ul><li>Write down 5 (five) important clinical features to find out the underlying causes.</li><li>How would you treat a case of iron deficiency anaemia?</li></ul>\n\n<ul><li><b>Clinical features of anaemia to find out the cause:</b> Please see above.</li><li><b>Treatment of IDA:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>Clinical features of anaemia to find out the cause:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li><li><b>Treatment of IDA:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [
       "DU",
       "21M"
@@ -432,9 +493,10 @@
      "q": [
       "Write short note on: Iron deficiency."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Management of iron deficiency anaemia:</p>\n<p><b>Clinical features of iron deficiency anaemia:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Fatigue</li><li>Weakness</li><li>Tiredness</li><li>Effort dyspnoea</li><li>Effort angina</li><li>Headache</li><li>Dysphagia (in Plummer-Vinson syndrome or Paterson-Brown-Kelly syndrome)</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Pallor.</li><li>Angular stomatitis.</li><li>Atrophic glossitis.</li><li>Koilonychia (spoon-shaped nails).</li><li>Brittle nails.</li><li>Brittle hair.</li><li>Paraesthesia.</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 8th / 379] Laboratory diagnosis of a case of iron deficiency anaemia:</i></p>\n<ul><li><b>Blood picture:</b><ul><li><b>Hb%:</b> Reduced.</li><li><b>Peripheral blood film:</b> Microcytic, hypochromic RBC with anisocytosis &amp; poikilocytosis. Target cells, pencil cells <i>etc.</i> may be found in severe cases. B) Serum iron profile:</li><li><b>Serum iron:</b> Reduced (2.5 – 10 µmol /L).</li><li><b>Serum ferritin:</b> Reduced (less than 12 µgm /L).</li><li><b>Percent saturation:</b> Decreased (less than 16%).</li><li><b>Total iron binding capacity (TIBC):</b> Increased; upto 100 µmol /L. C) Investigation of the cause: This will depend upon the age and sex of the patient as well as the history and clinical findings.</li><li>Upper GI endoscopy, if bleeding peptic ulcer disease is suspected.</li><li>Stool examination for occult blood &amp; ova of hookworm.</li><li>Urine examination for microscopic haematuria.</li></ul></li></ul>\n<p><b>Oral iron supplementation:</b></p>\n<ul><li>Unless the patient has angina, heart failure or evidence of cerebral hypoxia, transfusion is not necessary and oral iron supplementation is appropriate.</li><li>Ferrous sulphate 200 mg 8-hourly (195 mg of elemental iron per day) for 3-6 months to replete iron stores.</li><li>If intolerant of ferrous sulphate (Dyspepsia and altered bowel habit):</li><li>A reduction in dose to 200 mg 12-hourly or</li><li>A switch to ferrous gluconate 300 mg 12-hourly (70 mg of elemental iron per day).</li></ul>\n<p><b>Parenteral iron:</b></p>\n<ul><li>Patient with malabsorption or chronic gut disease.</li><li>Previously, iron dextran or iron sucrose was used, but new preparations of iron isomaltose and iron carboxymaltose have fewer allergic effects and are preferred.</li><li>Doses required can be calculated based on the patient's starting Hb and body weight.</li><li>Observation for anaphylaxis following an initial test dose is recommended.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0045"
     },
     {
      "id": "p1-c15-0043",
@@ -472,9 +534,11 @@
       "How will you investigate & treat a 20 years lady with iron deficiency anaemia?",
       "How do you investigate iron deficiency anaemia to find out underlying aetiology?",
       "How will you manage a patient of 30 year having 6 gm% of haemoglobin and clinical koilonychias?",
-      "A 35-year-old woman came to you with history of palpitation, weakness and pallor. You suspected as a case of iron deficiency anaemia."
+      "A 35-year-old woman came to you with history of palpitation, weakness and pallor. You suspected as a case of iron deficiency anaemia.",
+      "Make a check list of clinical signs to find out the cause.",
+      "Mention the investigations you would advise for her."
      ],
-     "a": "<ul><li>Make a check list of clinical signs to find out the cause.</li><li>Mention the investigations you would advise for her.</li></ul>\n\n<p>Management of iron deficiency anaemia:</p>\n<p><b>Clinical features of iron deficiency anaemia:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Fatigue</li><li>Weakness</li><li>Tiredness</li><li>Effort dyspnoea</li><li>Effort angina</li><li>Headache</li><li>Dysphagia (in Plummer-Vinson syndrome or Paterson-Brown-Kelly syndrome)</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Pallor.</li><li>Angular stomatitis.</li><li>Atrophic glossitis.</li><li>Koilonychia (spoon-shaped nails).</li><li>Brittle nails.</li><li>Brittle hair.</li><li>Paraesthesia.</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 8th / 379] Laboratory diagnosis of a case of iron deficiency anaemia:</i></p>\n<ul><li><b>Blood picture:</b><ul><li><b>Hb%:</b> Reduced.</li><li><b>Peripheral blood film:</b> Microcytic, hypochromic RBC with anisocytosis &amp; poikilocytosis. Target cells, pencil cells <i>etc.</i> may be found in severe cases. B) Serum iron profile:</li><li><b>Serum iron:</b> Reduced (2.5 – 10 µmol /L).</li><li><b>Serum ferritin:</b> Reduced (less than 12 µgm /L).</li><li><b>Percent saturation:</b> Decreased (less than 16%).</li><li><b>Total iron binding capacity (TIBC):</b> Increased; upto 100 µmol /L. C) Investigation of the cause: This will depend upon the age and sex of the patient as well as the history and clinical findings.</li><li>Upper GI endoscopy, if bleeding peptic ulcer disease is suspected.</li><li>Stool examination for occult blood &amp; ova of hookworm.</li><li>Urine examination for microscopic haematuria.</li></ul></li></ul>\n<p><b>Oral iron supplementation:</b></p>\n<ul><li>Unless the patient has angina, heart failure or evidence of cerebral hypoxia, transfusion is not necessary and oral iron supplementation is appropriate.</li><li>Ferrous sulphate 200 mg 8-hourly (195 mg of elemental iron per day) for 3-6 months to replete iron stores.</li><li>If intolerant of ferrous sulphate (Dyspepsia and altered bowel habit):</li><li>A reduction in dose to 200 mg 12-hourly or</li><li>A switch to ferrous gluconate 300 mg 12-hourly (70 mg of elemental iron per day).</li></ul>\n<p><b>Parenteral iron:</b></p>\n<ul><li>Patient with malabsorption or chronic gut disease.</li><li>Previously, iron dextran or iron sucrose was used, but new preparations of iron isomaltose and iron carboxymaltose have fewer allergic effects and are preferred.</li><li>Doses required can be calculated based on the patient's starting Hb and body weight.</li><li>Observation for anaphylaxis following an initial test dose is recommended.</li></ul>",
+     "a": "<p>Management of iron deficiency anaemia:</p>\n<p><b>Clinical features of iron deficiency anaemia:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Fatigue</li><li>Weakness</li><li>Tiredness</li><li>Effort dyspnoea</li><li>Effort angina</li><li>Headache</li><li>Dysphagia (in Plummer-Vinson syndrome or Paterson-Brown-Kelly syndrome)</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Pallor.</li><li>Angular stomatitis.</li><li>Atrophic glossitis.</li><li>Koilonychia (spoon-shaped nails).</li><li>Brittle nails.</li><li>Brittle hair.</li><li>Paraesthesia.</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 8th / 379] Laboratory diagnosis of a case of iron deficiency anaemia:</i></p>\n<ul><li><b>Blood picture:</b><ul><li><b>Hb%:</b> Reduced.</li><li><b>Peripheral blood film:</b> Microcytic, hypochromic RBC with anisocytosis &amp; poikilocytosis. Target cells, pencil cells <i>etc.</i> may be found in severe cases. B) Serum iron profile:</li><li><b>Serum iron:</b> Reduced (2.5 – 10 µmol /L).</li><li><b>Serum ferritin:</b> Reduced (less than 12 µgm /L).</li><li><b>Percent saturation:</b> Decreased (less than 16%).</li><li><b>Total iron binding capacity (TIBC):</b> Increased; upto 100 µmol /L. C) Investigation of the cause: This will depend upon the age and sex of the patient as well as the history and clinical findings.</li><li>Upper GI endoscopy, if bleeding peptic ulcer disease is suspected.</li><li>Stool examination for occult blood &amp; ova of hookworm.</li><li>Urine examination for microscopic haematuria.</li></ul></li></ul>\n<p><b>Oral iron supplementation:</b></p>\n<ul><li>Unless the patient has angina, heart failure or evidence of cerebral hypoxia, transfusion is not necessary and oral iron supplementation is appropriate.</li><li>Ferrous sulphate 200 mg 8-hourly (195 mg of elemental iron per day) for 3-6 months to replete iron stores.</li><li>If intolerant of ferrous sulphate (Dyspepsia and altered bowel habit):</li><li>A reduction in dose to 200 mg 12-hourly or</li><li>A switch to ferrous gluconate 300 mg 12-hourly (70 mg of elemental iron per day).</li></ul>\n<p><b>Parenteral iron:</b></p>\n<ul><li>Patient with malabsorption or chronic gut disease.</li><li>Previously, iron dextran or iron sucrose was used, but new preparations of iron isomaltose and iron carboxymaltose have fewer allergic effects and are preferred.</li><li>Doses required can be calculated based on the patient's starting Hb and body weight.</li><li>Observation for anaphylaxis following an initial test dose is recommended.</li></ul>",
      "tags": [
       "DU",
       "12Ju",
@@ -523,9 +587,12 @@
     {
      "id": "p1-c15-0050",
      "q": [
-      "A 55-year-old man presents with weakness, dizziness and palpitation for the last three months. On examination, he is anaemic and has koilonychia with a smooth tongue."
+      "A 55-year-old man presents with weakness, dizziness and palpitation for the last three months. On examination, he is anaemic and has koilonychia with a smooth tongue.",
+      "What is the most likely diagnosis?",
+      "How would you plan to investigate him?",
+      "How would you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you plan to investigate him?</li><li>How would you treat him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [
       "DU",
       "24M"
@@ -535,90 +602,118 @@
     {
      "id": "p1-c15-0051",
      "q": [
-      "A 30-years-old lady presented with progressively increasing weakness, lethargy, and exertional dyspnea for three weeks. She is moderately anaemic, koilonychia present."
+      "A 30-years-old lady presented with progressively increasing weakness, lethargy, and exertional dyspnea for three weeks. She is moderately anaemic, koilonychia present.",
+      "What is your most likely diagnosis?",
+      "What important history and physical findings will you search?",
+      "Mention your investigation plan."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>What important history and physical findings will you search?</li><li>Mention your investigation plan.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>History and physical findings:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>History and physical findings:</b> <a data-see=\"p1-c15-0192\" href=\"#\">See the answer: A 25-year-old woman presents with generalized weakness, pallor, bleeding from g…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0052",
      "q": [
-      "A 44-year-old woman presented with pallor, dizziness, lethargy and weakness for two months. On examination she is anaemic and there is koilonychia."
+      "A 44-year-old woman presented with pallor, dizziness, lethargy and weakness for two months. On examination she is anaemic and there is koilonychia.",
+      "What are the points you will look for during history and examination?",
+      "How will you investigate her?",
+      "Give an outline of management for her."
      ],
-     "a": "<ul><li>What are the points you will look for during history and examination?</li><li>How will you investigate her?</li><li>Give an outline of management for her.</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is iron deficiency anaemia.</p>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is iron deficiency anaemia.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0053",
      "q": [
-      "A 25-year-old man presented with menorrhagia for 01 year. She is moderately anaemic and on examination koilonychia present."
+      "A 25-year-old man presented with menorrhagia for 01 year. She is moderately anaemic and on examination koilonychia present.",
+      "What is your provisional diagnosis?",
+      "Mention the investigation with interpretation to confirm your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the investigation with interpretation to confirm your diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0054",
      "q": [
-      "A 30 years young female presented with the complaints of palpitation, weakness, fatigueness & exertional dyspnea for three months. On examination, patient has pallor, glossitis & koilonychias. On complete blood test, Hb- 7 gm/dl, MCV- 65 fl, WBC- TC & DC normal, platelet- 3,50,000/cmm & PBF shows microcytic hypochromic anaemia."
+      "A 30 years young female presented with the complaints of palpitation, weakness, fatigueness & exertional dyspnea for three months. On examination, patient has pallor, glossitis & koilonychias. On complete blood test, Hb- 7 gm/dl, MCV- 65 fl, WBC- TC & DC normal, platelet- 3,50,000/cmm & PBF shows microcytic hypochromic anaemia.",
+      "What clinical information do you want to take from this patient?",
+      "How will you further investigate this patient?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What clinical information do you want to take from this patient?</li><li>How will you further investigate this patient?</li><li>How will you treat this patient?</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is iron deficiency anaemia.</p>\n<p>Please see the answers of the questions above.</p>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is iron deficiency anaemia.</p>\n<p>Please see the answers of the questions above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0055",
      "q": [
-      "A 25 year old lady presented with menorrhagia for one year. She is moderately anaemic and koilonychias present."
+      "A 25 year old lady presented with menorrhagia for one year. She is moderately anaemic and koilonychias present.",
+      "What is your provisional diagnosis?",
+      "Mention the investigation with interpretation to confirm your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the investigation with interpretation to confirm your diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations with interpretation:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations with interpretation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0056",
      "q": [
-      "A 25-years-old lady presented with menorrhagia for one year. She is moderately anaemic, and koilonychia present."
+      "A 25-years-old lady presented with menorrhagia for one year. She is moderately anaemic, and koilonychia present.",
+      "What is your provisional diagnosis?",
+      "Mention the investigations with interpretation to confirm your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the investigations with interpretation to confirm your diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0057",
      "q": [
-      "A 25 years old lady admitted to medical ward with severe anaemia and history of menorrhagia."
+      "A 25 years old lady admitted to medical ward with severe anaemia and history of menorrhagia.",
+      "What are the clinical clues you will look for to reach a diagnosis of IDA?",
+      "What relevant investigations you will carry out in this case?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What are the clinical clues you will look for to reach a diagnosis of IDA?</li><li>What relevant investigations you will carry out in this case?</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Clinical clues for IDA:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical clues for IDA:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0056\" href=\"#\">See the answer: A 25-years-old lady presented with menorrhagia for one year. She is moderately…</a></li><li><b>Management:</b> <a data-see=\"p1-c15-0052\" href=\"#\">See the answer: A 44-year-old woman presented with pallor, dizziness, lethargy and weakness for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0058",
      "q": [
-      "A 46 years old female patient presented with anaemia and koilonychia."
+      "A 46 years old female patient presented with anaemia and koilonychia.",
+      "What is your clinical diagnosis?",
+      "Mention about first line lab investigations with interpretation.",
+      "How you will plan to manage the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention about first line lab investigations with interpretation.</li><li>How you will plan to manage the case?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0057\" href=\"#\">See the answer: A 25 years old lady admitted to medical ward with severe anaemia and history of…</a></li><li><b>Management:</b> <a data-see=\"p1-c15-0052\" href=\"#\">See the answer: A 44-year-old woman presented with pallor, dizziness, lethargy and weakness for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0059",
      "q": [
-      "A 40 year old lady presents with generalized weakness, poor effort tolerance and palpitation for 3 months. On examination, she is anaemic and has glossitis and koilonychia."
+      "A 40 year old lady presents with generalized weakness, poor effort tolerance and palpitation for 3 months. On examination, she is anaemic and has glossitis and koilonychia.",
+      "What is the most likely diagnosis?",
+      "Mention clues in the history that would hint to aetiology of her illness.",
+      "How would you investigate her?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention clues in the history that would hint to aetiology of her illness.</li><li>How would you investigate her?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0060",
      "q": [
       "A 45 year old female presents to you for evaluation of iron deficiency anaemia. Make a checklist to find out the cause of iron deficiency anaemia. Mention the investigations you will advice for her."
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>History:</b><ul><li>Any chronic bleeding <i>e.g.</i> haematemesis, melaena, fresh per-rectal bleeding, menorrhagia <i>etc.</i></li><li>Abdominal lump- Carcinoma of stomach, colon <i>etc.</i></li><li>Features of malabsorption.</li><li>Abdominal surgery.</li></ul></li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>History:</b><ul><li>Any chronic bleeding <i>e.g.</i> haematemesis, melaena, fresh per-rectal bleeding, menorrhagia <i>etc.</i></li><li>Abdominal lump- Carcinoma of stomach, colon <i>etc.</i></li><li>Features of malabsorption.</li><li>Abdominal surgery.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0058\" href=\"#\">See the answer: A 46 years old female patient presented with anaemia and koilonychia.</a></li></ul>",
      "tags": [
       "DU",
       "19M"
@@ -628,9 +723,11 @@
     {
      "id": "p1-c15-0061",
      "q": [
-      "A 45 year old female come to you for evaluation of iron deficiency anaemia."
+      "A 45 year old female come to you for evaluation of iron deficiency anaemia.",
+      "Make a checklist of clinical signs to find out the cause of iron deficiency anaemia.",
+      "Mention the investigations you will advice for her."
      ],
-     "a": "<ul><li>Make a checklist of clinical signs to find out the cause of iron deficiency anaemia.</li><li>Mention the investigations you will advice for her.</li></ul>\n\n<ul><li><b>Clinical signs:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0060\" href=\"#\">See the answer: A 45 year old female presents to you for evaluation of iron deficiency anaemia.…</a></li></ul>",
      "tags": [
       "DU",
       "18Ju"
@@ -640,30 +737,38 @@
     {
      "id": "p1-c15-0062",
      "q": [
-      "A 50 year old male presented with weakness, dizziness, palpitation for the last three months. On examination, he was found to be anaemic and had koilonychias and smooth tongue."
+      "A 50 year old male presented with weakness, dizziness, palpitation for the last three months. On examination, he was found to be anaemic and had koilonychias and smooth tongue.",
+      "What is the most likely diagnosis?",
+      "How would you plan to investigate him?",
+      "How would you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you plan to investigate him?</li><li>How would you treat him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Iron deficiency anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0058\" href=\"#\">See the answer: A 46 years old female patient presented with anaemia and koilonychia.</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0063",
      "q": [
-      "A 45 year old female presents to you with history of palpitation, weakness and pallor. You are suspecting as a case of iron deficiency anaemia."
+      "A 45 year old female presents to you with history of palpitation, weakness and pallor. You are suspecting as a case of iron deficiency anaemia.",
+      "Make a checklist of clinical features to find out its cause.",
+      "Mention the investigations you will advise for her."
      ],
-     "a": "<ul><li>Make a checklist of clinical features to find out its cause.</li><li>Mention the investigations you will advise for her.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "17Ju"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0064",
      "q": [
-      "A 45 year old women presented with H/O weakness, palpitation & pallor. You suspected a case of iron deficiency anaemia."
+      "A 45 year old women presented with H/O weakness, palpitation & pallor. You suspected a case of iron deficiency anaemia.",
+      "Mention the clinical signs indicating iron deficiency anaemia.",
+      "Mention the investigations you will advise her."
      ],
-     "a": "<ul><li>Mention the clinical signs indicating iron deficiency anaemia.</li><li>Mention the investigations you will advise her.</li></ul>\n\n<ul><li><b>Clinical features:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical features:</b> <a data-see=\"p1-c15-0061\" href=\"#\">See the answer: A 45 year old female come to you for evaluation of iron deficiency anaemia.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0061\" href=\"#\">See the answer: A 45 year old female come to you for evaluation of iron deficiency anaemia.</a></li></ul>",
      "tags": [
       "DU",
       "16Ju"
@@ -772,27 +877,36 @@
     {
      "id": "p1-c15-0075",
      "q": [
-      "A 50 years vegetarian male presented with pallor, paraesthesia, numbness and weakness of both lower limbs. Neurological examination reveals loss of ankle jerks, extensor plantar response, impairment of touch, position and vibration sensation in lower limb but intact pain & temperature sensation."
+      "A 50 years vegetarian male presented with pallor, paraesthesia, numbness and weakness of both lower limbs. Neurological examination reveals loss of ankle jerks, extensor plantar response, impairment of touch, position and vibration sensation in lower limb but intact pain & temperature sensation.",
+      "What is the most important diagnosis of this condition?",
+      "Write two investigations with finding of this case.",
+      "How will you manage this condition?"
      ],
-     "a": "<ul><li>What is the most important diagnosis of this condition?</li><li>Write two investigations with finding of this case.</li><li>How will you manage this condition?</li></ul>\n\n<ul><li><b>Most important diagnosis:</b> Megaloblastic anaemia with subacute combined degeneration of spinal cord due to vitamin B12 deficiency.</li><li><b>2 investigations with findings:</b><ul><li><b>PBF:</b> Macrocytosis with hypersegmented neutrophils.</li><li><b>Serum vitamin B12 assay:</b> Reduced vitamin B12 level.</li></ul></li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most important diagnosis:</b> Megaloblastic anaemia with subacute combined degeneration of spinal cord due to vitamin B12 deficiency.</li><li><b>2 investigations with findings:</b><ul><li><b>PBF:</b> Macrocytosis with hypersegmented neutrophils.</li><li><b>Serum vitamin B12 assay:</b> Reduced vitamin B12 level.</li></ul></li><li><b>Management:</b> <a data-see=\"p1-c15-0052\" href=\"#\">See the answer: A 44-year-old woman presented with pallor, dizziness, lethargy and weakness for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0076",
      "q": [
-      "A 60 years old female admitted with fatigue and exertional breathlessness. Her blood film revealed megaloblastic anaemia."
+      "A 60 years old female admitted with fatigue and exertional breathlessness. Her blood film revealed megaloblastic anaemia.",
+      "What are the causes of megaloblastic anaemia?",
+      "Write down the management of megaloblastic anaemia."
      ],
-     "a": "<ul><li>What are the causes of megaloblastic anaemia?</li><li>Write down the management of megaloblastic anaemia.</li></ul>\n\n<ul><li><b>Causes of megaloblastic anaemia:</b> Please see above.</li><li><b>Management of megaloblastic anaemia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Causes of megaloblastic anaemia:</b> <a data-see=\"p1-c15-0068\" href=\"#\">See the answer: How will you manage a case of megaloblastic anaemia?</a></li><li><b>Management of megaloblastic anaemia:</b> <a data-see=\"p1-c15-0068\" href=\"#\">See the answer: How will you manage a case of megaloblastic anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0077",
      "q": [
-      "A 56 years old male, strict vegans who presents with generalized weakness, poor effort tolerance, palpitation and paraesthesia for 5 months. The full blood count shows Hb% reduced, MCV- raised > 120 fl, WBC and platelet counts are normal."
+      "A 56 years old male, strict vegans who presents with generalized weakness, poor effort tolerance, palpitation and paraesthesia for 5 months. The full blood count shows Hb% reduced, MCV- raised > 120 fl, WBC and platelet counts are normal.",
+      "What is the most likely diagnosis with the most important cause of such findings?",
+      "Write down 2 other important investigations for him along with expected findings.",
+      "Write down 3 neurological findings in this condition.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis with the most important cause of such findings?</li><li>Write down 2 other important investigations for him along with expected findings.</li><li>Write down 3 neurological findings in this condition.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Megaloblastic anaemia.</li></ul>\n<p><b>Most important cause:</b> Vitamin B12 deficiency, as the patient is strict vegan.</p>\n<ul><li><b>2 other important investigations:</b><ul><li>Serum vitamin B12 assay.</li><li>Bone marrow examination – Megaloblastic erythropoiesis.</li></ul></li><li><b>Neurological findings:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Megaloblastic anaemia.</li></ul>\n<p><b>Most important cause:</b> Vitamin B12 deficiency, as the patient is strict vegan.</p>\n<ul><li><b>2 other important investigations:</b><ul><li>Serum vitamin B12 assay.</li><li>Bone marrow examination – Megaloblastic erythropoiesis.</li></ul></li><li><b>Neurological findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0045\" href=\"#\">See the answer: How will you manage a case of severe iron deficiency anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -813,9 +927,11 @@
     {
      "id": "p1-c15-0079",
      "q": [
-      "A 30-year-old female presented with fever with epistaxis for 7 days. On PBF, pancytopenia was noted."
+      "A 30-year-old female presented with fever with epistaxis for 7 days. On PBF, pancytopenia was noted.",
+      "What other clinical features will you search for in this patient?",
+      "How will you investigate her?"
      ],
-     "a": "<ul><li>What other clinical features will you search for in this patient?</li><li>How will you investigate her?</li></ul>\n\n<ul><li><b>Other clinical features:</b><ul><li>Severe anaemia, no organomegaly → Aplastic anaemia.</li><li>Anaemia, lymphadenopathy, hepatosplenomegaly → Leukaemia, lymphoma.</li><li>Anaemia, smooth tongue, peripheral neuropathy → Megaloblastic anaemia.</li><li>Anaemia, butterfly rash, discoid rash, oral ulcer, photosensitivity, small joint arthritis, pleural effusion, ascites → SLE.</li><li>Evening rise of temperature, night sweats, lymphadenopathy, hepatosplenomegaly, pleural effusion, ascites → Disseminated TB.</li></ul></li><li><b>Investigations:</b><ul><li>CBC with ESR.</li><li>PBF.</li><li>Urine RE.</li><li>Renal function tests.</li><li>Bone marrow examination.</li><li>Lymph node biopsy.</li><li>ANA, anti-ds DNA.</li><li>Chest X-ray.</li><li>MT.</li></ul></li></ul>",
+     "a": "<ul><li><b>Other clinical features:</b><ul><li>Severe anaemia, no organomegaly → Aplastic anaemia.</li><li>Anaemia, lymphadenopathy, hepatosplenomegaly → Leukaemia, lymphoma.</li><li>Anaemia, smooth tongue, peripheral neuropathy → Megaloblastic anaemia.</li><li>Anaemia, butterfly rash, discoid rash, oral ulcer, photosensitivity, small joint arthritis, pleural effusion, ascites → SLE.</li><li>Evening rise of temperature, night sweats, lymphadenopathy, hepatosplenomegaly, pleural effusion, ascites → Disseminated TB.</li></ul></li><li><b>Investigations:</b><ul><li>CBC with ESR.</li><li>PBF.</li><li>Urine RE.</li><li>Renal function tests.</li><li>Bone marrow examination.</li><li>Lymph node biopsy.</li><li>ANA, anti-ds DNA.</li><li>Chest X-ray.</li><li>MT.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -869,9 +985,11 @@
     {
      "id": "p1-c15-0084",
      "q": [
-      "A 35-year-old female presented with fatigue for 1 month. On examination: she was severely anaemic; but there was no jaundice, lymphadenopathy, bony tenderness or organomegaly."
+      "A 35-year-old female presented with fatigue for 1 month. On examination: she was severely anaemic; but there was no jaundice, lymphadenopathy, bony tenderness or organomegaly.",
+      "What are the possible causes of anaemia in this patient?",
+      "What is your investigation plan?"
      ],
-     "a": "<ul><li>What are the possible causes of anaemia in this patient?</li><li>What is your investigation plan?</li></ul>\n\n<ul><li><b>Possible causes of anaemia:</b><ul><li>Aplastic anaemia.</li><li>Iron deficiency anaemia.</li></ul></li><li><b>Investigation plan:</b><ul><li>Complete blood count with ESR.</li><li>PBF.</li><li>Iron profile.</li><li>Bone marrow examination.</li></ul></li></ul>",
+     "a": "<ul><li><b>Possible causes of anaemia:</b><ul><li>Aplastic anaemia.</li><li>Iron deficiency anaemia.</li></ul></li><li><b>Investigation plan:</b><ul><li>Complete blood count with ESR.</li><li>PBF.</li><li>Iron profile.</li><li>Bone marrow examination.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -880,119 +998,155 @@
     {
      "id": "p1-c15-0085",
      "q": [
-      "A 47-year-old male patient admitted with severe anaemia without organomegaly. His total count of WBC is 2000/mm3, neutrophil-15%, lymphocyte-80%, platelet count 40,000/mm3 and ESR is 115 mm in 1st hour."
+      "A 47-year-old male patient admitted with severe anaemia without organomegaly. His total count of WBC is 2000/mm3, neutrophil-15%, lymphocyte-80%, platelet count 40,000/mm3 and ESR is 115 mm in 1st hour.",
+      "What is your possible diagnosis?",
+      "Write 01 investigation to confirm your diagnosis with possible finding in favor of your diagnosis.",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What is your possible diagnosis?</li><li>Write 01 investigation to confirm your diagnosis with possible finding in favor of your diagnosis.</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Aplastic anaemia.</li><li><b>01 investigation to confirm:</b> Bone marrow study.</li></ul>\n<p><b>Possible finding:</b> Hypocellular marrow.</p>\n<ul><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Aplastic anaemia.</li><li><b>01 investigation to confirm:</b> Bone marrow study.</li></ul>\n<p><b>Possible finding:</b> Hypocellular marrow.</p>\n<ul><li><b>Management:</b> <a data-see=\"p1-c15-0076\" href=\"#\">See the answer: A 60 years old female admitted with fatigue and exertional breathlessness. Her…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0086",
      "q": [
-      "A 20 year old male presented with weakness, pallor and gum bleeding. On examination, no organomegaly was found."
+      "A 20 year old male presented with weakness, pallor and gum bleeding. On examination, no organomegaly was found.",
+      "What is the most likely diagnosis?",
+      "What would be expected findings in PBF? Write down the principles of management."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What would be expected findings in PBF? Write down the principles of management.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Aplastic anaemia.</li><li><b>PBF findings and management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Aplastic anaemia.</li><li><b>PBF findings and management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0087",
      "q": [
-      "A 20 years old house wife presented to you with palpitation, dizziness and exertional breathlessness for 3 months. On examination she is severely anaemic and there are multiple purpuric spots over different parts of her body. There is no bony tenderness or organomegaly."
+      "A 20 years old house wife presented to you with palpitation, dizziness and exertional breathlessness for 3 months. On examination she is severely anaemic and there are multiple purpuric spots over different parts of her body. There is no bony tenderness or organomegaly.",
+      "What is your clinical diagnosis?",
+      "How will you investigate her?",
+      "How will you differentiate acute leukaemia from aplastic anaemia?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate her?</li><li>How will you differentiate acute leukaemia from aplastic anaemia?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Differences between acute leukaemia and aplastic anaemia:</b></li></ul>\n<p>Traits Aplastic anaemia Acute leukaemia</p>\n<ul><li>Lymphadenopathy Absent. Present.</li><li>Hepatosplenomegaly Absent. Present.</li><li>Bony tenderness Absent. Present.</li><li>CBC, PBF Pancytopenia. Leucocytosis, immature WBC.</li><li>Bone marrow Hypocellular. Blast cells.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0077\" href=\"#\">See the answer: A 56 years old male, strict vegans who presents with generalized weakness, poor…</a></li><li><b>Differences between acute leukaemia and aplastic anaemia:</b></li></ul>\n<p>Traits Aplastic anaemia Acute leukaemia</p>\n<ul><li>Lymphadenopathy Absent. Present.</li><li>Hepatosplenomegaly Absent. Present.</li><li>Bony tenderness Absent. Present.</li><li>CBC, PBF Pancytopenia. Leucocytosis, immature WBC.</li><li>Bone marrow Hypocellular. Blast cells.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0088",
      "q": [
-      "A 20 years old female presented with progressive weakness, pallor and gum bleeding. On physical examination she has severe anaemia but no organomegaly."
+      "A 20 years old female presented with progressive weakness, pallor and gum bleeding. On physical examination she has severe anaemia but no organomegaly.",
+      "What is the most likely diagnosis? What are the expected findings in peripheral blood and bone marrow study?",
+      "Write down the three other clonal disorders of haematopoiesis may develop in such case.",
+      "Write down the three treatment options of your diagnosis."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? What are the expected findings in peripheral blood and bone marrow study?</li><li>Write down the three other clonal disorders of haematopoiesis may develop in such case.</li><li>Write down the three treatment options of your diagnosis.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Aplastic anaemia.</li></ul>\n<p><b>PBF &amp; bone marrow findings:</b> Please see above.</p>\n<ul><li><b>Three other clonal disorders:</b><ul><li>Paroxysmal nocturnal haemoglobinuria.</li><li>Myelodysplastic syndrome.</li><li>Acute myeloid leukaemia.</li></ul></li><li><b>Three treatment options:</b> Please see above.</li><li>What is the clinical diagnosis?</li><li>How will you investigate and treat her?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia.</li><li><b>Investigations &amp; treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Aplastic anaemia.</li></ul>\n<p><b>PBF &amp; bone marrow findings:</b> <a data-see=\"p1-c15-0082\" href=\"#\">See the answer: Write the down the clinical features, PBF &amp; bone marrow findings &amp; treatment of…</a></p>\n<ul><li><b>Three other clonal disorders:</b><ul><li>Paroxysmal nocturnal haemoglobinuria.</li><li>Myelodysplastic syndrome.</li><li>Acute myeloid leukaemia.</li></ul></li><li><b>Three treatment options:</b> <a data-see=\"p1-c15-0090\" href=\"#\">See the answer: A 50 years female presented with palpitation, dizziness and exertional breathle…</a></li><li>What is the clinical diagnosis?</li><li>How will you investigate and treat her?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia.</li><li><b>Investigations &amp; treatment:</b> <a data-see=\"p1-c15-0082\" href=\"#\">See the answer: Write the down the clinical features, PBF &amp; bone marrow findings &amp; treatment of…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0089",
      "q": [
-      "A 25 years old male presented with progressive weakness, pallor and gum bleeding. On examination he has no organomegaly and lymphadenopathy."
+      "A 25 years old male presented with progressive weakness, pallor and gum bleeding. On examination he has no organomegaly and lymphadenopathy.",
+      "Give 4 differential diagnoses.",
+      "Name relevant investigations with expected findings.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>Give 4 differential diagnoses.</li><li>Name relevant investigations with expected findings.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>D/D:</b> Please see above - 4 causes of aplastic anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>- 4 causes of aplastic anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0077\" href=\"#\">See the answer: A 56 years old male, strict vegans who presents with generalized weakness, poor…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0088\" href=\"#\">See the answer: A 20 years old female presented with progressive weakness, pallor and gum bleed…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0090",
      "q": [
-      "A 50 years female presented with palpitation, dizziness and exertional breathlessness for three months. O/E she is severely anaemic, there is no organomegaly or bony tenderness, but there are multiple purpuric spots over different parts of the body."
+      "A 50 years female presented with palpitation, dizziness and exertional breathlessness for three months. O/E she is severely anaemic, there is no organomegaly or bony tenderness, but there are multiple purpuric spots over different parts of the body.",
+      "What is the clinical diagnosis?",
+      "Write down your investigation plan.",
+      "What are the treatment options?"
      ],
-     "a": "<ul><li>What is the clinical diagnosis?</li><li>Write down your investigation plan.</li><li>What are the treatment options?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0089\" href=\"#\">See the answer: A 25 years old male presented with progressive weakness, pallor and gum bleedin…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0088\" href=\"#\">See the answer: A 20 years old female presented with progressive weakness, pallor and gum bleed…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0091",
      "q": [
-      "A 35 years old industry worker presented with generalized weakness, progressive pallor and gum bleeding. On physical examination he has severe anaemia but no organomegaly or lymphadenopathy."
+      "A 35 years old industry worker presented with generalized weakness, progressive pallor and gum bleeding. On physical examination he has severe anaemia but no organomegaly or lymphadenopathy.",
+      "What is the possibility?",
+      "How will you investigate this patient?",
+      "What are the complications of such disease?"
      ],
-     "a": "<ul><li>What is the possibility?</li><li>How will you investigate this patient?</li><li>What are the complications of such disease?</li></ul>\n\n<ul><li><b>Possibility:</b> Aplastic anaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possibility:</b> Aplastic anaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0089\" href=\"#\">See the answer: A 25 years old male presented with progressive weakness, pallor and gum bleedin…</a></li><li><b>Complications:</b> <a data-see=\"p1-c15-0083\" href=\"#\">See the answer: What are the complications of aplastic anaemia?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0092",
      "q": [
-      "A 35 years old lady presented with fever, purpuric rash on her body & weakness for 1 month."
+      "A 35 years old lady presented with fever, purpuric rash on her body & weakness for 1 month.",
+      "What is your clinical diagnosis?",
+      "How will you investigate and treat her?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate and treat her?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia (D/D- Acute leukaemia)</li><li><b>Investigations &amp; treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Aplastic anaemia (D/D- Acute leukaemia)</li><li><b>Investigations &amp; treatment:</b> <a data-see=\"p1-c15-0090\" href=\"#\">See the answer: A 50 years female presented with palpitation, dizziness and exertional breathle…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0093",
      "q": [
-      "A 45 years male patient admitted with severe anaemia without organomegaly. His total count of WBC is 2,000/cu mm, neutrophil- 15%, lymphocyte- 80%, platelet count- 40,000/cu mm and ESR is 115 mm in 1st hour."
+      "A 45 years male patient admitted with severe anaemia without organomegaly. His total count of WBC is 2,000/cu mm, neutrophil- 15%, lymphocyte- 80%, platelet count- 40,000/cu mm and ESR is 115 mm in 1st hour.",
+      "What is the most possible diagnosis?",
+      "Write one investigation to confirm diagnosis with possible finding in favour of your diagnosis.",
+      "Write down its treatment plan."
      ],
-     "a": "<ul><li>What is the most possible diagnosis?</li><li>Write one investigation to confirm diagnosis with possible finding in favour of your diagnosis.</li><li>Write down its treatment plan.</li></ul>\n\n<ul><li><b>Most possible diagnosis:</b> Aplastic anaemia.</li><li><b>One investigation with findings:</b> Bone marrow examination. There is hypocellular bone marrow. Blood tap or dry tap may be found.</li><li><b>Treatment plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most possible diagnosis:</b> Aplastic anaemia.</li><li><b>One investigation with findings:</b> Bone marrow examination. There is hypocellular bone marrow. Blood tap or dry tap may be found.</li><li><b>Treatment plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0094",
      "q": [
-      "A 30 years lady presented with fever, gum bleeding and widespread nonpalpable purpura for 3 weeks."
+      "A 30 years lady presented with fever, gum bleeding and widespread nonpalpable purpura for 3 weeks.",
+      "Mention two important differential diagnoses.",
+      "How clinical examination will help to differentiate these two conditions?",
+      "Mention the investigations with interpretation to differentiate these two conditions."
      ],
-     "a": "<ul><li>Mention two important differential diagnoses.</li><li>How clinical examination will help to differentiate these two conditions?</li><li>Mention the investigations with interpretation to differentiate these two conditions.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Aplastic anaemia.</li><li>Acute leukaemia.</li></ul></li><li><b>Differences in clinical examination findings:</b><ul><li><b>Aplastic anaemia:</b> No organomegaly, no lymphadenopathy, no bone tenderness.<ul><li><b>Acute leukaemia:</b> Generalized lymphadenopathy, hepatosplenomegaly, patient is toxis, bone tenderness.</li></ul></li></ul></li><li><b>Differences in investigations:</b><ul><li><b>CBC, ESR and PBF:</b><ul><li><b>Aplastic anaemia:</b> Pancytopenia with very high ESR.</li><li><b>Acute leukaemia:</b> Leucocytosis may be present, blast cells.</li><li><b>Bone marrow examination:</b></li><li><b>Aplastic anaemia:</b> Hypocellular bone marrow.</li><li><b>Acute leukaemia:</b> Blast cells.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Aplastic anaemia.</li><li>Acute leukaemia.</li></ul></li><li><b>Differences in clinical examination findings:</b><ul><li><b>Aplastic anaemia:</b> No organomegaly, no lymphadenopathy, no bone tenderness.<ul><li><b>Acute leukaemia:</b> Generalized lymphadenopathy, hepatosplenomegaly, patient is toxis, bone tenderness.</li></ul></li></ul></li><li><b>Differences in investigations:</b><ul><li><b>CBC, ESR and PBF:</b><ul><li><b>Aplastic anaemia:</b> Pancytopenia with very high ESR.</li><li><b>Acute leukaemia:</b> Leucocytosis may be present, blast cells.</li><li><b>Bone marrow examination:</b></li><li><b>Aplastic anaemia:</b> Hypocellular bone marrow.</li><li><b>Acute leukaemia:</b> Blast cells.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0095",
      "q": [
-      "A 25-year-old man presented with fever, gum bleeding & progressive pallor for one month."
+      "A 25-year-old man presented with fever, gum bleeding & progressive pallor for one month.",
+      "What are the differential diagnoses?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you investigate him?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0096",
      "q": [
-      "A 20-year-old young male presented with fever, gum bleeding and progressive pallor for 2 months."
+      "A 20-year-old young male presented with fever, gum bleeding and progressive pallor for 2 months.",
+      "Mention important differential diagnosis with their physical signs of each.",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>Mention important differential diagnosis with their physical signs of each.</li><li>How will you investigate this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0097",
      "q": [
       "A 20 year old female presents with fever, gum bleeding and purpuric spots for 1 month. Write down clinical information you will search.",
       "A 25 year old male presents with fever, gum bleeding and purpuric spots for 1 month. How will you investigate the case?",
-      "An 18 years old boy presented with low grade fever, weakness, anorexia for 2 months. On examination he has purpuric spots in his both legs."
+      "An 18 years old boy presented with low grade fever, weakness, anorexia for 2 months. On examination he has purpuric spots in his both legs.",
+      "Mention two differential diagnoses.",
+      "Mention the outline of treatment of any one of them."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Mention the outline of treatment of any one of them.</li></ul>\n<p>Chapter- 707 Answer</p>\n<ul><li><b>Important D/D with physical signs:</b><ul><li><b>Aplastic anaemia:</b><ul><li>Severe anaemia.</li><li>Purpura and bruises.</li><li>Raised temperature.</li><li>No lymphadenopathy.</li><li>No organomegaly.</li></ul></li><li><b>Acute leukaemia:</b><ul><li>Raised temperature.</li><li>Purpura &amp; bruises.</li><li>Anaemia.</li><li>Bony tenderness.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.</li><li>PBF.</li><li>Bone marrow examination.</li></ul></li></ul>",
+     "a": "<p>Chapter- 707 Answer</p>\n<ul><li><b>Important D/D with physical signs:</b><ul><li><b>Aplastic anaemia:</b><ul><li>Severe anaemia.</li><li>Purpura and bruises.</li><li>Raised temperature.</li><li>No lymphadenopathy.</li><li>No organomegaly.</li></ul></li><li><b>Acute leukaemia:</b><ul><li>Raised temperature.</li><li>Purpura &amp; bruises.</li><li>Anaemia.</li><li>Bony tenderness.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.</li><li>PBF.</li><li>Bone marrow examination.</li></ul></li></ul>",
      "tags": [
       "DU",
       "18Ju",
@@ -1104,9 +1258,11 @@
     {
      "id": "p1-c15-0107",
      "q": [
-      "A 25 years old man diagnosed case of thalassaemia needs frequent blood transfusion with massive splenomegaly."
+      "A 25 years old man diagnosed case of thalassaemia needs frequent blood transfusion with massive splenomegaly.",
+      "How will you prepare the patient for splenectomy?",
+      "How will you treat iron overload in thalassaemia patient?"
      ],
-     "a": "<ul><li>How will you prepare the patient for splenectomy?</li><li>How will you treat iron overload in thalassaemia patient?</li></ul>\n\n<ul><li><b>Preparation for splenectomy:</b><ul><li>All patients should be educated about the risk of infection and the importance of its early recognition and treatment.</li><li>They should be given an information leaflet and should carry a card or bracelet to alert health professionals to their risk of overwhelming infection.</li><li><b>Prophylactic vaccine:</b> 2–3weeks before elective splenectomy.</li><li>A 23-valent unconjugated pneumococcal polysaccharide vaccine repeated every 5 years.</li><li>Meningococcus group C conjugate vaccine.</li><li>Meningococcus group B vaccination in two divided doses if not previously given, administered after group C vaccination.</li><li>Haemophilus influenzae type b (Hib) vaccine, often combined with Men C.</li><li>Meningococcal polysaccharide vaccine (ACWY).</li><li>Influenza vaccine, repeated annually.</li><li>Penicillin V (500 mg) 12 hourly, should be continued.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 357</i></p>\n<ul><li><b>Treatment of iron overload in thalassaemia:</b><ul><li><b>Oral iron chelating agent:</b> Once-daily deferasirox is now standard wherever it is available and economically accessible.</li><li><b>Parenteral iron chelating agent:</b> Elsewhere, desferrioxamine remains the standard chelator. Desferrioxamine is given as an overnight subcutaneous infusion on 5-7 nights each week. Ascorbic acid 200 mg daily is given, as it increases the urinary excretion of iron in response to desferrioxamine.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 343, 344</i></p>",
+     "a": "<ul><li><b>Preparation for splenectomy:</b><ul><li>All patients should be educated about the risk of infection and the importance of its early recognition and treatment.</li><li>They should be given an information leaflet and should carry a card or bracelet to alert health professionals to their risk of overwhelming infection.</li><li><b>Prophylactic vaccine:</b> 2–3weeks before elective splenectomy.</li><li>A 23-valent unconjugated pneumococcal polysaccharide vaccine repeated every 5 years.</li><li>Meningococcus group C conjugate vaccine.</li><li>Meningococcus group B vaccination in two divided doses if not previously given, administered after group C vaccination.</li><li>Haemophilus influenzae type b (Hib) vaccine, often combined with Men C.</li><li>Meningococcal polysaccharide vaccine (ACWY).</li><li>Influenza vaccine, repeated annually.</li><li>Penicillin V (500 mg) 12 hourly, should be continued.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 357</i></p>\n<ul><li><b>Treatment of iron overload in thalassaemia:</b><ul><li><b>Oral iron chelating agent:</b> Once-daily deferasirox is now standard wherever it is available and economically accessible.</li><li><b>Parenteral iron chelating agent:</b> Elsewhere, desferrioxamine remains the standard chelator. Desferrioxamine is given as an overnight subcutaneous infusion on 5-7 nights each week. Ascorbic acid 200 mg daily is given, as it increases the urinary excretion of iron in response to desferrioxamine.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 343, 344</i></p>",
      "tags": [],
      "topics": [
       "P1-blood-transfusion"
@@ -1115,23 +1271,29 @@
     {
      "id": "p1-c15-0108",
      "q": [
-      "A 15-year-old boy presents with easy fatigability, weakness and pallor for 4 years. Examination reveals moderate anaemia, mild jaundice and splenomegaly."
+      "A 15-year-old boy presents with easy fatigability, weakness and pallor for 4 years. Examination reveals moderate anaemia, mild jaundice and splenomegaly.",
+      "How will you investigate him?",
+      "Give a management plan."
      ],
-     "a": "<ul><li>How will you investigate him?</li><li>Give a management plan.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Preparation for splenectomy:</b><ul><li>All patients should be educated about the risk of infection and the importance of its early recognition and treatment.</li><li>They should be given an information leaflet and should carry a card or bracelet to alert health professionals to their risk of overwhelming infection.</li><li><b>Prophylactic vaccine:</b> 2–3weeks before elective splenectomy.</li><li>A 23-valent unconjugated pneumococcal polysaccharide vaccine repeated every 5 years.</li><li>Meningococcus group C conjugate vaccine.</li><li>Meningococcus group B vaccination in two divided doses if not previously given, administered after group C vaccination.</li><li>Haemophilus influenzae type b (Hib) vaccine, often combined with Men C.</li><li>Meningococcal polysaccharide vaccine (ACWY).</li><li>Influenza vaccine, repeated annually.</li><li>Penicillin V (500 mg) 12 hourly, should be continued.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 357</i></p>\n<ul><li><b>Treatment of iron overload in thalassaemia:</b><ul><li><b>Oral iron chelating agent:</b> Once-daily deferasirox is now standard wherever it is available and economically accessible.</li><li><b>Parenteral iron chelating agent:</b> Elsewhere, desferrioxamine remains the standard chelator. Desferrioxamine is given as an overnight subcutaneous infusion on 5-7 nights each week. Ascorbic acid 200 mg daily is given, as it increases the urinary excretion of iron in response to desferrioxamine.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 343, 344</i></p>",
      "tags": [
       "DU",
       "20N"
      ],
      "topics": [
       "P1-jaundice"
-     ]
+     ],
+     "see": "p1-c15-0107"
     },
     {
      "id": "p1-c15-0109",
      "q": [
-      "A 16 years boy presents in the medicine ward with generalized weakness & palpitation. He has history of multiple blood transfusions since early childhood. On examination he is severely anaemic, mildly icteric & has huge hepatosplenomegaly."
+      "A 16 years boy presents in the medicine ward with generalized weakness & palpitation. He has history of multiple blood transfusions since early childhood. On examination he is severely anaemic, mildly icteric & has huge hepatosplenomegaly.",
+      "What is the most likely diagnosis?",
+      "What are the investigations with expected findings to establish the diagnosis?",
+      "Write down the possible complications & how will you prevent this?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What are the investigations with expected findings to establish the diagnosis?</li><li>Write down the possible complications &amp; how will you prevent this?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Thalassaemia.</li><li><b>Investigations with interpretation:</b> Please see above.</li><li><b>Complications &amp; prevention:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Thalassaemia.</li><li><b>Investigations with interpretation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Complications &amp; prevention:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-blood-transfusion",
@@ -1143,7 +1305,7 @@
      "q": [
       "A 20 year old boy was admitted in medicine unit with history of repeated blood transfusion. He is anaemic."
      ],
-     "a": "<ul><li>What investigations you like to do to reach the diagnosis?</li><li>Mention the complications that may develop due to repeated blood transfusion. Answer</li><li><b>Investigations:</b> Please see above.</li><li><b>Complications of repeated blood transfusion:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What investigations you like to do to reach the diagnosis?</li><li>Mention the complications that may develop due to repeated blood transfusion. Answer</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0109\" href=\"#\">See the answer: A 16 years boy presents in the medicine ward with generalized weakness &amp; palpit…</a></li><li><b>Complications of repeated blood transfusion:</b> <a data-see=\"p1-c15-0106\" href=\"#\">See the answer: Mention the complications that may develop due to repeated blood transfusion.</a></li></ul>",
      "tags": [
       "DU",
       "10J"
@@ -1251,9 +1413,12 @@
     {
      "id": "p1-c15-0119",
      "q": [
-      "A young girl presented with severe anaemia with gum bleeding for 10 days."
+      "A young girl presented with severe anaemia with gum bleeding for 10 days.",
+      "Write down 3 important differential diagnoses.",
+      "Mention other clinical findings you will look for diagnosis.",
+      "How will you establish your diagnosis?"
      ],
-     "a": "<ul><li>Write down 3 important differential diagnoses.</li><li>Mention other clinical findings you will look for diagnosis.</li><li>How will you establish your diagnosis?</li></ul>\n\n<ul><li><b>3 D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>Hypersplenism.</li></ul></li><li><b>Other clinical findings:</b><ul><li>Raised temperature.<ul><li>Purpura, bruise.</li><li>Lymphadenopathy.</li><li>Bony tenderness.</li><li>Hepatosplenomegaly.</li></ul></li></ul></li><li><b>Establishment of diagnosis:</b> By following investigations –<ul><li>CBC with ESR.<ul><li>PBF.</li><li>Bone marrow examination.</li></ul></li></ul></li></ul>\n<p>Acute leukaemia</p>",
+     "a": "<ul><li><b>3 D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>Hypersplenism.</li></ul></li><li><b>Other clinical findings:</b><ul><li>Raised temperature.<ul><li>Purpura, bruise.</li><li>Lymphadenopathy.</li><li>Bony tenderness.</li><li>Hepatosplenomegaly.</li></ul></li></ul></li><li><b>Establishment of diagnosis:</b> By following investigations –<ul><li>CBC with ESR.<ul><li>PBF.</li><li>Bone marrow examination.</li></ul></li></ul></li></ul>\n<p>Acute leukaemia</p>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1366,34 +1531,44 @@
     {
      "id": "p1-c15-0129",
      "q": [
-      "An 18 years old boy presented with fever for 25 days along with weakness, palpitation, dizziness and gum bleeding."
+      "An 18 years old boy presented with fever for 25 days along with weakness, palpitation, dizziness and gum bleeding.",
+      "What are the possibilities?",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you investigate this patient?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-leukaemia"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0130",
      "q": [
-      "A 25 year old lady presents with fever and gum bleeding for two weeks. On examination, she is severely anaemic."
+      "A 25 year old lady presents with fever and gum bleeding for two weeks. On examination, she is severely anaemic.",
+      "Mention two important differential diagnoses.",
+      "Mention other findings that you would expect during physical examination.",
+      "Write down investigations along with expected findings in this case."
      ],
-     "a": "<ul><li>Mention two important differential diagnoses.</li><li>Mention other findings that you would expect during physical examination.</li><li>Write down investigations along with expected findings in this case.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "24M"
      ],
      "topics": [
       "P1-leukaemia"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0131",
      "q": [
-      "A 20 years old girl presented with severe anaemia and gum bleeding for 10 days."
+      "A 20 years old girl presented with severe anaemia and gum bleeding for 10 days.",
+      "What are the differential diagnoses?",
+      "Mention other physical findings that you look for during her clinical examination.",
+      "How will you establish your diagnosis?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Mention other physical findings that you look for during her clinical examination.</li><li>How will you establish your diagnosis?</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li></ul></li><li><b>Other physical findings to be looked for:</b><ul><li>Temperature.<ul><li>Bony tenderness.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul></li><li><b>Establishment of diagnosis:</b><ul><li><b>Complete blood count with PBF:</b><ul><li><b>Acute leukaemia:</b> Leucocytosis with immature WBC especially blast cells, low haemoglobin, low platelet count.</li><li><b>Aplastic anaemia:</b> Pancytopenia.</li><li><b>ESR:</b> Raised in leukaemia, markedly raised in aplastic anaemia.</li><li><b>Bone marrow examination:</b></li><li><b>Acute leukaemia:</b> Hypercellular with increased blast cells.</li><li><b>Aplastic anaemia:</b> Hypocellular.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li></ul></li><li><b>Other physical findings to be looked for:</b><ul><li>Temperature.<ul><li>Bony tenderness.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul></li><li><b>Establishment of diagnosis:</b><ul><li><b>Complete blood count with PBF:</b><ul><li><b>Acute leukaemia:</b> Leucocytosis with immature WBC especially blast cells, low haemoglobin, low platelet count.</li><li><b>Aplastic anaemia:</b> Pancytopenia.</li><li><b>ESR:</b> Raised in leukaemia, markedly raised in aplastic anaemia.</li><li><b>Bone marrow examination:</b></li><li><b>Acute leukaemia:</b> Hypercellular with increased blast cells.</li><li><b>Aplastic anaemia:</b> Hypocellular.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1402,9 +1577,12 @@
     {
      "id": "p1-c15-0132",
      "q": [
-      "A 35-years-old man presented with high grade fever, weakness, tiredness and some red spots in his legs for 2 weeks."
+      "A 35-years-old man presented with high grade fever, weakness, tiredness and some red spots in his legs for 2 weeks.",
+      "Mention 2 differential diagnoses.",
+      "How will you differentiate them clinically?",
+      "What investigations will you prefer for your differentials?"
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>How will you differentiate them clinically?</li><li>What investigations will you prefer for your differentials?</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li></ul></li><li><b>Differences:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li></ul></li><li><b>Differences:</b> <a data-see=\"p1-c15-0142\" href=\"#\">See the answer: What are the differences between AML &amp; ALL?</a></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0109\" href=\"#\">See the answer: A 16 years boy presents in the medicine ward with generalized weakness &amp; palpit…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1415,21 +1593,25 @@
      "q": [
       "A 20 years old female presented with fever for 2 weeks and purpura for 1 week. On examination she is moderately anaemic and having sternal tenderness with splenomegaly. How would you investigate her?"
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li></ul></li><li><b>Differences:</b> <a data-see=\"p1-c15-0142\" href=\"#\">See the answer: What are the differences between AML &amp; ALL?</a></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0132\" href=\"#\">See the answer: A 35-years-old man presented with high grade fever, weakness, tiredness and som…</a></li></ul>",
      "tags": [
       "DU",
       "18J"
      ],
      "topics": [
       "P1-leukaemia"
-     ]
+     ],
+     "see": "p1-c15-0132"
     },
     {
      "id": "p1-c15-0134",
      "q": [
-      "A 19 years male presented with fever, purpura, bony tenderness and generalized lymphadenopathy."
+      "A 19 years male presented with fever, purpura, bony tenderness and generalized lymphadenopathy.",
+      "What is the probable diagnosis?",
+      "How will you investigate the patient with findings?",
+      "What is the management protocol?"
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>How will you investigate the patient with findings?</li><li>What is the management protocol?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Acute leukaemia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management protocol:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Acute leukaemia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0132\" href=\"#\">See the answer: A 35-years-old man presented with high grade fever, weakness, tiredness and som…</a></li><li><b>Management protocol:</b> <a data-see=\"p1-c15-0141\" href=\"#\">See the answer: A 19 years boy presented with fever, purpura, bony tenderness, &amp; generalized ly…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1438,9 +1620,12 @@
     {
      "id": "p1-c15-0135",
      "q": [
-      "A 25 years old male patient came to your ward with the complaints of fever and gum bleeding for two weeks. On examination the patient was severely anaemic. On palpation of abdomen there was hepatosplenomegaly."
+      "A 25 years old male patient came to your ward with the complaints of fever and gum bleeding for two weeks. On examination the patient was severely anaemic. On palpation of abdomen there was hepatosplenomegaly.",
+      "What is the most likely diagnosis?",
+      "Mention three important investigations you want to perform in this case.",
+      "Name five drugs that is used for specific treatment of this case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention three important investigations you want to perform in this case.</li><li>Name five drugs that is used for specific treatment of this case.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute leukaemia.</li><li><b>Three important investigations:</b><ul><li>Complete blood count with ESR.</li><li>Peripheral blood film (PBF).</li><li>Bone marrow examination.</li></ul></li><li><b>Five drugs for specific treatment:</b><ul><li>Vincristine (IV).<ul><li>Prednisolone (oral).</li><li>L-asparaginase (IM).</li><li>Daunorubicin (IV).</li><li>Methotrexate (intrathecal).</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Acute leukaemia.</li><li><b>Three important investigations:</b><ul><li>Complete blood count with ESR.</li><li>Peripheral blood film (PBF).</li><li>Bone marrow examination.</li></ul></li><li><b>Five drugs for specific treatment:</b><ul><li>Vincristine (IV).<ul><li>Prednisolone (oral).</li><li>L-asparaginase (IM).</li><li>Daunorubicin (IV).</li><li>Methotrexate (intrathecal).</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia",
@@ -1452,7 +1637,7 @@
      "q": [
       "A young boy of 16 years admitted in the medicine ward with the history of high fever, gum bleeding and generalized lymphadenopathy."
      ],
-     "a": "<ul><li>What is the most likely diagnosis with differentials?</li><li>Write down two important investigations with expected findings.</li><li>Outline the treatment plan of this patient.</li><li><b>Most likely diagnosis:</b> Acute lymphoblastic leukaemia.</li></ul>\n<p>D/D: Acute myeloid leukaemia.</p>\n<ul><li><b>Investigations with findings:</b> Please see above.</li><li><b>Treatment plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis with differentials?</li><li>Write down two important investigations with expected findings.</li><li>Outline the treatment plan of this patient.</li><li><b>Most likely diagnosis:</b> Acute lymphoblastic leukaemia.</li></ul>\n<p>D/D: Acute myeloid leukaemia.</p>\n<ul><li><b>Investigations with findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1489,7 +1674,7 @@
       "Outline the clinical features, investigation, blood picture of ALL & principles of treatment of ALL.",
       "Which drugs may be used for remission induction?"
      ],
-     "a": "<p>Management of acute lymphoblastic leukaemia (ALL):</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Symptoms:</b> Please see above – as AML.</li><li><b>Signs:</b> Please see above – as AML.</li></ul>\n<p><b>Laboratory diagnosis of ALL:</b></p>\n<ul><li><b>Blood count:</b><ul><li><b>Hb%:</b> Reduced.</li><li><b>WBC:</b> Usually raised, sometimes low.</li><li><b>Platelets:</b> Low.</li></ul></li><li><b>Peripheral blood film:</b> Blast cells almost invariably seen, lineage identified morphologically. Smear cells are present in ALL.</li><li><b>Bone marrow:</b> Hypercellular bone marrow with blast cells and reduced megakaryopoiesis.</li></ul>\n<p><b>Treatment of ALL:</b></p>\n<ul><li><b>Supportive therapy:</b><ul><li>Blood transfusion.</li><li>Platelet transfusion.</li><li>Control of infection.</li></ul></li><li><b>Chemotherapy:</b></li></ul>\n<p><b>Remission induction:</b></p>\n<ul><li>Vincristine (IV)</li><li>Prednisolone (oral).</li><li>L-asparaginase (IM).</li><li>Daunorubicin (IV).</li><li>Methotrexate (intrathecal).</li><li>Imatinib (oral)*.</li></ul>\n<p><b>Remission consolidation:</b></p>\n<ul><li>Daunorubicin (IV).</li><li>Cytarabine (IV).</li><li>Etoposide (IV).</li><li>Methotrexate (IV).</li><li>Imatinib (oral)*.</li></ul>\n<p><b>Remission maintenance:</b></p>\n<ul><li>Prednisolone (oral)</li><li>Vincristine (IV)</li><li>Mercaptopurine (oral)</li><li>Methotrexate (oral).</li><li>Imatinib (oral)*.</li></ul>\n<p><b>Note:</b> *If Philadelphia chromosome positive.</p>\n<p><b>Relapse:</b></p>\n<ul><li>Fludarabine</li><li>Cytarabine</li><li>Idarubicin</li><li>Allogeneic haematopoietic stem cell transplantation.</li></ul>",
+     "a": "<p>Management of acute lymphoblastic leukaemia (ALL):</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Symptoms:</b> <a data-see=\"p1-c15-0164\" href=\"#\">See the answer: What are the systemic B-symptoms?</a>– as AML.</li><li><b>Signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>– as AML.</li></ul>\n<p><b>Laboratory diagnosis of ALL:</b></p>\n<ul><li><b>Blood count:</b><ul><li><b>Hb%:</b> Reduced.</li><li><b>WBC:</b> Usually raised, sometimes low.</li><li><b>Platelets:</b> Low.</li></ul></li><li><b>Peripheral blood film:</b> Blast cells almost invariably seen, lineage identified morphologically. Smear cells are present in ALL.</li><li><b>Bone marrow:</b> Hypercellular bone marrow with blast cells and reduced megakaryopoiesis.</li></ul>\n<p><b>Treatment of ALL:</b></p>\n<ul><li><b>Supportive therapy:</b><ul><li>Blood transfusion.</li><li>Platelet transfusion.</li><li>Control of infection.</li></ul></li><li><b>Chemotherapy:</b></li></ul>\n<p><b>Remission induction:</b></p>\n<ul><li>Vincristine (IV)</li><li>Prednisolone (oral).</li><li>L-asparaginase (IM).</li><li>Daunorubicin (IV).</li><li>Methotrexate (intrathecal).</li><li>Imatinib (oral)*.</li></ul>\n<p><b>Remission consolidation:</b></p>\n<ul><li>Daunorubicin (IV).</li><li>Cytarabine (IV).</li><li>Etoposide (IV).</li><li>Methotrexate (IV).</li><li>Imatinib (oral)*.</li></ul>\n<p><b>Remission maintenance:</b></p>\n<ul><li>Prednisolone (oral)</li><li>Vincristine (IV)</li><li>Mercaptopurine (oral)</li><li>Methotrexate (oral).</li><li>Imatinib (oral)*.</li></ul>\n<p><b>Note:</b> *If Philadelphia chromosome positive.</p>\n<p><b>Relapse:</b></p>\n<ul><li>Fludarabine</li><li>Cytarabine</li><li>Idarubicin</li><li>Allogeneic haematopoietic stem cell transplantation.</li></ul>",
      "tags": [
       "DU",
       "11J"
@@ -1512,9 +1697,12 @@
     {
      "id": "p1-c15-0141",
      "q": [
-      "A 19 years boy presented with fever, purpura, bony tenderness, & generalized lymphadenopathy."
+      "A 19 years boy presented with fever, purpura, bony tenderness, & generalized lymphadenopathy.",
+      "What is your probable diagnosis?",
+      "How will you investigate the patient?",
+      "What is the management protocol?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How will you investigate the patient?</li><li>What is the management protocol?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Acute lymphoblastic leukaemia (ALL).</li><li><b>Investigation:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Acute lymphoblastic leukaemia (ALL).</li><li><b>Investigation:</b> <a data-see=\"p1-c15-0093\" href=\"#\">See the answer: A 45 years male patient admitted with severe anaemia without organomegaly. His…</a></li><li><b>Management:</b> <a data-see=\"p1-c15-0134\" href=\"#\">See the answer: A 19 years male presented with fever, purpura, bony tenderness and generalized…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1618,9 +1806,11 @@
     {
      "id": "p1-c15-0150",
      "q": [
-      "A 50-year-old man presented with anaemia and huge splenomegaly."
+      "A 50-year-old man presented with anaemia and huge splenomegaly.",
+      "Write 03 important D/D. Enumerate the lab findings of a case of CML.",
+      "How will you treat a case of CML?"
      ],
-     "a": "<ul><li>Write 03 important D/D. Enumerate the lab findings of a case of CML.</li><li>How will you treat a case of CML?</li></ul>\n\n<ul><li><b>3 important D/D:</b><ul><li>CML.</li><li>Kala-azar.</li><li>Myelofibrosis.</li></ul></li></ul>\n<p><b>Lab findings of CML:</b> Please see above.</p>\n<ul><li><b>Treatment of CML:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>3 important D/D:</b><ul><li>CML.</li><li>Kala-azar.</li><li>Myelofibrosis.</li></ul></li></ul>\n<p><b>Lab findings of CML:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Treatment of CML:</b> <a data-see=\"p1-c15-0144\" href=\"#\">See the answer: What clinical &amp; laboratory findings would help you to make a diagnosis of CGL?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1631,7 +1821,7 @@
      "q": [
       "A 45 years old school teacher from Hobigonj came to you with the complaints of generalized weakness, anorexia, abdominal fullness and feeling of a lump in the left upper abdomen for the last 6 months. On examination you found moderate anaemia, huge splenomegaly, hepatomegaly but no ascites or no lymphadenopathy was found. On investigations CBC shows TC- 2,60,000/cmm, DC- neutrophil 40%, lymphocyte 25%, myelocyte 15%, metamyelocyte 10%, blast cell 5%, Hb%- 8 gm/dl, platelet count 6,00,000/cmm."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are clinical phases of this disease? In which phase your patient is in?</li><li>What cytogenetic abnormality the patient might have?</li><li>What is the first line drug therapy for this patient? Answer</li><li><b>Diagnosis:</b> CML.</li><li><b>Clinical phases:</b> Please see above.</li></ul>\n<p>Patient in stage: In chronic stage.</p>\n<ul><li><b>Cytogenetic abnormality:</b> Presence of Philadelphia chromosome.</li><li><b>First line therapy:</b> Tyrosine kinase inhibitors <i>e.g.</i> imatinib, nilotinib, dasatinib.</li></ul>",
+     "a": "<ul><li>What is your diagnosis?</li><li>What are clinical phases of this disease? In which phase your patient is in?</li><li>What cytogenetic abnormality the patient might have?</li><li>What is the first line drug therapy for this patient? Answer</li><li><b>Diagnosis:</b> CML.</li><li><b>Clinical phases:</b> <a data-see=\"p1-c15-0143\" href=\"#\">See the answer: What are the clinical phases of chronic myeloid leukaemia?</a></li></ul>\n<p>Patient in stage: In chronic stage.</p>\n<ul><li><b>Cytogenetic abnormality:</b> Presence of Philadelphia chromosome.</li><li><b>First line therapy:</b> Tyrosine kinase inhibitors <i>e.g.</i> imatinib, nilotinib, dasatinib.</li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia",
@@ -1641,9 +1831,12 @@
     {
      "id": "p1-c15-0152",
      "q": [
-      "A 45 year old male presented with the history of fever, anaemia and hepatosplenomegaly."
+      "A 45 year old male presented with the history of fever, anaemia and hepatosplenomegaly.",
+      "Write down five important causes of the above condition.",
+      "What is the blood and bone marrow picture of CML?",
+      "Write down five important complications of CML?"
      ],
-     "a": "<ul><li>Write down five important causes of the above condition.</li><li>What is the blood and bone marrow picture of CML?</li><li>Write down five important complications of CML?</li></ul>\n\n<ul><li><b>5 important causes:</b><ul><li>Leukaemia.</li><li>Lymphoma.</li><li>Chronic malaria.</li><li>Kala-azar.</li><li>Myelofibrosis.</li></ul></li><li><b>Blood and bone marrow picture of CML:</b> Please see above.</li><li><b>5 important complications of CML:</b><ul><li>Blast crisis.</li><li>Hypersplenism.</li><li>Splenic infarction.</li><li>Infection.</li><li>Transformation to other myeloproliferative disorders.</li></ul></li></ul>",
+     "a": "<ul><li><b>5 important causes:</b><ul><li>Leukaemia.</li><li>Lymphoma.</li><li>Chronic malaria.</li><li>Kala-azar.</li><li>Myelofibrosis.</li></ul></li><li><b>Blood and bone marrow picture of CML:</b> <a data-see=\"p1-c15-0088\" href=\"#\">See the answer: A 20 years old female presented with progressive weakness, pallor and gum bleed…</a></li><li><b>5 important complications of CML:</b><ul><li>Blast crisis.</li><li>Hypersplenism.</li><li>Splenic infarction.</li><li>Infection.</li><li>Transformation to other myeloproliferative disorders.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia",
@@ -1653,9 +1846,12 @@
     {
      "id": "p1-c15-0153",
      "q": [
-      "A 50 years old man presented with anaemia and huge splenomegaly."
+      "A 50 years old man presented with anaemia and huge splenomegaly.",
+      "Write down three important differential diagnoses.",
+      "Write down the laboratory findings of CML.",
+      "Write down the treatment options of CML."
      ],
-     "a": "<ul><li>Write down three important differential diagnoses.</li><li>Write down the laboratory findings of CML.</li><li>Write down the treatment options of CML.</li></ul>\n\n<ul><li><b>3 important D/D:</b><ul><li>CML.</li><li>Kala-azar.</li><li>Myelofibrosis.</li></ul></li><li><b>Laboratory findings of CML:</b> Please see above.</li><li><b>Treatment of CML:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>3 important D/D:</b><ul><li>CML.</li><li>Kala-azar.</li><li>Myelofibrosis.</li></ul></li><li><b>Laboratory findings of CML:</b> <a data-see=\"p1-c15-0144\" href=\"#\">See the answer: What clinical &amp; laboratory findings would help you to make a diagnosis of CGL?</a></li><li><b>Treatment of CML:</b> <a data-see=\"p1-c15-0144\" href=\"#\">See the answer: What clinical &amp; laboratory findings would help you to make a diagnosis of CGL?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1664,9 +1860,13 @@
     {
      "id": "p1-c15-0154",
      "q": [
-      "A 35 years female presented with anaemia & huge splenomegaly."
+      "A 35 years female presented with anaemia & huge splenomegaly.",
+      "Write down 4 important differential diagnoses.",
+      "What other clinical & laboratory findings would help you to make a diagnosis of CGL in such a case?",
+      "What do you mean by blastic crisis?",
+      "Mention 3 drugs that may be used in the treatment."
      ],
-     "a": "<ul><li>Write down 4 important differential diagnoses.</li><li>What other clinical &amp; laboratory findings would help you to make a diagnosis of CGL in such a case?</li><li>What do you mean by blastic crisis?</li><li>Mention 3 drugs that may be used in the treatment.</li></ul>\n\n<ul><li><b>4 differential diagnoses:</b><ul><li>Chronic malaria.</li><li>Chronic kala-azar.</li><li>Chronic myeloid leukaemia (CML).</li><li>Congenital haemolytic anaemia.</li><li>CLD with portal hypertension.</li><li>Myelofibrosis.</li></ul></li><li><b>Clinical &amp; laboratory findings to make diagnosis of CGL:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>4 differential diagnoses:</b><ul><li>Chronic malaria.</li><li>Chronic kala-azar.</li><li>Chronic myeloid leukaemia (CML).</li><li>Congenital haemolytic anaemia.</li><li>CLD with portal hypertension.</li><li>Myelofibrosis.</li></ul></li><li><b>Clinical &amp; laboratory findings to make diagnosis of CGL:</b> <a data-see=\"p1-c15-0144\" href=\"#\">See the answer: What clinical &amp; laboratory findings would help you to make a diagnosis of CGL?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1675,21 +1875,27 @@
     {
      "id": "p1-c15-0155",
      "q": [
-      "A young man has come to you with the complaints of fever for 3 months. He has huge hepatosplenomegaly."
+      "A young man has come to you with the complaints of fever for 3 months. He has huge hepatosplenomegaly.",
+      "What are the differential diagnoses?",
+      "Make a checklist of relevant questions you would ask the patient.",
+      "Mention the probable other clinical signs according to your differential diagnoses."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Make a checklist of relevant questions you would ask the patient.</li><li>Mention the probable other clinical signs according to your differential diagnoses.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-leukaemia",
       "P1-hepatosplenomegaly"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0156",
      "q": [
-      "A 35 years old male patient presented with fatigue, fever and weight loss for last 6 months. On examination he had splenomegaly."
+      "A 35 years old male patient presented with fatigue, fever and weight loss for last 6 months. On examination he had splenomegaly.",
+      "What are your differential diagnoses?",
+      "How would you approach to diagnose him?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How would you approach to diagnose him?</li></ul>\n\n<p>Differential diagnoses:</p>\n<ul><li>Kala-azar.</li><li>Malaria.</li><li>CML (Chronic myeloid leukaemia).</li><li>Disseminated TB.</li><li>Myelofibrosis.</li></ul>\n<p><b>Check list of relevant questions:</b></p>\n<ul><li><b>Intensity:</b> Low grade or high grade.</li><li><b>Character:</b> Continued, intermittent or remittent.</li><li><b>Diurnal variation:</b> Evening rise of temperature in tuberculosis.</li><li><b>Associated symptoms:</b><ul><li>Chills &amp; rigor in malaria.</li><li>Unconsciousness in cerebral malaria.</li><li>Night sweats in lymphoma, TB <i>etc.</i></li><li>Chronic cough with sputum production in tuberculosis.</li><li>Purpura &amp; bleeding manifestations in leukaemia &amp; aplastic anaemia.</li><li>Tiredness and palpitation (features of anaemia) in aplastic anaemia &amp; leukaemia.</li></ul></li><li><b>Releiving factors:</b> Whether it is subsided by taking paracetamol.</li><li><b>Contact history:</b> Contact with the patient of tuberculosis.</li><li><b>Weight loss:</b> In TB, kala-azar, leukaemia, lymphoma.</li><li><b>Residence &amp; traveling history:</b> For malaria &amp; kala-azar.</li></ul>\n<p><b>Positive clinical findings according to D/D:</b></p>\n<ul><li><b>Kala-azar:</b><ul><li>Anaemia.</li><li>Blackening of skin.</li><li>Splenomegaly.</li><li>Hepatomegaly.</li><li>Weight loss.</li></ul></li><li><b>Malaria:</b><ul><li>Anaemia.</li><li>Jaundice.</li><li>Hepatosplenomegaly.</li></ul></li><li><b>Tuberculosis:</b><ul><li>Patient may be cachectic.</li><li>Lymphadenopathy.</li><li>Features of pleural effusion.</li></ul></li><li><b>Leukaemia:</b><ul><li>Anaemia.</li><li>Purpura &amp; bruise.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li><li>Bony tenderness.</li></ul></li><li><b>Lymphoma:</b><ul><li>Anaemia.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul>",
+     "a": "<p>Differential diagnoses:</p>\n<ul><li>Kala-azar.</li><li>Malaria.</li><li>CML (Chronic myeloid leukaemia).</li><li>Disseminated TB.</li><li>Myelofibrosis.</li></ul>\n<p><b>Check list of relevant questions:</b></p>\n<ul><li><b>Intensity:</b> Low grade or high grade.</li><li><b>Character:</b> Continued, intermittent or remittent.</li><li><b>Diurnal variation:</b> Evening rise of temperature in tuberculosis.</li><li><b>Associated symptoms:</b><ul><li>Chills &amp; rigor in malaria.</li><li>Unconsciousness in cerebral malaria.</li><li>Night sweats in lymphoma, TB <i>etc.</i></li><li>Chronic cough with sputum production in tuberculosis.</li><li>Purpura &amp; bleeding manifestations in leukaemia &amp; aplastic anaemia.</li><li>Tiredness and palpitation (features of anaemia) in aplastic anaemia &amp; leukaemia.</li></ul></li><li><b>Releiving factors:</b> Whether it is subsided by taking paracetamol.</li><li><b>Contact history:</b> Contact with the patient of tuberculosis.</li><li><b>Weight loss:</b> In TB, kala-azar, leukaemia, lymphoma.</li><li><b>Residence &amp; traveling history:</b> For malaria &amp; kala-azar.</li></ul>\n<p><b>Positive clinical findings according to D/D:</b></p>\n<ul><li><b>Kala-azar:</b><ul><li>Anaemia.</li><li>Blackening of skin.</li><li>Splenomegaly.</li><li>Hepatomegaly.</li><li>Weight loss.</li></ul></li><li><b>Malaria:</b><ul><li>Anaemia.</li><li>Jaundice.</li><li>Hepatosplenomegaly.</li></ul></li><li><b>Tuberculosis:</b><ul><li>Patient may be cachectic.</li><li>Lymphadenopathy.</li><li>Features of pleural effusion.</li></ul></li><li><b>Leukaemia:</b><ul><li>Anaemia.</li><li>Purpura &amp; bruise.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li><li>Bony tenderness.</li></ul></li><li><b>Lymphoma:</b><ul><li>Anaemia.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1710,9 +1916,12 @@
     {
      "id": "p1-c15-0158",
      "q": [
-      "A 65 years old man has come to you with complaints of painless generalized lymphadenopathy. He is moderately anaemic & also complained night sweating."
+      "A 65 years old man has come to you with complaints of painless generalized lymphadenopathy. He is moderately anaemic & also complained night sweating.",
+      "What is your most likely diagnosis?",
+      "Write down the 3 D/D.",
+      "Write down the blood picture of your initial diagnosis?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Write down the 3 D/D.</li><li>Write down the blood picture of your initial diagnosis?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CLL.</li><li><b>3 D/D:</b><ul><li>Lymphoma (non-Hodgkin’s lymphoma).</li><li>Disseminated tuberculosis.</li></ul></li><li><b>Blood picture:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CLL.</li><li><b>3 D/D:</b><ul><li>Lymphoma (non-Hodgkin’s lymphoma).</li><li>Disseminated tuberculosis.</li></ul></li><li><b>Blood picture:</b> <a data-see=\"p1-c15-0152\" href=\"#\">See the answer: A 45 year old male presented with the history of fever, anaemia and hepatosplen…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-leukaemia"
@@ -1818,7 +2027,7 @@
      "q": [
       "A 20 years old boy presents with painless, rubbery, discrete cervical lymphadenopathy arouses the suspicion of Hodgkin's lymphoma."
      ],
-     "a": "<ul><li>What investigations you will advice for staging &amp; to reach diagnosis?</li><li>Name the modalities of treatment used.</li><li>Name 4 chemotherapeutic agents used to treat Hodgkin's lymphoma. Answer</li><li><b>Investigations:</b></li></ul>\n<p>⋄ To confirm diagnosis: Lymph node biopsy.</p>\n<p>⋄ For staging: CT-scan of chest, abdomen, pelvis.</p>\n<ul><li><b>Modalities of treatment:</b> Please see above.</li><li><b>4 chemotherapeutic agents:</b> Please see above.</li></ul>\n<p>Non-Hodgkin's lymphoma (NHL)</p>",
+     "a": "<ul><li>What investigations you will advice for staging &amp; to reach diagnosis?</li><li>Name the modalities of treatment used.</li><li>Name 4 chemotherapeutic agents used to treat Hodgkin's lymphoma. Answer</li><li><b>Investigations:</b></li></ul>\n<p>⋄ To confirm diagnosis: Lymph node biopsy.</p>\n<p>⋄ For staging: CT-scan of chest, abdomen, pelvis.</p>\n<ul><li><b>Modalities of treatment:</b> <a data-see=\"p1-c15-0163\" href=\"#\">See the answer: Discuss the diagnosis and management of Hodgkin's disease.</a></li><li><b>4 chemotherapeutic agents:</b> <a data-see=\"p1-c15-0163\" href=\"#\">See the answer: Discuss the diagnosis and management of Hodgkin's disease.</a></li></ul>\n<p>Non-Hodgkin's lymphoma (NHL)</p>",
      "tags": [],
      "topics": []
     },
@@ -1970,9 +2179,12 @@
     {
      "id": "p1-c15-0182",
      "q": [
-      "A 68 years old male presented with fatigue, recurrent fever and severe low back pain. He has history of headache, dizziness, polyuria and increased thirst. His Hb- 6 gm/dl, ESR- 110 mm in 1st hr."
+      "A 68 years old male presented with fatigue, recurrent fever and severe low back pain. He has history of headache, dizziness, polyuria and increased thirst. His Hb- 6 gm/dl, ESR- 110 mm in 1st hr.",
+      "What is your provisional diagnosis?",
+      "Mention the relevant investigations.",
+      "What will be the immediate management?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the relevant investigations.</li><li>What will be the immediate management?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Multiple myeloma.</li><li><b>Relevant investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Multiple myeloma.</li><li><b>Relevant investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c15-0176\" href=\"#\">See the answer: Give the clinical features and investigations of multiple myeloma.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain",
@@ -1983,9 +2195,11 @@
     {
      "id": "p1-c15-0183",
      "q": [
-      "A 60 year old man presented with severe anaemia with generalized bodyache."
+      "A 60 year old man presented with severe anaemia with generalized bodyache.",
+      "What are the possible causes?",
+      "State the management of multiple myeloma."
      ],
-     "a": "<ul><li>What are the possible causes?</li><li>State the management of multiple myeloma.</li></ul>\n\n<ul><li><b>Possible causes:</b><ul><li>Multiple myeloma.</li><li>Renal osteodystrophy.</li></ul></li><li><b>Management of multiple myeloma:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible causes:</b><ul><li>Multiple myeloma.</li><li>Renal osteodystrophy.</li></ul></li><li><b>Management of multiple myeloma:</b> <a data-see=\"p1-c15-0176\" href=\"#\">See the answer: Give the clinical features and investigations of multiple myeloma.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-multiple-myeloma"
@@ -1994,9 +2208,12 @@
     {
      "id": "p1-c15-0184",
      "q": [
-      "A 70 years female having low back pain for 1 year admitted with fracture neck of right femur following fall. Her haemoglobin was 7 gm/dl."
+      "A 70 years female having low back pain for 1 year admitted with fracture neck of right femur following fall. Her haemoglobin was 7 gm/dl.",
+      "Mention 2 differential diagnoses.",
+      "What clinical clues you will search for your differential diagnoses?",
+      "Write down relevant investigations to reach your diagnosis."
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>What clinical clues you will search for your differential diagnoses?</li><li>Write down relevant investigations to reach your diagnosis.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Multiple myeloma.</li><li>Renal osteodystrophy.</li></ul></li><li><b>Clinical clues:</b> Please see above (also see clinical features of CKD in the respective chapter).</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Multiple myeloma.</li><li>Renal osteodystrophy.</li></ul></li><li><b>Clinical clues:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>(also see clinical features of CKD in the respective chapter).</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0182\" href=\"#\">See the answer: A 68 years old male presented with fatigue, recurrent fever and severe low back…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain",
@@ -2008,7 +2225,7 @@
      "q": [
       "A 70 year old man presents with severe body ache, generalized weakness and easy fatigability for 2 months. Full blood count reveals Hb- 6.7 gm/dl, total white cell count- 3,100/cmm, neutrophil- 65%, lymphocyte- 33%, eosinophil- 2%, platelet- 80,000/cmm and ESR is 150 mm in the first hour."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you further investigate him?</li><li>Mention possible complications that may develop if he is left untreated. Answer</li><li><b>Most likely diagnosis:</b> Multiple myeloma.</li><li><b>Further investigations:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you further investigate him?</li><li>Mention possible complications that may develop if he is left untreated. Answer</li><li><b>Most likely diagnosis:</b> Multiple myeloma.</li><li><b>Further investigations:</b> <a data-see=\"p1-c15-0054\" href=\"#\">See the answer: A 30 years young female presented with the complaints of palpitation, weakness,…</a></li><li><b>Complications:</b> <a data-see=\"p1-c15-0152\" href=\"#\">See the answer: A 45 year old male presented with the history of fever, anaemia and hepatosplen…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-multiple-myeloma"
@@ -2017,9 +2234,12 @@
     {
      "id": "p1-c15-0186",
      "q": [
-      "A 65 year old male person presented with generalized bone pain, anaemia and impaired renal function with ESR 120 mm in 1st hr."
+      "A 65 year old male person presented with generalized bone pain, anaemia and impaired renal function with ESR 120 mm in 1st hr.",
+      "What is the possible clinical diagnosis?",
+      "Mention the diagnostic criteria of this condition.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is the possible clinical diagnosis?</li><li>Mention the diagnostic criteria of this condition.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Possible clinical diagnosis:</b> Multiple myeloma.</li><li><b>Diagnostic criteria:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible clinical diagnosis:</b> Multiple myeloma.</li><li><b>Diagnostic criteria:</b> <a data-see=\"p1-c15-0102\" href=\"#\">See the answer: What are the diagnostic features / criteria of β-thalassaemia?</a></li><li><b>Treatment:</b> <a data-see=\"p1-c15-0163\" href=\"#\">See the answer: Discuss the diagnosis and management of Hodgkin's disease.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-multiple-myeloma"
@@ -2052,23 +2272,29 @@
      "id": "p1-c15-0189",
      "q": [
       "A patient comes to you with bleeding from different sites of the body. How you will approach to manage him?",
-      "A 30-year-old woman presented with gum bleeding for two weeks."
+      "A 30-year-old woman presented with gum bleeding for two weeks.",
+      "Mention points in history that would help you to assess her clinically.",
+      "Enumerate clinical signs that you would look for during her clinical examination.",
+      "Mention rational investigations in this case with reasons for selection."
      ],
-     "a": "<ul><li>Mention points in history that would help you to assess her clinically.</li><li>Enumerate clinical signs that you would look for during her clinical examination.</li><li>Mention rational investigations in this case with reasons for selection.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "23M"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0190",
      "q": [
       "A 50 years old man presented with gum bleeding. Mention how clinical examination will help to find out the cause?",
       "A 25-year-old male presents with purpura for 1 month. Make a checklist of clinical information that might hint underlying cause.",
-      "A 50 years old man presented with gum bleeding and epistaxis."
+      "A 50 years old man presented with gum bleeding and epistaxis.",
+      "Mention the clinical examination that will help to arrive at a diagnosis.",
+      "How will you investigate such a case?"
      ],
-     "a": "<ul><li>Mention the clinical examination that will help to arrive at a diagnosis.</li><li>How will you investigate such a case?</li></ul>\n\n<p><b>Approach to a patient with bleeding disorder:</b></p>\n<p><b>History:</b></p>\n<ul><li><b>Site of bleeds:</b><ul><li>Muscle and joint bleeds indicate a coagulation defect.</li><li>Purpura, prolonged bleeding from superficial cuts, epistaxis, gastrointestinal haemorrhage or menorrhagia indicates a platelet disorder, thrombocytopenia or von Willebrand disease.</li><li>Recurrent bleeds at a single site suggest a local structural abnormality.</li></ul></li><li><b>Duration of history:</b> Whether the disorder is congenital or acquired.</li><li><b>Precipitating causes:</b> Bleeding arising spontaneously indicates a more severe defect than bleeding that occurs only after trauma.</li><li>Surgery (Dental extractions, Tonsillectomy, Circumcision <i>etc.</i>):<ul><li>Bleeding that starts immediately after surgery indicates defective platelet plug formation and primary haemostasis.</li><li>Which comes on after several hours suggests a coagulation defect.</li></ul></li><li><b>Family history:</b> Absence of relatives with clinically significant bleeding does not exclude a hereditary bleeding diathesis; about one-third of cases of haemophilia arise in individuals without a family history.</li><li><b>Systemic illnesses:</b><ul><li>Hepatic failure.</li><li>Renal failure.</li><li>Paraproteinaemia.</li><li>Connective tissue disease <i>etc.</i></li></ul></li><li><b>Drugs:</b> NSAIDs inhibit platelet function.</li></ul>\n<p><b>Physical examination:</b></p>\n<ul><li>Purpura, bruises.</li><li>Joints (for evidence of haemarthroses).</li><li><b>General examination, for example:</b><ul><li>Lymphadenopathy, bony tenderness – Leukaemia.</li><li>Stigmata of liver disease.</li></ul></li><li><b>Organomegaly (liver, spleen):</b> Hepatosplenomegaly in leukaemia. Mild splenomegaly may be found in &lt; 10% cases of ITP. No organomegaly in aplastic anaemia.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Screening investigations (BT, CT, PT, APTT, TT).</li><li>Plate count and morphology.</li><li>TC &amp; DC of WBC – To exclude leukaemia.</li><li><b>Factor assay:</b> To confirm coagulation defect.</li><li>Bone marrow examination.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Resuscitation of the patient.</li><li>Specific treatment according to cause.</li></ul>",
+     "a": "<p><b>Approach to a patient with bleeding disorder:</b></p>\n<p><b>History:</b></p>\n<ul><li><b>Site of bleeds:</b><ul><li>Muscle and joint bleeds indicate a coagulation defect.</li><li>Purpura, prolonged bleeding from superficial cuts, epistaxis, gastrointestinal haemorrhage or menorrhagia indicates a platelet disorder, thrombocytopenia or von Willebrand disease.</li><li>Recurrent bleeds at a single site suggest a local structural abnormality.</li></ul></li><li><b>Duration of history:</b> Whether the disorder is congenital or acquired.</li><li><b>Precipitating causes:</b> Bleeding arising spontaneously indicates a more severe defect than bleeding that occurs only after trauma.</li><li>Surgery (Dental extractions, Tonsillectomy, Circumcision <i>etc.</i>):<ul><li>Bleeding that starts immediately after surgery indicates defective platelet plug formation and primary haemostasis.</li><li>Which comes on after several hours suggests a coagulation defect.</li></ul></li><li><b>Family history:</b> Absence of relatives with clinically significant bleeding does not exclude a hereditary bleeding diathesis; about one-third of cases of haemophilia arise in individuals without a family history.</li><li><b>Systemic illnesses:</b><ul><li>Hepatic failure.</li><li>Renal failure.</li><li>Paraproteinaemia.</li><li>Connective tissue disease <i>etc.</i></li></ul></li><li><b>Drugs:</b> NSAIDs inhibit platelet function.</li></ul>\n<p><b>Physical examination:</b></p>\n<ul><li>Purpura, bruises.</li><li>Joints (for evidence of haemarthroses).</li><li><b>General examination, for example:</b><ul><li>Lymphadenopathy, bony tenderness – Leukaemia.</li><li>Stigmata of liver disease.</li></ul></li><li><b>Organomegaly (liver, spleen):</b> Hepatosplenomegaly in leukaemia. Mild splenomegaly may be found in &lt; 10% cases of ITP. No organomegaly in aplastic anaemia.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Screening investigations (BT, CT, PT, APTT, TT).</li><li>Plate count and morphology.</li><li>TC &amp; DC of WBC – To exclude leukaemia.</li><li><b>Factor assay:</b> To confirm coagulation defect.</li><li>Bone marrow examination.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Resuscitation of the patient.</li><li>Specific treatment according to cause.</li></ul>",
      "tags": [
       "DU",
       "13Ju",
@@ -2088,9 +2314,11 @@
     {
      "id": "p1-c15-0192",
      "q": [
-      "A 25-year-old woman presents with generalized weakness, pallor, bleeding from gums and exertional breathlessness for 2 months."
+      "A 25-year-old woman presents with generalized weakness, pallor, bleeding from gums and exertional breathlessness for 2 months.",
+      "Write down other clinical information you would search during history and physical examination to find out the causes.",
+      "Name the investigations with expected findings."
      ],
-     "a": "<ul><li>Write down other clinical information you would search during history and physical examination to find out the causes.</li><li>Name the investigations with expected findings.</li></ul>\n\n<ul><li><b>Clinical information (history and examination):</b><ul><li>Offending drugs, radiation exposure, cytotoxic drugs, recurrent infections, no organomegaly, no lymphadenopathy → Aplastic anaemia.</li><li>Fever, recurrent infections, bony tenderness, lymphadenopathy, hepatosplenomegay → Leukaemia.</li></ul></li><li><b>Investigations with expected findings:</b><ul><li><b>CBC with ESR:</b></li></ul></li></ul>\n<p><b>Aplastic anaemia:</b> Reduced haemoglobin, pancytopenia, very high ESR. Leukaemia: Reduced haemoglobin, WBC count may be very high with immature white cells, low platelet count.</p>\n<ul><li><b>PBF:</b></li></ul>\n<p><b>Aplastic anaemia:</b> Pancytopenia, reduced reticulocyte count.</p>\n<p><b>Leukaemia:</b> Immature WBC, blast cells, relative reduction of platelet count.</p>\n<ul><li><b>Bone marrow examination:</b></li></ul>\n<p><b>Aplastic anaemia:</b> All cell lines decreased, may be dry or blood tap.</p>\n<p><b>Leukaemia:</b> Increased blast cells, reduced erythropoiesis and megakaryopoiesis.</p>",
+     "a": "<ul><li><b>Clinical information (history and examination):</b><ul><li>Offending drugs, radiation exposure, cytotoxic drugs, recurrent infections, no organomegaly, no lymphadenopathy → Aplastic anaemia.</li><li>Fever, recurrent infections, bony tenderness, lymphadenopathy, hepatosplenomegay → Leukaemia.</li></ul></li><li><b>Investigations with expected findings:</b><ul><li><b>CBC with ESR:</b></li></ul></li></ul>\n<p><b>Aplastic anaemia:</b> Reduced haemoglobin, pancytopenia, very high ESR. Leukaemia: Reduced haemoglobin, WBC count may be very high with immature white cells, low platelet count.</p>\n<ul><li><b>PBF:</b></li></ul>\n<p><b>Aplastic anaemia:</b> Pancytopenia, reduced reticulocyte count.</p>\n<p><b>Leukaemia:</b> Immature WBC, blast cells, relative reduction of platelet count.</p>\n<ul><li><b>Bone marrow examination:</b></li></ul>\n<p><b>Aplastic anaemia:</b> All cell lines decreased, may be dry or blood tap.</p>\n<p><b>Leukaemia:</b> Increased blast cells, reduced erythropoiesis and megakaryopoiesis.</p>",
      "tags": [
       "DU",
       "22M"
@@ -2100,18 +2328,23 @@
     {
      "id": "p1-c15-0193",
      "q": [
-      "A 22 year old man presented with fever, gum bleeding and poor effort tolerance."
+      "A 22 year old man presented with fever, gum bleeding and poor effort tolerance.",
+      "Mention four DDs.",
+      "Mention important investigations with interpretation to reach diagnosis."
      ],
-     "a": "<ul><li>Mention four DDs.</li><li>Mention important investigations with interpretation to reach diagnosis.</li></ul>\n\n<ul><li><b>Four D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>Dengue haemorrhagic fever.</li><li>ITP.</li></ul></li><li><b>Important investigations with interpretation:</b><ul><li><b>CBC with ESR:</b></li></ul></li></ul>\n<p><b>Leukaemia:</b> Reduced haemoglobin, WBC count may be very high with immature white cells, low platelet count.</p>\n<p><b>Aplastic anaemia:</b> Reduced haemoglobin, pancytopenia, very high ESR. Dengue haemorrhagic fever: Low platelet count, leucopenia.</p>\n<p><b>ITP:</b> Low platelet count</p>\n<ul><li><b>PBF:</b></li></ul>\n<p><b>Leukaemia:</b> Immature WBC, blast cells, relative reduction of platelet count. Aplastic anaemia: Pancytopenia, reduced reticulocyte count.</p>\n<p><b>ITP:</b> Low platelet count.</p>\n<ul><li><b>Bone marrow examination:</b></li></ul>\n<p><b>Aplastic anaemia:</b> All cell lines decreased, may be dry or blood tap.</p>\n<p><b>Leukaemia:</b> Increased blast cells, reduced erythropoiesis and megakaryopoiesis. ITP: Increased megakaryopoiesis.</p>\n<ul><li><b>Special tests for dengue:</b> NS1 antigen (within 4 days). Dengue IgM antibody (after 7 days).</li><li><b>Special test for ITP:</b> Anti-platelet antibody.</li></ul>",
+     "a": "<ul><li><b>Four D/D:</b><ul><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>Dengue haemorrhagic fever.</li><li>ITP.</li></ul></li><li><b>Important investigations with interpretation:</b><ul><li><b>CBC with ESR:</b></li></ul></li></ul>\n<p><b>Leukaemia:</b> Reduced haemoglobin, WBC count may be very high with immature white cells, low platelet count.</p>\n<p><b>Aplastic anaemia:</b> Reduced haemoglobin, pancytopenia, very high ESR. Dengue haemorrhagic fever: Low platelet count, leucopenia.</p>\n<p><b>ITP:</b> Low platelet count</p>\n<ul><li><b>PBF:</b></li></ul>\n<p><b>Leukaemia:</b> Immature WBC, blast cells, relative reduction of platelet count. Aplastic anaemia: Pancytopenia, reduced reticulocyte count.</p>\n<p><b>ITP:</b> Low platelet count.</p>\n<ul><li><b>Bone marrow examination:</b></li></ul>\n<p><b>Aplastic anaemia:</b> All cell lines decreased, may be dry or blood tap.</p>\n<p><b>Leukaemia:</b> Increased blast cells, reduced erythropoiesis and megakaryopoiesis. ITP: Increased megakaryopoiesis.</p>\n<ul><li><b>Special tests for dengue:</b> NS1 antigen (within 4 days). Dengue IgM antibody (after 7 days).</li><li><b>Special test for ITP:</b> Anti-platelet antibody.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0194",
      "q": [
-      "A 25-year-old female presented with bleeding gum and easy bruising. Lab investigations shows platelet count 20 × 10⁹/L, clotting screening normal."
+      "A 25-year-old female presented with bleeding gum and easy bruising. Lab investigations shows platelet count 20 × 10⁹/L, clotting screening normal.",
+      "What are your differential diagnosis?",
+      "How will you investigate her?",
+      "How will you treat her?"
      ],
-     "a": "<ul><li>What are your differential diagnosis?</li><li>How will you investigate her?</li><li>How will you treat her?</li></ul>\n\n<ul><li><b>DD:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li><li>Acute leukaemia.</li></ul></li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> According to cause (please see in the respective topic).</li></ul>",
+     "a": "<ul><li><b>DD:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li><li>Acute leukaemia.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0193\" href=\"#\">See the answer: A 22 year old man presented with fever, gum bleeding and poor effort tolerance.</a></li><li><b>Treatment:</b> According to cause (please see in the respective topic).</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -2120,25 +2353,31 @@
      "q": [
       "A 30-year old woman presented with new onset menorrhagia. She had a low platelet count (54,000/cumm)."
      ],
-     "a": "<ul><li>Name four differentials of her low platelet count.</li><li>What would be the bone marrow findings of the differentials?</li><li>How would you treat her if she had idiopathic thrombocytopenic purpura? Answer</li><li><b>4 D/D:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li><li>Acute leukaemia.</li><li>SLE.</li></ul></li><li><b>Bone marrow findings:</b><ul><li><b>ITP:</b> Increased megakaryopoiesis.</li><li><b>Aplastic anaemia:</b> All cell lines decreased, may be dry or blood tap.</li><li><b>Acute leukaemia:</b> Increased leucopoiesis, increased blast cells, reduced erythropoiesis and megakaryopoiesis.</li><li><b>SLE:</b> Normal bone marrow findings.</li></ul></li><li><b>Treatment of ITP:</b> Please see below.</li></ul>",
+     "a": "<ul><li>Name four differentials of her low platelet count.</li><li>What would be the bone marrow findings of the differentials?</li><li>How would you treat her if she had idiopathic thrombocytopenic purpura? Answer</li><li><b>4 D/D:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li><li>Acute leukaemia.</li><li>SLE.</li></ul></li><li><b>Bone marrow findings:</b><ul><li><b>ITP:</b> Increased megakaryopoiesis.</li><li><b>Aplastic anaemia:</b> All cell lines decreased, may be dry or blood tap.</li><li><b>Acute leukaemia:</b> Increased leucopoiesis, increased blast cells, reduced erythropoiesis and megakaryopoiesis.</li><li><b>SLE:</b> Normal bone marrow findings.</li></ul></li><li><b>Treatment of ITP:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0196",
      "q": [
-      "A 3rd year MBBS female student came to you with complaints of appearance of multiple red spots initially appearing in the arms, legs, then other parts of the body for the last 2 weeks. She does not have any significant drug history. On examination, you found mild anaemia, multiple non-palpable purpuric spots, no lymphadenopathy, no organomegaly or no bony tenderness was found."
+      "A 3rd year MBBS female student came to you with complaints of appearance of multiple red spots initially appearing in the arms, legs, then other parts of the body for the last 2 weeks. She does not have any significant drug history. On examination, you found mild anaemia, multiple non-palpable purpuric spots, no lymphadenopathy, no organomegaly or no bony tenderness was found.",
+      "What are the 2 most likely diagnoses?",
+      "Mention 2 primary non-invasive investigations with expected findings.",
+      "What findings you may get in bone marrow examination?"
      ],
-     "a": "<ul><li>What are the 2 most likely diagnoses?</li><li>Mention 2 primary non-invasive investigations with expected findings.</li><li>What findings you may get in bone marrow examination?</li></ul>\n\n<ul><li><b>2 most likely diagnoses:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li></ul></li><li><b>2 non-invasive investigations with findings:</b><ul><li><b>CBC with ESR:</b></li><li><b>ITP:</b> Thrombocytopenia.</li><li><b>Aplastic anaemia:</b> Reduced haemoglobin, pancytopenia, very high ESR.</li><li><b>PBF:</b></li><li><b>ITP:</b> Relative count of thrombocytes decreased.</li><li><b>Aplastic anaemia:</b> Pancytopenia, reduced reticulocyte count.</li></ul></li><li><b>Bone marrow examination:</b><ul><li><b>ITP:</b></li><li>Increased megakaryopoiesis.</li><li><b>Aplastic anaemia:</b></li><li>All cell lines decreased, may be dry or blood tap.</li><li>Immature WBC especially blast cells are increased, suppressed erythropoiesis and megakaryopoiesis.</li></ul></li></ul>",
+     "a": "<ul><li><b>2 most likely diagnoses:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li></ul></li><li><b>2 non-invasive investigations with findings:</b><ul><li><b>CBC with ESR:</b></li><li><b>ITP:</b> Thrombocytopenia.</li><li><b>Aplastic anaemia:</b> Reduced haemoglobin, pancytopenia, very high ESR.</li><li><b>PBF:</b></li><li><b>ITP:</b> Relative count of thrombocytes decreased.</li><li><b>Aplastic anaemia:</b> Pancytopenia, reduced reticulocyte count.</li></ul></li><li><b>Bone marrow examination:</b><ul><li><b>ITP:</b></li><li>Increased megakaryopoiesis.</li><li><b>Aplastic anaemia:</b></li><li>All cell lines decreased, may be dry or blood tap.</li><li>Immature WBC especially blast cells are increased, suppressed erythropoiesis and megakaryopoiesis.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0197",
      "q": [
-      "A 35 years old lady has arrived with easy bruising and menorrhagia."
+      "A 35 years old lady has arrived with easy bruising and menorrhagia.",
+      "Mention two differential diagnoses.",
+      "What other clinical findings you will search to reach your clinical diagnosis?",
+      "List four investigations for this case with expected findings."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>What other clinical findings you will search to reach your clinical diagnosis?</li><li>List four investigations for this case with expected findings.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>ITP.</li><li>Acute leukaemia.</li></ul></li><li><b>Clinical findings:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>ITP.</li><li>Acute leukaemia.</li></ul></li><li><b>Clinical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0196\" href=\"#\">See the answer: A 3rd year MBBS female student came to you with complaints of appearance of mul…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -2207,9 +2446,10 @@
      "q": [
       "Write short note on: ITP."
      ],
-     "a": "<p>Please write from below.</p>",
+     "a": "<p>Haemophilia:</p>\n<p>Haemophilia is an X-linked (sex linked) hereditary clotting disorder where bleeding time is normal but clotting time is prolonged.</p>\n<p>Types:</p>\n<ul><li><b>Haemophilia A (classical haemophilia):</b> Due to factor VIII deficiency.</li><li><b>Haemophilia B (Christmas disease):</b> Due to factor IX deficiency.</li><li><b>Sex:</b> Males are affected; females are carrier.</li><li><b>Age:</b> Above 6 months of age.</li><li><b>Symptoms:</b></li></ul>\n<p>Joint swelling (knees, elbows, ankles and hips).</p>\n<p>Swelling in muscle and soft tissue after trauma (most commonly calf and psoas muscle).</p>\n<p>Prolonged bleeding after injury, circumcision and surgery.</p>\n<p>Bleeding from any site in severe cases.</p>\n<ul><li><b>Signs:</b></li></ul>\n<p>Swollen joint.</p>\n<p>Joint deformity.</p>\n<p>Muscle haematoma and soft tissue swelling.</p>\n<p>Anaemia.</p>\n<p>No fever, lymphadenopathy or organomegaly.</p>\n<p>Degree of severity (UK criteria): According to factor-VIII level (normal level is 50 – 150%) –</p>\n<ul><li>Severe (&lt; 2%).</li><li>Moderate (2 – 10%).</li><li>Mild (10 – 50%).</li></ul>\n<table><thead><tr><th>Severity of haemophilia (ISTH) criteria: Degree of severity</th><th>Factor VIII or IX level</th><th>Clinical presentation</th></tr></thead><tbody><tr><td>Severe</td><td>&lt; 0.01 U/mL</td><td>Spontaneous haemarthroses &amp; muscle haematomas.</td></tr><tr><td>Moderate</td><td>0.01-0.05 U/mL</td><td>Mild trauma or surgery causes bleeding</td></tr><tr><td>Mild</td><td>&gt; 0.05 &lt; 0.4 U/mL</td><td>Major injury or surgery results in excess bleeding</td></tr></tbody></table>\n<p>Investigations:</p>\n<p>Screening tests:</p>\n<ul><li>Whole blood clotting time – Greatly prolonged.</li><li>Bleeding time – normal.</li><li>APTT – prolonged.</li><li>Prothrombin time – normal.</li><li>Routine blood test – there may be anaemia.</li><li>Thrombin time – normal.</li><li>Platelet count – normal.</li></ul>\n<p>Confirmatory tests:</p>\n<ul><li>Factor VIII assay – reduced in haemophilia A.</li><li>Factor IX assay – reduced in haemophilia B.</li></ul>\n<p>Treatment:</p>\n<p><i>Ref: de Gruchy / 6th / 390-397</i></p>\n<ul><li>In haemophilia-A, intravenous infusion of factor VIII concentrate.</li><li>In haemophilia-B, intravenous infusion of factor IX concentrate.</li><li>Emicizumab binds to both activated factor IX and factor X to allow the formation of the tenase complex that results in thrombin and clot formation.</li><li>Resting of the bleeding site by either bed rest or a splint reduces continuing haemorrhage.</li><li>Once bleeding has settled, the patient should be mobilised and physiotherapy used to restore strength to the surrounding muscles.</li></ul>\n\n<ul><li>Proper explanation of the disease that it is a genetically transmitted disease, where boys are usually affected and girls are carriers.</li><li>Advice not to marry a relative.</li><li>Advice to take proper precaution before any minor or major surgical procedure.</li><li>According to severity regular infusion of factor VIII or IX.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0219"
     },
     {
      "id": "p1-c15-0204",
@@ -2273,69 +2513,87 @@
     {
      "id": "p1-c15-0209",
      "q": [
-      "A 30-year-old lady presented with marked thrombocytopenia. Her other cells count are normal."
+      "A 30-year-old lady presented with marked thrombocytopenia. Her other cells count are normal.",
+      "What is your provisional diagnosis and how will you investigate her?",
+      "How will you treat her?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis and how will you investigate her?</li><li>How will you treat her?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> ITP.</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<ul><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> ITP.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0210",
      "q": [
-      "A 39-year-old woman presents with menorrhagia and purpura over extremities and trunk for two months. Her complete blood count reveals Hb-10.2 gm/dl, TC of WBC- 5100/cmm, Neutrophils-65%, Lymphocytes-33%, Eosinophils-2%, Platelets- 50,000/mm and ESR is 40 mm in first hour."
+      "A 39-year-old woman presents with menorrhagia and purpura over extremities and trunk for two months. Her complete blood count reveals Hb-10.2 gm/dl, TC of WBC- 5100/cmm, Neutrophils-65%, Lymphocytes-33%, Eosinophils-2%, Platelets- 50,000/mm and ESR is 40 mm in first hour.",
+      "What is the most likely clinical diagnosis?",
+      "Write down investigations by which you will confirm your diagnosis.",
+      "Give an outline of management for her."
      ],
-     "a": "<ul><li>What is the most likely clinical diagnosis?</li><li>Write down investigations by which you will confirm your diagnosis.</li><li>Give an outline of management for her.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> ITP.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> ITP.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li><li><b>Management:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0211",
      "q": [
-      "A 32-year-old man has presented with multiple purpuric lesions and bruises all over the body. Clinically immune thrombocytopenic purpura has been diagnosed."
+      "A 32-year-old man has presented with multiple purpuric lesions and bruises all over the body. Clinically immune thrombocytopenic purpura has been diagnosed.",
+      "How would you investigate the patient?",
+      "How would you treat the patient?"
      ],
-     "a": "<ul><li>How would you investigate the patient?</li><li>How would you treat the patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> ITP.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c15-0210\" href=\"#\">See the answer: A 39-year-old woman presents with menorrhagia and purpura over extremities and…</a></p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li></ul>",
      "tags": [
       "DU",
       "21M"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0209"
     },
     {
      "id": "p1-c15-0212",
      "q": [
-      "A 20 year old lady presents with excessive menstrual bleeding for last 3 months. On examination, she has multiple petechiae on her limbs. Her full blood count shows total WBC count - 9,500/cmm with N- 78%, L- 20%, E- 2%, platelet count- 20,000/cmm and Hb- 12 gm/dl."
+      "A 20 year old lady presents with excessive menstrual bleeding for last 3 months. On examination, she has multiple petechiae on her limbs. Her full blood count shows total WBC count - 9,500/cmm with N- 78%, L- 20%, E- 2%, platelet count- 20,000/cmm and Hb- 12 gm/dl.",
+      "What is the most likely diagnosis?",
+      "What other investigations would you suggest to establish diagnosis?",
+      "Write down management plan for her illness."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What other investigations would you suggest to establish diagnosis?</li><li>Write down management plan for her illness.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> ITP.</li><li><b>Other investigations:</b> Please see above.</li><li><b>Management plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> ITP.</li><li><b>Other investigations:</b> <a data-see=\"p1-c15-0210\" href=\"#\">See the answer: A 39-year-old woman presents with menorrhagia and purpura over extremities and…</a></li><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0213",
      "q": [
-      "A 35 year old female has platelet count 60,000/cmm."
+      "A 35 year old female has platelet count 60,000/cmm.",
+      "What may be the causes?",
+      "How will you investigate her?"
      ],
-     "a": "<ul><li>What may be the causes?</li><li>How will you investigate her?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "15J"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c15-0214",
      "q": [
-      "A 28 year old woman presents with bleeding gums and easy bruising. Her platelet count is 10 x 10⁹/L, clotting screen normal."
+      "A 28 year old woman presents with bleeding gums and easy bruising. Her platelet count is 10 x 10⁹/L, clotting screen normal.",
+      "Write four differential diagnoses.",
+      "How will you investigate her?"
      ],
-     "a": "<ul><li>Write four differential diagnoses.</li><li>How will you investigate her?</li></ul>\n\n<ul><li><b>Causes:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li><li>Acute leukaemia.</li><li>Dengue haemorrhagic fever.</li><li>DIC.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.</li><li>Peripheral blood film.</li><li>Bone marrow examination.</li><li>Antibodies against dengue virus.</li><li>Fibrin degradation product - For DIC.</li></ul></li></ul>",
+     "a": "<ul><li><b>Causes:</b><ul><li>ITP.</li><li>Aplastic anaemia.</li><li>Acute leukaemia.</li><li>Dengue haemorrhagic fever.</li><li>DIC.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.</li><li>Peripheral blood film.</li><li>Bone marrow examination.</li><li>Antibodies against dengue virus.</li><li>Fibrin degradation product - For DIC.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0215",
      "q": [
-      "A 14 years old girl presented with purpura, gum bleeding and epistaxis."
+      "A 14 years old girl presented with purpura, gum bleeding and epistaxis.",
+      "What are the differential diagnoses?",
+      "How will you manage a case of idiopathic thrombocytopenic purpura (ITP)?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you manage a case of idiopathic thrombocytopenic purpura (ITP)?</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>ITP.</li><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>DIC.</li><li>Dengue haemorrhagic fever.</li></ul></li><li><b>Management of ITP:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>ITP.</li><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>DIC.</li><li>Dengue haemorrhagic fever.</li></ul></li><li><b>Management of ITP:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -2426,9 +2684,12 @@
     {
      "id": "p1-c15-0225",
      "q": [
-      "A 15 years boy presented with recurrent right knee pain and swelling for 4 years. On query he said that one of his maternal uncle had such disease."
+      "A 15 years boy presented with recurrent right knee pain and swelling for 4 years. On query he said that one of his maternal uncle had such disease.",
+      "What is your provisional diagnosis?",
+      "How will you investigate?",
+      "Mention the principles of treatment."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you investigate?</li><li>Mention the principles of treatment.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Haemophilia.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of treatment:</b><ul><li>Explanation and education of the patient and his relatives about the disease.</li><li>Factor transfusion after factor assay.</li><li>Management of the haemarthrosis.</li><li>Avoidance of trauma.</li><li>Counselling.</li></ul></li></ul>\n<p>Chapter-15 --- Transfusion Medicine 755</p>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Haemophilia.</li><li><b>Investigations:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li><li><b>Principles of treatment:</b><ul><li>Explanation and education of the patient and his relatives about the disease.</li><li>Factor transfusion after factor assay.</li><li>Management of the haemarthrosis.</li><li>Avoidance of trauma.</li><li>Counselling.</li></ul></li></ul>\n<p>Chapter-15 --- Transfusion Medicine 755</p>",
      "tags": [],
      "topics": []
     }
@@ -2489,34 +2750,44 @@
      "q": [
       "Write short note on: DVT."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Transfusion-related acute lung injury (TRALI):</p>\n<ul><li>Typically occurs within 6-24 hrs of transfusion.</li><li>Breathlessness, non-productive cough are main symptoms.</li><li>Chest X-ray reveals bilateral nodular infiltration.</li><li>Discontinue transfusion.</li><li>Give 100% oxygen.</li><li>Prompt respiratory support is essential and mechanical ventilation is frequently necessary.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c15-0240"
     },
     {
      "id": "p1-c15-0232",
      "q": [
-      "A 43 years male presented with swelling of left leg for 4 days following a long air travel."
+      "A 43 years male presented with swelling of left leg for 4 days following a long air travel.",
+      "What is your provisional diagnosis?",
+      "Mention differential diagnosis.",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention differential diagnosis.</li><li>How will you investigate this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Deep vein thrombosis (DVT).</li><li><b>D/D:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Deep vein thrombosis (DVT).</li><li><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c15-0205\" href=\"#\">See the answer: How would you manage a case of ITP?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0233",
      "q": [
-      "A female of 50 years age admitted with painful right leg swelling."
+      "A female of 50 years age admitted with painful right leg swelling.",
+      "Mention 2 important causes.",
+      "How will you assess her?",
+      "Give the treatment outline."
      ],
-     "a": "<ul><li>Mention 2 important causes.</li><li>How will you assess her?</li><li>Give the treatment outline.</li></ul>\n\n<ul><li><b>2 important causes:</b><ul><li>DVT.</li><li>Cellulitis.</li></ul></li><li><b>Assessment:</b> Please see above.</li><li><b>Treatment outline:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>2 important causes:</b><ul><li>DVT.</li><li>Cellulitis.</li></ul></li><li><b>Assessment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment outline:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c15-0234",
      "q": [
-      "A 30 years female presented with sudden swelling of her right calf & inability to move the limb."
+      "A 30 years female presented with sudden swelling of her right calf & inability to move the limb.",
+      "What is your probable diagnosis?",
+      "What are the differential diagnoses?",
+      "How do you investigate this patient with finding?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>What are the differential diagnoses?</li><li>How do you investigate this patient with finding?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> DVT of right calf muscle.</li><li><b>Differential diagnosis:</b><ul><li>Calf muscle haematoma.</li><li>Cellulitis.</li><li>Ruptured Baker's cyst.</li><li>Lymphoedema.</li></ul></li><li><b>Investigation with finding:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> DVT of right calf muscle.</li><li><b>Differential diagnosis:</b><ul><li>Calf muscle haematoma.</li><li>Cellulitis.</li><li>Ruptured Baker's cyst.</li><li>Lymphoedema.</li></ul></li><li><b>Investigation with finding:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -2619,9 +2890,12 @@
     {
      "id": "p1-c15-0242",
      "q": [
-      "A 37-year-old woman admitted to your ward for blood transfusion for correction of her iron deficiency anaemia."
+      "A 37-year-old woman admitted to your ward for blood transfusion for correction of her iron deficiency anaemia.",
+      "Give a checklist of pre-transfusion procedure.",
+      "What measures you should take at the time of transfusion?",
+      "Write about post-transfusion observation."
      ],
-     "a": "<ul><li>Give a checklist of pre-transfusion procedure.</li><li>What measures you should take at the time of transfusion?</li><li>Write about post-transfusion observation.</li></ul>\n\n<ul><li><b>Checklist of pre-transfusion procedure:</b><ul><li>Name, age, sex, ward number, bed number of the patient.</li><li>Blood group of donor and patient, and cross matching.</li><li>Blood bank reference number and bag number.</li><li>Screening test reports for hepatitis-B &amp; C, HIV, syphilis <i>etc.</i></li></ul></li><li><b>Measures to be taken at the time of transfusion:</b><ul><li>Regular monitoring of haemodynamic status of the patient.</li><li>Monitoring of temperature and respiratory rate.</li><li>Monitoring for any transfusion related reactions.</li><li>Monitoring of any abnormal bleeding.</li></ul></li><li><b>Post-transfusion observation:</b><ul><li>Pulse.</li><li>Blood pressure.</li><li>Temperature.</li><li>Respiratory rate.</li></ul></li></ul>",
+     "a": "<ul><li><b>Checklist of pre-transfusion procedure:</b><ul><li>Name, age, sex, ward number, bed number of the patient.</li><li>Blood group of donor and patient, and cross matching.</li><li>Blood bank reference number and bag number.</li><li>Screening test reports for hepatitis-B &amp; C, HIV, syphilis <i>etc.</i></li></ul></li><li><b>Measures to be taken at the time of transfusion:</b><ul><li>Regular monitoring of haemodynamic status of the patient.</li><li>Monitoring of temperature and respiratory rate.</li><li>Monitoring for any transfusion related reactions.</li><li>Monitoring of any abnormal bleeding.</li></ul></li><li><b>Post-transfusion observation:</b><ul><li>Pulse.</li><li>Blood pressure.</li><li>Temperature.</li><li>Respiratory rate.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-blood-transfusion"
@@ -2630,9 +2904,13 @@
     {
      "id": "p1-c15-0243",
      "q": [
-      "A 24-year-old man presented with the complaints of breathlessness and cough for one hour, he has a history of blood transfusion 12 hours back."
+      "A 24-year-old man presented with the complaints of breathlessness and cough for one hour, he has a history of blood transfusion 12 hours back.",
+      "What is your clinical diagnosis?",
+      "How will you investigate the patient?",
+      "How will you treat the patient?",
+      "What other complications he may develop?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate the patient?</li><li>How will you treat the patient?</li><li>What other complications he may develop?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Transfusion related acute lung injury.</li><li><b>Investigations:</b> Chest X-ray reveals bilateral nodular infiltration.</li><li><b>Treatment:</b> Please see above.</li><li><b>Other complications:</b></li></ul>\n<p>Please see hazards of blood transfusion.</p>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Transfusion related acute lung injury.</li><li><b>Investigations:</b> Chest X-ray reveals bilateral nodular infiltration.</li><li><b>Treatment:</b> <a data-see=\"p1-c15-0225\" href=\"#\">See the answer: A 15 years boy presented with recurrent right knee pain and swelling for 4 year…</a></li><li><b>Other complications:</b></li></ul>\n<p>Please see hazards of blood transfusion.</p>",
      "tags": [],
      "topics": [
       "P1-cough",
@@ -2642,9 +2920,12 @@
     {
      "id": "p1-c15-0244",
      "q": [
-      "A 19-years-old boy of thalassaemia developed fever with chills, restlessness while transfusing blood. His BP 80/50 mm of Hg."
+      "A 19-years-old boy of thalassaemia developed fever with chills, restlessness while transfusing blood. His BP 80/50 mm of Hg.",
+      "What is the cause of shock in this patient?",
+      "What is the mechanism of shock in this patient?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is the cause of shock in this patient?</li><li>What is the mechanism of shock in this patient?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Cause of shock in this patient:</b> Incompatibility haemolytic transfusion reaction.</li><li><b>Mechanism:</b> Incompatible blood transfusion → Antigen-antibody reaction → Activation of complement → Production of anaphylatoxin (C3a, C4a, C5a) → Anaphylactic shock.</li><li><b>Management:</b><ul><li>Immediate stoppage of blood transfusion.</li><li>IV steroid, anti-histamine, adrenaline if necessary.</li><li>Maintenance of airway, breathing and circulation.</li></ul></li></ul>",
+     "a": "<ul><li><b>Cause of shock in this patient:</b> Incompatibility haemolytic transfusion reaction.</li><li><b>Mechanism:</b> Incompatible blood transfusion → Antigen-antibody reaction → Activation of complement → Production of anaphylatoxin (C3a, C4a, C5a) → Anaphylactic shock.</li><li><b>Management:</b><ul><li>Immediate stoppage of blood transfusion.</li><li>IV steroid, anti-histamine, adrenaline if necessary.</li><li>Maintenance of airway, breathing and circulation.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-blood-transfusion"

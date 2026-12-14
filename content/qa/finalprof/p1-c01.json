@@ -165,9 +165,11 @@
     {
      "id": "p1-c01-0016",
      "q": [
-      "A 67 years old male presented with non-specific physical problems."
+      "A 67 years old male presented with non-specific physical problems.",
+      "How will you take drug history of this patient?",
+      "Mention three examples of prescribing antibiotics in combination."
      ],
-     "a": "<ul><li>How will you take drug history of this patient?</li><li>Mention three examples of prescribing antibiotics in combination.</li></ul>\n\n<ul><li><b>Taking drug history:</b><ul><li>Patient to be asked about prescribed drugs and any other medications.<ul><li>If possible, patient is asked to show all his drugs and prescription and list them.</li><li>The name of each drug, the dose, dosage regimen and duration of treatment along with significant side-effects to be noted.</li></ul></li></ul></li><li><b>Three examples of prescribing antibiotic combination:</b><ul><li><b>Tuberculosis:</b> Combination of rifampicin, isoniazid, pyrazinamide &amp; ethambutol.</li><li><b>Leprosy:</b> Combination of dapsone, rifampicin &amp; clofazimine.</li><li><b>Lung abscess:</b> Combination of amoxicillin, gentamicin &amp; metronidazole.</li></ul></li></ul>",
+     "a": "<ul><li><b>Taking drug history:</b><ul><li>Patient to be asked about prescribed drugs and any other medications.<ul><li>If possible, patient is asked to show all his drugs and prescription and list them.</li><li>The name of each drug, the dose, dosage regimen and duration of treatment along with significant side-effects to be noted.</li></ul></li></ul></li><li><b>Three examples of prescribing antibiotic combination:</b><ul><li><b>Tuberculosis:</b> Combination of rifampicin, isoniazid, pyrazinamide &amp; ethambutol.</li><li><b>Leprosy:</b> Combination of dapsone, rifampicin &amp; clofazimine.</li><li><b>Lung abscess:</b> Combination of amoxicillin, gentamicin &amp; metronidazole.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -262,9 +264,11 @@
     {
      "id": "p1-c01-0022",
      "q": [
-      "A 45 year old man is presented with significant weight loss for last 3 months."
+      "A 45 year old man is presented with significant weight loss for last 3 months.",
+      "What are the possibilities?",
+      "How will you evaluate him?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you evaluate him?</li></ul>\n\n<ul><li><b>Causes of significant weight loss:</b><ul><li>Tuberculosis.</li><li>Malignancy.</li><li>Malabsorption &amp; malnutrition.</li><li>Type-1 diabetes mellitus.</li><li>Thyrotoxicosis.</li><li>AIDS.</li></ul></li><li><b>Evaluation:</b></li></ul>\n<p><b>History:</b></p>\n<ul><li>Evening rise of temperature, night sweats, cough, haemoptysis, alteration of bowel habit, contact with known TB patient → Tuberculosis.</li><li>Cough, haemoptysis, passage of blood with stool, anorexia → Lung cancer, intestinal malignancy.</li><li>Large volume, foul smelling, frothy stool, history of intestinal surgery → Malabsorption.</li><li>Polyuria, polyphagia, polydipsia → Type-1 DM.</li><li>Heat intolerance, diarrhea, tremor, palpitation → Thyrotoxicosis.</li><li>Extramarital sexual exposure, IV drug abuse, unscreened blood transfusion → AIDS. Clinical examination:</li><li>Signs of consolidation, pleural effusion, ascites, matted lymph nodes → Tuberculosis.</li><li>Signs of mass lesion, abdominal lump, ascites, hard &amp; fixed lymph nodes → Malignancy.</li><li>Skin &amp; hair changes, oedema → Malabsorption.</li><li>Diabetic retinopathy, neuropathy, diabetic foot → Type-1 DM.</li><li>Goiter, exophthalmos, pretibial myxedema, warm &amp; sweaty hands → Thyrotoxicosis. Investigations:</li><li>CBC with ESR.</li><li>Chest X-ray.</li><li>USG &amp; X-ray of whole abdomen.</li><li>MT.</li><li>TSH, T3 &amp; T4.</li><li>Blood sugar &amp; HbA1c.</li><li>Serological tests for HIV.</li></ul>",
+     "a": "<ul><li><b>Causes of significant weight loss:</b><ul><li>Tuberculosis.</li><li>Malignancy.</li><li>Malabsorption &amp; malnutrition.</li><li>Type-1 diabetes mellitus.</li><li>Thyrotoxicosis.</li><li>AIDS.</li></ul></li><li><b>Evaluation:</b></li></ul>\n<p><b>History:</b></p>\n<ul><li>Evening rise of temperature, night sweats, cough, haemoptysis, alteration of bowel habit, contact with known TB patient → Tuberculosis.</li><li>Cough, haemoptysis, passage of blood with stool, anorexia → Lung cancer, intestinal malignancy.</li><li>Large volume, foul smelling, frothy stool, history of intestinal surgery → Malabsorption.</li><li>Polyuria, polyphagia, polydipsia → Type-1 DM.</li><li>Heat intolerance, diarrhea, tremor, palpitation → Thyrotoxicosis.</li><li>Extramarital sexual exposure, IV drug abuse, unscreened blood transfusion → AIDS. Clinical examination:</li><li>Signs of consolidation, pleural effusion, ascites, matted lymph nodes → Tuberculosis.</li><li>Signs of mass lesion, abdominal lump, ascites, hard &amp; fixed lymph nodes → Malignancy.</li><li>Skin &amp; hair changes, oedema → Malabsorption.</li><li>Diabetic retinopathy, neuropathy, diabetic foot → Type-1 DM.</li><li>Goiter, exophthalmos, pretibial myxedema, warm &amp; sweaty hands → Thyrotoxicosis. Investigations:</li><li>CBC with ESR.</li><li>Chest X-ray.</li><li>USG &amp; X-ray of whole abdomen.</li><li>MT.</li><li>TSH, T3 &amp; T4.</li><li>Blood sugar &amp; HbA1c.</li><li>Serological tests for HIV.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -348,11 +352,12 @@
      "q": [
       "Write short note on: Clubbing."
      ],
-     "a": "<p>Please see below.</p>",
+     "a": "<p>Clubbing:</p>\n<p>Clubbing is painless soft-tissue swelling of the terminal phalanges and increased convexity of the nail.</p>\n<p><i>Ref: Macleod / 15th /2] Pathogenesis of clubbing: The exact cause of clubbing is unknown, and there are numerous theories as to its cause, such as –</i></p>\n<ul><li>Arterial hypoxaemia.</li><li>Vasodilation (distended blood vessels).</li><li>Secretion of growth factors (such as platelet-derived growth factor and hepatocyte growth factor) from the lungs.</li><li>Overproduction of PGE2 by other tissues may be the causative factor for clubbing. Criteria / stages:<ul><li><b>Stage-1:</b> Enlargement of the soft tissue at the base of the nail.</li><li><b>Stage-2:</b> Obliteration of the angle between nail bed &amp; adjacent skin.</li><li><b>Stage-3:</b> Nail lost its longitudinal ridges &amp; become convex from above downwards &amp; from side to side.</li><li><b>Stage-4:</b> Drumstick appearance of the tip of the finger.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-clubbing"
-     ]
+     ],
+     "see": "p1-c01-0029"
     },
     {
      "id": "p1-c01-0029",
@@ -382,9 +387,11 @@
     {
      "id": "p1-c01-0031",
      "q": [
-      "A 45-year-old man presented in the medicine outpatient department for evaluation of clubbing."
+      "A 45-year-old man presented in the medicine outpatient department for evaluation of clubbing.",
+      "Enumerate causes of clubbing.",
+      "Mention points in the history and physical examination that you would look for during his clinical evaluation."
      ],
-     "a": "<ul><li>Enumerate causes of clubbing.</li><li>Mention points in the history and physical examination that you would look for during his clinical evaluation.</li></ul>\n\n<ul><li><b>Causes of clubbing:</b> Please see above.</li><li><b>Clinical evaluation:</b><ul><li><b>History:</b></li><li><b>Respiratory symptoms:</b> Cough, haemoptysis, foul smelling purulent sputum production, chest pain, features of superior venacaval obstruction.</li><li><b>CVS symptoms:</b> Cyanotic spell, breathlessness, palpitation.</li><li><b>GIT symptoms:</b> Chronic diarrhea, dysentery.</li><li><b>Physical examination:</b></li><li><b>General examination:</b> Cachexia, metastatic lymph node, features of hypertrophic osteoarthropathy, horner's syndrome, features of infective endocarditis (<i>e.g.</i> splinter haemorrhage, Osler's node, Janeway lesions <i>etc.</i>).</li><li><b>Respiratory system:</b> Features of mass lesion, pleural effusion, collapse, superior vena caval obstruction.</li><li><b>CVS:</b> Murmur.</li><li><b>GIT:</b> Splenomegaly, features of cirrhosis.</li></ul></li></ul>",
+     "a": "<ul><li><b>Causes of clubbing:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Clinical evaluation:</b><ul><li><b>History:</b></li><li><b>Respiratory symptoms:</b> Cough, haemoptysis, foul smelling purulent sputum production, chest pain, features of superior venacaval obstruction.</li><li><b>CVS symptoms:</b> Cyanotic spell, breathlessness, palpitation.</li><li><b>GIT symptoms:</b> Chronic diarrhea, dysentery.</li><li><b>Physical examination:</b></li><li><b>General examination:</b> Cachexia, metastatic lymph node, features of hypertrophic osteoarthropathy, horner's syndrome, features of infective endocarditis (<i>e.g.</i> splinter haemorrhage, Osler's node, Janeway lesions <i>etc.</i>).</li><li><b>Respiratory system:</b> Features of mass lesion, pleural effusion, collapse, superior vena caval obstruction.</li><li><b>CVS:</b> Murmur.</li><li><b>GIT:</b> Splenomegaly, features of cirrhosis.</li></ul></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -428,9 +435,10 @@
      "id": "p1-c01-0034",
      "q": [
       "What are the causes of generalized & localized oedema?",
-      "An 18 years man presented with generalized body swelling for 1 month."
+      "An 18 years man presented with generalized body swelling for 1 month.",
+      "What are the causes of this condition?"
      ],
-     "a": "<ul><li>What are the causes of this condition?</li></ul>\n\n<p>Common causes of generalized oedema:</p>\n<ul><li>Heart failure.</li><li><b>Renal cause:</b><ul><li>Nephrotic syndrome.</li><li>Acute nephritic syndrome.</li></ul></li><li><b>CLD (Chronic liver disease):</b> Cirrhosis of liver.</li><li><b>PEM (Protein energy malnutrition):</b> Kwashiorkor.</li><li>Hypothyroidism.</li></ul>\n<p><b>Common causes of localized / unilateral oedema:</b></p>\n<ul><li><b>Venous obstruction:</b> Deep vein thrombosis (DVT).</li><li><b>Lymphatic obstruction:</b> Filariasis.</li><li><b>Acute inflammatory oedema:</b> Cellulitis.</li><li>Type-I hypersensitivity oedema.</li></ul>\n<p><b>Causes of pitting oedema:</b></p>\n<ul><li>Heart failure.</li><li>Nephrotic syndrome.</li><li>Cirrhosis of liver.</li><li>Malnutrition.</li></ul>\n<p><b>Causes of non-pitting oedema:</b></p>\n<ul><li>Myxoedema (Hypothyroidism).</li><li>Lymphatic obstruction.</li></ul>",
+     "a": "<p>Common causes of generalized oedema:</p>\n<ul><li>Heart failure.</li><li><b>Renal cause:</b><ul><li>Nephrotic syndrome.</li><li>Acute nephritic syndrome.</li></ul></li><li><b>CLD (Chronic liver disease):</b> Cirrhosis of liver.</li><li><b>PEM (Protein energy malnutrition):</b> Kwashiorkor.</li><li>Hypothyroidism.</li></ul>\n<p><b>Common causes of localized / unilateral oedema:</b></p>\n<ul><li><b>Venous obstruction:</b> Deep vein thrombosis (DVT).</li><li><b>Lymphatic obstruction:</b> Filariasis.</li><li><b>Acute inflammatory oedema:</b> Cellulitis.</li><li>Type-I hypersensitivity oedema.</li></ul>\n<p><b>Causes of pitting oedema:</b></p>\n<ul><li>Heart failure.</li><li>Nephrotic syndrome.</li><li>Cirrhosis of liver.</li><li>Malnutrition.</li></ul>\n<p><b>Causes of non-pitting oedema:</b></p>\n<ul><li>Myxoedema (Hypothyroidism).</li><li>Lymphatic obstruction.</li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -476,9 +484,12 @@
     {
      "id": "p1-c01-0038",
      "q": [
-      "A 50-year-old patient presented with peripheral oedema."
+      "A 50-year-old patient presented with peripheral oedema.",
+      "Name 04 underlying causes.",
+      "Name relevant investigations with expected findings.",
+      "Describe the treatment of the patient."
      ],
-     "a": "<ul><li>Name 04 underlying causes.</li><li>Name relevant investigations with expected findings.</li><li>Describe the treatment of the patient.</li></ul>\n\n<ul><li><b>4 underlying causes:</b><ul><li>Congestive cardiac failure (CCF).</li><li>Nephrotic syndrome.</li><li>CLD.</li><li>Hypothyroidism.</li></ul></li><li><b>Relevant investigations:</b><ul><li><b>For CCF:</b> ECG, chest X-ray, echocardiography.</li><li><b>For nephrotic syndrome:</b> Urine R/E, 24 hours urinary total protein, plasma albumin level.</li><li><b>For CLD:</b> Plasma albumin, albumin / globulin ratio, prothrombin time, USG of whole abdomen.</li><li><b>For hypothyroidism:</b> Thyroid function test <i>e.g.</i> TSH, FT4, FT3.</li></ul></li><li><b>Treatment:</b><ul><li>Diuretics <i>e.g.</i> loop diuretics (<i>e.g.</i> frusemide), mineralocorticoid receptor antagonist (<i>e.g.</i> spironolactone).</li><li>Treatment of underlying cause.</li></ul></li></ul>",
+     "a": "<ul><li><b>4 underlying causes:</b><ul><li>Congestive cardiac failure (CCF).</li><li>Nephrotic syndrome.</li><li>CLD.</li><li>Hypothyroidism.</li></ul></li><li><b>Relevant investigations:</b><ul><li><b>For CCF:</b> ECG, chest X-ray, echocardiography.</li><li><b>For nephrotic syndrome:</b> Urine R/E, 24 hours urinary total protein, plasma albumin level.</li><li><b>For CLD:</b> Plasma albumin, albumin / globulin ratio, prothrombin time, USG of whole abdomen.</li><li><b>For hypothyroidism:</b> Thyroid function test <i>e.g.</i> TSH, FT4, FT3.</li></ul></li><li><b>Treatment:</b><ul><li>Diuretics <i>e.g.</i> loop diuretics (<i>e.g.</i> frusemide), mineralocorticoid receptor antagonist (<i>e.g.</i> spironolactone).</li><li>Treatment of underlying cause.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -488,9 +499,12 @@
     {
      "id": "p1-c01-0039",
      "q": [
-      "A 27-year-old primi lady presented with shortness of breath and increased pedal swelling for last 7 days in 37 weeks of pregnancy."
+      "A 27-year-old primi lady presented with shortness of breath and increased pedal swelling for last 7 days in 37 weeks of pregnancy.",
+      "Mention two differential diagnoses.",
+      "Mention the important physical findings in favour of your diagnosis.",
+      "Give and outline of treatment of this patient."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Mention the important physical findings in favour of your diagnosis.</li><li>Give and outline of treatment of this patient.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Pre-eclampsia.</li><li>Heart failure due to pre-existing valvular heart disease or congenital heart disease or anaemia.</li></ul></li><li><b>Treatment:</b><ul><li><b>General management:</b></li><li>Restriction of fluid intake.</li><li>Salt restriction.</li><li>Diuretics (<i>e.g.</i> frusemide).</li><li><b>Specific management:</b> According to cause.</li></ul></li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Pre-eclampsia.</li><li>Heart failure due to pre-existing valvular heart disease or congenital heart disease or anaemia.</li></ul></li><li><b>Treatment:</b><ul><li><b>General management:</b></li><li>Restriction of fluid intake.</li><li>Salt restriction.</li><li>Diuretics (<i>e.g.</i> frusemide).</li><li><b>Specific management:</b> According to cause.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
@@ -499,9 +513,11 @@
     {
      "id": "p1-c01-0040",
      "q": [
-      "A 35 year old male admitted with unilateral leg swelling for 10 days."
+      "A 35 year old male admitted with unilateral leg swelling for 10 days.",
+      "Name the differential diagnoses.",
+      "Write down the plan of investigations of this patient."
      ],
-     "a": "<ul><li>Name the differential diagnoses.</li><li>Write down the plan of investigations of this patient.</li></ul>\n\n<ul><li><b>D/D:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c01-0038\" href=\"#\">See the answer: A 50-year-old patient presented with peripheral oedema.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
@@ -510,9 +526,11 @@
     {
      "id": "p1-c01-0041",
      "q": [
-      "A 40-year-old man presented with generalized swelling of the body for 15 days."
+      "A 40-year-old man presented with generalized swelling of the body for 15 days.",
+      "What are the possibilities?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you investigate him?</li></ul>\n\n<ul><li><b>Causes of generalized oedema:</b> Please see above.</li><li><b>Investigations:</b><ul><li>ECG.</li><li>Chest X-ray PA view.</li><li>USG of whole abdomen.</li><li>Urine RME and 24 hours urinary total protein.</li><li>Plasma albumin and albumin/globulin ratio.</li><li>Thyroid function tests.</li><li>Renal function tests.</li></ul></li></ul>",
+     "a": "<ul><li><b>Causes of generalized oedema:</b> <a data-see=\"p1-c01-0036\" href=\"#\">See the answer: What are the common causes of generalized oedema with oliguria?</a></li><li><b>Investigations:</b><ul><li>ECG.</li><li>Chest X-ray PA view.</li><li>USG of whole abdomen.</li><li>Urine RME and 24 hours urinary total protein.</li><li>Plasma albumin and albumin/globulin ratio.</li><li>Thyroid function tests.</li><li>Renal function tests.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
@@ -521,9 +539,11 @@
     {
      "id": "p1-c01-0042",
      "q": [
-      "A 45 year old female patient came to you with generalized body swelling for 2 months."
+      "A 45 year old female patient came to you with generalized body swelling for 2 months.",
+      "Write 3 important differential diagnoses.",
+      "Make a checklist of clinical information to reach your diagnosis."
      ],
-     "a": "<ul><li>Write 3 important differential diagnoses.</li><li>Make a checklist of clinical information to reach your diagnosis.</li></ul>\n\n<ul><li><b>3 D/D:</b><ul><li>Nephrotic syndrome.</li><li>Congestive cardiac failure.</li><li>CLD.</li></ul></li><li><b>Checklist of clinical information:</b><ul><li>Oliguria, frothy urine, facial puffiness → Nephrotic syndrome.<ul><li>Orthopnoea, exertional breathlessness, history of cardiac disease, raised JVP, tender hepatomegaly, bilateral basal crepitations, pulsus alternans, gallop rhythm → Congestive cardiac failure.</li><li>Past history of jaundice, haematemesis, melaena, ascites, splenomegaly, caput medusa, spider naevi, loss of secondary sexual hairs → CLD.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>3 D/D:</b><ul><li>Nephrotic syndrome.</li><li>Congestive cardiac failure.</li><li>CLD.</li></ul></li><li><b>Checklist of clinical information:</b><ul><li>Oliguria, frothy urine, facial puffiness → Nephrotic syndrome.<ul><li>Orthopnoea, exertional breathlessness, history of cardiac disease, raised JVP, tender hepatomegaly, bilateral basal crepitations, pulsus alternans, gallop rhythm → Congestive cardiac failure.</li><li>Past history of jaundice, haematemesis, melaena, ascites, splenomegaly, caput medusa, spider naevi, loss of secondary sexual hairs → CLD.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
@@ -532,9 +552,12 @@
     {
      "id": "p1-c01-0043",
      "q": [
-      "A 50 year elderly patient presented with peripheral oedema."
+      "A 50 year elderly patient presented with peripheral oedema.",
+      "Name 4 underlying causes.",
+      "Name relevant investigations with expected findings.",
+      "Describe the treatment of the patient."
      ],
-     "a": "<ul><li>Name 4 underlying causes.</li><li>Name relevant investigations with expected findings.</li><li>Describe the treatment of the patient.</li></ul>\n\n<ul><li><b>4 underlying causes:</b><ul><li>Heart failure.</li><li>CLD.</li><li>Nephrotic syndrome.</li><li>PEM.</li></ul></li><li><b>Investigations with expected findings:</b><ul><li><b>ECG:</b> Features of LVH, RVH, ischaemia, arrhythmia in heart failure.</li><li><b>Chest X-ray P/A view:</b> Cardiomegaly, bilateral pleural effusion.</li><li><b>USG of whole abdomen:</b><ul><li>A s cit e s → in all a b o v e m e n tio n e d c o n ditio n s.</li><li>Hepatomegaly → CCF, in some cases of CLD.</li><li>Coarse echotexture of liver, dilated portal vein → CLD with portal hypertension.</li><li>Splenomegaly → CLD with portal hypertension.</li></ul></li><li><b>Urine R/E &amp; 24 hours urinary total protein:</b> Massive proteinuria in nephrotic syndrome.</li><li><b>Plasma albumin &amp; albumin/globulin ratio:</b><ul><li>Low albumin → PEM, CLD, nephrotic syndrome.</li><li>Altered A:G → PEM, CLD, NS.</li></ul></li></ul></li><li><b>Treatment:</b><ul><li><b>Supportive:</b> Treatment of oedema by –<ul><li>Fluid restriction.</li><li>Salt restriction with avoidance of salt-retaining drugs.</li><li>Diuretics.</li><li>Dietary supplementation of protein especially in PEM.</li><li>Albumin supplementation if hypoalbuminaemia.</li></ul></li><li><b>Specific treatment:</b> According to cause.</li></ul></li></ul>",
+     "a": "<ul><li><b>4 underlying causes:</b><ul><li>Heart failure.</li><li>CLD.</li><li>Nephrotic syndrome.</li><li>PEM.</li></ul></li><li><b>Investigations with expected findings:</b><ul><li><b>ECG:</b> Features of LVH, RVH, ischaemia, arrhythmia in heart failure.</li><li><b>Chest X-ray P/A view:</b> Cardiomegaly, bilateral pleural effusion.</li><li><b>USG of whole abdomen:</b><ul><li>A s cit e s → in all a b o v e m e n tio n e d c o n ditio n s.</li><li>Hepatomegaly → CCF, in some cases of CLD.</li><li>Coarse echotexture of liver, dilated portal vein → CLD with portal hypertension.</li><li>Splenomegaly → CLD with portal hypertension.</li></ul></li><li><b>Urine R/E &amp; 24 hours urinary total protein:</b> Massive proteinuria in nephrotic syndrome.</li><li><b>Plasma albumin &amp; albumin/globulin ratio:</b><ul><li>Low albumin → PEM, CLD, nephrotic syndrome.</li><li>Altered A:G → PEM, CLD, NS.</li></ul></li></ul></li><li><b>Treatment:</b><ul><li><b>Supportive:</b> Treatment of oedema by –<ul><li>Fluid restriction.</li><li>Salt restriction with avoidance of salt-retaining drugs.</li><li>Diuretics.</li><li>Dietary supplementation of protein especially in PEM.</li><li>Albumin supplementation if hypoalbuminaemia.</li></ul></li><li><b>Specific treatment:</b> According to cause.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -544,31 +567,39 @@
     {
      "id": "p1-c01-0044",
      "q": [
-      "A patient presents with unilateral leg swelling."
+      "A patient presents with unilateral leg swelling.",
+      "What are the possibilities?",
+      "How will you investigate such a case?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you investigate such a case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Causes of generalized oedema:</b> <a data-see=\"p1-c01-0036\" href=\"#\">See the answer: What are the common causes of generalized oedema with oliguria?</a></li><li><b>Investigations:</b><ul><li>ECG.</li><li>Chest X-ray PA view.</li><li>USG of whole abdomen.</li><li>Urine RME and 24 hours urinary total protein.</li><li>Plasma albumin and albumin/globulin ratio.</li><li>Thyroid function tests.</li><li>Renal function tests.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
-     ]
+     ],
+     "see": "p1-c01-0041"
     },
     {
      "id": "p1-c01-0045",
      "q": [
-      "A 40 years old lady presented with bilateral leg swelling."
+      "A 40 years old lady presented with bilateral leg swelling.",
+      "Mention 5 probable causes.",
+      "How would you investigate her?"
      ],
-     "a": "<ul><li>Mention 5 probable causes.</li><li>How would you investigate her?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Causes of generalized oedema:</b> <a data-see=\"p1-c01-0036\" href=\"#\">See the answer: What are the common causes of generalized oedema with oliguria?</a></li><li><b>Investigations:</b><ul><li>ECG.</li><li>Chest X-ray PA view.</li><li>USG of whole abdomen.</li><li>Urine RME and 24 hours urinary total protein.</li><li>Plasma albumin and albumin/globulin ratio.</li><li>Thyroid function tests.</li><li>Renal function tests.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
-     ]
+     ],
+     "see": "p1-c01-0044"
     },
     {
      "id": "p1-c01-0046",
      "q": [
-      "A 28-year-old lady with 36 weeks pregnancy presented with swelling of both legs and shortness of breath for last seven days."
+      "A 28-year-old lady with 36 weeks pregnancy presented with swelling of both legs and shortness of breath for last seven days.",
+      "Mention two differential diagnoses.",
+      "Mention the relevant investigations for diagnosis."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Mention the relevant investigations for diagnosis.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Pre-eclampsia.</li><li>Heart failure.</li></ul></li><li><b>Relevant investigations:</b><ul><li>CBC with ESR → For anaemia.</li><li>Urine RME → For proteinuria.</li><li>ECG, Echocardiography → To find out cardiac cause.</li><li>S. creatinine → To assess renal function.</li><li>FT3, FT4, TSH → To assess thyroid function.</li></ul></li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Pre-eclampsia.</li><li>Heart failure.</li></ul></li><li><b>Relevant investigations:</b><ul><li>CBC with ESR → For anaemia.</li><li>Urine RME → For proteinuria.</li><li>ECG, Echocardiography → To find out cardiac cause.</li><li>S. creatinine → To assess renal function.</li><li>FT3, FT4, TSH → To assess thyroid function.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-cyanosis"
@@ -703,29 +734,37 @@
     {
      "id": "p1-c01-0056",
      "q": [
-      "A 60 years old man presented with H/O fever for 3 months."
+      "A 60 years old man presented with H/O fever for 3 months.",
+      "What are the possible causes?",
+      "How will you investigate the patient?",
+      "Outline the management of this patient."
      ],
-     "a": "<ul><li>What are the possible causes?</li><li>How will you investigate the patient?</li><li>Outline the management of this patient.</li></ul>\n\n<ul><li><b>Possible causes:</b><ul><li>Tuberculosis</li><li>Kala-azar</li><li>Malaria</li><li>Leukaemia</li><li>Lymphoma</li><li>Aplastic anaemia</li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC.<ul><li>ESR.</li><li>Peripheral blood film (PBF).</li><li>Chest X-ray P/A view.</li><li>ICT for kala-azar.</li><li>ICT for malaria.</li><li>Blood film for malaria parasite.</li><li>Bone marrow examination.</li><li>Lymph node biopsy, if there is lymphadenopathy.</li></ul></li></ul></li><li><b>Management:</b> According to definite diagnosis.</li></ul>",
+     "a": "<ul><li><b>Possible causes:</b><ul><li>Tuberculosis</li><li>Kala-azar</li><li>Malaria</li><li>Leukaemia</li><li>Lymphoma</li><li>Aplastic anaemia</li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC.<ul><li>ESR.</li><li>Peripheral blood film (PBF).</li><li>Chest X-ray P/A view.</li><li>ICT for kala-azar.</li><li>ICT for malaria.</li><li>Blood film for malaria parasite.</li><li>Bone marrow examination.</li><li>Lymph node biopsy, if there is lymphadenopathy.</li></ul></li></ul></li><li><b>Management:</b> According to definite diagnosis.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c01-0057",
      "q": [
-      "A 20 years old student has come to you with the complaints of fever for 6 days with generalized rash."
+      "A 20 years old student has come to you with the complaints of fever for 6 days with generalized rash.",
+      "What are the differential diagnoses?",
+      "Mention investigations and treatment plan."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Mention investigations and treatment plan.</li></ul>\n\n<ul><li><b>Differential diagnosis of acute fever with rash:</b><ul><li>Measles.</li><li>Chicken pox.</li><li>Dengue.</li><li>Enteric fever.</li><li>Meningococcal meningitis.</li><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>Vasculitis.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count.<ul><li>ESR.</li><li>PBF.</li><li>Blood culture.</li><li>Other special tests according to clinical suspicion and initial investigation findings. Treatment plan:</li></ul></li><li>Reduction of temperature by paracetamol.</li><li>Supportive treatment in case of measles, chicken pox, dengue <i>etc.</i></li><li>Appropriate antibiotic for enteric fever &amp; meningococcal meningitis.</li><li>Chemotherapy or bone marrow transplantation in case of leukaemia and aplastic anaemia.</li><li>Steroid or immunosuppressants in case of vasculitis.</li></ul></li></ul>",
+     "a": "<ul><li><b>Differential diagnosis of acute fever with rash:</b><ul><li>Measles.</li><li>Chicken pox.</li><li>Dengue.</li><li>Enteric fever.</li><li>Meningococcal meningitis.</li><li>Acute leukaemia.</li><li>Aplastic anaemia.</li><li>Vasculitis.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count.<ul><li>ESR.</li><li>PBF.</li><li>Blood culture.</li><li>Other special tests according to clinical suspicion and initial investigation findings. Treatment plan:</li></ul></li><li>Reduction of temperature by paracetamol.</li><li>Supportive treatment in case of measles, chicken pox, dengue <i>etc.</i></li><li>Appropriate antibiotic for enteric fever &amp; meningococcal meningitis.</li><li>Chemotherapy or bone marrow transplantation in case of leukaemia and aplastic anaemia.</li><li>Steroid or immunosuppressants in case of vasculitis.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c01-0058",
      "q": [
-      "A 35 years old businessman has come to you with the complaints of fever for 4 months."
+      "A 35 years old businessman has come to you with the complaints of fever for 4 months.",
+      "Make a checklist of relevant questions you would ask this patient.",
+      "Mention the probable positive clinical signs according to your differential diagnoses."
      ],
-     "a": "<ul><li>Make a checklist of relevant questions you would ask this patient.</li><li>Mention the probable positive clinical signs according to your differential diagnoses.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c01-0059",

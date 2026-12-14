@@ -48,13 +48,17 @@
     {
      "id": "p1-c11-0004",
      "q": [
-      "A 50 years old hypertensive patient attended medicine OPD. His RBS report showing 14 mmol/L."
+      "A 50 years old hypertensive patient attended medicine OPD. His RBS report showing 14 mmol/L.",
+      "How will you confirm diabetes mellitus in this patient?",
+      "What other complications you will search in this patient?",
+      "Name four groups of oral antidiabetic agents with one example from each group."
      ],
-     "a": "<ul><li>How will you confirm diabetes mellitus in this patient?</li><li>What other complications you will search in this patient?</li><li>Name four groups of oral antidiabetic agents with one example from each group.</li></ul>\n\n<p>Please write from below discussion.</p>",
+     "a": "<p>WHO diagnostic criteria of DM:</p>\n<ul><li><b>Patient complains of symptoms suggesting diabetes:</b> Polyuria, polydipsia, polyphagia, weight loss, weakness.</li><li><b>Blood sugar levels:</b><ul><li>Fasting plasma glucose ≥ 7.0 mmol/l (126 mg/dl).</li><li>Random and 2 hours after breakfast plasma glucose ≥ 11.1 mmol/l (200 mg/dl).</li></ul></li><li><b>HbA1c level:</b> &gt; 6.5%.<ul><li>One abnormal laboratory value is diagnostic in symptomatic individuals; two values are needed in asymptomatic people.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
-     ]
+     ],
+     "see": "p1-c11-0007"
     }
    ]
   },
@@ -153,14 +157,17 @@
      "id": "p1-c11-0012",
      "q": [
       "How will you manage a diabetic patient?",
-      "A 55 years old obese lady presented to you with the complaints of polyuria, polydipsia and weakness for few weeks."
+      "A 55 years old obese lady presented to you with the complaints of polyuria, polydipsia and weakness for few weeks.",
+      "How will you investigate her?",
+      "Give an outline of management of this lady."
      ],
-     "a": "<ul><li>How will you investigate her?</li><li>Give an outline of management of this lady.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus",
       "P1-polyuria"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c11-0013",
@@ -168,9 +175,11 @@
       "How will you investigate a case of diabetes mellitus? How will you review him in follow-up clinic?",
       "What is the treatment plan for a diabetic patient?",
       "A 36 years old lady presents to you with a blood sugar level of 18 mmol/L detected first time in her life. Outline your management plan.",
-      "A 38-year-old male presented with increased thirst, passage of a large volume of urine and weight loss."
+      "A 38-year-old male presented with increased thirst, passage of a large volume of urine and weight loss.",
+      "How will you investigate to establish your diagnosis?",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>How will you investigate to establish your diagnosis?</li><li>How will you manage him?</li></ul>\n\n<p>Management of a diabetic patient:</p>\n<p><b>History:</b></p>\n<ul><li>Weight gain or loss.</li><li>Family history of DM and its complications.</li><li>Sedentary lifestyle.</li><li>Hypertension.</li><li>Ischaemic heart disease.</li><li>Smoking.</li><li>Alcohol use.</li></ul>\n<p><b>Clinical features:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Polyuria.</li><li>Polydipsia (thirst).</li><li>Polyphagia.</li><li>Weight loss.</li><li>Weakness.</li><li>Frequent superficial infections (vaginitis, fungal skin infections).</li><li>Slow healing of skin lesions after minor trauma.</li><li>Mood change, irritability, difficulty in concentrating, apathy.</li><li>Erectile dysfunction.</li></ul>\n<p><b>Signs / physical examination:</b></p>\n<ul><li>Weight or BMI.</li><li>Foot examination.</li><li>Peripheral pulses.</li><li>Insulin injection sites.</li><li>Retinal examination – retinopathy in longstanding DM.</li><li>Orthostatic blood pressure – may be postural hypotension.</li><li>Neurological examination – peripheral neuropathy.</li></ul>\n<p><b>Investigations:</b> Please see above for diagnostic criteria of DM.</p>\n<p><b>Blood glucose levels:</b></p>\n<ul><li>Random blood glucose.</li><li><b>Fasting blood glucose:</b> ≥ 7.0 mmol/L (≥ 126 mg/dl).</li><li><b>Post-prandial blood glucose (2 hours after meal):</b> ≥ 11.1 mmol/L (≥ 200 mg/dl).</li><li>Oral glucose tolerance test (OGTT).</li><li><b>Urine examination:</b> For glucose, protein (nephropathy) &amp; ketone bodies.</li><li><b>Glycated haemoglobin (HbA1c):</b> &gt; 6.5% is considered as diagnostic.</li></ul>\n<p><b>Other investigations:</b></p>\n<ul><li>Fasting lipid profile.</li><li>Blood urea and creatinine.</li><li>Serum electrolytes.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Dietary modification:</b> Approximately 50% of new cases of diabetes can be controlled adequately by diet alone.</li><li><b>Discipline (Lifestyle modification):</b> Exercise, cessation of smoking and alcohol <i>etc.</i></li></ul>\n<p><b>Drugs:</b></p>\n<ul><li><b>Oral anti-diabetic drugs:</b> For type-2 DM.</li><li><b>Insulin:</b></li></ul>\n<p><b>Type-1 diabetes:</b> Only therapy with insulin.</p>\n<p><b>Type-2 diabetes:</b> When combination of drug treatment is failed, pregnancy, complications such as DKA, HHS, acute MI, stroke, chronic complications of DM, patient undergoing surgery.</p>",
+     "a": "<p>Management of a diabetic patient:</p>\n<p><b>History:</b></p>\n<ul><li>Weight gain or loss.</li><li>Family history of DM and its complications.</li><li>Sedentary lifestyle.</li><li>Hypertension.</li><li>Ischaemic heart disease.</li><li>Smoking.</li><li>Alcohol use.</li></ul>\n<p><b>Clinical features:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Polyuria.</li><li>Polydipsia (thirst).</li><li>Polyphagia.</li><li>Weight loss.</li><li>Weakness.</li><li>Frequent superficial infections (vaginitis, fungal skin infections).</li><li>Slow healing of skin lesions after minor trauma.</li><li>Mood change, irritability, difficulty in concentrating, apathy.</li><li>Erectile dysfunction.</li></ul>\n<p><b>Signs / physical examination:</b></p>\n<ul><li>Weight or BMI.</li><li>Foot examination.</li><li>Peripheral pulses.</li><li>Insulin injection sites.</li><li>Retinal examination – retinopathy in longstanding DM.</li><li>Orthostatic blood pressure – may be postural hypotension.</li><li>Neurological examination – peripheral neuropathy.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c11-0021\" href=\"#\">See the answer: A 55 year old male presents for assessment who is recently diagnosed as type-2…</a>for diagnostic criteria of DM.</p>\n<p><b>Blood glucose levels:</b></p>\n<ul><li>Random blood glucose.</li><li><b>Fasting blood glucose:</b> ≥ 7.0 mmol/L (≥ 126 mg/dl).</li><li><b>Post-prandial blood glucose (2 hours after meal):</b> ≥ 11.1 mmol/L (≥ 200 mg/dl).</li><li>Oral glucose tolerance test (OGTT).</li><li><b>Urine examination:</b> For glucose, protein (nephropathy) &amp; ketone bodies.</li><li><b>Glycated haemoglobin (HbA1c):</b> &gt; 6.5% is considered as diagnostic.</li></ul>\n<p><b>Other investigations:</b></p>\n<ul><li>Fasting lipid profile.</li><li>Blood urea and creatinine.</li><li>Serum electrolytes.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Dietary modification:</b> Approximately 50% of new cases of diabetes can be controlled adequately by diet alone.</li><li><b>Discipline (Lifestyle modification):</b> Exercise, cessation of smoking and alcohol <i>etc.</i></li></ul>\n<p><b>Drugs:</b></p>\n<ul><li><b>Oral anti-diabetic drugs:</b> For type-2 DM.</li><li><b>Insulin:</b></li></ul>\n<p><b>Type-1 diabetes:</b> Only therapy with insulin.</p>\n<p><b>Type-2 diabetes:</b> When combination of drug treatment is failed, pregnancy, complications such as DKA, HHS, acute MI, stroke, chronic complications of DM, patient undergoing surgery.</p>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -190,9 +199,12 @@
     {
      "id": "p1-c11-0015",
      "q": [
-      "A 38-year-old man presents with increased frequency of micturition, weight loss for two months. He has recorded blood sugar level 200 mg/dl with glucometer at a local medicine shop."
+      "A 38-year-old man presents with increased frequency of micturition, weight loss for two months. He has recorded blood sugar level 200 mg/dl with glucometer at a local medicine shop.",
+      "How will you confirm the diagnosis of diabetes mellitus for him?",
+      "Give an outline of management of T2DM for him?",
+      "Write down the microvascular complications that he may develop subsequently."
      ],
-     "a": "<ul><li>How will you confirm the diagnosis of diabetes mellitus for him?</li><li>Give an outline of management of T2DM for him?</li><li>Write down the microvascular complications that he may develop subsequently.</li></ul>\n\n<ul><li><b>Confirmation of DM:</b><ul><li>OGTT.</li><li>HbA1c level.</li></ul></li><li><b>Outline of management of type-2 DM:</b> Please see above.</li><li><b>Microvascular complications:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>Confirmation of DM:</b><ul><li>OGTT.</li><li>HbA1c level.</li></ul></li><li><b>Outline of management of type-2 DM:</b> <a data-see=\"p1-c11-0022\" href=\"#\">See the answer: A 65 years old lady presented with 15 years history of diabetes mellitus.</a></li><li><b>Microvascular complications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -201,9 +213,12 @@
     {
      "id": "p1-c11-0016",
      "q": [
-      "A 50 year old obese man came to medicine outdoor with a report of random blood sugar 15 mmol/L."
+      "A 50 year old obese man came to medicine outdoor with a report of random blood sugar 15 mmol/L.",
+      "What history will you take in favour of your diagnosis?",
+      "Mention the appropriate investigation with interpretation to establish diagnosis.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What history will you take in favour of your diagnosis?</li><li>Mention the appropriate investigation with interpretation to establish diagnosis.</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>History:</b> Please see above.</li><li><b>Investigations with interpretation:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>History:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations with interpretation:</b> <a data-see=\"p1-c11-0032\" href=\"#\">See the answer: A man of 42 years age presented with polyuria, increased thirst &amp; profound weig…</a></li><li><b>Management:</b> <a data-see=\"p1-c11-0015\" href=\"#\">See the answer: A 38-year-old man presents with increased frequency of micturition, weight loss…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -212,9 +227,12 @@
     {
      "id": "p1-c11-0017",
      "q": [
-      "A 50-years-old man came to Medicine outdoor with a report of random blood sugar 15 mmol/L."
+      "A 50-years-old man came to Medicine outdoor with a report of random blood sugar 15 mmol/L.",
+      "What history will you take in favour of your diagnosis?",
+      "Mention the appropriate investigation with interpretation to establish diagnosis.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What history will you take in favour of your diagnosis?</li><li>Mention the appropriate investigation with interpretation to establish diagnosis.</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>History:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>History:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c11-0032\" href=\"#\">See the answer: A man of 42 years age presented with polyuria, increased thirst &amp; profound weig…</a></li><li><b>Management:</b> <a data-see=\"p1-c11-0016\" href=\"#\">See the answer: A 50 year old obese man came to medicine outdoor with a report of random blood…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -250,7 +268,7 @@
      "q": [
       "How will you evaluate & manage a 45 year old newly diagnosed case of diabetes mellitus?"
      ],
-     "a": "<p>Evaluation of the patient:</p>\n<ul><li><b>By clinical examination:</b><ul><li>Pulse.</li><li>Blood pressure (to identify HTN).</li><li>Weight.</li><li>Peripheral pulse.</li><li>Bowel &amp; bladder habit.</li><li>Dermatome (sensory loss).</li><li>Any burning sensation of the feet.</li><li><b>Foot examination. Target BP of a diabetic patient:</b><ul><li><b>Without proteinuria:</b> 130/80 mmHg; ✓ Proteinuria &gt; 1g /24 hour: 125/75 mmHg.</li></ul></li></ul></li><li><b>Investigations of co-morbidity:</b><ul><li>Hb%.</li><li>ECG.</li><li>HBA1c.</li><li>Serum fasting lipid profile.</li><li>Serum creatinine.</li><li>Urine R/E.</li><li>24 hours urine examination for microalbiminuria.</li></ul></li></ul>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Evaluation of the patient:</p>\n<ul><li><b>By clinical examination:</b><ul><li>Pulse.</li><li>Blood pressure (to identify HTN).</li><li>Weight.</li><li>Peripheral pulse.</li><li>Bowel &amp; bladder habit.</li><li>Dermatome (sensory loss).</li><li>Any burning sensation of the feet.</li><li><b>Foot examination. Target BP of a diabetic patient:</b><ul><li><b>Without proteinuria:</b> 130/80 mmHg; ✓ Proteinuria &gt; 1g /24 hour: 125/75 mmHg.</li></ul></li></ul></li><li><b>Investigations of co-morbidity:</b><ul><li>Hb%.</li><li>ECG.</li><li>HBA1c.</li><li>Serum fasting lipid profile.</li><li>Serum creatinine.</li><li>Urine R/E.</li><li>24 hours urine examination for microalbiminuria.</li></ul></li></ul>\n<p><b>Management:</b> <a data-see=\"p1-c11-0019\" href=\"#\">See the answer: Write down the dietary management of diabetes mellitus.</a></p>",
      "tags": [
       "DU",
       "12J"
@@ -262,9 +280,12 @@
     {
      "id": "p1-c11-0021",
      "q": [
-      "A 55 year old male presents for assessment who is recently diagnosed as type-2 diabetes mellitus."
+      "A 55 year old male presents for assessment who is recently diagnosed as type-2 diabetes mellitus.",
+      "Mention points that you would look for during routine clinical assessment.",
+      "Write down initial investigations for his assessment.",
+      "What complications may arise in this patient?"
      ],
-     "a": "<ul><li>Mention points that you would look for during routine clinical assessment.</li><li>Write down initial investigations for his assessment.</li><li>What complications may arise in this patient?</li></ul>\n\n<ul><li><b>Clinical assessment:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Complications:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>Clinical assessment:</b> <a data-see=\"p1-c11-0009\" href=\"#\">See the answer: Write down the role of glycated haemoglobin for the assessment of glycaemic con…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c11-0032\" href=\"#\">See the answer: A man of 42 years age presented with polyuria, increased thirst &amp; profound weig…</a></li><li><b>Complications:</b> <a data-see=\"p1-c11-0022\" href=\"#\">See the answer: A 65 years old lady presented with 15 years history of diabetes mellitus.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -273,9 +294,12 @@
     {
      "id": "p1-c11-0022",
      "q": [
-      "A 65 years old lady presented with 15 years history of diabetes mellitus."
+      "A 65 years old lady presented with 15 years history of diabetes mellitus.",
+      "What are the key points you will look during clinical examination?",
+      "Outline the management steps in type-2 diabetes mellitus.",
+      "Mention the macrovascular complications of diabetes mellitus."
      ],
-     "a": "<ul><li>What are the key points you will look during clinical examination?</li><li>Outline the management steps in type-2 diabetes mellitus.</li><li>Mention the macrovascular complications of diabetes mellitus.</li></ul>\n\n<ul><li><b>Clinical examination:</b> Please see above.</li><li><b>Management of type-2 DM:</b> Please see above.</li><li><b>Macrovascular complications of DM:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>Clinical examination:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management of type-2 DM:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Macrovascular complications of DM:</b> <a data-see=\"p1-c11-0044\" href=\"#\">See the answer: What are the complications of diabetes mellitus?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -284,13 +308,16 @@
     {
      "id": "p1-c11-0023",
      "q": [
-      "A 60 years old man presented with 15 years history of type-2 diabetes mellitus."
+      "A 60 years old man presented with 15 years history of type-2 diabetes mellitus.",
+      "What are the key points you will look during his clinical examination?",
+      "Outline the management steps of type-2 diabetes mellitus."
      ],
-     "a": "<ul><li>What are the key points you will look during his clinical examination?</li><li>Outline the management steps of type-2 diabetes mellitus.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c11-0024",
@@ -372,9 +399,11 @@
     {
      "id": "p1-c11-0031",
      "q": [
-      "A 45 years old lady with BMI 32, presented with polyuria and polydipsia."
+      "A 45 years old lady with BMI 32, presented with polyuria and polydipsia.",
+      "How will you investigate & diagnose the case?",
+      "Give in short the dietary management of this patient."
      ],
-     "a": "<ul><li>How will you investigate &amp; diagnose the case?</li><li>Give in short the dietary management of this patient.</li></ul>\n\n<ul><li><b>Investigations &amp; diagnosis:</b> Please see above.</li><li><b>Dietary management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Investigations &amp; diagnosis:</b> <a data-see=\"p1-c11-0017\" href=\"#\">See the answer: A 50-years-old man came to Medicine outdoor with a report of random blood sugar…</a></li><li><b>Dietary management:</b> <a data-see=\"p1-c11-0019\" href=\"#\">See the answer: Write down the dietary management of diabetes mellitus.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus",
@@ -384,9 +413,12 @@
     {
      "id": "p1-c11-0032",
      "q": [
-      "A man of 42 years age presented with polyuria, increased thirst & profound weight loss."
+      "A man of 42 years age presented with polyuria, increased thirst & profound weight loss.",
+      "Mention the investigations to establish your diagnosis with interpretation.",
+      "Mention the physical signs you will note during physical examination.",
+      "How will you review him in follow-up clinic?"
      ],
-     "a": "<ul><li>Mention the investigations to establish your diagnosis with interpretation.</li><li>Mention the physical signs you will note during physical examination.</li><li>How will you review him in follow-up clinic?</li></ul>\n\n<ul><li>Provisional diagnosis with investigations with interpretation: This is case of diabetes mellitus. Please see above for investigations.</li><li><b>Physical signs:</b> Please see above.</li><li><b>Review in follow-up clinic:</b> (Please see above for details).<ul><li>Blood glucose level at fasting &amp; 2 hours after breakfast.</li><li>Serum creatinine.</li><li>HbA1C.</li><li>Fasting lipid profile.</li><li>Urine R/E or 24 hours total protein for microalbuminuria.</li><li>ECG.</li></ul></li></ul>\n<p>Gestational Diabetes Mellitus (GDM)</p>",
+     "a": "<ul><li>Provisional diagnosis with investigations with interpretation: This is case of diabetes mellitus. <a data-see=\"p1-c11-0021\" href=\"#\">See the answer: A 55 year old male presents for assessment who is recently diagnosed as type-2…</a>for investigations.</li><li><b>Physical signs:</b> <a data-see=\"p1-c11-0018\" href=\"#\">See the answer: A 55-year-old man presents in out-patient department for follow up. He has been…</a></li><li><b>Review in follow-up clinic:</b> <a data-see=\"p1-c11-0013\" href=\"#\">See the answer: How will you investigate a case of diabetes mellitus? How will you review him i…</a>for details).<ul><li>Blood glucose level at fasting &amp; 2 hours after breakfast.</li><li>Serum creatinine.</li><li>HbA1C.</li><li>Fasting lipid profile.</li><li>Urine R/E or 24 hours total protein for microalbuminuria.</li><li>ECG.</li></ul></li></ul>\n<p>Gestational Diabetes Mellitus (GDM)</p>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus",
@@ -411,7 +443,7 @@
       "Classify anti-diabetic drug.",
       "Mention anti-diabetic drugs."
      ],
-     "a": "<p>Anti-diabetic drugs:</p>\n<ul><li><b>Parenteral anti-diabetic drug:</b> Insulin preparations, GLP1 analogues.</li><li><b>Oral anti-diabetic drugs:</b> <i>e.g.</i> Metformin, Sulfonylureas <i>etc.</i></li></ul>\n<p>For details- Please see below.</p>",
+     "a": "<p>Anti-diabetic drugs:</p>\n<ul><li><b>Parenteral anti-diabetic drug:</b> Insulin preparations, GLP1 analogues.</li><li><b>Oral anti-diabetic drugs:</b> <i>e.g.</i> Metformin, Sulfonylureas <i>etc.</i></li></ul>\n<p>For details- <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -472,14 +504,15 @@
      "q": [
       "Write short note on: Insulin therapy."
      ],
-     "a": "<p>Please write from above discussion.</p>\n<p>Viva</p>",
+     "a": "<p>Common side effects of insulin therapy:</p>\n<ul><li>Hypoglycaemia.</li><li>Weight gain.</li><li>Peripheral oedema (insulin treatment causes salt and water retention in the short term).</li><li>Insulin antibodies (animal insulins).</li><li>Local allergy (rare).</li><li>Lipodystrophy at injection sites.</li></ul>",
      "tags": [
       "DU",
       "08J"
      ],
      "topics": [
       "P1-insulin-therapy"
-     ]
+     ],
+     "see": "p1-c11-0037"
     },
     {
      "id": "p1-c11-0039",
@@ -572,16 +605,19 @@
       "How will you diagnose a diabetic patient for microvascular / macrovascular complication?",
       "How would you investigate & manage microvascular complications of DM?"
      ],
-     "a": "<p>Diagnosis of macrovascular complications:</p>\n<ul><li><b>Clinical diagnosis:</b><ul><li><b>Coronary circulation:</b> Signs &amp; symptoms of ischaemic heart disease will be present. &gt; Peripheral circulation: Intermittent claudication, absent / hypovolaemic peripheral pulses. B) Investigations:</li><li>ECG.</li><li>Color Doppler (for peripheral circulation).</li></ul></li></ul>\n<p><b>Diagnosis of microvascular complications:</b></p>\n<ul><li><b>Clinical diagnosis:</b><ul><li>Fundoscopy to examine optic disc.<ul><li>History of altered bowel habit.</li><li>Peripheral arterial circulation.</li><li>Test for peripheral sensation.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>S. creatinine.</li><li>24 hours total protein for microalbuminuria.</li></ul></li></ul>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Diagnosis of macrovascular complications:</p>\n<ul><li><b>Clinical diagnosis:</b><ul><li><b>Coronary circulation:</b> Signs &amp; symptoms of ischaemic heart disease will be present. &gt; Peripheral circulation: Intermittent claudication, absent / hypovolaemic peripheral pulses. B) Investigations:</li><li>ECG.</li><li>Color Doppler (for peripheral circulation).</li></ul></li></ul>\n<p><b>Diagnosis of microvascular complications:</b></p>\n<ul><li><b>Clinical diagnosis:</b><ul><li>Fundoscopy to examine optic disc.<ul><li>History of altered bowel habit.</li><li>Peripheral arterial circulation.</li><li>Test for peripheral sensation.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>S. creatinine.</li><li>24 hours total protein for microalbuminuria.</li></ul></li></ul>\n<p><b>Management:</b> <a data-see=\"p1-c11-0031\" href=\"#\">See the answer: A 45 years old lady with BMI 32, presented with polyuria and polydipsia.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0046",
      "q": [
-      "A 55 years male presented with unintentional weight loss for 4 months. On query he gives history of polyuria and polydipsia within this period of illness."
+      "A 55 years male presented with unintentional weight loss for 4 months. On query he gives history of polyuria and polydipsia within this period of illness.",
+      "What is the most likely possibility?",
+      "How will you confirm your diagnosis mentioning their cut off value?",
+      "How will you clinically assess microvascular complications of this condition?"
      ],
-     "a": "<ul><li>What is the most likely possibility?</li><li>How will you confirm your diagnosis mentioning their cut off value?</li><li>How will you clinically assess microvascular complications of this condition?</li></ul>\n\n<ul><li><b>Most likely possibility:</b> Diabetes mellitus.</li><li><b>Confirmation of diagnosis:</b> Please see above.</li><li><b>Clinical assessment of microvascular complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely possibility:</b> Diabetes mellitus.</li><li><b>Confirmation of diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Clinical assessment of microvascular complications:</b> <a data-see=\"p1-c11-0021\" href=\"#\">See the answer: A 55 year old male presents for assessment who is recently diagnosed as type-2…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-polyuria"
@@ -642,9 +678,11 @@
     {
      "id": "p1-c11-0050",
      "q": [
-      "A 25-year-old male diabetic patient who stopped insulin last week presented with unconsciousness. On examination, his GCS was 8, respiratory rate was 25 per minute, and BP was 80/50 mm Hg. His RBS was 35 mmol/L, serum electrolyte showed serum Na 132 mmol/L, K 3.2 mmol/L, Cl 95 mmol/L, HCO₃⁻ 10 mmol/L."
+      "A 25-year-old male diabetic patient who stopped insulin last week presented with unconsciousness. On examination, his GCS was 8, respiratory rate was 25 per minute, and BP was 80/50 mm Hg. His RBS was 35 mmol/L, serum electrolyte showed serum Na 132 mmol/L, K 3.2 mmol/L, Cl 95 mmol/L, HCO₃⁻ 10 mmol/L.",
+      "What further investigations do you suggest?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What further investigations do you suggest?</li><li>How will you treat him?</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is diabetic ketoacidosis.</p>\n<ul><li><b>Further investigations:</b><ul><li>Urinalysis for ketones.</li><li>Blood urea and serum creatinine levels.</li><li>Serum amylase.</li><li><b>ECG:</b> For evidence of acute MI, hypokalaemia.</li><li>Chest X-ray- Consolidation, pulmonary oedema.</li><li><b>Infection screen:</b> Full blood count, blood and urine culture, C-reactive protein, COVID-19 swab if at risk.</li></ul></li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is diabetic ketoacidosis.</p>\n<ul><li><b>Further investigations:</b><ul><li>Urinalysis for ketones.</li><li>Blood urea and serum creatinine levels.</li><li>Serum amylase.</li><li><b>ECG:</b> For evidence of acute MI, hypokalaemia.</li><li>Chest X-ray- Consolidation, pulmonary oedema.</li><li><b>Infection screen:</b> Full blood count, blood and urine culture, C-reactive protein, COVID-19 swab if at risk.</li></ul></li><li><b>Treatment:</b> <a data-see=\"p1-c11-0048\" href=\"#\">See the answer: How will you manage a case of diabetic ketoacidosis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -653,9 +691,12 @@
     {
      "id": "p1-c11-0051",
      "q": [
-      "A 25 years old type-1 diabetic patient having erratic compliance to insulin presented with fever, mental obtundation, polyuria, dry skin and shock."
+      "A 25 years old type-1 diabetic patient having erratic compliance to insulin presented with fever, mental obtundation, polyuria, dry skin and shock.",
+      "What is your provisional diagnosis?",
+      "What are the medical emergencies that may arise in diabetic patients?",
+      "Outline the management plan of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the medical emergencies that may arise in diabetic patients?</li><li>Outline the management plan of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Medical emergencies in diabetic patients:</b><ul><li>Hypoglycaemic coma.</li><li>Diabetic ketoacidosis.</li><li>Hyperosmolar hyperglycaemic state.</li><li>Lactic acidosis.</li></ul></li><li><b>Management of diabetic ketoacidosis:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Medical emergencies in diabetic patients:</b><ul><li>Hypoglycaemic coma.</li><li>Diabetic ketoacidosis.</li><li>Hyperosmolar hyperglycaemic state.</li><li>Lactic acidosis.</li></ul></li><li><b>Management of diabetic ketoacidosis:</b> <a data-see=\"p1-c11-0048\" href=\"#\">See the answer: How will you manage a case of diabetic ketoacidosis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka",
@@ -665,9 +706,12 @@
     {
      "id": "p1-c11-0052",
      "q": [
-      "A 22-year-old male presents with intense thirst, increased volume, frequency of urine and respiratory distress following 07 days of febrile illness. His CBG is 26 mmol/L."
+      "A 22-year-old male presents with intense thirst, increased volume, frequency of urine and respiratory distress following 07 days of febrile illness. His CBG is 26 mmol/L.",
+      "What is your provisional diagnosis?",
+      "What investigations will you suggest for diagnosis and management?",
+      "Mention the principles of treatment."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigations will you suggest for diagnosis and management?</li><li>Mention the principles of treatment.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c11-0050\" href=\"#\">See the answer: A 25-year-old male diabetic patient who stopped insulin last week presented wit…</a></li><li><b>Principles of treatment:</b> <a data-see=\"p1-c11-0048\" href=\"#\">See the answer: How will you manage a case of diabetic ketoacidosis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -676,9 +720,12 @@
     {
      "id": "p1-c11-0053",
      "q": [
-      "A 20 years male patient presented with intense thirst, increased volume and frequency of urine and respiratory distress following 7 days of febrile illness. CBG was 25 mmol/L."
+      "A 20 years male patient presented with intense thirst, increased volume and frequency of urine and respiratory distress following 7 days of febrile illness. CBG was 25 mmol/L.",
+      "What is your provisional diagnosis?",
+      "What investigation you will do to reach diagnosis?",
+      "Mention the principles of treatment."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigation you will do to reach diagnosis?</li><li>Mention the principles of treatment.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c11-0052\" href=\"#\">See the answer: A 22-year-old male presents with intense thirst, increased volume, frequency of…</a></li><li><b>Principles of treatment:</b> <a data-see=\"p1-c11-0052\" href=\"#\">See the answer: A 22-year-old male presents with intense thirst, increased volume, frequency of…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -687,9 +734,11 @@
     {
      "id": "p1-c11-0054",
      "q": [
-      "A 15-year-old type-1 diabetic boy presented with unconsciousness and his random blood sugar level is 30 mmol/L."
+      "A 15-year-old type-1 diabetic boy presented with unconsciousness and his random blood sugar level is 30 mmol/L.",
+      "What is your provisional diagnosis? How will you investigate him?",
+      "How will you differentiate hypoglycemic coma from hyperglycemic coma?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis? How will you investigate him?</li><li>How will you differentiate hypoglycemic coma from hyperglycemic coma?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis (DKA).</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<ul><li><b>Differences between hypoglycaemic and hyperglycaemic coma:</b> Please see in- Diabetic coma portion.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis (DKA).</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c11-0052\" href=\"#\">See the answer: A 22-year-old male presents with intense thirst, increased volume, frequency of…</a></p>\n<ul><li><b>Differences between hypoglycaemic and hyperglycaemic coma:</b> Please see in- Diabetic coma portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -698,9 +747,11 @@
     {
      "id": "p1-c11-0055",
      "q": [
-      "A 50 year old diabetic patient admitted in medicine ward with disorientation. He is febrile and discontinuation of medication for DM for last 3 days."
+      "A 50 year old diabetic patient admitted in medicine ward with disorientation. He is febrile and discontinuation of medication for DM for last 3 days.",
+      "What is the most likely diagnosis and what investigations you will do?",
+      "Outline the management plan."
      ],
-     "a": "<ul><li>What is the most likely diagnosis and what investigations you will do?</li><li>Outline the management plan.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis (DKA).</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<ul><li><b>Management plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis (DKA).</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c11-0052\" href=\"#\">See the answer: A 22-year-old male presents with intense thirst, increased volume, frequency of…</a></p>\n<ul><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -709,9 +760,11 @@
     {
      "id": "p1-c11-0056",
      "q": [
-      "A 55-year-old male, diabetic patient admitted with respiratory distress and drowsiness for 1 day. He has history of fever and does not take insulin for 3 days."
+      "A 55-year-old male, diabetic patient admitted with respiratory distress and drowsiness for 1 day. He has history of fever and does not take insulin for 3 days.",
+      "What is your clinical diagnosis?",
+      "How will you investigate him? Give the management options."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate him? Give the management options.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations &amp; management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations &amp; management:</b> <a data-see=\"p1-c11-0055\" href=\"#\">See the answer: A 50 year old diabetic patient admitted in medicine ward with disorientation. H…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -720,20 +773,26 @@
     {
      "id": "p1-c11-0057",
      "q": [
-      "A diabetic patient suddenly developed altered consciousness. On investigations, blood and urine ketone body was noted."
+      "A diabetic patient suddenly developed altered consciousness. On investigations, blood and urine ketone body was noted.",
+      "How will you clinically assess the patient?",
+      "How will you manage him in first hour?"
      ],
-     "a": "<ul><li>How will you clinically assess the patient?</li><li>How will you manage him in first hour?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis (DKA).</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c11-0055\" href=\"#\">See the answer: A 50 year old diabetic patient admitted in medicine ward with disorientation. H…</a></p>\n<ul><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
-     ]
+     ],
+     "see": "p1-c11-0055"
     },
     {
      "id": "p1-c11-0058",
      "q": [
-      "A 33-year-old male presents in the emergency room in an unconscious state. His attendant states that he had polyuria, polydipsia, weight loss and blurring of vision for one month. On examination his pulse rate is 120/min, blood pressure is 80/60 mmHg, he is grossly dehydrated and dyspnoeic."
+      "A 33-year-old male presents in the emergency room in an unconscious state. His attendant states that he had polyuria, polydipsia, weight loss and blurring of vision for one month. On examination his pulse rate is 120/min, blood pressure is 80/60 mmHg, he is grossly dehydrated and dyspnoeic.",
+      "What is your most likely diagnosis?",
+      "Give a list of investigations along with expected findings.",
+      "Write down principles of management for him."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Give a list of investigations along with expected findings.</li><li>Write down principles of management for him.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c11-0057\" href=\"#\">See the answer: A diabetic patient suddenly developed altered consciousness. On investigations,…</a></li><li><b>Principles of management:</b> <a data-see=\"p1-c11-0056\" href=\"#\">See the answer: A 55-year-old male, diabetic patient admitted with respiratory distress and dro…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka",
@@ -743,9 +802,12 @@
     {
      "id": "p1-c11-0059",
      "q": [
-      "A 20 years male patient presented with intense thirst, increased volume and frequency of urine and respiratory distress following 7 days of febrile illness. CBG was 25 mmol/L."
+      "A 20 years male patient presented with intense thirst, increased volume and frequency of urine and respiratory distress following 7 days of febrile illness. CBG was 25 mmol/L.",
+      "What is your provisional diagnosis?",
+      "What investigation you will do?",
+      "Mention the principles of treatment."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigation you will do?</li><li>Mention the principles of treatment.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c11-0058\" href=\"#\">See the answer: A 33-year-old male presents in the emergency room in an unconscious state. His…</a></li><li><b>Principles of treatment:</b> <a data-see=\"p1-c11-0058\" href=\"#\">See the answer: A 33-year-old male presents in the emergency room in an unconscious state. His…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -754,9 +816,11 @@
     {
      "id": "p1-c11-0060",
      "q": [
-      "A 45 year old diabetic lady becomes sudden unconscious. Her blood sugar is 30 mmol/L."
+      "A 45 year old diabetic lady becomes sudden unconscious. Her blood sugar is 30 mmol/L.",
+      "What is the most likely diagnosis?",
+      "Outline her treatment plan."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Outline her treatment plan.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Treatment:</b> <a data-see=\"p1-c11-0059\" href=\"#\">See the answer: A 20 years male patient presented with intense thirst, increased volume and fre…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -765,9 +829,12 @@
     {
      "id": "p1-c11-0061",
      "q": [
-      "A 25 years old male patient was brought to hospital emergency with the complaints of polyuria, weight loss and extreme weakness for the last 15 days along with disorientation for the last 3 days. His blood glucose was found to be 35 mmol/L."
+      "A 25 years old male patient was brought to hospital emergency with the complaints of polyuria, weight loss and extreme weakness for the last 15 days along with disorientation for the last 3 days. His blood glucose was found to be 35 mmol/L.",
+      "What is your clinical diagnosis?",
+      "What are the other clinical information you will look for?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What are the other clinical information you will look for?</li><li>How will you treat him?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Other clinical information:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Other clinical information:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c11-0060\" href=\"#\">See the answer: A 45 year old diabetic lady becomes sudden unconscious. Her blood sugar is 30 m…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka",
@@ -777,9 +844,11 @@
     {
      "id": "p1-c11-0062",
      "q": [
-      "A 25 years old diabetic patient with irregular medication presented with dehydration and unconsciousness."
+      "A 25 years old diabetic patient with irregular medication presented with dehydration and unconsciousness.",
+      "What is your diagnosis?",
+      "Give the outline of management of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Give the outline of management of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Management:</b> <a data-see=\"p1-c11-0058\" href=\"#\">See the answer: A 33-year-old male presents in the emergency room in an unconscious state. His…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
@@ -788,9 +857,12 @@
     {
      "id": "p1-c11-0063",
      "q": [
-      "A 18 year old woman having history of irregular intake of Inj. Insulin, suddenly develops upper abdominal pain, vomiting with altered level of consciousness. On examination, the patient is dehydrated and blood pressure is 70/50 mm of Hg."
+      "A 18 year old woman having history of irregular intake of Inj. Insulin, suddenly develops upper abdominal pain, vomiting with altered level of consciousness. On examination, the patient is dehydrated and blood pressure is 70/50 mm of Hg.",
+      "What is your clinical diagnosis?",
+      "How will you investigate the patient?",
+      "Outline the management of this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate the patient?</li><li>Outline the management of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c11-0058\" href=\"#\">See the answer: A 33-year-old male presents in the emergency room in an unconscious state. His…</a></li><li><b>Management:</b> <a data-see=\"p1-c11-0062\" href=\"#\">See the answer: A 25 years old diabetic patient with irregular medication presented with dehydr…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain",
@@ -800,20 +872,26 @@
     {
      "id": "p1-c11-0064",
      "q": [
-      "A 55 years old male, diabetic patient is admitted with respiratory distress and drowsiness for 1 day. He has history of fever and does not take insulin for 3 days."
+      "A 55 years old male, diabetic patient is admitted with respiratory distress and drowsiness for 1 day. He has history of fever and does not take insulin for 3 days.",
+      "What is your clinical diagnosis?",
+      "How will you investigate him? Give the management options."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate him? Give the management options.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-diabetic-ketoacidosis-dka"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c11-0065",
      "q": [
-      "A 50 years old housewife presents with abdominal pain and disorientation for one day. Her blood glucose is 15 mmol/L."
+      "A 50 years old housewife presents with abdominal pain and disorientation for one day. Her blood glucose is 15 mmol/L.",
+      "What is her probable diagnosis?",
+      "How will you confirm your diagnosis?",
+      "Discuss the principles of treatment of this patient."
      ],
-     "a": "<ul><li>What is her probable diagnosis?</li><li>How will you confirm your diagnosis?</li><li>Discuss the principles of treatment of this patient.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Confirmation:</b> Please see above.</li><li><b>Principles of treatment:</b> Please see above.</li></ul>\n<p><b>For viva Differences between HHS and DKA:</b></p>\n<p>Traits HHS DKA</p>\n<ul><li>Age Older. Younger.</li><li>Classification Established prediabetes/type 2 diabetes or first presentation. Established type 1 diabetes or first presentation.</li><li>Duration of onset Days to weeks. Hours to days.</li><li>Abdominal pain Uncommon. Common.</li><li>Volume depletion 10-20%. 5-10%.</li><li>Insulin deficiency Relative. Absolute.</li><li>Glucose Usually &gt; 30 mmol/L. Usually &gt; 11.1 mmol/L.</li><li>Ketonaemia &lt; 3.0 mmol/L. &gt; 3.0 mmol/L.</li><li>Acidosis Bicarbonate &gt;15 pH &gt;7.3 Bicarbonate pH 7.0–7.3</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Diabetic ketoacidosis.</li><li><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Principles of treatment:</b> <a data-see=\"p1-c11-0060\" href=\"#\">See the answer: A 45 year old diabetic lady becomes sudden unconscious. Her blood sugar is 30 m…</a></li></ul>\n<p><b>For viva Differences between HHS and DKA:</b></p>\n<p>Traits HHS DKA</p>\n<ul><li>Age Older. Younger.</li><li>Classification Established prediabetes/type 2 diabetes or first presentation. Established type 1 diabetes or first presentation.</li><li>Duration of onset Days to weeks. Hours to days.</li><li>Abdominal pain Uncommon. Common.</li><li>Volume depletion 10-20%. 5-10%.</li><li>Insulin deficiency Relative. Absolute.</li><li>Glucose Usually &gt; 30 mmol/L. Usually &gt; 11.1 mmol/L.</li><li>Ketonaemia &lt; 3.0 mmol/L. &gt; 3.0 mmol/L.</li><li>Acidosis Bicarbonate &gt;15 pH &gt;7.3 Bicarbonate pH 7.0–7.3</li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain",
@@ -839,25 +917,32 @@
      "q": [
       "A 70 years old diabetic for 20 years on insulin presented with progressive deterioration of consciousness over last 2 days. He is dehydrated. His CBG was 30 mmol/L, serum Na 154, BUN 60 mg/dL."
      ],
-     "a": "<ul><li>What is your diagnosis? What is the rationality of your diagnosis?</li><li>What history you will take to search for precipitating factors?</li><li>Principles of management of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hyperglycaemic hyperosmolar state.</li></ul>\n<p><b>Rationality:</b></p>\n<ul><li>Severe hyperglycaemia (&gt; 30 mmol/L (600 mg/dL)).</li><li>Hyperosmolality (serum osmolality &gt; 320 mOsm/kg).</li><li><b>Calculation of osmolality:</b> Osmolality = 2 Na + Glucose + Urea (all in mmol/L).</li></ul>\n<p>= 2 x 154 + 30 + (60/6 = 10) = 308 + 30 + 10 = 348 mmol/L</p>\n<ul><li>Dehydration.</li><li><b>Precipitating factors:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your diagnosis? What is the rationality of your diagnosis?</li><li>What history you will take to search for precipitating factors?</li><li>Principles of management of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hyperglycaemic hyperosmolar state.</li></ul>\n<p><b>Rationality:</b></p>\n<ul><li>Severe hyperglycaemia (&gt; 30 mmol/L (600 mg/dL)).</li><li>Hyperosmolality (serum osmolality &gt; 320 mOsm/kg).</li><li><b>Calculation of osmolality:</b> Osmolality = 2 Na + Glucose + Urea (all in mmol/L).</li></ul>\n<p>= 2 x 154 + 30 + (60/6 = 10) = 308 + 30 + 10 = 348 mmol/L</p>\n<ul><li>Dehydration.</li><li><b>Precipitating factors:</b> <a data-see=\"p1-c11-0047\" href=\"#\">See the answer: What is diabetic ketoacidosis?</a></li><li><b>Management:</b> <a data-see=\"p1-c11-0063\" href=\"#\">See the answer: A 18 year old woman having history of irregular intake of Inj. Insulin, suddenl…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0068",
      "q": [
-      "A 65 year old man was brought to the hospital with altered consciousness. His blood glucose was 45 mmol/L and sodium 150 mmol/L & no ketones in urine."
+      "A 65 year old man was brought to the hospital with altered consciousness. His blood glucose was 45 mmol/L and sodium 150 mmol/L & no ketones in urine.",
+      "What is your provisional diagnosis?",
+      "What history and clinical examination findings you will search in this patient?",
+      "What additional investigations you will do for the evaluation of this patient?",
+      "Outline the principles of management."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What history and clinical examination findings you will search in this patient?</li><li>What additional investigations you will do for the evaluation of this patient?</li><li>Outline the principles of management.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Hyperglycaemic hyperosmolar state.</li><li><b>History &amp; clinical examination findings:</b> Please see above.</li><li><b>Additional investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Hyperglycaemic hyperosmolar state.</li><li><b>History &amp; clinical examination findings:</b> <a data-see=\"p1-c11-0063\" href=\"#\">See the answer: A 18 year old woman having history of irregular intake of Inj. Insulin, suddenl…</a></li><li><b>Additional investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c11-0063\" href=\"#\">See the answer: A 18 year old woman having history of irregular intake of Inj. Insulin, suddenl…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0069",
      "q": [
-      "A 60 years old female presented with fever and altered consciousness. On examination her GCS was 4, her blood glucose 640 mg/dl and serum Na 152 mg/L."
+      "A 60 years old female presented with fever and altered consciousness. On examination her GCS was 4, her blood glucose 640 mg/dl and serum Na 152 mg/L.",
+      "What is the provisional diagnosis?",
+      "How will you confirm your diagnosis?",
+      "Give the steps of management of your diagnosis."
      ],
-     "a": "<ul><li>What is the provisional diagnosis?</li><li>How will you confirm your diagnosis?</li><li>Give the steps of management of your diagnosis.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Hyperglycaemic hyperosmolar state.</li><li><b>Confirmation of diagnosis (Investigations):</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Hyperglycaemic hyperosmolar state.</li><li><b>Confirmation of diagnosis (Investigations):</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c11-0068\" href=\"#\">See the answer: A 65 year old man was brought to the hospital with altered consciousness. His b…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -891,9 +976,10 @@
      "q": [
       "What are the risk factors of hypoglycaemia in a diabetic patient?",
       "What are the causes and risk factor for hypoglycaemia?",
-      "A 60-year-old man is brought to the emergency department in an unconscious state. He has been suffering from diabetes mellitus for the last 10 years. His capillary blood glucose (CBG) was 1.8 mmol/l."
+      "A 60-year-old man is brought to the emergency department in an unconscious state. He has been suffering from diabetes mellitus for the last 10 years. His capillary blood glucose (CBG) was 1.8 mmol/l.",
+      "Mention the factors you would search to find out the causes."
      ],
-     "a": "<ul><li>Mention the factors you would search to find out the causes.</li></ul>\n\n<p><b>Causes and risk factors for hypoglycaemia in diabetes:</b></p>\n<ul><li><b>Excess insulin:</b><ul><li>Erroneous injection of insulin (<i>e.g.</i> dose miscalculation or injection of incorrect insulin type).</li><li>Deliberate overdose.</li><li>Lipohypertrophy at injection sites (causing variable insulin absorption).</li><li>Bariatric surgery (can cause hyperinsulinaemia).</li></ul></li><li><b>Increased sensitivity to insulin:</b><ul><li>Exercise.</li><li>Weight loss.</li><li>Sudden reduction in glucocorticoids.</li><li>Unrecognized Addison's disease.</li></ul></li><li><b>Reduced carbohydrate intake/increased metabolic demand:</b><ul><li>Irregular or missed meal.</li><li>Gastroparesis due to autonomic neuropathy causing variable carbohydrate absorption.</li><li>Bariatric surgery.</li><li>Malabsorption, <i>e.g.</i> coeliac disease.</li><li>Eating disorder.</li><li>Early pregnancy.</li><li>Breast feeding.</li></ul></li><li><b>Reduced gluconeogenesis and/or glycogen reserves:</b><ul><li>Alcohol.</li><li>Chronic kidney disease*.</li><li>Advanced liver disease*.</li></ul></li><li><b>Increased glucose variability:</b><ul><li>Absent/minimal endogenous insulin secretion (reduced C-peptide).</li><li>Long-duration type 1 diabetes/insulin-treated type 2 diabetes.</li><li>Young age of onset of type 1 diabetes.</li></ul></li><li><b>Reduced ability to detect hypoglycaemia:</b><ul><li>Impaired awareness of hypoglycaemia.</li><li>Rapid improvement in and/or strict glycaemic control.</li><li>Previous severe hypoglycaemia.</li><li>Long-duration type 1 diabetes/duration of insulin-treated type 2 diabetes.</li><li>Older age.</li><li>Dementia.</li><li>Sleep.</li><li>No or inadequate glucose monitoring.</li><li>Also cause reduced insulin clearance.</li></ul></li></ul>",
+     "a": "<p><b>Causes and risk factors for hypoglycaemia in diabetes:</b></p>\n<ul><li><b>Excess insulin:</b><ul><li>Erroneous injection of insulin (<i>e.g.</i> dose miscalculation or injection of incorrect insulin type).</li><li>Deliberate overdose.</li><li>Lipohypertrophy at injection sites (causing variable insulin absorption).</li><li>Bariatric surgery (can cause hyperinsulinaemia).</li></ul></li><li><b>Increased sensitivity to insulin:</b><ul><li>Exercise.</li><li>Weight loss.</li><li>Sudden reduction in glucocorticoids.</li><li>Unrecognized Addison's disease.</li></ul></li><li><b>Reduced carbohydrate intake/increased metabolic demand:</b><ul><li>Irregular or missed meal.</li><li>Gastroparesis due to autonomic neuropathy causing variable carbohydrate absorption.</li><li>Bariatric surgery.</li><li>Malabsorption, <i>e.g.</i> coeliac disease.</li><li>Eating disorder.</li><li>Early pregnancy.</li><li>Breast feeding.</li></ul></li><li><b>Reduced gluconeogenesis and/or glycogen reserves:</b><ul><li>Alcohol.</li><li>Chronic kidney disease*.</li><li>Advanced liver disease*.</li></ul></li><li><b>Increased glucose variability:</b><ul><li>Absent/minimal endogenous insulin secretion (reduced C-peptide).</li><li>Long-duration type 1 diabetes/insulin-treated type 2 diabetes.</li><li>Young age of onset of type 1 diabetes.</li></ul></li><li><b>Reduced ability to detect hypoglycaemia:</b><ul><li>Impaired awareness of hypoglycaemia.</li><li>Rapid improvement in and/or strict glycaemic control.</li><li>Previous severe hypoglycaemia.</li><li>Long-duration type 1 diabetes/duration of insulin-treated type 2 diabetes.</li><li>Older age.</li><li>Dementia.</li><li>Sleep.</li><li>No or inadequate glucose monitoring.</li><li>Also cause reduced insulin clearance.</li></ul></li></ul>",
      "tags": [
       "DU",
       "24M",
@@ -942,18 +1028,23 @@
     {
      "id": "p1-c11-0075",
      "q": [
-      "A 40-years-old diabetic male on insulin presented with profuse sweating, palpitation followed by disorientation for last one hour."
+      "A 40-years-old diabetic male on insulin presented with profuse sweating, palpitation followed by disorientation for last one hour.",
+      "What is your provisional diagnosis?",
+      "What important history will you take for your diagnosis?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What important history will you take for your diagnosis?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Hypoglycaemic coma.</li><li><b>History:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Hypoglycaemic coma.</li><li><b>History:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c11-0069\" href=\"#\">See the answer: A 60 years old female presented with fever and altered consciousness. On examin…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0076",
      "q": [
-      "A 50 year-old diabetic male on regular insulin therapy presented with excessive sweating, trembling and drowsiness."
+      "A 50 year-old diabetic male on regular insulin therapy presented with excessive sweating, trembling and drowsiness.",
+      "What is the most likely diagnosis?",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Hypoglycaemia.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Hypoglycaemia.</li><li><b>Management:</b> <a data-see=\"p1-c11-0069\" href=\"#\">See the answer: A 60 years old female presented with fever and altered consciousness. On examin…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-insulin-therapy"
@@ -964,21 +1055,24 @@
      "q": [
       "A 17-year-old boy who is a known case of type 1 diabetes mellitus was admitted to the medicine ward in an unconscious state. How would you treat him if his blood glucose is found 1 mmol/L?"
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p>Management of hypoglycaemic coma:</p>\n<p><b>Clinical features of hypoglycaemic coma:</b></p>\n<ul><li><b>Autonomic:</b></li></ul>\n<p>Sweating.</p>\n<p>Trembling.</p>\n<p>Pounding heart.</p>\n<p>Hunger.</p>\n<p>Anxiety.</p>\n<ul><li><b>Neuroglycopenic:</b></li></ul>\n<p>Delirium.</p>\n<p>Drowsiness.</p>\n<p>Speech difficulty.</p>\n<p>Inability to concentrate.</p>\n<p>Incoordination.</p>\n<p>Irritability, anger.</p>\n<ul><li><b>Non-specific:</b></li></ul>\n<p>Nausea.</p>\n<p>Tiredness.</p>\n<p>Headache.</p>\n<p><b>Investigations:</b></p>\n<ul><li>Blood glucose.</li><li>Urinalysis for ketones.</li><li>Urea and electrolytes.</li><li>Plasma bicarbonate.</li><li>Arterial blood gases to assess the severity of acidosis.</li><li>ECG for hypo or hyperkalaemia.</li><li><b>Infection screen:</b> Full blood count, blood and urine culture, C-reactive protein, chest X-ray.</li></ul>\n<p><b>Treatment of hypoglycaemic coma:</b> Treatment of acute hypoglycaemia depends on the severity of the hypoglycaemia and whether the patient is conscious and able to swallow.</p>\n<p><b>Mild hypoglycaemia (levels 1 &amp; 2) (self-treated):</b></p>\n<ul><li><b>Oral fast acting carbohydrate (10-15 g):</b> Glucose drink or tablets or confectionery.</li><li>Once blood glucose is &gt;4.0 mmol/L, take additional long-acting carbohydrate of choice.</li></ul>\n<p><b>Severe (level 3) (external help required):</b></p>\n<ul><li>If patient is unconscious / fitting or very aggressive or nil by mouth, parenteral treatment is required:</li></ul>\n<p>IV 75 mL 20% dextrose (= 15 g) over 15 mins or, IV 150 mL 10% dextrose over 15 mins or IM Glucagon (1 mg).</p>\n<ul><li>If patient is conscious and able to swallow, but confused, disoriented or aggressive: Give 2 tubes of 40% glucose gel – squeezed into mouth between teeth and gums. Repeat blood glucose measurement after 10–15 mins and if ineffective after 3 cycles call doctor and consider IM glucagon (1 mg) or IV 10% glucose.</li></ul>",
      "tags": [
       "DU",
       "23M"
      ],
      "topics": [
       "P1-diabetes-mellitus"
-     ]
+     ],
+     "see": "p1-c11-0074"
     },
     {
      "id": "p1-c11-0078",
      "q": [
-      "A 60 year old man is brought to the emergency department in an unconscious state. He has been suffering from diabetes mellitus for the last 10 years. His RBS is 2 mmol/L."
+      "A 60 year old man is brought to the emergency department in an unconscious state. He has been suffering from diabetes mellitus for the last 10 years. His RBS is 2 mmol/L.",
+      "Mention the factors you will search to find out the causes of such a situation.",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>Mention the factors you will search to find out the causes of such a situation.</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Causes of hypoglycaemia:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Causes of hypoglycaemia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c11-0068\" href=\"#\">See the answer: A 65 year old man was brought to the hospital with altered consciousness. His b…</a></li></ul>",
      "tags": [
       "DU",
       "22N"
@@ -990,9 +1084,10 @@
     {
      "id": "p1-c11-0079",
      "q": [
-      "A 53-year-old diabetic man has presented with tremor, profuse sweating and semi-consciousness for last 1 hour. In emergency room, RBS is found to be 1.9 mmol/L."
+      "A 53-year-old diabetic man has presented with tremor, profuse sweating and semi-consciousness for last 1 hour. In emergency room, RBS is found to be 1.9 mmol/L.",
+      "What is the most likely diagnosis and how would you treat the case?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis and how would you treat the case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Hypoglycaemic coma.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Hypoglycaemic coma.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p1-c11-0065\" href=\"#\">See the answer: A 50 years old housewife presents with abdominal pain and disorientation for on…</a></p>",
      "tags": [
       "DU",
       "21M"
@@ -1004,27 +1099,36 @@
     {
      "id": "p1-c11-0080",
      "q": [
-      "A 52-year-old diabetic man, being treated with insulin and other drugs along with lifestyle modification and diet, presented at hospital emergency with an unconscious state."
+      "A 52-year-old diabetic man, being treated with insulin and other drugs along with lifestyle modification and diet, presented at hospital emergency with an unconscious state.",
+      "What are the possible causes of illness?",
+      "How will you differentiate clinically among the differential?",
+      "Give an outline of management of most likely diagnosis."
      ],
-     "a": "<ul><li>What are the possible causes of illness?</li><li>How will you differentiate clinically among the differential?</li><li>Give an outline of management of most likely diagnosis.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b><ul><li>Hypoglycaemic coma.</li><li>Diabetic ketoacidosis.</li></ul></li><li><b>Clinical differences among differentials:</b> Please see below.</li><li><b>Management:</b> Most likely diagnosis is hypoglycaemic coma. Please see above management.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b><ul><li>Hypoglycaemic coma.</li><li>Diabetic ketoacidosis.</li></ul></li><li><b>Clinical differences among differentials:</b> <a data-see=\"p1-c11-0003\" href=\"#\">See the answer: Mention differences between type-1 and type-2 DM.</a></li><li><b>Management:</b> Most likely diagnosis is hypoglycaemic coma. <a data-see=\"p1-c11-0058\" href=\"#\">See the answer: A 33-year-old male presents in the emergency room in an unconscious state. His…</a>management.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0081",
      "q": [
-      "A 45 years old diabetic patient attended the emergency department in unconscious state with sweating. On examination his pulse- 100 bpm, BP- 140/90 mmHg and plantar response was bilaterally extensor."
+      "A 45 years old diabetic patient attended the emergency department in unconscious state with sweating. On examination his pulse- 100 bpm, BP- 140/90 mmHg and plantar response was bilaterally extensor.",
+      "What is the likely cause of this unconsciousness?",
+      "Outline in short the emergency treatment of this condition.",
+      "Mention two important advice you will give to the patient to prevent further attack of this kind."
      ],
-     "a": "<ul><li>What is the likely cause of this unconsciousness?</li><li>Outline in short the emergency treatment of this condition.</li><li>Mention two important advice you will give to the patient to prevent further attack of this kind.</li></ul>\n\n<ul><li><b>Like cause:</b> Hypoglycaemic coma.</li><li><b>Emergency treatment:</b> Please see above.</li><li><b>Advice:</b><ul><li>Education about symptoms, precipitating factors and emergency management of hypoglycaemia to the patient and his relatives or friends.</li><li>Regular monitoring of blood glucose.</li><li>Patient should always carry a fast acting carbohydrate (<i>e.g.</i> glucose with him).</li><li>Avoidance of delayed diet intake after taking anti-diabetic drug.</li></ul></li></ul>",
+     "a": "<ul><li><b>Like cause:</b> Hypoglycaemic coma.</li><li><b>Emergency treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Advice:</b><ul><li>Education about symptoms, precipitating factors and emergency management of hypoglycaemia to the patient and his relatives or friends.</li><li>Regular monitoring of blood glucose.</li><li>Patient should always carry a fast acting carbohydrate (<i>e.g.</i> glucose with him).</li><li>Avoidance of delayed diet intake after taking anti-diabetic drug.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0082",
      "q": [
-      "A 60 years known diabetic male, presented with sudden loss of consciousness. On examination, patient is sweaty, rapid bounding pulse, stable BP."
+      "A 60 years known diabetic male, presented with sudden loss of consciousness. On examination, patient is sweaty, rapid bounding pulse, stable BP.",
+      "What is your clinical diagnosis?",
+      "Name four risk factors for this presentation.",
+      "Mention investigation and management of this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Name four risk factors for this presentation.</li><li>Mention investigation and management of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Hypoglycaemic coma.</li><li><b>Risk factors:</b> Please see above.</li><li><b>Investigations &amp; management:</b> Please see above.</li></ul>\n<p>Viva</p>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Hypoglycaemic coma.</li><li><b>Risk factors:</b> <a data-see=\"p1-c11-0072\" href=\"#\">See the answer: What are the risk factors of hypoglycaemia in a diabetic patient?</a></li><li><b>Investigations &amp; management:</b> <a data-see=\"p1-c11-0080\" href=\"#\">See the answer: A 52-year-old diabetic man, being treated with insulin and other drugs along wi…</a></li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
@@ -1042,12 +1146,13 @@
      "q": [
       "What clinical signs with interpretations you will look in a diabetic patient admitted in unconscious state?"
      ],
-     "a": "<p>Please write from above.</p>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Hypoglycaemic coma.</li><li><b>Risk factors:</b> <a data-see=\"p1-c11-0082\" href=\"#\">See the answer: A 60 years known diabetic male, presented with sudden loss of consciousness. On…</a></li><li><b>Investigations &amp; management:</b> <a data-see=\"p1-c11-0082\" href=\"#\">See the answer: A 60 years known diabetic male, presented with sudden loss of consciousness. On…</a></li></ul>\n<p>Viva</p>",
      "tags": [
       "DU",
       "10J"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c11-0082"
     },
     {
      "id": "p1-c11-0085",
@@ -1079,9 +1184,10 @@
       "How do you differentiate between hypoglycaemic coma & diabetic ketoacidosis?",
       "How will you clinically differentiate hypoglycaemic coma from hyperglycaemic coma / diabetic ketoacidosis?",
       "How would you differentiate unconsciousness due to hypoglycaemia from diabetic ketoacidosis at bed side?",
-      "A 17-year-old boy who is a known case of type 1 diabetes mellitus was admitted to the medicine ward in an unconscious state."
+      "A 17-year-old boy who is a known case of type 1 diabetes mellitus was admitted to the medicine ward in an unconscious state.",
+      "How would you differentiate diabetic ketoacidosis from hypoglycaemia at the bedside in this case?"
      ],
-     "a": "<ul><li>How would you differentiate diabetic ketoacidosis from hypoglycaemia at the bedside in this case?</li></ul>\n\n<p>Differences between hypoglycaemic coma from hyperglycemic coma / diabetic ketoacidosis (DKA):</p>\n<p>Traits Hypoglycemic coma Hyperglycemic coma / DKA</p>\n<ul><li>History Missed meal, vigorous exercise, insulin overdose <i>etc.</i> Missed insulin.</li><li>Sweating Present. Absent.</li></ul>\n<p>TraitsHypoglycemic coma Hyperglycemic coma / DKA</p>\n<ul><li>Dehydration Absent. Present.</li><li>Pulse Bounding pulse (high volume). Low volume pulse / tachycardia.</li><li>BP Normal. Low.</li><li>Features of shock Absent. Present.</li><li>Abdominal pain Absent. Present.</li><li>Blurring of vision Absent. Present.</li><li>Acetone breath Absent. Present in ketoacidosis.</li><li>Kussmaul's breathing Absent. Present in ketoacidosis.</li></ul>",
+     "a": "<p>Differences between hypoglycaemic coma from hyperglycemic coma / diabetic ketoacidosis (DKA):</p>\n<p>Traits Hypoglycemic coma Hyperglycemic coma / DKA</p>\n<ul><li>History Missed meal, vigorous exercise, insulin overdose <i>etc.</i> Missed insulin.</li><li>Sweating Present. Absent.</li></ul>\n<p>TraitsHypoglycemic coma Hyperglycemic coma / DKA</p>\n<ul><li>Dehydration Absent. Present.</li><li>Pulse Bounding pulse (high volume). Low volume pulse / tachycardia.</li><li>BP Normal. Low.</li><li>Features of shock Absent. Present.</li><li>Abdominal pain Absent. Present.</li><li>Blurring of vision Absent. Present.</li><li>Acetone breath Absent. Present in ketoacidosis.</li><li>Kussmaul's breathing Absent. Present in ketoacidosis.</li></ul>",
      "tags": [
       "DU",
       "23N",
@@ -1106,9 +1212,12 @@
     {
      "id": "p1-c11-0088",
      "q": [
-      "A 29-year-old man has been suffering from diabetes mellitus for five years, being treated with diet, life style modification, insulin and oral drug: presented with unconsciousness for six hours."
+      "A 29-year-old man has been suffering from diabetes mellitus for five years, being treated with diet, life style modification, insulin and oral drug: presented with unconsciousness for six hours.",
+      "What are the possible causes of his illness?",
+      "How will you differentiate clinically?",
+      "Give an outline of management of keto acidosis."
      ],
-     "a": "<ul><li>What are the possible causes of his illness?</li><li>How will you differentiate clinically?</li><li>Give an outline of management of keto acidosis.</li></ul>\n\n<ul><li><b>Possible causes:</b><ul><li>Hypoglycaemic coma.</li><li>Hyperglycaemic coma.</li></ul></li><li><b>Differences:</b> Please see above.</li><li><b>Management of diabetic ketoacidosis:</b> Please see in “diabetic ketoacidosis” portion.</li></ul>",
+     "a": "<ul><li><b>Possible causes:</b><ul><li>Hypoglycaemic coma.</li><li>Hyperglycaemic coma.</li></ul></li><li><b>Differences:</b> <a data-see=\"p1-c11-0003\" href=\"#\">See the answer: Mention differences between type-1 and type-2 DM.</a></li><li><b>Management of diabetic ketoacidosis:</b> Please see in “diabetic ketoacidosis” portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus"
@@ -1117,18 +1226,24 @@
     {
      "id": "p1-c11-0089",
      "q": [
-      "A 60-year-old person presented in emergency department of your hospital with unconsciousness. Relatives told he was on anti-diabetic medications."
+      "A 60-year-old person presented in emergency department of your hospital with unconsciousness. Relatives told he was on anti-diabetic medications.",
+      "What are the possible causes of unconsciousness?",
+      "How will you manage such case?",
+      "Mention complications of diabetes mellitus."
      ],
-     "a": "<ul><li>What are the possible causes of unconsciousness?</li><li>How will you manage such case?</li><li>Mention complications of diabetes mellitus.</li></ul>\n\n<ul><li><b>Possible causes of unconsciousness:</b><ul><li>Hypoglycaemic coma.</li><li>Diabetic ketoacidosis.</li><li>Hyperglycaemic hyperosmolar state.</li></ul></li><li><b>Management:</b><ul><li>Maintenance of airway, breathing and circulation.</li><li>Rapid assessment whether it is hypoglycaemic or hyperglycaemic coma.</li><li>If difficult to distinguish, patient should be treated as hypoglycaemic coma by IV glucose containing fluids (25% DA, 10% DA, 5% DA or DNS).</li></ul></li><li><b>Complications of DM:</b> Please see in “complications of DM” portion.</li></ul>",
+     "a": "<ul><li><b>Possible causes of unconsciousness:</b><ul><li>Hypoglycaemic coma.</li><li>Diabetic ketoacidosis.</li><li>Hyperglycaemic hyperosmolar state.</li></ul></li><li><b>Management:</b><ul><li>Maintenance of airway, breathing and circulation.</li><li>Rapid assessment whether it is hypoglycaemic or hyperglycaemic coma.</li><li>If difficult to distinguish, patient should be treated as hypoglycaemic coma by IV glucose containing fluids (25% DA, 10% DA, 5% DA or DNS).</li></ul></li><li><b>Complications of DM:</b> Please see in “complications of DM” portion.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c11-0090",
      "q": [
-      "A 60 years old man having DM for 20 years on insulin treatment has got admitted in medicine ward with unconsciousness for 2 hours."
+      "A 60 years old man having DM for 20 years on insulin treatment has got admitted in medicine ward with unconsciousness for 2 hours.",
+      "What immediate action will you take for this patient?",
+      "What are the differential diagnoses for this patient?",
+      "How will you differentiate hypoglycaemic coma from hyperglycaemic coma?"
      ],
-     "a": "<ul><li>What immediate action will you take for this patient?</li><li>What are the differential diagnoses for this patient?</li><li>How will you differentiate hypoglycaemic coma from hyperglycaemic coma?</li></ul>\n\n<ul><li><b>Immediate action:</b><ul><li>Maintenance of airway, breathing and circulation.</li><li>Rapid assessment whether it is hypoglycaemic or hyperglycaemic coma.</li><li>If difficult to distinguish, patient should be treated as hypoglycaemic coma by IV glucose containing fluids (25% DA, 10% DA, 5% DA or DNS).</li></ul></li><li><b>Differential diagnoses:</b> Please see above.</li><li><b>Differences between hypoglycaemic and hyperglycaemic coma:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Immediate action:</b><ul><li>Maintenance of airway, breathing and circulation.</li><li>Rapid assessment whether it is hypoglycaemic or hyperglycaemic coma.</li><li>If difficult to distinguish, patient should be treated as hypoglycaemic coma by IV glucose containing fluids (25% DA, 10% DA, 5% DA or DNS).</li></ul></li><li><b>Differential diagnoses:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Differences between hypoglycaemic and hyperglycaemic coma:</b> <a data-see=\"p1-c11-0087\" href=\"#\">See the answer: How will you differentiate between hypoglycaemic and hyperglycaemic coma?</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1179,9 +1294,11 @@
     {
      "id": "p1-c11-0095",
      "q": [
-      "A 55 years old person is diabetic for more than 12 years & regularly checked & monitored by you & he is taking insulin therapy. One day he told you that he needs less dose of insulin to control diabetes."
+      "A 55 years old person is diabetic for more than 12 years & regularly checked & monitored by you & he is taking insulin therapy. One day he told you that he needs less dose of insulin to control diabetes.",
+      "How will you assess this patient?",
+      "What is your advice?"
      ],
-     "a": "<ul><li>How will you assess this patient?</li><li>What is your advice?</li></ul>\n\n<ul><li><b>Assessment:</b> As the patient is long time diabetic (&gt;12 years) &amp; need less dose of insulin is not a good sign. Probably he develops chronic kidney disease or CRF (diabetic nephropathy). As a result less insulin is excreted &amp; more insulin is present in the blood. That's why he needs less insulin.</li><li><b>Advice:</b> I'll advice for following investigations –<ul><li>Serum creatinine.</li><li>Urine for protein &amp; micro-albumin.</li></ul></li></ul>",
+     "a": "<ul><li><b>Assessment:</b> As the patient is long time diabetic (&gt;12 years) &amp; need less dose of insulin is not a good sign. Probably he develops chronic kidney disease or CRF (diabetic nephropathy). As a result less insulin is excreted &amp; more insulin is present in the blood. That's why he needs less insulin.</li><li><b>Advice:</b> I'll advice for following investigations –<ul><li>Serum creatinine.</li><li>Urine for protein &amp; micro-albumin.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-insulin-therapy"

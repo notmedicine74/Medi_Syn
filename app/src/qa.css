@@ -49,3 +49,11 @@ h2.qa-h small{font-family:var(--ui);font-size:12px;font-weight:400;letter-spacin
 .mqc .mq-b.t{background:var(--ok);border-color:var(--ok);color:#fff}
 .mqc .mq-why{font-family:var(--read);font-size:13.5px;line-height:1.5;color:var(--char);margin:-2px 0 4px 46px}
 .mqc .qa-show:focus-visible{outline:2px solid var(--rose)}
+
+.qa-none{font-family:var(--ui);font-size:14px;color:var(--char);opacity:.75;margin:2px 0;font-style:italic}
+.qa-body a[data-see]{color:var(--plum);text-decoration:underline;cursor:pointer}
+.qa-body .see-miss{color:var(--char);opacity:.75;font-style:italic}
+.qa-nested{position:relative;background:var(--cream);border-left:3px solid var(--plum);border-radius:8px;padding:8px 32px 8px 14px;margin:6px 0 8px}
+.qa-nested .qa-nested-q{margin:0 0 4px}
+.qa-nested-x{position:absolute;top:2px;right:6px;background:none;border:0;font-size:20px;line-height:1;color:var(--plum);cursor:pointer;padding:4px 8px}
+.qa-nested-x:focus-visible{outline:2px solid var(--rose)}

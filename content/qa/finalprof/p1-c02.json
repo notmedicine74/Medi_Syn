@@ -202,9 +202,10 @@
       "Write short note on: Anaphylaxis.",
       "Write short note on: Anaphylactic shock."
      ],
-     "a": "<p>Please write from above.</p>",
+     "a": "<p>Management of anaphylaxis:</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Hypotension.</li><li>Bronchoconstriction.</li><li>Facial and laryngeal oedema.</li><li>Nausea, vomiting and diarrhoea.</li><li>Loss of consciousness.</li><li>Conjunctival injection (congestion).</li><li>Flushing and sweating.</li><li>Urticaria.</li></ul>\n<p><b>Figure:</b> Clinical manifestations of anaphylaxis.</p>\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of acute and convalescent serum mast cell tryptase concentrations.</li><li>Specific IgE tests (when investigating patients with a history of anaphylaxis).</li><li>Skin prick tests.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Prevention of further contact with the allergen (<i>e.g.</i> removal of bee sting).</li><li>Ensuring airway patency.</li><li>Administration of oxygen.</li><li>Restoration of blood pressure (laying the patient flat, intravenous fluids).</li><li><b>Prompt administration of adrenaline (epinephrine):</b> It should be given intramuscularly (adult dose, 0.3-1.0 ml 1:1000 solution) and repeated at 5-10 minute intervals if the initial response is inadequate.</li><li>Intravenous antihistamines (Chlorphenamine 10-20 mg i.m. or slow i.v. injection).</li><li>Corticosteroids (hydrocortisone 100-300 mg).</li><li>Supportive treatments including nebulised β2-agonists may also be indicated.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c02-0017"
     },
     {
      "id": "p1-c02-0020",
@@ -227,9 +228,12 @@
     {
      "id": "p1-c02-0022",
      "q": [
-      "A 30-year-old man suddenly developed collapse and respiratory distress just after giving intravenous ceftriaxone. Physical examination revealed blood pressure non-recordable and there was bilateral wheeze on chest auscultation."
+      "A 30-year-old man suddenly developed collapse and respiratory distress just after giving intravenous ceftriaxone. Physical examination revealed blood pressure non-recordable and there was bilateral wheeze on chest auscultation.",
+      "What is the most likely diagnosis?",
+      "Mention other features those may be found in this case.",
+      "How would you manage such case?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention other features those may be found in this case.</li><li>How would you manage such case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> Please see above.</li><li><b>Management:</b> Please see above.</li><li>What is your diagnosis?</li><li>What immediate measures should be taken to treat the patient?</li><li>What is the underlying mechanism of the clinical scenario?</li><li>List 2 important complications of the same.</li><li>How will you treat this patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> <a data-see=\"p1-c02-0023\" href=\"#\">See the answer: A 22-year-old university student suddenly became collapsed and developed respir…</a></li><li><b>Management:</b> <a data-see=\"p1-c02-0026\" href=\"#\">See the answer: A 25-years-old male having history of insect bite presented with generalized oe…</a></li><li>What is your diagnosis?</li><li>What immediate measures should be taken to treat the patient?</li><li>What is the underlying mechanism of the clinical scenario?</li><li>List 2 important complications of the same.</li><li>How will you treat this patient?</li></ul>\n\n<p>Please see above.</p>",
      "tags": [
       "DU",
       "23M"
@@ -239,18 +243,24 @@
     {
      "id": "p1-c02-0023",
      "q": [
-      "A 22-year-old university student suddenly became collapsed and developed respiratory distress after taking a meal in a Chinese restaurant. On examination his extremities are cold, BP - 80/50 mmHg."
+      "A 22-year-old university student suddenly became collapsed and developed respiratory distress after taking a meal in a Chinese restaurant. On examination his extremities are cold, BP - 80/50 mmHg.",
+      "What is the most likely clinical diagnosis?",
+      "Write down a list of other clinical features that he may develop.",
+      "How will you manage such a case?"
      ],
-     "a": "<ul><li>What is the most likely clinical diagnosis?</li><li>Write down a list of other clinical features that he may develop.</li><li>How will you manage such a case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other clinical features:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other clinical features:</b> <a data-see=\"p1-c02-0022\" href=\"#\">See the answer: A 30-year-old man suddenly developed collapse and respiratory distress just aft…</a></li><li><b>Management:</b> <a data-see=\"p1-c02-0017\" href=\"#\">See the answer: Write down management of anaphylaxis in short.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c02-0024",
      "q": [
-      "A 27-years-old lady presented with severe breathlessness and generalized itching following bee sting. She is a known case of bronchial asthma. She has stridor, BP 85/60 mmHg."
+      "A 27-years-old lady presented with severe breathlessness and generalized itching following bee sting. She is a known case of bronchial asthma. She has stridor, BP 85/60 mmHg.",
+      "What is your diagnosis?",
+      "What other physical findings will you expect in this patient?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What other physical findings will you expect in this patient?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Anaphylaxis.</li><li><b>Other physical findings:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Anaphylaxis.</li><li><b>Other physical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c02-0029\" href=\"#\">See the answer: A 30 years old worker from a tea garden presents in the emergency department wi…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-bronchial-asthma"
@@ -259,18 +269,23 @@
     {
      "id": "p1-c02-0025",
      "q": [
-      "A 45-year-old woman collapsed and became hypotensive after receiving penicillin injection."
+      "A 45-year-old woman collapsed and became hypotensive after receiving penicillin injection.",
+      "What is the most likely diagnosis?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you manage the patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Anaphylaxis.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Anaphylaxis.</li><li><b>Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c02-0026",
      "q": [
-      "A 25-years-old male having history of insect bite presented with generalized oedema, itching and respiratory distress for four hours. His BP is 80/60 mmHg."
+      "A 25-years-old male having history of insect bite presented with generalized oedema, itching and respiratory distress for four hours. His BP is 80/60 mmHg.",
+      "What is your diagnosis and what type of disorder it is?",
+      "Mention two complications which may endanger the patient's life.",
+      "Write down the immediate management of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis and what type of disorder it is?</li><li>Mention two complications which may endanger the patient's life.</li><li>Write down the immediate management of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Anaphylaxis.</li></ul>\n<p><b>Type of disorder:</b> Type-I hypersensitivity reaction.</p>\n<ul><li><b>Two complications which may endanger the patient's life:</b><ul><li>Bronchospasm.</li><li>Laryngeal oedema.</li></ul></li><li><b>Immediate management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Anaphylaxis.</li></ul>\n<p><b>Type of disorder:</b> Type-I hypersensitivity reaction.</p>\n<ul><li><b>Two complications which may endanger the patient's life:</b><ul><li>Bronchospasm.</li><li>Laryngeal oedema.</li></ul></li><li><b>Immediate management:</b> <a data-see=\"p1-c02-0030\" href=\"#\">See the answer: A 15 years old female developed severe itching and respiratory distress after i…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -279,27 +294,36 @@
     {
      "id": "p1-c02-0027",
      "q": [
-      "A 35 years old gardener was brought to the hospital emergency with complaints of sudden onset of swelling of lips, eyes along with flushing, sweating, respiratory distress and intense urticarial lesions all over the body for last 2 hours. He had history of wasp bite just before that. On examination you found pulse- 120/min, low volume, BP- 80/40 mmHg and breath sound vesicular with prolong expiration + ronchi."
+      "A 35 years old gardener was brought to the hospital emergency with complaints of sudden onset of swelling of lips, eyes along with flushing, sweating, respiratory distress and intense urticarial lesions all over the body for last 2 hours. He had history of wasp bite just before that. On examination you found pulse- 120/min, low volume, BP- 80/40 mmHg and breath sound vesicular with prolong expiration + ronchi.",
+      "What is the most likely diagnosis?",
+      "Mention 3 primary measures you should take after receiving this patient.",
+      "Name 3 important drugs you have to use in this patient."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention 3 primary measures you should take after receiving this patient.</li><li>Name 3 important drugs you have to use in this patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>3 primary measures:</b> Please see above.</li><li><b>3 drugs:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>3 primary measures:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>3 drugs:</b> <a data-see=\"p1-c02-0012\" href=\"#\">See the answer: Name two drugs for treating autoimmune diseases.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c02-0028",
      "q": [
-      "A 30 year old man suddenly develops collapse and respiratory distress just after giving intravenous ceftriaxone. Physical examination reveals blood pressure is unrecordable and there is bilateral wheeze on chest auscultation."
+      "A 30 year old man suddenly develops collapse and respiratory distress just after giving intravenous ceftriaxone. Physical examination reveals blood pressure is unrecordable and there is bilateral wheeze on chest auscultation.",
+      "What is the most likely diagnosis?",
+      "Mention other features that may have in such case.",
+      "How would you manage such case?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention other features that may have in such case.</li><li>How would you manage such case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> <a data-see=\"p1-c02-0023\" href=\"#\">See the answer: A 22-year-old university student suddenly became collapsed and developed respir…</a></li><li><b>Management:</b> <a data-see=\"p1-c02-0026\" href=\"#\">See the answer: A 25-years-old male having history of insect bite presented with generalized oe…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c02-0029",
      "q": [
-      "A 30 years old worker from a tea garden presents in the emergency department with acute respiratory distress and urticaria with angioedema of lips following a bee sting. His blood pressure is 80/50 mmHg."
+      "A 30 years old worker from a tea garden presents in the emergency department with acute respiratory distress and urticaria with angioedema of lips following a bee sting. His blood pressure is 80/50 mmHg.",
+      "What is the likely diagnosis?",
+      "Write down two differential diagnoses.",
+      "Write down the emergency treatment of this case."
      ],
-     "a": "<ul><li>What is the likely diagnosis?</li><li>Write down two differential diagnoses.</li><li>Write down the emergency treatment of this case.</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Anaphylaxis.</li><li><b>2 D/D:</b><ul><li>Anaphylactoid reaction.</li><li>Hereditary angioedema.</li></ul></li><li><b>Emergency treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Anaphylaxis.</li><li><b>2 D/D:</b><ul><li>Anaphylactoid reaction.</li><li>Hereditary angioedema.</li></ul></li><li><b>Emergency treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -308,9 +332,12 @@
     {
      "id": "p1-c02-0030",
      "q": [
-      "A 15 years old female developed severe itching and respiratory distress after insect bite."
+      "A 15 years old female developed severe itching and respiratory distress after insect bite.",
+      "What is your diagnosis?",
+      "What is the pathogenesis of such disorder?",
+      "Mention the immediate treatment of such case."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is the pathogenesis of such disorder?</li><li>Mention the immediate treatment of such case.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Anaphylaxis.</li><li><b>Pathogenesis:</b> IgE mediated degranulation of pre-sensitized mast cell → Release of histamine, bradykinin, vasodilators → Anaphylaxis.</li><li><b>Immediate treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Anaphylaxis.</li><li><b>Pathogenesis:</b> IgE mediated degranulation of pre-sensitized mast cell → Release of histamine, bradykinin, vasodilators → Anaphylaxis.</li><li><b>Immediate treatment:</b> <a data-see=\"p1-c02-0026\" href=\"#\">See the answer: A 25-years-old male having history of insect bite presented with generalized oe…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -319,7 +346,7 @@
      "q": [
       "A patient admitted in medicine ward with itching, urticarial, dyspnoea with flushing and sweating."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the pathogenesis of this condition.</li><li>Discuss the treatment outline.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Anaphylaxis.</li><li><b>Pathogenesis:</b> Please see above.</li><li><b>Treatment outline:</b> Please see above.</li></ul>\n<p>Graft rejection</p>",
+     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the pathogenesis of this condition.</li><li>Discuss the treatment outline.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Anaphylaxis.</li><li><b>Pathogenesis:</b> <a data-see=\"p1-c02-0030\" href=\"#\">See the answer: A 15 years old female developed severe itching and respiratory distress after i…</a></li><li><b>Treatment outline:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p>Graft rejection</p>",
      "tags": [],
      "topics": []
     },

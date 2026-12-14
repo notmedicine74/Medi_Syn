@@ -49,9 +49,12 @@
     {
      "id": "p1-c16-0004",
      "q": [
-      "A 30 years old female presented with pain and swelling of right knee joint with history of irregular rise of temperature for 6 months."
+      "A 30 years old female presented with pain and swelling of right knee joint with history of irregular rise of temperature for 6 months.",
+      "What is your most likely diagnosis?",
+      "Mention the investigations with interpretation.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Mention the investigations with interpretation.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Tubercular arthritis.</li><li><b>Investigations with interpretation:</b><ul><li><b>CBC with ESR:</b> Lymphocytosis, markedly raised ESR.</li><li><b>Joint fluid aspiration and study:</b> Straw colour fluid, high protein, low glucose, lymphocyte predominant cells, AFB may be found, raised ADA.</li><li><b>MT test:</b> Significant.</li></ul></li><li><b>Treatment:</b><ul><li>Category-I anti-TB drugs, longer duration (9-12 months) may be required.</li><li>NSAID.</li><li>Joint fluid aspiration.</li><li>Intra-articular steroid.</li></ul></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Tubercular arthritis.</li><li><b>Investigations with interpretation:</b><ul><li><b>CBC with ESR:</b> Lymphocytosis, markedly raised ESR.</li><li><b>Joint fluid aspiration and study:</b> Straw colour fluid, high protein, low glucose, lymphocyte predominant cells, AFB may be found, raised ADA.</li><li><b>MT test:</b> Significant.</li></ul></li><li><b>Treatment:</b><ul><li>Category-I anti-TB drugs, longer duration (9-12 months) may be required.</li><li>NSAID.</li><li>Joint fluid aspiration.</li><li>Intra-articular steroid.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -60,20 +63,25 @@
     {
      "id": "p1-c16-0005",
      "q": [
-      "A 35 years old man presented with painful swelling of right knee."
+      "A 35 years old man presented with painful swelling of right knee.",
+      "What are your differential diagnoses?",
+      "How will you approach to diagnose him?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you approach to diagnose him?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0006",
      "q": [
-      "A 48 years man presented with right knee swelling."
+      "A 48 years man presented with right knee swelling.",
+      "What are your differential diagnoses?",
+      "How will you approach to diagnose him?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you approach to diagnose him?</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Septic arthritis.</li><li>Tubercular arthritis.</li><li>Pseudogout.</li><li>Trauma.</li><li>Monoarticular presentation of oligo or polyarthritis.</li></ul></li><li><b>Approach:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Septic arthritis.</li><li>Tubercular arthritis.</li><li>Pseudogout.</li><li>Trauma.</li><li>Monoarticular presentation of oligo or polyarthritis.</li></ul></li><li><b>Approach:</b> <a data-see=\"p1-c16-0031\" href=\"#\">See the answer: A 30 years old lady presented with multiple joint pain for 3 months.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -82,20 +90,26 @@
     {
      "id": "p1-c16-0007",
      "q": [
-      "A 25-year-old male presented with painful swelling right knee joint for two months."
+      "A 25-year-old male presented with painful swelling right knee joint for two months.",
+      "Give two differential diagnoses.",
+      "What history and clinical examinations will you do to differentiate your diagnoses?",
+      "Mention investigations for your differential diagnoses."
      ],
-     "a": "<ul><li>Give two differential diagnoses.</li><li>What history and clinical examinations will you do to differentiate your diagnoses?</li><li>Mention investigations for your differential diagnoses.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0008",
      "q": [
-      "A 19-year-old man presented with pain and swelling of his left knee joint for two months which is inflammatory in nature."
+      "A 19-year-old man presented with pain and swelling of his left knee joint for two months which is inflammatory in nature.",
+      "What are your differential diagnoses?",
+      "What are the points you will look for on history and examination?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>What are the points you will look for on history and examination?</li></ul>\n\n<ul><li><b>2 differential diagnoses:</b><ul><li>Haemophilic arthritis</li><li>Tubercular arthritis</li></ul></li><li><b>History and clinical examination:</b><ul><li>Family history, previous history of same type of attack, muscle haematoma and soft tissue swelling: Haemophilic arthritis.<ul><li>History of exposure with TB patient, anorexia, weight loss, low grade fever, and lymphadenopathy: Tubercular arthritis.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC, ESR.</li><li>BT, CT, APTT.</li><li>Aspiration of joint fluid and study.</li><li>Chest X-ray.</li><li>MT test.</li></ul></li></ul>",
+     "a": "<ul><li><b>2 differential diagnoses:</b><ul><li>Haemophilic arthritis</li><li>Tubercular arthritis</li></ul></li><li><b>History and clinical examination:</b><ul><li>Family history, previous history of same type of attack, muscle haematoma and soft tissue swelling: Haemophilic arthritis.<ul><li>History of exposure with TB patient, anorexia, weight loss, low grade fever, and lymphadenopathy: Tubercular arthritis.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC, ESR.</li><li>BT, CT, APTT.</li><li>Aspiration of joint fluid and study.</li><li>Chest X-ray.</li><li>MT test.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -104,42 +118,54 @@
     {
      "id": "p1-c16-0009",
      "q": [
-      "An 18 year old boy presented with pain and swelling of right knee for one week."
+      "An 18 year old boy presented with pain and swelling of right knee for one week.",
+      "Name four differential diagnoses.",
+      "What important information should be taken from history for diagnosis?",
+      "How will you investigate the patient?"
      ],
-     "a": "<ul><li>Name four differential diagnoses.</li><li>What important information should be taken from history for diagnosis?</li><li>How will you investigate the patient?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0010",
      "q": [
-      "A 30 year old man presented with painful swelling of right knee."
+      "A 30 year old man presented with painful swelling of right knee.",
+      "What are your differential diagnoses?",
+      "Write down the information to be taken from history."
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>Write down the information to be taken from history.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0011",
      "q": [
-      "A 20-year-old man presented with left knee pain & swelling for 10 days."
+      "A 20-year-old man presented with left knee pain & swelling for 10 days.",
+      "Mention 5 important differential diagnoses.",
+      "What is your plan of investigations?"
      ],
-     "a": "<ul><li>Mention 5 important differential diagnoses.</li><li>What is your plan of investigations?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0012",
      "q": [
-      "A 15-year-old boy presented with swollen right knee for 7 days."
+      "A 15-year-old boy presented with swollen right knee for 7 days.",
+      "What are the possibilities?",
+      "How will you investigate and treat the case?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you investigate and treat the case?</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Septic arthritis</li><li>Reactive arthritis</li><li>Haemophilic arthritis</li><li>Gonococcal arthritis</li><li>Mono-articular presentation of oligo or polyarthritis.</li></ul></li><li><b>Information from the history:</b><ul><li><b>High fever:</b> Septic arthritis.<ul><li><b>History of recent UTI or dysentery:</b> Reactive arthritis.</li><li>Previous history of same type of attack &amp; muscle haematoma after minor trauma: Haemophilic arthritis.</li><li><b>History of purulent urethral discharge:</b> Gonococcal arthritis.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC, ESR.</li><li>Aspiration of joint fluid and study.</li><li>Routine &amp; microscopic examination of urine.</li><li>Microscopic examination of prostatic smear.</li></ul></li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Septic arthritis</li><li>Reactive arthritis</li><li>Haemophilic arthritis</li><li>Gonococcal arthritis</li><li>Mono-articular presentation of oligo or polyarthritis.</li></ul></li><li><b>Information from the history:</b><ul><li><b>High fever:</b> Septic arthritis.<ul><li><b>History of recent UTI or dysentery:</b> Reactive arthritis.</li><li>Previous history of same type of attack &amp; muscle haematoma after minor trauma: Haemophilic arthritis.</li><li><b>History of purulent urethral discharge:</b> Gonococcal arthritis.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC, ESR.</li><li>Aspiration of joint fluid and study.</li><li>Routine &amp; microscopic examination of urine.</li><li>Microscopic examination of prostatic smear.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -148,9 +174,11 @@
     {
      "id": "p1-c16-0013",
      "q": [
-      "A 25 years old man presented with left knee pain & swelling."
+      "A 25 years old man presented with left knee pain & swelling.",
+      "Mention five important differential diagnoses.",
+      "How will you manage a case of septic arthritis?"
      ],
-     "a": "<ul><li>Mention five important differential diagnoses.</li><li>How will you manage a case of septic arthritis?</li></ul>\n\n<ul><li><b>Five important differential diagnoses:</b><ul><li>Septic arthritis.</li><li>Reactive arthritis.</li><li>Gonococcal arthritis.</li><li>Haemophilic arthritis.</li><li>Trauma.</li></ul></li><li><b>Management of septic arthritis:</b> Please see in the respective discussion.</li></ul>",
+     "a": "<ul><li><b>Five important differential diagnoses:</b><ul><li>Septic arthritis.</li><li>Reactive arthritis.</li><li>Gonococcal arthritis.</li><li>Haemophilic arthritis.</li><li>Trauma.</li></ul></li><li><b>Management of septic arthritis:</b> Please see in the respective discussion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -159,9 +187,11 @@
     {
      "id": "p1-c16-0014",
      "q": [
-      "A 45-year-old woman has presented with pain and swelling in right knee joint for 7 days. You have diagnosed as a case of acute monoarthritis."
+      "A 45-year-old woman has presented with pain and swelling in right knee joint for 7 days. You have diagnosed as a case of acute monoarthritis.",
+      "How would you investigate her?",
+      "Give a treatment plan for her."
      ],
-     "a": "<ul><li>How would you investigate her?</li><li>Give a treatment plan for her.</li></ul>\n\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>Treatment plan:</b><ul><li>Rest of the joint.</li><li>Analgesic.</li><li>Treatment of the specific cause.</li></ul></li></ul>",
+     "a": "<ul><li><b>Investigations:</b> <a data-see=\"p1-c16-0004\" href=\"#\">See the answer: A 30 years old female presented with pain and swelling of right knee joint with…</a></li><li><b>Treatment plan:</b><ul><li>Rest of the joint.</li><li>Analgesic.</li><li>Treatment of the specific cause.</li></ul></li></ul>",
      "tags": [
       "DU",
       "21M"
@@ -287,24 +317,29 @@
      "id": "p1-c16-0024",
      "q": [
       "How will you proceed to diagnose a case of polyarthritis?",
-      "A 35-year-old woman presented with pain and swelling of multiple small joints for 3 months."
+      "A 35-year-old woman presented with pain and swelling of multiple small joints for 3 months.",
+      "What clinical information would you search for aetiology?",
+      "How would you investigate her?"
      ],
-     "a": "<ul><li>What clinical information would you search for aetiology?</li><li>How would you investigate her?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "24N"
      ],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0025",
      "q": [
       "A 50-year-old woman presents with arthritis involving small joints of hands and both knee for 3 months. Mention investigations to support your diagnosis.",
-      "A 40 year female has presented with polyarthritis for six months."
+      "A 40 year female has presented with polyarthritis for six months.",
+      "Discuss the clinical information which would help to reach a diagnosis.",
+      "What investigations you would advise for such a case?"
      ],
-     "a": "<ul><li>Discuss the clinical information which would help to reach a diagnosis.</li><li>What investigations you would advise for such a case?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20N",
@@ -312,14 +347,17 @@
      ],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0026",
      "q": [
-      "A 25 years old female presented with inflammatory polyarthritis involving both small & large joints of both upper and lower limbs for 8 weeks."
+      "A 25 years old female presented with inflammatory polyarthritis involving both small & large joints of both upper and lower limbs for 8 weeks.",
+      "Make a checklist of clinical information for this young lady.",
+      "How will you investigate her with mentioning interpretation?"
      ],
-     "a": "<ul><li>Make a checklist of clinical information for this young lady.</li><li>How will you investigate her with mentioning interpretation?</li></ul>\n\n<p>Diagnosis of a case of polyarthritis:</p>\n<p><b>Clinical information for determining the cause:</b></p>\n<ul><li><b>For RA:</b> Joint deformity, rheumatoid nodule, extraarticular features <i>e.g.</i> red eye, features of serositis, periarticular muscle wasting.</li><li><b>For SLE:</b> Photosensitivity, malar rash, oral ulcer, features of serositis, hair loss, recurrent abortion in female, haematuria.</li><li><b>Viral arthritis:</b> Prodromal features such as malaise, fever, nausea.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Blood for TC &amp; DC of WBC, Hb% &amp; ESR.</li><li>RA test, ACPA.</li><li>X-rays of affected joints.</li><li>Antinuclear antibody (ANA), anti-double stranded DNA antibody for SLE.</li><li>Viral markers for hepatitis B &amp; C.</li></ul>\n<p>Viva</p>",
+     "a": "<p>Diagnosis of a case of polyarthritis:</p>\n<p><b>Clinical information for determining the cause:</b></p>\n<ul><li><b>For RA:</b> Joint deformity, rheumatoid nodule, extraarticular features <i>e.g.</i> red eye, features of serositis, periarticular muscle wasting.</li><li><b>For SLE:</b> Photosensitivity, malar rash, oral ulcer, features of serositis, hair loss, recurrent abortion in female, haematuria.</li><li><b>Viral arthritis:</b> Prodromal features such as malaise, fever, nausea.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Blood for TC &amp; DC of WBC, Hb% &amp; ESR.</li><li>RA test, ACPA.</li><li>X-rays of affected joints.</li><li>Antinuclear antibody (ANA), anti-double stranded DNA antibody for SLE.</li><li>Viral markers for hepatitis B &amp; C.</li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -385,9 +423,11 @@
     {
      "id": "p1-c16-0031",
      "q": [
-      "A 30 years old lady presented with multiple joint pain for 3 months."
+      "A 30 years old lady presented with multiple joint pain for 3 months.",
+      "What are the differential diagnoses?",
+      "How will you approach to diagnose her?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you approach to diagnose her?</li></ul>\n\n<ul><li><b>Differential diagnoses:</b><ul><li>Rheumatoid arthritis.</li><li>SLE.</li><li>Sarcoidosis.</li></ul></li><li><b>Diagnostic approach:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Differential diagnoses:</b><ul><li>Rheumatoid arthritis.</li><li>SLE.</li><li>Sarcoidosis.</li></ul></li><li><b>Diagnostic approach:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -396,20 +436,25 @@
     {
      "id": "p1-c16-0032",
      "q": [
-      "A 35-year-old woman presented with multiple joint pain for three months."
+      "A 35-year-old woman presented with multiple joint pain for three months.",
+      "What are the points to be noted in history to narrow down your differential diagnoses?",
+      "How would you investigate her?"
      ],
-     "a": "<ul><li>What are the points to be noted in history to narrow down your differential diagnoses?</li><li>How would you investigate her?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c16-0033",
      "q": [
-      "A 60-years-old lady presented with painful swelling of small joints of both hands for last 2 months."
+      "A 60-years-old lady presented with painful swelling of small joints of both hands for last 2 months.",
+      "What history and clinical examination will you do to reach your diagnosis?",
+      "Mention the relevant investigations with interpretation."
      ],
-     "a": "<ul><li>What history and clinical examination will you do to reach your diagnosis?</li><li>Mention the relevant investigations with interpretation.</li></ul>\n\n<ul><li><b>History:</b><ul><li>Symmetrical polyarthritis, involvement of MCP and PIP joints, joint deformities → Rheumatoid arthritis.<ul><li>Small joint polyarthritis, no joint deformity, H/O oral ulcer, photosensitivity → SLE.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.</li><li>RA test.</li><li>Antinuclear antibody (ANA), anti-double stranded DNA antibody for SLE.</li><li>X-rays of affected joints.</li><li>Urine RME for haematuria and proteinuria.</li></ul></li></ul>",
+     "a": "<ul><li><b>History:</b><ul><li>Symmetrical polyarthritis, involvement of MCP and PIP joints, joint deformities → Rheumatoid arthritis.<ul><li>Small joint polyarthritis, no joint deformity, H/O oral ulcer, photosensitivity → SLE.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.</li><li>RA test.</li><li>Antinuclear antibody (ANA), anti-double stranded DNA antibody for SLE.</li><li>X-rays of affected joints.</li><li>Urine RME for haematuria and proteinuria.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -420,7 +465,7 @@
      "q": [
       "A 58-year-old woman presents with pain involving symmetrically small joints of hands, knees and foot for two months."
      ],
-     "a": "<ul><li>What are the differential diagnoses for her illness?</li><li>How will you differentiate whether the arthritis is inflammatory or non-inflammatory?</li><li>Write down a list of investigations with their reason of selection for her. Answer</li><li><b>D/D:</b><ul><li>Rheumatoid arthritis.</li><li>SLE.</li></ul></li><li>Differences between inflammatory and non-inflammatory arthritis: Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What are the differential diagnoses for her illness?</li><li>How will you differentiate whether the arthritis is inflammatory or non-inflammatory?</li><li>Write down a list of investigations with their reason of selection for her. Answer</li><li><b>D/D:</b><ul><li>Rheumatoid arthritis.</li><li>SLE.</li></ul></li><li>Differences between inflammatory and non-inflammatory arthritis: <a data-see=\"p1-c16-0030\" href=\"#\">See the answer: How will you differentiate inflammatory from mechanical arthritis?</a></li><li><b>Investigations:</b> <a data-see=\"p1-c16-0033\" href=\"#\">See the answer: A 60-years-old lady presented with painful swelling of small joints of both han…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -429,9 +474,12 @@
     {
      "id": "p1-c16-0035",
      "q": [
-      "A 14 year old girl came to you with the complaints of multiple joint pain and fever for 5 days."
+      "A 14 year old girl came to you with the complaints of multiple joint pain and fever for 5 days.",
+      "What are the differential diagnoses?",
+      "Write down 5 important relevant history in favour of your diagnosis.",
+      "Mention 5 important investigations for diagnosis."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Write down 5 important relevant history in favour of your diagnosis.</li><li>Mention 5 important investigations for diagnosis.</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Viral arthritis.</li><li>Rheumatic fever.</li><li>Juvenile idiopathic arthritis.</li><li>SLE.</li></ul></li><li><b>5 important history:</b><ul><li>History of recent sore throat or skin infection.</li><li>Generalized body ache.</li><li>Involvement of predominantly small or large joints, symmetrical or asymmetrical, migratory arthritis or not.</li><li>Breathlessness, palpitation.</li><li>Oral ulcer, photosensitivity.</li></ul></li><li><b>5 investigations:</b><ul><li>Complete blood count with ESR.</li><li>Urine R/E.</li><li>ANA, anti-dsDNA.</li><li>Echocardiography.</li><li>ASO titer.</li></ul></li></ul>\n<p>DUPUYTREN'S CONTRACTURE ➢ This results from fibrosis and contracture of the superficial palmar fascia. Some features:</p>\n<ul><li>Inability to extend the fingers fully is associated with puckering of the skin and the presence of palpable nodules.</li><li>The ring and little fingers are usually the first and worst affected.</li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Viral arthritis.</li><li>Rheumatic fever.</li><li>Juvenile idiopathic arthritis.</li><li>SLE.</li></ul></li><li><b>5 important history:</b><ul><li>History of recent sore throat or skin infection.</li><li>Generalized body ache.</li><li>Involvement of predominantly small or large joints, symmetrical or asymmetrical, migratory arthritis or not.</li><li>Breathlessness, palpitation.</li><li>Oral ulcer, photosensitivity.</li></ul></li><li><b>5 investigations:</b><ul><li>Complete blood count with ESR.</li><li>Urine R/E.</li><li>ANA, anti-dsDNA.</li><li>Echocardiography.</li><li>ASO titer.</li></ul></li></ul>\n<p>DUPUYTREN'S CONTRACTURE ➢ This results from fibrosis and contracture of the superficial palmar fascia. Some features:</p>\n<ul><li>Inability to extend the fingers fully is associated with puckering of the skin and the presence of palpable nodules.</li><li>The ring and little fingers are usually the first and worst affected.</li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -452,9 +500,12 @@
     {
      "id": "p1-c16-0037",
      "q": [
-      "A 30 years old lady presented with fever, arthralgia, painful and palpable dusky blue red nodules over the shin."
+      "A 30 years old lady presented with fever, arthralgia, painful and palpable dusky blue red nodules over the shin.",
+      "What is the name of this condition?",
+      "What history will you take to reach aetiology?",
+      "How will you investigate this case?"
      ],
-     "a": "<ul><li>What is the name of this condition?</li><li>What history will you take to reach aetiology?</li><li>How will you investigate this case?</li></ul>\n\n<ul><li><b>Name of this condition:</b> Erythema nodosum.</li><li><b>History:</b><ul><li><b>Infection:</b><ul><li>History of sore throat, skin infection – Streptococcal infection.</li><li>Cough, haemoptysis, weight loss – Tuberculosis.</li><li>Cough, respiratory distress – Sarcoidosis.</li><li>Jaundice – Hepatitis B.</li><li>Oral ulcer, chronic dysentery, weight loss – Inflammatory bowel disease. ➢ Drug history: <i>e.g.</i> Sulphonamides, sulphonylureas, oral contraceptives.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>CBC with ESR.</li><li>Chest X-ray P/A view.</li><li>Lymph node biopsy – If there is lymphadenopathy.</li><li>Serological markers for hepatitis-B virus.</li></ul></li></ul>",
+     "a": "<ul><li><b>Name of this condition:</b> Erythema nodosum.</li><li><b>History:</b><ul><li><b>Infection:</b><ul><li>History of sore throat, skin infection – Streptococcal infection.</li><li>Cough, haemoptysis, weight loss – Tuberculosis.</li><li>Cough, respiratory distress – Sarcoidosis.</li><li>Jaundice – Hepatitis B.</li><li>Oral ulcer, chronic dysentery, weight loss – Inflammatory bowel disease. ➢ Drug history: <i>e.g.</i> Sulphonamides, sulphonylureas, oral contraceptives.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>CBC with ESR.</li><li>Chest X-ray P/A view.</li><li>Lymph node biopsy – If there is lymphadenopathy.</li><li>Serological markers for hepatitis-B virus.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -610,9 +661,11 @@
     {
      "id": "p1-c16-0048",
      "q": [
-      "A 65 year old woman presented with both knee pain. On examination palpable coarse crepitus was found in both knees."
+      "A 65 year old woman presented with both knee pain. On examination palpable coarse crepitus was found in both knees.",
+      "What is your provisional diagnosis? How can you investigate the case?",
+      "How can you treat the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis? How can you investigate the case?</li><li>How can you treat the case?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Osteoarthritis of knee joints.</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<ul><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Osteoarthritis of knee joints.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c16-0035\" href=\"#\">See the answer: A 14 year old girl came to you with the complaints of multiple joint pain and f…</a></p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c16-0014\" href=\"#\">See the answer: A 45-year-old woman has presented with pain and swelling in right knee joint fo…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain"
@@ -621,9 +674,12 @@
     {
      "id": "p1-c16-0049",
      "q": [
-      "A 60 years old lady presented with swelling and tenderness of left knee joint. Examination revealed restriction of movements and effusion of the joint."
+      "A 60 years old lady presented with swelling and tenderness of left knee joint. Examination revealed restriction of movements and effusion of the joint.",
+      "What is your clinical diagnosis?",
+      "What investigations would you suggest for this patient?",
+      "Give the management of this patient in favour of your diagnosis."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What investigations would you suggest for this patient?</li><li>Give the management of this patient in favour of your diagnosis.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Osteoarthritis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Osteoarthritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0035\" href=\"#\">See the answer: A 14 year old girl came to you with the complaints of multiple joint pain and f…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0046\" href=\"#\">See the answer: How would you manage a case of osteoarthritis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain"
@@ -700,7 +756,7 @@
       "Write down the principles of management of a case of rheumatoid arthritis.",
       "Name two disease modifying and two biological agents for the treatment of RA."
      ],
-     "a": "<p>Management of a case of rheumatoid arthritis:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Age:</b> 3rd to 5th decade.</li><li><b>Sex:</b> Male: Female = 1: 3</li><li><b>Symptoms:</b><ul><li>Pain, joint swelling and stiffness of the small joints of the hands, feet and wrists symmetrically.</li><li>Large joints such as wrists, elbows, shoulders, knees and ankles are also affected.</li><li>In some cases, there may be monoarticular presentation.</li><li>The patient feels tired and unwell.</li><li>The pain and stiffness are significantly worse in the morning and may improve with gentle activity.</li></ul></li><li><b>Signs:</b><ul><li>The joints are usually warm, tender &amp; swelled.</li><li>There is limitation of movement.</li><li>There may be muscle wasting.</li><li>Deformities in advanced disease.</li><li>Ulnar deviation.</li><li>'Swan-neck' deformity.</li><li>'Z'-deformity of the thumb.</li><li>Boutonniere deformity.</li><li>Extra-articular features also develop (see below).</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Blood count:</b><ul><li>Anaemia may be present.</li><li><b>Acute phase response:</b> ESR &amp; CRP are raised.</li></ul></li><li><b>Serology:</b><ul><li>RA factor.</li><li>ACPA.</li></ul></li><li><b>X-rays of the affected joints:</b><ul><li>Soft tissue swelling in early stage.</li><li>Periarticular osteopenia.</li><li>Joint space narrowing.</li><li><b>Joint fluid aspiration:</b> Aspirate looks cloudy owing to white cells.</li><li><b>Other investigations:</b> Will depend on the clinical picture.</li></ul></li></ul>\n<p><b>Treatment:</b> Principles of treatment are -</p>\n<ul><li>Explanation and education to the patient about the disease, it's natural history, treatment and complications.</li></ul>\n<p><b>Drug therapy:</b></p>\n<ul><li><b>DMARDs:</b> Methotrexate, sulfasalazine, hydroxychloroquine, leflunomide.</li><li>NSAIDs.</li><li><b>Corticosteroid:</b> For induction of remission.</li><li><b>Biological response modifiers / Biologics:</b> Etanercept, infliximab.</li><li>Periodic assessment of disease activity, progression (damage) and disability is required.</li></ul>\n<p><b>Surgery:</b></p>\n<ul><li>Synovectomy of the wrist or finger tendon sheaths of the hands may be required.</li><li><b>In later stages of the disease:</b> Osteotomy, arthrodesis, arthroplasties.</li></ul>\n\n<p><b>Figure:</b> Ulnar deviation</p>\n<p><b>Figure:</b> ‘Swan-neck’ deformity</p>\n<p><b>Figure:</b> Rheumatoid nodules &amp; olecranon bursitis.</p>",
+     "a": "<p>Management of a case of rheumatoid arthritis:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Age:</b> 3rd to 5th decade.</li><li><b>Sex:</b> Male: Female = 1: 3</li><li><b>Symptoms:</b><ul><li>Pain, joint swelling and stiffness of the small joints of the hands, feet and wrists symmetrically.</li><li>Large joints such as wrists, elbows, shoulders, knees and ankles are also affected.</li><li>In some cases, there may be monoarticular presentation.</li><li>The patient feels tired and unwell.</li><li>The pain and stiffness are significantly worse in the morning and may improve with gentle activity.</li></ul></li><li><b>Signs:</b><ul><li>The joints are usually warm, tender &amp; swelled.</li><li>There is limitation of movement.</li><li>There may be muscle wasting.</li><li>Deformities in advanced disease.</li><li>Ulnar deviation.</li><li>'Swan-neck' deformity.</li><li>'Z'-deformity of the thumb.</li><li>Boutonniere deformity.</li><li>Extra-articular features also develop <a data-see=\"p1-c16-0097\" href=\"#\">See the answer: A 20 years old male presented with low back pain and early morning stiffness. T…</a>.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Blood count:</b><ul><li>Anaemia may be present.</li><li><b>Acute phase response:</b> ESR &amp; CRP are raised.</li></ul></li><li><b>Serology:</b><ul><li>RA factor.</li><li>ACPA.</li></ul></li><li><b>X-rays of the affected joints:</b><ul><li>Soft tissue swelling in early stage.</li><li>Periarticular osteopenia.</li><li>Joint space narrowing.</li><li><b>Joint fluid aspiration:</b> Aspirate looks cloudy owing to white cells.</li><li><b>Other investigations:</b> Will depend on the clinical picture.</li></ul></li></ul>\n<p><b>Treatment:</b> Principles of treatment are -</p>\n<ul><li>Explanation and education to the patient about the disease, it's natural history, treatment and complications.</li></ul>\n<p><b>Drug therapy:</b></p>\n<ul><li><b>DMARDs:</b> Methotrexate, sulfasalazine, hydroxychloroquine, leflunomide.</li><li>NSAIDs.</li><li><b>Corticosteroid:</b> For induction of remission.</li><li><b>Biological response modifiers / Biologics:</b> Etanercept, infliximab.</li><li>Periodic assessment of disease activity, progression (damage) and disability is required.</li></ul>\n<p><b>Surgery:</b></p>\n<ul><li>Synovectomy of the wrist or finger tendon sheaths of the hands may be required.</li><li><b>In later stages of the disease:</b> Osteotomy, arthrodesis, arthroplasties.</li></ul>\n\n<p><b>Figure:</b> Ulnar deviation</p>\n<p><b>Figure:</b> ‘Swan-neck’ deformity</p>\n<p><b>Figure:</b> Rheumatoid nodules &amp; olecranon bursitis.</p>",
      "tags": [
       "DU",
       "15J",
@@ -831,9 +887,11 @@
     {
      "id": "p1-c16-0063",
      "q": [
-      "A 35 years old female is presented with pain in small joints of both hands with morning stiffness for 3 months."
+      "A 35 years old female is presented with pain in small joints of both hands with morning stiffness for 3 months.",
+      "What your clinical diagnosis? How will investigate this case?",
+      "Give an outline of management of the patient."
      ],
-     "a": "<ul><li>What your clinical diagnosis? How will investigate this case?</li><li>Give an outline of management of the patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Rheumatoid arthritis.</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<ul><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Rheumatoid arthritis.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c16-0053\" href=\"#\">See the answer: How will you manage a case of rheumatoid arthritis?</a></p>\n<ul><li><b>Management:</b> <a data-see=\"p1-c16-0053\" href=\"#\">See the answer: How will you manage a case of rheumatoid arthritis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -843,9 +901,11 @@
     {
      "id": "p1-c16-0064",
      "q": [
-      "A 30-year-old woman presented with polyarthritis involving multiple large and small joints for 4 months."
+      "A 30-year-old woman presented with polyarthritis involving multiple large and small joints for 4 months.",
+      "Mention the American College of Rheumatology (ACR) 2010 criteria for diagnosis of rheumatoid arthritis.",
+      "Write extra-articular manifestations of rheumatoid arthritis."
      ],
-     "a": "<ul><li>Mention the American College of Rheumatology (ACR) 2010 criteria for diagnosis of rheumatoid arthritis.</li><li>Write extra-articular manifestations of rheumatoid arthritis.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Rheumatoid arthritis.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c16-0053\" href=\"#\">See the answer: How will you manage a case of rheumatoid arthritis?</a></p>\n<ul><li><b>Management:</b> <a data-see=\"p1-c16-0063\" href=\"#\">See the answer: A 35 years old female is presented with pain in small joints of both hands with…</a></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -853,14 +913,18 @@
      "topics": [
       "P1-rheumatoid-arthritis",
       "P1-arthritis"
-     ]
+     ],
+     "see": "p1-c16-0063"
     },
     {
      "id": "p1-c16-0065",
      "q": [
-      "A 60 years old lady presented to you with painful swelling of small joints of both hands, feet, knee and elbow for last 3 months with stiffness in the morning."
+      "A 60 years old lady presented to you with painful swelling of small joints of both hands, feet, knee and elbow for last 3 months with stiffness in the morning.",
+      "What is your clinical diagnosis?",
+      "Mention three investigations to reach your diagnosis.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention three investigations to reach your diagnosis.</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Rheumatoid arthritis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Rheumatoid arthritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0053\" href=\"#\">See the answer: How will you manage a case of rheumatoid arthritis?</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0063\" href=\"#\">See the answer: A 35 years old female is presented with pain in small joints of both hands with…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -872,7 +936,7 @@
      "q": [
       "A 35 year old lady presented with multiple joint pain. You suspect her as a case of rheumatoid arthritis."
      ],
-     "a": "<ul><li>What are the important points in history and examination for this patient?</li><li>N a m e t h e d r u g s wit h t h eir im p o r t a n t sid e e f f e c t s u s e d t o t r e a t r h e u m a t oid a r t h ritis.</li></ul>\n\n<ul><li><b>History and examination:</b> Please see above.</li><li><b>Important drugs with side effects:</b> Please see below.</li></ul>",
+     "a": "<ul><li>What are the important points in history and examination for this patient?</li><li>N a m e t h e d r u g s wit h t h eir im p o r t a n t sid e e f f e c t s u s e d t o t r e a t r h e u m a t oid a r t h ritis.</li></ul>\n\n<ul><li><b>History and examination:</b> <a data-see=\"p1-c16-0033\" href=\"#\">See the answer: A 60-years-old lady presented with painful swelling of small joints of both han…</a></li><li><b>Important drugs with side effects:</b> <a data-see=\"p1-c16-0071\" href=\"#\">See the answer: Write short note on: DMARD.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -884,7 +948,7 @@
      "q": [
       "A 35 year old lady presented with polyarthritis for 6 months. You are suspecting her as a case of rheumatoid arthritis."
      ],
-     "a": "<ul><li>What other criteria would you look for in favour of your diagnosis?</li><li>Write down a management plan for a patient with rheumatoid arthritis. Answer</li><li><b>Other criteria:</b> Please see above.</li><li><b>Management plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What other criteria would you look for in favour of your diagnosis?</li><li>Write down a management plan for a patient with rheumatoid arthritis. Answer</li><li><b>Other criteria:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "18N"
@@ -897,9 +961,12 @@
     {
      "id": "p1-c16-0068",
      "q": [
-      "A 45 years old lady has come to you with the complaints of fever, multiple joint pain and swelling. She has got multiple nodules in the skin along with hand deformities."
+      "A 45 years old lady has come to you with the complaints of fever, multiple joint pain and swelling. She has got multiple nodules in the skin along with hand deformities.",
+      "What is your probable diagnosis?",
+      "Write down 3 screening tests and confirmatory test for this case.",
+      "Write down name of 3 important DMARDs used in this case."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down 3 screening tests and confirmatory test for this case.</li><li>Write down name of 3 important DMARDs used in this case.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Rheumatoid arthritis.</li><li><b>3 screening tests:</b><ul><li>RA test.</li><li>ESR &amp; CRP.</li><li>X-ray of the affected joints.</li></ul></li></ul>\n<p><b>Confirmatory test:</b></p>\n<ul><li>Anti-citrullinated peptide antibodies (ACPA)</li><li><b>3 important DMARDs used in this case:</b></li><li>Methotrexate</li><li>Sulfasalazine</li><li>Hydroxychloroquine</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Rheumatoid arthritis.</li><li><b>3 screening tests:</b><ul><li>RA test.</li><li>ESR &amp; CRP.</li><li>X-ray of the affected joints.</li></ul></li></ul>\n<p><b>Confirmatory test:</b></p>\n<ul><li>Anti-citrullinated peptide antibodies (ACPA)</li><li><b>3 important DMARDs used in this case:</b></li><li>Methotrexate</li><li>Sulfasalazine</li><li>Hydroxychloroquine</li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -982,7 +1049,7 @@
       "Name 2 (two) DMARDs and 2 biological agents with 1 (one) common side effect of each group used in the treatment of rheumatoid arthritis.",
       "Mention 4 disease modifying anti-rheumatic drugs (2 biological and 2 non biological)."
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p>2 biological agents with side effects:</p>\n<p>Biological agent Side effect Infliximab • Flare up of dormant infection <i>e.g.</i> tuberculosis.</p>\n<p>Rituximab • Hypogammaglobulinaemia.</p>\n<ul><li>Infusion reaction.</li><li>Increased risk of infection.</li></ul>",
      "tags": [
       "DU",
       "20M",
@@ -991,7 +1058,8 @@
      "topics": [
       "P1-rheumatoid-arthritis",
       "P1-arthritis"
-     ]
+     ],
+     "see": "p1-c16-0072"
     },
     {
      "id": "p1-c16-0074",
@@ -1056,9 +1124,12 @@
     {
      "id": "p1-c16-0079",
      "q": [
-      "A 50-years-old female, known case of rheumatoid arthritis, took Tab. Methotrexate 15 mg once weekly for last 10 weeks, presented with fever, oral ulcer, multiple bleeding spots."
+      "A 50-years-old female, known case of rheumatoid arthritis, took Tab. Methotrexate 15 mg once weekly for last 10 weeks, presented with fever, oral ulcer, multiple bleeding spots.",
+      "What is your provisional diagnosis?",
+      "Mention the relevant investigation with interpretation.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the relevant investigation with interpretation.</li><li>How will you manage this patient?</li></ul>\n\n<p>a) Provisional diagnosis: Methotrexate induced bone marrow suppression.</p>",
+     "a": "<p>a) Provisional diagnosis: Methotrexate induced bone marrow suppression.</p>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1068,9 +1139,12 @@
     {
      "id": "p1-c16-0080",
      "q": [
-      "A 50-years-old patient of Rheumatoid Arthritis took Tab. Methotrexate 10 mg daily for last seven days presented with fever, sore throat and oral ulcer for last two days."
+      "A 50-years-old patient of Rheumatoid Arthritis took Tab. Methotrexate 10 mg daily for last seven days presented with fever, sore throat and oral ulcer for last two days.",
+      "What important physical findings will you search for?",
+      "What investigations will you suggest?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What important physical findings will you search for?</li><li>What investigations will you suggest?</li><li>How will you manage this patient?</li></ul>\n\n<p>According to this clinical scenario, most likely diagnosis is bone marrow suppression by methotrexate.</p>\n<ul><li><b>Important physical findings:</b><ul><li>Anaemia.</li><li>Purpura, bruise, ecchymosis, mucosal bleeding spots.</li><li>Raised temperature.</li></ul></li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, most likely diagnosis is bone marrow suppression by methotrexate.</p>\n<ul><li><b>Important physical findings:</b><ul><li>Anaemia.</li><li>Purpura, bruise, ecchymosis, mucosal bleeding spots.</li><li>Raised temperature.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c16-0065\" href=\"#\">See the answer: A 60 years old lady presented to you with painful swelling of small joints of b…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0065\" href=\"#\">See the answer: A 60 years old lady presented to you with painful swelling of small joints of b…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1122,12 +1196,13 @@
       "Write down the extra-articular manifestations of ankylosing spondylitis.",
       "Write down 5 important extra-articular features of ankylosing spondylitis."
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<p>Extra-articular features of seronegative arthritis:</p>\n<ul><li>Enthesitis (<i>e.g.</i> gluteus medius insertion, plantar fascia origin).</li><li>Psoriasis (of skin and/or nails).</li><li>Uveitis.</li><li>Sterile urethritis and/or prostatitis.</li><li>Inflammatory bowel disease.</li><li>Aortic root lesions (aortic incompetence, conduction defects).</li></ul>\n\n<p><b>Clinical features:</b></p>\n<ul><li><b>Age:</b> Onset is typically between the age of 20 and 30 years.</li><li><b>Male predominance:</b> Male: Female = 3: 1</li><li><b>Spinal features (usually insidious):</b><ul><li>Inflammatory low back pain.</li><li>Early morning stiffness.</li><li>As the disease progresses, the spine becomes increasingly rigid as ankylosis occurs.</li><li>Secondary osteoporosis predispose to vertebral fracture.</li></ul></li><li><b>Physical signs:</b><ul><li>Restriction of movements of the lumbar spine in all directions.</li><li>Pain on sacroiliac stressing.</li><li>As the disease progresses, stiffness increases throughout the spine, and chest expansion frequently becomes restricted.</li><li>A few patients develop marked kyphosis of dorsal &amp; cervical spines.</li><li>Failure to obliterate the lumbar lordosis on forward flexion (Schobar's test positive)</li></ul></li><li><b>Extra-spinal features:</b><ul><li>Pleuritic chest pain (results from involvement of the costovertebral joints). &gt; Enthesitis.</li><li>Peripheral arthritis (up to 40% patients). This is usually asymmetrical, affecting large joints such as the hips, knees, ankles and shoulders.</li></ul></li><li>Extra-articular features (rare except ocular involvement which occasionally precedes joint disease):<ul><li>Anterior uveitis (25%) and conjunctivitis (20%) &gt; Prostatitis (80% men): usually asymptomatic</li><li><b>Cardiovascular disease:</b> Aortic incompetence, mitral incompetence, cardiac conduction defects, pericarditis.</li><li>Atypical upper lobe pulmonary fibrosis.</li><li>Amyloidosis.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>ESR &amp; CRP:</b> Raised.</li><li><b>RA factor:</b> Negative.</li><li><b>HLA-B27:</b> Positive.</li><li><b>X rays:</b> Radiological signs of ankylosing spondylitis are – &gt; Sacroiliac joints: Fusion of both sacroiliac joints.<ul><li><b>Lateral thoraco-lumbar spine (typical 'bamboo' spine):</b></li><li>Bridging syndesmophytes.</li><li>Squaring of vertebral bodies.</li><li>Ossification of the anterior longitudinal ligament.</li></ul></li><li><b>MRI of affected joints:</b> More sensitive than X-ray to detect early sacroiliitis &amp; inflammatory changes.</li></ul>\n<p><b>Figure:</b> Radiological findings of ankylosing spondylitis.</p>\n<p><b>Treatment:</b> The aims of management are to relieve pain and stiffness and maintain a maximal range of skeletal mobility and avoid the development of deformities.</p>\n<ul><li>Education.</li><li><b>Appropriate physical activity such as:</b><ul><li><b>Exercise:</b> Daily back extension exercises, swimming, cycling.</li><li>Avoidance of prolonged period of inactivity (<i>e.g.</i> driving, computer work). &gt; Avoidance of poor posture.</li></ul></li><li><b>Drugs:</b><ul><li>Long acting NSAIDs at night to reduce morning stiffness.</li><li>Anti-TNF or anti-IL-17A therapy should be considered in patients who are inadequately controlled on standard therapy.</li><li>Local corticosteroid injections for persistent plantar fasciitis and other enthesopathies.</li><li>Oral steroid occasionally for acute uveitis but should otherwise be avoided.</li></ul></li><li><b>Surgery:</b> Severe hip, knee or shoulder restriction may require surgery.</li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
       "P1-arthritis"
-     ]
+     ],
+     "see": "p1-c16-0083"
     },
     {
      "id": "p1-c16-0085",
@@ -1160,9 +1235,12 @@
     {
      "id": "p1-c16-0087",
      "q": [
-      "A 35-years-old male presented with low back pain for 3 months. He has painful swelling of left knee and ankle for last 1 month."
+      "A 35-years-old male presented with low back pain for 3 months. He has painful swelling of left knee and ankle for last 1 month.",
+      "What is your provisional diagnosis?",
+      "What important history & clinical examination will you do to reach your diagnosis?",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What important history &amp; clinical examination will you do to reach your diagnosis?</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Ankylosing spondylitis.</li><li><b>History &amp; clinical examination:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Ankylosing spondylitis.</li><li><b>History &amp; clinical examination:</b> <a data-see=\"p1-c16-0033\" href=\"#\">See the answer: A 60-years-old lady presented with painful swelling of small joints of both han…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0065\" href=\"#\">See the answer: A 60 years old lady presented to you with painful swelling of small joints of b…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1173,9 +1251,12 @@
     {
      "id": "p1-c16-0088",
      "q": [
-      "A 40-year-old man presented with low back pain for 5 months and early morning stiffness."
+      "A 40-year-old man presented with low back pain for 5 months and early morning stiffness.",
+      "What is your most likely diagnosis?",
+      "What history and clinical findings will help you to reach your diagnosis?",
+      "Mention the most relevant investigations with interpretation required for diagnosis."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>What history and clinical findings will help you to reach your diagnosis?</li><li>Mention the most relevant investigations with interpretation required for diagnosis.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li><li><b>History and clinical findings:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li><li><b>History and clinical findings:</b> <a data-see=\"p1-c16-0053\" href=\"#\">See the answer: How will you manage a case of rheumatoid arthritis?</a></li><li><b>Investigations:</b> <a data-see=\"p1-c16-0080\" href=\"#\">See the answer: A 50-years-old patient of Rheumatoid Arthritis took Tab. Methotrexate 10 mg dai…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1186,9 +1267,12 @@
     {
      "id": "p1-c16-0089",
      "q": [
-      "A 28 years old man presented with various joints pain that had been present for 2 months, starting with left ankle pain & progressing to both knee, hip & low back pain."
+      "A 28 years old man presented with various joints pain that had been present for 2 months, starting with left ankle pain & progressing to both knee, hip & low back pain.",
+      "What is your provisional diagnosis?",
+      "What relevant history will you take in favour of your diagnosis?",
+      "How will you manage a case of rheumatoid arthritis?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What relevant history will you take in favour of your diagnosis?</li><li>How will you manage a case of rheumatoid arthritis?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Ankylosing spondylitis.</li><li><b>Relevant history:</b> Please see above.</li><li><b>Management of rheumatoid arthritis:</b> Please see in 'Rheumatoid arthritis' portion.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Ankylosing spondylitis.</li><li><b>Relevant history:</b> <a data-see=\"p1-c16-0088\" href=\"#\">See the answer: A 40-year-old man presented with low back pain for 5 months and early morning s…</a></li><li><b>Management of rheumatoid arthritis:</b> Please see in 'Rheumatoid arthritis' portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1199,9 +1283,12 @@
     {
      "id": "p1-c16-0090",
      "q": [
-      "A 35 years old male presented with low back pain for 3 months. He has painful swelling of left knee and ankle for last 1 month."
+      "A 35 years old male presented with low back pain for 3 months. He has painful swelling of left knee and ankle for last 1 month.",
+      "What is your provisional diagnosis?",
+      "What important history & clinical examination will you do to reach your diagnosis?",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What important history &amp; clinical examination will you do to reach your diagnosis?</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Ankylosing spondylitis.</li><li><b>History &amp; clinical examination:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Ankylosing spondylitis.</li><li><b>History &amp; clinical examination:</b> <a data-see=\"p1-c16-0087\" href=\"#\">See the answer: A 35-years-old male presented with low back pain for 3 months. He has painful s…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0087\" href=\"#\">See the answer: A 35-years-old male presented with low back pain for 3 months. He has painful s…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1214,7 +1301,7 @@
      "q": [
       "A 25 years old male university student came to you with the complaints of low back pain for the last 3 years which become worse in the morning and improves with physical activity. There is no history of diarrhoea, skin problem and urinary symptoms. On examination you found evidence of sacroiliitis, Achilles tendonitis, plantar fasciitis and positive Schober's test."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Mention 2 cardiovascular manifestations patient may develop.</li><li>Suggest 4 non-pharmacological advices you want to give to the patient. Answer</li><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li><li><b>2 CVS manifestations:</b> Please see above.</li><li><b>4 advices:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your most likely diagnosis?</li><li>Mention 2 cardiovascular manifestations patient may develop.</li><li>Suggest 4 non-pharmacological advices you want to give to the patient. Answer</li><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li><li><b>2 CVS manifestations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>4 advices:</b> <a data-see=\"p1-c16-0138\" href=\"#\">See the answer: What are the advices you will give a patient during taking bisphosphonates?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1225,9 +1312,13 @@
     {
      "id": "p1-c16-0092",
      "q": [
-      "A 38 year old male presents with low back pain for 3 months which is worse in the morning and improves on exercise, associated with red eye."
+      "A 38 year old male presents with low back pain for 3 months which is worse in the morning and improves on exercise, associated with red eye.",
+      "What is the most likely diagnosis with three differentials?",
+      "Write down the early physical signs in favour of your diagnosis.",
+      "Mention the X-ray findings of the above condition.",
+      "Outline the treatment options."
      ],
-     "a": "<ul><li>What is the most likely diagnosis with three differentials?</li><li>Write down the early physical signs in favour of your diagnosis.</li><li>Mention the X-ray findings of the above condition.</li><li>Outline the treatment options.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li></ul>\n<p>3 D/D:</p>\n<ul><li>Reactive arthritis.</li><li>Psoriatic arthritis.</li><li>Enteropathic arthritis.</li><li>Axial spondyloarthropathy.</li><li><b>Physical signs:</b> Please see above.</li><li><b>X-ray findings:</b> Please see above.</li><li><b>Treatment options:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li></ul>\n<p>3 D/D:</p>\n<ul><li>Reactive arthritis.</li><li>Psoriatic arthritis.</li><li>Enteropathic arthritis.</li><li>Axial spondyloarthropathy.</li><li><b>Physical signs:</b> <a data-see=\"p1-c16-0094\" href=\"#\">See the answer: A 38 years old male presented with low back pain for 3 months which worse in th…</a></li><li><b>X-ray findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment options:</b> <a data-see=\"p1-c16-0094\" href=\"#\">See the answer: A 38 years old male presented with low back pain for 3 months which worse in th…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1238,9 +1329,12 @@
     {
      "id": "p1-c16-0093",
      "q": [
-      "A 23 years old man presented with recurrent episodes of low back pain and stiffness. Physical examination revealed restriction of movement of lumbar spine."
+      "A 23 years old man presented with recurrent episodes of low back pain and stiffness. Physical examination revealed restriction of movement of lumbar spine.",
+      "What is your probable diagnosis?",
+      "Write 3 investigations with expected findings.",
+      "Write down the treatment of this case."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write 3 investigations with expected findings.</li><li>Write down the treatment of this case.</li></ul>\n\n<ul><li>Probable __________________ spondylitis.</li><li><b>3 investigations with expected findings:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li>Probable __________________ spondylitis.</li><li><b>3 investigations with expected findings:</b> <a data-see=\"p1-c16-0097\" href=\"#\">See the answer: A 20 years old male presented with low back pain and early morning stiffness. T…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c16-0092\" href=\"#\">See the answer: A 38 year old male presents with low back pain for 3 months which is worse in t…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1251,9 +1345,13 @@
     {
      "id": "p1-c16-0094",
      "q": [
-      "A 38 years old male presented with low back pain for 3 months which worse in the morning and improves on exercise associated with red eye."
+      "A 38 years old male presented with low back pain for 3 months which worse in the morning and improves on exercise associated with red eye.",
+      "What is the most likely diagnosis with 3 differentials?",
+      "Write down the early physical signs in favour of your diagnosis.",
+      "Mention the X-ray findings of the above condition.",
+      "Outline the treatment options."
      ],
-     "a": "<ul><li>What is the most likely diagnosis with 3 differentials?</li><li>Write down the early physical signs in favour of your diagnosis.</li><li>Mention the X-ray findings of the above condition.</li><li>Outline the treatment options.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li></ul>\n<p>3 D/D:</p>\n<ul><li>Reactive arthritis</li><li>Enteropathic arthritis</li><li>Psoriatic arthritis</li><li><b>X-ray findings:</b> Please see above.</li><li><b>Treatment options:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li></ul>\n<p>3 D/D:</p>\n<ul><li>Reactive arthritis</li><li>Enteropathic arthritis</li><li>Psoriatic arthritis</li><li><b>X-ray findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment options:</b> <a data-see=\"p1-c16-0092\" href=\"#\">See the answer: A 38 year old male presents with low back pain for 3 months which is worse in t…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1264,9 +1362,11 @@
     {
      "id": "p1-c16-0095",
      "q": [
-      "A 20 year old male presents with low back pain for 2 years. You are suspecting as a case of ankylosing spondylitis."
+      "A 20 year old male presents with low back pain for 2 years. You are suspecting as a case of ankylosing spondylitis.",
+      "Mention other clinical features you will ask him in favour of your diagnosis.",
+      "Give management plan for him."
      ],
-     "a": "<ul><li>Mention other clinical features you will ask him in favour of your diagnosis.</li><li>Give management plan for him.</li></ul>\n\n<ul><li><b>Other clinical features:</b> Please see above.</li><li><b>Management plan:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Other clinical features:</b> <a data-see=\"p1-c16-0090\" href=\"#\">See the answer: A 35 years old male presented with low back pain for 3 months. He has painful s…</a></li><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "17Ju"
@@ -1280,9 +1380,12 @@
     {
      "id": "p1-c16-0096",
      "q": [
-      "A 20 years old male presented with low back pain for two months which become worse at night with morning stiffness more than one hour."
+      "A 20 years old male presented with low back pain for two months which become worse at night with morning stiffness more than one hour.",
+      "What is the possible diagnosis?",
+      "Write down the extra-articular features of this disease.",
+      "How will you investigate the patient?"
      ],
-     "a": "<ul><li>What is the possible diagnosis?</li><li>Write down the extra-articular features of this disease.</li><li>How will you investigate the patient?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Ankylosing spondylitis.</li><li><b>Extra-articular features:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Ankylosing spondylitis.</li><li><b>Extra-articular features:</b> <a data-see=\"p1-c16-0084\" href=\"#\">See the answer: Write down the extra-articular manifestations of ankylosing spondylitis.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c16-0093\" href=\"#\">See the answer: A 23 years old man presented with recurrent episodes of low back pain and stiff…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1293,9 +1396,13 @@
     {
      "id": "p1-c16-0097",
      "q": [
-      "A 20 years old male presented with low back pain and early morning stiffness. There was also knee and ankle swelling for 8 weeks. The symptoms were aggravated by inactivity and relieved by movement."
+      "A 20 years old male presented with low back pain and early morning stiffness. There was also knee and ankle swelling for 8 weeks. The symptoms were aggravated by inactivity and relieved by movement.",
+      "What is the most likely diagnosis?",
+      "Write three important extra-articular presentations.",
+      "What radiological investigations would you suggest with expected findings?",
+      "Write down the management principles."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write three important extra-articular presentations.</li><li>What radiological investigations would you suggest with expected findings?</li><li>Write down the management principles.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li><li><b>Three important extra-articular presentations:</b> Please see above.</li><li><b>Radiological investigation with expected findings:</b> Please see above.</li><li><b>Management principles:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Ankylosing spondylitis.</li><li><b>Three important extra-articular presentations:</b> <a data-see=\"p1-c16-0084\" href=\"#\">See the answer: Write down the extra-articular manifestations of ankylosing spondylitis.</a></li><li><b>Radiological investigation with expected findings:</b> <a data-see=\"p1-c16-0131\" href=\"#\">See the answer: A 65-years-old diabetic lady presented to you with fever and painful swelling o…</a></li><li><b>Management principles:</b> <a data-see=\"p1-c16-0095\" href=\"#\">See the answer: A 20 year old male presents with low back pain for 2 years. You are suspecting…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-rheumatoid-arthritis",
@@ -1313,12 +1420,13 @@
      "q": [
       "Write short note on: Reactive arthritis."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Reactive arthritis:</p>\n<p>Reactive arthritis is a sterile synovitis which occurs following an infection (diarrhoea, UTI).</p>\n<p>Sexually acquired reactive arthritis (SARA) is predominantly a disease of young men, with a male predominance of 15:1. It is the most common cause of inflammatory arthritis in men aged 16 – 35 but may occur at any age.</p>",
      "tags": [],
      "topics": [
       "P1-reactive-arthritis",
       "P1-arthritis"
-     ]
+     ],
+     "see": "p1-c16-0099"
     },
     {
      "id": "p1-c16-0099",
@@ -1372,9 +1480,11 @@
     {
      "id": "p1-c16-0103",
      "q": [
-      "A 36 years old male presented with swelling of right knee joint 10 days after an episode of diarrhoea."
+      "A 36 years old male presented with swelling of right knee joint 10 days after an episode of diarrhoea.",
+      "What is the most likely diagnosis?",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Reactive arthritis.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Reactive arthritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0097\" href=\"#\">See the answer: A 20 years old male presented with low back pain and early morning stiffness. T…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-reactive-arthritis",
@@ -1384,9 +1494,12 @@
     {
      "id": "p1-c16-0104",
      "q": [
-      "A 30-years-old man presented with multiple joint pain for 3 months started from left ankle followed by both knee and hip and low back pain."
+      "A 30-years-old man presented with multiple joint pain for 3 months started from left ankle followed by both knee and hip and low back pain.",
+      "What is your provisional diagnosis?",
+      "What relevant history will you take in favour of your diagnosis?",
+      "Mention relevant investigations with expected findings."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What relevant history will you take in favour of your diagnosis?</li><li>Mention relevant investigations with expected findings.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Seronegative arthritis, most likely reactive arthritis.</li><li><b>History:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Seronegative arthritis, most likely reactive arthritis.</li><li><b>History:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c16-0097\" href=\"#\">See the answer: A 20 years old male presented with low back pain and early morning stiffness. T…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain",
@@ -1397,9 +1510,12 @@
     {
      "id": "p1-c16-0105",
      "q": [
-      "A 35 years old male presented with low back pain for 3 months. He has painful swelling of left knee and ankle for last 1 month."
+      "A 35 years old male presented with low back pain for 3 months. He has painful swelling of left knee and ankle for last 1 month.",
+      "What is your provisional diagnosis?",
+      "What important history and clinical examination you will do to reach your diagnosis?",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What important history and clinical examination you will do to reach your diagnosis?</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Reactive arthritis (May be ankylosing spondylitis also).</li><li><b>History and examination:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Reactive arthritis (May be ankylosing spondylitis also).</li><li><b>History and examination:</b> <a data-see=\"p1-c16-0091\" href=\"#\">See the answer: A 25 years old male university student came to you with the complaints of low b…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0097\" href=\"#\">See the answer: A 20 years old male presented with low back pain and early morning stiffness. T…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain",
@@ -1410,22 +1526,29 @@
     {
      "id": "p1-c16-0106",
      "q": [
-      "A 23-year-old man presents with inflammatory low back pain and pain involving right knee & left ankle for two months."
+      "A 23-year-old man presents with inflammatory low back pain and pain involving right knee & left ankle for two months.",
+      "What are the information you will look for in history and physical examination?",
+      "How will you investigate to establish your diagnosis?",
+      "Give an outline of management for him."
      ],
-     "a": "<ul><li>What are the information you will look for in history and physical examination?</li><li>How will you investigate to establish your diagnosis?</li><li>Give an outline of management for him.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Reactive arthritis (May be ankylosing spondylitis also).</li><li><b>History and examination:</b> <a data-see=\"p1-c16-0105\" href=\"#\">See the answer: A 35 years old male presented with low back pain for 3 months. He has painful s…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0105\" href=\"#\">See the answer: A 35 years old male presented with low back pain for 3 months. He has painful s…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-low-back-pain",
       "P1-reactive-arthritis",
       "P1-arthritis"
-     ]
+     ],
+     "see": "p1-c16-0105"
     },
     {
      "id": "p1-c16-0107",
      "q": [
-      "A 16 year old male boy presented with asymmetrical oligoarthritis of lower limb joints following history of bloody diarrhoea 3 weeks back."
+      "A 16 year old male boy presented with asymmetrical oligoarthritis of lower limb joints following history of bloody diarrhoea 3 weeks back.",
+      "What is your provisional diagnosis?",
+      "Name 4 extra-articular features of this condition.",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name 4 extra-articular features of this condition.</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Reactive arthritis.</li><li><b>4 extra-articular features:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Reactive arthritis.</li><li><b>4 extra-articular features:</b> <a data-see=\"p1-c16-0101\" href=\"#\">See the answer: How will you manage a patient of reactive arthritis?</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0106\" href=\"#\">See the answer: A 23-year-old man presents with inflammatory low back pain and pain involving r…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-reactive-arthritis",
@@ -1435,9 +1558,12 @@
     {
      "id": "p1-c16-0108",
      "q": [
-      "A young boy of 16 years old presented with painful swelling of knee joint. He had a history of loose stool one week back."
+      "A young boy of 16 years old presented with painful swelling of knee joint. He had a history of loose stool one week back.",
+      "What is your diagnosis?",
+      "Name three other causes of monoarthritis.",
+      "Mention investigation and treatment of the case."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Name three other causes of monoarthritis.</li><li>Mention investigation and treatment of the case.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Reactive arthritis.</li><li><b>Three other causes of monoarthritis:</b><ul><li>Septic arthritis.</li><li>Tubercular arthritis.</li><li>Gout. 805</li></ul></li><li><b>Investigations and treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Reactive arthritis.</li><li><b>Three other causes of monoarthritis:</b><ul><li>Septic arthritis.</li><li>Tubercular arthritis.</li><li>Gout. 805</li></ul></li><li><b>Investigations and treatment:</b> <a data-see=\"p1-c16-0104\" href=\"#\">See the answer: A 30-years-old man presented with multiple joint pain for 3 months started from…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-reactive-arthritis",
@@ -1447,9 +1573,11 @@
     {
      "id": "p1-c16-0109",
      "q": [
-      "A 30 years aged lady presented with painful swelling of her right elbow. She had a history of sexual exposure weeks earlier."
+      "A 30 years aged lady presented with painful swelling of her right elbow. She had a history of sexual exposure weeks earlier.",
+      "How will you investigate her?",
+      "Mention 4 disease modifying anti-rheumatic drugs (2 biological and 2 non-biological)."
      ],
-     "a": "<ul><li>How will you investigate her?</li><li>Mention 4 disease modifying anti-rheumatic drugs (2 biological and 2 non-biological).</li></ul>\n\n<ul><li><b>Investigation:</b> This may be a case of reactive arthritis. Please see above for investigations.</li><li>4 disease modifying anti-rheumatic drugs (2 biological &amp; 2 non-biological):<ul><li><b>2 biological drugs:</b> Etanercept, infliximab.</li><li><b>2 non-biological DMARDs:</b> Methotrexate, sulfasalazine.</li></ul></li></ul>",
+     "a": "<ul><li><b>Investigation:</b> This may be a case of reactive arthritis. <a data-see=\"p1-c16-0102\" href=\"#\">See the answer: Why reactive arthritis develops 3 weeks after an episode of diarrhoea / fever?</a>for investigations.</li><li>4 disease modifying anti-rheumatic drugs (2 biological &amp; 2 non-biological):<ul><li><b>2 biological drugs:</b> Etanercept, infliximab.</li><li><b>2 non-biological DMARDs:</b> Methotrexate, sulfasalazine.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-reactive-arthritis",
@@ -1522,9 +1650,12 @@
     {
      "id": "p1-c16-0115",
      "q": [
-      "A 36-year-old woman presented with joint pain involving small and large joints predominantly upper limbs for 3 months. She also complains of silver, scaly skin involving her elbows and knees."
+      "A 36-year-old woman presented with joint pain involving small and large joints predominantly upper limbs for 3 months. She also complains of silver, scaly skin involving her elbows and knees.",
+      "What is your clinical diagnosis?",
+      "How will you differentiate it from rheumatoid arthritis?",
+      "Give an outline of management of her."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you differentiate it from rheumatoid arthritis?</li><li>Give an outline of management of her.</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Psoriatic arthritis.</p>\n<p>Differences between rheumatoid arthritis and psoriatic arthritis:</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p>GOUT AND PSEUDO-GOUT Common crystal associated arthritis and deposition in connective tissue: A variety of crystals can deposit in and around joints and associate with both acute inflammatory and chronic syndromes:</p>\n<p>Crystal Associations</p>\n<ul><li>Monosodium urate monohydrate Acute gout.</li></ul>\n<p>Chronic tophaceous gout.</p>\n<ul><li>Calcium pyrophosphate dihydrate Acute ‘pseudogout’.</li></ul>\n<p>Chronic (pyrophosphate) arthropathy.</p>\n<p>Chondrocalcinosis.</p>\n<ul><li>Basic calcium phosphates Calcific periarthritis.</li></ul>\n<p>Calcinosis.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Psoriatic arthritis.</p>\n<p>Differences between rheumatoid arthritis and psoriatic arthritis:</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p>GOUT AND PSEUDO-GOUT Common crystal associated arthritis and deposition in connective tissue: A variety of crystals can deposit in and around joints and associate with both acute inflammatory and chronic syndromes:</p>\n<p>Crystal Associations</p>\n<ul><li>Monosodium urate monohydrate Acute gout.</li></ul>\n<p>Chronic tophaceous gout.</p>\n<ul><li>Calcium pyrophosphate dihydrate Acute ‘pseudogout’.</li></ul>\n<p>Chronic (pyrophosphate) arthropathy.</p>\n<p>Chondrocalcinosis.</p>\n<ul><li>Basic calcium phosphates Calcific periarthritis.</li></ul>\n<p>Calcinosis.</p>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1535,12 +1666,13 @@
      "q": [
       "Write short note on: Gout."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Management of a case of gout:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Commonly occurs in male (Male:</b> Female = 5: 1).</li><li>The classical presentation is with an acute monoarthritis, which affects the first MTP joint in over 50% of cases.</li><li>Other common sites are the ankle, mid-foot, knee, small joints of hands, wrist and elbow.</li><li>The axial skeleton and large proximal joints are rarely involved.</li><li><b>Typical features include:</b></li><li>Rapid onset, reaching maximum severity in 2–6 hours, worse in the early morning.</li><li>Severe pain, often described as the ‘worst pain ever’.</li><li>Extreme tenderness.</li><li>Marked swelling with overlying red, shiny skin.</li><li>Self-limiting over 5 – 14 days, with complete resolution.</li><li>There may be accompanying fever, malaise and even delirium, especially if a large joint such as the knee is involved.</li><li>As the attack subsides, pruritus and desquamation of overlying skin are common.</li></ul>\n<p><b>Differential diagnosis of acute gout:</b></p>\n<ul><li>Septic arthritis.</li><li>Infective cellulitis.</li><li>Reactive arthritis.</li></ul>\n<p><b>Investigations:</b></p>\n<p><b>Aspirate from a joint, bursa or tophus:</b> It is confirmatory.</p>\n<ul><li>Identification of MSUM crystals (Definitive).</li><li>Increased turbidity due to the greatly elevated cell neutrophil count.</li></ul>\n<p><b>Biochemical screen:</b></p>\n<ul><li>Renal function.</li><li>Uric acid.</li><li>Blood glucose.</li><li>Serum lipid profile.</li><li>Raised ESR &amp; CRP.</li><li>Neutrophilic leukocytosis.</li></ul>\n<p><b>X-rays (assess the degree of joint damage):</b></p>\n<ul><li>In early disease normal.</li><li>Well-demarcated erosions may be seen in patients with chronic or tophaceous gout.</li><li>Tophi may also be visible on X-rays as soft tissue swellings.</li><li>In late disease, destructive changes may occur that are similar to those in other forms of advanced inflammatory arthritis.</li></ul>\n<p><b>Treatment:</b></p>\n<p><b>The acute attack:</b></p>\n<ul><li>Oral colchicine (a potent inhibitor of neutrophil microtubular assembly).</li><li>A fast-acting oral NSAID (<i>e.g.</i> naproxen, diclofenac, indometacin).</li><li>Oral prednisolone or intramuscular methylprednisolone.</li><li>Local ice packs for symptomatic relief.</li><li>Aspiration of the joint fluid combined with intraarticular steroid.</li><li>IL-1 inhibition with anakinra or canakinumab is effective but both treatments are expensive and so are seldom given.</li></ul>\n<p><b>Long-term management / prophylaxis:</b></p>\n<ul><li>Correction of any predisposing factor.</li><li><b>Drugs:</b></li></ul>\n<p>Allopurinol (is the drug of first choice, is a xanthine oxidase inhibitor).</p>\n<p>Febuxostat (also a xanthine oxidase inhibitor).</p>\n<p>Uricosuric drugs (such as probenecid or sulfinpyrazone or benzbromarone).</p>\n\n<p><b>Figure:</b> Podagra; Acute gout causing swelling, erythema, extreme pain &amp; tenderness of the 1st MTPJ. Figure: Gout with 'tophi'.</p>\n<p>Viva</p>",
      "tags": [],
      "topics": [
       "P1-arthritis",
       "P1-gout"
-     ]
+     ],
+     "see": "p1-c16-0120"
     },
     {
      "id": "p1-c16-0117",
@@ -1634,9 +1766,12 @@
     {
      "id": "p1-c16-0124",
      "q": [
-      "A 60-year-old man presented with acute severe pain, swelling and redness of right 1st metatarsophalangeal joint."
+      "A 60-year-old man presented with acute severe pain, swelling and redness of right 1st metatarsophalangeal joint.",
+      "What is your most likely diagnosis?",
+      "How will you investigate this case?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>How will you investigate this case?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Gout.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Gout.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li><li><b>Treatment:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1645,9 +1780,12 @@
     {
      "id": "p1-c16-0125",
      "q": [
-      "A 35 year old man presented with severe pain, swelling and redness of right 1st metatarsophalangeal joint."
+      "A 35 year old man presented with severe pain, swelling and redness of right 1st metatarsophalangeal joint.",
+      "What is your most likely diagnosis?",
+      "What are the investigations to confirm your diagnosis?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>What are the investigations to confirm your diagnosis?</li><li>How will you treat this case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Gout.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Gout.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li><li><b>Treatment:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1656,9 +1794,12 @@
     {
      "id": "p1-c16-0126",
      "q": [
-      "A 35-years-old man presented with severe pain, swelling and redness of right 1st metatarsophalangeal joint."
+      "A 35-years-old man presented with severe pain, swelling and redness of right 1st metatarsophalangeal joint.",
+      "What is your most likely diagnosis?",
+      "Name single investigation with interpretation to confirm your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Name single investigation with interpretation to confirm your diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Gout.</li><li><b>Single investigation with interpretation:</b> Joint fluid aspiration and identification of monosodium urate monohydrate (MSUM) crystal.</li><li><b>Treatment:</b> Please see above.</li><li>What is your clinical diagnosis?</li><li>Mention two investigations with interpretation for confirming diagnosis.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute gout.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Gout.</li><li><b>Single investigation with interpretation:</b> Joint fluid aspiration and identification of monosodium urate monohydrate (MSUM) crystal.</li><li><b>Treatment:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li><li>What is your clinical diagnosis?</li><li>Mention two investigations with interpretation for confirming diagnosis.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute gout.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0125\" href=\"#\">See the answer: A 35 year old man presented with severe pain, swelling and redness of right 1st…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0115\" href=\"#\">See the answer: A 36-year-old woman presented with joint pain involving small and large joints…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1667,9 +1808,11 @@
     {
      "id": "p1-c16-0127",
      "q": [
-      "A 45 years old man presented with sudden severe painful swelling in the ball of right great toe from last midnight. He had similar attack 4 months back."
+      "A 45 years old man presented with sudden severe painful swelling in the ball of right great toe from last midnight. He had similar attack 4 months back.",
+      "What is your clinical diagnosis?",
+      "Outline the management of this case."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Outline the management of this case.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute gout.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute gout.</li><li><b>Management:</b> <a data-see=\"p1-c16-0115\" href=\"#\">See the answer: A 36-year-old woman presented with joint pain involving small and large joints…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1678,9 +1821,12 @@
     {
      "id": "p1-c16-0128",
      "q": [
-      "A 50 year old male presents with sudden severe painful swelling of his right great toe in the midnight. He has a history of similar attack four months back."
+      "A 50 year old male presents with sudden severe painful swelling of his right great toe in the midnight. He has a history of similar attack four months back.",
+      "What is your clinical suspicion?",
+      "What would you investigate to establish diagnosis?",
+      "Outline management plan for him."
      ],
-     "a": "<ul><li>What is your clinical suspicion?</li><li>What would you investigate to establish diagnosis?</li><li>Outline management plan for him.</li></ul>\n\n<ul><li><b>Clinical suspicion:</b> Acute gout.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical suspicion:</b> Acute gout.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0125\" href=\"#\">See the answer: A 35 year old man presented with severe pain, swelling and redness of right 1st…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0127\" href=\"#\">See the answer: A 45 years old man presented with sudden severe painful swelling in the ball of…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1689,9 +1835,12 @@
     {
      "id": "p1-c16-0129",
      "q": [
-      "A 60 years old man has presented with severe excruciating pain, especially around the MTP joint of right great toe. On examination there is extreme tenderness, marked swelling with overlying red, shiny skin over the joint."
+      "A 60 years old man has presented with severe excruciating pain, especially around the MTP joint of right great toe. On examination there is extreme tenderness, marked swelling with overlying red, shiny skin over the joint.",
+      "What is the most likely diagnosis with 2 important differentials?",
+      "What are the key points you will look during his clinical examination?",
+      "How will you treat such acute presentation of your patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis with 2 important differentials?</li><li>What are the key points you will look during his clinical examination?</li><li>How will you treat such acute presentation of your patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute gout.</li></ul>\n<p>2 D/D:</p>\n<ul><li>Septic arthritis.</li><li>Infective cellulitis.</li><li><b>Key points during examination:</b></li><li><b>Joint:</b> Swelling, erythema, effusion, tenderness.</li><li><b>Others:</b> Obesity, xanthelasma, tophi.</li><li><b>Treatment of acute attack:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Acute gout.</li></ul>\n<p>2 D/D:</p>\n<ul><li>Septic arthritis.</li><li>Infective cellulitis.</li><li><b>Key points during examination:</b></li><li><b>Joint:</b> Swelling, erythema, effusion, tenderness.</li><li><b>Others:</b> Obesity, xanthelasma, tophi.</li><li><b>Treatment of acute attack:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1716,18 +1865,24 @@
     {
      "id": "p1-c16-0131",
      "q": [
-      "A 65-years-old diabetic lady presented to you with fever and painful swelling of left knee for five days."
+      "A 65-years-old diabetic lady presented to you with fever and painful swelling of left knee for five days.",
+      "Mention two differential diagnoses.",
+      "Write down the expected physical findings and relevant investigation.",
+      "Give the management of most likely diagnosis."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Write down the expected physical findings and relevant investigation.</li><li>Give the management of most likely diagnosis.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Septic arthritis.</li><li>Tubercular arthritis.</li></ul></li><li><b>Physical findings and investigations:</b> Please see above.</li><li><b>Management of septic arthritis:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Septic arthritis.</li><li>Tubercular arthritis.</li></ul></li><li><b>Physical findings and investigations:</b> <a data-see=\"p1-c16-0093\" href=\"#\">See the answer: A 23 years old man presented with recurrent episodes of low back pain and stiff…</a></li><li><b>Management of septic arthritis:</b> <a data-see=\"p1-c16-0130\" href=\"#\">See the answer: How will you manage a case of septic arthritis in a 25 years man?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c16-0132",
      "q": [
-      "A 60-year-old diabetic female presented to the medicine OPD with the complaints of pain & swelling of right knee joint for 2 days. On examination patient is febrile."
+      "A 60-year-old diabetic female presented to the medicine OPD with the complaints of pain & swelling of right knee joint for 2 days. On examination patient is febrile.",
+      "What is your provisional diagnosis?",
+      "How will you investigate the patient?",
+      "Outline the principles of management of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you investigate the patient?</li><li>Outline the principles of management of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Septic arthritis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Septic arthritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0125\" href=\"#\">See the answer: A 35 year old man presented with severe pain, swelling and redness of right 1st…</a></li><li><b>Principles of management:</b> <a data-see=\"p1-c16-0131\" href=\"#\">See the answer: A 65-years-old diabetic lady presented to you with fever and painful swelling o…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1745,9 +1900,12 @@
     {
      "id": "p1-c16-0134",
      "q": [
-      "A 60 years old diabetic lady having H/O work related pain of both knee joints for 1 year, presented with fever, intense pain and swelling of right knee for 5 days."
+      "A 60 years old diabetic lady having H/O work related pain of both knee joints for 1 year, presented with fever, intense pain and swelling of right knee for 5 days.",
+      "What is your clinical diagnosis?",
+      "What history and clinical examination you will do in this patient?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What history and clinical examination you will do in this patient?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Septic arthritis.</li><li><b>History and clinical examination:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Septic arthritis.</li><li><b>History and clinical examination:</b> <a data-see=\"p1-c16-0105\" href=\"#\">See the answer: A 35 years old male presented with low back pain for 3 months. He has painful s…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0132\" href=\"#\">See the answer: A 60-year-old diabetic female presented to the medicine OPD with the complaints…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1756,7 +1914,7 @@
      "q": [
       "A 35 years old female presented with H/O pain and swelling of right knee for 7 days."
      ],
-     "a": "<ul><li>Take relevant history.</li><li>Make a checklist for investigations of this patient.</li><li>Write the principle of management of septic arthritis. Answer</li><li><b>Relevant history:</b><ul><li>Preexisting joint disease.</li><li>Diabetes mellitus.</li><li>Intake of immunosuppressive drugs.</li><li>Joint replacement.</li><li>Fever.</li></ul></li><li><b>Investigations:</b> Please see above.</li><li><b>Principle of management:</b> Please see above.</li></ul>",
+     "a": "<ul><li>Take relevant history.</li><li>Make a checklist for investigations of this patient.</li><li>Write the principle of management of septic arthritis. Answer</li><li><b>Relevant history:</b><ul><li>Preexisting joint disease.</li><li>Diabetes mellitus.</li><li>Intake of immunosuppressive drugs.</li><li>Joint replacement.</li><li>Fever.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c16-0125\" href=\"#\">See the answer: A 35 year old man presented with severe pain, swelling and redness of right 1st…</a></li><li><b>Principle of management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1807,9 +1965,12 @@
     {
      "id": "p1-c16-0140",
      "q": [
-      "A 75 years old lady presented with kyphosis, severe back pain and fracture neck of femur following fall."
+      "A 75 years old lady presented with kyphosis, severe back pain and fracture neck of femur following fall.",
+      "What is your diagnosis?",
+      "Mention the investigations necessary for diagnosis.",
+      "Write down outline of management."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention the investigations necessary for diagnosis.</li><li>Write down outline of management.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Osteoporosis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Osteoporosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0125\" href=\"#\">See the answer: A 35 year old man presented with severe pain, swelling and redness of right 1st…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0132\" href=\"#\">See the answer: A 60-year-old diabetic female presented to the medicine OPD with the complaints…</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1926,18 +2087,23 @@
     {
      "id": "p1-c16-0150",
      "q": [
-      "A 20-year-old female presented with fever, joint pain, facial rash, oral ulceration for 2 months and leg swelling for 1 month."
+      "A 20-year-old female presented with fever, joint pain, facial rash, oral ulceration for 2 months and leg swelling for 1 month.",
+      "How will you investigate her?",
+      "Outline the management plan for her?"
      ],
-     "a": "<ul><li>How will you investigate her?</li><li>Outline the management plan for her?</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is SLE.</p>\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is SLE.</p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c16-0140\" href=\"#\">See the answer: A 75 years old lady presented with kyphosis, severe back pain and fracture neck…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0147\" href=\"#\">See the answer: How will you diagnose &amp; treat a case of lupus nephritis?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c16-0151",
      "q": [
-      "A 25 years old lady admitted in medicine ward with the complaints of recurrent oral ulcer, loss of hair, joint pain for 6 months. She is anaemic with ankle oedema, BP is 160/100 mm (Hg)."
+      "A 25 years old lady admitted in medicine ward with the complaints of recurrent oral ulcer, loss of hair, joint pain for 6 months. She is anaemic with ankle oedema, BP is 160/100 mm (Hg).",
+      "What is your provisional diagnosis?",
+      "How will you investigate this patient?",
+      "Outline the principles of management."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you investigate this patient?</li><li>Outline the principles of management.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> SLE.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> SLE.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0140\" href=\"#\">See the answer: A 75 years old lady presented with kyphosis, severe back pain and fracture neck…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0150\" href=\"#\">See the answer: A 20-year-old female presented with fever, joint pain, facial rash, oral ulcera…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -1946,9 +2112,12 @@
     {
      "id": "p1-c16-0152",
      "q": [
-      "A 30-year-old lady presented with low grade fever, alopecia, malar rash, haematuria for 01 month."
+      "A 30-year-old lady presented with low grade fever, alopecia, malar rash, haematuria for 01 month.",
+      "What is the most likely diagnosis?",
+      "What type of hypersensitivity disease it is?",
+      "Name 04 autoantibody produced in this disorder."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What type of hypersensitivity disease it is?</li><li>Name 04 autoantibody produced in this disorder.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> SLE.</li><li><b>Type of hypersensitivity in SLE:</b> Type-III.</li><li><b>04 auto-antibody:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> SLE.</li><li><b>Type of hypersensitivity in SLE:</b> Type-III.</li><li><b>04 auto-antibody:</b> <a data-see=\"p1-c16-0148\" href=\"#\">See the answer: Write short note on: Anti-nuclear antibody.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-haematuria"
@@ -1957,32 +2126,40 @@
     {
      "id": "p1-c16-0153",
      "q": [
-      "A 32 years old lady presented with recurrent fetal loss, hair loss, multiple joint pain, skin rash."
+      "A 32 years old lady presented with recurrent fetal loss, hair loss, multiple joint pain, skin rash.",
+      "What is your diagnosis? Write down other clinical features of this condition.",
+      "Write down investigations of this condition."
      ],
-     "a": "<ul><li>What is your diagnosis? Write down other clinical features of this condition.</li><li>Write down investigations of this condition.</li></ul>\n\n<ul><li><b>Diagnosis:</b> SLE.</li></ul>\n<p><b>Other clinical features:</b> Please see above.</p>\n<ul><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> SLE.</li></ul>\n<p><b>Other clinical features:</b> <a data-see=\"p1-c16-0134\" href=\"#\">See the answer: A 60 years old diabetic lady having H/O work related pain of both knee joints f…</a></p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c16-0140\" href=\"#\">See the answer: A 75 years old lady presented with kyphosis, severe back pain and fracture neck…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c16-0154",
      "q": [
-      "A 30-year-old woman presents with arthritis involving small joints of hands and both knee joints for 2 months. You are suspecting her as a case of SLE."
+      "A 30-year-old woman presents with arthritis involving small joints of hands and both knee joints for 2 months. You are suspecting her as a case of SLE.",
+      "What other clinical information you would look for?",
+      "Mention the investigations you would advice for her to confirm your diagnosis."
      ],
-     "a": "<ul><li>What other clinical information you would look for?</li><li>Mention the investigations you would advice for her to confirm your diagnosis.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> SLE.</li></ul>\n<p><b>Other clinical features:</b> <a data-see=\"p1-c16-0153\" href=\"#\">See the answer: A 32 years old lady presented with recurrent fetal loss, hair loss, multiple jo…</a></p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c16-0153\" href=\"#\">See the answer: A 32 years old lady presented with recurrent fetal loss, hair loss, multiple jo…</a></li></ul>",
      "tags": [
       "DU",
       "22M"
      ],
      "topics": [
       "P1-arthritis"
-     ]
+     ],
+     "see": "p1-c16-0153"
     },
     {
      "id": "p1-c16-0155",
      "q": [
-      "A 26 year old lady presented with symmetrical polyarthritis for 03 months duration."
+      "A 26 year old lady presented with symmetrical polyarthritis for 03 months duration.",
+      "What are the differential diagnoses?",
+      "Write down the investigations for SLE.",
+      "How will you treat a case of SLE?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Write down the investigations for SLE.</li><li>How will you treat a case of SLE?</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>SLE.</li><li>Rheumatoid arthritis.</li></ul></li><li><b>Investigations for SLE:</b> Please see above.</li><li><b>Treatment of SLE:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>SLE.</li><li>Rheumatoid arthritis.</li></ul></li><li><b>Investigations for SLE:</b> <a data-see=\"p1-c16-0154\" href=\"#\">See the answer: A 30-year-old woman presents with arthritis involving small joints of hands and…</a></li><li><b>Treatment of SLE:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -1991,18 +2168,23 @@
     {
      "id": "p1-c16-0156",
      "q": [
-      "A 25-year-old lady presented with multiple joint pain with history of photosensitivity."
+      "A 25-year-old lady presented with multiple joint pain with history of photosensitivity.",
+      "Write down important clinical features to diagnose the patient.",
+      "What investigations will you do for this lady?"
      ],
-     "a": "<ul><li>Write down important clinical features to diagnose the patient.</li><li>What investigations will you do for this lady?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>D/D:</b><ul><li>SLE.</li><li>Rheumatoid arthritis.</li></ul></li><li><b>Investigations for SLE:</b> <a data-see=\"p1-c16-0155\" href=\"#\">See the answer: A 26 year old lady presented with symmetrical polyarthritis for 03 months durat…</a></li><li><b>Treatment of SLE:</b> <a data-see=\"p1-c16-0120\" href=\"#\">See the answer: Write down the clinical features, investigations &amp; treatment of acute gout.</a></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c16-0155"
     },
     {
      "id": "p1-c16-0157",
      "q": [
-      "A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema and malar rash."
+      "A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema and malar rash.",
+      "What is your possible diagnosis? What specific tests do you suggest?",
+      "Name the drugs that might be used for her treatment."
      ],
-     "a": "<ul><li>What is your possible diagnosis? What specific tests do you suggest?</li><li>Name the drugs that might be used for her treatment.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> SLE.</li></ul>\n<p><b>Specific tests:</b></p>\n<ul><li>ANA.</li><li>Anti-dsDNA.</li><li>Renal biopsy.</li><li><b>Drugs:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> SLE.</li></ul>\n<p><b>Specific tests:</b></p>\n<ul><li>ANA.</li><li>Anti-dsDNA.</li><li>Renal biopsy.</li><li><b>Drugs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -2011,9 +2193,12 @@
     {
      "id": "p1-c16-0158",
      "q": [
-      "A 30-year-old lady presented with polyarthritis, fever, skin rash and oral ulcer for 02 months."
+      "A 30-year-old lady presented with polyarthritis, fever, skin rash and oral ulcer for 02 months.",
+      "What is your clinical diagnosis?",
+      "What investigations you will suggest and how you will treat her?",
+      "Mention 04 emergencies which may develop in this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What investigations you will suggest and how you will treat her?</li><li>Mention 04 emergencies which may develop in this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> SLE.</li><li><b>Investigations &amp; treatment:</b> Please see above.</li><li><b>04 emergencies:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> SLE.</li><li><b>Investigations &amp; treatment:</b> <a data-see=\"p1-c16-0157\" href=\"#\">See the answer: A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema an…</a></li><li><b>04 emergencies:</b> <a data-see=\"p1-c16-0145\" href=\"#\">See the answer: Mention 04 emergencies which may develop in SLE.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -2022,9 +2207,12 @@
     {
      "id": "p1-c16-0159",
      "q": [
-      "A 30 years lady presented with low grade fever, alopecia, malar rash, haematuria for 1 month."
+      "A 30 years lady presented with low grade fever, alopecia, malar rash, haematuria for 1 month.",
+      "What is the most likely diagnosis? What type of hypersensitivity disease it is?",
+      "Name 4 autoantibody produced in this disorder.",
+      "Mention the mechanism of autoimmune disease."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? What type of hypersensitivity disease it is?</li><li>Name 4 autoantibody produced in this disorder.</li><li>Mention the mechanism of autoimmune disease.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> SLE.</li></ul>\n<p><b>Type of hypersensitivity:</b> Type III.</p>\n<ul><li><b>4 autoantibodies produced in SLE:</b><ul><li>ANA.</li><li>Anti-dsDNA.</li><li>Antiphospholipid antibody.</li><li>Anti-Sm antibody.</li></ul></li><li><b>Mechanism of autoimmune disease:</b> Please see in the chapter- Clinical Immunology.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> SLE.</li></ul>\n<p><b>Type of hypersensitivity:</b> Type III.</p>\n<ul><li><b>4 autoantibodies produced in SLE:</b><ul><li>ANA.</li><li>Anti-dsDNA.</li><li>Antiphospholipid antibody.</li><li>Anti-Sm antibody.</li></ul></li><li><b>Mechanism of autoimmune disease:</b> Please see in the chapter- Clinical Immunology.</li></ul>",
      "tags": [],
      "topics": [
       "P1-haematuria"
@@ -2033,9 +2221,12 @@
     {
      "id": "p1-c16-0160",
      "q": [
-      "A female of 20 years presented with polyarthritis, oral ulcer, oedema and facial rash."
+      "A female of 20 years presented with polyarthritis, oral ulcer, oedema and facial rash.",
+      "What may be the likely clinical diagnosis?",
+      "What are the lab investigations you will do?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What may be the likely clinical diagnosis?</li><li>What are the lab investigations you will do?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> SLE.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> SLE.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0158\" href=\"#\">See the answer: A 30-year-old lady presented with polyarthritis, fever, skin rash and oral ulce…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c16-0157\" href=\"#\">See the answer: A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema an…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis",
@@ -2045,9 +2236,11 @@
     {
      "id": "p1-c16-0161",
      "q": [
-      "A 20-year-old girl presented with polyarthritis, malar rash and oral ulcer."
+      "A 20-year-old girl presented with polyarthritis, malar rash and oral ulcer.",
+      "What is the most likely diagnosis? How will you confirm your diagnosis?",
+      "How do you treat her?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis? How will you confirm your diagnosis?</li><li>How do you treat her?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> SLE.</li></ul>\n<p><b>Confirmation:</b> Please see above (investigations).</p>\n<ul><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> SLE.</li></ul>\n<p><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>(investigations).</p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c16-0157\" href=\"#\">See the answer: A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema an…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis"
@@ -2056,36 +2249,47 @@
     {
      "id": "p1-c16-0162",
      "q": [
-      "A 25 year old female presented with joint pain, skin rash, oral ulceration."
+      "A 25 year old female presented with joint pain, skin rash, oral ulceration.",
+      "What is your diagnosis?",
+      "How will you counsel her regarding family planning?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you counsel her regarding family planning?</li></ul>\n\n<ul><li><b>Diagnosis:</b> SLE.</li><li><b>Counseling regarding family planning:</b><ul><li>Patient should be informed about the effects of SLE on pregnancy and pregnancy on SLE.</li><li><b>Effects of SLE on pregnancy:</b> Abortion is common, especially if there is antiphospholipid antibody syndrome.</li><li><b>Effects of pregnancy on SLE:</b> 1/3rd - remission, 1/3rd - flare, 1/3rd - unchanged.</li><li>Avoidance of pregnancy if severe organ involvement.</li><li>Following drugs to be discontinued at least 6 months prior to be pregnant-</li><li>Cyclophosphamide.</li><li>Mycophenolate mofetil.</li><li>Methotrexate.</li><li>Leflunomide.</li><li><b>Following drugs can be continued safely:</b></li><li>Prednisolone.</li><li>Hydroxychloroquine.</li><li>Azathioprine.</li><li>Low dose aspirin.</li><li>Regular monitoring of- Blood pressure, urinalysis, renal function and CBC.</li></ul></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> SLE.</li><li><b>Counseling regarding family planning:</b><ul><li>Patient should be informed about the effects of SLE on pregnancy and pregnancy on SLE.</li><li><b>Effects of SLE on pregnancy:</b> Abortion is common, especially if there is antiphospholipid antibody syndrome.</li><li><b>Effects of pregnancy on SLE:</b> 1/3rd - remission, 1/3rd - flare, 1/3rd - unchanged.</li><li>Avoidance of pregnancy if severe organ involvement.</li><li>Following drugs to be discontinued at least 6 months prior to be pregnant-</li><li>Cyclophosphamide.</li><li>Mycophenolate mofetil.</li><li>Methotrexate.</li><li>Leflunomide.</li><li><b>Following drugs can be continued safely:</b></li><li>Prednisolone.</li><li>Hydroxychloroquine.</li><li>Azathioprine.</li><li>Low dose aspirin.</li><li>Regular monitoring of- Blood pressure, urinalysis, renal function and CBC.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c16-0163",
      "q": [
-      "A 30-year-old lady presented with fever, pain in multiple joints, skin rash and oral ulcer."
+      "A 30-year-old lady presented with fever, pain in multiple joints, skin rash and oral ulcer.",
+      "What is the most likely diagnosis?",
+      "How will you investigate the case?",
+      "How will you treat such a patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate the case?</li><li>How will you treat such a patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> SLE.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> SLE.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0160\" href=\"#\">See the answer: A female of 20 years presented with polyarthritis, oral ulcer, oedema and facia…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c16-0157\" href=\"#\">See the answer: A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema an…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c16-0164",
      "q": [
-      "A 35 years old female attended a consultant for multiple joint pain and swelling, recurrent oral ulcer, pallor and pain of her fingers on exposure to cold. On examination, she has photosensitive rash on her cheeks."
+      "A 35 years old female attended a consultant for multiple joint pain and swelling, recurrent oral ulcer, pallor and pain of her fingers on exposure to cold. On examination, she has photosensitive rash on her cheeks.",
+      "What connective tissue disease has she been suffering from?",
+      "Name three auto-antibodies that can help to confirm your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What connective tissue disease has she been suffering from?</li><li>Name three auto-antibodies that can help to confirm your diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Connective tissue disease:</b> SLE.</li><li><b>3 auto-antibodies:</b><ul><li>ANA.</li><li>Anti-dsDNA.</li><li>Anti-Sm antibody.</li></ul></li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Connective tissue disease:</b> SLE.</li><li><b>3 auto-antibodies:</b><ul><li>ANA.</li><li>Anti-dsDNA.</li><li>Anti-Sm antibody.</li></ul></li><li><b>Treatment:</b> <a data-see=\"p1-c16-0157\" href=\"#\">See the answer: A 25 year old female presented with fever, mouth ulcer, alopecia, leg oedema an…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c16-0165",
      "q": [
-      "A 25 years old woman presented with the complaints of arthritis for 3 months with photosensitive rash over her cheek and mouth ulceration. She is also suffering from pleural effusion and generalized swelling."
+      "A 25 years old woman presented with the complaints of arthritis for 3 months with photosensitive rash over her cheek and mouth ulceration. She is also suffering from pleural effusion and generalized swelling.",
+      "Write down the most likely diagnosis.",
+      "How many diagnostic criteria are present in this case?",
+      "Name 5 important investigations with their relations."
      ],
-     "a": "<ul><li>Write down the most likely diagnosis.</li><li>How many diagnostic criteria are present in this case?</li><li>Name 5 important investigations with their relations.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> SLE.</li><li><b>Diagnostic criteria present in this case:</b><ul><li>Arthritis.</li><li>Photosensitivity.</li><li>Malar rash.</li><li>Oral ulcer.</li><li>Serositis (pleural effusion).</li><li>Renal involvement (generalized swelling).</li></ul></li><li><b>5 investigations with their relations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> SLE.</li><li><b>Diagnostic criteria present in this case:</b><ul><li>Arthritis.</li><li>Photosensitivity.</li><li>Malar rash.</li><li>Oral ulcer.</li><li>Serositis (pleural effusion).</li><li>Renal involvement (generalized swelling).</li></ul></li><li><b>5 investigations with their relations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-arthritis",
@@ -2095,9 +2299,12 @@
     {
      "id": "p1-c16-0166",
      "q": [
-      "A 25 years old female presented with fever, mouth ulcer, malar erythematous rash, alopecia and leg oedema."
+      "A 25 years old female presented with fever, mouth ulcer, malar erythematous rash, alopecia and leg oedema.",
+      "What is the possible diagnosis?",
+      "How will you investigate this patient?",
+      "Name 4 other autoimmune diseases."
      ],
-     "a": "<ul><li>What is the possible diagnosis?</li><li>How will you investigate this patient?</li><li>Name 4 other autoimmune diseases.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> SLE.</li><li><b>Investigations:</b> Please see above.</li><li><b>4 other autoimmune diseases:</b><ul><li>Rheumatoid arthritis.</li><li>Myasthenia gravis.</li><li>Grave's disease.</li><li>Hashimoto's thyroiditis.</li></ul></li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> SLE.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0165\" href=\"#\">See the answer: A 25 years old woman presented with the complaints of arthritis for 3 months wi…</a></li><li><b>4 other autoimmune diseases:</b><ul><li>Rheumatoid arthritis.</li><li>Myasthenia gravis.</li><li>Grave's disease.</li><li>Hashimoto's thyroiditis.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -2106,9 +2313,11 @@
     {
      "id": "p1-c16-0167",
      "q": [
-      "A 35 year old female presents with polyarthralgia, oral ulcer and hair loss."
+      "A 35 year old female presents with polyarthralgia, oral ulcer and hair loss.",
+      "Mention further clinical information with will suggest underlying aetiology.",
+      "Suggest investigations for her with interpretation."
      ],
-     "a": "<ul><li>Mention further clinical information with will suggest underlying aetiology.</li><li>Suggest investigations for her with interpretation.</li></ul>\n\n<ul><li><b>Further clinical information:</b> Please see above – \"Clinical features of SLE\".</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Further clinical information:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>– \"Clinical features of SLE\".</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0160\" href=\"#\">See the answer: A female of 20 years presented with polyarthritis, oral ulcer, oedema and facia…</a></li></ul>",
      "tags": [
       "DU",
       "16J",
@@ -2119,9 +2328,11 @@
     {
      "id": "p1-c16-0168",
      "q": [
-      "A 25 year old lady presented with low grade irregular fever, arthralgia, fall of hair and malar rash."
+      "A 25 year old lady presented with low grade irregular fever, arthralgia, fall of hair and malar rash.",
+      "What could be the diagnosis in this patient? Mention ARA criteria to diagnose this disease.",
+      "Discuss management plan of this disease."
      ],
-     "a": "<ul><li>What could be the diagnosis in this patient? Mention ARA criteria to diagnose this disease.</li><li>Discuss management plan of this disease.</li></ul>\n\n<ul><li><b>Diagnosis:</b> SLE. ARA criteria: Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> SLE. ARA criteria: <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c16-0151\" href=\"#\">See the answer: A 25 years old lady admitted in medicine ward with the complaints of recurrent…</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -2142,9 +2353,12 @@
     {
      "id": "p1-c16-0170",
      "q": [
-      "A 40 years old woman presented with arthritis of small joints of hands, dysphagia and Raynaud's phenomenon."
+      "A 40 years old woman presented with arthritis of small joints of hands, dysphagia and Raynaud's phenomenon.",
+      "What is your diagnosis?",
+      "What are the other clinical features you will look for and mention three investigations?",
+      "Mention outline of management of the disease."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the other clinical features you will look for and mention three investigations?</li><li>Mention outline of management of the disease.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Systemic sclerosis.</li><li><b>Other clinical features and investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Systemic sclerosis.</li><li><b>Other clinical features and investigations:</b> <a data-see=\"p1-c16-0167\" href=\"#\">See the answer: A 35 year old female presents with polyarthralgia, oral ulcer and hair loss.</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0168\" href=\"#\">See the answer: A 25 year old lady presented with low grade irregular fever, arthralgia, fall o…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-dysphagia",
@@ -2154,9 +2368,12 @@
     {
      "id": "p1-c16-0171",
      "q": [
-      "A lady came to you whose face is shiny & smooth, nose is pinched-up & tapered, and orifice of mouth is small (fish mouth)."
+      "A lady came to you whose face is shiny & smooth, nose is pinched-up & tapered, and orifice of mouth is small (fish mouth).",
+      "What is your diagnosis?",
+      "What is your syndrome?",
+      "Write 3 D/D of thickened skin."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is your syndrome?</li><li>Write 3 D/D of thickened skin.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Systemic sclerosis.</li><li><b>Syndrome:</b> CREST syndrome.</li><li><b>3 D/D of thickened skin:</b><ul><li>Systemic sclerosis.</li><li>Hypothyroidism.</li><li>Acromegaly.</li></ul></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Systemic sclerosis.</li><li><b>Syndrome:</b> CREST syndrome.</li><li><b>3 D/D of thickened skin:</b><ul><li>Systemic sclerosis.</li><li>Hypothyroidism.</li><li>Acromegaly.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -2168,9 +2385,12 @@
     {
      "id": "p1-c16-0172",
      "q": [
-      "A 18 year old boy came with history of abdominal pain and swelling of knee and ankle joints. On examination he had palpable purpura in his lower limbs."
+      "A 18 year old boy came with history of abdominal pain and swelling of knee and ankle joints. On examination he had palpable purpura in his lower limbs.",
+      "What is the most likely diagnosis?",
+      "How will you investigate this case?",
+      "Give the outline of management of this case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate this case?</li><li>Give the outline of management of this case.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Henoch-Schonlein purpura.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Henoch-Schonlein purpura.</li><li><b>Investigations:</b> <a data-see=\"p1-c16-0170\" href=\"#\">See the answer: A 40 years old woman presented with arthritis of small joints of hands, dysphag…</a></li><li><b>Management:</b> <a data-see=\"p1-c16-0170\" href=\"#\">See the answer: A 40 years old woman presented with arthritis of small joints of hands, dysphag…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"

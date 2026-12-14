@@ -153,20 +153,25 @@
     {
      "id": "p1-c08-0013",
      "q": [
-      "A 75 years old lady presented with incontinence of urine for last three months."
+      "A 75 years old lady presented with incontinence of urine for last three months.",
+      "How will you evaluate the patient clinically?",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>How will you evaluate the patient clinically?</li><li>Give an outline of management of this patient.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-polyuria"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c08-0014",
      "q": [
-      "A 70 years old lady presented with incontinence of urine for last three months."
+      "A 70 years old lady presented with incontinence of urine for last three months.",
+      "How will you evaluate the patient?",
+      "Give an outline of management of the patient."
      ],
-     "a": "<ul><li>How will you evaluate the patient?</li><li>Give an outline of management of the patient.</li></ul>\n\n<ul><li><b>Evaluation:</b></li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li>Patients should be encouraged to keep a voiding diary, including- Ø the measured volume voided, Ø frequency of voiding, Ø a note of incontinence pad usage, Ø precipitating factors and Ø associated features, such as urgency.</li><li>The patient should be assessed for evidence of cognitive impairment and impaired mobility.</li><li>A neurological assessment should be performed.</li><li>Lumbar spine should be inspected for features of spina bifida occulta.</li><li>Perineal sensation and anal sphincter tone should be assessed.</li><li>Rectal examination is needed to assess the prostate in men and to exclude faecal impaction as a cause of incontinence.</li><li>Genital examination should be done to identify phimosis or paraphimosis in men, and vaginal mucosal atrophy, cystoceles or rectoceles in women.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Urinalysis and culture.</li><li>USG of genitourinary system and lower abdomen including post-voidal residual urine volume.</li><li>Urine flow rates and full urodynamic assessment by cystometrography.</li><li>A CT scan and cystoscopy should be performed in patients with continual incontinence who are suspected of having a fistula.</li><li>Imaging with MRI is indicated when a urethral diverticulum is suspected.<ul><li><b>Management:</b><ul><li>Weight reduction in obese patients.</li><li>Women with stress incontinence respond well to physiotherapy.</li><li>The mainstay of treatment for urge incontinence is bladder retraining, which involves teaching patients to hold more urine voluntarily in their bladder, assisted by anticholinergic medication.</li><li>Surgery may be required in patients who have severe daytime incontinence despite conservative treatment.</li><li>In neurologically intact patients, stress urinary incontinence in males is treated surgically by artificial urinary sphincter and in females by returning the urethra and bladder neck to their normal position with a pubovaginal sling or colposuspension.</li><li>For urge incontinence intravesical injection of botulinum neurotoxin type A.</li><li>Further surgical options are sacral nerve stimulation, detrusor myectomy or bladder augmentation.</li><li>The treatment of incontinence secondary to fistula formation is surgical.</li><li>Patients with overflow incontinence due to bladder obstruction should be treated surgically or with long-term catheterisation (intermittent or continuous).</li><li>Incontinence secondary to neurological diseases can be managed by intermittent self-atheterisation.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Evaluation:</b></li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li>Patients should be encouraged to keep a voiding diary, including- Ø the measured volume voided, Ø frequency of voiding, Ø a note of incontinence pad usage, Ø precipitating factors and Ø associated features, such as urgency.</li><li>The patient should be assessed for evidence of cognitive impairment and impaired mobility.</li><li>A neurological assessment should be performed.</li><li>Lumbar spine should be inspected for features of spina bifida occulta.</li><li>Perineal sensation and anal sphincter tone should be assessed.</li><li>Rectal examination is needed to assess the prostate in men and to exclude faecal impaction as a cause of incontinence.</li><li>Genital examination should be done to identify phimosis or paraphimosis in men, and vaginal mucosal atrophy, cystoceles or rectoceles in women.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Urinalysis and culture.</li><li>USG of genitourinary system and lower abdomen including post-voidal residual urine volume.</li><li>Urine flow rates and full urodynamic assessment by cystometrography.</li><li>A CT scan and cystoscopy should be performed in patients with continual incontinence who are suspected of having a fistula.</li><li>Imaging with MRI is indicated when a urethral diverticulum is suspected.<ul><li><b>Management:</b><ul><li>Weight reduction in obese patients.</li><li>Women with stress incontinence respond well to physiotherapy.</li><li>The mainstay of treatment for urge incontinence is bladder retraining, which involves teaching patients to hold more urine voluntarily in their bladder, assisted by anticholinergic medication.</li><li>Surgery may be required in patients who have severe daytime incontinence despite conservative treatment.</li><li>In neurologically intact patients, stress urinary incontinence in males is treated surgically by artificial urinary sphincter and in females by returning the urethra and bladder neck to their normal position with a pubovaginal sling or colposuspension.</li><li>For urge incontinence intravesical injection of botulinum neurotoxin type A.</li><li>Further surgical options are sacral nerve stimulation, detrusor myectomy or bladder augmentation.</li><li>The treatment of incontinence secondary to fistula formation is surgical.</li><li>Patients with overflow incontinence due to bladder obstruction should be treated surgically or with long-term catheterisation (intermittent or continuous).</li><li>Incontinence secondary to neurological diseases can be managed by intermittent self-atheterisation.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-polyuria"
@@ -175,9 +180,11 @@
     {
      "id": "p1-c08-0015",
      "q": [
-      "A 60 years old lady presented with urinary incontinence for last 3 months."
+      "A 60 years old lady presented with urinary incontinence for last 3 months.",
+      "What contributory factors will you address?",
+      "Write down the treatment options for different types of incontinence."
      ],
-     "a": "<ul><li>What contributory factors will you address?</li><li>Write down the treatment options for different types of incontinence.</li></ul>\n\n<ul><li><b>Contributory factors:</b> Please see above – Incontinence syndromes.</li><li><b>Treatment options:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Contributory factors:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>– Incontinence syndromes.</li><li><b>Treatment options:</b> <a data-see=\"p1-c08-0140\" href=\"#\">See the answer: A 50-year-old diabetic patient presented with severe anaemia, hypertension and…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-polyuria"
@@ -186,13 +193,16 @@
     {
      "id": "p1-c08-0016",
      "q": [
-      "A 75 years old lady presented with history of urinary incontinence."
+      "A 75 years old lady presented with history of urinary incontinence.",
+      "What are the possible causes of her illness?",
+      "How will you investigate the lady?"
      ],
-     "a": "<ul><li>What are the possible causes of her illness?</li><li>How will you investigate the lady?</li></ul>\n\n<p>Please write from above discussion.</p>",
+     "a": "<ul><li><b>Contributory factors:</b> <a data-see=\"p1-c08-0015\" href=\"#\">See the answer: A 60 years old lady presented with urinary incontinence for last 3 months.</a>– Incontinence syndromes.</li><li><b>Treatment options:</b> <a data-see=\"p1-c08-0015\" href=\"#\">See the answer: A 60 years old lady presented with urinary incontinence for last 3 months.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-polyuria"
-     ]
+     ],
+     "see": "p1-c08-0015"
     },
     {
      "id": "p1-c08-0017",
@@ -223,9 +233,11 @@
      "id": "p1-c08-0019",
      "q": [
       "How will you manage a case of gross haematuria?",
-      "A 40-year-old woman presents with recurrent haematuria."
+      "A 40-year-old woman presents with recurrent haematuria.",
+      "Write down other clinical information you would search during history taking to find out the causes.",
+      "How would you investigate the case?"
      ],
-     "a": "<ul><li>Write down other clinical information you would search during history taking to find out the causes.</li><li>How would you investigate the case?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "22M"
@@ -233,7 +245,8 @@
      "topics": [
       "P1-haematuria",
       "P1-polyuria"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c08-0020",
@@ -286,9 +299,11 @@
     {
      "id": "p1-c08-0023",
      "q": [
-      "A 30 year old female patient presented with haematuria."
+      "A 30 year old female patient presented with haematuria.",
+      "What medical conditions can cause this condition?",
+      "Make a checklist of investigations to evaluate her with interpretations."
      ],
-     "a": "<ul><li>What medical conditions can cause this condition?</li><li>Make a checklist of investigations to evaluate her with interpretations.</li></ul>\n\n<ul><li>Medical conditions causing haematuria in a 30 years old female:<ul><li>Urinary tract infection (UTI).</li><li>Acute nephritic syndrome.</li><li>Vasculitis <i>e.g.</i> SLE.</li><li>Bleeding disorders <i>e.g.</i> ITP.</li><li>Renal tuberculosis.</li><li>Antiplatelet and anticoagulant drugs.</li></ul></li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li>Medical conditions causing haematuria in a 30 years old female:<ul><li>Urinary tract infection (UTI).</li><li>Acute nephritic syndrome.</li><li>Vasculitis <i>e.g.</i> SLE.</li><li>Bleeding disorders <i>e.g.</i> ITP.</li><li>Renal tuberculosis.</li><li>Antiplatelet and anticoagulant drugs.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0024\" href=\"#\">See the answer: A 30 year old man presents with haematuria.</a></li></ul>",
      "tags": [
       "DU",
       "14Ju"
@@ -301,9 +316,12 @@
     {
      "id": "p1-c08-0024",
      "q": [
-      "A 30 year old man presents with haematuria."
+      "A 30 year old man presents with haematuria.",
+      "What are the possible causes?",
+      "What point will you consider during history taking?",
+      "Name the investigations you would suggest to find out the cause."
      ],
-     "a": "<ul><li>What are the possible causes?</li><li>What point will you consider during history taking?</li><li>Name the investigations you would suggest to find out the cause.</li></ul>\n\n<ul><li><b>Probable causes:</b><ul><li>Urinary tract infection (UTI).</li><li>Acute nephritic syndrome.</li><li>Renal tuberculosis.</li><li>Vasculitis.</li><li>Bleeding disorder.</li><li><b>Drugs:</b> Anti-platelet, anti-coagulant <i>etc.</i></li><li>Stone in the KUB region (renal stone, ureter stone, urinary bladder stone <i>etc.</i>).</li><li>Trauma.</li></ul></li><li><b>Points of history taking:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable causes:</b><ul><li>Urinary tract infection (UTI).</li><li>Acute nephritic syndrome.</li><li>Renal tuberculosis.</li><li>Vasculitis.</li><li>Bleeding disorder.</li><li><b>Drugs:</b> Anti-platelet, anti-coagulant <i>etc.</i></li><li>Stone in the KUB region (renal stone, ureter stone, urinary bladder stone <i>etc.</i>).</li><li>Trauma.</li></ul></li><li><b>Points of history taking:</b> <a data-see=\"p1-c08-0020\" href=\"#\">See the answer: A 20-year-old woman presented with haematuria. Write down clinical information…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0023\" href=\"#\">See the answer: A 30 year old female patient presented with haematuria.</a></li></ul>",
      "tags": [
       "DU",
       "14J"
@@ -450,7 +468,7 @@
       "A 25 year old female presents with history of recurrent urinary tract infection for 2 years. What advice will you give her?",
       "Write down prophylactic measures to be adopted by a woman with recurrent urinary tract infection."
      ],
-     "a": "<p>Recurrent urinary tract infection (recurrent UTI):</p>\n<ul><li><b>Relapse:</b> If infection by the same organism within 7 days of completion of antibiotic therapy.</li><li><b>Re-infection:</b> If infection by same or different organism after 14 days of completion of antibiotic therapy.</li></ul>\n<p><b>Risk factors:</b> (For details, please see above)</p>\n<ul><li>Bladder outflow obstruction.</li><li>Anatomical abnormalities.</li><li>Neurological problems.</li><li>Foreign bodies.</li><li>Loss of host defences.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li><b>Routine examination of urine:</b> Pyuria, haematuria.</li><li>Culture of clean catch mid-stream sample of urine or urine obtained by supra-pubic aspiration.</li><li>Full blood count.</li><li>Blood urea, serum electrolytes, serum creatinine.</li><li>Blood culture.</li><li>Blood sugar level – to exclude DM.</li><li>USG of KUB region – to see any anatomical abnormality.</li><li>Cystoscopy – To evaluated continuous haematuria or other suspicion of bladder lesion.</li></ul>\n<p><b>Prophylactic therapy:</b></p>\n<p>DrugDoseDuration Trimethoprim (1st choice) 100 mg at night Continuous.</p>\n<p>Nitrofurantoin (2nd choice) 50 mg at night</p>\n<p><b>Advice / prophylaxis against recurrent UTI:</b></p>\n<ul><li>Adequate fluid intake (at least 2 L/day).</li><li>Regular complete emptying of bladder.</li><li>Good personal hygiene.</li><li>Emptying of bladder before and after sexual intercourse.</li><li>Treatment of any underlying cause.</li></ul>",
+     "a": "<p>Recurrent urinary tract infection (recurrent UTI):</p>\n<ul><li><b>Relapse:</b> If infection by the same organism within 7 days of completion of antibiotic therapy.</li><li><b>Re-infection:</b> If infection by same or different organism after 14 days of completion of antibiotic therapy.</li></ul>\n<p><b>Risk factors:</b> (For details, <a data-see=\"p1-c08-0031\" href=\"#\">See the answer: What is UTI? Enumerate the causes of UTI.</a></p>\n<ul><li>Bladder outflow obstruction.</li><li>Anatomical abnormalities.</li><li>Neurological problems.</li><li>Foreign bodies.</li><li>Loss of host defences.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li><b>Routine examination of urine:</b> Pyuria, haematuria.</li><li>Culture of clean catch mid-stream sample of urine or urine obtained by supra-pubic aspiration.</li><li>Full blood count.</li><li>Blood urea, serum electrolytes, serum creatinine.</li><li>Blood culture.</li><li>Blood sugar level – to exclude DM.</li><li>USG of KUB region – to see any anatomical abnormality.</li><li>Cystoscopy – To evaluated continuous haematuria or other suspicion of bladder lesion.</li></ul>\n<p><b>Prophylactic therapy:</b></p>\n<p>DrugDoseDuration Trimethoprim (1st choice) 100 mg at night Continuous.</p>\n<p>Nitrofurantoin (2nd choice) 50 mg at night</p>\n<p><b>Advice / prophylaxis against recurrent UTI:</b></p>\n<ul><li>Adequate fluid intake (at least 2 L/day).</li><li>Regular complete emptying of bladder.</li><li>Good personal hygiene.</li><li>Emptying of bladder before and after sexual intercourse.</li><li>Treatment of any underlying cause.</li></ul>",
      "tags": [
       "DU",
       "23N",
@@ -530,9 +548,12 @@
     {
      "id": "p1-c08-0041",
      "q": [
-      "A 45-years old housewife has H/O increased frequency of micturition and lower abdominal pain for 5 days and high grade fever with confusion for 1 day. Renal angles are tender."
+      "A 45-years old housewife has H/O increased frequency of micturition and lower abdominal pain for 5 days and high grade fever with confusion for 1 day. Renal angles are tender.",
+      "What is your most likely diagnosis?",
+      "Mention four relevant investigations.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Mention four relevant investigations.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> UTI, most likely bilateral pyelonephritis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> UTI, most likely bilateral pyelonephritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0050\" href=\"#\">See the answer: A 25 year old female presented with fever, shivering &amp; bilateral loin pain.</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0043\" href=\"#\">See the answer: A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain",
@@ -544,7 +565,7 @@
      "q": [
       "A 24-year-old newly married woman presents with high fever, right loin pain & burning micturition for 3 days."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Write down investigations by which you will confirm your diagnosis?</li><li>How will you treat her?</li><li>What measures she should take to prevent recurrence of such disease? Answer</li><li><b>Clinical diagnosis:</b> UTI.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li><li><b>Measures to prevent recurrent UTI:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your clinical diagnosis?</li><li>Write down investigations by which you will confirm your diagnosis?</li><li>How will you treat her?</li><li>What measures she should take to prevent recurrence of such disease? Answer</li><li><b>Clinical diagnosis:</b> UTI.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0041\" href=\"#\">See the answer: A 45-years old housewife has H/O increased frequency of micturition and lower a…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0043\" href=\"#\">See the answer: A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-…</a></li><li><b>Measures to prevent recurrent UTI:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-proteinuria"
@@ -553,9 +574,13 @@
     {
      "id": "p1-c08-0043",
      "q": [
-      "A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-25/HPF of pus cells."
+      "A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-25/HPF of pus cells.",
+      "Which is the commonest organism for this condition?",
+      "Name four risk factors for it.",
+      "What prophylactic measures can be taken to prevent recurrence?",
+      "Name two antimicrobials that can be used as empiric treatment."
      ],
-     "a": "<ul><li>Which is the commonest organism for this condition?</li><li>Name four risk factors for it.</li><li>What prophylactic measures can be taken to prevent recurrence?</li><li>Name two antimicrobials that can be used as empiric treatment.</li></ul>\n\n<ul><li><b>Commonest organism:</b> E. coli.</li><li><b>Four risk factors:</b> Please see above.</li><li><b>Prophylactic measures:</b> Please see above.</li><li><b>Two antimicrobials:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Commonest organism:</b> E. coli.</li><li><b>Four risk factors:</b> <a data-see=\"p1-c08-0031\" href=\"#\">See the answer: What is UTI? Enumerate the causes of UTI.</a></li><li><b>Prophylactic measures:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li><li><b>Two antimicrobials:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-proteinuria",
@@ -565,23 +590,26 @@
     {
      "id": "p1-c08-0044",
      "q": [
-      "A newly married lady presents with fever with chills and burning micturition for 3 days."
+      "A newly married lady presents with fever with chills and burning micturition for 3 days.",
+      "How will you investigate and treat her?",
+      "What advice will you give her to prevent recurrence?"
      ],
-     "a": "<ul><li>How will you investigate and treat her?</li><li>What advice will you give her to prevent recurrence?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Commonest organism:</b> E. coli.</li><li><b>Four risk factors:</b> <a data-see=\"p1-c08-0043\" href=\"#\">See the answer: A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-…</a></li><li><b>Prophylactic measures:</b> <a data-see=\"p1-c08-0043\" href=\"#\">See the answer: A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-…</a></li><li><b>Two antimicrobials:</b> <a data-see=\"p1-c08-0043\" href=\"#\">See the answer: A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-…</a></li></ul>",
      "tags": [
       "DU",
       "20N"
      ],
      "topics": [
       "P1-proteinuria"
-     ]
+     ],
+     "see": "p1-c08-0043"
     },
     {
      "id": "p1-c08-0045",
      "q": [
       "A newly married housewife presented with high grade fever, burning micturition and flank pain."
      ],
-     "a": "<ul><li>What is the diagnosis?</li><li>How will you investigate and manage her?</li><li>Discuss the non-pharmacological management of such patient to prevent recurrence. Answer</li><li><b>Diagnosis:</b> UTI.</li><li><b>Investigations &amp; management:</b> Please see above.</li><li><b>Non-pharmacological management / Advice:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the diagnosis?</li><li>How will you investigate and manage her?</li><li>Discuss the non-pharmacological management of such patient to prevent recurrence. Answer</li><li><b>Diagnosis:</b> UTI.</li><li><b>Investigations &amp; management:</b> <a data-see=\"p1-c08-0041\" href=\"#\">See the answer: A 45-years old housewife has H/O increased frequency of micturition and lower a…</a></li><li><b>Non-pharmacological management / Advice:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-proteinuria"
@@ -590,9 +618,11 @@
     {
      "id": "p1-c08-0046",
      "q": [
-      "A 25-year-old newly married female presents with history of recurrent episodes of burning micturition."
+      "A 25-year-old newly married female presents with history of recurrent episodes of burning micturition.",
+      "What is the most likely diagnosis?",
+      "How will you investigate her?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate her?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Recurrent UTI.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Recurrent UTI.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0041\" href=\"#\">See the answer: A 45-years old housewife has H/O increased frequency of micturition and lower a…</a></li></ul>",
      "tags": [
       "DU",
       "17J"
@@ -618,36 +648,47 @@
     {
      "id": "p1-c08-0048",
      "q": [
-      "A middle-aged diabetic lady presented with fever with chills and bilateral loin pain."
+      "A middle-aged diabetic lady presented with fever with chills and bilateral loin pain.",
+      "How will you investigate the case?",
+      "How will you treat her?"
      ],
-     "a": "<ul><li>How will you investigate the case?</li><li>How will you treat her?</li></ul>\n\n<p>According to this clinical scenario, most likely diagnosis is bilateral pyelonephritis.</p>\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, most likely diagnosis is bilateral pyelonephritis.</p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c08-0041\" href=\"#\">See the answer: A 45-years old housewife has H/O increased frequency of micturition and lower a…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0032\" href=\"#\">See the answer: How will you diagnose UTI?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0049",
      "q": [
-      "A 25 years old female pregnant woman presented with high fever with rigor and bilateral loin pain."
+      "A 25 years old female pregnant woman presented with high fever with rigor and bilateral loin pain.",
+      "What is your provisional diagnosis and most common etiological agent?",
+      "Why this condition is more common in pregnancy?",
+      "Give the treatment outline."
      ],
-     "a": "<ul><li>What is your provisional diagnosis and most common etiological agent?</li><li>Why this condition is more common in pregnancy?</li><li>Give the treatment outline.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute pyelonephritis.</li></ul>\n<p><b>Most common etiological agent:</b> E. coli.</p>\n<ul><li><b>Causes of increased incidence in pregnancy:</b><ul><li>Stasis of urine due to pressure of gravid uterus.</li><li>Immunocompromised state in pregnancy.</li></ul></li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute pyelonephritis.</li></ul>\n<p><b>Most common etiological agent:</b> E. coli.</p>\n<ul><li><b>Causes of increased incidence in pregnancy:</b><ul><li>Stasis of urine due to pressure of gravid uterus.</li><li>Immunocompromised state in pregnancy.</li></ul></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0043\" href=\"#\">See the answer: A 24-year-old woman presents with fever and dysuria. Urine microscopy shows 20-…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0050",
      "q": [
-      "A 25 year old female presented with fever, shivering & bilateral loin pain."
+      "A 25 year old female presented with fever, shivering & bilateral loin pain.",
+      "What is your provisional diagnosis?",
+      "Name 4 investigations for diagnosis.",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name 4 investigations for diagnosis.</li><li>How will you manage the patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute pyelonephritis.</li><li><b>4 investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute pyelonephritis.</li><li><b>4 investigations:</b> <a data-see=\"p1-c08-0041\" href=\"#\">See the answer: A 45-years old housewife has H/O increased frequency of micturition and lower a…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0051",
      "q": [
-      "A 36 years old, pregnant woman presented with fever, shivering and bilateral loin pain."
+      "A 36 years old, pregnant woman presented with fever, shivering and bilateral loin pain.",
+      "What is your provisional diagnosis?",
+      "How will you manage this patient?",
+      "Mention the prophylactic measures for women with recurrent UTI."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you manage this patient?</li><li>Mention the prophylactic measures for women with recurrent UTI.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute pyelonephritis.</li><li><b>Management:</b> Please see above.</li><li><b>Prophylactic measures for recurrent UTI:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute pyelonephritis.</li><li><b>Management:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li><li><b>Prophylactic measures for recurrent UTI:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -707,23 +748,28 @@
       "Write down the management of acute glomerulonephritis / post-streptococcal glomerulonephritis.",
       "Write down the investigation of acute glomerulonephritis.",
       "How will you manage a boy of 10 years presented with oliguria and puffiness of face for 7 days?",
-      "A 15 years old boy presents with history of swelling of face and body and suppression of urine for 4 days. He has infected scabies as well."
+      "A 15 years old boy presents with history of swelling of face and body and suppression of urine for 4 days. He has infected scabies as well.",
+      "How will you investigate the case?",
+      "Write down a management plan for the patient."
      ],
-     "a": "<ul><li>How will you investigate the case?</li><li>Write down a management plan for the patient.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "11J"
      ],
      "topics": [
       "P1-acute-glomerulonephritis-agn"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c08-0058",
      "q": [
-      "A 20 years old lady presented with puffy face, scanty micturition and blood pressure 160/105 mmHg."
+      "A 20 years old lady presented with puffy face, scanty micturition and blood pressure 160/105 mmHg.",
+      "What is your diagnosis?",
+      "How will you proceed to manage her?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you proceed to manage her?</li></ul>\n\n<p>Clinical features of acute nephritic syndrome:</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Generalized body swelling.</li><li>Scanty micturition.</li><li>High colored urine.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Oedema.</li><li>High blood pressure.</li><li>Scratch mark may be present in skin.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Urine analysis (RBC, RBC cast, mild proteinuria).</li><li>Complete blood count (polymorphonuclear leukocytosis, normocytic normochromic anaemia).</li><li>Serum creatinine (may be raised).</li><li>Blood urea (may be raised).</li><li>Serum electrolytes (may be hyperkalaemia).</li><li>Serum C3 level (reduced).</li><li>Evidence of streptococcal infection (throat swab culture positive, raised ASO titer, positive-streptozyme test).</li></ul>\n<p><b>Treatment:</b> No specific treatment, mainly supportive &amp; symptomatic.</p>\n<ul><li>Salt and fluid restriction.</li><li>Diuretics.</li><li>Antihypertensive.</li><li>Dialysis if necessary.</li><li>Correction of electrolyte imbalance and metabolic acidosis, if any.</li><li>Treatment of complications, if any (such as LVF, hypertensive encephalopathy).</li><li>Antibiotic treatment for streptococcal infection (A 10 days course of penicillin or erythromycin).</li></ul>",
+     "a": "<p>Clinical features of acute nephritic syndrome:</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Generalized body swelling.</li><li>Scanty micturition.</li><li>High colored urine.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Oedema.</li><li>High blood pressure.</li><li>Scratch mark may be present in skin.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Urine analysis (RBC, RBC cast, mild proteinuria).</li><li>Complete blood count (polymorphonuclear leukocytosis, normocytic normochromic anaemia).</li><li>Serum creatinine (may be raised).</li><li>Blood urea (may be raised).</li><li>Serum electrolytes (may be hyperkalaemia).</li><li>Serum C3 level (reduced).</li><li>Evidence of streptococcal infection (throat swab culture positive, raised ASO titer, positive-streptozyme test).</li></ul>\n<p><b>Treatment:</b> No specific treatment, mainly supportive &amp; symptomatic.</p>\n<ul><li>Salt and fluid restriction.</li><li>Diuretics.</li><li>Antihypertensive.</li><li>Dialysis if necessary.</li><li>Correction of electrolyte imbalance and metabolic acidosis, if any.</li><li>Treatment of complications, if any (such as LVF, hypertensive encephalopathy).</li><li>Antibiotic treatment for streptococcal infection (A 10 days course of penicillin or erythromycin).</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -754,81 +800,106 @@
     {
      "id": "p1-c08-0061",
      "q": [
-      "A 20-years-old boy presented with facial puffiness, scanty micturition with reddish urine for last four days."
+      "A 20-years-old boy presented with facial puffiness, scanty micturition with reddish urine for last four days.",
+      "What is your provisional diagnosis?",
+      "What history and physical findings will you look for?",
+      "What investigations will you advise?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What history and physical findings will you look for?</li><li>What investigations will you advise?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute nephritic syndrome.</li><li><b>History and physical findings:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute nephritic syndrome.</li><li><b>History and physical findings:</b> <a data-see=\"p1-c08-0063\" href=\"#\">See the answer: An 18-year-old boy presents with anorexia, periorbital swelling &amp; scanty high c…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0050\" href=\"#\">See the answer: A 25 year old female presented with fever, shivering &amp; bilateral loin pain.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0062",
      "q": [
-      "A 21-year-old lady presented with puffy face, scanty micturition and BP 180/110 mm of Hg."
+      "A 21-year-old lady presented with puffy face, scanty micturition and BP 180/110 mm of Hg.",
+      "What is your diagnosis?",
+      "How will you proceed to manage her?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you proceed to manage her?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0063",
      "q": [
-      "An 18-year-old boy presents with anorexia, periorbital swelling & scanty high colored urine for one week. He has history of sore throat two weeks back."
+      "An 18-year-old boy presents with anorexia, periorbital swelling & scanty high colored urine for one week. He has history of sore throat two weeks back.",
+      "What is the most likely clinical diagnosis?",
+      "Write down important investigations for him along with their expected findings.",
+      "Write down important complications that may arise of this patient."
      ],
-     "a": "<ul><li>What is the most likely clinical diagnosis?</li><li>Write down important investigations for him along with their expected findings.</li><li>Write down important complications that may arise of this patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Post-streptococcal glomerulonephritis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li><li>What is the possible diagnosis?</li><li>Outline the management plan.</li><li>Mention 3 important complications.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Post-streptococcal glomerulonephritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0061\" href=\"#\">See the answer: A 20-years-old boy presented with facial puffiness, scanty micturition with red…</a></li><li><b>Complications:</b> <a data-see=\"p1-c08-0065\" href=\"#\">See the answer: A 26-year-old man presents with swelling of face and high coloured urine. He ha…</a></li><li>What is the possible diagnosis?</li><li>Outline the management plan.</li><li>Mention 3 important complications.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li><li><b>Complications:</b> <a data-see=\"p1-c08-0065\" href=\"#\">See the answer: A 26-year-old man presents with swelling of face and high coloured urine. He ha…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0064",
      "q": [
-      "A 21 year old lady presented with swelling of whole body, oliguria and her BP is 180/110 mmHg."
+      "A 21 year old lady presented with swelling of whole body, oliguria and her BP is 180/110 mmHg.",
+      "What is your diagnosis?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you proceed to diagnose her?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute nephritic syndrome.</li><li><b>Way to diagnose:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute nephritic syndrome.</li><li><b>Way to diagnose:</b> <a data-see=\"p1-c08-0032\" href=\"#\">See the answer: How will you diagnose UTI?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0065",
      "q": [
-      "A 26-year-old man presents with swelling of face and high coloured urine. He has a history of sore throat one week back."
+      "A 26-year-old man presents with swelling of face and high coloured urine. He has a history of sore throat one week back.",
+      "Give a list of clinical examination findings of this patient.",
+      "Name some investigations with findings you select for him.",
+      "What are the complications he may develop if remain untreated?"
      ],
-     "a": "<ul><li>Give a list of clinical examination findings of this patient.</li><li>Name some investigations with findings you select for him.</li><li>What are the complications he may develop if remain untreated?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Post-streptococcal glomerulonephritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0063\" href=\"#\">See the answer: An 18-year-old boy presents with anorexia, periorbital swelling &amp; scanty high c…</a></li><li><b>Complications:</b> <a data-see=\"p1-c08-0063\" href=\"#\">See the answer: An 18-year-old boy presents with anorexia, periorbital swelling &amp; scanty high c…</a></li><li>What is the possible diagnosis?</li><li>Outline the management plan.</li><li>Mention 3 important complications.</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li><li><b>Complications:</b> <a data-see=\"p1-c08-0063\" href=\"#\">See the answer: An 18-year-old boy presents with anorexia, periorbital swelling &amp; scanty high c…</a></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c08-0063"
     },
     {
      "id": "p1-c08-0066",
      "q": [
-      "A 20 years old male presented with puffiness of face, scanty high coloured urine & leg swelling for last four days. On examination BP- 160/100 mmHg."
+      "A 20 years old male presented with puffiness of face, scanty high coloured urine & leg swelling for last four days. On examination BP- 160/100 mmHg.",
+      "What is the most likely diagnosis?",
+      "Mention 4 important investigations & 4 important complications.",
+      "Outline the management of such patient."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention 4 important investigations &amp; 4 important complications.</li><li>Outline the management of such patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute nephritic syndrome.</li><li><b>4 investigations &amp; 4 complications:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Acute nephritic syndrome.</li><li><b>4 investigations &amp; 4 complications:</b> <a data-see=\"p1-c08-0065\" href=\"#\">See the answer: A 26-year-old man presents with swelling of face and high coloured urine. He ha…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0034\" href=\"#\">See the answer: Define recurrent urinary tract infection.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0067",
      "q": [
-      "A 13 years old boy complained of puffy face, scanty high coloured urine and infected skin lesions."
+      "A 13 years old boy complained of puffy face, scanty high coloured urine and infected skin lesions.",
+      "What is your diagnosis?",
+      "How will you investigate him?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate him?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute post-streptococcal glomerulonephritis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute post-streptococcal glomerulonephritis.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0066\" href=\"#\">See the answer: A 20 years old male presented with puffiness of face, scanty high coloured urin…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0066\" href=\"#\">See the answer: A 20 years old male presented with puffiness of face, scanty high coloured urin…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0068",
      "q": [
-      "A 21 year old lady presents with swelling of whole body, oliguria and raised blood pressure of 180/110 mmHg."
+      "A 21 year old lady presents with swelling of whole body, oliguria and raised blood pressure of 180/110 mmHg.",
+      "What is your diagnosis?",
+      "How will you proceed to manage her?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you proceed to manage her?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute nephritic syndrome.</li><li><b>Management:</b> <a data-see=\"p1-c08-0066\" href=\"#\">See the answer: A 20 years old male presented with puffiness of face, scanty high coloured urin…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0069",
      "q": [
-      "A young boy of 16 years presented with the complaints of sudden onset of oliguria and puffiness of face for 3 days with high blood pressure. He had a past history of sore throat 6 weeks back."
+      "A young boy of 16 years presented with the complaints of sudden onset of oliguria and puffiness of face for 3 days with high blood pressure. He had a past history of sore throat 6 weeks back.",
+      "Mention clinical diagnosis and differentials with points in favour.",
+      "What investigations would you suggest with expected findings?",
+      "How would you manage this case?"
      ],
-     "a": "<ul><li>Mention clinical diagnosis and differentials with points in favour.</li><li>What investigations would you suggest with expected findings?</li><li>How would you manage this case?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute post-streptococcal glomerulonephritis.</li></ul>\n<p><b>Points in favour:</b></p>\n<ul><li>Oliguria</li><li>Puffiness of face</li><li>Hypertension</li><li>Recent history of sore throat</li></ul>\n<p><b>D/D:</b> Nephrotic syndrome.</p>\n<p><b>Points in favour:</b></p>\n<ul><li>Oliguria</li><li>Puffiness of face</li><li><b>Investigations with expected findings:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute post-streptococcal glomerulonephritis.</li></ul>\n<p><b>Points in favour:</b></p>\n<ul><li>Oliguria</li><li>Puffiness of face</li><li>Hypertension</li><li>Recent history of sore throat</li></ul>\n<p><b>D/D:</b> Nephrotic syndrome.</p>\n<p><b>Points in favour:</b></p>\n<ul><li>Oliguria</li><li>Puffiness of face</li><li><b>Investigations with expected findings:</b> <a data-see=\"p1-c08-0063\" href=\"#\">See the answer: An 18-year-old boy presents with anorexia, periorbital swelling &amp; scanty high c…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0066\" href=\"#\">See the answer: A 20 years old male presented with puffiness of face, scanty high coloured urin…</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -943,9 +1014,12 @@
     {
      "id": "p1-c08-0079",
      "q": [
-      "A 60-year-old female presents with acute onset of facial and ankle swelling. Her urinalysis shows +++ proteinuria. 24 hour urinary protein estimation is 5 gm proteinuria, the plasma albumin is 22 gm/L and serum creatinine 1 mg/dl."
+      "A 60-year-old female presents with acute onset of facial and ankle swelling. Her urinalysis shows +++ proteinuria. 24 hour urinary protein estimation is 5 gm proteinuria, the plasma albumin is 22 gm/L and serum creatinine 1 mg/dl.",
+      "Write 03 important underlying conditions causing such disorder.",
+      "What history and examinations are necessary to evaluate the patient?",
+      "Give the outline of treatment of this patient."
      ],
-     "a": "<ul><li>Write 03 important underlying conditions causing such disorder.</li><li>What history and examinations are necessary to evaluate the patient?</li><li>Give the outline of treatment of this patient.</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is nephrotic syndrome.</p>\n<ul><li><b>03 important underlying conditions:</b> Please see above.</li><li><b>History:</b> History of secondary causes <i>e.g.</i><ul><li><b>Systemic diseases:</b> Diabetes mellitus, amyloidosis, SLE.</li><li><b>Drugs:</b> NSAID, penicillamine, street heroin.</li><li><b>Infections:</b> Malaria, syphilis, hepatitis B &amp; C, HIV</li><li><b>Malignant disease:</b> Carcinoma, lymphoma.</li><li><b>Miscellaneous:</b> Allergy, hereditary nephritis.</li></ul></li></ul>\n<p><b>Examination / signs:</b> Please see above.</p>\n<ul><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is nephrotic syndrome.</p>\n<ul><li><b>03 important underlying conditions:</b> <a data-see=\"p1-c08-0088\" href=\"#\">See the answer: A 55 year old female presents with acute onset of facial and ankle swelling. He…</a></li><li><b>History:</b> History of secondary causes <i>e.g.</i><ul><li><b>Systemic diseases:</b> Diabetes mellitus, amyloidosis, SLE.</li><li><b>Drugs:</b> NSAID, penicillamine, street heroin.</li><li><b>Infections:</b> Malaria, syphilis, hepatitis B &amp; C, HIV</li><li><b>Malignant disease:</b> Carcinoma, lymphoma.</li><li><b>Miscellaneous:</b> Allergy, hereditary nephritis.</li></ul></li></ul>\n<p><b>Examination / signs:</b> <a data-see=\"p1-c08-0113\" href=\"#\">See the answer: Write down a management plan of chronic kidney disease.</a></p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c08-0074\" href=\"#\">See the answer: Write down the diagnosis of nephrotic syndrome.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome",
@@ -955,9 +1029,11 @@
     {
      "id": "p1-c08-0080",
      "q": [
-      "A 22-year-old man who is diagnosed as membranous nephropathy 2 months back and is now admitted to the medicine ward with anasarca and oliguria."
+      "A 22-year-old man who is diagnosed as membranous nephropathy 2 months back and is now admitted to the medicine ward with anasarca and oliguria.",
+      "Mention possible mechanisms of developing anasarca in this case.",
+      "Write steps of management of anasarca in this young man."
      ],
-     "a": "<ul><li>Mention possible mechanisms of developing anasarca in this case.</li><li>Write steps of management of anasarca in this young man.</li></ul>\n\n<ul><li><b>Possible mechanisms of anasarca in nephrotic syndrome:</b><ul><li><b>Hypoalbuminaemia:</b> Urinary protein losses exceed synthetic capacity of liver → Reduced oncotic pressure → Oedema.</li><li><b>Avid sodium retention:</b> Secondary hyperaldosteronism &amp; additional poorly characterised intrarenal mechanisms → Oedema.</li></ul></li><li><b>Steps of management of anasarca in nephrotic sysndrome:</b><ul><li>Fluid and salt restriction.</li><li><b>Diuretics:</b> Both loop and potassium sparing diuretics.</li></ul></li></ul>",
+     "a": "<ul><li><b>Possible mechanisms of anasarca in nephrotic syndrome:</b><ul><li><b>Hypoalbuminaemia:</b> Urinary protein losses exceed synthetic capacity of liver → Reduced oncotic pressure → Oedema.</li><li><b>Avid sodium retention:</b> Secondary hyperaldosteronism &amp; additional poorly characterised intrarenal mechanisms → Oedema.</li></ul></li><li><b>Steps of management of anasarca in nephrotic sysndrome:</b><ul><li>Fluid and salt restriction.</li><li><b>Diuretics:</b> Both loop and potassium sparing diuretics.</li></ul></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -969,9 +1045,12 @@
     {
      "id": "p1-c08-0081",
      "q": [
-      "A 20-year-old male presented with swelling of the whole body, scanty micturition and abdominal discomfort. He had similar history one-year back. His blood pressure is 120/70 mm of Hg."
+      "A 20-year-old male presented with swelling of the whole body, scanty micturition and abdominal discomfort. He had similar history one-year back. His blood pressure is 120/70 mm of Hg.",
+      "What is your provisional diagnosis?",
+      "Mention four important investigations that will help you to reach a diagnosis.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention four important investigations that will help you to reach a diagnosis.</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Nephrotic syndrome.</li><li><b>4 investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Nephrotic syndrome.</li><li><b>4 investigations:</b> <a data-see=\"p1-c08-0074\" href=\"#\">See the answer: Write down the diagnosis of nephrotic syndrome.</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0080\" href=\"#\">See the answer: A 22-year-old man who is diagnosed as membranous nephropathy 2 months back and…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome"
@@ -980,9 +1059,12 @@
     {
      "id": "p1-c08-0082",
      "q": [
-      "A 19-years-old boy presented with swelling of the whole body, scanty urine and abdominal discomfort. He had similar type of problem one year back. His blood pressure is 110/70 mmHg. Bed side urine shows protein (+++)."
+      "A 19-years-old boy presented with swelling of the whole body, scanty urine and abdominal discomfort. He had similar type of problem one year back. His blood pressure is 110/70 mmHg. Bed side urine shows protein (+++).",
+      "What is your provisional diagnosis?",
+      "Mention 4 important investigations that will help you to reach a diagnosis.",
+      "Outline the principle of management."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 4 important investigations that will help you to reach a diagnosis.</li><li>Outline the principle of management.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Nephrotic syndrome.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Nephrotic syndrome.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0081\" href=\"#\">See the answer: A 20-year-old male presented with swelling of the whole body, scanty micturitio…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0081\" href=\"#\">See the answer: A 20-year-old male presented with swelling of the whole body, scanty micturitio…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome"
@@ -991,9 +1073,13 @@
     {
      "id": "p1-c08-0083",
      "q": [
-      "A 23 years lady presented with generalized swelling of body for 3 days. Urine microscopy reveals 3+ proteinuria."
+      "A 23 years lady presented with generalized swelling of body for 3 days. Urine microscopy reveals 3+ proteinuria.",
+      "What is the most likely diagnosis?",
+      "Name three underlying etiologies for this clinical scenario.",
+      "Write down three investigations needful for her.",
+      "Mention two complications, patient may develop subsequently."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Name three underlying etiologies for this clinical scenario.</li><li>Write down three investigations needful for her.</li><li>Mention two complications, patient may develop subsequently.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Nephrotic syndrome.</li><li><b>3 underlying causes:</b> Please see above.</li><li><b>3 investigations:</b> Please see above.</li><li><b>2 complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Nephrotic syndrome.</li><li><b>3 underlying causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>3 investigations:</b> <a data-see=\"p1-c08-0082\" href=\"#\">See the answer: A 19-years-old boy presented with swelling of the whole body, scanty urine and…</a></li><li><b>2 complications:</b> <a data-see=\"p1-c08-0066\" href=\"#\">See the answer: A 20 years old male presented with puffiness of face, scanty high coloured urin…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome",
@@ -1003,9 +1089,11 @@
     {
      "id": "p1-c08-0084",
      "q": [
-      "A 20 year old female presented with generalized swelling. She was normotensive. On investigations, UTP was 4 gm/day."
+      "A 20 year old female presented with generalized swelling. She was normotensive. On investigations, UTP was 4 gm/day.",
+      "How will you proceed for further investigations?",
+      "Give general treatment for her."
      ],
-     "a": "<ul><li>How will you proceed for further investigations?</li><li>Give general treatment for her.</li></ul>\n\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>General treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Investigations:</b> <a data-see=\"p1-c08-0083\" href=\"#\">See the answer: A 23 years lady presented with generalized swelling of body for 3 days. Urine m…</a></li><li><b>General treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome"
@@ -1014,9 +1102,12 @@
     {
      "id": "p1-c08-0085",
      "q": [
-      "An 18 years old boy presented with generalized swelling for 2 weeks. On examination, he has puffy face with periorbital swelling with pulse rate is 80/min, BP is 110/70 mmHg and bed side urine for albumin is ++++."
+      "An 18 years old boy presented with generalized swelling for 2 weeks. On examination, he has puffy face with periorbital swelling with pulse rate is 80/min, BP is 110/70 mmHg and bed side urine for albumin is ++++.",
+      "What is the most likely clinical diagnosis?",
+      "Write down important investigations for him along with expected findings.",
+      "Write down important complications that may arise in this patient."
      ],
-     "a": "<ul><li>What is the most likely clinical diagnosis?</li><li>Write down important investigations for him along with expected findings.</li><li>Write down important complications that may arise in this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Nephrotic syndrome.</li><li><b>Investigations:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Nephrotic syndrome.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0084\" href=\"#\">See the answer: A 20 year old female presented with generalized swelling. She was normotensive.…</a></li><li><b>Complications:</b> <a data-see=\"p1-c08-0083\" href=\"#\">See the answer: A 23 years lady presented with generalized swelling of body for 3 days. Urine m…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome"
@@ -1025,9 +1116,12 @@
     {
      "id": "p1-c08-0086",
      "q": [
-      "A 17 year old boy presents with anasarca for 1 month. His blood pressure is 110/70 mmHg and urine examination reveals proteinuria ++++ but no RBC or RBC cast."
+      "A 17 year old boy presents with anasarca for 1 month. His blood pressure is 110/70 mmHg and urine examination reveals proteinuria ++++ but no RBC or RBC cast.",
+      "What is the most likely diagnosis?",
+      "Write down possible mechanisms for developing anasarca in this case.",
+      "How would you investigate him to establish diagnosis?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down possible mechanisms for developing anasarca in this case.</li><li>How would you investigate him to establish diagnosis?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Nephrotic syndrome.</li><li><b>Mechanism of anasarca in NS:</b><ul><li>Hypoalbuminaemia.</li><li>Hyperaldosteronism.</li><li>Activation of renin-angiotensin-aldosterone system.</li></ul></li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Nephrotic syndrome.</li><li><b>Mechanism of anasarca in NS:</b><ul><li>Hypoalbuminaemia.</li><li>Hyperaldosteronism.</li><li>Activation of renin-angiotensin-aldosterone system.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0085\" href=\"#\">See the answer: An 18 years old boy presented with generalized swelling for 2 weeks. On examina…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome",
@@ -1038,9 +1132,12 @@
     {
      "id": "p1-c08-0087",
      "q": [
-      "A 25 years old female presented with generalized swelling and scanty micturition. Urine dipstick reveals marked proteinuria."
+      "A 25 years old female presented with generalized swelling and scanty micturition. Urine dipstick reveals marked proteinuria.",
+      "What history you will take for this patient?",
+      "What necessary investigation you will do?",
+      "Mention 4 causes of this condition and treatment outline."
      ],
-     "a": "<ul><li>What history you will take for this patient?</li><li>What necessary investigation you will do?</li><li>Mention 4 causes of this condition and treatment outline.</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is nephrotic syndrome.</p>\n<ul><li><b>History:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Causes and treatment:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is nephrotic syndrome.</p>\n<ul><li><b>History:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0085\" href=\"#\">See the answer: An 18 years old boy presented with generalized swelling for 2 weeks. On examina…</a></li><li><b>Causes and treatment:</b> <a data-see=\"p1-c08-0084\" href=\"#\">See the answer: A 20 year old female presented with generalized swelling. She was normotensive.…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome",
@@ -1050,9 +1147,12 @@
     {
      "id": "p1-c08-0088",
      "q": [
-      "A 55 year old female presents with acute onset of facial and ankle swelling. Her urinalysis shows +++ proteinuria. 24 hours urinary protein estimation showed 5 gm proteinuria, the plasma albumin is 23 g/l & S. creatinine 1 mg/dl."
+      "A 55 year old female presents with acute onset of facial and ankle swelling. Her urinalysis shows +++ proteinuria. 24 hours urinary protein estimation showed 5 gm proteinuria, the plasma albumin is 23 g/l & S. creatinine 1 mg/dl.",
+      "Write four important underlying conditions causing such disorder.",
+      "What history and examinations are necessary to evaluate this patient?",
+      "Give the outline of treatment of this patient."
      ],
-     "a": "<ul><li>Write four important underlying conditions causing such disorder.</li><li>What history and examinations are necessary to evaluate this patient?</li><li>Give the outline of treatment of this patient.</li></ul>\n\n<ul><li><b>Underlying conditions:</b> Please see above.</li><li><b>History &amp; examination:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Underlying conditions:</b> <a data-see=\"p1-c08-0079\" href=\"#\">See the answer: A 60-year-old female presents with acute onset of facial and ankle swelling. He…</a></li><li><b>History &amp; examination:</b> <a data-see=\"p1-c08-0065\" href=\"#\">See the answer: A 26-year-old man presents with swelling of face and high coloured urine. He ha…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0087\" href=\"#\">See the answer: A 25 years old female presented with generalized swelling and scanty micturitio…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome",
@@ -1062,9 +1162,12 @@
     {
      "id": "p1-c08-0089",
      "q": [
-      "A 14 year old boy presents with anasarca for 2 months. On examination, he is mildly anaemic with periorbital puffiness, having pulse rate of 96/min and blood pressure of 110/80 mmHg. Bed side urine examination reveals ++++ proteinuria."
+      "A 14 year old boy presents with anasarca for 2 months. On examination, he is mildly anaemic with periorbital puffiness, having pulse rate of 96/min and blood pressure of 110/80 mmHg. Bed side urine examination reveals ++++ proteinuria.",
+      "What is the most likely diagnosis?",
+      "How would you investigate him?",
+      "How would you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you investigate him?</li><li>How would you treat him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Nephrotic syndrome.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Nephrotic syndrome.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0085\" href=\"#\">See the answer: An 18 years old boy presented with generalized swelling for 2 weeks. On examina…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0088\" href=\"#\">See the answer: A 55 year old female presents with acute onset of facial and ankle swelling. He…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome",
@@ -1075,9 +1178,12 @@
     {
      "id": "p1-c08-0090",
      "q": [
-      "A young man presented with anasarca."
+      "A young man presented with anasarca.",
+      "Mention 4 important causes of this condition.",
+      "How will you proceed to confirm such to be nephrotic syndrome?",
+      "Write 3 important complications of nephrotic syndrome."
      ],
-     "a": "<ul><li>Mention 4 important causes of this condition.</li><li>How will you proceed to confirm such to be nephrotic syndrome?</li><li>Write 3 important complications of nephrotic syndrome.</li></ul>\n\n<ul><li><b>4 important causes of anasarca:</b><ul><li>Nephrotic syndrome.</li><li>Congestive cardiac failure.</li><li>Chronic liver disease.</li><li>Protein-energy malnutrition.</li></ul></li><li><b>Confirmation of nephrotic syndrome:</b> Please see above.</li><li><b>3 complications of nephrotic syndrome:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>4 important causes of anasarca:</b><ul><li>Nephrotic syndrome.</li><li>Congestive cardiac failure.</li><li>Chronic liver disease.</li><li>Protein-energy malnutrition.</li></ul></li><li><b>Confirmation of nephrotic syndrome:</b> <a data-see=\"p1-c08-0077\" href=\"#\">See the answer: What are the complications of nephrotic syndrome?</a></li><li><b>3 complications of nephrotic syndrome:</b> <a data-see=\"p1-c08-0077\" href=\"#\">See the answer: What are the complications of nephrotic syndrome?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-nephrotic-syndrome"
@@ -1159,7 +1265,7 @@
       "Write down the treatment of hyperkalaemia with ARF.",
       "How will you manage a case of post-diarrhoeal ARF?"
      ],
-     "a": "<p>Management of AKI / established ARF:</p>\n<p><b>Clinical features of established acute renal failure:</b></p>\n<ul><li><b>Reduction in urine volume:</b><ul><li>Oliguria</li><li>Anuria</li></ul></li><li><b>Features of water, electrolyte &amp; acid base disturbance:</b> <i>e.g.</i> Hyperkalaemia, metabolic acidosis, hyponatraemia, hypocalcaemia.</li><li><b>Other features:</b><ul><li>Uraemic features such as anorexia, nausea, vomiting followed by drowsiness, apathy, confusion, muscle twitching, hiccoughs, fits and coma.</li><li>Increased respiratory rate.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Blood urea and serum creatinine.</li><li>Serum electrolytes.</li><li>Urinalysis.</li><li>Full blood count and clotting screen.</li><li>Serum albumin.</li><li>C-reactive protein – High CRP may indicate sepsis or inflammatory disease.</li><li>Renal ultrasound.</li><li><b>Cultures:</b> Blood, urine, wounds <i>etc.</i></li><li>Chest X-ray.</li><li><b>ECG:</b> Change in hyperkalaemia, pericarditis.</li><li>Other specific investigations according to appropriate clinical background. Treatment:</li><li>Fluid balance.</li><li>Treatment of electrolyte imbalance.</li><li><b>Correction of acidosis:</b> With sodium bicarbonate.</li><li><b>Discontinuation of any nephrotoxic drug:</b> <i>e.g.</i> NSAIDs, ACE inhibitors.</li><li>Addressing and treatment of underlying cause of AKI.</li><li>Adequate nutritional support.</li><li>In case of urinary tract obstruction, drain lower or upper urinary tract as necessary.</li><li><b>Infection control:</b> Broad spectrum antibiotic.</li><li><b>Renal replacement therapy:</b> If indicated.</li></ul>\n\n<ul><li>What are the possible causes of acute kidney injury (AK) in this patient?</li><li>How will you manage his hyperkalaemia?</li></ul>\n\n<ul><li><b>Possible causes of AKI:</b> Please see above.</li><li><b>Management of hyperkalaemia:</b> Please see in the chapter- Clinical Biochemistry &amp; Metabolism.</li></ul>",
+     "a": "<p>Management of AKI / established ARF:</p>\n<p><b>Clinical features of established acute renal failure:</b></p>\n<ul><li><b>Reduction in urine volume:</b><ul><li>Oliguria</li><li>Anuria</li></ul></li><li><b>Features of water, electrolyte &amp; acid base disturbance:</b> <i>e.g.</i> Hyperkalaemia, metabolic acidosis, hyponatraemia, hypocalcaemia.</li><li><b>Other features:</b><ul><li>Uraemic features such as anorexia, nausea, vomiting followed by drowsiness, apathy, confusion, muscle twitching, hiccoughs, fits and coma.</li><li>Increased respiratory rate.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Blood urea and serum creatinine.</li><li>Serum electrolytes.</li><li>Urinalysis.</li><li>Full blood count and clotting screen.</li><li>Serum albumin.</li><li>C-reactive protein – High CRP may indicate sepsis or inflammatory disease.</li><li>Renal ultrasound.</li><li><b>Cultures:</b> Blood, urine, wounds <i>etc.</i></li><li>Chest X-ray.</li><li><b>ECG:</b> Change in hyperkalaemia, pericarditis.</li><li>Other specific investigations according to appropriate clinical background. Treatment:</li><li>Fluid balance.</li><li>Treatment of electrolyte imbalance.</li><li><b>Correction of acidosis:</b> With sodium bicarbonate.</li><li><b>Discontinuation of any nephrotoxic drug:</b> <i>e.g.</i> NSAIDs, ACE inhibitors.</li><li>Addressing and treatment of underlying cause of AKI.</li><li>Adequate nutritional support.</li><li>In case of urinary tract obstruction, drain lower or upper urinary tract as necessary.</li><li><b>Infection control:</b> Broad spectrum antibiotic.</li><li><b>Renal replacement therapy:</b> If indicated.</li></ul>\n\n<ul><li>What are the possible causes of acute kidney injury (AK) in this patient?</li><li>How will you manage his hyperkalaemia?</li></ul>\n\n<ul><li><b>Possible causes of AKI:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management of hyperkalaemia:</b> Please see in the chapter- Clinical Biochemistry &amp; Metabolism.</li></ul>",
      "tags": [
       "DU",
       "14J",
@@ -1172,9 +1278,12 @@
     {
      "id": "p1-c08-0096",
      "q": [
-      "A 40-year-old female admitted to your hospital with diarrhoea and vomiting for 03 days. She has also history of scanty micturition, 50 ml in last 12 hours. On examination, BP-80/50 mm of Hg and pulse-120 beats/min."
+      "A 40-year-old female admitted to your hospital with diarrhoea and vomiting for 03 days. She has also history of scanty micturition, 50 ml in last 12 hours. On examination, BP-80/50 mm of Hg and pulse-120 beats/min.",
+      "What is most likely diagnosis?",
+      "Mention 04 investigations that will help you to manage the case.",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is most likely diagnosis?</li><li>Mention 04 investigations that will help you to manage the case.</li><li>How will you manage the case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> AKI.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> AKI.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0095\" href=\"#\">See the answer: Write down the principles of management of AKI.</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0095\" href=\"#\">See the answer: Write down the principles of management of AKI.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1183,9 +1292,12 @@
     {
      "id": "p1-c08-0097",
      "q": [
-      "A 40-year-old lady of presented with recurrent diarrhoea and vomiting for three days. She has no urine output since last 12 hours."
+      "A 40-year-old lady of presented with recurrent diarrhoea and vomiting for three days. She has no urine output since last 12 hours.",
+      "What is your possible diagnosis?",
+      "What important physical findings will you search?",
+      "How will you investigate and treat this patient?"
      ],
-     "a": "<ul><li>What is your possible diagnosis?</li><li>What important physical findings will you search?</li><li>How will you investigate and treat this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> AKI due to fluid loss from acute gastroenteritis.</li><li><b>Important physical findings:</b> Please see above.</li><li><b>Investigations and treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> AKI due to fluid loss from acute gastroenteritis.</li><li><b>Important physical findings:</b> <a data-see=\"p1-c08-0099\" href=\"#\">See the answer: A 40-years-old lady presented with recurrent diarrhoea and vomiting for three d…</a></li><li><b>Investigations and treatment:</b> <a data-see=\"p1-c08-0096\" href=\"#\">See the answer: A 40-year-old female admitted to your hospital with diarrhoea and vomiting for…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1194,9 +1306,12 @@
     {
      "id": "p1-c08-0098",
      "q": [
-      "A 30-year-old male comes with H/O diarrhoea for last 2 days with confusion, lethargy and recurrent seizure. His creatinine is 2.1 mg/dl, Na+ - 123 mmol/L, K+ - 6.5 mmol/L, Cl- - 105 mmol/L, HCO3- - 28 mmol/L."
+      "A 30-year-old male comes with H/O diarrhoea for last 2 days with confusion, lethargy and recurrent seizure. His creatinine is 2.1 mg/dl, Na+ - 123 mmol/L, K+ - 6.5 mmol/L, Cl- - 105 mmol/L, HCO3- - 28 mmol/L.",
+      "What is your clinical diagnosis?",
+      "How will you assess this patient clinically?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you assess this patient clinically?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute kidney injury with hyponatraemia and hyperkalaemia.</li><li><b>Clinical assessment:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute kidney injury with hyponatraemia and hyperkalaemia.</li><li><b>Clinical assessment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0088\" href=\"#\">See the answer: A 55 year old female presents with acute onset of facial and ankle swelling. He…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1205,9 +1320,12 @@
     {
      "id": "p1-c08-0099",
      "q": [
-      "A 40-years-old lady presented with recurrent diarrhoea and vomiting for three days. She has no urine output since last twelve hours."
+      "A 40-years-old lady presented with recurrent diarrhoea and vomiting for three days. She has no urine output since last twelve hours.",
+      "What is your possible diagnosis?",
+      "What important physical findings will you search?",
+      "How will you investigate and treat this patient?"
      ],
-     "a": "<ul><li>What is your possible diagnosis?</li><li>What important physical findings will you search?</li><li>How will you investigate and treat this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute kidney injury (AKI).</li><li><b>Important physical findings:</b> Please see above.</li><li><b>Investigations and treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute kidney injury (AKI).</li><li><b>Important physical findings:</b> <a data-see=\"p1-c08-0097\" href=\"#\">See the answer: A 40-year-old lady of presented with recurrent diarrhoea and vomiting for three…</a></li><li><b>Investigations and treatment:</b> <a data-see=\"p1-c08-0096\" href=\"#\">See the answer: A 40-year-old female admitted to your hospital with diarrhoea and vomiting for…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1216,9 +1334,11 @@
     {
      "id": "p1-c08-0100",
      "q": [
-      "A 35 years old lady admitted with history of taking NSAID for headache followed by reduced urine output with leg and facial swelling. Investigations revealed serum creatinine 2.4 mg/dl, K+ 6.8 mmol/L."
+      "A 35 years old lady admitted with history of taking NSAID for headache followed by reduced urine output with leg and facial swelling. Investigations revealed serum creatinine 2.4 mg/dl, K+ 6.8 mmol/L.",
+      "What is the most likely diagnosis?",
+      "Write down the management of this case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down the management of this case.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute kidney injury (AKI) due to drug induced nephropathy.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Acute kidney injury (AKI) due to drug induced nephropathy.</li><li><b>Management:</b> <a data-see=\"p1-c08-0095\" href=\"#\">See the answer: Write down the principles of management of AKI.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1227,9 +1347,12 @@
     {
      "id": "p1-c08-0101",
      "q": [
-      "A 35 years old university lecturer came to you with the complaints of scanty micturition with swelling of face and leg for the last 48 hours. He is taking NSAIDs for his dental pain for the last 7 days. On investigation you found serum creatinine- 4.5 mg/dl, serum electrolytes- Na+ 130 mmol/L, K+ 6.5 mmol/L, Cl- 90 mmol/L, HCO3- 14 mmol/L."
+      "A 35 years old university lecturer came to you with the complaints of scanty micturition with swelling of face and leg for the last 48 hours. He is taking NSAIDs for his dental pain for the last 7 days. On investigation you found serum creatinine- 4.5 mg/dl, serum electrolytes- Na+ 130 mmol/L, K+ 6.5 mmol/L, Cl- 90 mmol/L, HCO3- 14 mmol/L.",
+      "What is the likely diagnosis?",
+      "Mention 2 mechanisms of developing this condition in this patient.",
+      "Write 4 main basic principles of management of this patient."
      ],
-     "a": "<ul><li>What is the likely diagnosis?</li><li>Mention 2 mechanisms of developing this condition in this patient.</li><li>Write 4 main basic principles of management of this patient.</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> AKI with electrolyte imbalance with metabolic acidosis.</li><li><b>2 mechanisms:</b><ul><li>NSAID induced decreased glomerular perfusion pressure.</li><li>NSAID induced direct cytotoxicity of the glomerular epithelium.</li></ul></li><li><b>4 principles of management:</b><ul><li>Withdrawal of the offending drug.</li><li>Adequate hydration.</li><li>Correction of electrolyte imbalance.</li><li>Correction of metabolic acidosis.</li></ul></li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> AKI with electrolyte imbalance with metabolic acidosis.</li><li><b>2 mechanisms:</b><ul><li>NSAID induced decreased glomerular perfusion pressure.</li><li>NSAID induced direct cytotoxicity of the glomerular epithelium.</li></ul></li><li><b>4 principles of management:</b><ul><li>Withdrawal of the offending drug.</li><li>Adequate hydration.</li><li>Correction of electrolyte imbalance.</li><li>Correction of metabolic acidosis.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1238,9 +1361,11 @@
     {
      "id": "p1-c08-0102",
      "q": [
-      "A 30 year male admitted to hospital with cessation of micturition for 20 hours. He has H/O diarrhoea 5 days back."
+      "A 30 year male admitted to hospital with cessation of micturition for 20 hours. He has H/O diarrhoea 5 days back.",
+      "Write down the investigations.",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>Write down the investigations.</li><li>How will you treat him?</li></ul>\n\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Investigations:</b> <a data-see=\"p1-c08-0100\" href=\"#\">See the answer: A 35 years old lady admitted with history of taking NSAID for headache followed…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0095\" href=\"#\">See the answer: Write down the principles of management of AKI.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1249,9 +1374,11 @@
     {
      "id": "p1-c08-0103",
      "q": [
-      "A 50 year old patient presented with scanty urine for last 12 hours. He had been suffering from acute watery diarrhoea for last 2 days."
+      "A 50 year old patient presented with scanty urine for last 12 hours. He had been suffering from acute watery diarrhoea for last 2 days.",
+      "Give outline of management for this patient.",
+      "How would you follow up this case?"
      ],
-     "a": "<ul><li>Give outline of management for this patient.</li><li>How would you follow up this case?</li></ul>\n\n<ul><li><b>Management:</b><ul><li>Correction of fluid loss by IV cholera saline.</li><li>Control of diarrhea by appropriate antibiotic.</li><li>Treatment of complications, if any <i>e.g.</i> electrolytes imbalance, uraemia.</li></ul></li><li><b>Follow up:</b></li></ul>\n<p><b>Clinical:</b></p>\n<ul><li>State of hydration.</li><li>Pulse, blood pressure.</li><li>Urine output.</li><li><b>Biochemical:</b></li><li>Blood urea, serum creatinine.</li><li>Serum electrolytes.</li></ul>",
+     "a": "<ul><li><b>Management:</b><ul><li>Correction of fluid loss by IV cholera saline.</li><li>Control of diarrhea by appropriate antibiotic.</li><li>Treatment of complications, if any <i>e.g.</i> electrolytes imbalance, uraemia.</li></ul></li><li><b>Follow up:</b></li></ul>\n<p><b>Clinical:</b></p>\n<ul><li>State of hydration.</li><li>Pulse, blood pressure.</li><li>Urine output.</li><li><b>Biochemical:</b></li><li>Blood urea, serum creatinine.</li><li>Serum electrolytes.</li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1260,9 +1387,12 @@
     {
      "id": "p1-c08-0104",
      "q": [
-      "A 45-year-old previously healthy woman has reported to you with frequent loose motion and vomiting for 2 days and developed scanty urination for 24 hours. Her BP is 80/40 mm of Hg."
+      "A 45-year-old previously healthy woman has reported to you with frequent loose motion and vomiting for 2 days and developed scanty urination for 24 hours. Her BP is 80/40 mm of Hg.",
+      "What is your diagnosis?",
+      "How will you investigate her?",
+      "How you will treat her?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate her?</li><li>How you will treat her?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hypovolemic shock with AKI.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypovolemic shock with AKI.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0102\" href=\"#\">See the answer: A 30 year male admitted to hospital with cessation of micturition for 20 hours.…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0088\" href=\"#\">See the answer: A 55 year old female presents with acute onset of facial and ankle swelling. He…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1271,9 +1401,11 @@
     {
      "id": "p1-c08-0105",
      "q": [
-      "A 19 year old boy with a history of acute watery diarrhoea admitted into hospital due to abdominal distension and oliguria."
+      "A 19 year old boy with a history of acute watery diarrhoea admitted into hospital due to abdominal distension and oliguria.",
+      "What is your diagnosis?",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Diagnosis:</b> AKI with hypokalaemia.</li><li><b>Management:</b></li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Serum creatinine.</li><li>Blood urea.</li><li>Serum electrolytes.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Correction of fluid loss by IV cholera saline.</li><li>Correction of hypokalaemia by potassium supplementation.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> AKI with hypokalaemia.</li><li><b>Management:</b></li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Serum creatinine.</li><li>Blood urea.</li><li>Serum electrolytes.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Correction of fluid loss by IV cholera saline.</li><li>Correction of hypokalaemia by potassium supplementation.</li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1282,9 +1414,12 @@
     {
      "id": "p1-c08-0106",
      "q": [
-      "A 30 years male admitted to hospital with the complaints of absence of micturition for 20 hours and facial swelling following H/O diarrhoea 5 days back."
+      "A 30 years male admitted to hospital with the complaints of absence of micturition for 20 hours and facial swelling following H/O diarrhoea 5 days back.",
+      "What is the clinical diagnosis?",
+      "Write down the investigations with findings.",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What is the clinical diagnosis?</li><li>Write down the investigations with findings.</li><li>How will you treat the patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute kidney injury (AKI).</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute kidney injury (AKI).</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0102\" href=\"#\">See the answer: A 30 year male admitted to hospital with cessation of micturition for 20 hours.…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0095\" href=\"#\">See the answer: Write down the principles of management of AKI.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1304,9 +1439,12 @@
     {
      "id": "p1-c08-0108",
      "q": [
-      "A poor man came to this hospital with the complaints of frequent episodes of loose water stool for the last 2 days and vomiting for 1 day. On examination he was severely dehydrated, hypotensive and oliguric with serum creatinine level 3 mg/dl."
+      "A poor man came to this hospital with the complaints of frequent episodes of loose water stool for the last 2 days and vomiting for 1 day. On examination he was severely dehydrated, hypotensive and oliguric with serum creatinine level 3 mg/dl.",
+      "What complication he has developed now following such significant GI loss?",
+      "What is the expected change in his electrolytes and acid-base status?",
+      "Write down the indications of renal replacement therapy?"
      ],
-     "a": "<ul><li>What complication he has developed now following such significant GI loss?</li><li>What is the expected change in his electrolytes and acid-base status?</li><li>Write down the indications of renal replacement therapy?</li></ul>\n\n<ul><li><b>Complication developed:</b> AKI.</li><li><b>Expected electrolyte &amp; acid-base status:</b><ul><li>Hyponatraemia.</li><li>Hypokalaemia.</li><li>Hypomagnesaemia.</li><li>Metabolic acidosis – for diarrhoea.</li><li>Metabolic alkalosis – for vomiting.</li></ul></li><li><b>Indications of RRT:</b> Please see in respective topic.</li></ul>",
+     "a": "<ul><li><b>Complication developed:</b> AKI.</li><li><b>Expected electrolyte &amp; acid-base status:</b><ul><li>Hyponatraemia.</li><li>Hypokalaemia.</li><li>Hypomagnesaemia.</li><li>Metabolic acidosis – for diarrhoea.</li><li>Metabolic alkalosis – for vomiting.</li></ul></li><li><b>Indications of RRT:</b> Please see in respective topic.</li></ul>",
      "tags": [],
      "topics": [
       "P1-acute-kidney-injury-aki"
@@ -1539,9 +1677,11 @@
     {
      "id": "p1-c08-0124",
      "q": [
-      "A 35-year-old man who is a diagnosed case of chronic kidney disease presents with palpitation, easy fatigability and weakness. His haemoglobin level is 7.5 gm/dl and serum electrolytes reveal Na+ 142 meq/L, K+ 7.5 meq/L, Cl- 101 meq/L, HCO3- 14 meq/L."
+      "A 35-year-old man who is a diagnosed case of chronic kidney disease presents with palpitation, easy fatigability and weakness. His haemoglobin level is 7.5 gm/dl and serum electrolytes reveal Na+ 142 meq/L, K+ 7.5 meq/L, Cl- 101 meq/L, HCO3- 14 meq/L.",
+      "Write down immediate management to correct electrolyte imbalance in this case.",
+      "What are the possible causes of anaemia in this patient?"
      ],
-     "a": "<ul><li>Write down immediate management to correct electrolyte imbalance in this case.</li><li>What are the possible causes of anaemia in this patient?</li></ul>\n\n<ul><li><b>Management of hyperkalaemia:</b></li></ul>\n<table><thead><tr><th>Mechanism</th><th>Therapy</th></tr></thead><tbody><tr><td>Stabilization of the cell membrane potential</td><td>I/V calcium gluconate (10 ml of 10% solution) is to be given very slowly over 10-20 minutes.</td></tr></tbody></table>\n<p>Mechanism Therapy To shift K + into cells</p>\n<ul><li><b>Inhaled β2 agonist:</b> Nebulization with Salbutamol.</li><li><b>Glucose with Insulin:</b> 50 ml of 50% glucose with 5-10 IU Insulin-R (or 100 ml 25% glucose + Inj. Insulin-R 10 IU in Bangladesh).</li><li><b>Correction of acidosis:</b> I/V Sodium bicarbonate (100 ml of 8.4% solution).</li></ul>\n<p>To remove K + from body</p>\n<ul><li>Intravenous furosemide and normal saline.</li><li>Ion-exchange resin (<i>e.g.</i> Resonium) orally or rectally.</li><li>Dialysis.</li><li><b>Causes of anaemia in CKD:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Management of hyperkalaemia:</b></li></ul>\n<table><thead><tr><th>Mechanism</th><th>Therapy</th></tr></thead><tbody><tr><td>Stabilization of the cell membrane potential</td><td>I/V calcium gluconate (10 ml of 10% solution) is to be given very slowly over 10-20 minutes.</td></tr></tbody></table>\n<p>Mechanism Therapy To shift K + into cells</p>\n<ul><li><b>Inhaled β2 agonist:</b> Nebulization with Salbutamol.</li><li><b>Glucose with Insulin:</b> 50 ml of 50% glucose with 5-10 IU Insulin-R (or 100 ml 25% glucose + Inj. Insulin-R 10 IU in Bangladesh).</li><li><b>Correction of acidosis:</b> I/V Sodium bicarbonate (100 ml of 8.4% solution).</li></ul>\n<p>To remove K + from body</p>\n<ul><li>Intravenous furosemide and normal saline.</li><li>Ion-exchange resin (<i>e.g.</i> Resonium) orally or rectally.</li><li>Dialysis.</li><li><b>Causes of anaemia in CKD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "24M"
@@ -1553,20 +1693,26 @@
     {
      "id": "p1-c08-0125",
      "q": [
-      "A 40 years man presented with chronic kidney disease (CKD)."
+      "A 40 years man presented with chronic kidney disease (CKD).",
+      "Enumerate the cause of CKD?",
+      "How will you treat anemia in CKD patient?"
      ],
-     "a": "<ul><li>Enumerate the cause of CKD?</li><li>How will you treat anemia in CKD patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Management of hyperkalaemia:</b></li></ul>\n<table><thead><tr><th>Mechanism</th><th>Therapy</th></tr></thead><tbody><tr><td>Stabilization of the cell membrane potential</td><td>I/V calcium gluconate (10 ml of 10% solution) is to be given very slowly over 10-20 minutes.</td></tr></tbody></table>\n<p>Mechanism Therapy To shift K + into cells</p>\n<ul><li><b>Inhaled β2 agonist:</b> Nebulization with Salbutamol.</li><li><b>Glucose with Insulin:</b> 50 ml of 50% glucose with 5-10 IU Insulin-R (or 100 ml 25% glucose + Inj. Insulin-R 10 IU in Bangladesh).</li><li><b>Correction of acidosis:</b> I/V Sodium bicarbonate (100 ml of 8.4% solution).</li></ul>\n<p>To remove K + from body</p>\n<ul><li>Intravenous furosemide and normal saline.</li><li>Ion-exchange resin (<i>e.g.</i> Resonium) orally or rectally.</li><li>Dialysis.</li><li><b>Causes of anaemia in CKD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
-     ]
+     ],
+     "see": "p1-c08-0124"
     },
     {
      "id": "p1-c08-0126",
      "q": [
-      "A 54-year-old businessman presents with increased frequency of micturition at night for two months. He is diabetic for 14 years. His blood pressure is 160/90 mm Hg, urinary protein +, serum creatinine: 2.8 mg/dl."
+      "A 54-year-old businessman presents with increased frequency of micturition at night for two months. He is diabetic for 14 years. His blood pressure is 160/90 mm Hg, urinary protein +, serum creatinine: 2.8 mg/dl.",
+      "What are the other findings you will look for during history and examination?",
+      "How will you further investigate him?",
+      "Give an outline of management for him."
      ],
-     "a": "<ul><li>What are the other findings you will look for during history and examination?</li><li>How will you further investigate him?</li><li>Give an outline of management for him.</li></ul>\n\n<p>According to this clinical scenario, most likely diagnosis is CKD.</p>\n<ul><li><b>History and examination:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, most likely diagnosis is CKD.</p>\n<ul><li><b>History and examination:</b> <a data-see=\"p1-c08-0096\" href=\"#\">See the answer: A 40-year-old female admitted to your hospital with diarrhoea and vomiting for…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0113\" href=\"#\">See the answer: Write down a management plan of chronic kidney disease.</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0124\" href=\"#\">See the answer: A 35-year-old man who is a diagnosed case of chronic kidney disease presents wi…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1575,9 +1721,12 @@
     {
      "id": "p1-c08-0127",
      "q": [
-      "A 69-year-old lady has been suffering from chronic renal impairment for 6 years, presented with serum creatinine 10.8 mg/dl, which is higher than previous recordings."
+      "A 69-year-old lady has been suffering from chronic renal impairment for 6 years, presented with serum creatinine 10.8 mg/dl, which is higher than previous recordings.",
+      "How will you investigate the patient?",
+      "What will be the management of this patient?",
+      "What are the bone diseases the patient may develop?"
      ],
-     "a": "<ul><li>How will you investigate the patient?</li><li>What will be the management of this patient?</li><li>What are the bone diseases the patient may develop?</li></ul>\n\n<p>Investigations: Please see above.</p>\n<p><b>Management:</b> Please see above.</p>\n<p><b>Bone diseases:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Investigations: <a data-see=\"p1-c08-0113\" href=\"#\">See the answer: Write down a management plan of chronic kidney disease.</a></p>\n<p><b>Management:</b> <a data-see=\"p1-c08-0126\" href=\"#\">See the answer: A 54-year-old businessman presents with increased frequency of micturition at n…</a></p>\n<p><b>Bone diseases:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1586,9 +1735,12 @@
     {
      "id": "p1-c08-0128",
      "q": [
-      "A 60-years-old diabetic male presented with anorexia, lethargy with occasional vomiting and leg swelling for last 2 months. He is moderately anaemic & BP is 190/110 mmHg."
+      "A 60-years-old diabetic male presented with anorexia, lethargy with occasional vomiting and leg swelling for last 2 months. He is moderately anaemic & BP is 190/110 mmHg.",
+      "What is the most likely diagnosis?",
+      "Write 4 important investigations for confirming your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write 4 important investigations for confirming your diagnosis.</li><li>How will you treat this patient?</li></ul>\n<p>A n s w e r a) M o s t lik ely dia g n o sis: C h r o nic kid n e y dis e a s e.</p>",
+     "a": "<p>A n s w e r a) M o s t lik ely dia g n o sis: C h r o nic kid n e y dis e a s e.</p>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1597,9 +1749,11 @@
     {
      "id": "p1-c08-0129",
      "q": [
-      "A 40-year-old lady presented with anaemia, hypertension and bilateral small kidney in ultrasonography."
+      "A 40-year-old lady presented with anaemia, hypertension and bilateral small kidney in ultrasonography.",
+      "What is your diagnosis? How will you investigate her?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis? How will you investigate her?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0128\" href=\"#\">See the answer: A 60-years-old diabetic male presented with anorexia, lethargy with occasional…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypertension",
@@ -1609,9 +1763,12 @@
     {
      "id": "p1-c08-0130",
      "q": [
-      "A 50-years old diabetic and hypertensive man presented with anaemia, oedema and pigmented skin. His serum creatinine is 4.5 mg/dl."
+      "A 50-years old diabetic and hypertensive man presented with anaemia, oedema and pigmented skin. His serum creatinine is 4.5 mg/dl.",
+      "What is the most likely diagnosis?",
+      "What other complications the patient may develop?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What other complications the patient may develop?</li><li>How will you investigate him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>Other complications:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>Other complications:</b> <a data-see=\"p1-c08-0090\" href=\"#\">See the answer: A young man presented with anasarca.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c08-0128\" href=\"#\">See the answer: A 60-years-old diabetic male presented with anorexia, lethargy with occasional…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -1621,9 +1778,12 @@
     {
      "id": "p1-c08-0131",
      "q": [
-      "A 60 year old diabetic and hypertensive man presented with anaemia, leg oedema and pigmented skin. His S. creatinine is 3.5 mg/dl."
+      "A 60 year old diabetic and hypertensive man presented with anaemia, leg oedema and pigmented skin. His S. creatinine is 3.5 mg/dl.",
+      "What is the most likely diagnosis?",
+      "What other complications may develop in such case?",
+      "How will you investigate and treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What other complications may develop in such case?</li><li>How will you investigate and treat him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>Complications:</b> Please see above.</li><li><b>Investigations &amp; treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>Complications:</b> <a data-see=\"p1-c08-0130\" href=\"#\">See the answer: A 50-years old diabetic and hypertensive man presented with anaemia, oedema and…</a></li><li><b>Investigations &amp; treatment:</b> <a data-see=\"p1-c08-0128\" href=\"#\">See the answer: A 60-years-old diabetic male presented with anorexia, lethargy with occasional…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -1633,9 +1793,13 @@
     {
      "id": "p1-c08-0132",
      "q": [
-      "A 21-year-old man has puffy face, pallor, hypertension and persistently raised serum creatinine level for the last 2 years. His GFR is 52 ml/min. His abdominal ultrasound shows bilateral small kidneys, raised renal cortical echogenicity with poor cortico-medullary differentiation."
+      "A 21-year-old man has puffy face, pallor, hypertension and persistently raised serum creatinine level for the last 2 years. His GFR is 52 ml/min. His abdominal ultrasound shows bilateral small kidneys, raised renal cortical echogenicity with poor cortico-medullary differentiation.",
+      "What type of renal disease is he suffering from?",
+      "What stage of the disease is he in?",
+      "What biochemical abnormalities he is likely to have?",
+      "Outline his management."
      ],
-     "a": "<ul><li>What type of renal disease is he suffering from?</li><li>What stage of the disease is he in?</li><li>What biochemical abnormalities he is likely to have?</li><li>Outline his management.</li></ul>\n\n<ul><li><b>Type of renal disease:</b> CKD.</li><li><b>Stage:</b> 3A.</li><li><b>Biochemical abnormalities:</b><ul><li>Low calcium, high phosphate, high PTH.</li><li>Hyperkalaemia.</li><li>High serum urea and uric acid levels.</li><li>Low serum bicarbonate level (metabolic acidosis).</li></ul></li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Type of renal disease:</b> CKD.</li><li><b>Stage:</b> 3A.</li><li><b>Biochemical abnormalities:</b><ul><li>Low calcium, high phosphate, high PTH.</li><li>Hyperkalaemia.</li><li>High serum urea and uric acid levels.</li><li>Low serum bicarbonate level (metabolic acidosis).</li></ul></li><li><b>Management:</b> <a data-see=\"p1-c08-0127\" href=\"#\">See the answer: A 69-year-old lady has been suffering from chronic renal impairment for 6 years…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypertension",
@@ -1645,9 +1809,12 @@
     {
      "id": "p1-c08-0133",
      "q": [
-      "A 50-year-old diabetic male presented with generalized weakness. On examination he has anaemia with high BP."
+      "A 50-year-old diabetic male presented with generalized weakness. On examination he has anaemia with high BP.",
+      "What is the most likely diagnosis?",
+      "How will you investigate him?",
+      "Write down the plan of management of such a case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate him?</li><li>Write down the plan of management of such a case.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CKD.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CKD.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0128\" href=\"#\">See the answer: A 60-years-old diabetic male presented with anorexia, lethargy with occasional…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0132\" href=\"#\">See the answer: A 21-year-old man has puffy face, pallor, hypertension and persistently raised…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1658,7 +1825,7 @@
      "q": [
       "A 60 years old hypertensive and diabetic patient came to you with the complaints of anorexia, nausea, generalized weakness, swelling of body and scanty micturition for the last 5 months. On examination of the patient you found puffy facies, moderate anaemia, BP- 180/110 mmHg, oedema ++ and leuconychia. On investigations, urine RME- Protein +++, serum creatinine- 8.5 mg/dl and serum electrolytes- Na+ - 135 mmol/L, K+ - 7.2 mmol/L and HCO3− 12 mmol/L."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention 4 important causes of his anaemia.</li><li>Suggest 4 important drug therapies for the control of hyperkalaemia of this patient. Answer</li><li><b>Most likely diagnosis:</b> CKD.</li><li><b>Causes of anaemia in CKD:</b> Please see above.</li><li><b>4 drug therapies for hyperkalaemia:</b><ul><li>β2 agonists <i>e.g.</i> salbutamol.</li><li>Insulin with glucose.</li><li>Frusemide.</li><li>Potassium binding resin.</li></ul></li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention 4 important causes of his anaemia.</li><li>Suggest 4 important drug therapies for the control of hyperkalaemia of this patient. Answer</li><li><b>Most likely diagnosis:</b> CKD.</li><li><b>Causes of anaemia in CKD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>4 drug therapies for hyperkalaemia:</b><ul><li>β2 agonists <i>e.g.</i> salbutamol.</li><li>Insulin with glucose.</li><li>Frusemide.</li><li>Potassium binding resin.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -1668,9 +1835,12 @@
     {
      "id": "p1-c08-0135",
      "q": [
-      "A 60 years old male, diabetic, presented with anorexia, lethargy with occasional vomiting and leg swelling for 2 months. He is moderately anaemic, BP 190/110 mmHg."
+      "A 60 years old male, diabetic, presented with anorexia, lethargy with occasional vomiting and leg swelling for 2 months. He is moderately anaemic, BP 190/110 mmHg.",
+      "What is your provisional diagnosis?",
+      "Write four important investigations for confirming your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write four important investigations for confirming your diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> CKD.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> CKD.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0134\" href=\"#\">See the answer: A 60 years old hypertensive and diabetic patient came to you with the complaint…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0113\" href=\"#\">See the answer: Write down a management plan of chronic kidney disease.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1679,9 +1849,11 @@
     {
      "id": "p1-c08-0136",
      "q": [
-      "A 50 year old man presented with lethargy, anorexia and pruritus for 3 months. On examination he is anaemic, BP was 180/100 mmHg and his S. creatinine was 4.5 mg/dl."
+      "A 50 year old man presented with lethargy, anorexia and pruritus for 3 months. On examination he is anaemic, BP was 180/100 mmHg and his S. creatinine was 4.5 mg/dl.",
+      "What is your diagnosis? Name 4 important causes for this condition.",
+      "Give principle of management of this case."
      ],
-     "a": "<ul><li>What is your diagnosis? Name 4 important causes for this condition.</li><li>Give principle of management of this case.</li></ul>\n\n<ul><li><b>Diagnosis:</b> CKD.</li></ul>\n<p><b>) 4 important causes:</b> Please see above.</p>\n<ul><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CKD.</li></ul>\n<p><b>) 4 important causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Management:</b> <a data-see=\"p1-c08-0133\" href=\"#\">See the answer: A 50-year-old diabetic male presented with generalized weakness. On examination…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1690,9 +1862,12 @@
     {
      "id": "p1-c08-0137",
      "q": [
-      "A 55-year-old man was admitted in hospital with the complaints of nausea, vomiting and weakness for last 03 months. His BP is 180/110 mm of Hg and S. Creatinine is 4.2 mg/dl."
+      "A 55-year-old man was admitted in hospital with the complaints of nausea, vomiting and weakness for last 03 months. His BP is 180/110 mm of Hg and S. Creatinine is 4.2 mg/dl.",
+      "What is your clinical diagnosis?",
+      "How will you assess him?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you assess him?</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> CKD.</li><li><b>Assessment:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> CKD.</li><li><b>Assessment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c08-0136\" href=\"#\">See the answer: A 50 year old man presented with lethargy, anorexia and pruritus for 3 months.…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1701,9 +1876,11 @@
     {
      "id": "p1-c08-0138",
      "q": [
-      "A 50 years old female patient diabetic for 15 years presented with anorexia, oedema. On examination she is severely anaemic and BP was 180/105 mmHg."
+      "A 50 years old female patient diabetic for 15 years presented with anorexia, oedema. On examination she is severely anaemic and BP was 180/105 mmHg.",
+      "What is your diagnosis?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CKD.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CKD.</li><li><b>Management:</b> <a data-see=\"p1-c08-0136\" href=\"#\">See the answer: A 50 year old man presented with lethargy, anorexia and pruritus for 3 months.…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -1713,9 +1890,11 @@
     {
      "id": "p1-c08-0139",
      "q": [
-      "A 55 years old male presented with weakness and anorexia. On examination he is anaemic, BP 200/110 mmHg, S. creatinine is 7 mg/dl."
+      "A 55 years old male presented with weakness and anorexia. On examination he is anaemic, BP 200/110 mmHg, S. creatinine is 7 mg/dl.",
+      "Discuss the underlying causes of anaemia in this patient.",
+      "Describe the treatment of anaemia of this patient."
      ],
-     "a": "<ul><li>Discuss the underlying causes of anaemia in this patient.</li><li>Describe the treatment of anaemia of this patient.</li></ul>\n\n<p>According to above mentioned clinical scenario, the most likely diagnosis is CKD.</p>\n<ul><li><b>Causes of anaemia in this patient:</b> Please see above.</li><li><b>Treatmet of anaemia in this patient:</b> Please see above.</li></ul>",
+     "a": "<p>According to above mentioned clinical scenario, the most likely diagnosis is CKD.</p>\n<ul><li><b>Causes of anaemia in this patient:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatmet of anaemia in this patient:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1724,9 +1903,11 @@
     {
      "id": "p1-c08-0140",
      "q": [
-      "A 50-year-old diabetic patient presented with severe anaemia, hypertension and pedal edema."
+      "A 50-year-old diabetic patient presented with severe anaemia, hypertension and pedal edema.",
+      "What is the most likely diagnosis and how do you confirm the diagnosis?",
+      "Enumerate the treatment options."
      ],
-     "a": "<ul><li>What is the most likely diagnosis and how do you confirm the diagnosis?</li><li>Enumerate the treatment options.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CKD.</li></ul>\n<p><b>Confirmation:</b> Please see above (investigations).</p>\n<ul><li><b>Treatment options:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CKD.</li></ul>\n<p><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>(investigations).</p>\n<ul><li><b>Treatment options:</b> <a data-see=\"p1-c08-0015\" href=\"#\">See the answer: A 60 years old lady presented with urinary incontinence for last 3 months.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypertension",
@@ -1736,9 +1917,12 @@
     {
      "id": "p1-c08-0141",
      "q": [
-      "A patient aged 40 years presented with anaemia & HTN."
+      "A patient aged 40 years presented with anaemia & HTN.",
+      "What is your provisional diagnosis?",
+      "Name 4 underlying causes of this condition.",
+      "Name 4 causes of anaemia in this case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name 4 underlying causes of this condition.</li><li>Name 4 causes of anaemia in this case.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>4 underlying causes:</b> Please see above.</li><li><b>4 causes of anaemia in CKD:</b> Please see above.</li><li>What is your diagnosis?</li><li>What other history and investigations to be done to reach the aetiology of this disease? Answer</li><li><b>Diagnosis:</b> CKD.</li><li><b>Other history &amp; investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Chronic kidney disease (CKD).</li><li><b>4 underlying causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>4 causes of anaemia in CKD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li>What is your diagnosis?</li><li>What other history and investigations to be done to reach the aetiology of this disease? Answer</li><li><b>Diagnosis:</b> CKD.</li><li><b>Other history &amp; investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1747,9 +1931,12 @@
     {
      "id": "p1-c08-0142",
      "q": [
-      "A 30 year old male who was diagnosed as chronic kidney disease one year back presented with palpitation, easy fatigability and weakness. His haemoglobin level was 7.5 gm/dl and serum electrolytes revealed Na+ 142 meq/L, K+ 7.5 meq/L, Cl- 101 meq/L, HCO3- 14 meq/L."
+      "A 30 year old male who was diagnosed as chronic kidney disease one year back presented with palpitation, easy fatigability and weakness. His haemoglobin level was 7.5 gm/dl and serum electrolytes revealed Na+ 142 meq/L, K+ 7.5 meq/L, Cl- 101 meq/L, HCO3- 14 meq/L.",
+      "Write down immediate management for him.",
+      "What are the possible causes of anaemia of this patient?",
+      "Mention indications of renal replacement therapy of such patient."
      ],
-     "a": "<ul><li>Write down immediate management for him.</li><li>What are the possible causes of anaemia of this patient?</li><li>Mention indications of renal replacement therapy of such patient.</li></ul>\n\n<ul><li><b>Immediate management:</b><ul><li><b>Treatment of hyperkalaemia:</b></li><li>&gt; IV 10% 10 ml Ca-gluconate over 10 minutes.</li><li>&gt; Nebulization with salbutamol solution.</li><li>&gt; IV insulin with dextrose solution.</li><li>&gt; Potassium binding resin.</li><li><b>Treatment of acidosis:</b> IV sodium bicarbonate solution.</li><li><b>Correction of anaemia:</b> Blood transfusion.</li></ul></li><li><b>Causes of anaemia in CKD:</b> Please see above.</li><li><b>Indications of renal replacement therapy:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Immediate management:</b><ul><li><b>Treatment of hyperkalaemia:</b></li><li>&gt; IV 10% 10 ml Ca-gluconate over 10 minutes.</li><li>&gt; Nebulization with salbutamol solution.</li><li>&gt; IV insulin with dextrose solution.</li><li>&gt; Potassium binding resin.</li><li><b>Treatment of acidosis:</b> IV sodium bicarbonate solution.</li><li><b>Correction of anaemia:</b> Blood transfusion.</li></ul></li><li><b>Causes of anaemia in CKD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Indications of renal replacement therapy:</b> <a data-see=\"p1-c08-0108\" href=\"#\">See the answer: A poor man came to this hospital with the complaints of frequent episodes of lo…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1758,9 +1945,12 @@
     {
      "id": "p1-c08-0143",
      "q": [
-      "A 60-year-old diabetic and hypertensive man presented with anaemia, leg oedema and pigmented skin. His S. creatinine is 3.5 mg/dl."
+      "A 60-year-old diabetic and hypertensive man presented with anaemia, leg oedema and pigmented skin. His S. creatinine is 3.5 mg/dl.",
+      "What is the most likely diagnosis?",
+      "What other complications may be developed in such a case?",
+      "How will you investigate and treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What other complications may be developed in such a case?</li><li>How will you investigate and treat him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CKD.</li><li><b>Complications of CKD:</b> Please see above.</li><li><b>Investigations and treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CKD.</li><li><b>Complications of CKD:</b> <a data-see=\"p1-c08-0131\" href=\"#\">See the answer: A 60 year old diabetic and hypertensive man presented with anaemia, leg oedema…</a></li><li><b>Investigations and treatment:</b> <a data-see=\"p1-c08-0140\" href=\"#\">See the answer: A 50-year-old diabetic patient presented with severe anaemia, hypertension and…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -1770,9 +1960,12 @@
     {
      "id": "p1-c08-0144",
      "q": [
-      "A 55 years diabetic male presented with anorexia, nausea, vomiting and tiredness for last 2 months. On examination he is moderately anaemic & blood pressure is 190/100 mmHg."
+      "A 55 years diabetic male presented with anorexia, nausea, vomiting and tiredness for last 2 months. On examination he is moderately anaemic & blood pressure is 190/100 mmHg.",
+      "What is the most likely diagnosis?",
+      "Mention 4 important investigations and findings.",
+      "Give an outline of management of your diagnosis."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention 4 important investigations and findings.</li><li>Give an outline of management of your diagnosis.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease.</li><li><b>4 important investigations with findings:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease.</li><li><b>4 important investigations with findings:</b> <a data-see=\"p1-c08-0085\" href=\"#\">See the answer: An 18 years old boy presented with generalized swelling for 2 weeks. On examina…</a></li><li><b>Management:</b> <a data-see=\"p1-c08-0142\" href=\"#\">See the answer: A 30 year old male who was diagnosed as chronic kidney disease one year back pr…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-chronic-kidney-disease-ckd"
@@ -1781,9 +1974,12 @@
     {
      "id": "p1-c08-0145",
      "q": [
-      "A 55 years old hypertensive man presented with anorexia, nausea and vomiting. On examination, his BP is 180/110 mmHg, severely anaemic and oedematous."
+      "A 55 years old hypertensive man presented with anorexia, nausea and vomiting. On examination, his BP is 180/110 mmHg, severely anaemic and oedematous.",
+      "What is the most likely diagnosis?",
+      "How will you investigate the case with reasoning?",
+      "Mention the principles of management of such case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate the case with reasoning?</li><li>Mention the principles of management of such case.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease.</li><li><b>Investigations:</b> Please see above.</li><li><b>Principles of management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease.</li><li><b>Investigations:</b> <a data-see=\"p1-c08-0144\" href=\"#\">See the answer: A 55 years diabetic male presented with anorexia, nausea, vomiting and tirednes…</a></li><li><b>Principles of management:</b> <a data-see=\"p1-c08-0144\" href=\"#\">See the answer: A 55 years diabetic male presented with anorexia, nausea, vomiting and tirednes…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -1793,9 +1989,12 @@
     {
      "id": "p1-c08-0146",
      "q": [
-      "A 65 years old female patient is suffering from diabetes mellitus, pruritus, loss of appetite, nausea and vomiting for few weeks. On physical examination, she is found anaemic and hypertensive."
+      "A 65 years old female patient is suffering from diabetes mellitus, pruritus, loss of appetite, nausea and vomiting for few weeks. On physical examination, she is found anaemic and hypertensive.",
+      "What is the most likely diagnosis?",
+      "Mention biochemical investigations needed for the patient with expected result.",
+      "What are the causes of anaemia here?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention biochemical investigations needed for the patient with expected result.</li><li>What are the causes of anaemia here?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease.</li><li><b>Biochemical investigations:</b> Please see above.</li><li><b>Causes of anaemia in CKD:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Chronic kidney disease.</li><li><b>Biochemical investigations:</b> <a data-see=\"p1-c08-0132\" href=\"#\">See the answer: A 21-year-old man has puffy face, pallor, hypertension and persistently raised…</a></li><li><b>Causes of anaemia in CKD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-diabetes-mellitus",
@@ -1805,9 +2004,11 @@
     {
      "id": "p1-c08-0147",
      "q": [
-      "A 60 year old male has presented with anaemia and hypertension. His serum creatinine level is 4 mg/dl."
+      "A 60 year old male has presented with anaemia and hypertension. His serum creatinine level is 4 mg/dl.",
+      "How will you investigate him?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>How will you investigate him?</li><li>How will you treat him?</li></ul>\n\n<ul><li><b>Investigations of CKD:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>\n<p>Uraemia &amp; Azotemia</p>",
+     "a": "<ul><li><b>Investigations of CKD:</b> <a data-see=\"p1-c08-0144\" href=\"#\">See the answer: A 55 years diabetic male presented with anorexia, nausea, vomiting and tirednes…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c08-0140\" href=\"#\">See the answer: A 50-year-old diabetic patient presented with severe anaemia, hypertension and…</a></li></ul>\n<p>Uraemia &amp; Azotemia</p>",
      "tags": [
       "DU",
       "15Ju"
@@ -1885,9 +2086,12 @@
     {
      "id": "p1-c08-0153",
      "q": [
-      "A 45 year male presented with haematuria, frequency & dysuria. Urine microscopy shows 20-30 pus cell/hpd. Urine culture shows no growth of organism."
+      "A 45 year male presented with haematuria, frequency & dysuria. Urine microscopy shows 20-30 pus cell/hpd. Urine culture shows no growth of organism.",
+      "What is your possible diagnosis?",
+      "Write down the treatment of this case.",
+      "Write down major adverse reaction of drugs used to treat this condition."
      ],
-     "a": "<ul><li>What is your possible diagnosis?</li><li>Write down the treatment of this case.</li><li>Write down major adverse reaction of drugs used to treat this condition.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Renal tuberculosis.</li><li><b>Treatment:</b> Anti-TB drugs for 6 months.</li><li><b>Major adverse effects of anti-TB drugs:</b><ul><li><b>Isoniazid:</b> Peripheral neuropathy.</li><li><b>Rifampicin:</b> Hepatitis.</li><li><b>Pyrazinamide:</b> Hyperuricaemia → acute gouty arthritis.</li><li><b>Ethambutol:</b> Retro-bulbar neuritis.</li><li><b>Streptomycin:</b> Ototoxicity.</li></ul></li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Renal tuberculosis.</li><li><b>Treatment:</b> Anti-TB drugs for 6 months.</li><li><b>Major adverse effects of anti-TB drugs:</b><ul><li><b>Isoniazid:</b> Peripheral neuropathy.</li><li><b>Rifampicin:</b> Hepatitis.</li><li><b>Pyrazinamide:</b> Hyperuricaemia → acute gouty arthritis.</li><li><b>Ethambutol:</b> Retro-bulbar neuritis.</li><li><b>Streptomycin:</b> Ototoxicity.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-haematuria",
@@ -1911,18 +2115,25 @@
     {
      "id": "p1-c08-0155",
      "q": [
-      "A 28 year old lady presents with lump in her abdomen for 1 month. USG of her abdominal organs revealed multiple cysts in her both kidneys and liver."
+      "A 28 year old lady presents with lump in her abdomen for 1 month. USG of her abdominal organs revealed multiple cysts in her both kidneys and liver.",
+      "What is your diagnosis?",
+      "What is the confirmatory test for her diagnosis?",
+      "What are the clinical features you will look for?",
+      "What are the complications she may develop?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is the confirmatory test for her diagnosis?</li><li>What are the clinical features you will look for?</li><li>What are the complications she may develop?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Polycystic kidney and liver disease.</li><li><b>Confirmatory test:</b> MRI.</li><li><b>Clinical features:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Polycystic kidney and liver disease.</li><li><b>Confirmatory test:</b> MRI.</li><li><b>Clinical features:</b> <a data-see=\"p1-c08-0137\" href=\"#\">See the answer: A 55-year-old man was admitted in hospital with the complaints of nausea, vomit…</a></li><li><b>Complications:</b> <a data-see=\"p1-c08-0143\" href=\"#\">See the answer: A 60-year-old diabetic and hypertensive man presented with anaemia, leg oedema…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c08-0156",
      "q": [
-      "A 50 years old female presented with fatigue, anorexia and occasional vomiting for last 3 months. She is anaemic & BP 180/110 mmHg. She had bilateral ballotable kidneys."
+      "A 50 years old female presented with fatigue, anorexia and occasional vomiting for last 3 months. She is anaemic & BP 180/110 mmHg. She had bilateral ballotable kidneys.",
+      "What is your diagnosis?",
+      "What history and clinical examination you will do for diagnosis?",
+      "Write down the investigation with interpretation."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What history and clinical examination you will do for diagnosis?</li><li>Write down the investigation with interpretation.</li></ul>\n\n<ul><li><b>Diagnosis:</b> CKD due to adult polycystic kidney disease.</li><li><b>History and clinical examination:</b> Please see above.</li><li><b>Investigations with interpretation:</b><ul><li><b>Urine R/E:</b> Proteinuria, haematuria.</li><li><b>S. creatinine, blood urea:</b> Raised.</li><li><b>Serum electrolytes:</b> May be hyperkalaemia.</li><li><b>USG of whole abdomen:</b> Kidney size, cysts, loss of cortico-medullary differentiation.</li><li><b>CBC:</b> Normocytic normochromic anaemia.</li><li><b>Serum calcium, phosphate, PTH:</b> Increased phosphate and PTH, decreased serum calcium.</li></ul></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CKD due to adult polycystic kidney disease.</li><li><b>History and clinical examination:</b> <a data-see=\"p1-c08-0065\" href=\"#\">See the answer: A 26-year-old man presents with swelling of face and high coloured urine. He ha…</a></li><li><b>Investigations with interpretation:</b><ul><li><b>Urine R/E:</b> Proteinuria, haematuria.</li><li><b>S. creatinine, blood urea:</b> Raised.</li><li><b>Serum electrolytes:</b> May be hyperkalaemia.</li><li><b>USG of whole abdomen:</b> Kidney size, cysts, loss of cortico-medullary differentiation.</li><li><b>CBC:</b> Normocytic normochromic anaemia.</li><li><b>Serum calcium, phosphate, PTH:</b> Increased phosphate and PTH, decreased serum calcium.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     }

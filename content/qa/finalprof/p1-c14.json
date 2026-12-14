@@ -103,9 +103,11 @@
     {
      "id": "p1-c14-0008",
      "q": [
-      "A 40-year-old male presented with yellow coloration of eyes and urine for 10 days."
+      "A 40-year-old male presented with yellow coloration of eyes and urine for 10 days.",
+      "How history and physical examination will help you to reach a diagnosis?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>How history and physical examination will help you to reach a diagnosis?</li><li>How will you investigate him?</li></ul>\n\n<ul><li><b>History and physical examination:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>History and physical examination:</b> <a data-see=\"p1-c14-0039\" href=\"#\">See the answer: A 35 year old woman presents with generalized weakness, pallor and lump at the…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0034\" href=\"#\">See the answer: A 40-years-old man presented with fever and right upper abdominal pain for 5 da…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -116,7 +118,7 @@
      "q": [
       "A patient is suspected to have deep jaundice."
      ],
-     "a": "<ul><li>What may be the common causes?</li><li>What are the key history points to be noted in a patient with jaundice?</li><li>How will you investigate a patient with deep jaundice?</li></ul>\n\n<ul><li><b>Common causes of deep jaundice:</b><ul><li>Acute viral hepatitis.</li><li>Obstructive jaundice.</li></ul></li><li><b>History:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What may be the common causes?</li><li>What are the key history points to be noted in a patient with jaundice?</li><li>How will you investigate a patient with deep jaundice?</li></ul>\n\n<ul><li><b>Common causes of deep jaundice:</b><ul><li>Acute viral hepatitis.</li><li>Obstructive jaundice.</li></ul></li><li><b>History:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -125,9 +127,11 @@
     {
      "id": "p1-c14-0010",
      "q": [
-      "A 60 years old man presented with jaundice for 1 week."
+      "A 60 years old man presented with jaundice for 1 week.",
+      "What are the questions you are to ask to find out the cause?",
+      "How will you advise to manage him if he develops encephalopathy?"
      ],
-     "a": "<ul><li>What are the questions you are to ask to find out the cause?</li><li>How will you advise to manage him if he develops encephalopathy?</li></ul>\n\n<ul><li><b>Question to find out the cause:</b> Please see above.</li><li><b>Advise to manage in case of encephalopathy:</b> Please see below.</li></ul>",
+     "a": "<ul><li><b>Question to find out the cause:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Advise to manage in case of encephalopathy:</b> <a data-see=\"p1-c14-0068\" href=\"#\">See the answer: How will you manage a case of hepatic encephalopathy?</a></li></ul>",
      "tags": [
       "DU",
       "13Ju"
@@ -154,7 +158,7 @@
       "What are the causes of obstructive jaundice?",
       "Mention 4 important clinical features of obstructive jaundice."
      ],
-     "a": "<p>Causes of obstructive jaundice: Please see above.</p>\n<p><b>Clinical features of obstructive jaundice:</b></p>\n<ul><li><b>Early features:</b><ul><li>Jaundice</li><li>Dark urine</li><li>Pale stools</li><li>Pruritus</li></ul></li><li><b>Late features:</b><ul><li><b>Malabsorption (vitamins A, D, E, K):</b><ul><li>Weight loss ➤ Steatorrhoea ➤ Osteomalacia ➤ Bleeding tendency</li></ul></li><li><b>Xanthelasma and xanthomas C) Features of cholangitis:</b> Fever, rigors, pain (if gallstones are present).</li></ul></li></ul>\n\n<ul><li><b>Pruritus:</b> Due to deposition of bile salts in skin.</li><li><b>Malabsorption &amp; steatorrhoea:</b> Due to absence of bile salts in the gut.</li><li><b>Bleeding manifestations:</b> Due to malabsorption of vitamin K.</li></ul>",
+     "a": "<p>Causes of obstructive jaundice: <a data-see=\"p1-c14-0007\" href=\"#\">See the answer: How can you differentiate three types of jaundice?</a></p>\n<p><b>Clinical features of obstructive jaundice:</b></p>\n<ul><li><b>Early features:</b><ul><li>Jaundice</li><li>Dark urine</li><li>Pale stools</li><li>Pruritus</li></ul></li><li><b>Late features:</b><ul><li><b>Malabsorption (vitamins A, D, E, K):</b><ul><li>Weight loss ➤ Steatorrhoea ➤ Osteomalacia ➤ Bleeding tendency</li></ul></li><li><b>Xanthelasma and xanthomas C) Features of cholangitis:</b> Fever, rigors, pain (if gallstones are present).</li></ul></li></ul>\n\n<ul><li><b>Pruritus:</b> Due to deposition of bile salts in skin.</li><li><b>Malabsorption &amp; steatorrhoea:</b> Due to absence of bile salts in the gut.</li><li><b>Bleeding manifestations:</b> Due to malabsorption of vitamin K.</li></ul>",
      "tags": [
       "DU",
       "11J"
@@ -192,9 +196,11 @@
     {
      "id": "p1-c14-0015",
      "q": [
-      "A 55 years old female patient presented with jaundice for 2 months, itching over whole body, weight loss and epigastric lump."
+      "A 55 years old female patient presented with jaundice for 2 months, itching over whole body, weight loss and epigastric lump.",
+      "What is your most likely diagnosis?",
+      "Write down 5 important causes of cholestatic jaundice."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Write down 5 important causes of cholestatic jaundice.</li></ul>\n\n<p>Most likely diagnosis: Obstructive jaundice due to carcinoma of head of the pancreas.</p>\n<p><b>5 important causes of obstructive jaundice:</b></p>\n<ul><li>Carcinoma - ampullary, pancreatic, bile duct, liver metastases</li><li>Choledocholithiasis</li><li>Parasitic infection</li><li>Traumatic biliary strictures</li><li>Primary biliary cirrhosis ASCITES</li></ul>",
+     "a": "<p>Most likely diagnosis: Obstructive jaundice due to carcinoma of head of the pancreas.</p>\n<p><b>5 important causes of obstructive jaundice:</b></p>\n<ul><li>Carcinoma - ampullary, pancreatic, bile duct, liver metastases</li><li>Choledocholithiasis</li><li>Parasitic infection</li><li>Traumatic biliary strictures</li><li>Primary biliary cirrhosis ASCITES</li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -241,9 +247,11 @@
      "q": [
       "How will you manage a case of ascites due to cirrhosis of liver?",
       "A 45 years old man presented with ascites. Enumerate the clinical signs you will search to reach a diagnosis.",
-      "A 40-year-old male presented with abdominal swelling for one month. Shifting dullness was positive."
+      "A 40-year-old male presented with abdominal swelling for one month. Shifting dullness was positive.",
+      "How will you evaluate him clinically?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>How will you evaluate him clinically?</li><li>How will you investigate him?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20M",
@@ -254,14 +262,17 @@
      "topics": [
       "P1-ascites",
       "P1-jaundice"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0020",
      "q": [
-      "A 45-year-old man presents with gradually developing ascites without having leg oedema for two months."
+      "A 45-year-old man presents with gradually developing ascites without having leg oedema for two months.",
+      "How will you evaluate him clinically?",
+      "Write down investigations to reach a diagnosis."
      ],
-     "a": "<ul><li>How will you evaluate him clinically?</li><li>Write down investigations to reach a diagnosis.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20N"
@@ -270,14 +281,17 @@
       "P1-oedema",
       "P1-ascites",
       "P1-jaundice"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0021",
      "q": [
-      "A 40 year old lady presents with ascites."
+      "A 40 year old lady presents with ascites.",
+      "Mention the clinical information which would suggest the underlying aetiology.",
+      "Name the investigations you would suggest to find out the cause with reasons."
      ],
-     "a": "<ul><li>Mention the clinical information which would suggest the underlying aetiology.</li><li>Name the investigations you would suggest to find out the cause with reasons.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "14J",
@@ -286,14 +300,19 @@
      "topics": [
       "P1-ascites",
       "P1-jaundice"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0022",
      "q": [
-      "A 45 years old man presents with one month history of ascites."
+      "A 45 years old man presents with one month history of ascites.",
+      "Make a checklist of the expected clinical signs for differential diagnoses.",
+      "How will you manage ascites in a case of cirrhosis of liver?",
+      "How will you evaluate of him clinically?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>Make a checklist of the expected clinical signs for differential diagnoses.</li><li>How will you manage ascites in a case of cirrhosis of liver?</li><li>How will you evaluate of him clinically?</li><li>How will you investigate him?</li></ul>\n\n<p>Management of ascites:</p>\n<p><b>History:</b></p>\n<ul><li>Onset and progression of symptoms.</li><li>Past history of jaundice, haematemesis, tuberculosis, rheumatic heart disease <i>etc.</i></li><li>Personal history - Alcoholism.</li><li>Family history - <i>e.g.</i> cirrhosis, Wilson's disease, haemochromatosis.</li><li>History of heart disease and renal disease.</li></ul>\n<p><b>Clinical examination:</b></p>\n<p><b>General examination:</b></p>\n<ul><li>Hepatic facies.</li><li><b>Higher cerebral functions:</b> Confusion, disorientation, disturbed sleep pattern.</li><li><b>Puffiness of face with periorbital oedema:</b> Nephrotic syndrome.</li><li><b>Lymphadenopathy:</b> Tuberculosis, malignancy, collagen vascular disorders.</li><li><b>Raised JVP &amp; cyanosis:</b> Heart failure.</li><li>Clubbing of fingers.</li><li><b>Stigmata of CLD:</b> Spider naevi, gynaecomastia, testicular atrophy, loss of axillary and pubic hair <i>etc.</i></li><li>Palmar erythema.</li><li>Pedal oedema.</li><li><b>Signs of nutritional deficiency:</b> Angular stomatitis, cheilosis, anaemia, atrophy of tongue, muscle wasting and pigmentation of tongue and mucous membranes.</li></ul>\n<p><b>Abdominal findings:</b></p>\n<ul><li>Abdominal distension with fullness in the flanks.</li><li>Dilated superficial abdominal veins.</li><li>Eversion of the umbilicus.</li><li>Abdominal striae.</li><li>Shifting dullness on percussion.</li><li>When the ascites is marked, a fluid thrill is present.</li></ul>\n<p><b>Associated features of ascites:</b></p>\n<ul><li>Distortion or eversion of the umbilicus</li><li>Herniae</li><li>Abdominal striae</li><li>Divarication of the recti and scrotal oedema</li><li>Pleural effusions are found in about 10% of patients</li><li>Splenomegaly</li><li>Hepatomegaly</li></ul>\n<p><b>Investigations:</b></p>\n<p><b>Ascitic fluid analysis:</b></p>\n<ul><li>Appearance (discussed above).</li><li>Ascitic albumin (plus serum albumin).</li><li><b>White cell count:</b> 250 x 10 6 /L strongly suggest infection (spontaneous bacterial peritonitis).</li><li>Cytology for malignant cells.</li><li>Microscopy and culture.</li><li>Ascitic amylase (increased in ascites due to pancreatitis).</li><li>Serum albumin &amp; total protein.</li><li>USG of the whole abdomen.</li><li>Liver function tests (if CLD suspected).</li></ul>",
+     "a": "<p>Management of ascites:</p>\n<p><b>History:</b></p>\n<ul><li>Onset and progression of symptoms.</li><li>Past history of jaundice, haematemesis, tuberculosis, rheumatic heart disease <i>etc.</i></li><li>Personal history - Alcoholism.</li><li>Family history - <i>e.g.</i> cirrhosis, Wilson's disease, haemochromatosis.</li><li>History of heart disease and renal disease.</li></ul>\n<p><b>Clinical examination:</b></p>\n<p><b>General examination:</b></p>\n<ul><li>Hepatic facies.</li><li><b>Higher cerebral functions:</b> Confusion, disorientation, disturbed sleep pattern.</li><li><b>Puffiness of face with periorbital oedema:</b> Nephrotic syndrome.</li><li><b>Lymphadenopathy:</b> Tuberculosis, malignancy, collagen vascular disorders.</li><li><b>Raised JVP &amp; cyanosis:</b> Heart failure.</li><li>Clubbing of fingers.</li><li><b>Stigmata of CLD:</b> Spider naevi, gynaecomastia, testicular atrophy, loss of axillary and pubic hair <i>etc.</i></li><li>Palmar erythema.</li><li>Pedal oedema.</li><li><b>Signs of nutritional deficiency:</b> Angular stomatitis, cheilosis, anaemia, atrophy of tongue, muscle wasting and pigmentation of tongue and mucous membranes.</li></ul>\n<p><b>Abdominal findings:</b></p>\n<ul><li>Abdominal distension with fullness in the flanks.</li><li>Dilated superficial abdominal veins.</li><li>Eversion of the umbilicus.</li><li>Abdominal striae.</li><li>Shifting dullness on percussion.</li><li>When the ascites is marked, a fluid thrill is present.</li></ul>\n<p><b>Associated features of ascites:</b></p>\n<ul><li>Distortion or eversion of the umbilicus</li><li>Herniae</li><li>Abdominal striae</li><li>Divarication of the recti and scrotal oedema</li><li>Pleural effusions are found in about 10% of patients</li><li>Splenomegaly</li><li>Hepatomegaly</li></ul>\n<p><b>Investigations:</b></p>\n<p><b>Ascitic fluid analysis:</b></p>\n<ul><li>Appearance (discussed above).</li><li>Ascitic albumin (plus serum albumin).</li><li><b>White cell count:</b> 250 x 10 6 /L strongly suggest infection (spontaneous bacterial peritonitis).</li><li>Cytology for malignant cells.</li><li>Microscopy and culture.</li><li>Ascitic amylase (increased in ascites due to pancreatitis).</li><li>Serum albumin &amp; total protein.</li><li>USG of the whole abdomen.</li><li>Liver function tests (if CLD suspected).</li></ul>",
      "tags": [
       "DU",
       "12J"
@@ -306,9 +325,11 @@
     {
      "id": "p1-c14-0023",
      "q": [
-      "A 45 year old lady presented with ascites. She has no pedal oedema, JVP is normal."
+      "A 45 year old lady presented with ascites. She has no pedal oedema, JVP is normal.",
+      "What may be possibilities?",
+      "How to investigate her?"
      ],
-     "a": "<ul><li>What may be possibilities?</li><li>How to investigate her?</li></ul>\n\n<ul><li><b>Possibilities:</b><ul><li>CLD.</li><li>Peritoneal TB.</li><li>Intraabdominal malignancy with peritoneal metastasis.</li><li>Connective tissue disease (SLE, RA).</li><li>Lymphoma.</li></ul></li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possibilities:</b><ul><li>CLD.</li><li>Peritoneal TB.</li><li>Intraabdominal malignancy with peritoneal metastasis.</li><li>Connective tissue disease (SLE, RA).</li><li>Lymphoma.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0073\" href=\"#\">See the answer: A 50 years old man presented with gradual abdominal distension, leg oedema for…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -319,9 +340,12 @@
     {
      "id": "p1-c14-0024",
      "q": [
-      "A 45 year old man presents with gradually developed ascites for two months."
+      "A 45 year old man presents with gradually developed ascites for two months.",
+      "Write down some important differential diagnoses.",
+      "Mention checklist in the history and physical findings that you would look for during his clinical evaluation.",
+      "How would you investigate him?"
      ],
-     "a": "<ul><li>Write down some important differential diagnoses.</li><li>Mention checklist in the history and physical findings that you would look for during his clinical evaluation.</li><li>How would you investigate him?</li></ul>\n\n<ul><li><b>Important D/D:</b> Please see above.</li><li><b>History and physical findings:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Important D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>History and physical findings:</b> <a data-see=\"p1-c14-0039\" href=\"#\">See the answer: A 35 year old woman presents with generalized weakness, pallor and lump at the…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0014\" href=\"#\">See the answer: List three important investigations in case of obstructive jaundice.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -331,9 +355,12 @@
     {
      "id": "p1-c14-0025",
      "q": [
-      "A 50 year old male presents with gradually developed ascites for 1 month without having leg oedema."
+      "A 50 year old male presents with gradually developed ascites for 1 month without having leg oedema.",
+      "Write down three important differential diagnoses.",
+      "Mention clues in the history that would hint to the cause of such ascites.",
+      "Write down physical signs that you would look for during evaluation."
      ],
-     "a": "<ul><li>Write down three important differential diagnoses.</li><li>Mention clues in the history that would hint to the cause of such ascites.</li><li>Write down physical signs that you would look for during evaluation.</li></ul>\n\n<ul><li><b>Three D/D:</b><ul><li>CLD.</li><li>Peritoneal TB.</li><li>Intra-abdominal malignancy with peritoneal metastasis.</li></ul></li><li><b>History for the cause:</b><ul><li><b>CLD:</b> Past history of jaundice, IV drug use, extramarital sexual exposure, blood transfusion.</li><li><b>Peritoneal TB:</b> Past history of TB, contact with TB patients, weight loss, night sweats, alteration of bowel habit.</li><li><b>Intra-abdominal malignancy:</b> Alteration of bowel habit, passage of blood with stool, weight loss, vomiting.</li></ul></li><li><b>Physical signs:</b><ul><li><b>CLD:</b> Stigmata of CLD such as jaundice, spider naevi, gynaecomastia, splenomegaly, engorged periumbilical veins, testicular atrophy.</li><li><b>Peritoneal TB:</b> Any lymphadenopathy, doughy feeling in the abdomen, ileocaecal lump.</li><li><b>Intra-abdominal malignancy:</b> Any lump in the abdomen.</li></ul></li></ul>",
+     "a": "<ul><li><b>Three D/D:</b><ul><li>CLD.</li><li>Peritoneal TB.</li><li>Intra-abdominal malignancy with peritoneal metastasis.</li></ul></li><li><b>History for the cause:</b><ul><li><b>CLD:</b> Past history of jaundice, IV drug use, extramarital sexual exposure, blood transfusion.</li><li><b>Peritoneal TB:</b> Past history of TB, contact with TB patients, weight loss, night sweats, alteration of bowel habit.</li><li><b>Intra-abdominal malignancy:</b> Alteration of bowel habit, passage of blood with stool, weight loss, vomiting.</li></ul></li><li><b>Physical signs:</b><ul><li><b>CLD:</b> Stigmata of CLD such as jaundice, spider naevi, gynaecomastia, splenomegaly, engorged periumbilical veins, testicular atrophy.</li><li><b>Peritoneal TB:</b> Any lymphadenopathy, doughy feeling in the abdomen, ileocaecal lump.</li><li><b>Intra-abdominal malignancy:</b> Any lump in the abdomen.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -381,9 +408,11 @@
       "Write short note on: Spontaneous bacterial peritonitis.",
       "What is spontaneous bacterial peritonitis?",
       "Write down the management of spontaneous bacterial peritonitis.",
-      "A 45-year-old man of chronic liver disease with portal hypertension recently developed abdominal pain for 5 days."
+      "A 45-year-old man of chronic liver disease with portal hypertension recently developed abdominal pain for 5 days.",
+      "How would you investigate him based on your clinical diagnosis?",
+      "How would you manage him?"
      ],
-     "a": "<ul><li>How would you investigate him based on your clinical diagnosis?</li><li>How would you manage him?</li></ul>\n\n<p>Spontaneous bacterial peritonitis (SBP):</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Patient with obvious features of cirrhosis &amp; ascites.</li><li>Presents suddenly with abdominal pain.</li><li>Fever.</li><li>Rebound tenderness.</li><li>Absent bowel sounds.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Diagnostic paracentesis may show cloudy fluid.</li><li>An ascites neutrophil count above 250 × 106/l almost invariably indicates infection.</li><li>Ascitic fluid or blood cultures. Escherichia coli is the organism most frequently found.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Treatment should be started immediately with broad-spectrum antibiotics, such as cefotaxime.</li><li>Prophylactic use of quinolones such as norfloxacin (400 mg daily) or ciprofloxacin (250 mg daily).</li></ul>",
+     "a": "<p>Spontaneous bacterial peritonitis (SBP):</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Patient with obvious features of cirrhosis &amp; ascites.</li><li>Presents suddenly with abdominal pain.</li><li>Fever.</li><li>Rebound tenderness.</li><li>Absent bowel sounds.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Diagnostic paracentesis may show cloudy fluid.</li><li>An ascites neutrophil count above 250 × 106/l almost invariably indicates infection.</li><li>Ascitic fluid or blood cultures. Escherichia coli is the organism most frequently found.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Treatment should be started immediately with broad-spectrum antibiotics, such as cefotaxime.</li><li>Prophylactic use of quinolones such as norfloxacin (400 mg daily) or ciprofloxacin (250 mg daily).</li></ul>",
      "tags": [
       "DU",
       "19M",
@@ -399,9 +428,11 @@
     {
      "id": "p1-c14-0030",
      "q": [
-      "A 35 year old man of chronic liver disease presents with pain in the abdomen for 7 days. On examination ascites is observed."
+      "A 35 year old man of chronic liver disease presents with pain in the abdomen for 7 days. On examination ascites is observed.",
+      "What are other signs that you will look for during his clinical evaluation?",
+      "How will you investigate him with expected findings?"
      ],
-     "a": "<ul><li>What are other signs that you will look for during his clinical evaluation?</li><li>How will you investigate him with expected findings?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Spontaneous bacterial peritonitis (SBP):</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Patient with obvious features of cirrhosis &amp; ascites.</li><li>Presents suddenly with abdominal pain.</li><li>Fever.</li><li>Rebound tenderness.</li><li>Absent bowel sounds.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Diagnostic paracentesis may show cloudy fluid.</li><li>An ascites neutrophil count above 250 × 106/l almost invariably indicates infection.</li><li>Ascitic fluid or blood cultures. Escherichia coli is the organism most frequently found.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Treatment should be started immediately with broad-spectrum antibiotics, such as cefotaxime.</li><li>Prophylactic use of quinolones such as norfloxacin (400 mg daily) or ciprofloxacin (250 mg daily).</li></ul>",
      "tags": [
       "DU",
       "22N"
@@ -409,14 +440,18 @@
      "topics": [
       "P1-ascites",
       "P1-jaundice"
-     ]
+     ],
+     "see": "p1-c14-0029"
     },
     {
      "id": "p1-c14-0031",
      "q": [
-      "A 40 years old man of known decompensated CLD developed high fever & abdominal pain. He has rebound tenderness & absent bowel sounds."
+      "A 40 years old man of known decompensated CLD developed high fever & abdominal pain. He has rebound tenderness & absent bowel sounds.",
+      "What is your diagnosis?",
+      "Write down the likely findings of ascetic fluid in this patient.",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Write down the likely findings of ascetic fluid in this patient.</li><li>How will you treat him?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Spontaneous bacterial peritonitis (SBP).</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Spontaneous bacterial peritonitis (SBP).</li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain",
@@ -440,9 +475,11 @@
     {
      "id": "p1-c14-0033",
      "q": [
-      "A 50 year old male presented with tender hepatomegaly."
+      "A 50 year old male presented with tender hepatomegaly.",
+      "What are the possible causes?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What are the possible causes?</li><li>How will you investigate him?</li></ul>\n\n<ul><li><b>Causes of tender hepatomegaly:</b> Please see above.</li><li><b>Investigations:</b><ul><li>Serum bilirubin.</li><li>ALT (SGPT).</li><li>USG of hepatobiliary system.</li><li>Viral markers for hepatitis E, A, B.</li><li>Chest X-ray &amp; ECG → For CCF.</li></ul></li></ul>",
+     "a": "<ul><li><b>Causes of tender hepatomegaly:</b> <a data-see=\"p1-c14-0132\" href=\"#\">See the answer: A 28-year-old female presented with loss of appetite and generalized weakness f…</a></li><li><b>Investigations:</b><ul><li>Serum bilirubin.</li><li>ALT (SGPT).</li><li>USG of hepatobiliary system.</li><li>Viral markers for hepatitis E, A, B.</li><li>Chest X-ray &amp; ECG → For CCF.</li></ul></li></ul>",
      "tags": [
       "DU",
       "15Ju"
@@ -452,9 +489,12 @@
     {
      "id": "p1-c14-0034",
      "q": [
-      "A 40-years-old man presented with fever and right upper abdominal pain for 5 days. He has tender hepatomegaly."
+      "A 40-years-old man presented with fever and right upper abdominal pain for 5 days. He has tender hepatomegaly.",
+      "Mention two differential diagnoses.",
+      "Mention the relevant investigations with interpretation.",
+      "Write down the treatment of any one condition."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Mention the relevant investigations with interpretation.</li><li>Write down the treatment of any one condition.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li></ul></li><li><b>Relevant investigations:</b><ul><li>Serum bilirubin → Combined hyperbilirubinaemia in acute viral hepatitis.<ul><li>ALT (SGPT) → Markedly elevated in acute viral hepatitis.</li><li>USG of hepatobiliary system → Features of hepatitis or liver abscess.</li><li>Viral markers for hepatitis E, A, B.</li></ul></li></ul></li><li><b>Treatment of one condition:</b> Please see in acute viral hepatitis or liver abscess portion.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li></ul></li><li><b>Relevant investigations:</b><ul><li>Serum bilirubin → Combined hyperbilirubinaemia in acute viral hepatitis.<ul><li>ALT (SGPT) → Markedly elevated in acute viral hepatitis.</li><li>USG of hepatobiliary system → Features of hepatitis or liver abscess.</li><li>Viral markers for hepatitis E, A, B.</li></ul></li></ul></li><li><b>Treatment of one condition:</b> Please see in acute viral hepatitis or liver abscess portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -504,9 +544,11 @@
     {
      "id": "p1-c14-0039",
      "q": [
-      "A 35 year old woman presents with generalized weakness, pallor and lump at the left side of the upper abdomen."
+      "A 35 year old woman presents with generalized weakness, pallor and lump at the left side of the upper abdomen.",
+      "Write down other clinical features you would search during history and physical examination to find out the differentials.",
+      "Mention the investigations with expected findings."
      ],
-     "a": "<ul><li>Write down other clinical features you would search during history and physical examination to find out the differentials.</li><li>Mention the investigations with expected findings.</li></ul>\n\n<p>According to this clinical scenario, possibilities are-</p>\n<ul><li>Hereditary haemolytic anaemia</li><li>Leukaemia</li><li>Malaria</li><li>Kala-azar</li><li><b>History:</b></li><li>Repeated blood transfusion.</li><li>Consanguinity of marriage of his parents.</li><li>Fever.</li><li>Bleeding manifestations.</li><li>Residence in kala-azar endemic zone.</li></ul>\n<p><b>Physical examination:</b></p>\n<ul><li><b>Hereditary haemolytic anaemia:</b> Haemolytic facies, jaundice, hepatomegaly.</li><li><b>Leukaemia:</b> Bony tenderness, lymphadenopathy, hepatomegaly, purpura.</li><li><b>Malaria:</b> Raised temperature, hepatomegaly, purpura.</li><li><b>Kala-azar:</b> Blackening of skin, hepatomegaly.</li><li><b>Investigations with expected findings:</b></li><li><b>Complete blood count with ESR:</b></li><li>High ESR, leucopenia with relative lymphocytosis or monocytosis in kala-azar. ➢ High WBC count with immature WBC in leukaemia.</li><li>Eosinophilia in lymphoma.</li><li><b>Peripheral blood film (PBF):</b></li><li>Microcytic hypochromic anaemia in thalassaemia.</li><li>Immature WBC in leukaemia.</li><li><b>Haemoglobin electrophoresis:</b> High HbF in thalassaemia.</li><li><b>ICT for kala-azar:</b> Positive in kala-azar.</li><li><b>ICT for malaria &amp; blood film for malaria parasite:</b> Positive in malaria.</li><li><b>Bone marrow examination:</b></li><li>Immature WBC in leukaemia.</li><li>LD bodies in kala-azar.</li></ul>",
+     "a": "<p>According to this clinical scenario, possibilities are-</p>\n<ul><li>Hereditary haemolytic anaemia</li><li>Leukaemia</li><li>Malaria</li><li>Kala-azar</li><li><b>History:</b></li><li>Repeated blood transfusion.</li><li>Consanguinity of marriage of his parents.</li><li>Fever.</li><li>Bleeding manifestations.</li><li>Residence in kala-azar endemic zone.</li></ul>\n<p><b>Physical examination:</b></p>\n<ul><li><b>Hereditary haemolytic anaemia:</b> Haemolytic facies, jaundice, hepatomegaly.</li><li><b>Leukaemia:</b> Bony tenderness, lymphadenopathy, hepatomegaly, purpura.</li><li><b>Malaria:</b> Raised temperature, hepatomegaly, purpura.</li><li><b>Kala-azar:</b> Blackening of skin, hepatomegaly.</li><li><b>Investigations with expected findings:</b></li><li><b>Complete blood count with ESR:</b></li><li>High ESR, leucopenia with relative lymphocytosis or monocytosis in kala-azar. ➢ High WBC count with immature WBC in leukaemia.</li><li>Eosinophilia in lymphoma.</li><li><b>Peripheral blood film (PBF):</b></li><li>Microcytic hypochromic anaemia in thalassaemia.</li><li>Immature WBC in leukaemia.</li><li><b>Haemoglobin electrophoresis:</b> High HbF in thalassaemia.</li><li><b>ICT for kala-azar:</b> Positive in kala-azar.</li><li><b>ICT for malaria &amp; blood film for malaria parasite:</b> Positive in malaria.</li><li><b>Bone marrow examination:</b></li><li>Immature WBC in leukaemia.</li><li>LD bodies in kala-azar.</li></ul>",
      "tags": [
       "DU",
       "22N"
@@ -516,9 +558,11 @@
     {
      "id": "p1-c14-0040",
      "q": [
-      "A 25 years old male presents with fever and moderate splenomegaly for 2 months."
+      "A 25 years old male presents with fever and moderate splenomegaly for 2 months.",
+      "What clinical information you would search for its etiology?",
+      "What investigations would you advice for this patient?"
      ],
-     "a": "<ul><li>What clinical information you would search for its etiology?</li><li>What investigations would you advice for this patient?</li></ul>\n\n<p>Possibilities:</p>\n<ul><li>Malaria.</li><li>Kala-azar.</li><li>Leukaemia.</li><li>Lymphoma.</li><li>Disseminated tuberculosis.</li><li>Brucellosis.</li></ul>\n<p><b>Clinical information:</b></p>\n<ul><li>Bleeding manifestations.</li><li>Residence in kala-azar endemic zone.</li><li>Residence in or travel to malaria endemic zone.</li><li>Lymphadenopathy.</li><li>Hepatomegaly.</li><li>Features of pleural effusion, ascites.</li><li>Evening rise of temperature, night sweats, contact with known TB patient.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC with ESR.</li><li>PBF.</li><li>ICT and blood film for malaria parasite.</li><li>ICT for kala-azar.</li><li>Bone marrow examination.</li><li>Lymph node biopsy.</li><li>Chest X-ray.</li><li>Pleural or ascetic fluid study.</li><li>Blood culture and serological test for brucellosis.</li></ul>",
+     "a": "<p>Possibilities:</p>\n<ul><li>Malaria.</li><li>Kala-azar.</li><li>Leukaemia.</li><li>Lymphoma.</li><li>Disseminated tuberculosis.</li><li>Brucellosis.</li></ul>\n<p><b>Clinical information:</b></p>\n<ul><li>Bleeding manifestations.</li><li>Residence in kala-azar endemic zone.</li><li>Residence in or travel to malaria endemic zone.</li><li>Lymphadenopathy.</li><li>Hepatomegaly.</li><li>Features of pleural effusion, ascites.</li><li>Evening rise of temperature, night sweats, contact with known TB patient.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC with ESR.</li><li>PBF.</li><li>ICT and blood film for malaria parasite.</li><li>ICT for kala-azar.</li><li>Bone marrow examination.</li><li>Lymph node biopsy.</li><li>Chest X-ray.</li><li>Pleural or ascetic fluid study.</li><li>Blood culture and serological test for brucellosis.</li></ul>",
      "tags": [
       "DU",
       "19M"
@@ -528,18 +572,23 @@
     {
      "id": "p1-c14-0041",
      "q": [
-      "A 18 year old boy presents with progressively increasing pallor, tiredness and splenomegaly for 4 months."
+      "A 18 year old boy presents with progressively increasing pallor, tiredness and splenomegaly for 4 months.",
+      "Write down four differential diagnoses of this scenario.",
+      "What are the relevant points you will ask when history taking of the patient?",
+      "Name important investigations with expected findings."
      ],
-     "a": "<ul><li>Write down four differential diagnoses of this scenario.</li><li>What are the relevant points you will ask when history taking of the patient?</li><li>Name important investigations with expected findings.</li></ul>\n\n<ul><li><b>4 D/D:</b><ul><li>Hereditary haemolytic anaemia.</li><li>Leukaemia.</li><li>Kala-azar.</li><li>Malaria.</li></ul></li><li><b>Relevant points in history:</b> Please see above.</li><li><b>Investigations with expected findings:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>4 D/D:</b><ul><li>Hereditary haemolytic anaemia.</li><li>Leukaemia.</li><li>Kala-azar.</li><li>Malaria.</li></ul></li><li><b>Relevant points in history:</b> <a data-see=\"p1-c14-0044\" href=\"#\">See the answer: How will you approach to a patient with hepatosplenomegaly?</a></li><li><b>Investigations with expected findings:</b> <a data-see=\"p1-c14-0039\" href=\"#\">See the answer: A 35 year old woman presents with generalized weakness, pallor and lump at the…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0042",
      "q": [
-      "A 20 year old man presented with jaundice for more than 06 months. Clinically he has splenomegaly."
+      "A 20 year old man presented with jaundice for more than 06 months. Clinically he has splenomegaly.",
+      "Write down common differential diagnoses.",
+      "How do you investigate the patient?"
      ],
-     "a": "<ul><li>Write down common differential diagnoses.</li><li>How do you investigate the patient?</li></ul>\n\n<ul><li><b>D/D of jaundice with splenomegaly:</b><ul><li>CLD with portal hypertension.</li><li>Haemolytic anaemia.</li><li>Lymphoma.</li><li>Malaria.</li></ul></li><li><b>Investigations:</b><ul><li>Liver function tests.<ul><li>USG of whole abdomen.</li><li>Upper GI endoscopy (to see oesophageal varices).</li><li>Lymph node biopsy, if any significant lymphadenopathy.</li><li>Blood film or ICT for malaria parasite.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>D/D of jaundice with splenomegaly:</b><ul><li>CLD with portal hypertension.</li><li>Haemolytic anaemia.</li><li>Lymphoma.</li><li>Malaria.</li></ul></li><li><b>Investigations:</b><ul><li>Liver function tests.<ul><li>USG of whole abdomen.</li><li>Upper GI endoscopy (to see oesophageal varices).</li><li>Lymph node biopsy, if any significant lymphadenopathy.</li><li>Blood film or ICT for malaria parasite.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -572,9 +621,11 @@
     {
      "id": "p1-c14-0045",
      "q": [
-      "A 35 years old lady presented with abdominal distension, shifting dullness and hepatosplenomegaly."
+      "A 35 years old lady presented with abdominal distension, shifting dullness and hepatosplenomegaly.",
+      "What are your differential diagnoses?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you proceed to diagnose her?</li></ul>\n\n<ul><li><b>Differential diagnoses:</b><ul><li>CLD with portal hypertension.</li><li>Lymphoma.</li><li>SLE.</li><li>Disseminated TB.</li></ul></li><li><b>Procedure of diagnosis:</b><ul><li><b>History:</b><ul><li>Past history of jaundice.</li><li>History of blood transfusion, IV drug abuse.</li><li>Fever, weight loss, evening rise of temperature, night sweating.</li><li>Oral ulcer, malar rash, photosensitivity, joint pain, hair loss – for SLE.</li><li><b>Clinical examination:</b></li><li>Jaundice, spider naevi, gynaecomastia, testicular atropy – For CLD. ➢ Lymphadenopathy – For lymphoma &amp; tuberculosis.</li><li>Oral ulcer, malar rash, features of arthritis – for SLE.</li><li><b>Investigations:</b></li><li>Complete blood count with ESR.</li><li><b>Liver function tests – Plasma albumin, albumin:</b> globulin ratio, prothrombine time.</li><li>USG of whole abdomen.</li><li>Upper GI endoscopy.</li><li>Viral markers for hepatitis B &amp; C.</li><li>Ascitic fluid study.</li><li>ANA and anti-dsDNA.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Differential diagnoses:</b><ul><li>CLD with portal hypertension.</li><li>Lymphoma.</li><li>SLE.</li><li>Disseminated TB.</li></ul></li><li><b>Procedure of diagnosis:</b><ul><li><b>History:</b><ul><li>Past history of jaundice.</li><li>History of blood transfusion, IV drug abuse.</li><li>Fever, weight loss, evening rise of temperature, night sweating.</li><li>Oral ulcer, malar rash, photosensitivity, joint pain, hair loss – for SLE.</li><li><b>Clinical examination:</b></li><li>Jaundice, spider naevi, gynaecomastia, testicular atropy – For CLD. ➢ Lymphadenopathy – For lymphoma &amp; tuberculosis.</li><li>Oral ulcer, malar rash, features of arthritis – for SLE.</li><li><b>Investigations:</b></li><li>Complete blood count with ESR.</li><li><b>Liver function tests – Plasma albumin, albumin:</b> globulin ratio, prothrombine time.</li><li>USG of whole abdomen.</li><li>Upper GI endoscopy.</li><li>Viral markers for hepatitis B &amp; C.</li><li>Ascitic fluid study.</li><li>ANA and anti-dsDNA.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
@@ -583,9 +634,11 @@
     {
      "id": "p1-c14-0046",
      "q": [
-      "A 40 years old young man presented with hepatosplenomegaly and ascites."
+      "A 40 years old young man presented with hepatosplenomegaly and ascites.",
+      "What are the differential diagnoses?",
+      "How will you proceed to diagnose him?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you proceed to diagnose him?</li></ul>\n\n<ul><li><b>D/D of hepatosplenomegaly with ascites:</b><ul><li>CLD with portal hypertension.</li><li>Lymphoma.</li></ul></li></ul>",
+     "a": "<ul><li><b>D/D of hepatosplenomegaly with ascites:</b><ul><li>CLD with portal hypertension.</li><li>Lymphoma.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -595,18 +648,22 @@
     {
      "id": "p1-c14-0047",
      "q": [
-      "A 50 year old man presented with fever and hepato-splenomegaly."
+      "A 50 year old man presented with fever and hepato-splenomegaly.",
+      "What are the differential diagnoses?",
+      "How would you investigate him?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How would you investigate him?</li></ul>\n\n<ul><li><b>Differential diagnoses:</b><ul><li>Malaria.</li><li>Kala-azar.</li><li>Leukaemia.</li><li>Lymphoma.</li><li>Disseminated TB.</li><li>Myelofibrosis.</li></ul></li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Differential diagnoses:</b><ul><li>Malaria.</li><li>Kala-azar.</li><li>Leukaemia.</li><li>Lymphoma.</li><li>Disseminated TB.</li><li>Myelofibrosis.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0041\" href=\"#\">See the answer: A 18 year old boy presents with progressively increasing pallor, tiredness and…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0048",
      "q": [
-      "A 30 years old farmer has come to you with the complaints of fever for 3 months with huge hepatosplenomegaly."
+      "A 30 years old farmer has come to you with the complaints of fever for 3 months with huge hepatosplenomegaly.",
+      "Write down the differential diagnoses for the patient?",
+      "Mention your investigations & treatment plan for this patient?"
      ],
-     "a": "<ul><li>Write down the differential diagnoses for the patient?</li><li>Mention your investigations &amp; treatment plan for this patient?</li></ul>\n\n<ul><li><b>Differential diagnoses:</b><ul><li>Kala-azar.</li><li>Malaria.</li><li>CML.</li></ul></li><li><b>Investigations &amp; treatment:</b> Please see in the respective discussion.</li></ul>",
+     "a": "<ul><li><b>Differential diagnoses:</b><ul><li>Kala-azar.</li><li>Malaria.</li><li>CML.</li></ul></li><li><b>Investigations &amp; treatment:</b> Please see in the respective discussion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
@@ -615,20 +672,25 @@
     {
      "id": "p1-c14-0049",
      "q": [
-      "A 30 years old woman presented with fever for 2 months and hepatosplenomegaly."
+      "A 30 years old woman presented with fever for 2 months and hepatosplenomegaly.",
+      "What are the differential diagnoses?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you proceed to diagnose her?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0050",
      "q": [
-      "A 30 years old man presented with complaints of fever for 4 months. He has moderate anaemia and hepatosplenomegaly."
+      "A 30 years old man presented with complaints of fever for 4 months. He has moderate anaemia and hepatosplenomegaly.",
+      "Mention your differential diagnosis.",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>Mention your differential diagnosis.</li><li>How will you investigate him?</li></ul>\n\n<ul><li><b>Differential diagnosis:</b><ul><li>Kala-azar</li><li>Malaria</li><li>Leukaemia</li><li>Lymphoma</li><li>Disseminated tuberculosis</li></ul></li><li><b>Investigations:</b> Please see above.</li></ul>\n<p>VARICEAL BLEEDING Please see in the portal hypertension portion.</p>\n<p>Clinical Conditions of the Liver</p>",
+     "a": "<ul><li><b>Differential diagnosis:</b><ul><li>Kala-azar</li><li>Malaria</li><li>Leukaemia</li><li>Lymphoma</li><li>Disseminated tuberculosis</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0048\" href=\"#\">See the answer: A 30 years old farmer has come to you with the complaints of fever for 3 months…</a></li></ul>\n<p>VARICEAL BLEEDING Please see in the portal hypertension portion.</p>\n<p>Clinical Conditions of the Liver</p>",
      "tags": [],
      "topics": [
       "P1-hepatosplenomegaly"
@@ -712,18 +774,23 @@
     {
      "id": "p1-c14-0059",
      "q": [
-      "A 30 years pregnant female presented with headache, myalgia, arthralgia, nausea and anorexia for 6 days followed by disorientation for last two days. She is icteric. GCS 7/15."
+      "A 30 years pregnant female presented with headache, myalgia, arthralgia, nausea and anorexia for 6 days followed by disorientation for last two days. She is icteric. GCS 7/15.",
+      "What is your provisional diagnosis?",
+      "What investigations will you advice?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigations will you advice?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute liver failure.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute liver failure.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0048\" href=\"#\">See the answer: A 30 years old farmer has come to you with the complaints of fever for 3 months…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0060",
      "q": [
-      "A previously healthy young lady presented with deep jaundice and altered consciousness."
+      "A previously healthy young lady presented with deep jaundice and altered consciousness.",
+      "What is the diagnosis and how will you manage the case?",
+      "What are the complications of chronic liver disease?"
      ],
-     "a": "<ul><li>What is the diagnosis and how will you manage the case?</li><li>What are the complications of chronic liver disease?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute liver failure.</li></ul>\n<p><b>Management:</b> Please see above.</p>\n<ul><li><b>Complications of CLD:</b> Please see in CLD portion.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute liver failure.</li></ul>\n<p><b>Management:</b> <a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></p>\n<ul><li><b>Complications of CLD:</b> Please see in CLD portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -732,18 +799,23 @@
     {
      "id": "p1-c14-0061",
      "q": [
-      "A patient came to you with yellow colouration of sclera and urine for 2 weeks. Subsequently patient developed irrelevant talking."
+      "A patient came to you with yellow colouration of sclera and urine for 2 weeks. Subsequently patient developed irrelevant talking.",
+      "What is your diagnosis?",
+      "What are the underlying causes of this condition?",
+      "Give the outline of treatment of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the underlying causes of this condition?</li><li>Give the outline of treatment of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute liver failure.</li><li><b>Causes:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute liver failure.</li><li><b>Causes:</b> <a data-see=\"p1-c14-0015\" href=\"#\">See the answer: A 55 years old female patient presented with jaundice for 2 months, itching ove…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0034\" href=\"#\">See the answer: A 40-years-old man presented with fever and right upper abdominal pain for 5 da…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0062",
      "q": [
-      "A young previously healthy lady presented with deep jaundice and altered consciousness."
+      "A young previously healthy lady presented with deep jaundice and altered consciousness.",
+      "What is the diagnosis?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is the diagnosis?</li><li>How will you manage the case?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute liver failure.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute liver failure.</li><li><b>Management:</b> <a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -754,7 +826,7 @@
      "q": [
       "A diagnosed patient of acute viral hepatitis (hepatitis E virus) suddenly became unconscious."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What other physical signs do you searched for in favour of your diagnosis?</li><li>Outline the treatment plan for this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute liver failure.</li><li><b>Other physical signs:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your provisional diagnosis?</li><li>What other physical signs do you searched for in favour of your diagnosis?</li><li>Outline the treatment plan for this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute liver failure.</li><li><b>Other physical signs:</b> <a data-see=\"p1-c14-0025\" href=\"#\">See the answer: A 50 year old male presents with gradually developed ascites for 1 month withou…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0151\" href=\"#\">See the answer: How will you manage a patient of hepatitis B?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-viral-hepatitis"
@@ -763,18 +835,22 @@
     {
      "id": "p1-c14-0064",
      "q": [
-      "A 27 years pregnant woman admitted in your hospital with unconsciousness for 2 days. On examination, patient was moderately icteric."
+      "A 27 years pregnant woman admitted in your hospital with unconsciousness for 2 days. On examination, patient was moderately icteric.",
+      "What are the differential diagnoses?",
+      "How will you investigate her?",
+      "Outline the management of this patient."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you investigate her?</li><li>Outline the management of this patient.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0065",
      "q": [
       "A 22 years old woman with 8 weeks of pregnancy presented with unconsciousness for 2 days. She is moderately icteric."
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>Take relevant history and investigations to support your diagnosis.</li><li>Outline of your treatment plan.</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Acute liver failure.<ul><li>Cerebral malaria.</li><li>Leptospirosis.</li><li>Septicemia.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>CBC with ESR.</li><li>Serum bilirubin, ALT &amp; prothrombin time.</li><li>Anti-HEV IgM.</li><li>ICT for malaria.</li></ul></li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>Take relevant history and investigations to support your diagnosis.</li><li>Outline of your treatment plan.</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Acute liver failure.<ul><li>Cerebral malaria.</li><li>Leptospirosis.</li><li>Septicemia.</li></ul></li></ul></li><li><b>Investigations:</b><ul><li>CBC with ESR.</li><li>Serum bilirubin, ALT &amp; prothrombin time.</li><li>Anti-HEV IgM.</li><li>ICT for malaria.</li></ul></li><li><b>Management:</b> <a data-see=\"p1-c14-0129\" href=\"#\">See the answer: A 17-year-old boy has been suffering from low grade fever for 03 days followed…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -848,9 +924,11 @@
     {
      "id": "p1-c14-0070",
      "q": [
-      "A 50-year-old woman presented in the medicine department with a history of abnormal behaviour and altered sleep pattern for two weeks. She had been suffering from decompensated chronic liver disease due to hepatitis B virus infection."
+      "A 50-year-old woman presented in the medicine department with a history of abnormal behaviour and altered sleep pattern for two weeks. She had been suffering from decompensated chronic liver disease due to hepatitis B virus infection.",
+      "Mention 4 (four) neurological signs that you would look for to assess her at the bedside.",
+      "How would you treat her recent clinical problem?"
      ],
-     "a": "<ul><li>Mention 4 (four) neurological signs that you would look for to assess her at the bedside.</li><li>How would you treat her recent clinical problem?</li></ul>\n\n<p>This is a case of hepatic encephalopathy.</p>\n<ul><li><b>4 neurological signs:</b><ul><li>Hyper-reflexia.</li><li>Bilateral extensor planter response.</li><li>Flapping tremor.</li><li>Constructional apraxia.</li></ul></li><li>Treatment:Please see above.</li></ul>",
+     "a": "<p>This is a case of hepatic encephalopathy.</p>\n<ul><li><b>4 neurological signs:</b><ul><li>Hyper-reflexia.</li><li>Bilateral extensor planter response.</li><li>Flapping tremor.</li><li>Constructional apraxia.</li></ul></li><li>Treatment:<a data-see=\"p1-c14-0094\" href=\"#\">See the answer: Write down the investigations &amp; treatment of CLD.</a></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -860,42 +938,55 @@
     {
      "id": "p1-c14-0071",
      "q": [
-      "A 50-year-old male came to hospital in semiconscious state. He has been suffering from liver disease. His serum albumin is 25 gm/dl."
+      "A 50-year-old male came to hospital in semiconscious state. He has been suffering from liver disease. His serum albumin is 25 gm/dl.",
+      "What is the most possible clinical diagnosis?",
+      "What are the common causes of chronic liver disease?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is the most possible clinical diagnosis?</li><li>What are the common causes of chronic liver disease?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Most possible clinical diagnosis:</b> CLD with hepatic encephalopathy.</li><li>Common causes of CLD:Please see in respective portion.</li><li>Management:Please see above.</li></ul>",
+     "a": "<ul><li><b>Most possible clinical diagnosis:</b> CLD with hepatic encephalopathy.</li><li>Common causes of CLD:Please see in respective portion.</li><li>Management:<a data-see=\"p1-c14-0068\" href=\"#\">See the answer: How will you manage a case of hepatic encephalopathy?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0072",
      "q": [
-      "A 38-year-old man of chronic liver disease presents with disorientation and altered sleep pattern for 7 days."
+      "A 38-year-old man of chronic liver disease presents with disorientation and altered sleep pattern for 7 days.",
+      "What are the signs you would look for during his clinical evaluation?",
+      "How would you treat him based on your clinical diagnosis?"
      ],
-     "a": "<ul><li>What are the signs you would look for during his clinical evaluation?</li><li>How would you treat him based on your clinical diagnosis?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Most possible clinical diagnosis:</b> CLD with hepatic encephalopathy.</li><li>Common causes of CLD:Please see in respective portion.</li><li>Management:<a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></li></ul>",
      "tags": [
       "DU",
       "22M"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p1-c14-0071"
     },
     {
      "id": "p1-c14-0073",
      "q": [
-      "A 50 years old man presented with gradual abdominal distension, leg oedema for two months and incoherent talk for 6 hours. He has history of jaundice 6 years back."
+      "A 50 years old man presented with gradual abdominal distension, leg oedema for two months and incoherent talk for 6 hours. He has history of jaundice 6 years back.",
+      "What history and clinical examination will you do for diagnosis?",
+      "Mention relevant investigations.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What history and clinical examination will you do for diagnosis?</li><li>Mention relevant investigations.</li><li>How will you manage this patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Most possible clinical diagnosis:</b> CLD with hepatic encephalopathy.</li><li>Common causes of CLD:Please see in respective portion.</li><li>Management:<a data-see=\"p1-c14-0068\" href=\"#\">See the answer: How will you manage a case of hepatic encephalopathy?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
       "P1-jaundice"
-     ]
+     ],
+     "see": "p1-c14-0072"
     },
     {
      "id": "p1-c14-0074",
      "q": [
-      "A 60-years-old man with H/O jaundice 20 years back presented with progressive abdominal distension for two months and disorientation for 6 hours."
+      "A 60-years-old man with H/O jaundice 20 years back presented with progressive abdominal distension for two months and disorientation for 6 hours.",
+      "What is your diagnosis?",
+      "What relevant investigations you will do?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What relevant investigations you will do?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CLD with hepatic encephalopathy.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CLD with hepatic encephalopathy.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0073\" href=\"#\">See the answer: A 50 years old man presented with gradual abdominal distension, leg oedema for…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0048\" href=\"#\">See the answer: A 30 years old farmer has come to you with the complaints of fever for 3 months…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -906,30 +997,36 @@
      "q": [
       "A diagnosed case of cirrhosis of liver is admitted in a drowsy state with irrelevant talks."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What factors can precipitate the condition?</li><li>Write down the management of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Hepatic encephalopathy.</li><li><b>Precipitating factors:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your clinical diagnosis?</li><li>What factors can precipitate the condition?</li><li>Write down the management of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Hepatic encephalopathy.</li><li><b>Precipitating factors:</b> <a data-see=\"p1-c14-0069\" href=\"#\">See the answer: What are the precipitating factors of hepatic encephalopathy?</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0076",
      "q": [
-      "A 48-year-old man who is alcoholic for the last 15 years presents with altered behavior and sleep pattern for 1 month. Physical examination reveals ascites and splenomegaly."
+      "A 48-year-old man who is alcoholic for the last 15 years presents with altered behavior and sleep pattern for 1 month. Physical examination reveals ascites and splenomegaly.",
+      "What other physical signs you would look for during his clinical evaluation?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What other physical signs you would look for during his clinical evaluation?</li><li>How will you treat him?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> CLD with hepatic encephalopathy.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0074\" href=\"#\">See the answer: A 60-years-old man with H/O jaundice 20 years back presented with progressive a…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0086\" href=\"#\">See the answer: A patient of 40 years presents with features of hepatic encephalopathy.</a></li></ul>",
      "tags": [
       "DU",
       "20N"
      ],
      "topics": [
       "P1-ascites"
-     ]
+     ],
+     "see": "p1-c14-0074"
     },
     {
      "id": "p1-c14-0077",
      "q": [
-      "A 50 years old man presented with gradual abdominal distension for 3 months and altered mentation for 3 days. He has history of jaundice 6 months back."
+      "A 50 years old man presented with gradual abdominal distension for 3 months and altered mentation for 3 days. He has history of jaundice 6 months back.",
+      "What is your provisional diagnosis?",
+      "What relevant physical findings you will search?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What relevant physical findings you will search?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Hepatic encephalopathy.</li><li><b>Physical findings:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Hepatic encephalopathy.</li><li><b>Physical findings:</b> <a data-see=\"p1-c14-0039\" href=\"#\">See the answer: A 35 year old woman presents with generalized weakness, pallor and lump at the…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -940,28 +1037,36 @@
      "q": [
       "A patient of CLD suddenly developed disorientation and altered sleep pattern."
      ],
-     "a": "<ul><li>What is the diagnosis? Enumerate differential diagnoses of this condition.</li><li>What are the factors precipitating this situation?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hepatic encephalopathy.</li></ul>\n<p><b>D/D:</b> Please see above.</p>\n<ul><li><b>Precipitating factors:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the diagnosis? Enumerate differential diagnoses of this condition.</li><li>What are the factors precipitating this situation?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hepatic encephalopathy.</li></ul>\n<p><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Precipitating factors:</b> <a data-see=\"p1-c14-0069\" href=\"#\">See the answer: What are the precipitating factors of hepatic encephalopathy?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0079",
      "q": [
-      "A 50 years old man presented with gradual abdominal distension, leg oedema for two months and incoherent talk for 6 hours. He has H/O jaundice 6 years back."
+      "A 50 years old man presented with gradual abdominal distension, leg oedema for two months and incoherent talk for 6 hours. He has H/O jaundice 6 years back.",
+      "What history and clinical examination will you do for diagnosis?",
+      "Mention relevant investigations.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What history and clinical examination will you do for diagnosis?</li><li>Mention relevant investigations.</li><li>How will you manage this patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Hepatic encephalopathy.</li><li><b>Physical findings:</b> <a data-see=\"p1-c14-0077\" href=\"#\">See the answer: A 50 years old man presented with gradual abdominal distension for 3 months and…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0068\" href=\"#\">See the answer: How will you manage a case of hepatic encephalopathy?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema",
       "P1-jaundice"
-     ]
+     ],
+     "see": "p1-c14-0077"
     },
     {
      "id": "p1-c14-0080",
      "q": [
-      "A 45 years old man admitted in the medicine ward with altered mental status. On examination he has ascites and splenomegaly. Investigations reveal HBsAg (+)ve, hypoalbuminaemia and prolonged prothrombin time."
+      "A 45 years old man admitted in the medicine ward with altered mental status. On examination he has ascites and splenomegaly. Investigations reveal HBsAg (+)ve, hypoalbuminaemia and prolonged prothrombin time.",
+      "What is the cause of his altered mental status?",
+      "Mention two clinical findings that support your diagnosis.",
+      "Mention three important precipitating causes.",
+      "Outline management of this patient."
      ],
-     "a": "<ul><li>What is the cause of his altered mental status?</li><li>Mention two clinical findings that support your diagnosis.</li><li>Mention three important precipitating causes.</li><li>Outline management of this patient.</li></ul>\n\n<ul><li><b>Cause of altered mental status:</b> Hepatic encephalopathy.</li><li><b>Two clinical findings:</b><ul><li>Flapping tremor.</li><li>Bilateral extensor plantar response.</li></ul></li><li><b>Precipitating causes:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Cause of altered mental status:</b> Hepatic encephalopathy.</li><li><b>Two clinical findings:</b><ul><li>Flapping tremor.</li><li>Bilateral extensor plantar response.</li></ul></li><li><b>Precipitating causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c14-0068\" href=\"#\">See the answer: How will you manage a case of hepatic encephalopathy?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites"
@@ -970,9 +1075,11 @@
     {
      "id": "p1-c14-0081",
      "q": [
-      "A 20 year old man presented with jaundice and loss of consciousness for 2 days."
+      "A 20 year old man presented with jaundice and loss of consciousness for 2 days.",
+      "What is your diagnosis?",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hepatic encephalopathy.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hepatic encephalopathy.</li><li><b>Management:</b> <a data-see=\"p1-c14-0054\" href=\"#\">See the answer: Give the management of acute liver failure.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -983,27 +1090,36 @@
      "q": [
       "A diagnosed case of cirrhosis of liver admitted in drowsy state and irrelevant talks. What is the name of this condition? What factors can precipitate this condition?"
      ],
-     "a": "<p><b>Name of the condition:</b> Hepatic encephalopathy.</p>\n<p><b>Precipitating factors:</b> Please see above.</p>",
+     "a": "<p><b>Name of the condition:</b> Hepatic encephalopathy.</p>\n<p><b>Precipitating factors:</b> <a data-see=\"p1-c14-0069\" href=\"#\">See the answer: What are the precipitating factors of hepatic encephalopathy?</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0083",
      "q": [
-      "A 45 year old male presented in the emergency department with altered mental state. Examination revealed ascites and splenomegaly."
+      "A 45 year old male presented in the emergency department with altered mental state. Examination revealed ascites and splenomegaly.",
+      "What is the most likely cause of his altered mental state?",
+      "Mention two signs to support your diagnosis.",
+      "Mention important four precipitating factors for developing such condition.",
+      "Outline management of such patient."
      ],
-     "a": "<ul><li>What is the most likely cause of his altered mental state?</li><li>Mention two signs to support your diagnosis.</li><li>Mention important four precipitating factors for developing such condition.</li><li>Outline management of such patient.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-ascites"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0084",
      "q": [
-      "A 45 years old man admitted in the medicine ward with altered mental status. On examination he has ascites and splenomegaly. Investigations revealed HBsAg +ve, hypoalbuminaemia and prolonged prothrombin time."
+      "A 45 years old man admitted in the medicine ward with altered mental status. On examination he has ascites and splenomegaly. Investigations revealed HBsAg +ve, hypoalbuminaemia and prolonged prothrombin time.",
+      "What is the cause of this altered mental status?",
+      "Mention 2 clinical findings that support your diagnosis.",
+      "Mention 3 important precipitating causes of this condition.",
+      "Outline the management of this patient."
      ],
-     "a": "<ul><li>What is the cause of this altered mental status?</li><li>Mention 2 clinical findings that support your diagnosis.</li><li>Mention 3 important precipitating causes of this condition.</li><li>Outline the management of this patient.</li></ul>\n\n<ul><li><b>Cause:</b> Hepatic encephalopathy.</li><li><b>Clinical findings:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Cause:</b> Hepatic encephalopathy.</li><li><b>Clinical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites"
@@ -1012,7 +1128,26 @@
     {
      "id": "p1-c14-0085",
      "q": [
-      "A 40 year old patient of liver cirrhosis presents with features of hepatic encephalopathy."
+      "A 40 year old patient of liver cirrhosis presents with features of hepatic encephalopathy.",
+      "What precipitating factors you look for in this patient?",
+      "Mention the treatment plan for the patient."
+     ],
+     "a": "",
+     "tags": [
+      "DU",
+      "14J"
+     ],
+     "topics": [
+      "P1-hepatic-encephalopathy"
+     ],
+     "noAnswer": true
+    },
+    {
+     "id": "p1-c14-0086",
+     "q": [
+      "A patient of 40 years presents with features of hepatic encephalopathy.",
+      "Write down the precipitating factors you would look for.",
+      "Mention a treatment plan for this patient."
      ],
      "a": "<ul><li>What precipitating factors you look for in this patient?</li><li>Mention the treatment plan for the patient.</li></ul>",
      "tags": [
@@ -1021,21 +1156,8 @@
      ],
      "topics": [
       "P1-hepatic-encephalopathy"
-     ]
-    },
-    {
-     "id": "p1-c14-0086",
-     "q": [
-      "A patient of 40 years presents with features of hepatic encephalopathy."
      ],
-     "a": "<ul><li>Write down the precipitating factors you would look for.</li><li>Mention a treatment plan for this patient.</li></ul>\n\n<p>Please see above.</p>",
-     "tags": [
-      "DU",
-      "14J"
-     ],
-     "topics": [
-      "P1-hepatic-encephalopathy"
-     ]
+     "see": "p1-c14-0085"
     },
     {
      "id": "p1-c14-0087",
@@ -1159,9 +1281,12 @@
     {
      "id": "p1-c14-0098",
      "q": [
-      "A 50-years-old lady of chronic liver disease presented with increasing jaundice and ascites for last two weeks."
+      "A 50-years-old lady of chronic liver disease presented with increasing jaundice and ascites for last two weeks.",
+      "What may be the possible causes?",
+      "What other important physical findings will you search for?",
+      "What relevant investigation will you suggest?"
      ],
-     "a": "<ul><li>What may be the possible causes?</li><li>What other important physical findings will you search for?</li><li>What relevant investigation will you suggest?</li></ul>\n\n<ul><li><b>Possible causes:</b><ul><li>Hepatocellular carcinoma.</li><li>Hepatic failure.</li></ul></li><li><b>Other important findings:</b><ul><li>Tender hepatomegaly with hepatic bruit.</li><li>Altered consciousness level, flapping tremor.</li></ul></li><li><b>Relevant investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible causes:</b><ul><li>Hepatocellular carcinoma.</li><li>Hepatic failure.</li></ul></li><li><b>Other important findings:</b><ul><li>Tender hepatomegaly with hepatic bruit.</li><li>Altered consciousness level, flapping tremor.</li></ul></li><li><b>Relevant investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -1171,9 +1296,11 @@
     {
      "id": "p1-c14-0099",
      "q": [
-      "A 40 year old man came to you with history of jaundice and abdominal distension. You suspected as a case of chronic liver disease."
+      "A 40 year old man came to you with history of jaundice and abdominal distension. You suspected as a case of chronic liver disease.",
+      "Make a checklist of clinical signs to establish your diagnosis.",
+      "Mention the precipitating causes of hepatic encephalopathy."
      ],
-     "a": "<ul><li>Make a checklist of clinical signs to establish your diagnosis.</li><li>Mention the precipitating causes of hepatic encephalopathy.</li></ul>\n\n<ul><li><b>Clinical signs:</b> Please see above.</li><li><b>Precipitating factors of hepatic encephalopathy:</b> Please see in 'hepatic encephalopathy' portion.</li></ul>",
+     "a": "<ul><li><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Precipitating factors of hepatic encephalopathy:</b> Please see in 'hepatic encephalopathy' portion.</li></ul>",
      "tags": [
       "DU",
       "23N"
@@ -1185,29 +1312,37 @@
     {
      "id": "p1-c14-0100",
      "q": [
-      "A 58-year-old alcoholic male came to emergency department with abdominal distension and haematemesis."
+      "A 58-year-old alcoholic male came to emergency department with abdominal distension and haematemesis.",
+      "What is your diagnosis?",
+      "What are the investigations will you do to diagnose the case?",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the investigations will you do to diagnose the case?</li><li>How will you treat the patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CLD with portal hypertension.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CLD with portal hypertension.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0094\" href=\"#\">See the answer: Write down the investigations &amp; treatment of CLD.</a></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0094\" href=\"#\">See the answer: Write down the investigations &amp; treatment of CLD.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0101",
      "q": [
-      "A 39-year-old man presented with gradual distension of his abdomen for two months. On examination he has ascites and there is splenomegaly."
+      "A 39-year-old man presented with gradual distension of his abdomen for two months. On examination he has ascites and there is splenomegaly.",
+      "What is your probable diagnosis?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-ascites"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0102",
      "q": [
-      "A 40-year-old patient presents with huge ascites. He has history of jaundice in the past."
+      "A 40-year-old patient presents with huge ascites. He has history of jaundice in the past.",
+      "What is most likely diagnosis?",
+      "What are the other clinical findings you will look?",
+      "Write down the probable complications."
      ],
-     "a": "<ul><li>What is most likely diagnosis?</li><li>What are the other clinical findings you will look?</li><li>Write down the probable complications.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CLD with portal hypertension.</li><li><b>Other clinical findings:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CLD with portal hypertension.</li><li><b>Other clinical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Complications:</b> <a data-see=\"p1-c14-0060\" href=\"#\">See the answer: A previously healthy young lady presented with deep jaundice and altered consci…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -1217,27 +1352,37 @@
     {
      "id": "p1-c14-0103",
      "q": [
-      "A middle-aged man presented with abdominal swelling and bilateral testicular atrophy."
+      "A middle-aged man presented with abdominal swelling and bilateral testicular atrophy.",
+      "Make a checklist of physical signs to find out?",
+      "How will you treat ascites of a CLD patient?"
      ],
-     "a": "<ul><li>Make a checklist of physical signs to find out?</li><li>How will you treat ascites of a CLD patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li>What is your probable diagnosis?</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c14-0101"
     },
     {
      "id": "p1-c14-0104",
      "q": [
-      "A 45-year-old alcoholic man presents with gradual distension of his abdomen for two months. On examination his pulse-88/min, BP-110/60 mmHg and there is palmar erythema."
+      "A 45-year-old alcoholic man presents with gradual distension of his abdomen for two months. On examination his pulse-88/min, BP-110/60 mmHg and there is palmar erythema.",
+      "What are the other clinical features you will look for during physical examination?",
+      "How will you investigate him?",
+      "How will you treat & follow up of his abdominal distension?"
      ],
-     "a": "<ul><li>What are the other clinical features you will look for during physical examination?</li><li>How will you investigate him?</li><li>How will you treat &amp; follow up of his abdominal distension?</li></ul>\n\n<ul><li><b>Other clinical features:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment and follow up of ascites:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Other clinical features:</b> <a data-see=\"p1-c14-0102\" href=\"#\">See the answer: A 40-year-old patient presents with huge ascites. He has history of jaundice in…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0100\" href=\"#\">See the answer: A 58-year-old alcoholic male came to emergency department with abdominal disten…</a></li><li><b>Treatment and follow up of ascites:</b> <a data-see=\"p1-c14-0095\" href=\"#\">See the answer: How will you daily follow up a patient of cirrhosis of liver admitted in medici…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0105",
      "q": [
-      "A 53-year-old man presents with gradually developed ascites over 9 months. He gives a history of jaundice 3 years back. On examination he has leukonychia, moderate jaundice and moderate splenomegaly. He has non-palpable liver and no lymphadenopathy."
+      "A 53-year-old man presents with gradually developed ascites over 9 months. He gives a history of jaundice 3 years back. On examination he has leukonychia, moderate jaundice and moderate splenomegaly. He has non-palpable liver and no lymphadenopathy.",
+      "What is the most likely diagnosis?",
+      "Name four more clinical signs you may find.",
+      "Name two etiologies of this condition.",
+      "How will you treat his ascites?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Name four more clinical signs you may find.</li><li>Name two etiologies of this condition.</li><li>How will you treat his ascites?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CLD.</li><li><b>Other clinical signs:</b> Please see above.</li><li><b>2 causes:</b> Please see above.</li><li><b>Treatment of ascites:</b> Please see above.</li></ul>\n<p>A 51-year-old male presents with distension of his abdomen for last 2 months. On examination the patient has ascites and engorged vein over his abdomen. [SUST- 20N]</p>\n<ul><li>What are the other clinical findings you will look for during history and physical examination?</li><li>Give an outline of investigations you plan for him.</li><li>How will you treat his ascites?</li></ul>\n\n<p>Please see above.</p>\n<p>A 45 years old injection drug abuser presented to you with progressive distension of abdomen. Examination reveals he has ascites and mild splenomegaly. [SUST- 20M]</p>\n<ul><li>What are the other clinical features will you look for to support the diagnosis?</li><li>Write down important investigation with expected findings.</li><li>What are the management options of his ascites?</li></ul>\n\n<p>Please see above.</p>\n<p>A 40 years old man with past H/O jaundice has presented with gradual abdominal distension for three months and cloudiness of consciousness for 3 days. His temperature was 100°F, abdomen was diffusely tender.</p>\n<ul><li>What is your diagnosis? What history and clinical examination you will do for diagnosis?</li><li>Mention important investigations with interpretation.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CLD with hepatic encephalopathy with spontaneous bacterial peritonitis.</li></ul>\n<p><b>History and clinical examination:</b> Please see in respective portion.</p>\n<ul><li><b>Investigations:</b> Please see in respective portion.</li><li><b>Management:</b> Please see in respective portion.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CLD.</li><li><b>Other clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>2 causes:</b> <a data-see=\"p1-c14-0099\" href=\"#\">See the answer: A 40 year old man came to you with history of jaundice and abdominal distension…</a></li><li><b>Treatment of ascites:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p>A 51-year-old male presents with distension of his abdomen for last 2 months. On examination the patient has ascites and engorged vein over his abdomen. [SUST- 20N]</p>\n<ul><li>What are the other clinical findings you will look for during history and physical examination?</li><li>Give an outline of investigations you plan for him.</li><li>How will you treat his ascites?</li></ul>\n\n<p>Please see above.</p>\n<p>A 45 years old injection drug abuser presented to you with progressive distension of abdomen. Examination reveals he has ascites and mild splenomegaly. [SUST- 20M]</p>\n<ul><li>What are the other clinical features will you look for to support the diagnosis?</li><li>Write down important investigation with expected findings.</li><li>What are the management options of his ascites?</li></ul>\n\n<p>Please see above.</p>\n<p>A 40 years old man with past H/O jaundice has presented with gradual abdominal distension for three months and cloudiness of consciousness for 3 days. His temperature was 100°F, abdomen was diffusely tender.</p>\n<ul><li>What is your diagnosis? What history and clinical examination you will do for diagnosis?</li><li>Mention important investigations with interpretation.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CLD with hepatic encephalopathy with spontaneous bacterial peritonitis.</li></ul>\n<p><b>History and clinical examination:</b> Please see in respective portion.</p>\n<ul><li><b>Investigations:</b> Please see in respective portion.</li><li><b>Management:</b> Please see in respective portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -1249,7 +1394,7 @@
      "q": [
       "A 48 year old male who is alcoholic for last 15 years presents with altered behavior and sleep pattern for 1 month. Physical examination reveals ascites and splenomegaly."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What are the other signs that you would look for during his clinical evaluation?</li><li>How would you select investigations for him along with reasons for selection? Answer</li><li><b>Most likely diagnosis:</b> CLD with portal hypertension with hepatic encephalopathy.</li><li><b>Other signs:</b> Please see above.</li><li><b>Investigations:</b> Please see above (except viral markers).</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>What are the other signs that you would look for during his clinical evaluation?</li><li>How would you select investigations for him along with reasons for selection? Answer</li><li><b>Most likely diagnosis:</b> CLD with portal hypertension with hepatic encephalopathy.</li><li><b>Other signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0100\" href=\"#\">See the answer: A 58-year-old alcoholic male came to emergency department with abdominal disten…</a>(except viral markers).</li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites"
@@ -1258,9 +1403,12 @@
     {
      "id": "p1-c14-0107",
      "q": [
-      "A 50-year-old male person presented with abdominal swelling and leg oedema. He has past history of HBsAg positive."
+      "A 50-year-old male person presented with abdominal swelling and leg oedema. He has past history of HBsAg positive.",
+      "What is your diagnosis?",
+      "What are the most important clinical findings you will search for?",
+      "What may be the complications in this case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the most important clinical findings you will search for?</li><li>What may be the complications in this case?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CLD with portal hypertension.</li><li><b>Clinical findings:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CLD with portal hypertension.</li><li><b>Clinical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Complications:</b> <a data-see=\"p1-c14-0102\" href=\"#\">See the answer: A 40-year-old patient presents with huge ascites. He has history of jaundice in…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -1269,18 +1417,23 @@
     {
      "id": "p1-c14-0108",
      "q": [
-      "A 50 years old male presented with abdominal distension and fatigue. He is mildly icteric and has splenomegaly."
+      "A 50 years old male presented with abdominal distension and fatigue. He is mildly icteric and has splenomegaly.",
+      "What history and clinical examination you will do to reach the diagnosis?",
+      "Mention the investigations for diagnosis.",
+      "How will you treat ascites in this patient?"
      ],
-     "a": "<ul><li>What history and clinical examination you will do to reach the diagnosis?</li><li>Mention the investigations for diagnosis.</li><li>How will you treat ascites in this patient?</li></ul>\n\n<p>From this above clinical scenario, the most likely diagnosis is CLD.</p>\n<ul><li><b>History:</b><ul><li>For aetiology → Past history of jaundice, known hepatitis B or C infection, alcohol, DM.</li><li>For complications → Haematemesis, melaena, per-rectal bleeding, level of consciousness, abdominal pain, fever.</li></ul></li></ul>\n<p><b>Clinical examination:</b> Please see above.</p>\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>Treatment of ascites:</b> Please see above.</li></ul>",
+     "a": "<p>From this above clinical scenario, the most likely diagnosis is CLD.</p>\n<ul><li><b>History:</b><ul><li>For aetiology → Past history of jaundice, known hepatitis B or C infection, alcohol, DM.</li><li>For complications → Haematemesis, melaena, per-rectal bleeding, level of consciousness, abdominal pain, fever.</li></ul></li></ul>\n<p><b>Clinical examination:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c14-0100\" href=\"#\">See the answer: A 58-year-old alcoholic male came to emergency department with abdominal disten…</a></li><li><b>Treatment of ascites:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0109",
      "q": [
-      "A 50 years farmer presented with moderate splenomegaly and ascites."
+      "A 50 years farmer presented with moderate splenomegaly and ascites.",
+      "What are the differential diagnoses?",
+      "Mention the stigmata of cirrhosis of liver."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Mention the stigmata of cirrhosis of liver.</li></ul>\n\n<ul><li><b>Causes of moderate splenomegaly with ascites:</b><ul><li>CLD with portal hypertension.</li><li>Lymphoma.</li><li>Disseminated TB.</li><li>Connective tissue disease.</li></ul></li><li><b>Stigmata of cirrhosis of liver:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Causes of moderate splenomegaly with ascites:</b><ul><li>CLD with portal hypertension.</li><li>Lymphoma.</li><li>Disseminated TB.</li><li>Connective tissue disease.</li></ul></li><li><b>Stigmata of cirrhosis of liver:</b> <a data-see=\"p1-c14-0091\" href=\"#\">See the answer: What are the physical signs / clinical features of CLD or liver cirrhosis or he…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites"
@@ -1289,9 +1442,12 @@
     {
      "id": "p1-c14-0110",
      "q": [
-      "A 50 years old shopkeeper presented to hospital with jaundice and ascites. On examination, there is spider telangiectasia, splenomegaly and testicular atrophy."
+      "A 50 years old shopkeeper presented to hospital with jaundice and ascites. On examination, there is spider telangiectasia, splenomegaly and testicular atrophy.",
+      "What is the diagnosis?",
+      "How will you evaluate the patient?",
+      "How will you manage ascites of this patient?"
      ],
-     "a": "<ul><li>What is the diagnosis?</li><li>How will you evaluate the patient?</li><li>How will you manage ascites of this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> CLD with portal hypertension.</li><li><b>Evaluation:</b> Please see above.</li><li><b>Management of ascites:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> CLD with portal hypertension.</li><li><b>Evaluation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management of ascites:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -1301,9 +1457,12 @@
     {
      "id": "p1-c14-0111",
      "q": [
-      "A 52 years old man has been suffering from jaundice for 8 months. On examination, ascites, splenomegaly and distended veins over abdomen are present."
+      "A 52 years old man has been suffering from jaundice for 8 months. On examination, ascites, splenomegaly and distended veins over abdomen are present.",
+      "What is your clinical diagnosis?",
+      "How will you investigate him?",
+      "How will you manage his ascites?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate him?</li><li>How will you manage his ascites?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> CLD with portal hypertension.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> CLD with portal hypertension.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0108\" href=\"#\">See the answer: A 50 years old male presented with abdominal distension and fatigue. He is mild…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0094\" href=\"#\">See the answer: Write down the investigations &amp; treatment of CLD.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites",
@@ -1313,27 +1472,37 @@
     {
      "id": "p1-c14-0112",
      "q": [
-      "A middle-aged male presented with haematemesis and melaena. He is found severely anaemic and mildly icteric with tachycardia and hypotension with spider angioma and splenomegaly."
+      "A middle-aged male presented with haematemesis and melaena. He is found severely anaemic and mildly icteric with tachycardia and hypotension with spider angioma and splenomegaly.",
+      "Write down the possible aetiology.",
+      "Mention the rational investigations with expected findings.",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>Write down the possible aetiology.</li><li>Mention the rational investigations with expected findings.</li><li>How will you manage the case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p1-c14-0113",
      "q": [
-      "A 35 years old man presented with haematemesis and melaena. On examination, he is icteric and there is mild splenomegaly."
+      "A 35 years old man presented with haematemesis and melaena. On examination, he is icteric and there is mild splenomegaly.",
+      "What is the most likely diagnosis?",
+      "Mention the rational investigations.",
+      "How would you manage such case?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention the rational investigations.</li><li>How would you manage such case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> CLD with portal hypertension with ruptured oesophageal varices.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above (Management of haematemesis &amp; melaena + CLD).</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> CLD with portal hypertension with ruptured oesophageal varices.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0108\" href=\"#\">See the answer: A 50 years old male presented with abdominal distension and fatigue. He is mild…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0084\" href=\"#\">See the answer: A 45 years old man admitted in the medicine ward with altered mental status. On…</a>(Management of haematemesis &amp; melaena + CLD).</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0114",
      "q": [
-      "A 47 years male presented with recurrent haematemesis for 1 day with H/O jaundice and progressive abdominal distension for last 6 months."
+      "A 47 years male presented with recurrent haematemesis for 1 day with H/O jaundice and progressive abdominal distension for last 6 months.",
+      "What is your clinical diagnosis?",
+      "Name 4 common causes of haematemesis.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Name 4 common causes of haematemesis.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> CLD with portal hypertension.</li><li><b>4 common causes of haematemesis:</b><ul><li>Ruptured oesophageal varices.</li><li>Bleeding peptic ulcer disease.</li><li>Bleeding disorders.</li><li>Carcinoma stomach.</li></ul></li><li><b>Management:</b><ul><li><b>Management of haematemesis:</b> Please see in the respective chapter.</li><li><b>Management of CLD:</b> Please see above.</li></ul></li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> CLD with portal hypertension.</li><li><b>4 common causes of haematemesis:</b><ul><li>Ruptured oesophageal varices.</li><li>Bleeding peptic ulcer disease.</li><li>Bleeding disorders.</li><li>Carcinoma stomach.</li></ul></li><li><b>Management:</b><ul><li><b>Management of haematemesis:</b> Please see in the respective chapter.</li><li><b>Management of CLD:</b> <a data-see=\"p1-c14-0084\" href=\"#\">See the answer: A 45 years old man admitted in the medicine ward with altered mental status. On…</a></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -1430,9 +1599,12 @@
     {
      "id": "p1-c14-0122",
      "q": [
-      "A man of 50 years age presented with haematemesis, ascites & oliguria."
+      "A man of 50 years age presented with haematemesis, ascites & oliguria.",
+      "What is the most likely diagnosis?",
+      "How will you assess & investigate him?",
+      "Give the outline of treatment."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you assess &amp; investigate him?</li><li>Give the outline of treatment.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Ruptured oesophageal varices due to portal hypertension due to liver cirrhosis (oliguria is due to the consequence of hematemesis &amp; hypovolaemia).</li><li><b>Assessment &amp; investigation:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Ruptured oesophageal varices due to portal hypertension due to liver cirrhosis (oliguria is due to the consequence of hematemesis &amp; hypovolaemia).</li><li><b>Assessment &amp; investigation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0094\" href=\"#\">See the answer: Write down the investigations &amp; treatment of CLD.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-ascites"
@@ -1441,9 +1613,12 @@
     {
      "id": "p1-c14-0123",
      "q": [
-      "A 35 years old male presented with sudden onset haematemesis & melaena in the emergency department. He is found to be severely anaemic & mildly icteric. His pulse is 120 beats/min and BP 90/50 mmHg and there are multiple spider angioma over the chest and there is also splenomegaly."
+      "A 35 years old male presented with sudden onset haematemesis & melaena in the emergency department. He is found to be severely anaemic & mildly icteric. His pulse is 120 beats/min and BP 90/50 mmHg and there are multiple spider angioma over the chest and there is also splenomegaly.",
+      "Write down the possible aetiology of such an event.",
+      "Mention the rational investigations with the expected findings.",
+      "How would you manage the case?"
      ],
-     "a": "<ul><li>Write down the possible aetiology of such an event.</li><li>Mention the rational investigations with the expected findings.</li><li>How would you manage the case?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Ruptured oesophageal varices due to portal hypertension due to liver cirrhosis.</li><li><b>Rational investigations with expected findings:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Ruptured oesophageal varices due to portal hypertension due to liver cirrhosis.</li><li><b>Rational investigations with expected findings:</b> <a data-see=\"p1-c14-0119\" href=\"#\">See the answer: How do you manage a case with variceal bleeding?</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0119\" href=\"#\">See the answer: How do you manage a case with variceal bleeding?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-haematemesis-melaena-gi-bleeding"
@@ -1506,18 +1681,23 @@
     {
      "id": "p1-c14-0129",
      "q": [
-      "A 17-year-old boy has been suffering from low grade fever for 03 days followed by severe anorexia, vomiting, loss of appetite and gradual development of yellow coloration of eyes and urine. On general examination, he is moderately icteric with no lymphadenopathy and on abdominal examination revealed firm, tender hepatomegaly 02 cm from right costal margin in mid clavicular line."
+      "A 17-year-old boy has been suffering from low grade fever for 03 days followed by severe anorexia, vomiting, loss of appetite and gradual development of yellow coloration of eyes and urine. On general examination, he is moderately icteric with no lymphadenopathy and on abdominal examination revealed firm, tender hepatomegaly 02 cm from right costal margin in mid clavicular line.",
+      "What is your probable diagnosis?",
+      "Name 04 investigations that you want to do for diagnosis?",
+      "Outline a management plan for this patient."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Name 04 investigations that you want to do for diagnosis?</li><li>Outline a management plan for this patient.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Acute viral hepatitis.</li><li><b>4 investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Acute viral hepatitis.</li><li><b>4 investigations:</b> <a data-see=\"p1-c14-0123\" href=\"#\">See the answer: A 35 years old male presented with sudden onset haematemesis &amp; melaena in the e…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0119\" href=\"#\">See the answer: How do you manage a case with variceal bleeding?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0130",
      "q": [
-      "A 20 years student presented with yellow urine, abdominal pain, vomiting, anorexia."
+      "A 20 years student presented with yellow urine, abdominal pain, vomiting, anorexia.",
+      "What is your diagnosis? What are the causes of this condition?",
+      "Write down the complications & management of this condition."
      ],
-     "a": "<ul><li>What is your diagnosis? What are the causes of this condition?</li><li>Write down the complications &amp; management of this condition.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Acute viral hepatitis.</li></ul>\n<p><b>Causes:</b> Please see above.</p>\n<ul><li><b>Complications &amp; management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Acute viral hepatitis.</li></ul>\n<p><b>Causes:</b> <a data-see=\"p1-c14-0119\" href=\"#\">See the answer: How do you manage a case with variceal bleeding?</a></p>\n<ul><li><b>Complications &amp; management:</b> <a data-see=\"p1-c14-0129\" href=\"#\">See the answer: A 17-year-old boy has been suffering from low grade fever for 03 days followed…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -1526,18 +1706,24 @@
     {
      "id": "p1-c14-0131",
      "q": [
-      "A 40-year-old female presented with right upper quadrant pain and vomiting for 3 days; patient is febrile and mildly icteric."
+      "A 40-year-old female presented with right upper quadrant pain and vomiting for 3 days; patient is febrile and mildly icteric.",
+      "Name three differential diagnoses.",
+      "What history and clinical examination will you do to reach your diagnosis?",
+      "Give the management of any one of your differential diagnosis."
      ],
-     "a": "<ul><li>Name three differential diagnoses.</li><li>What history and clinical examination will you do to reach your diagnosis?</li><li>Give the management of any one of your differential diagnosis.</li></ul>\n\n<ul><li><b>3 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li></ul></li></ul>",
+     "a": "<ul><li><b>3 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0132",
      "q": [
-      "A 28-year-old female presented with loss of appetite and generalized weakness for 02 weeks. On examination she is icteric and having enlarged tender liver."
+      "A 28-year-old female presented with loss of appetite and generalized weakness for 02 weeks. On examination she is icteric and having enlarged tender liver.",
+      "What is your clinical diagnosis?",
+      "What are the other causes of tender hepatomegaly?",
+      "How will you investigate and treat this patient?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What are the other causes of tender hepatomegaly?</li><li>How will you investigate and treat this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute viral hepatitis.</li><li><b>Other causes of tender hepatomegaly:</b><ul><li>Liver abscess.</li><li>Congestive cardiac failure.</li><li>Hepatocellular carcinoma.</li></ul></li><li><b>Investigations and treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute viral hepatitis.</li><li><b>Other causes of tender hepatomegaly:</b><ul><li>Liver abscess.</li><li>Congestive cardiac failure.</li><li>Hepatocellular carcinoma.</li></ul></li><li><b>Investigations and treatment:</b> <a data-see=\"p1-c14-0129\" href=\"#\">See the answer: A 17-year-old boy has been suffering from low grade fever for 03 days followed…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1546,7 +1732,7 @@
      "q": [
       "A 43 years male presented with abdominal pain and vomiting for six days. On examination he is icteric, has tender hepatomegaly."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down three etiologies for this condition.</li><li><b>Note</b> three complications patient may develop.</li><li>Mention four investigations for this patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>Etiologies:</b> Hepatitis-A, E, B.</li><li><b>Three complications:</b> Please see above.</li><li><b>Four investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down three etiologies for this condition.</li><li><b>Note</b> three complications patient may develop.</li><li>Mention four investigations for this patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>Etiologies:</b> Hepatitis-A, E, B.</li><li><b>Three complications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Four investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -1555,18 +1741,23 @@
     {
      "id": "p1-c14-0134",
      "q": [
-      "A 35-year-old female presented with nausea, vomiting & yellow colouration of eyes and urine for 10 days. On examination there was tender hepatomegaly."
+      "A 35-year-old female presented with nausea, vomiting & yellow colouration of eyes and urine for 10 days. On examination there was tender hepatomegaly.",
+      "What are the points to be noted in history to reach your clinical diagnosis?",
+      "Write down complications of this condition."
      ],
-     "a": "<ul><li>What are the points to be noted in history to reach your clinical diagnosis?</li><li>Write down complications of this condition.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down three etiologies for this condition.</li><li><b>Note</b> three complications patient may develop.</li><li>Mention four investigations for this patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>Etiologies:</b> Hepatitis-A, E, B.</li><li><b>Three complications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Four investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c14-0133"
     },
     {
      "id": "p1-c14-0135",
      "q": [
-      "A 32 years old lady admitted with anorexia, yellowish sclera and urine. Clinical diagnosis is acute viral hepatitis."
+      "A 32 years old lady admitted with anorexia, yellowish sclera and urine. Clinical diagnosis is acute viral hepatitis.",
+      "Write down the checklist for daily monitoring of the case.",
+      "Write down the laboratory evaluation of such a case."
      ],
-     "a": "<ul><li>Write down the checklist for daily monitoring of the case.</li><li>Write down the laboratory evaluation of such a case.</li></ul>\n\n<ul><li><b>Daily monitoring:</b> Please see above.</li><li><b>Laboratory evaluation:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Daily monitoring:</b> <a data-see=\"p1-c14-0128\" href=\"#\">See the answer: Write down the checklist of daily monitoring for a case of acute viral hepatiti…</a></li><li><b>Laboratory evaluation:</b> <a data-see=\"p1-c14-0179\" href=\"#\">See the answer: How will you differentiate amoebic and pyogenic liver abscess?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-viral-hepatitis"
@@ -1575,9 +1766,11 @@
     {
      "id": "p1-c14-0136",
      "q": [
-      "A 40-year-old man has presented with anorexia, nausea, myalgia for 7 days, right upper abdominal pain and yellow colouration of skin, sclera & urine for 3 days. On examination, there is tender hepatomegaly."
+      "A 40-year-old man has presented with anorexia, nausea, myalgia for 7 days, right upper abdominal pain and yellow colouration of skin, sclera & urine for 3 days. On examination, there is tender hepatomegaly.",
+      "How will you investigate the case?",
+      "What possible complications may develop in this patient?"
      ],
-     "a": "<ul><li>How will you investigate the case?</li><li>What possible complications may develop in this patient?</li></ul>\n\n<p>From the above mentioned clinical scenario, the most likely diagnosis is acute viral hepatitis.</p>\n<ul><li><b>Investigations:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<p>From the above mentioned clinical scenario, the most likely diagnosis is acute viral hepatitis.</p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c14-0129\" href=\"#\">See the answer: A 17-year-old boy has been suffering from low grade fever for 03 days followed…</a></li><li><b>Complications:</b> <a data-see=\"p1-c14-0134\" href=\"#\">See the answer: A 35-year-old female presented with nausea, vomiting &amp; yellow colouration of ey…</a></li></ul>",
      "tags": [
       "DU",
       "21M"
@@ -1589,9 +1782,11 @@
     {
      "id": "p1-c14-0137",
      "q": [
-      "A young lady gives H/O fever for 5 days and severe anorexia with vomiting. Her blood test reveals raised bilirubin and ALT."
+      "A young lady gives H/O fever for 5 days and severe anorexia with vomiting. Her blood test reveals raised bilirubin and ALT.",
+      "What is your provisional diagnosis? Name some viral causative agents.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis? Name some viral causative agents.</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Acute viral hepatitis.</li></ul>\n<p><b>Viral agents:</b> Hepatitis E, A.</p>\n<ul><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Acute viral hepatitis.</li></ul>\n<p><b>Viral agents:</b> Hepatitis E, A.</p>\n<ul><li><b>Management:</b> <a data-see=\"p1-c14-0131\" href=\"#\">See the answer: A 40-year-old female presented with right upper quadrant pain and vomiting for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1600,25 +1795,30 @@
      "q": [
       "A 30 years old male presented with severe anorexia, nausea and vomiting for last 10 days. On examination, he is icteric and has tender hepatomegaly."
      ],
-     "a": "<ul><li>What is the most likely clinical diagnosis?</li><li>Write down investigations to establish diagnosis along with reasons for selection of those investigations.</li><li>Mention one serious complication of this condition that may lead to coma. Answer</li><li><b>Most likely clinical diagnosis:</b> Acute viral hepatitis.</li><li><b>Investigations:</b> Please see above.</li><li><b>1 serious complication that may lead to coma:</b> Acute liver failure (hepatic coma).</li></ul>",
+     "a": "<ul><li>What is the most likely clinical diagnosis?</li><li>Write down investigations to establish diagnosis along with reasons for selection of those investigations.</li><li>Mention one serious complication of this condition that may lead to coma. Answer</li><li><b>Most likely clinical diagnosis:</b> Acute viral hepatitis.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0129\" href=\"#\">See the answer: A 17-year-old boy has been suffering from low grade fever for 03 days followed…</a></li><li><b>1 serious complication that may lead to coma:</b> Acute liver failure (hepatic coma).</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0139",
      "q": [
-      "A 28 years old man presented with loss of appetite, generalized weakness and tiredness for 2 weeks. On examination, he is icteric and enlarged tender liver."
+      "A 28 years old man presented with loss of appetite, generalized weakness and tiredness for 2 weeks. On examination, he is icteric and enlarged tender liver.",
+      "What is your clinical diagnosis?",
+      "What are the other causes of tender hepatomegaly?",
+      "How will you investigate and treat the patient?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What are the other causes of tender hepatomegaly?</li><li>How will you investigate and treat the patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute viral hepatitis.</li><li><b>Other causes of tender hepatomegaly:</b> Liver abscess, CCF, hepatocellular carcinoma.</li><li><b>Investigations and treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute viral hepatitis.</li><li><b>Other causes of tender hepatomegaly:</b> Liver abscess, CCF, hepatocellular carcinoma.</li><li><b>Investigations and treatment:</b> <a data-see=\"p1-c14-0129\" href=\"#\">See the answer: A 17-year-old boy has been suffering from low grade fever for 03 days followed…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0140",
      "q": [
-      "A 32 years old patient presented with nausea, vomiting, fever and jaundice. On examination, there was tender hepatomegaly."
+      "A 32 years old patient presented with nausea, vomiting, fever and jaundice. On examination, there was tender hepatomegaly.",
+      "Write down the outline of investigations for this patient.",
+      "What are the causes of acute liver injury?"
      ],
-     "a": "<ul><li>Write down the outline of investigations for this patient.</li><li>What are the causes of acute liver injury?</li></ul>\n\n<p>a) In v e s tig a tio n s f o r a c u t e vir a l h e p a titis: P l e a s e s e e a b o v e.</p>\n<ul><li><b>Causes of acute liver injury:</b></li></ul>\n<p>Acute viral hepatitis Hepatotoxic drugs Toxins and poisons</p>",
+     "a": "<p>a) In v e s tig a tio n s f o r a c u t e vir a l h e p a titis: P l e a s e s e e a b o v e.</p>\n<ul><li><b>Causes of acute liver injury:</b></li></ul>\n<p>Acute viral hepatitis Hepatotoxic drugs Toxins and poisons</p>",
      "tags": [],
      "topics": [
       "P1-jaundice"
@@ -1627,18 +1827,24 @@
     {
      "id": "p1-c14-0141",
      "q": [
-      "A 30 years old lady presented with right upper quadrant pain and vomiting for two days. She is mildly icteric."
+      "A 30 years old lady presented with right upper quadrant pain and vomiting for two days. She is mildly icteric.",
+      "Mention 2 differential diagnoses.",
+      "What history and examination you will do to reach the diagnosis?",
+      "Outline the principles of management."
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>What history and examination you will do to reach the diagnosis?</li><li>Outline the principles of management.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Cholangitis.</li></ul></li><li><b>History and examination:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Cholangitis.</li></ul></li><li><b>History and examination:</b> <a data-see=\"p1-c14-0134\" href=\"#\">See the answer: A 35-year-old female presented with nausea, vomiting &amp; yellow colouration of ey…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0137\" href=\"#\">See the answer: A young lady gives H/O fever for 5 days and severe anorexia with vomiting. Her…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0142",
      "q": [
-      "A 30 years old male presented with 7 days fever and abdominal pain. On examination the patient was icteric."
+      "A 30 years old male presented with 7 days fever and abdominal pain. On examination the patient was icteric.",
+      "What is your most likely diagnosis?",
+      "What history and clinical examination will lead to your differential diagnosis?",
+      "Write down 4 investigations."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>What history and clinical examination will lead to your differential diagnosis?</li><li>Write down 4 investigations.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>History &amp; clinical examination for differentials:</b><ul><li>Prodromal symptoms <i>e.g.</i> anorexia, nausea, vomiting, tender hepatomegaly, dark urine → Acute viral hepatitis.<ul><li>High grade fever with chills and rigor, tender hepatomegaly → Liver abscess.</li><li>High grade fever with chills and rigor without hepatomegaly, pale stool, dark urine → Cholangitis.</li></ul></li></ul></li><li><b>4 investigations:</b><ul><li>Serum bilirubin, ALT (SGPT).</li><li>USG of hepatobiliary system.</li><li>Complete blood count with ESR.</li><li>Viral markers for hepatitis E and A viruses.</li></ul></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>History &amp; clinical examination for differentials:</b><ul><li>Prodromal symptoms <i>e.g.</i> anorexia, nausea, vomiting, tender hepatomegaly, dark urine → Acute viral hepatitis.<ul><li>High grade fever with chills and rigor, tender hepatomegaly → Liver abscess.</li><li>High grade fever with chills and rigor without hepatomegaly, pale stool, dark urine → Cholangitis.</li></ul></li></ul></li><li><b>4 investigations:</b><ul><li>Serum bilirubin, ALT (SGPT).</li><li>USG of hepatobiliary system.</li><li>Complete blood count with ESR.</li><li>Viral markers for hepatitis E and A viruses.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -1647,27 +1853,36 @@
     {
      "id": "p1-c14-0143",
      "q": [
-      "A 40 years old female presented with right upper quadrant pain and vomiting for 3 days. Patient is febrile and mildly icteric."
+      "A 40 years old female presented with right upper quadrant pain and vomiting for 3 days. Patient is febrile and mildly icteric.",
+      "Name 3 differential diagnoses.",
+      "What history and clinical examination you will do for your differential diagnoses?",
+      "Give the management of any one of your differential diagnoses."
      ],
-     "a": "<ul><li>Name 3 differential diagnoses.</li><li>What history and clinical examination you will do for your differential diagnoses?</li><li>Give the management of any one of your differential diagnoses.</li></ul>\n\n<ul><li><b>3 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li><li>Cholangitis.</li></ul></li><li><b>History and clinical examination:</b> Please see above.</li><li><b>Management of acute viral hepatitis:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>3 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li><li>Cholangitis.</li></ul></li><li><b>History and clinical examination:</b> <a data-see=\"p1-c14-0142\" href=\"#\">See the answer: A 30 years old male presented with 7 days fever and abdominal pain. On examinat…</a></li><li><b>Management of acute viral hepatitis:</b> <a data-see=\"p1-c14-0135\" href=\"#\">See the answer: A 32 years old lady admitted with anorexia, yellowish sclera and urine. Clinica…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c14-0144",
      "q": [
-      "A 19 years old male patient with anorexia, yellow colouration of urine and eye."
+      "A 19 years old male patient with anorexia, yellow colouration of urine and eye.",
+      "Mention other expected clinical findings.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>Mention other expected clinical findings.</li><li>How will you manage this patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>3 D/D:</b><ul><li>Acute viral hepatitis.</li><li>Liver abscess.</li><li>Cholangitis.</li></ul></li><li><b>History and clinical examination:</b> <a data-see=\"p1-c14-0143\" href=\"#\">See the answer: A 40 years old female presented with right upper quadrant pain and vomiting for…</a></li><li><b>Management of acute viral hepatitis:</b> <a data-see=\"p1-c14-0135\" href=\"#\">See the answer: A 32 years old lady admitted with anorexia, yellowish sclera and urine. Clinica…</a></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c14-0143"
     },
     {
      "id": "p1-c14-0145",
      "q": [
-      "A 22 year old lady presents with severe anorexia, nausea and vomiting for 4 days. She has a history of flu like illness one week back. Physical examination reveals enlarged liver which is mildly tender."
+      "A 22 year old lady presents with severe anorexia, nausea and vomiting for 4 days. She has a history of flu like illness one week back. Physical examination reveals enlarged liver which is mildly tender.",
+      "What is the most likely diagnosis?",
+      "Mention essential investigations with expected findings to establish diagnosis.",
+      "Write down some important complications of such illness."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention essential investigations with expected findings to establish diagnosis.</li><li>Write down some important complications of such illness.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Complications:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Acute viral hepatitis.</li><li><b>Investigations:</b> <a data-see=\"p1-c14-0142\" href=\"#\">See the answer: A 30 years old male presented with 7 days fever and abdominal pain. On examinat…</a></li><li><b>Complications:</b> <a data-see=\"p1-c14-0136\" href=\"#\">See the answer: A 40-year-old man has presented with anorexia, nausea, myalgia for 7 days, righ…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1676,7 +1891,7 @@
      "q": [
       "A 30 years old patient presents with fever, yellow colouration of eyes and vomiting. How will you proceed to manage the patient?"
      ],
-     "a": "<p>Diagnosis: Acute viral hepatitis.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Acute viral hepatitis.</p>\n<p><b>Management:</b> <a data-see=\"p1-c14-0143\" href=\"#\">See the answer: A 40 years old female presented with right upper quadrant pain and vomiting for…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -1722,7 +1937,7 @@
       "How will you manage a patient of hepatitis B?",
       "Give a plan of treatment of chronic hepatitis B virus infection."
      ],
-     "a": "<p>Management of hepatitis-B infection:</p>\n<p><b>History:</b></p>\n<ul><li>Blood transfusion ✓ Intravenous drug abuse.</li><li>Jaundice of the patient’s sexual partner. ✓ Sexual exposure.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Features of acute hepatitis:</b> Please see above</li><li><b>Chronic hepatitis:</b><ul><li>May be asymptomatic.</li><li>Mild, slowly progressive hepatitis.</li><li>Features of liver cirrhosis.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Liver function tests:</b></li><li><b>Serum bilirubin:</b> High.</li></ul>\n<p><b>» ALT (SGPT) &amp; AST (SGOT):</b> High.</p>\n<p><b>» Alkaline phosphatase:</b> Slightly high.</p>\n<ul><li><b>Viral markers:</b></li><li>HBsAg, anti-HBsAg antibody</li><li>Anti-HBcAg antibody</li><li>HBeAg, anti-HBeAg antibody</li><li><b>Viral load:</b> HBV-DNA can be measured by polymerase chain reaction (PCR) in the blood.</li><li>Ultrasonogram of hepatobiliary system.</li><li>Fibroscan of liver (for liver cirrhosis).</li><li><b>Liver biopsy:</b> In chronic cases.</li></ul>\n<p><b>Treatment of HBV infection:</b></p>\n<p><b>♦ Acute hepatitis B:</b> Supportive care with monitoring for acute liver failure, which occurs in less than 1% of cases.</p>\n<p>Chronic hepatitis B:</p>\n<ul><li>The indication for treatment is a high viral load in the presence of active hepatitis, as demonstrated by elevated serum transaminases and/or histological evidence of inflammation.</li><li><b>Drugs:</b></li></ul>\n<p><b>» Oral antiviral:</b> Entecavir, tenofovir, lamivudin.</p>\n<ul><li>Interferon-alpha.</li><li>Liver transplantation with prophylactic antiviral agents and hepatitis-B immunoglobulins.</li></ul>",
+     "a": "<p>Management of hepatitis-B infection:</p>\n<p><b>History:</b></p>\n<ul><li>Blood transfusion ✓ Intravenous drug abuse.</li><li>Jaundice of the patient’s sexual partner. ✓ Sexual exposure.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Features of acute hepatitis:</b> <a data-see=\"p1-c14-0135\" href=\"#\">See the answer: A 32 years old lady admitted with anorexia, yellowish sclera and urine. Clinica…</a></li><li><b>Chronic hepatitis:</b><ul><li>May be asymptomatic.</li><li>Mild, slowly progressive hepatitis.</li><li>Features of liver cirrhosis.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Liver function tests:</b></li><li><b>Serum bilirubin:</b> High.</li></ul>\n<p><b>» ALT (SGPT) &amp; AST (SGOT):</b> High.</p>\n<p><b>» Alkaline phosphatase:</b> Slightly high.</p>\n<ul><li><b>Viral markers:</b></li><li>HBsAg, anti-HBsAg antibody</li><li>Anti-HBcAg antibody</li><li>HBeAg, anti-HBeAg antibody</li><li><b>Viral load:</b> HBV-DNA can be measured by polymerase chain reaction (PCR) in the blood.</li><li>Ultrasonogram of hepatobiliary system.</li><li>Fibroscan of liver (for liver cirrhosis).</li><li><b>Liver biopsy:</b> In chronic cases.</li></ul>\n<p><b>Treatment of HBV infection:</b></p>\n<p><b>♦ Acute hepatitis B:</b> Supportive care with monitoring for acute liver failure, which occurs in less than 1% of cases.</p>\n<p>Chronic hepatitis B:</p>\n<ul><li>The indication for treatment is a high viral load in the presence of active hepatitis, as demonstrated by elevated serum transaminases and/or histological evidence of inflammation.</li><li><b>Drugs:</b></li></ul>\n<p><b>» Oral antiviral:</b> Entecavir, tenofovir, lamivudin.</p>\n<ul><li>Interferon-alpha.</li><li>Liver transplantation with prophylactic antiviral agents and hepatitis-B immunoglobulins.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1731,18 +1946,20 @@
      "q": [
       "Write short note on: HBV infection."
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<p>Hepatitis A virus:</p>\n<ul><li><b>Group:</b> The hepatitis A virus (HAV) belongs to the picornavirus group of enteroviruses</li><li><b>Nucleic acid:</b> RNA.</li><li><b>Route of transmission:</b> Spread by the faecal-oral route.</li><li>Only a single serotype.</li><li>Highly infectious.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p1-c14-0147"
     },
     {
      "id": "p1-c14-0153",
      "q": [
       "How will you evaluate an apparently healthy HBsAg positive adult?",
       "A 30 years old man patient comes to you with H/O HBsAg positive report for 9 months. For evaluation what investigations you will advise?",
-      "A 19 years old man presented with HBsAg positive on routine blood examination. How will you assess this patient further?"
+      "A 19 years old man presented with HBsAg positive on routine blood examination. How will you assess this patient further?",
+      "What advice you will give him for his future life style?"
      ],
-     "a": "<ul><li>What advice you will give him for his future life style?</li></ul>\n\n<p>Evaluation of an apparently healthy HBsAg positive adult:</p>\n<ul><li><b>Liver function tests:</b></li></ul>\n<p>» ALT - To see chronic hepatitis.</p>\n<ul><li><b>Viral markers:</b></li><li>HBeAg - To assess active replication of the virus.</li><li><b>Viral load:</b> HBV-DNA can be measured by polymerase chain reaction (PCR) in the blood.</li><li><b>Ultrasonogram of hepatobiliary system:</b> To see evidence of chronic hepatitis or cirrhosis.</li><li><b>Fibroscan of liver:</b> To see features of cirrhosis.</li><li><b>Liver biopsy:</b> In chronic cases.</li></ul>",
+     "a": "<p>Evaluation of an apparently healthy HBsAg positive adult:</p>\n<ul><li><b>Liver function tests:</b></li></ul>\n<p>» ALT - To see chronic hepatitis.</p>\n<ul><li><b>Viral markers:</b></li><li>HBeAg - To assess active replication of the virus.</li><li><b>Viral load:</b> HBV-DNA can be measured by polymerase chain reaction (PCR) in the blood.</li><li><b>Ultrasonogram of hepatobiliary system:</b> To see evidence of chronic hepatitis or cirrhosis.</li><li><b>Fibroscan of liver:</b> To see features of cirrhosis.</li><li><b>Liver biopsy:</b> In chronic cases.</li></ul>",
      "tags": [
       "DU",
       "17J"
@@ -1752,9 +1969,12 @@
     {
      "id": "p1-c14-0154",
      "q": [
-      "A male of 40 years presented with jaundice and hepatosplenomegaly. Investigations show HBsAg +ve, ALT is 400 U/L, HBeAg positive."
+      "A male of 40 years presented with jaundice and hepatosplenomegaly. Investigations show HBsAg +ve, ALT is 400 U/L, HBeAg positive.",
+      "What is your diagnosis?",
+      "What are the other investigations you do to treat the patient?",
+      "Mention four most important drugs to treat the patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the other investigations you do to treat the patient?</li><li>Mention four most important drugs to treat the patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Hepatitis-B viral infection with CLD with portal hypertension.</li><li><b>Other investigations for treatment:</b><ul><li><b>Viral load:</b> HBV-DNA can be measured by polymerase chain reaction (PCR) in the blood.</li><li>Upper GI endoscopy.</li><li>Liver biopsy.</li></ul></li><li><b>Four most important drugs:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hepatitis-B viral infection with CLD with portal hypertension.</li><li><b>Other investigations for treatment:</b><ul><li><b>Viral load:</b> HBV-DNA can be measured by polymerase chain reaction (PCR) in the blood.</li><li>Upper GI endoscopy.</li><li>Liver biopsy.</li></ul></li><li><b>Four most important drugs:</b> <a data-see=\"p1-c14-0145\" href=\"#\">See the answer: A 22 year old lady presents with severe anorexia, nausea and vomiting for 4 day…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-jaundice",
@@ -1835,9 +2055,12 @@
     {
      "id": "p1-c14-0161",
      "q": [
-      "A 30-year-old man presented with HBsAg positive report on screening investigations, while he had been going overseas."
+      "A 30-year-old man presented with HBsAg positive report on screening investigations, while he had been going overseas.",
+      "What are the points you look during history and examination?",
+      "How will you investigate him?",
+      "Give an outline of management for him?"
      ],
-     "a": "<ul><li>What are the points you look during history and examination?</li><li>How will you investigate him?</li><li>Give an outline of management for him?</li></ul>\n\n<ul><li><b>History &amp; examination:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>History &amp; examination:</b> <a data-see=\"p1-c14-0145\" href=\"#\">See the answer: A 22 year old lady presents with severe anorexia, nausea and vomiting for 4 day…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0154\" href=\"#\">See the answer: A male of 40 years presented with jaundice and hepatosplenomegaly. Investigatio…</a></li><li><b>Management:</b> <a data-see=\"p1-c14-0157\" href=\"#\">See the answer: A nursing staff in medicine ward has sustained an accidental needle stick injur…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1846,7 +2069,7 @@
      "q": [
       "A surgeon while operating on a HBsAg positive patient sustained an accidental needle prick."
      ],
-     "a": "<ul><li>What are the management steps for this surgeon?</li><li>What are the fates of hepatitis B infections?</li></ul>\n\n<ul><li><b>Management:</b><ul><li>Intramuscular injection of hyperimmune serum should be given within 24 hours of accidental injury.</li><li>Active vaccination for hepatitis-B virus.</li></ul></li><li><b>Fates of hepatitis B infection:</b> Please see above.</li></ul>\n<p>Hepatitis – C</p>",
+     "a": "<ul><li>What are the management steps for this surgeon?</li><li>What are the fates of hepatitis B infections?</li></ul>\n\n<ul><li><b>Management:</b><ul><li>Intramuscular injection of hyperimmune serum should be given within 24 hours of accidental injury.</li><li>Active vaccination for hepatitis-B virus.</li></ul></li><li><b>Fates of hepatitis B infection:</b> <a data-see=\"p1-c14-0159\" href=\"#\">See the answer: What are the fates of hepatitis B infection?</a></li></ul>\n<p>Hepatitis – C</p>",
      "tags": [],
      "topics": []
     },
@@ -1855,7 +2078,7 @@
      "q": [
       "Write short note on: HCV infection."
      ],
-     "a": "<p>Hepatitis-C virus:</p>\n<p><b>Properties:</b></p>\n<ul><li>Small stranded RNA virus</li><li>Enveloped</li><li>50-60 nm</li><li>Probably a distant relative of the flavi virus</li></ul>\n<p><b>Chapter-14:</b> Hepatology Clinical feature: Same as hepatitis-B (Please see above).</p>\n<p><b>Investigations:</b></p>\n<ul><li><b>Serology:</b> Anti-HCV antibody.</li><li><b>Virology:</b> Hepatitis-C viral RNA.</li><li><b>Molecular analysis:</b> 6 common viral genotypes.</li><li>Liver function tests</li><li><b>Liver biopsy and histopathology Treatment:</b></li><li>Supportive care (please see above).</li><li>Directly acting antiviral agents <i>e.g.</i> sofosbuvir, dasabuvir.</li><li>Combination of oral antivirals.</li><li>Combination of oral antivirals with alpha-interferon was previously used.</li><li>Liver transplantation.</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Chronic hepatitis</li><li>Cirrhosis of liver</li><li><b>Hepatocellular carcinoma Figure:</b> The potential outcome of HCV infection in adults.</li></ul>\n\n<p><b>Hepatitis – D &amp; E Hepatitis D virus:</b></p>\n<ul><li>The hepatitis D virus (HDV) is an RNA-defective virus which has no independent existence.</li><li>It requires HBV for replication and has the same sources and modes of spread. ➢ It can infect individuals simultaneously with HBV, or can superinfect those who are already chronic carriers of HBV.</li><li>Simultaneous infections give rise to acute hepatitis which is often severe but is limited by recovery from the HBV infection.</li><li><b>Investigations:</b> Anti-HDV antibody.</li><li><b>Treatment:</b> Effective management of hepatitis-B effectively prevents hepatitis- D.</li></ul>\n<p><b>Hepatitis E virus:</b></p>\n<ul><li>Hepatitis-E is caused by an RNA virus.</li><li>It spreads via the faecal-oral route.</li><li>In most cases it presents as a self-limiting acute hepatitis and does not cause chronic liver disease.</li><li>It differs from hepatitis-A in that infection during pregnancy is associated with the development of acute liver failure, which has a high mortality.</li><li>The clinical presentation of hepatitis E is similar to those in hepatitis A. ➢ Investigations: In acute infection IgM antibodies to HEV are positive.</li></ul>",
+     "a": "<p>Hepatitis-C virus:</p>\n<p><b>Properties:</b></p>\n<ul><li>Small stranded RNA virus</li><li>Enveloped</li><li>50-60 nm</li><li>Probably a distant relative of the flavi virus</li></ul>\n<p><b>Chapter-14:</b> Hepatology Clinical feature: Same as hepatitis-B <a data-see=\"p1-c14-0168\" href=\"#\">See the answer: A 45-year-old woman presents with high fever with chills and rigor for 7 days.…</a>.</p>\n<p><b>Investigations:</b></p>\n<ul><li><b>Serology:</b> Anti-HCV antibody.</li><li><b>Virology:</b> Hepatitis-C viral RNA.</li><li><b>Molecular analysis:</b> 6 common viral genotypes.</li><li>Liver function tests</li><li><b>Liver biopsy and histopathology Treatment:</b></li><li>Supportive care <span class=\"see-miss\">(covered earlier in this chapter)</span>.</li><li>Directly acting antiviral agents <i>e.g.</i> sofosbuvir, dasabuvir.</li><li>Combination of oral antivirals.</li><li>Combination of oral antivirals with alpha-interferon was previously used.</li><li>Liver transplantation.</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Chronic hepatitis</li><li>Cirrhosis of liver</li><li><b>Hepatocellular carcinoma Figure:</b> The potential outcome of HCV infection in adults.</li></ul>\n\n<p><b>Hepatitis – D &amp; E Hepatitis D virus:</b></p>\n<ul><li>The hepatitis D virus (HDV) is an RNA-defective virus which has no independent existence.</li><li>It requires HBV for replication and has the same sources and modes of spread. ➢ It can infect individuals simultaneously with HBV, or can superinfect those who are already chronic carriers of HBV.</li><li>Simultaneous infections give rise to acute hepatitis which is often severe but is limited by recovery from the HBV infection.</li><li><b>Investigations:</b> Anti-HDV antibody.</li><li><b>Treatment:</b> Effective management of hepatitis-B effectively prevents hepatitis- D.</li></ul>\n<p><b>Hepatitis E virus:</b></p>\n<ul><li>Hepatitis-E is caused by an RNA virus.</li><li>It spreads via the faecal-oral route.</li><li>In most cases it presents as a self-limiting acute hepatitis and does not cause chronic liver disease.</li><li>It differs from hepatitis-A in that infection during pregnancy is associated with the development of acute liver failure, which has a high mortality.</li><li>The clinical presentation of hepatitis E is similar to those in hepatitis A. ➢ Investigations: In acute infection IgM antibodies to HEV are positive.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1873,11 +2096,12 @@
      "q": [
       "Write short note on: Liver abscess."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Fates of liver abscess:</p>\n<ul><li>Spontaneous resolution.</li><li><b>Complications:</b><ul><li>Abscess may rupture into the peritoneum and cause peritonitis.</li><li>Involvement of the pleural cavity causing pleural effusion.</li><li>Abscess may rupture into the pericardium (pericardial effusion). ➤ Septicaemia.</li><li>Haematogenous spread to genitourinary tract.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-liver-abscess"
-     ]
+     ],
+     "see": "p1-c14-0167"
     },
     {
      "id": "p1-c14-0166",
@@ -1905,9 +2129,12 @@
     {
      "id": "p1-c14-0168",
      "q": [
-      "A 45-year-old woman presents with high fever with chills and rigor for 7 days. She also has right upper abdominal pain for the same duration. On examination, she has tender hepatomegaly."
+      "A 45-year-old woman presents with high fever with chills and rigor for 7 days. She also has right upper abdominal pain for the same duration. On examination, she has tender hepatomegaly.",
+      "What is the most likely diagnosis?",
+      "What investigations will you send for the patient?",
+      "Mention appropriate treatment in this case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What investigations will you send for the patient?</li><li>Mention appropriate treatment in this case.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Liver abscess.</li><li><b>Investigations:</b><ul><li><b>CBC with ESR:</b> Neutrophilic leukocytosis with raised ESR.</li><li><b>USG of hepatobiliary system:</b> Features of liver abscess.</li><li><b>S. bilirubin:</b> Raised.</li><li><b>ALT (SGPT):</b> Raised.</li><li><b>Alkaline phosphatase (ALP):</b> Raised in cholangitis.</li></ul></li><li><b>Treatment:</b> Aspiration, antibiotic.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Liver abscess.</li><li><b>Investigations:</b><ul><li><b>CBC with ESR:</b> Neutrophilic leukocytosis with raised ESR.</li><li><b>USG of hepatobiliary system:</b> Features of liver abscess.</li><li><b>S. bilirubin:</b> Raised.</li><li><b>ALT (SGPT):</b> Raised.</li><li><b>Alkaline phosphatase (ALP):</b> Raised in cholangitis.</li></ul></li><li><b>Treatment:</b> Aspiration, antibiotic.</li></ul>",
      "tags": [
       "DU",
       "24M"
@@ -1919,9 +2146,12 @@
     {
      "id": "p1-c14-0169",
      "q": [
-      "A 25-years-old male presented with high grade fever, right upper abdominal pain and vomiting for five days."
+      "A 25-years-old male presented with high grade fever, right upper abdominal pain and vomiting for five days.",
+      "Mention two differential diagnoses.",
+      "What other clinical clues will you search for?",
+      "Give the management of most relevant diagnosis."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>What other clinical clues will you search for?</li><li>Give the management of most relevant diagnosis.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Liver abscess.<ul><li>Cholangitis.</li></ul></li></ul></li><li><b>Clinical clues of liver abscess:</b><ul><li>Tender hepatomegaly in more than 50% of patients.</li><li>Mild jaundice may be present. Severe jaundice occurs if large abscess causes biliary obstruction.</li></ul></li><li><b>Management of liver abscess:</b> Aspiration, antibiotic.</li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Liver abscess.<ul><li>Cholangitis.</li></ul></li></ul></li><li><b>Clinical clues of liver abscess:</b><ul><li>Tender hepatomegaly in more than 50% of patients.</li><li>Mild jaundice may be present. Severe jaundice occurs if large abscess causes biliary obstruction.</li></ul></li><li><b>Management of liver abscess:</b> Aspiration, antibiotic.</li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -1930,9 +2160,12 @@
     {
      "id": "p1-c14-0170",
      "q": [
-      "A 45 years old man presented with high fever with chills and rigor and right upper abdominal pain for last 5 days. He is icteric."
+      "A 45 years old man presented with high fever with chills and rigor and right upper abdominal pain for last 5 days. He is icteric.",
+      "Mention two differential diagnoses.",
+      "Write down the investigations with expected findings?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Write down the investigations with expected findings?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Two D/D:</b><ul><li>Liver abscess.</li><li>Cholangitis.</li></ul></li><li><b>Investigations and findings:</b><ul><li><b>S. bilirubin:</b> Raised.</li><li><b>ALT (SGPT):</b> Raised.</li><li><b>Alkaline phosphatase (ALP):</b> Raised in cholangitis.</li><li><b>USG of hepatobiliary system:</b> Features of liver abscess or cholangitis.</li><li><b>CBC with ESR:</b> Neutrophilic leukocytosis with raised ESR.</li></ul></li><li><b>Treatment:</b><ul><li><b>Liver abscess:</b> Aspiration, antibiotic.</li><li><b>Cholangitis:</b> Antibiotic.</li></ul></li></ul>",
+     "a": "<ul><li><b>Two D/D:</b><ul><li>Liver abscess.</li><li>Cholangitis.</li></ul></li><li><b>Investigations and findings:</b><ul><li><b>S. bilirubin:</b> Raised.</li><li><b>ALT (SGPT):</b> Raised.</li><li><b>Alkaline phosphatase (ALP):</b> Raised in cholangitis.</li><li><b>USG of hepatobiliary system:</b> Features of liver abscess or cholangitis.</li><li><b>CBC with ESR:</b> Neutrophilic leukocytosis with raised ESR.</li></ul></li><li><b>Treatment:</b><ul><li><b>Liver abscess:</b> Aspiration, antibiotic.</li><li><b>Cholangitis:</b> Antibiotic.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -1941,9 +2174,12 @@
     {
      "id": "p1-c14-0171",
      "q": [
-      "A 50 year old person presents with the history of fever with chills and rigor and right upper abdomen and right lower chest pain for 10 days."
+      "A 50 year old person presents with the history of fever with chills and rigor and right upper abdomen and right lower chest pain for 10 days.",
+      "Mention four important differential diagnoses.",
+      "How will you investigate this patient?",
+      "Give the outline of management."
      ],
-     "a": "<ul><li>Mention four important differential diagnoses.</li><li>How will you investigate this patient?</li><li>Give the outline of management.</li></ul>\n\n<ul><li><b>Four D/D:</b><ul><li>Liver abscess.</li><li>Right sided lower lobe pneumonia / lung abscess.</li><li>Right sided sub-diaphragmatic abscess.</li><li>Acute pyelonephritis.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.<ul><li>USG of hepatobiliary system.</li><li>Chest X-ray P/A view.</li><li>Urine R/M/E and culture &amp; sensitivity.</li></ul></li></ul></li><li><b>Management:</b><ul><li>General management – Reduction of body temperature by paracetamol, sponging of the body by tepid water.<ul><li>Specific management – According to diagnosis.</li></ul></li></ul></li></ul>\n<p>Pyogenic liver abscess</p>",
+     "a": "<ul><li><b>Four D/D:</b><ul><li>Liver abscess.</li><li>Right sided lower lobe pneumonia / lung abscess.</li><li>Right sided sub-diaphragmatic abscess.</li><li>Acute pyelonephritis.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.<ul><li>USG of hepatobiliary system.</li><li>Chest X-ray P/A view.</li><li>Urine R/M/E and culture &amp; sensitivity.</li></ul></li></ul></li><li><b>Management:</b><ul><li>General management – Reduction of body temperature by paracetamol, sponging of the body by tepid water.<ul><li>Specific management – According to diagnosis.</li></ul></li></ul></li></ul>\n<p>Pyogenic liver abscess</p>",
      "tags": [],
      "topics": [
       "P1-chest-pain"
@@ -1990,9 +2226,12 @@
     {
      "id": "p1-c14-0175",
      "q": [
-      "A 25 years old male presented with high grade fever and right upper abdominal pain and vomiting for five days. He has mild jaundice with tender hepatomegaly."
+      "A 25 years old male presented with high grade fever and right upper abdominal pain and vomiting for five days. He has mild jaundice with tender hepatomegaly.",
+      "Mention two differential diagnoses.",
+      "What clinical clues you will search to differentiate this two condition?",
+      "Give the management of most relevant diagnosis."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>What clinical clues you will search to differentiate this two condition?</li><li>Give the management of most relevant diagnosis.</li></ul>\n\n<ul><li><b>2 D/D:</b><ul><li>Liver abscess.</li><li>Acute viral hepatitis.</li></ul></li><li><b>Clinical differentiation:</b></li></ul>\n<p>Traits Liver abscess Acute viral hepatitis</p>\n<ul><li>Fever High grade with chills and rigor. Usually not associated with chills and rigor.</li><li>Jaundice Mild, usually not moderate or severe. Moderate to severe jaundice.</li><li>Prodromal symptoms <i>e.g.</i> anorexia, nausea. Less. More.</li><li>Clinical course Not self-limiting, complications occur if not treated properly. Usually self-limiting.<ul><li><b>Management:</b> Please see above.</li></ul></li></ul>",
+     "a": "<ul><li><b>2 D/D:</b><ul><li>Liver abscess.</li><li>Acute viral hepatitis.</li></ul></li><li><b>Clinical differentiation:</b></li></ul>\n<p>Traits Liver abscess Acute viral hepatitis</p>\n<ul><li>Fever High grade with chills and rigor. Usually not associated with chills and rigor.</li><li>Jaundice Mild, usually not moderate or severe. Moderate to severe jaundice.</li><li>Prodromal symptoms <i>e.g.</i> anorexia, nausea. Less. More.</li><li>Clinical course Not self-limiting, complications occur if not treated properly. Usually self-limiting.<ul><li><b>Management:</b> <a data-see=\"p1-c14-0171\" href=\"#\">See the answer: A 50 year old person presents with the history of fever with chills and rigor a…</a></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain",
@@ -2002,9 +2241,12 @@
     {
      "id": "p1-c14-0176",
      "q": [
-      "A 40 years old diabetic male presented with high grade fever & right upper abdominal pain. On clinical examination, there is tender hepatomegaly."
+      "A 40 years old diabetic male presented with high grade fever & right upper abdominal pain. On clinical examination, there is tender hepatomegaly.",
+      "What is the most probable diagnosis?",
+      "How will you investigate the patient (mention 4).",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What is the most probable diagnosis?</li><li>How will you investigate the patient (mention 4).</li><li>How will you treat the patient?</li></ul>\n\n<ul><li><b>Most probable diagnosis:</b> Liver abscess (pyogenic, as the patient is immunocompromised).</li></ul>",
+     "a": "<ul><li><b>Most probable diagnosis:</b> Liver abscess (pyogenic, as the patient is immunocompromised).</li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -2013,9 +2255,12 @@
     {
      "id": "p1-c14-0177",
      "q": [
-      "A 35 years female presented with swinging fever & a diffuse swelling in the right upper abdomen for the last 7-8 days. O/E there is a tender swelling in the right upper abdomen with shiny overlying skin."
+      "A 35 years female presented with swinging fever & a diffuse swelling in the right upper abdomen for the last 7-8 days. O/E there is a tender swelling in the right upper abdomen with shiny overlying skin.",
+      "What is the probable diagnosis?",
+      "How will you confirm your diagnosis?",
+      "How will you proceed to treat the case depending on its severity?"
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>How will you confirm your diagnosis?</li><li>How will you proceed to treat the case depending on its severity?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Pyogenic liver abscess.</li><li><b>Confirmation:</b> USG guided needle aspiration.</li><li><b>Treatment:</b> Please see above.</li></ul>\n<p>Amoebic liver abscess</p>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Pyogenic liver abscess.</li><li><b>Confirmation:</b> USG guided needle aspiration.</li><li><b>Treatment:</b> <a data-see=\"p1-c14-0168\" href=\"#\">See the answer: A 45-year-old woman presents with high fever with chills and rigor for 7 days.…</a></li></ul>\n<p>Amoebic liver abscess</p>",
      "tags": [],
      "topics": []
     },
@@ -2048,9 +2293,12 @@
     {
      "id": "p1-c14-0180",
      "q": [
-      "A 40 years old male garment worker admitted into the medicine ward with high fever and right upper abdominal pain. He has history of diarrhoea with mucus mixed stool for 10 days. On palpation of the abdomen there was tender hepatomegaly."
+      "A 40 years old male garment worker admitted into the medicine ward with high fever and right upper abdominal pain. He has history of diarrhoea with mucus mixed stool for 10 days. On palpation of the abdomen there was tender hepatomegaly.",
+      "What is the most likely diagnosis?",
+      "Mention four investigations to reach the diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention four investigations to reach the diagnosis.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Amoebic liver abscess.</li><li><b>4 investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Amoebic liver abscess.</li><li><b>4 investigations:</b> <a data-see=\"p1-c14-0170\" href=\"#\">See the answer: A 45 years old man presented with high fever with chills and rigor and right up…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c14-0168\" href=\"#\">See the answer: A 45-year-old woman presents with high fever with chills and rigor for 7 days.…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"
@@ -2059,9 +2307,11 @@
     {
      "id": "p1-c14-0181",
      "q": [
-      "A 50 year old man presents with 15 days fever and tender soft hepatomegaly. His US of liver shows a focal hypoechoic lesion."
+      "A 50 year old man presents with 15 days fever and tender soft hepatomegaly. His US of liver shows a focal hypoechoic lesion.",
+      "What is the most likely diagnosis? How will you confirm it?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis? How will you confirm it?</li><li>How will you manage the patient?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Liver abscess.</li></ul>\n<p><b>Confirmation:</b> By USG guided aspiration of pus from the lesion.</p>\n<ul><li><b>Management:</b> Please see above – \"treatment of pyogenic &amp; amoebic liver abscess\".</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Liver abscess.</li></ul>\n<p><b>Confirmation:</b> By USG guided aspiration of pus from the lesion.</p>\n<ul><li><b>Management:</b> <a data-see=\"p1-c14-0175\" href=\"#\">See the answer: A 25 years old male presented with high grade fever and right upper abdominal p…</a>– \"treatment of pyogenic &amp; amoebic liver abscess\".</li></ul>",
      "tags": [
       "DU",
       "14Ju"
@@ -2124,7 +2374,7 @@
      "q": [
       "A 40 years old female patient presented with an ultrasonogram report of fatty liver."
      ],
-     "a": "<ul><li>What are the common causes of fatty liver?</li><li>How will you investigate the patient?</li><li>What will be your advice for the patient?</li><li>What are the common drugs that can help for fatty liver management? Answer</li><li><b>Common causes of fatty liver:</b><ul><li>Type-2 DM.</li><li>Obesity.</li><li>Dyslipidaemia.</li><li>Alcohol.</li></ul></li><li><b>Investigations:</b> Please see above.</li><li><b>Advice:</b> Please see above - Non-pharmacological treatment</li><li><b>Drugs:</b> Please see above</li></ul>",
+     "a": "<ul><li>What are the common causes of fatty liver?</li><li>How will you investigate the patient?</li><li>What will be your advice for the patient?</li><li>What are the common drugs that can help for fatty liver management? Answer</li><li><b>Common causes of fatty liver:</b><ul><li>Type-2 DM.</li><li>Obesity.</li><li>Dyslipidaemia.</li><li>Alcohol.</li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c14-0170\" href=\"#\">See the answer: A 45 years old man presented with high fever with chills and rigor and right up…</a></li><li><b>Advice:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>- Non-pharmacological treatment</li><li><b>Drugs:</b> <a data-see=\"p1-c14-0154\" href=\"#\">See the answer: A male of 40 years presented with jaundice and hepatosplenomegaly. Investigatio…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -2179,7 +2429,7 @@
      "q": [
       "A 40 years old man with hepatitis B induced cirrhosis has presented with increasing ascites, progressive weight loss and right upper quadrant abdominal pain."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the clinical signs and investigations in favour of your diagnosis.</li><li>Write general and specific management of this patient. Answer</li><li><b>Provisional diagnosis:</b> Hepatocellular carcinoma (HCC).</li><li><b>Clinical signs and investigations:</b> Please see above.</li><li><b>Management:</b><ul><li><b>General:</b></li></ul></li></ul>\n<p>Fluid and salt restriction.</p>\n<p>Nutritional support.</p>\n<p>Diuretics for ascites.</p>\n<p>Avoidance of precipitating factors for hepatic encephalopathy.</p>\n<p>Symptomatic treatments.</p>\n<ul><li><b>Specific:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention the clinical signs and investigations in favour of your diagnosis.</li><li>Write general and specific management of this patient. Answer</li><li><b>Provisional diagnosis:</b> Hepatocellular carcinoma (HCC).</li><li><b>Clinical signs and investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b><ul><li><b>General:</b></li></ul></li></ul>\n<p>Fluid and salt restriction.</p>\n<p>Nutritional support.</p>\n<p>Diuretics for ascites.</p>\n<p>Avoidance of precipitating factors for hepatic encephalopathy.</p>\n<p>Symptomatic treatments.</p>\n<ul><li><b>Specific:</b> <a data-see=\"p1-c14-0184\" href=\"#\">See the answer: What are the specific clinical findings of alcoholic cirrhosis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain",
@@ -2189,9 +2439,12 @@
     {
      "id": "p1-c14-0193",
      "q": [
-      "A 55 years old patient presents with weight loss, right upper quadrant pain. On examination hard, irregular liver is felt on palpation."
+      "A 55 years old patient presents with weight loss, right upper quadrant pain. On examination hard, irregular liver is felt on palpation.",
+      "What is your probable diagnosis?",
+      "Write down the other investigations & treatment options for this disease.",
+      "Write down the grading of hepatic encephalopathy."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the other investigations &amp; treatment options for this disease.</li><li>Write down the grading of hepatic encephalopathy.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Hepatocellular carcinoma.</li><li><b>Investigations &amp; treatment options:</b> Please see above.</li><li><b>Grading of hepatic encephalopathy:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Hepatocellular carcinoma.</li><li><b>Investigations &amp; treatment options:</b> <a data-see=\"p1-c14-0191\" href=\"#\">See the answer: How will you manage a patient of hepatocellular carcinoma?</a></li><li><b>Grading of hepatic encephalopathy:</b> <a data-see=\"p1-c14-0099\" href=\"#\">See the answer: A 40 year old man came to you with history of jaundice and abdominal distension…</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -2203,9 +2456,12 @@
     {
      "id": "p1-c14-0194",
      "q": [
-      "A 35 years old female presented with right upper abdominal pain and vomiting for 2 days."
+      "A 35 years old female presented with right upper abdominal pain and vomiting for 2 days.",
+      "Mention 2 possible diagnoses.",
+      "What clinical clues will you expect from history & examination?",
+      "How will you treat these cases?"
      ],
-     "a": "<ul><li>Mention 2 possible diagnoses.</li><li>What clinical clues will you expect from history &amp; examination?</li><li>How will you treat these cases?</li></ul>\n\n<ul><li><b>2 possible diagnoses:</b><ul><li>Acute cholecystitis.</li><li>Acute viral hepatitis.</li></ul></li><li><b>Clinical clues:</b><ul><li>Fever.</li><li>Jaundice.</li><li>Radiation of pain.</li><li>Murphy's sign.</li><li>Enlarged tender liver.</li><li>Palpable gallbladder.</li></ul></li><li><b>Treatment:</b><ul><li><b>Acute cholecystitis:</b> Please see above.</li><li><b>Acute viral hepatitis:</b> Conservative.</li></ul></li></ul>\n<p>Multiple Choice Questions (MCQ)</p>",
+     "a": "<ul><li><b>2 possible diagnoses:</b><ul><li>Acute cholecystitis.</li><li>Acute viral hepatitis.</li></ul></li><li><b>Clinical clues:</b><ul><li>Fever.</li><li>Jaundice.</li><li>Radiation of pain.</li><li>Murphy's sign.</li><li>Enlarged tender liver.</li><li>Palpable gallbladder.</li></ul></li><li><b>Treatment:</b><ul><li><b>Acute cholecystitis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Acute viral hepatitis:</b> Conservative.</li></ul></li></ul>\n<p>Multiple Choice Questions (MCQ)</p>",
      "tags": [],
      "topics": [
       "P1-abdominal-pain"

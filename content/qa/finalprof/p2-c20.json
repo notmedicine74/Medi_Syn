@@ -99,18 +99,24 @@
     {
      "id": "p2-c20-0010",
      "q": [
-      "A 25 year male presents to you with discharge per urethra for 7 days."
+      "A 25 year male presents to you with discharge per urethra for 7 days.",
+      "What pertinent history you have to take for this patient during clinical evaluation?",
+      "How will you investigate to establish diagnosis?",
+      "Outline management plan of such a patient."
      ],
-     "a": "<ul><li>What pertinent history you have to take for this patient during clinical evaluation?</li><li>How will you investigate to establish diagnosis?</li><li>Outline management plan of such a patient.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0011",
      "q": [
-      "A 32 year old man presented with dysuria and purulent urethral discharge for 4 days. He had a history of extramarital sexual exposure 7 days back."
+      "A 32 year old man presented with dysuria and purulent urethral discharge for 4 days. He had a history of extramarital sexual exposure 7 days back.",
+      "How will you investigate to establish diagnosis?",
+      "Outline management plan of such a patient."
      ],
-     "a": "<ul><li>How will you investigate to establish diagnosis?</li><li>Outline management plan of such a patient.</li></ul>\n\n<p>Pertinent history:</p>\n<ul><li>History of unsafe sexual exposure.</li><li>History of partner with gonorrhea.</li><li>History of men sex with men.</li><li>History of sexual intercourse with female or with male.</li><li>History of vaginal or anal or oral sex.</li><li>History of dysuria.</li><li>History of anal discomfort, discharge or rectal bleeding.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Urethral smear for routine and microscopic examination and C/S.</li><li>Urine R/M/E and C/S in first voided urine.</li><li>Urine / urethral swab for NAAT for gonorrhea and chlamydia.</li><li>PCR of urethral swab.</li></ul>\n<p><b>Management:</b></p>\n<p>Treatment according to cause, such as</p>\n<ul><li>Neisseria gonorrhoeae → Cefixime 400 mg stat or Ciprofloxacin 500 mg orally stat or Ofloxacin 400 mg orally stat.</li><li>Chamydia trachomatis → Doxycycline 100 mg 12 hourly for 7 days</li><li>Mycoplasma genitalicum → Macrolides.</li><li>Trichomonas vaginalis → Metronidazole.</li><li>Herpes simplex virus → Anti-viral drugs.</li></ul>",
+     "a": "<p>Pertinent history:</p>\n<ul><li>History of unsafe sexual exposure.</li><li>History of partner with gonorrhea.</li><li>History of men sex with men.</li><li>History of sexual intercourse with female or with male.</li><li>History of vaginal or anal or oral sex.</li><li>History of dysuria.</li><li>History of anal discomfort, discharge or rectal bleeding.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Urethral smear for routine and microscopic examination and C/S.</li><li>Urine R/M/E and C/S in first voided urine.</li><li>Urine / urethral swab for NAAT for gonorrhea and chlamydia.</li><li>PCR of urethral swab.</li></ul>\n<p><b>Management:</b></p>\n<p>Treatment according to cause, such as</p>\n<ul><li>Neisseria gonorrhoeae → Cefixime 400 mg stat or Ciprofloxacin 500 mg orally stat or Ofloxacin 400 mg orally stat.</li><li>Chamydia trachomatis → Doxycycline 100 mg 12 hourly for 7 days</li><li>Mycoplasma genitalicum → Macrolides.</li><li>Trichomonas vaginalis → Metronidazole.</li><li>Herpes simplex virus → Anti-viral drugs.</li></ul>",
      "tags": [
       "DU",
       "24N"
@@ -120,45 +126,60 @@
     {
      "id": "p2-c20-0012",
      "q": [
-      "A 25 year old man presented with acute urethral discharge following sexual exposure with commercial sex worker 10 days back."
+      "A 25 year old man presented with acute urethral discharge following sexual exposure with commercial sex worker 10 days back.",
+      "What are the pathogens causing urethral discharge?",
+      "How will you investigate this case?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What are the pathogens causing urethral discharge?</li><li>How will you investigate this case?</li><li>How will you treat this case?</li></ul>\n\n<p>Pathogens: Please see above.</p>\n<p><b>Investigation:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Pathogens: <a data-see=\"p2-c20-0105\" href=\"#\">See the answer: Name the fungal, bacterial, viral infections found in AIDS.</a></p>\n<p><b>Investigation:</b> <a data-see=\"p2-c20-0073\" href=\"#\">See the answer: A 35 years old truck driver with H/O multiple unsafe sexual exposure presented…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0021\" href=\"#\">See the answer: A middle aged married woman presents to you with profuse vaginal discharge with…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0013",
      "q": [
-      "A 20 years old male presented with profuse urethral discharge for last 2 days. He had a H/O unsafe sexual exposure 7 days back."
+      "A 20 years old male presented with profuse urethral discharge for last 2 days. He had a H/O unsafe sexual exposure 7 days back.",
+      "What is your provisional diagnosis?",
+      "How will you diagnose and manage him?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you diagnose and manage him?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0014",
      "q": [
-      "A 30 years old man presented to you with purulent urethral discharge after having sexual exposure 5 days back."
+      "A 30 years old man presented to you with purulent urethral discharge after having sexual exposure 5 days back.",
+      "What is your provisional diagnosis?",
+      "What investigations you will do to confirm your diagnosis?",
+      "How will manage such a case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigations you will do to confirm your diagnosis?</li><li>How will manage such a case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0015",
      "q": [
-      "A 20 years old unmarried man with promiscuous sexual behavior presented with profuse purulent urethral discharge for last 2 days following sexual exposure with a commercial sex worker 7 days back."
+      "A 20 years old unmarried man with promiscuous sexual behavior presented with profuse purulent urethral discharge for last 2 days following sexual exposure with a commercial sex worker 7 days back.",
+      "What is your clinical diagnosis? What are the differential diagnoses?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis? What are the differential diagnoses?</li><li>How will you manage the case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0016",
      "q": [
-      "A 28 year old male patient presented with profuse purulent discharge per urethra with painful micturition for 07 days with a history of extramarital sexual exposure."
+      "A 28 year old male patient presented with profuse purulent discharge per urethra with painful micturition for 07 days with a history of extramarital sexual exposure.",
+      "What is your diagnosis?",
+      "How will you investigate and manage such a case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate and manage such a case?</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia urethritis</li><li>Non specific urethritis</li><li><b>Trichomonas vaginalis Investigations:</b></li></ul>\n<p>Please see below.</p>\n<p><b>Treatment of Gonorrhoea:</b></p>\n<p>Please see below.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia urethritis</li><li>Non specific urethritis</li><li><b>Trichomonas vaginalis Investigations:</b></li></ul>\n<p>Please see below.</p>\n<p><b>Treatment of Gonorrhoea:</b></p>\n<p>Please see below.</p>",
      "tags": [],
      "topics": []
     },
@@ -167,16 +188,18 @@
      "q": [
       "A day labour reported to you with purulent urethral discharge and dysuria for last 03 days following an extra-marital sexual exposure."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? What is the cause of the diseases and how you will confirm your diagnosis?</li><li>Write 03 others causes of urethral discharge. How will you treat such case? Answer</li><li><b>Most likely diagnosis:</b> Gonorrhoea.</li><li><b>Causes of Gonorrhoea:</b><ul><li>Unsafe sexual exposure &gt; Partner with gonorrhea &gt; Men sex with men</li></ul></li><li><b>Confirmation of diagnosis:</b> Please see above.</li><li><b>Causes of urethral discharge:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis? What is the cause of the diseases and how you will confirm your diagnosis?</li><li>Write 03 others causes of urethral discharge. How will you treat such case? Answer</li><li><b>Most likely diagnosis:</b> Gonorrhoea.</li><li><b>Causes of Gonorrhoea:</b><ul><li>Unsafe sexual exposure &gt; Partner with gonorrhea &gt; Men sex with men</li></ul></li><li><b>Confirmation of diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Causes of urethral discharge:</b> <a data-see=\"p2-c20-0008\" href=\"#\">See the answer: What are the common causes of urethral discharge?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0018",
      "q": [
-      "A 26 years old married man presented with promiscuous sexual behavior with urethral discharge."
+      "A 26 years old married man presented with promiscuous sexual behavior with urethral discharge.",
+      "What are the differential diagnoses with causative agents?",
+      "How will diagnose and manage the case?"
      ],
-     "a": "<ul><li>What are the differential diagnoses with causative agents?</li><li>How will diagnose and manage the case?</li></ul>\n\n<p>Differential diagnosis with causative agents:</p>\n<table><thead><tr><th>Disease</th><th>Causative agent</th></tr></thead><tbody><tr><td>Gonorrhoea</td><td>Neisseria gonorrhoeae</td></tr><tr><td>Non-gonococcal urethritis</td><td>Chlamydia trachomatis, Mycoplasma, herpes simplex, ureaplasma <i>etc.</i></td></tr></tbody></table>\n<p><b>Diagnosis:</b> Please see above. Treatment: Please see below.</p>",
+     "a": "<p>Differential diagnosis with causative agents:</p>\n<table><thead><tr><th>Disease</th><th>Causative agent</th></tr></thead><tbody><tr><td>Gonorrhoea</td><td>Neisseria gonorrhoeae</td></tr><tr><td>Non-gonococcal urethritis</td><td>Chlamydia trachomatis, Mycoplasma, herpes simplex, ureaplasma <i>etc.</i></td></tr></tbody></table>\n<p><b>Diagnosis:</b> <a data-see=\"p2-c20-0016\" href=\"#\">See the answer: A 28 year old male patient presented with profuse purulent discharge per urethr…</a> Treatment: <a data-see=\"p2-c20-0020\" href=\"#\">See the answer: A 29 year old married lady presented with purulent vaginal discharge for 3 days…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -192,36 +215,48 @@
     {
      "id": "p2-c20-0020",
      "q": [
-      "A 29 year old married lady presented with purulent vaginal discharge for 3 days. On query she has extra marital sexual exposure."
+      "A 29 year old married lady presented with purulent vaginal discharge for 3 days. On query she has extra marital sexual exposure.",
+      "What is your diagnosis?",
+      "Mention 5 differential diagnoses for such a case.",
+      "How will you treat and follow up this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention 5 differential diagnoses for such a case.</li><li>How will you treat and follow up this patient?</li></ul>\n\n<p>Diagnosis: Gonorrhoea.</p>\n<p>5 D/Ds:</p>\n<ul><li>Trichomoniasis</li><li>Bacterial vaginosis</li><li>Streptococcal and staphylococcal infection</li><li>Candidiasis</li><li>Chlamydial infection.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Gonorrhoea.</p>\n<p>5 D/Ds:</p>\n<ul><li>Trichomoniasis</li><li>Bacterial vaginosis</li><li>Streptococcal and staphylococcal infection</li><li>Candidiasis</li><li>Chlamydial infection.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0021\" href=\"#\">See the answer: A middle aged married woman presents to you with profuse vaginal discharge with…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0021",
      "q": [
-      "A middle aged married woman presents to you with profuse vaginal discharge with dysuria for last one week."
+      "A middle aged married woman presents to you with profuse vaginal discharge with dysuria for last one week.",
+      "Write down 3 important differential diagnoses.",
+      "How will you investigate her for diagnosis?",
+      "Write a treatment for non gonococal urethritis."
      ],
-     "a": "<ul><li>Write down 3 important differential diagnoses.</li><li>How will you investigate her for diagnosis?</li><li>Write a treatment for non gonococal urethritis.</li></ul>\n\n<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li><b>Chlamydia Investigations:</b></li><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li><b>PCR of urethral swab Treatment of non gonococcal urethritis:</b> Please see below (chlamydial urethritis).</li></ul>",
+     "a": "<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li><b>Chlamydia Investigations:</b></li><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li><b>PCR of urethral swab Treatment of non gonococcal urethritis:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a>(chlamydial urethritis).</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0022",
      "q": [
-      "A middle aged married woman presented to you with purulent vaginal discharge."
+      "A middle aged married woman presented to you with purulent vaginal discharge.",
+      "What is your provisional diagnosis?",
+      "Mention 2 important differential diagnoses.",
+      "Write a treatment plan for this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 2 important differential diagnoses.</li><li>Write a treatment plan for this patient.</li></ul>\n\n<p>Provisional diagnosis: Vaginal candidiasis.</p>\n<p>2 important differential diagnoses:</p>\n<ul><li>G o n o c o c c a l in f e c tio n</li><li>Chlamydial infection</li></ul>\n<p><b>Treatment plan:</b></p>\n<ul><li>Establishment of the cause by proper investigation</li><li><b>Investigations:</b><ul><li>Specular examination ✓ Vaginal discharge for routine microscopy and Gram staining ✓ Vaginal pH determination</li></ul></li><li><b>Treatment of vaginal candidiasis:</b><ul><li>Clotrimazole 500 mg pressary at night stat ✓ Econazole 150 mg pressary for 3 night ✓ Fluconazole 150 mg orally stat</li></ul></li></ul>",
+     "a": "<p>Provisional diagnosis: Vaginal candidiasis.</p>\n<p>2 important differential diagnoses:</p>\n<ul><li>G o n o c o c c a l in f e c tio n</li><li>Chlamydial infection</li></ul>\n<p><b>Treatment plan:</b></p>\n<ul><li>Establishment of the cause by proper investigation</li><li><b>Investigations:</b><ul><li>Specular examination ✓ Vaginal discharge for routine microscopy and Gram staining ✓ Vaginal pH determination</li></ul></li><li><b>Treatment of vaginal candidiasis:</b><ul><li>Clotrimazole 500 mg pressary at night stat ✓ Econazole 150 mg pressary for 3 night ✓ Fluconazole 150 mg orally stat</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0023",
      "q": [
-      "A middle aged married woman presents with profuse vaginal discharge with dysuria for a week."
+      "A middle aged married woman presents with profuse vaginal discharge with dysuria for a week.",
+      "Mention 3 important differential diagnoses.",
+      "How will you investigate for confirmation of your diagnosis?",
+      "Write down the treatment schedule for discharging sexually transmitted disease."
      ],
-     "a": "<ul><li>Mention 3 important differential diagnoses.</li><li>How will you investigate for confirmation of your diagnosis?</li><li>Write down the treatment schedule for discharging sexually transmitted disease.</li></ul>\n\n<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li><b>Chlamydia Investigations:</b></li><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li>PCR of urethral swab Treatment schedule of discharging sexually transmitted infections:<ul><li><b>Treatment of gonorrhoea:</b></li></ul></li></ul>\n<p>Ceftriaxone 1 g IM as a single dose.</p>\n<p>Ciprofloxacin 500 mg orally as a single dose.</p>\n<ul><li><b>Treatment of chlamydia:</b></li></ul>\n<p>Azithromycin 1 gm orally as a single dose or Doxycycline 100 mg 12 hourly for 7 days</p>\n<ul><li><b>Treatment of genital herpes simplex:</b></li></ul>\n<p>Aciclovir 200 mg 5 times daily for 5 days or Valaciclovir 500 mg 12 hourly for 5 days GENITAL ITCH / RASH</p>",
+     "a": "<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li><b>Chlamydia Investigations:</b></li><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li>PCR of urethral swab Treatment schedule of discharging sexually transmitted infections:<ul><li><b>Treatment of gonorrhoea:</b></li></ul></li></ul>\n<p>Ceftriaxone 1 g IM as a single dose.</p>\n<p>Ciprofloxacin 500 mg orally as a single dose.</p>\n<ul><li><b>Treatment of chlamydia:</b></li></ul>\n<p>Azithromycin 1 gm orally as a single dose or Doxycycline 100 mg 12 hourly for 7 days</p>\n<ul><li><b>Treatment of genital herpes simplex:</b></li></ul>\n<p>Aciclovir 200 mg 5 times daily for 5 days or Valaciclovir 500 mg 12 hourly for 5 days GENITAL ITCH / RASH</p>",
      "tags": [],
      "topics": []
     },
@@ -238,28 +273,32 @@
      "id": "p2-c20-0025",
      "q": [
       "A young man presented to you with genital ulcer after sexual contact with a commercial sex worker. Mention four differential diagnoses.",
-      "A 25 years old unmarried man presented with genital ulcer following sexual exposure with commercial sex worker."
+      "A 25 years old unmarried man presented with genital ulcer following sexual exposure with commercial sex worker.",
+      "What are the differential diagnoses with causative agents?"
      ],
-     "a": "<ul><li>What are the differential diagnoses with causative agents?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0026",
      "q": [
       "What are the ulcerative sexually transmitted diseases?",
-      "A 23 year old man presented with genital ulcers following sexual exposure."
+      "A 23 year old man presented with genital ulcers following sexual exposure.",
+      "Name the disease with their causative agent."
      ],
-     "a": "<ul><li>Name the disease with their causative agent.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "16Ju"
      ],
      "topics": [
       "P2-genital-ulcer"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0027",
@@ -284,9 +323,11 @@
     {
      "id": "p2-c20-0029",
      "q": [
-      "A young man presented with genital ulcer following sexual exposure."
+      "A young man presented with genital ulcer following sexual exposure.",
+      "Name the disease with their causative agent.",
+      "What laboratory test will you do for diagnosis?"
      ],
-     "a": "<ul><li>Name the disease with their causative agent.</li><li>What laboratory test will you do for diagnosis?</li></ul>\n\n<p>Causative agents: Please see above.</p>\n<p><b>Laboratory test:</b> Please see above.</p>",
+     "a": "<p>Causative agents: <a data-see=\"p2-c20-0018\" href=\"#\">See the answer: A 26 years old married man presented with promiscuous sexual behavior with uret…</a></p>\n<p><b>Laboratory test:</b> <a data-see=\"p2-c20-0058\" href=\"#\">See the answer: A 20 years old male patient came to you with profuse purulent urethral discharg…</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -295,9 +336,12 @@
     {
      "id": "p2-c20-0030",
      "q": [
-      "A 25 years old male presented to you with a genital ulcer with history of exposure."
+      "A 25 years old male presented to you with a genital ulcer with history of exposure.",
+      "What are the differential diagnoses?",
+      "How will you investigate such a case?",
+      "Mention the treatment of herpes genitalis."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you investigate such a case?</li><li>Mention the treatment of herpes genitalis.</li></ul>\n\n<p>D/D of genital ulcer in this patient:</p>\n<ul><li>Primary syphilis (chancre)</li><li>Genital herpes (most common cause)</li><li>Chancroid</li><li>Lymphogranulomavenereum (LGV)</li><li>Granuloma inguinale</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Swab for microbiology &amp; culture.</li><li>TPHA &amp; VDRL for syphilis.</li><li>PCR for herpes simplex.</li></ul>\n<p><b>Treatment of herpes genitalis:</b></p>\n<p><b>First episode:</b></p>\n<p>The following 5 day oral regimens should be started within 5 days of the beginning of the episode or while lesion are still forming-</p>\n<ul><li>Acyclovir 400 mg three times daily</li><li>Valaciclovir 500 mg twice daily</li><li>Analgesia</li><li>Saline bathing for soothing</li><li>Suprapubic catheterization if urinary retention</li></ul>\n<p>Recurrent genital herpes</p>\n<ul><li>Symptomatic recurrence is usually mild and may not require treatment</li><li>One of the following 5 day oral resigems can be use- ➢ Acyclovir 400 mg three times daily ➢ Valaciclovir 500 mg twice daily</li></ul>",
+     "a": "<p>D/D of genital ulcer in this patient:</p>\n<ul><li>Primary syphilis (chancre)</li><li>Genital herpes (most common cause)</li><li>Chancroid</li><li>Lymphogranulomavenereum (LGV)</li><li>Granuloma inguinale</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Swab for microbiology &amp; culture.</li><li>TPHA &amp; VDRL for syphilis.</li><li>PCR for herpes simplex.</li></ul>\n<p><b>Treatment of herpes genitalis:</b></p>\n<p><b>First episode:</b></p>\n<p>The following 5 day oral regimens should be started within 5 days of the beginning of the episode or while lesion are still forming-</p>\n<ul><li>Acyclovir 400 mg three times daily</li><li>Valaciclovir 500 mg twice daily</li><li>Analgesia</li><li>Saline bathing for soothing</li><li>Suprapubic catheterization if urinary retention</li></ul>\n<p>Recurrent genital herpes</p>\n<ul><li>Symptomatic recurrence is usually mild and may not require treatment</li><li>One of the following 5 day oral resigems can be use- ➢ Acyclovir 400 mg three times daily ➢ Valaciclovir 500 mg twice daily</li></ul>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -388,18 +432,25 @@
     {
      "id": "p2-c20-0037",
      "q": [
-      "A 25 year old man presented with painless ulcer over the glans penis. He gives H/O sexual exposure with professional sex worker few days back."
+      "A 25 year old man presented with painless ulcer over the glans penis. He gives H/O sexual exposure with professional sex worker few days back.",
+      "What is your likely diagnosis? Write 3 other important causes of genital ulcer.",
+      "Mention 3 relevant investigations for this patient.",
+      "How will you treat a case of primary syphilis?"
      ],
-     "a": "<ul><li>What is your likely diagnosis? Write 3 other important causes of genital ulcer.</li><li>Mention 3 relevant investigations for this patient.</li><li>How will you treat a case of primary syphilis?</li></ul>\n\n<p>Diagnosis: Primary syphilis.</p>\n<p><b>Important causes:</b> Please see above.</p>\n<p><b>Investigations:</b></p>\n<ul><li>PCR for Treponema pallidum for the diagnosis of early syphilis in samples of serum collected from chancres.</li><li>VDRL.</li><li>TPHA.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Primary syphilis.</p>\n<p><b>Important causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Investigations:</b></p>\n<ul><li>PCR for Treponema pallidum for the diagnosis of early syphilis in samples of serum collected from chancres.</li><li>VDRL.</li><li>TPHA.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0035\" href=\"#\">See the answer: How will you investigate syphilis?</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0038",
      "q": [
-      "A 25 years young male presented with single painless genital ulcer with palpable inguinal lymph node on both side. He has a sexual exposure history of 3 weeks back."
+      "A 25 years young male presented with single painless genital ulcer with palpable inguinal lymph node on both side. He has a sexual exposure history of 3 weeks back.",
+      "What is your provisional diagnosis?",
+      "What are the differential diagnoses?",
+      "What investigations will you do for confirming your diagnosis?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the differential diagnoses?</li><li>What investigations will you do for confirming your diagnosis?</li><li>How will you treat the case?</li></ul>\n\n<p>Provisional diagnosis: Primary syphilis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Lymphogranuloma venereum (LGV).</li><li>Granuloma inguinale.</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Primary syphilis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Lymphogranuloma venereum (LGV).</li><li>Granuloma inguinale.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0037\" href=\"#\">See the answer: A 25 year old man presented with painless ulcer over the glans penis. He gives…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0030\" href=\"#\">See the answer: A 25 years old male presented to you with a genital ulcer with history of expos…</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -408,18 +459,25 @@
     {
      "id": "p2-c20-0039",
      "q": [
-      "A young male patient came to you with a single ulcer on the penis, bilateral enlarged inguinal lymph node with no suppuration. The patient has positive exposure history 2 weeks back."
+      "A young male patient came to you with a single ulcer on the penis, bilateral enlarged inguinal lymph node with no suppuration. The patient has positive exposure history 2 weeks back.",
+      "What is your provisional diagnosis?",
+      "What investigations you can do for confirmation of your diagnosis?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigations you can do for confirmation of your diagnosis?</li><li>How will you treat this case?</li></ul>\n\n<p>Provisional diagnosis: Primary syphilis.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Primary syphilis.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0038\" href=\"#\">See the answer: A 25 years young male presented with single painless genital ulcer with palpabl…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0030\" href=\"#\">See the answer: A 25 years old male presented to you with a genital ulcer with history of expos…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0040",
      "q": [
-      "A young man of 25 years came to you with a painless genital ulcer with history of exposure 3 weeks back."
+      "A young man of 25 years came to you with a painless genital ulcer with history of exposure 3 weeks back.",
+      "What is your diagnosis?",
+      "What is your differential diagnosis?",
+      "How will you confirm your diagnosis?",
+      "Mention your treatment options."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is your differential diagnosis?</li><li>How will you confirm your diagnosis?</li><li>Mention your treatment options.</li></ul>\n\n<p>Diagnosis: Primary syphilis or chancre.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Lymphogranuloma venereum (LGV).</li><li>Granuloma inguinale.</li></ul>\n<p><b>Confirmation of diagnosis:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Primary syphilis or chancre.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Lymphogranuloma venereum (LGV).</li><li>Granuloma inguinale.</li></ul>\n<p><b>Confirmation of diagnosis:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0030\" href=\"#\">See the answer: A 25 years old male presented to you with a genital ulcer with history of expos…</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -563,9 +621,13 @@
     {
      "id": "p2-c20-0052",
      "q": [
-      "A 40 year old man presented with the complaints of dysuria and purulent urethral discharge for 2 days. He had history of extramarital sexual exposure 5 days back."
+      "A 40 year old man presented with the complaints of dysuria and purulent urethral discharge for 2 days. He had history of extramarital sexual exposure 5 days back.",
+      "What is the most likely diagnosis?",
+      "How will you confirm the diagnosis?",
+      "Mention complications if he is left untreated.",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you confirm the diagnosis?</li><li>Mention complications if he is left untreated.</li><li>How will you treat him?</li></ul>\n\n<p>Most likely diagnosis: Gonorrhoea.</p>\n<p><b>Confirmation:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Gonorrhoea.</p>\n<p><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c20-0054\" href=\"#\">See the answer: A young sexually active male of 25 years presents to you with muco-purulent dis…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a></p>",
      "tags": [
       "DU",
       "23M"
@@ -575,9 +637,11 @@
     {
      "id": "p2-c20-0053",
      "q": [
-      "A 30 year old man presents in the dermatology and venereal outpatient department with the complaints of dysuria and purulent urethral discharge for 2 days. He had history of extramarital sexual exposure 5 days back."
+      "A 30 year old man presents in the dermatology and venereal outpatient department with the complaints of dysuria and purulent urethral discharge for 2 days. He had history of extramarital sexual exposure 5 days back.",
+      "What is the most likely diagnosis and will you confirm the diagnosis?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis and will you confirm the diagnosis?</li><li>How will you treat him?</li></ul>\n\n<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Confirmation:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a></p>",
      "tags": [
       "DU",
       "22N"
@@ -587,90 +651,123 @@
     {
      "id": "p2-c20-0054",
      "q": [
-      "A young sexually active male of 25 years presents to you with muco-purulent discharge per urethra with swollen external urethral meatus."
+      "A young sexually active male of 25 years presents to you with muco-purulent discharge per urethra with swollen external urethral meatus.",
+      "What is your provisional diagnosis?",
+      "How will you confirm the diagnosis?",
+      "What are the chronic complications of such a case?",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you confirm the diagnosis?</li><li>What are the chronic complications of such a case?</li><li>How will you treat the patient?</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Confirmation:</b></p>\n<p>Please see above.</p>\n<p><b>Chronic complications:</b></p>\n<p>Please see above.</p>\n<p>Treatment:</p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Confirmation:</b></p>\n<p>Please see above.</p>\n<p><b>Chronic complications:</b></p>\n<p>Please see above.</p>\n<p>Treatment:</p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0055",
      "q": [
-      "A 34 year old inter-district truck driver presents with urethral discharge for 7 days. He has a history of repeated extramarital sexual exposure."
+      "A 34 year old inter-district truck driver presents with urethral discharge for 7 days. He has a history of repeated extramarital sexual exposure.",
+      "What is your most likely diagnosis?",
+      "How will you investigate for diagnosis?",
+      "Discuss about drug treatment for him.",
+      "Give a list of complications he may develop if remain untreated."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>How will you investigate for diagnosis?</li><li>Discuss about drug treatment for him.</li><li>Give a list of complications he may develop if remain untreated.</li></ul>\n\n<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Drug treatment:</b> Please see above.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0039\" href=\"#\">See the answer: A young male patient came to you with a single ulcer on the penis, bilateral en…</a></p>\n<p><b>Drug treatment:</b> <a data-see=\"p2-c20-0051\" href=\"#\">See the answer: Name 2 parenteral drug regimens used in acute gonorrhoea.</a></p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0056",
      "q": [
-      "A young sexually active male of 25 years presents to you with mucopurulent discharge per-urethra with swollen external urethral meatus."
+      "A young sexually active male of 25 years presents to you with mucopurulent discharge per-urethra with swollen external urethral meatus.",
+      "What is your provisional diagnosis?",
+      "How will you confirm the diagnosis?",
+      "What are the chronic complications of such case?",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you confirm the diagnosis?</li><li>What are the chronic complications of such case?</li><li>How will you treat the patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Gonorrhoea.</li><li><b>Confirmation:</b> Please see above.</li><li><b>Chronic complication:</b><ul><li>Urethral stricture.</li><li>PID.</li><li>Infertility.</li></ul></li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Gonorrhoea.</li><li><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Chronic complication:</b><ul><li>Urethral stricture.</li><li>PID.</li><li>Infertility.</li></ul></li><li><b>Treatment:</b> <a data-see=\"p2-c20-0055\" href=\"#\">See the answer: A 34 year old inter-district truck driver presents with urethral discharge for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0057",
      "q": [
-      "A male patient of 25 years presented to you with purulent urethral discharge. He has a history of sexual exposure 5 days ago."
+      "A male patient of 25 years presented to you with purulent urethral discharge. He has a history of sexual exposure 5 days ago.",
+      "What is your diagnosis?",
+      "How will you confirm the diagnosis?",
+      "How will you treat such a case?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you confirm the diagnosis?</li><li>How will you treat such a case?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Gonorrhoea.</li><li><b>Confirmation:</b> Gram stain and microscopic examination of the discharge.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Gonorrhoea.</li><li><b>Confirmation:</b> Gram stain and microscopic examination of the discharge.</li><li><b>Treatment:</b> <a data-see=\"p2-c20-0055\" href=\"#\">See the answer: A 34 year old inter-district truck driver presents with urethral discharge for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0058",
      "q": [
-      "A 20 years old male patient came to you with profuse purulent urethral discharge."
+      "A 20 years old male patient came to you with profuse purulent urethral discharge.",
+      "What is your diagnosis?",
+      "What are the differential diagnoses?",
+      "What laboratory investigations are required in such a case?",
+      "Name 4 complications of this disease in male."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the differential diagnoses?</li><li>What laboratory investigations are required in such a case?</li><li>Name 4 complications of this disease in male.</li></ul>\n\n<p><b>Diagnosis:</b></p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia ➢ Mycoplasma ➢ Ureaplasma ➢ Herpes simplex virus</li></ul>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Four complications in male:</b></p>\n<ul><li>Acute prostatitis.</li><li>Epididymo-orchitis.</li><li>Bartholin's gland abscess.</li><li>Disseminated gonococcal infection.</li></ul>",
+     "a": "<p><b>Diagnosis:</b></p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia ➢ Mycoplasma ➢ Ureaplasma ➢ Herpes simplex virus</li></ul>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Four complications in male:</b></p>\n<ul><li>Acute prostatitis.</li><li>Epididymo-orchitis.</li><li>Bartholin's gland abscess.</li><li>Disseminated gonococcal infection.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0059",
      "q": [
-      "A commercial sex worker presented to you with purulent discharge per urethra with micturition."
+      "A commercial sex worker presented to you with purulent discharge per urethra with micturition.",
+      "What is your provisional diagnosis?",
+      "Mention 2 important investigations with findings for confirmation of your diagnosis.",
+      "What measure will you take for prevention of sexually transmitted disease?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 2 important investigations with findings for confirmation of your diagnosis.</li><li>What measure will you take for prevention of sexually transmitted disease?</li></ul>\n\n<p>Provisional diagnosis: Gonorrhoea.</p>\n<p><b>2 important investigations:</b> Please see above.</p>\n<p><b>Prevention of sexually transmitted disease:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Gonorrhoea.</p>\n<p><b>2 important investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Prevention of sexually transmitted disease:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0060",
      "q": [
-      "A 20 years old unmarried man is presented with profuse purulent urethral discharge for last 2 days. He has a history of exposure 7 days back."
+      "A 20 years old unmarried man is presented with profuse purulent urethral discharge for last 2 days. He has a history of exposure 7 days back.",
+      "What is your provisional diagnosis? What are the differential diagnoses?",
+      "How will you diagnose and manage the case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis? What are the differential diagnoses?</li><li>How will you diagnose and manage the case.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Gonorrhoea.</li></ul>\n<p><b>D/D:</b> Please see above.</p>\n<ul><li><b>Diagnosis:</b> Gram stain and microscopic examination of the discharge.</li></ul>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Gonorrhoea.</li></ul>\n<p><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Diagnosis:</b> Gram stain and microscopic examination of the discharge.</li></ul>\n<p><b>Management:</b> <a data-see=\"p2-c20-0011\" href=\"#\">See the answer: A 32 year old man presented with dysuria and purulent urethral discharge for 4…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0061",
      "q": [
-      "A male patient of 20 yrs presented with profuse purulent urethral discharge with positive history of exposure."
+      "A male patient of 20 yrs presented with profuse purulent urethral discharge with positive history of exposure.",
+      "What is your diagnosis?",
+      "What are the differential diagnoses?",
+      "What investigations will you do?",
+      "What are the complications?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the differential diagnoses?</li><li>What investigations will you do?</li><li>What are the complications?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydial infection</li><li>Herpes simplex virus</li></ul>\n<p><b>FOR ————— VIVA Investigations:</b> Please see above.</p>\n<p><b>Complications:</b> Please see below.</p>",
+     "a": "<p>Diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydial infection</li><li>Herpes simplex virus</li></ul>\n<p><b>FOR ————— VIVA Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c20-0062\" href=\"#\">See the answer: A 26 years male patient came to you with purulent urethral discharge and pricki…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0062",
      "q": [
-      "A 26 years male patient came to you with purulent urethral discharge and pricking sensation in his urethra. He had history of exposure 6 days back."
+      "A 26 years male patient came to you with purulent urethral discharge and pricking sensation in his urethra. He had history of exposure 6 days back.",
+      "What is your clinical diagnosis and what is your differential diagnosis?",
+      "Mention the name of aetiological agent.",
+      "What investigations you may do for confirmation the diagnosis?",
+      "Write two options of treatment and complications of this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis and what is your differential diagnosis?</li><li>Mention the name of aetiological agent.</li><li>What investigations you may do for confirmation the diagnosis?</li><li>Write two options of treatment and complications of this patient.</li></ul>\n\n<p>Clinical diagnosis: Gonococcal urethritis.</p>\n<p><b>Differential diagnosis:</b> Non gonococcal urethritis.</p>\n<p><b>Aetiological agents:</b> Neisseria gonorrhoeae.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment options:</b> Please see above Complications: Please see below.</p>",
+     "a": "<p>Clinical diagnosis: Gonococcal urethritis.</p>\n<p><b>Differential diagnosis:</b> Non gonococcal urethritis.</p>\n<p><b>Aetiological agents:</b> Neisseria gonorrhoeae.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0061\" href=\"#\">See the answer: A male patient of 20 yrs presented with profuse purulent urethral discharge wit…</a></p>\n<p><b>Treatment options:</b> <a data-see=\"p2-c20-0040\" href=\"#\">See the answer: A young man of 25 years came to you with a painless genital ulcer with history…</a>Complications: <a data-see=\"p2-c20-0074\" href=\"#\">See the answer: A 20 years male presented with multiple painful genital ulcers with unilateral…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0063",
      "q": [
-      "A 20 year old man presented with creamy urethral discharge, painful testicular swelling and history of exposure."
+      "A 20 year old man presented with creamy urethral discharge, painful testicular swelling and history of exposure.",
+      "Write down the diagnosis and differential diagnosis. How will you investigate to confirm the diagnosis?"
      ],
-     "a": "<ul><li>Write down the diagnosis and differential diagnosis. How will you investigate to confirm the diagnosis?</li></ul>\n\n<p>Clinical diagnosis: Gonococcal with epididymo-orchitis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Nongonococcal urethritis mainly Chlamydia infection.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Microscopic examination of smears from infected sites.</li><li>Culture of specimen.</li><li>Urine for routine &amp; microscopic examinations.</li></ul>",
+     "a": "<p>Clinical diagnosis: Gonococcal with epididymo-orchitis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Nongonococcal urethritis mainly Chlamydia infection.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Microscopic examination of smears from infected sites.</li><li>Culture of specimen.</li><li>Urine for routine &amp; microscopic examinations.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -687,29 +784,39 @@
     {
      "id": "p2-c20-0065",
      "q": [
-      "A 25 years old unmarried man with promiscuous behaviour presented with severe painful grouped vesicle followed by ulceration on his penis for 2 days."
+      "A 25 years old unmarried man with promiscuous behaviour presented with severe painful grouped vesicle followed by ulceration on his penis for 2 days.",
+      "What is your clinical diagnosis? Name two painful ulcerated STDs.",
+      "How will you investigate and manage the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis? Name two painful ulcerated STDs.</li><li>How will you investigate and manage the case?</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Genital herpes.</p>\n<p><b>Two painful ulcerated STD:</b></p>\n<ul><li>Chancroid</li><li>Lymphogranuloma venerum (LGV)</li></ul>\n<p><b>Investigations and management:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Genital herpes.</p>\n<p><b>Two painful ulcerated STD:</b></p>\n<ul><li>Chancroid</li><li>Lymphogranuloma venerum (LGV)</li></ul>\n<p><b>Investigations and management:</b> <a data-see=\"p2-c20-0064\" href=\"#\">See the answer: Write down the clinical features of genital herpes with its management.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0066",
      "q": [
-      "A middle aged man presented to you with painful genital ulcer."
+      "A middle aged man presented to you with painful genital ulcer.",
+      "What is your provisional diagnosis?",
+      "Mention 4 important investigations for diagnosis."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 4 important investigations for diagnosis.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0067",
      "q": [
-      "A man of 30 years old came to you with history of recurrent eruption of group blisters on penile shaft."
+      "A man of 30 years old came to you with history of recurrent eruption of group blisters on penile shaft.",
+      "What is your diagnosis?",
+      "Give two differential diagnoses.",
+      "Give two complications.",
+      "How will you confirm it?",
+      "Name two specific agents for treatment."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Give two differential diagnoses.</li><li>Give two complications.</li><li>How will you confirm it?</li><li>Name two specific agents for treatment.</li></ul>\n\n<p>Diagnosis: Genital herpes simplex.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Fixed drug eruption ✓ Chancroid</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Urinary retention due to autonomic neuropathy ✓ Aseptic meningitis</li></ul>\n<p><b>Confirmation:</b></p>\n<ul><li>Swab taken from vesicular fluid or ulcers for detection of DNA by PCR</li></ul>\n<p><b>Two specific agents for treatment:</b></p>\n<ul><li>Aciclovir ✓ Valaciclovir</li></ul>",
+     "a": "<p>Diagnosis: Genital herpes simplex.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Fixed drug eruption ✓ Chancroid</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Urinary retention due to autonomic neuropathy ✓ Aseptic meningitis</li></ul>\n<p><b>Confirmation:</b></p>\n<ul><li>Swab taken from vesicular fluid or ulcers for detection of DNA by PCR</li></ul>\n<p><b>Two specific agents for treatment:</b></p>\n<ul><li>Aciclovir ✓ Valaciclovir</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -758,21 +865,28 @@
     {
      "id": "p2-c20-0071",
      "q": [
-      "A 27 years old man presented with an ulcer in glans penis & inguinal lymphadenopathy for 15 days."
+      "A 27 years old man presented with an ulcer in glans penis & inguinal lymphadenopathy for 15 days.",
+      "Mention 2 differential diagnoses.",
+      "Write down the investigations with interpretation.",
+      "Give the treatment outline of any one condition."
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>Write down the investigations with interpretation.</li><li>Give the treatment outline of any one condition.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
       "P2-lymphadenopathy-child"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0072",
      "q": [
-      "A 25 years old man presented with genital ulcer with inguinal lymphadenopathy for 15 days."
+      "A 25 years old man presented with genital ulcer with inguinal lymphadenopathy for 15 days.",
+      "Mention two differential diagnoses.",
+      "Write down the investigations with interpretation.",
+      "Write down treatment option of any one condition."
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Write down the investigations with interpretation.</li><li>Write down treatment option of any one condition.</li></ul>\n\n<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li>Chancroid</li></ul>\n<p><b>Investigations:</b> Please see investigations of primary syphilis and chancroid. Treatment: Please see above.</p>",
+     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li>Chancroid</li></ul>\n<p><b>Investigations:</b> Please see investigations of primary syphilis and chancroid. Treatment: <a data-see=\"p2-c20-0037\" href=\"#\">See the answer: A 25 year old man presented with painless ulcer over the glans penis. He gives…</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer",
@@ -783,9 +897,12 @@
     {
      "id": "p2-c20-0073",
      "q": [
-      "A 35 years old truck driver with H/O multiple unsafe sexual exposure presented significant weight loss and generalized lymphadenopathy."
+      "A 35 years old truck driver with H/O multiple unsafe sexual exposure presented significant weight loss and generalized lymphadenopathy.",
+      "Mention two differential diagnoses.",
+      "Write down the clinical clue search for this patient.",
+      "What will be the investigation plan?"
      ],
-     "a": "<ul><li>Mention two differential diagnoses.</li><li>Write down the clinical clue search for this patient.</li><li>What will be the investigation plan?</li></ul>\n\n<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li><b>Chancroid Clinical clue:</b> Please see clinical features of primary syphilis and chancroid. Investigation: Please see above.</li></ul>",
+     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li><b>Chancroid Clinical clue:</b> Please see clinical features of primary syphilis and chancroid. Investigation: <a data-see=\"p2-c20-0034\" href=\"#\">See the answer: What are the cardinal features of primary syphilis?</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -795,9 +912,12 @@
     {
      "id": "p2-c20-0074",
      "q": [
-      "A 20 years male presented with multiple painful genital ulcers with unilateral painful inguinal bubo. He had positive history of exposure."
+      "A 20 years male presented with multiple painful genital ulcers with unilateral painful inguinal bubo. He had positive history of exposure.",
+      "What is your probable diagnosis?",
+      "Name three differential diagnoses.",
+      "Mention three treatment options."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Name three differential diagnoses.</li><li>Mention three treatment options.</li></ul>\n\n<p>Probable diagnosis: Chancroid.</p>\n<p>3 D/D:</p>\n<ul><li>Genital herpes.</li><li>Lymphogranulomavenerium.</li><li>Lymphogranulomainguinale.</li></ul>\n<p><b>3 treatment options:</b> Please see above.</p>",
+     "a": "<p>Probable diagnosis: Chancroid.</p>\n<p>3 D/D:</p>\n<ul><li>Genital herpes.</li><li>Lymphogranulomavenerium.</li><li>Lymphogranulomainguinale.</li></ul>\n<p><b>3 treatment options:</b> <a data-see=\"p2-c20-0062\" href=\"#\">See the answer: A 26 years male patient came to you with purulent urethral discharge and pricki…</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -815,9 +935,12 @@
     {
      "id": "p2-c20-0076",
      "q": [
-      "A 25 year old man presented with fever, unilateral painful inguinal lymphadenopathy and undermined border is seen."
+      "A 25 year old man presented with fever, unilateral painful inguinal lymphadenopathy and undermined border is seen.",
+      "What is your clinical diagnosis?",
+      "Classify genital ulcer.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Classify genital ulcer.</li><li>How will you manage this patient?</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Chancroid.</p>\n<p><b>Chapter-.. 197 Genital ulcer:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Chancroid.</p>\n<p><b>Chapter-.. 197 Genital ulcer:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -827,9 +950,12 @@
     {
      "id": "p2-c20-0077",
      "q": [
-      "A 28 year-old businessman coming from Thailand presented with painful ulcer in the coronal sulcus and unilateral painful inguinal lymphadenopathy."
+      "A 28 year-old businessman coming from Thailand presented with painful ulcer in the coronal sulcus and unilateral painful inguinal lymphadenopathy.",
+      "What is your clinical diagnosis?",
+      "Mention the investigation and treatment plan of primary syphilis.",
+      "Write down the management plan of non-gonococcal urethritis."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention the investigation and treatment plan of primary syphilis.</li><li>Write down the management plan of non-gonococcal urethritis.</li></ul>\n\n<p>Clinical diagnosis: Chancroid.</p>\n<p><b>Investigation of primary syphilis:</b> Please see above.</p>\n<p><b>Treatment of primary syphilis:</b> Please see above.</p>\n<p><b>Management of non-gonococcal urethritis:</b></p>\n<ul><li>Intake planty of fluid</li><li>Keep genital hygiene</li><li>Antimicrobials according to cause, such as Chamydia trachomatis → Doxycycline, if Mycoplasma genitalicum → Macrolides, if Trichomonas vaginalis → Metronidazole, if Herpes simplex virus → Anti-viral drugs.</li></ul>",
+     "a": "<p>Clinical diagnosis: Chancroid.</p>\n<p><b>Investigation of primary syphilis:</b> <a data-see=\"p2-c20-0041\" href=\"#\">See the answer: What are the cardinal features of primary &amp; secondary syphilis?</a></p>\n<p><b>Treatment of primary syphilis:</b> <a data-see=\"p2-c20-0035\" href=\"#\">See the answer: How will you investigate syphilis?</a></p>\n<p><b>Management of non-gonococcal urethritis:</b></p>\n<ul><li>Intake planty of fluid</li><li>Keep genital hygiene</li><li>Antimicrobials according to cause, such as Chamydia trachomatis → Doxycycline, if Mycoplasma genitalicum → Macrolides, if Trichomonas vaginalis → Metronidazole, if Herpes simplex virus → Anti-viral drugs.</li></ul>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -1005,9 +1131,12 @@
     {
      "id": "p2-c20-0093",
      "q": [
-      "A 30 year young man presented to you with generalized lymphadenopathy, loose motion and weight loss. He has H/O sexual exposure with commercial sex worker."
+      "A 30 year young man presented to you with generalized lymphadenopathy, loose motion and weight loss. He has H/O sexual exposure with commercial sex worker.",
+      "What is your provisional diagnosis?",
+      "Name four important investigations to confirm diagnosis.",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name four important investigations to confirm diagnosis.</li><li>How will you treat the case?</li></ul>\n\n<p>Your provisional diagnosis:</p>\n<p>AIDS (Acquired Immuno Deficiency Syndrome).</p>\n<p><b>Four important investigations:</b></p>\n<ul><li>Complete Blood Count</li><li>Western blot</li><li>PCR for HIV</li><li><b>CD4 count Treatment:</b> Please see above.</li></ul>",
+     "a": "<p>Your provisional diagnosis:</p>\n<p>AIDS (Acquired Immuno Deficiency Syndrome).</p>\n<p><b>Four important investigations:</b></p>\n<ul><li>Complete Blood Count</li><li>Western blot</li><li>PCR for HIV</li><li><b>CD4 count Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -1017,9 +1146,12 @@
     {
      "id": "p2-c20-0094",
      "q": [
-      "A 35 years old patient presented himself to you with weight loss, diarrhea and fever for long time. He also gave H/O recurrent boils. He recently came from abroad and H/O exposure."
+      "A 35 years old patient presented himself to you with weight loss, diarrhea and fever for long time. He also gave H/O recurrent boils. He recently came from abroad and H/O exposure.",
+      "What is your provisional diagnosis?",
+      "What are the tests you should do to confirm your diagnosis?",
+      "What are the skin diseases you may get in this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What are the tests you should do to confirm your diagnosis?</li><li>What are the skin diseases you may get in this patient?</li></ul>\n\n<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> Please see above.</p>\n<p><b>Skin diseases in AIDS:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> <a data-see=\"p2-c20-0059\" href=\"#\">See the answer: A commercial sex worker presented to you with purulent discharge per urethra wi…</a></p>\n<p><b>Skin diseases in AIDS:</b> <a data-see=\"p2-c20-0091\" href=\"#\">See the answer: What are the skin diseases occur in AIDS?</a></p>",
      "tags": [],
      "topics": []
     },
@@ -1028,54 +1160,65 @@
      "q": [
       "A Bangladesh emigrant is sent to you for screening of HIV/AIDS."
      ],
-     "a": "<ul><li>What screening test will you do?</li><li>What investigations will you suggest for confirmation of this case?</li><li>Mention four anti-retroviral drugs.</li></ul>\n\n<p>Screening test for HIV/AIDS: ELISA kit that detects p24 antigen.</p>\n<p><b>Confirmation of the disease:</b></p>\n<ul><li>Western blot.</li><li>Nucleic acid amplification test (PCR).</li></ul>\n<p><b>Four anti-retroviral drugs:</b> Please see above.</p>",
+     "a": "<ul><li>What screening test will you do?</li><li>What investigations will you suggest for confirmation of this case?</li><li>Mention four anti-retroviral drugs.</li></ul>\n\n<p>Screening test for HIV/AIDS: ELISA kit that detects p24 antigen.</p>\n<p><b>Confirmation of the disease:</b></p>\n<ul><li>Western blot.</li><li>Nucleic acid amplification test (PCR).</li></ul>\n<p><b>Four anti-retroviral drugs:</b> <a data-see=\"p2-c20-0092\" href=\"#\">See the answer: Mention 4 antiretroviral drugs taking one from each group of anti retroviral th…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0096",
      "q": [
-      "A young man of 35 years wants to go to abroad from Bangladesh."
+      "A young man of 35 years wants to go to abroad from Bangladesh.",
+      "What important investigations will you suggest him?"
      ],
-     "a": "<ul><li>What important investigations will you suggest him?</li></ul>\n\n<p>Important investigations:</p>\n<ul><li>Complete blood count ➢ X ray chest P/A view ➢ ECG ➢ RBS ➢ Serum creatinine ➢ Urine R/M/E ➢ HBsAg ➢ Anti-HCV ➢ Anti-HIV ➢ TPHA, VDRL</li></ul>",
+     "a": "<p>Important investigations:</p>\n<ul><li>Complete blood count ➢ X ray chest P/A view ➢ ECG ➢ RBS ➢ Serum creatinine ➢ Urine R/M/E ➢ HBsAg ➢ Anti-HCV ➢ Anti-HIV ➢ TPHA, VDRL</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0097",
      "q": [
-      "A middle aged Bangladeshi male garments worker hailing from Dubai presents to you with persistent diarrhea, severe weight loss and pyrexia of undetermined origin."
+      "A middle aged Bangladeshi male garments worker hailing from Dubai presents to you with persistent diarrhea, severe weight loss and pyrexia of undetermined origin.",
+      "What relevant investigations will you advice for diagnosis?"
      ],
-     "a": "<ul><li>What relevant investigations will you advice for diagnosis?</li></ul>\n\n<p>Investigations: Please see above.</p>",
+     "a": "<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> <a data-see=\"p2-c20-0059\" href=\"#\">See the answer: A commercial sex worker presented to you with purulent discharge per urethra wi…</a></p>\n<p><b>Skin diseases in AIDS:</b> <a data-see=\"p2-c20-0091\" href=\"#\">See the answer: What are the skin diseases occur in AIDS?</a></p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c20-0094"
     },
     {
      "id": "p2-c20-0098",
      "q": [
-      "A 35 years old patient presented himself to you with weight loss, diarrhoea and fever for long time. He also gave history of recurrent boil, dermatophytosis. He recently came from abroad and had history of exposure."
+      "A 35 years old patient presented himself to you with weight loss, diarrhoea and fever for long time. He also gave history of recurrent boil, dermatophytosis. He recently came from abroad and had history of exposure.",
+      "What is your provisional diagnosis? Write 2 differential diagnoses?",
+      "What test you should do to confirm the diagnosis?",
+      "What are the skin disease you may get in this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis? Write 2 differential diagnoses?</li><li>What test you should do to confirm the diagnosis?</li><li>What are the skin disease you may get in this patient?</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Disseminated tuberculosis.</li><li>Malignancy.</li></ul>\n<p><b>Confirmation of diagnosis:</b></p>\n<ul><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>CD4 count</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool. Skin disease in this patient: Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Disseminated tuberculosis.</li><li>Malignancy.</li></ul>\n<p><b>Confirmation of diagnosis:</b></p>\n<ul><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>CD4 count</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool. Skin disease in this patient: <a data-see=\"p2-c20-0110\" href=\"#\">See the answer: A 40 years woman came to you with history of marked weight loss, prolonged feve…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0099",
      "q": [
-      "A middle aged Bangladeshi male hailing from Dubai presents to you with severe weight loss, persistent diarrhea and multiple opportunistic infections with history of exposure in abroad."
+      "A middle aged Bangladeshi male hailing from Dubai presents to you with severe weight loss, persistent diarrhea and multiple opportunistic infections with history of exposure in abroad.",
+      "What is your provisional diagnosis?",
+      "What investigations will you suggest for diagnosis?",
+      "Mention 4 important drugs used for this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigations will you suggest for diagnosis?</li><li>Mention 4 important drugs used for this patient.</li></ul>\n\n<p>Provisional diagnosis: AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Four important drugs:</b> Please see below.</p>",
+     "a": "<p>Provisional diagnosis: AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0097\" href=\"#\">See the answer: A middle aged Bangladeshi male garments worker hailing from Dubai presents to y…</a></p>\n<p><b>Four important drugs:</b> <a data-see=\"p2-c20-0093\" href=\"#\">See the answer: A 30 year young man presented to you with generalized lymphadenopathy, loose mo…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0100",
      "q": [
-      "A Bangladeshi emigrant is sent to you for screening of HIV/AIDS."
+      "A Bangladeshi emigrant is sent to you for screening of HIV/AIDS.",
+      "What investigations will you suggest?"
      ],
-     "a": "<ul><li>What investigations will you suggest?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0101",
@@ -1089,9 +1232,12 @@
     {
      "id": "p2-c20-0102",
      "q": [
-      "A 35 years old male patient came to you from abroad with loose motion for more than 1 month and weight loss. Examination reveals that he has multiple boils, carbuncle and oral candidiasis. He had no features of finding of internal malignancy or tuberculosis."
+      "A 35 years old male patient came to you from abroad with loose motion for more than 1 month and weight loss. Examination reveals that he has multiple boils, carbuncle and oral candidiasis. He had no features of finding of internal malignancy or tuberculosis.",
+      "What is your clinical diagnosis?",
+      "What investigations you may do for confirming your diagnosis?",
+      "What other cutaneous disease you may get in this case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What investigations you may do for confirming your diagnosis?</li><li>What other cutaneous disease you may get in this case?</li></ul>\n\n<p>Clinical diagnosis: AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Investigations for confirming diagnosis:</b> Please see above.</p>\n<p><b>Other cutaneous diseases:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis: AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Investigations for confirming diagnosis:</b> <a data-see=\"p2-c20-0038\" href=\"#\">See the answer: A 25 years young male presented with single painless genital ulcer with palpabl…</a></p>\n<p><b>Other cutaneous diseases:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -1101,9 +1247,11 @@
     {
      "id": "p2-c20-0103",
      "q": [
-      "A young Bangladeshi male garments worker hailing from Dubai presented to you with persistent diarrhea and cough with gross weight loss."
+      "A young Bangladeshi male garments worker hailing from Dubai presented to you with persistent diarrhea and cough with gross weight loss.",
+      "What are the differential diagnoses?",
+      "How will you confirm this diagnosis?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you confirm this diagnosis?</li></ul>\n\n<p>D/D:</p>\n<ul><li>AIDS.</li><li>Disseminated tuberculosis.</li><li>Malignancy.</li><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool.</li></ul>",
+     "a": "<p>D/D:</p>\n<ul><li>AIDS.</li><li>Disseminated tuberculosis.</li><li>Malignancy.</li><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1158,21 +1306,29 @@
     {
      "id": "p2-c20-0109",
      "q": [
-      "A 40 years old man, sailor presented with low grade fever, weight loss for 6 months and dysphagia for last 15 days. He has H/O multiple unprotected sexual exposures. On examination extensive oropharyngeal candidiasis and generalized lymphadenopathy."
+      "A 40 years old man, sailor presented with low grade fever, weight loss for 6 months and dysphagia for last 15 days. He has H/O multiple unprotected sexual exposures. On examination extensive oropharyngeal candidiasis and generalized lymphadenopathy.",
+      "What is your most likely diagnosis?",
+      "What relevant investigation is necessary to establish your diagnosis?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>What relevant investigation is necessary to establish your diagnosis?</li><li>How will you treat this patient?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
       "P2-lymphadenopathy-child"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c20-0110",
      "q": [
-      "A 40 years woman came to you with history of marked weight loss, prolonged fever for more than 1 month, disseminated herpes simplex infection and oropharyngeal candidiasis. Her husband was in Saudi Arabia for long time and died. Examination does not reveal any possibility of tuberculosis or malignancy."
+      "A 40 years woman came to you with history of marked weight loss, prolonged fever for more than 1 month, disseminated herpes simplex infection and oropharyngeal candidiasis. Her husband was in Saudi Arabia for long time and died. Examination does not reveal any possibility of tuberculosis or malignancy.",
+      "What is your probable diagnosis?",
+      "Name the different lab tests for diagnosis of such case.",
+      "What other skin disease you may get in this case?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Name the different lab tests for diagnosis of such case.</li><li>What other skin disease you may get in this case?</li><li>How will you treat this case?</li></ul>\n\n<p>Probable diagnosis: AIDS.</p>\n<p><b>Lab tests:</b> Please see above.</p>\n<p><b>Other skin disease in AIDS:</b></p>\n<ul><li>Secondary syphilis.</li><li>Seborrhoeic dermatitis.</li><li>Molluscum contagiosum.</li><li>Kaposi's sarcoma.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>\n<p>Multiple choice questions (MCQ)</p>",
+     "a": "<p>Probable diagnosis: AIDS.</p>\n<p><b>Lab tests:</b> <a data-see=\"p2-c20-0094\" href=\"#\">See the answer: A 35 years old patient presented himself to you with weight loss, diarrhea and…</a></p>\n<p><b>Other skin disease in AIDS:</b></p>\n<ul><li>Secondary syphilis.</li><li>Seborrhoeic dermatitis.</li><li>Molluscum contagiosum.</li><li>Kaposi's sarcoma.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0074\" href=\"#\">See the answer: A 20 years male presented with multiple painful genital ulcers with unilateral…</a></p>\n<p>Multiple choice questions (MCQ)</p>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",

@@ -84,9 +84,11 @@
     {
      "id": "p2-c22-0008",
      "q": [
-      "A 35 year old lady presented with bilateral ptosis."
+      "A 35 year old lady presented with bilateral ptosis.",
+      "What are your differential diagnoses?",
+      "How will you proceed to diagnose her?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you proceed to diagnose her?</li></ul>\n\n<ul><li><b>D/D of bilateral ptosis:</b><ul><li>Myasthenia gravis.</li><li>Snake venom poisoning.</li><li>Bilateral 3rd cranial nerve palsy.</li><li>Ocular and oculopharyngeal myopathies.</li></ul></li><li><b>Diagnosis:</b><ul><li><b>Clinical features:</b></li><li>Difficulty in speech, chewing, swallowing, combing, diplopia, symptoms worsen in the end of the day or after exercise → Myasthenia gravis.</li><li>H/O snake bite.</li><li>Diplopia, restricted ocular movement, dilated &amp; non-reacting pupil, loss of accommodation reflex → 3rd cranial nerve palsy.</li><li><b>Investigations:</b></li><li>Anti-acetylcholine antibody.</li><li>Chest X-ray &amp; chest CT scan.</li><li>Brain imaging (CT scan or MRI).</li></ul></li></ul>\n<p>Viva</p>",
+     "a": "<ul><li><b>D/D of bilateral ptosis:</b><ul><li>Myasthenia gravis.</li><li>Snake venom poisoning.</li><li>Bilateral 3rd cranial nerve palsy.</li><li>Ocular and oculopharyngeal myopathies.</li></ul></li><li><b>Diagnosis:</b><ul><li><b>Clinical features:</b></li><li>Difficulty in speech, chewing, swallowing, combing, diplopia, symptoms worsen in the end of the day or after exercise → Myasthenia gravis.</li><li>H/O snake bite.</li><li>Diplopia, restricted ocular movement, dilated &amp; non-reacting pupil, loss of accommodation reflex → 3rd cranial nerve palsy.</li><li><b>Investigations:</b></li><li>Anti-acetylcholine antibody.</li><li>Chest X-ray &amp; chest CT scan.</li><li>Brain imaging (CT scan or MRI).</li></ul></li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
@@ -129,14 +131,17 @@
     {
      "id": "p2-c22-0012",
      "q": [
-      "A 30 years old female presents with headache."
+      "A 30 years old female presents with headache.",
+      "What clinical information will you search for its aetiology?",
+      "How will you investigate her?"
      ],
-     "a": "<ul><li>What clinical information will you search for its aetiology?</li><li>How will you investigate her?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "15J"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0013",
@@ -153,18 +158,22 @@
     {
      "id": "p2-c22-0014",
      "q": [
-      "A 28 years old married female presented with acute severe headache."
+      "A 28 years old married female presented with acute severe headache.",
+      "What might be differential diagnosis?",
+      "What features would you elicit in the clinical examination?"
      ],
-     "a": "<ul><li>What might be differential diagnosis?</li><li>What features would you elicit in the clinical examination?</li></ul>\n\n<ul><li><b>D/D:</b> Please see above.</li><li><b>Clinical examination:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Clinical examination:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0015",
      "q": [
-      "A 30 years old man presented to you with recurrent headache."
+      "A 30 years old man presented to you with recurrent headache.",
+      "Mention 5 important differential diagnoses.",
+      "How will manage him?"
      ],
-     "a": "<ul><li>Mention 5 important differential diagnoses.</li><li>How will manage him?</li></ul>\n\n<ul><li><b>Differential diagnoses of recurrent headache:</b> Please see above.</li><li><b>Management:</b> [Please see individual disease for details]<ul><li>If drug is responsible for headache → change the drug &amp; apply alternative group of drug.</li><li>Reassurance.</li><li>Avoid stress &amp; relaxation therapy (prayer, meditation etc).</li><li>Analgesics (paracetamol, naproxen <i>etc.</i>)</li><li>Omeprazole.</li><li>Anxiolytic drugs are sometimes helpful.</li><li>Treatment of the specific cause (Rx of migraine headache, cluster headache etc).</li></ul></li></ul>\n<p>Tension headache</p>",
+     "a": "<ul><li><b>Differential diagnoses of recurrent headache:</b> <a data-see=\"p2-c22-0104\" href=\"#\">See the answer: A 25 years old female presented to you with the history of recurrent convulsion…</a></li><li><b>Management:</b> [Please see individual disease for details]<ul><li>If drug is responsible for headache → change the drug &amp; apply alternative group of drug.</li><li>Reassurance.</li><li>Avoid stress &amp; relaxation therapy (prayer, meditation etc).</li><li>Analgesics (paracetamol, naproxen <i>etc.</i>)</li><li>Omeprazole.</li><li>Anxiolytic drugs are sometimes helpful.</li><li>Treatment of the specific cause (Rx of migraine headache, cluster headache etc).</li></ul></li></ul>\n<p>Tension headache</p>",
      "tags": [],
      "topics": []
     },
@@ -244,9 +253,11 @@
     {
      "id": "p2-c22-0022",
      "q": [
-      "A 32 years old man complains of severe headache which worsens in the morning, associated with intractable vomiting. His pulse is 50/min, ophthalmoscopy shows bilateral papilloedema."
+      "A 32 years old man complains of severe headache which worsens in the morning, associated with intractable vomiting. His pulse is 50/min, ophthalmoscopy shows bilateral papilloedema.",
+      "What is your clinical diagnosis? Mention possible causes of this condition.",
+      "Outline principles of treatment of such patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis? Mention possible causes of this condition.</li><li>Outline principles of treatment of such patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Raised intracranial pressure.</li></ul>\n<p><b>Possible causes:</b></p>\n<ul><li>Brain tumours.</li><li>Brain abscess.</li><li>Extradural haematoma.</li><li>Subdural haematoma.</li><li>Intracerebral haematoma.<ul><li><b>Principles of treatment:</b><ul><li><b>Medical treatment:</b></li></ul></li></ul></li></ul>\n<p><b>Posture:</b> In general if Blood pressure is not low, a 20° head up posture is preferred. Hyperventilation: O2 saturation should be 98% at least and PCO2 should be in the range of 25 – 30.</p>\n<p><b>Osmotic agents and diuretics:</b> Use of mannitol (0.3 –1 gm/kg) reduces ICP. Frusemide is also used.</p>\n<p>Some sedation to reduce any restlessness and anti-seizure therapy.</p>\n<p>Use of dextrose in aqua is discouraged if one suspects raised ICP. Normal saline is preferred as IV fluid.</p>\n<p>Use of Corticosteroid has fallen into disrepute showing no efficacy for reducing cerebral oedema related with head injury.</p>\n<ul><li><b>Surgical management of raised ICP:</b></li></ul>\n<p>Early evacuation of focal haematomas (extradural &amp; subdural).</p>\n<p>CSF drainage via ventriculostomy.</p>\n<p>Delayed evacuation of swelling contusions.</p>\n<p>Decompressive craniectomy.</p>\n<p><i>Ref: Bailey &amp; Love's / 25th / 306; Summary box 23.5</i></p>",
+     "a": "<ul><li><b>Diagnosis:</b> Raised intracranial pressure.</li></ul>\n<p><b>Possible causes:</b></p>\n<ul><li>Brain tumours.</li><li>Brain abscess.</li><li>Extradural haematoma.</li><li>Subdural haematoma.</li><li>Intracerebral haematoma.<ul><li><b>Principles of treatment:</b><ul><li><b>Medical treatment:</b></li></ul></li></ul></li></ul>\n<p><b>Posture:</b> In general if Blood pressure is not low, a 20° head up posture is preferred. Hyperventilation: O2 saturation should be 98% at least and PCO2 should be in the range of 25 – 30.</p>\n<p><b>Osmotic agents and diuretics:</b> Use of mannitol (0.3 –1 gm/kg) reduces ICP. Frusemide is also used.</p>\n<p>Some sedation to reduce any restlessness and anti-seizure therapy.</p>\n<p>Use of dextrose in aqua is discouraged if one suspects raised ICP. Normal saline is preferred as IV fluid.</p>\n<p>Use of Corticosteroid has fallen into disrepute showing no efficacy for reducing cerebral oedema related with head injury.</p>\n<ul><li><b>Surgical management of raised ICP:</b></li></ul>\n<p>Early evacuation of focal haematomas (extradural &amp; subdural).</p>\n<p>CSF drainage via ventriculostomy.</p>\n<p>Delayed evacuation of swelling contusions.</p>\n<p>Decompressive craniectomy.</p>\n<p><i>Ref: Bailey &amp; Love's / 25th / 306; Summary box 23.5</i></p>",
      "tags": [],
      "topics": []
     }
@@ -276,9 +287,12 @@
     {
      "id": "p2-c22-0025",
      "q": [
-      "A 60 years old farmer presented with sudden severe vertigo."
+      "A 60 years old farmer presented with sudden severe vertigo.",
+      "What are the possibilities?",
+      "How will you differentiate central and peripheral causes of vertigo?",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you differentiate central and peripheral causes of vertigo?</li><li>How will you investigate him?</li></ul>\n\n<ul><li><b>Possibilities:</b><ul><li><b>Peripheral vertigo:</b> Benign paroxysmal positional vertigo (BPPV), Meniere's disease, vestibular neuritis, labyrinthitis.</li><li><b>Central vertigo:</b> Lesion in brainstem or cerebellum.</li></ul></li><li><b>Differences between central and peripheral vertigo:</b> Please see above.</li><li><b>Investigations:</b><ul><li>CT scan / MRI of brain.<ul><li>Audiometry.</li><li>Routine investigations of blood <i>e.g.</i> CBC, RBS, S. creatinine, S. electrolytes.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Possibilities:</b><ul><li><b>Peripheral vertigo:</b> Benign paroxysmal positional vertigo (BPPV), Meniere's disease, vestibular neuritis, labyrinthitis.</li><li><b>Central vertigo:</b> Lesion in brainstem or cerebellum.</li></ul></li><li><b>Differences between central and peripheral vertigo:</b> <a data-see=\"p2-c22-0024\" href=\"#\">See the answer: How will you differentiate central from peripheral vertigo?</a></li><li><b>Investigations:</b><ul><li>CT scan / MRI of brain.<ul><li>Audiometry.</li><li>Routine investigations of blood <i>e.g.</i> CBC, RBS, S. creatinine, S. electrolytes.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -373,9 +387,11 @@
     {
      "id": "p2-c22-0033",
      "q": [
-      "A 50 year old male presents in emergency department with unconsciousness for 5 hours."
+      "A 50 year old male presents in emergency department with unconsciousness for 5 hours.",
+      "What clinical information will you search for its aetiology?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What clinical information will you search for its aetiology?</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Clinical information:</b><ul><li><b>History:</b></li><li><b>Diabetes mellitus:</b> Hypoglycaemia, ketoacidosis, hyperosmolar non-ketotic coma.</li><li><b>Hypertension:</b> Stroke.</li><li><b>Headache, fever:</b> Meningitis, encephalitis, cerebral malaria.</li><li>Drug overdose.</li><li><b>Vomiting, diarrhoea:</b> Hyponatraemia.</li><li>Head injury.</li><li><b>Liver disease:</b> Hepatic encephalopathy.</li><li><b>Renal disease:</b> Uraemic encephalopathy.</li><li><b>Thyroid disorder:</b> Myxoedema coma.</li><li><b>Breathlessness &amp; cough:</b> Respiratory failure.</li></ul></li></ul>",
+     "a": "<ul><li><b>Clinical information:</b><ul><li><b>History:</b></li><li><b>Diabetes mellitus:</b> Hypoglycaemia, ketoacidosis, hyperosmolar non-ketotic coma.</li><li><b>Hypertension:</b> Stroke.</li><li><b>Headache, fever:</b> Meningitis, encephalitis, cerebral malaria.</li><li>Drug overdose.</li><li><b>Vomiting, diarrhoea:</b> Hyponatraemia.</li><li>Head injury.</li><li><b>Liver disease:</b> Hepatic encephalopathy.</li><li><b>Renal disease:</b> Uraemic encephalopathy.</li><li><b>Thyroid disorder:</b> Myxoedema coma.</li><li><b>Breathlessness &amp; cough:</b> Respiratory failure.</li></ul></li></ul>",
      "tags": [
       "DU",
       "15J"
@@ -385,36 +401,45 @@
     {
      "id": "p2-c22-0034",
      "q": [
-      "A 56-year-old patient brought to emergency department in a comatose state."
+      "A 56-year-old patient brought to emergency department in a comatose state.",
+      "Give an account of bedside history and physical examination.",
+      "How will you investigate him?",
+      "Give an outline of immediate management for him."
      ],
-     "a": "<ul><li>Give an account of bedside history and physical examination.</li><li>How will you investigate him?</li><li>Give an outline of immediate management for him.</li></ul>\n\n<ul><li><b>History and examination:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li><li><b>Immediate management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>History and examination:</b> <a data-see=\"p2-c22-0137\" href=\"#\">See the answer: A 20-year-old college student presents with progressive weakness of his limbs.…</a></li><li><b>Investigations:</b> <a data-see=\"p2-c22-0068\" href=\"#\">See the answer: A 35 years old lady presented with paraparesis.</a></li><li><b>Immediate management:</b> <a data-see=\"p2-c22-0139\" href=\"#\">See the answer: A housewife presents with ascending type of paraplegia following a diarrhoeal e…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0035",
      "q": [
-      "A 70 years old male presented with fever followed by unconsciousness. O/E plantar reflex is bilaterally extensor."
+      "A 70 years old male presented with fever followed by unconsciousness. O/E plantar reflex is bilaterally extensor.",
+      "Write down differential diagnosis.",
+      "How will you investigate the patient?"
      ],
-     "a": "<ul><li>Write down differential diagnosis.</li><li>How will you investigate the patient?</li></ul>\n\n<ul><li><b>Differential diagnosis:</b><ul><li>Meningo-encephalitis.</li><li>Delirium due to infection – RTI or UTI</li><li>Stroke - Pontine haemorrhage</li></ul></li><li><b>Investigation:</b><ul><li>CBC</li><li>RBS</li><li>Serum creatinine</li><li>Serum Electrolyte</li><li>SGPT</li><li>Urine RME</li><li>Lumber puncture</li><li>MRI brain with contrast</li></ul></li></ul>",
+     "a": "<ul><li><b>Differential diagnosis:</b><ul><li>Meningo-encephalitis.</li><li>Delirium due to infection – RTI or UTI</li><li>Stroke - Pontine haemorrhage</li></ul></li><li><b>Investigation:</b><ul><li>CBC</li><li>RBS</li><li>Serum creatinine</li><li>Serum Electrolyte</li><li>SGPT</li><li>Urine RME</li><li>Lumber puncture</li><li>MRI brain with contrast</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0036",
      "q": [
-      "A 40 years old female got admitted in medicine ward in unconscious state."
+      "A 40 years old female got admitted in medicine ward in unconscious state.",
+      "What are the possibilities?",
+      "Outline the management plan."
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>Outline the management plan.</li></ul>\n\n<ul><li><b>Possibilities:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possibilities:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p2-c22-0034\" href=\"#\">See the answer: A 56-year-old patient brought to emergency department in a comatose state.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0037",
      "q": [
-      "A patient presented with high fever & altered consciousness."
+      "A patient presented with high fever & altered consciousness.",
+      "What are the possibilities? Mention the signs of meningeal irritation.",
+      "Outline the treatment of bacterial meningitis."
      ],
-     "a": "<ul><li>What are the possibilities? Mention the signs of meningeal irritation.</li><li>Outline the treatment of bacterial meningitis.</li></ul>\n\n<p>Please see in the respective discussion.</p>\n<ul><li>What are the differential diagnoses you would consider?</li><li>How would you investigate such a case?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Please see in the respective discussion.</p>\n<ul><li>What are the differential diagnoses you would consider?</li><li>How would you investigate such a case?</li></ul>\n\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -480,9 +505,12 @@
     {
      "id": "p2-c22-0043",
      "q": [
-      "A patient comes to you with the complaints that he forgets telephone number, address and cannot recognize known people. He goes out for market but eventually reaches the school."
+      "A patient comes to you with the complaints that he forgets telephone number, address and cannot recognize known people. He goes out for market but eventually reaches the school.",
+      "What is your diagnosis?",
+      "What may be the cause?",
+      "Which drug is used?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What may be the cause?</li><li>Which drug is used?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Dementia.</li><li><b>Cause:</b> Alzheimer's disease.</li><li><b>Drug:</b> Donepezil, Rivastigmine or Galamine.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Dementia.</li><li><b>Cause:</b> Alzheimer's disease.</li><li><b>Drug:</b> Donepezil, Rivastigmine or Galamine.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -524,16 +552,18 @@
       "How you will clinically locate the site of lesion of facial palsy?",
       "A young patient complains of sudden deviation of his angle of mouth from last night."
      ],
-     "a": "<ul><li>How will you differentiate lower motor type from upper motor type of facial palsy?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0047",
      "q": [
-      "A 23 years old lady has noticed weakness of left side of her face since last morning after awaking from sleep. She is otherwise healthy."
+      "A 23 years old lady has noticed weakness of left side of her face since last morning after awaking from sleep. She is otherwise healthy.",
+      "How will you examine her clinically?"
      ],
-     "a": "<ul><li>How will you examine her clinically?</li></ul>\n\n<p>Differences between UMN and LMN lesion of facial palsy:</p>\n<table><thead><tr><th>Upper motor neuron lesion of facial nerve (A)</th><th>Lower motor neuron lesion of facial nerve (B)</th></tr></thead><tbody><tr><td>Preserved function in upper face</td><td>Loss of frontal wrinkling</td></tr><tr><td>Loss of nasolabial fold</td><td>Bell's phenomenon</td></tr><tr><td>Mouth deviates to normal side</td><td>Loss of nasolabial fold</td></tr><tr><td></td><td>Mouth deviates to normal side</td></tr></tbody></table>\n<ul><li>Wrinkling present on affected side. 1) Wrinkling absent in affected side.</li><li>Eye ball can be closed. 2) Eye ball cannot be closed on affect side.</li><li>Only lower part of the face is involved. 3) Both upper and lower parts are involved.</li><li>No hyperacusis or loss of taste sensation. 4) There may be hyperacusis and taste sensation may be affected.</li><li>Usually associated with hemiplegia. 5) Not associated with hemiplegia.</li></ul>",
+     "a": "<p>Differences between UMN and LMN lesion of facial palsy:</p>\n<table><thead><tr><th>Upper motor neuron lesion of facial nerve (A)</th><th>Lower motor neuron lesion of facial nerve (B)</th></tr></thead><tbody><tr><td>Preserved function in upper face</td><td>Loss of frontal wrinkling</td></tr><tr><td>Loss of nasolabial fold</td><td>Bell's phenomenon</td></tr><tr><td>Mouth deviates to normal side</td><td>Loss of nasolabial fold</td></tr><tr><td></td><td>Mouth deviates to normal side</td></tr></tbody></table>\n<ul><li>Wrinkling present on affected side. 1) Wrinkling absent in affected side.</li><li>Eye ball can be closed. 2) Eye ball cannot be closed on affect side.</li><li>Only lower part of the face is involved. 3) Both upper and lower parts are involved.</li><li>No hyperacusis or loss of taste sensation. 4) There may be hyperacusis and taste sensation may be affected.</li><li>Usually associated with hemiplegia. 5) Not associated with hemiplegia.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -558,38 +588,50 @@
     {
      "id": "p2-c22-0050",
      "q": [
-      "A patient presented with unilateral facial weakness for 3 days."
+      "A patient presented with unilateral facial weakness for 3 days.",
+      "How will you differentiate between upper motor and lower motor facial palsy?",
+      "How will you manage a case of Bell's palsy?"
      ],
-     "a": "<ul><li>How will you differentiate between upper motor and lower motor facial palsy?</li><li>How will you manage a case of Bell's palsy?</li></ul>\n\n<p>Difference between upper motor and lower motor facial palsy:</p>\n<p>Please see above.</p>\n<p><b>Management of Bell's palsy:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Difference between upper motor and lower motor facial palsy:</p>\n<p>Please see above.</p>\n<p><b>Management of Bell's palsy:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0051",
      "q": [
-      "A young person complaining of sudden deviation of his angle of mouth from the last night with inability to masticate & spitting properly."
+      "A young person complaining of sudden deviation of his angle of mouth from the last night with inability to masticate & spitting properly.",
+      "How you will confirm the case clinically as facial nerve palsy?",
+      "How you will clinically locate the site of lesion?",
+      "What is the treatment of Bell's palsy?"
      ],
-     "a": "<ul><li>How you will confirm the case clinically as facial nerve palsy?</li><li>How you will clinically locate the site of lesion?</li><li>What is the treatment of Bell's palsy?</li></ul>\n\n<ul><li><b>Confirmation about facial nerve palsy:</b> By facial nerve examination.</li><li><b>Clinically locate the site of lesion:</b> Please write down the difference between the UMN &amp; LMN type of facial nerve palsy.</li><li><b>Treatment of Bell's palsy:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Confirmation about facial nerve palsy:</b> By facial nerve examination.</li><li><b>Clinically locate the site of lesion:</b> Please write down the difference between the UMN &amp; LMN type of facial nerve palsy.</li><li><b>Treatment of Bell's palsy:</b> <a data-see=\"p2-c22-0044\" href=\"#\">See the answer: What is Bell's palsy?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0052",
      "q": [
-      "A 45 year old female presented with complete paralysis of right side of face."
+      "A 45 year old female presented with complete paralysis of right side of face.",
+      "What is your clinical diagnosis?",
+      "What may be the site of lesion & what may be the underlying cause?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What may be the site of lesion &amp; what may be the underlying cause?</li><li>How will you manage this case?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Right sided lower motor neuron type facial palsy.</li><li><b>Site of lesion:</b> There may be the infra-nuclear lesion &amp; underlying (unilateral) causes are:<ul><li>Idiopathic.</li><li>Herpes zoster infection.</li><li>Brain stem infarction or haemorrhage.</li><li>Tumor in the cerebello-pontine angle (CP angle tumor).</li><li>Acoustic neuroma.</li><li>Fracture of pertrous part of temporal bone.</li><li>Parotid tumor / surgery.</li></ul></li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Right sided lower motor neuron type facial palsy.</li><li><b>Site of lesion:</b> There may be the infra-nuclear lesion &amp; underlying (unilateral) causes are:<ul><li>Idiopathic.</li><li>Herpes zoster infection.</li><li>Brain stem infarction or haemorrhage.</li><li>Tumor in the cerebello-pontine angle (CP angle tumor).</li><li>Acoustic neuroma.</li><li>Fracture of pertrous part of temporal bone.</li><li>Parotid tumor / surgery.</li></ul></li><li><b>Management:</b> <a data-see=\"p2-c22-0070\" href=\"#\">See the answer: A 25 years old man presented with acute paraplegia with UMN lesion sign.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0053",
      "q": [
-      "A young patient complaining of sudden deviation of his angle of mouth from the last night with inability to masticate & spitting properly."
+      "A young patient complaining of sudden deviation of his angle of mouth from the last night with inability to masticate & spitting properly.",
+      "How will you differentiate lower motor type from upper motor type of facial palsy?",
+      "Name the causes of lower motor type facial palsy.",
+      "Give the treatment of Bell’s palsy."
      ],
-     "a": "<ul><li>How will you differentiate lower motor type from upper motor type of facial palsy?</li><li>Name the causes of lower motor type facial palsy.</li><li>Give the treatment of Bell’s palsy.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Confirmation about facial nerve palsy:</b> By facial nerve examination.</li><li><b>Clinically locate the site of lesion:</b> Please write down the difference between the UMN &amp; LMN type of facial nerve palsy.</li><li><b>Treatment of Bell's palsy:</b> <a data-see=\"p2-c22-0051\" href=\"#\">See the answer: A young person complaining of sudden deviation of his angle of mouth from the l…</a></li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c22-0051"
     },
     {
      "id": "p2-c22-0054",
@@ -675,7 +717,7 @@
      "q": [
       "How will you manage a case of paraplegia?"
      ],
-     "a": "<p>Management of paraplegia:</p>\n<p><b>Diagnosis:</b></p>\n<p><b>History:</b></p>\n<ul><li><b>Sudden onset (over minutes):</b> Vascular, trauma.</li><li><b>Acute onset (over few days-weeks):</b> Poliomyelitis, GBS.</li><li><b>Gradual onset (over months-years):</b> Tuberculosis, neoplastic origin.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li>Weakness or paralysis of the limb (slow / rapid onset).</li><li><b>Functional deficit:</b></li></ul>\n<p><b>Motor:</b></p>\n<ul><li>LMNL → at the level of lesion.</li><li>UMNL → below the level of lesion.</li></ul>\n<p><b>Sensory:</b></p>\n<ul><li>Pain, touch temperature of the opposite side (lateral spino-thalamic tract). ➢ Vibration, joint, position, fine touch (post. column).</li><li><b>Bladder-bowel involvement:</b> Retention of urine, constipation.</li></ul>\n<p><b>Investigations:</b> Please write from below.</p>\n<p><b>Treatment:</b></p>\n<p><b>General management:</b></p>\n<ul><li><b>Diet:</b> Regular diet containing adequate protein, vegetables &amp; low fat, carbohydrate with adequate fiber, fruits &amp; salt.</li><li><b>Posture change:</b> 2 hourly.</li><li>Keep the skin dry &amp; clean.</li><li><b>Care of the bladder:</b><ul><li>Intermittent catheterization.</li><li>Monitoring of fluid intake.</li><li>Treatment of UTI.</li></ul></li><li><b>Care of the bowel:</b> Avoidance of constipation.</li><li><b>Care of the limb:</b> Regular physiotherapy.</li><li>Rehabilitation.</li></ul>\n<p><b>Treatment of the cause:</b> After confirmation of the cause → treatment accordingly.</p>",
+     "a": "<p>Management of paraplegia:</p>\n<p><b>Diagnosis:</b></p>\n<p><b>History:</b></p>\n<ul><li><b>Sudden onset (over minutes):</b> Vascular, trauma.</li><li><b>Acute onset (over few days-weeks):</b> Poliomyelitis, GBS.</li><li><b>Gradual onset (over months-years):</b> Tuberculosis, neoplastic origin.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li>Weakness or paralysis of the limb (slow / rapid onset).</li><li><b>Functional deficit:</b></li></ul>\n<p><b>Motor:</b></p>\n<ul><li>LMNL → at the level of lesion.</li><li>UMNL → below the level of lesion.</li></ul>\n<p><b>Sensory:</b></p>\n<ul><li>Pain, touch temperature of the opposite side (lateral spino-thalamic tract). ➢ Vibration, joint, position, fine touch (post. column).</li><li><b>Bladder-bowel involvement:</b> Retention of urine, constipation.</li></ul>\n<p><b>Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Treatment:</b></p>\n<p><b>General management:</b></p>\n<ul><li><b>Diet:</b> Regular diet containing adequate protein, vegetables &amp; low fat, carbohydrate with adequate fiber, fruits &amp; salt.</li><li><b>Posture change:</b> 2 hourly.</li><li>Keep the skin dry &amp; clean.</li><li><b>Care of the bladder:</b><ul><li>Intermittent catheterization.</li><li>Monitoring of fluid intake.</li><li>Treatment of UTI.</li></ul></li><li><b>Care of the bowel:</b> Avoidance of constipation.</li><li><b>Care of the limb:</b> Regular physiotherapy.</li><li>Rehabilitation.</li></ul>\n<p><b>Treatment of the cause:</b> After confirmation of the cause → treatment accordingly.</p>",
      "tags": [],
      "topics": []
     },
@@ -706,21 +748,24 @@
     {
      "id": "p2-c22-0065",
      "q": [
-      "A 65-year-old woman presented with sudden onset spastic paraparesis."
+      "A 65-year-old woman presented with sudden onset spastic paraparesis.",
+      "Write down the clinical information you would search for identification of causes?",
+      "What investigations you will suggest for her?"
      ],
-     "a": "<ul><li>Write down the clinical information you would search for identification of causes?</li><li>What investigations you will suggest for her?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20N"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0066",
      "q": [
       "A 35 years old man presents with spastic paraparesis. What clinical information you would search for its aetiology?"
      ],
-     "a": "<p>Clinical information will need to search the etiology:</p>\n<ul><li>First or recurrent episode – recurrent episode suggest multiple sclerosis</li><li>Onset –</li><li>Sudden onset - Transverse myelitis, Spinal artery occlusion, Trauma</li><li>Gradual onset – Tuberculosis, spinal tumor</li><li>Sensory symptoms –</li><li>No sensory symptom – Motor Neuron Disease</li><li>Sensory symptom – complete cord transection</li><li>Bowel / Bladder involvement –</li><li>Early bowel / bladder involvement – Transverse myelitis</li><li>Late bowel / bladder involvement – compressive lesion</li><li>Associated symptoms –</li><li>Fever, night sweat, anorexia, weight loss – TB</li><li>Weight loss, lymphadenopathy, anorexia, cough, haemoptysis, urinary problem<ul><li>carcinoma with spinal metastasis</li></ul></li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<ul><li>What are the possible diagnoses?</li><li>What clinical signs he might have?</li><li>What are the investigations you will do?</li></ul>\n\n<p>Possible diagnoses:</p>\n<ul><li>Acute transverse myelitis.</li><li>Trauma.</li><li>Pot's disease.</li><li>Malignancy.</li></ul>\n<p><b>Clinical signs:</b> Please see above clinical signs of paraplegia.</p>\n<p><b>Investigations:</b> Please see above investigations of paraplegia.</p>",
+     "a": "<p>Clinical information will need to search the etiology:</p>\n<ul><li>First or recurrent episode – recurrent episode suggest multiple sclerosis</li><li>Onset –</li><li>Sudden onset - Transverse myelitis, Spinal artery occlusion, Trauma</li><li>Gradual onset – Tuberculosis, spinal tumor</li><li>Sensory symptoms –</li><li>No sensory symptom – Motor Neuron Disease</li><li>Sensory symptom – complete cord transection</li><li>Bowel / Bladder involvement –</li><li>Early bowel / bladder involvement – Transverse myelitis</li><li>Late bowel / bladder involvement – compressive lesion</li><li>Associated symptoms –</li><li>Fever, night sweat, anorexia, weight loss – TB</li><li>Weight loss, lymphadenopathy, anorexia, cough, haemoptysis, urinary problem<ul><li>carcinoma with spinal metastasis</li></ul></li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c22-0068\" href=\"#\">See the answer: A 35 years old lady presented with paraparesis.</a></p>\n<ul><li>What are the possible diagnoses?</li><li>What clinical signs he might have?</li><li>What are the investigations you will do?</li></ul>\n\n<p>Possible diagnoses:</p>\n<ul><li>Acute transverse myelitis.</li><li>Trauma.</li><li>Pot's disease.</li><li>Malignancy.</li></ul>\n<p><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>clinical signs of paraplegia.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c22-0068\" href=\"#\">See the answer: A 35 years old lady presented with paraparesis.</a>investigations of paraplegia.</p>",
      "tags": [
       "DU",
       "19N"
@@ -730,45 +775,58 @@
     {
      "id": "p2-c22-0067",
      "q": [
-      "A 40 years old lady presented with weakness of both lower limbs."
+      "A 40 years old lady presented with weakness of both lower limbs.",
+      "What are your differential diagnoses?",
+      "How will you precede to diagnosis the patient?"
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you precede to diagnosis the patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Causes of paraplegia &amp; paraparesis:</p>\n<ul><li><b>Causes of spastic paraplegia:</b><ul><li><b>Spinal cord compression by:</b></li></ul></li></ul>\n<p><b>Extra-medullary:</b></p>\n<ul><li>Tuberculosis of spine (Pott's disease).</li><li>Tumour (meningioma, neurofibroma, metastatic).</li><li>Trauma- Fracture dislocation of vertebra.</li><li>Prolapsed intervertebral disc.</li><li>Epidural abscess or haemorrhage.</li></ul>\n<p><b>Intra-medullary:</b></p>\n<ul><li>Syringomyelia.</li><li>Intramedullary tumour (<i>e.g.</i> ependymoma, glioma).</li><li>Spinal cord abscess (<i>e.g.</i> pyogenic, tuberculosis).<ul><li><b>Non-compressive:</b></li></ul></li><li>Acute transverse myelitis.</li><li>Multiple sclerosis.</li><li>Motor neuron disease, especially amyotrophic lateral sclerosis.</li><li>Subacute combined degeneration (vitamin B12 deficiency).</li><li>Radiation myelopathy.<ul><li><b>Causes of flaccid paraplegia:</b></li></ul></li><li>Guillain Barre syndrome (GBS).</li><li>Peripheral neuropathy due to any cause.</li><li>Hypokalaemic or hyperkalaemic periodic paralysis.</li><li>Myopathy.</li><li>Poliomyelitis.</li><li>Rediculopathy.</li><li>Tabes dorsalis.</li><li>Cauda equina syndrome.</li><li>Myasthenia gravis &amp; Lambert-Eaton syndrome.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c22-0061"
     },
     {
      "id": "p2-c22-0068",
      "q": [
-      "A 35 years old lady presented with paraparesis."
+      "A 35 years old lady presented with paraparesis.",
+      "Write down the causes of paraparesis.",
+      "How will you evaluate her during physical examination?",
+      "What investigations you will suggest for such patient?"
      ],
-     "a": "<ul><li>Write down the causes of paraparesis.</li><li>How will you evaluate her during physical examination?</li><li>What investigations you will suggest for such patient?</li></ul>\n\n<ul><li><b>Causes of paraparesis:</b> Please see above.</li><li><b>Physical examination:</b> Please see above.</li><li><b>Investigations:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Causes of paraparesis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Physical examination:</b> <a data-see=\"p2-c22-0034\" href=\"#\">See the answer: A 56-year-old patient brought to emergency department in a comatose state.</a></li><li><b>Investigations:</b> <a data-see=\"p2-c22-0070\" href=\"#\">See the answer: A 25 years old man presented with acute paraplegia with UMN lesion sign.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0069",
      "q": [
-      "A 25 years old man is presented with weakness of his both lower limbs for 2 days."
+      "A 25 years old man is presented with weakness of his both lower limbs for 2 days.",
+      "What are the possibilities?",
+      "How will you evaluate him?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you evaluate him?</li></ul>\n\n<ul><li><b>Possibilities:</b> Please see above (causes of paraplegia).</li><li><b>Evaluation:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possibilities:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>(causes of paraplegia).</li><li><b>Evaluation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0070",
      "q": [
-      "A 25 years old man presented with acute paraplegia with UMN lesion sign."
+      "A 25 years old man presented with acute paraplegia with UMN lesion sign.",
+      "Write down 3 important causes.",
+      "Write down 3 relevant important investigations for diagnosis with findings.",
+      "Outline the management of paraplegia."
      ],
-     "a": "<ul><li>Write down 3 important causes.</li><li>Write down 3 relevant important investigations for diagnosis with findings.</li><li>Outline the management of paraplegia.</li></ul>\n\n<ul><li><b>3 important causes:</b> Please see above.</li><li><b>Investigation:</b> Please see above.</li><li><b>Management of paraplegia:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>3 important causes:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigation:</b> <a data-see=\"p2-c22-0132\" href=\"#\">See the answer: A 35 years old man presented with weakness of both lower limb for three days fo…</a></li><li><b>Management of paraplegia:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0071",
      "q": [
-      "A 40 year old male presents with weakness of both lower limbs for 6 months."
+      "A 40 year old male presents with weakness of both lower limbs for 6 months.",
+      "What clinical information will you search for aetiology?",
+      "How will you differentiate whether it is flaccid or spastic paraparesis?"
      ],
-     "a": "<ul><li>What clinical information will you search for aetiology?</li><li>How will you differentiate whether it is flaccid or spastic paraparesis?</li></ul>\n\n<ul><li><b>Clinical information to search aetiology:</b><ul><li>Fever &amp; weight loss.</li><li>Urinary bladder &amp; bowel involvement.</li><li>Sensory loss of lower limbs.</li><li>Is there any gibbus.</li></ul></li><li><b>Differences between flaccid &amp; spastic paraparesis:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical information to search aetiology:</b><ul><li>Fever &amp; weight loss.</li><li>Urinary bladder &amp; bowel involvement.</li><li>Sensory loss of lower limbs.</li><li>Is there any gibbus.</li></ul></li><li><b>Differences between flaccid &amp; spastic paraparesis:</b> <a data-see=\"p2-c22-0064\" href=\"#\">See the answer: Give the differences between flaccid &amp; spastic paraplegia / paraparesis.</a></li></ul>",
      "tags": [
       "DU",
       "15J"
@@ -778,40 +836,49 @@
     {
      "id": "p2-c22-0072",
      "q": [
-      "A 45 year old young lady presented with weakness of both lower limbs."
+      "A 45 year old young lady presented with weakness of both lower limbs.",
+      "What are the differential diagnoses?",
+      "How will you arrive at a diagnosis and treat her?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>How will you arrive at a diagnosis and treat her?</li></ul>\n\n<ul><li><b>D/D:</b> Please see above.</li><li><b>Diagnosis &amp; treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>D/D:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Diagnosis &amp; treatment:</b> <a data-see=\"p2-c22-0070\" href=\"#\">See the answer: A 25 years old man presented with acute paraplegia with UMN lesion sign.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0073",
      "q": [
-      "A 25-year-old man presented with weakness of his both lower limbs for 2 days."
+      "A 25-year-old man presented with weakness of his both lower limbs for 2 days.",
+      "What are the possibilities?",
+      "How will you evaluate him?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you evaluate him?</li></ul>\n\n<ul><li><b>Possibilities:</b> Please see the causes of paraplegia.</li><li><b>Evaluation:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possibilities:</b> Please see the causes of paraplegia.</li><li><b>Evaluation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0074",
      "q": [
-      "A 35 years old female presents with paraparesis."
+      "A 35 years old female presents with paraparesis.",
+      "Mention the clinical information which would suggest the underlying aetiology.",
+      "Mention the investigations you would suggest to find out the cause."
      ],
-     "a": "<ul><li>Mention the clinical information which would suggest the underlying aetiology.</li><li>Mention the investigations you would suggest to find out the cause.</li></ul>\n\n<p>Please write from above discussion.</p>",
+     "a": "<ul><li><b>Clinical information to search aetiology:</b><ul><li>Fever &amp; weight loss.</li><li>Urinary bladder &amp; bowel involvement.</li><li>Sensory loss of lower limbs.</li><li>Is there any gibbus.</li></ul></li><li><b>Differences between flaccid &amp; spastic paraparesis:</b> <a data-see=\"p2-c22-0071\" href=\"#\">See the answer: A 40 year old male presents with weakness of both lower limbs for 6 months.</a></li></ul>",
      "tags": [
       "DU",
       "17J",
       "14J"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p2-c22-0071"
     },
     {
      "id": "p2-c22-0075",
      "q": [
-      "A 35 year old man has presented with sudden flaccid paraparesis for 3 days."
+      "A 35 year old man has presented with sudden flaccid paraparesis for 3 days.",
+      "Write down clinical features you would look for to find out the diagnosis.",
+      "How would you investigate him to support diagnosis?"
      ],
-     "a": "<ul><li>Write down clinical features you would look for to find out the diagnosis.</li><li>How would you investigate him to support diagnosis?</li></ul>\n\n<p>Clinical features to find out the diagnosis:</p>\n<ul><li>History of diarrhea or pneumonia, ascending type of paralysis, no sensory involvement → GBS.</li><li>History of recurrent occurrence, precipitated by heavy meal or long journey → Hypokalemic periodic paralysis.</li><li>History of diarrhea, vomiting, diuretic overdose → Hypokalemia.</li><li>History of fever, spinal injury → Spinal shock</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Serum electrolyte.</li><li>CSF study.</li><li>Nerve conduction study.</li><li>MRI of spine.</li></ul>",
+     "a": "<p>Clinical features to find out the diagnosis:</p>\n<ul><li>History of diarrhea or pneumonia, ascending type of paralysis, no sensory involvement → GBS.</li><li>History of recurrent occurrence, precipitated by heavy meal or long journey → Hypokalemic periodic paralysis.</li><li>History of diarrhea, vomiting, diuretic overdose → Hypokalemia.</li><li>History of fever, spinal injury → Spinal shock</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Serum electrolyte.</li><li>CSF study.</li><li>Nerve conduction study.</li><li>MRI of spine.</li></ul>",
      "tags": [
       "DU",
       "21M"
@@ -862,9 +929,11 @@
     {
      "id": "p2-c22-0080",
      "q": [
-      "A 35 year old female presented with sudden onset of weakness of left side of the body."
+      "A 35 year old female presented with sudden onset of weakness of left side of the body.",
+      "Write down the clinical information you will search for identification of its cause.",
+      "What investigations can you suggest for her?"
      ],
-     "a": "<ul><li>Write down the clinical information you will search for identification of its cause.</li><li>What investigations can you suggest for her?</li></ul>\n\n<ul><li><b>Clinical information:</b></li></ul>\n<p><b>Scenario:</b></p>\n<ul><li><b>Age:</b> 35 years.</li><li><b>Sex:</b> Female.</li><li><b>Presentation:</b> Sudden onset of weakness of left side of the body.</li></ul>\n<p>According to this clinical scenario, most probable diagnosis is – Stroke with left sided hemiparesis.</p>\n<p>Other possibilities-</p>\n<ul><li>Transient ischaemic attack (TIA).</li><li>Multiple sclerosis.</li><li>Intracranial space occupying lesion (ICSOL).</li><li>Hemiplegic migraine.</li><li>Subdural haematoma.</li><li>C o n v e r sio n dis o r d e r.</li></ul>\n<p><b>History:</b></p>\n<ul><li>Onset, progression and severity of the weakness.</li><li>Weakness is recurrent or not.</li><li><b>Associated features:</b> Headache, vomiting, unconsciousness.</li><li><b>Risk factors:</b> Family history, hypertension, cardiac disease, DM, connective tissue disease, repeated abortion (antiphospholipid antibody syndrome), blood disorder.</li></ul>\n<p><b>Examination:</b></p>\n<ul><li><b>Skin:</b> Xanthelasma, rash, colour change (ischaemia, DVT), pressure injury.</li><li><b>Eye:</b> Arcus senilis, diabetic or hypertensive retinopathy, retinal emboli.</li><li><b>CVS:</b> Heart rhythm (AF), BP, carotid bruit, murmur.</li><li><b>Respiratory system:</b> Signs of pulmonary oedema, aspiration, oxygen saturation.</li><li><b>Abdomen:</b> Palpable urinary bladder (urinary retension), kidneys (PKD).</li><li><b>Locomotor:</b> Any injuries.</li><li><b>Investigations:</b> Please see above.</li></ul>\n<p>Essential to know</p>\n<p>Root values of tendon reflexes</p>\n<p>ReflexRoot value Upper limb Biceps jerk C5/C6 Supinator jerk C5/C6 Triceps jerk C7 Finger jerk C8 Lower limb Knee jerk L3/L4 Ankle jerk S1</p>\n<p><b>Figure:</b> Findings of cervical and lumber nerve root compression.</p>",
+     "a": "<ul><li><b>Clinical information:</b></li></ul>\n<p><b>Scenario:</b></p>\n<ul><li><b>Age:</b> 35 years.</li><li><b>Sex:</b> Female.</li><li><b>Presentation:</b> Sudden onset of weakness of left side of the body.</li></ul>\n<p>According to this clinical scenario, most probable diagnosis is – Stroke with left sided hemiparesis.</p>\n<p>Other possibilities-</p>\n<ul><li>Transient ischaemic attack (TIA).</li><li>Multiple sclerosis.</li><li>Intracranial space occupying lesion (ICSOL).</li><li>Hemiplegic migraine.</li><li>Subdural haematoma.</li><li>C o n v e r sio n dis o r d e r.</li></ul>\n<p><b>History:</b></p>\n<ul><li>Onset, progression and severity of the weakness.</li><li>Weakness is recurrent or not.</li><li><b>Associated features:</b> Headache, vomiting, unconsciousness.</li><li><b>Risk factors:</b> Family history, hypertension, cardiac disease, DM, connective tissue disease, repeated abortion (antiphospholipid antibody syndrome), blood disorder.</li></ul>\n<p><b>Examination:</b></p>\n<ul><li><b>Skin:</b> Xanthelasma, rash, colour change (ischaemia, DVT), pressure injury.</li><li><b>Eye:</b> Arcus senilis, diabetic or hypertensive retinopathy, retinal emboli.</li><li><b>CVS:</b> Heart rhythm (AF), BP, carotid bruit, murmur.</li><li><b>Respiratory system:</b> Signs of pulmonary oedema, aspiration, oxygen saturation.</li><li><b>Abdomen:</b> Palpable urinary bladder (urinary retension), kidneys (PKD).</li><li><b>Locomotor:</b> Any injuries.</li><li><b>Investigations:</b> <a data-see=\"p2-c22-0074\" href=\"#\">See the answer: A 35 years old female presents with paraparesis.</a></li></ul>\n<p>Essential to know</p>\n<p>Root values of tendon reflexes</p>\n<p>ReflexRoot value Upper limb Biceps jerk C5/C6 Supinator jerk C5/C6 Triceps jerk C7 Finger jerk C8 Lower limb Knee jerk L3/L4 Ankle jerk S1</p>\n<p><b>Figure:</b> Findings of cervical and lumber nerve root compression.</p>",
      "tags": [
       "DU",
       "17Ju"
@@ -1059,7 +1128,7 @@
      "q": [
       "What drugs are used in the treatment of grandmal epilepsy & for how long?"
      ],
-     "a": "<p>Drugs used in grandmal (tonic-clonic / GTCS) epilepsy: Please see above.</p>\n<p><b>FACULTY Duration of treatment:</b></p>\n<p>2 – 4 years from last epileptic seizure.</p>",
+     "a": "<p>Drugs used in grandmal (tonic-clonic / GTCS) epilepsy: <a data-see=\"p2-c22-0095\" href=\"#\">See the answer: Write short note on: Anti-epileptic drug.</a></p>\n<p><b>FACULTY Duration of treatment:</b></p>\n<p>2 – 4 years from last epileptic seizure.</p>",
      "tags": [],
      "topics": []
     },
@@ -1068,25 +1137,30 @@
      "q": [
       "A 20 years old male presented to medicine unit with seizure that is persisting for last 30 minutes without gaining consciousness. He has history of recurrent convulsion for last 5 years."
      ],
-     "a": "<ul><li>Outline ongoing management for this patient.</li><li>After patient gains consciousness which story will you ask to find out possible trigger?</li><li>Do you consider brain imaging for this patient? Give 3 indications of brain imaging in epilepsy.</li></ul>\n\n<ul><li><b>Management of status epilepticus:</b> Please see above.</li><li><b>History for possible trigger:</b> Please see above.</li><li><b>Consideration for brain imaging:</b> As the seizure is difficult to control with antiepileptic, brain imaging should be done.</li></ul>\n<p><b>Indications of brain imaging in epilepsy:</b> Please see above.</p>",
+     "a": "<ul><li>Outline ongoing management for this patient.</li><li>After patient gains consciousness which story will you ask to find out possible trigger?</li><li>Do you consider brain imaging for this patient? Give 3 indications of brain imaging in epilepsy.</li></ul>\n\n<ul><li><b>Management of status epilepticus:</b> <a data-see=\"p2-c22-0092\" href=\"#\">See the answer: Discuss the management of status epilepticus.</a></li><li><b>History for possible trigger:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Consideration for brain imaging:</b> As the seizure is difficult to control with antiepileptic, brain imaging should be done.</li></ul>\n<p><b>Indications of brain imaging in epilepsy:</b> <a data-see=\"p2-c22-0091\" href=\"#\">See the answer: What are the indications of brain imaging in epilepsy?</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0100",
      "q": [
-      "A 20 years old university student who is a diagnosed case of epilepsy presented with recurrent seizure with no recovery of consciousness in between, he has history of discontinuation of drugs for 2 days."
+      "A 20 years old university student who is a diagnosed case of epilepsy presented with recurrent seizure with no recovery of consciousness in between, he has history of discontinuation of drugs for 2 days.",
+      "What is the diagnosis of this condition?",
+      "Mention 3 drugs used to treat this condition.",
+      "Mention 4 precipitating factors for seizure."
      ],
-     "a": "<ul><li>What is the diagnosis of this condition?</li><li>Mention 3 drugs used to treat this condition.</li><li>Mention 4 precipitating factors for seizure.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Status epilepticus.</li><li><b>3 drugs:</b> Please see above.</li><li><b>4 precipitating factors for seizure:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Status epilepticus.</li><li><b>3 drugs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>4 precipitating factors for seizure:</b> <a data-see=\"p2-c22-0085\" href=\"#\">See the answer: What are the triggering factors for seizure?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0101",
      "q": [
-      "A young boy presented to you with complaints of recurrent seizures."
+      "A young boy presented to you with complaints of recurrent seizures.",
+      "Mention the important precipitating factors you will look for during history taking.",
+      "Mention the principal anti-epileptic drugs with important adverse effects of each drug."
      ],
-     "a": "<ul><li>Mention the important precipitating factors you will look for during history taking.</li><li>Mention the principal anti-epileptic drugs with important adverse effects of each drug.</li></ul>\n\n<ul><li><b>Important precipitating factors:</b> Please see above.</li><li>Principles anti-epileptic-drugs with their important adverse effects: Please see above.</li></ul>",
+     "a": "<ul><li><b>Important precipitating factors:</b> <a data-see=\"p2-c22-0100\" href=\"#\">See the answer: A 20 years old university student who is a diagnosed case of epilepsy presented…</a></li><li>Principles anti-epileptic-drugs with their important adverse effects: <a data-see=\"p2-c22-0095\" href=\"#\">See the answer: Write short note on: Anti-epileptic drug.</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1111,9 +1185,12 @@
     {
      "id": "p2-c22-0104",
      "q": [
-      "A 25 years old female presented to you with the history of recurrent convulsion for the last 6 months."
+      "A 25 years old female presented to you with the history of recurrent convulsion for the last 6 months.",
+      "What are your differential diagnoses?",
+      "How will you investigate the patient?",
+      "Give the management outline."
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>How will you investigate the patient?</li><li>Give the management outline.</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Primary epilepsy.</li><li>Intracranial space occupying lesion.</li><li>Recurrent hypoglycaemia.</li><li>Other causes of secondary epilepsy.</li><li>Conversion disorder.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.<ul><li>RBS.</li><li>Renal function, liver function and thyroid function.</li><li>CT scan or MRI of brain.</li></ul></li></ul></li><li><b>Management:</b><ul><li><b>General management:</b> Airway, breathing and circulation.<ul><li>Anti-convulsant drugs.</li><li>Treatment of any specific cause.</li></ul></li></ul></li></ul>\n<p>Viva</p>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Primary epilepsy.</li><li>Intracranial space occupying lesion.</li><li>Recurrent hypoglycaemia.</li><li>Other causes of secondary epilepsy.</li><li>Conversion disorder.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.<ul><li>RBS.</li><li>Renal function, liver function and thyroid function.</li><li>CT scan or MRI of brain.</li></ul></li></ul></li><li><b>Management:</b><ul><li><b>General management:</b> Airway, breathing and circulation.<ul><li>Anti-convulsant drugs.</li><li>Treatment of any specific cause.</li></ul></li></ul></li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
@@ -1228,18 +1305,24 @@
     {
      "id": "p2-c22-0114",
      "q": [
-      "A 70-year-old presented with apathetic look, expressionless faces and dribbling of saliva."
+      "A 70-year-old presented with apathetic look, expressionless faces and dribbling of saliva.",
+      "What is your likely diagnosis?",
+      "Name the diagnostic triad of the disease.",
+      "Name 5 drugs used in its treatment."
      ],
-     "a": "<ul><li>What is your likely diagnosis?</li><li>Name the diagnostic triad of the disease.</li><li>Name 5 drugs used in its treatment.</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Parkinson’s disease.</li><li><b>Diagnostic triad:</b><ul><li>Resting tremor.</li><li>Muscular rigidity.</li><li>Bradykinesia.</li></ul></li><li><b>5 drugs used in the treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Parkinson’s disease.</li><li><b>Diagnostic triad:</b><ul><li>Resting tremor.</li><li>Muscular rigidity.</li><li>Bradykinesia.</li></ul></li><li><b>5 drugs used in the treatment:</b> <a data-see=\"p2-c22-0098\" href=\"#\">See the answer: What drugs are used in the treatment of grandmal epilepsy &amp; for how long?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0115",
      "q": [
-      "A 70 years old man presented with tremor and history of frequent fall. He has expressionless face."
+      "A 70 years old man presented with tremor and history of frequent fall. He has expressionless face.",
+      "What is your diagnosis?",
+      "How will you evaluate the gate and stance of this patient?",
+      "How can you prevent the fall of this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you evaluate the gate and stance of this patient?</li><li>How can you prevent the fall of this patient?</li></ul>\n\n<p>Most likely diagnosis: Parkinson’s disease.</p>\n<p><b>How to evaluate gait and stance in this patient:</b> Please see above.</p>\n<p><b>Prevention of fall in elder patient:</b></p>\n<ul><li>Exercise include lower include components of lower limb strength and balance (training).</li><li>Calcium and vitamin D supplementation.</li><li>Home environment assessment and modification.</li><li>Medication review – Particularly medications with central actions such as hypnotics but also those with anticholinergic and hypotensive actions.</li><li>Cataract surgery – if cataract.</li><li>Anti-slip shoes.</li><li>Cardiac pacemaker for carotid sinus hypersensitivity.<ul><li>What is your likely diagnosis?</li><li>What are the diagnostic triads of this disease?</li><li>Name four drugs for treatment of this disease.</li></ul></li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Parkinson's disease.</li><li><b>Diagnostic triad:</b><ul><li>Tremor.</li><li>Rigidity.</li><li>Bradykinesia.</li></ul></li><li><b>4 drugs causing this disease:</b><ul><li>Phenothiazines.</li><li>Metoclopramide.</li><li>Dopamine-depleting agents, including reserpine and tetrabenazine (used to control dyskinesia).</li><li>Atypical antipsychotic drugs such as clozapine, quetiapine, olanzapine and risperidone.</li></ul></li></ul>",
+     "a": "<p>Most likely diagnosis: Parkinson’s disease.</p>\n<p><b>How to evaluate gait and stance in this patient:</b> <a data-see=\"p2-c22-0113\" href=\"#\">See the answer: Describe the gait of Parkinson’s disease.</a></p>\n<p><b>Prevention of fall in elder patient:</b></p>\n<ul><li>Exercise include lower include components of lower limb strength and balance (training).</li><li>Calcium and vitamin D supplementation.</li><li>Home environment assessment and modification.</li><li>Medication review – Particularly medications with central actions such as hypnotics but also those with anticholinergic and hypotensive actions.</li><li>Cataract surgery – if cataract.</li><li>Anti-slip shoes.</li><li>Cardiac pacemaker for carotid sinus hypersensitivity.<ul><li>What is your likely diagnosis?</li><li>What are the diagnostic triads of this disease?</li><li>Name four drugs for treatment of this disease.</li></ul></li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Parkinson's disease.</li><li><b>Diagnostic triad:</b><ul><li>Tremor.</li><li>Rigidity.</li><li>Bradykinesia.</li></ul></li><li><b>4 drugs causing this disease:</b><ul><li>Phenothiazines.</li><li>Metoclopramide.</li><li>Dopamine-depleting agents, including reserpine and tetrabenazine (used to control dyskinesia).</li><li>Atypical antipsychotic drugs such as clozapine, quetiapine, olanzapine and risperidone.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1265,18 +1348,25 @@
     {
      "id": "p2-c22-0118",
      "q": [
-      "A 35 years old male comes to you with H/O severe headache which worse in the early morning with intractable vomiting. His pulse is 50/min."
+      "A 35 years old male comes to you with H/O severe headache which worse in the early morning with intractable vomiting. His pulse is 50/min.",
+      "What is the likely diagnosis?",
+      "Write 4 possible causes.",
+      "Write down possible treatment."
      ],
-     "a": "<ul><li>What is the likely diagnosis?</li><li>Write 4 possible causes.</li><li>Write down possible treatment.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0119",
      "q": [
-      "A 32 years aged man complains of severe headache worse in the morning associated with intractable vomiting. His pulse is 50 beats/min, fundoscopy shows papilloedema."
+      "A 32 years aged man complains of severe headache worse in the morning associated with intractable vomiting. His pulse is 50 beats/min, fundoscopy shows papilloedema.",
+      "What is your diagnosis?",
+      "Mention the possible causes.",
+      "Write down the principles of treatment."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention the possible causes.</li><li>Write down the principles of treatment.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Raised intra-cranial pressure (ICP) due to intra-cranial space occupying lesion (ICSOL).</li><li><b>Causes:</b> Please see above.</li><li><b>Principles of treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Raised intra-cranial pressure (ICP) due to intra-cranial space occupying lesion (ICSOL).</li><li><b>Causes:</b> <a data-see=\"p2-c22-0116\" href=\"#\">See the answer: Write down the causes of intra-cranial space occupying lesion (ICSOL).</a></li><li><b>Principles of treatment:</b> <a data-see=\"p2-c22-0117\" href=\"#\">See the answer: Write down the management of intra-cranial space occupying lesion.</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1348,9 +1438,12 @@
     {
      "id": "p2-c22-0126",
      "q": [
-      "A 30 years old male presented with weakness of lower limbs with a sensory level. Past history revealed that he suffered from a febrile illness 3 weeks back."
+      "A 30 years old male presented with weakness of lower limbs with a sensory level. Past history revealed that he suffered from a febrile illness 3 weeks back.",
+      "What is the clinical diagnosis?",
+      "Name 2 investigations with interpretation.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is the clinical diagnosis?</li><li>Name 2 investigations with interpretation.</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Acute transverse myelitis (ATM).</li><li><b>2 investigations with interpretation:</b><ul><li><b>MRI:</b> Signal change in the affected site.</li><li><b>CSF study:</b> Cellular pleocytosis, often with polymorph at onset.</li></ul></li><li><b>Treatment:</b><ul><li><b>Supportive:</b><ul><li>Bladder &amp; bowel care.</li><li>Regular change of posture to prevent pressure sore.</li><li>Prophylactic antibiotic to prevent UTI.</li><li>Passive exercise of lower limbs to prevent DVT.</li><li><b>Specific:</b> High dose methyl prednisolone.</li></ul></li></ul></li></ul>\n<p>GUILLAIN BARRE SYNDROME (GBS) / ACUTE INFLAMMATORY DEMYELINATING POLYNEUROPATHY ❖ Other name / synonym: Acute inflammatory demyelinating polyneuropathy. ❖ Aetiology: This develops 1-4 weeks after respiratory infection or diarrhoea (particularly Campylobacter) in 70% of patients.</p>\n<ul><li><b>Pathogenesis:</b> Infection by Campylobacter jejuni → antibody formation against it → due to molecular mimicry it cross-reacts with ganglioside in Schwann cell → destruction of myelin sheath of neuron → blockade of nerve conduction.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Acute transverse myelitis (ATM).</li><li><b>2 investigations with interpretation:</b><ul><li><b>MRI:</b> Signal change in the affected site.</li><li><b>CSF study:</b> Cellular pleocytosis, often with polymorph at onset.</li></ul></li><li><b>Treatment:</b><ul><li><b>Supportive:</b><ul><li>Bladder &amp; bowel care.</li><li>Regular change of posture to prevent pressure sore.</li><li>Prophylactic antibiotic to prevent UTI.</li><li>Passive exercise of lower limbs to prevent DVT.</li><li><b>Specific:</b> High dose methyl prednisolone.</li></ul></li></ul></li></ul>\n<p>GUILLAIN BARRE SYNDROME (GBS) / ACUTE INFLAMMATORY DEMYELINATING POLYNEUROPATHY ❖ Other name / synonym: Acute inflammatory demyelinating polyneuropathy. ❖ Aetiology: This develops 1-4 weeks after respiratory infection or diarrhoea (particularly Campylobacter) in 70% of patients.</p>\n<ul><li><b>Pathogenesis:</b> Infection by Campylobacter jejuni → antibody formation against it → due to molecular mimicry it cross-reacts with ganglioside in Schwann cell → destruction of myelin sheath of neuron → blockade of nerve conduction.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1404,108 +1497,143 @@
     {
      "id": "p2-c22-0132",
      "q": [
-      "A 35 years old man presented with weakness of both lower limb for three days followed by both upper limb for last one day with preceding history of diarrhea three weeks back."
+      "A 35 years old man presented with weakness of both lower limb for three days followed by both upper limb for last one day with preceding history of diarrhea three weeks back.",
+      "What is your diagnosis?",
+      "What physical findings you will expect in this patient?",
+      "Mention the investigation and treatment of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What physical findings you will expect in this patient?</li><li>Mention the investigation and treatment of this patient.</li></ul>\n\n<ul><li><b>Diagnosis:</b> GBS.</li><li><b>Physical findings:</b></li></ul>\n<p>Please see above.</p>\n<ul><li><b>Investigations and treatment:</b></li></ul>\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Diagnosis:</b> GBS.</li><li><b>Physical findings:</b></li></ul>\n<p>Please see above.</p>\n<ul><li><b>Investigations and treatment:</b></li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0133",
      "q": [
-      "A 29 year old male developed ascending type of paralysis following a diarrhoeal episode 14 days back. On examination he has flaccid type weakness in both lower limbs and no reflexes were found."
+      "A 29 year old male developed ascending type of paralysis following a diarrhoeal episode 14 days back. On examination he has flaccid type weakness in both lower limbs and no reflexes were found.",
+      "What is your probable diagnosis?",
+      "What investigations you will suggest for this patient?",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>What investigations you will suggest for this patient?</li><li>How will you treat the patient?</li></ul>\n\n<p>Probable diagnosis: GBS.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable diagnosis: GBS.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0134",
      "q": [
-      "A 22 years old man presented with progressive weakness of both lower limbs followed by upper limbs over 3 days. His deep tendon reflexes were lost, plantar bilaterally equivocal."
+      "A 22 years old man presented with progressive weakness of both lower limbs followed by upper limbs over 3 days. His deep tendon reflexes were lost, plantar bilaterally equivocal.",
+      "What is your clinical diagnosis?",
+      "What points you will note in regular follow up?",
+      "Write down the treatment plan."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What points you will note in regular follow up?</li><li>Write down the treatment plan.</li></ul>\n\n<p>Clinical diagnosis: GBS.</p>\n<p><b>Follow up:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Clinical diagnosis: GBS.</p>\n<p><b>Follow up:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0135",
      "q": [
-      "A 35 years old lady presented with progressively increasing difficulty in walking for last 3 days with H/O common cold 10 days. Her deep tendon reflexes were lost in lower limbs with intact sensory modality."
+      "A 35 years old lady presented with progressively increasing difficulty in walking for last 3 days with H/O common cold 10 days. Her deep tendon reflexes were lost in lower limbs with intact sensory modality.",
+      "What is your provisional diagnosis?",
+      "Mention 3 relevant investigations to reach your diagnosis with expected findings.",
+      "What point will you note in follow up?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 3 relevant investigations to reach your diagnosis with expected findings.</li><li>What point will you note in follow up?</li></ul>\n\n<p>Provisional diagnosis: GBS.</p>\n<p>3 investigations and findings:</p>\n<p>Please see above.</p>\n<p><b>Important follow up:</b></p>\n<p>Development of breathlessness / FEV1 monitoring.</p>",
+     "a": "<p>Provisional diagnosis: GBS.</p>\n<p>3 investigations and findings:</p>\n<p>Please see above.</p>\n<p><b>Important follow up:</b></p>\n<p>Development of breathlessness / FEV1 monitoring.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0136",
      "q": [
-      "A 30 years old man presented with H/O diarrhea 7 days ago and weakness of limbs for last 24 hours. His deep tendon reflexes are lost."
+      "A 30 years old man presented with H/O diarrhea 7 days ago and weakness of limbs for last 24 hours. His deep tendon reflexes are lost.",
+      "What is your provisional diagnosis?",
+      "Mention three relevant investigations to confirm your diagnosis.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention three relevant investigations to confirm your diagnosis.</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> GBS.</li><li><b>3 investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> GBS.</li><li><b>3 investigations:</b> <a data-see=\"p2-c22-0135\" href=\"#\">See the answer: A 35 years old lady presented with progressively increasing difficulty in walki…</a></li><li><b>Management:</b> <a data-see=\"p2-c22-0104\" href=\"#\">See the answer: A 25 years old female presented to you with the history of recurrent convulsion…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0137",
      "q": [
-      "A 20-year-old college student presents with progressive weakness of his limbs. He has a history of diarrhea two weeks back. On examination, there is diffuse weakness of the upper and lower limbs with loss of reflexes."
+      "A 20-year-old college student presents with progressive weakness of his limbs. He has a history of diarrhea two weeks back. On examination, there is diffuse weakness of the upper and lower limbs with loss of reflexes.",
+      "What is your diagnosis?",
+      "How will you investigate him?",
+      "Give an outline of management of him."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate him?</li><li>Give an outline of management of him.</li></ul>\n\n<ul><li><b>Diagnosis:</b> GBS.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> GBS.</li><li><b>Investigations:</b> <a data-see=\"p2-c22-0136\" href=\"#\">See the answer: A 30 years old man presented with H/O diarrhea 7 days ago and weakness of limbs…</a></li><li><b>Management:</b> <a data-see=\"p2-c22-0104\" href=\"#\">See the answer: A 25 years old female presented to you with the history of recurrent convulsion…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0138",
      "q": [
-      "A 30 years old boy presented with rapidly ascending muscle weakness from lower to upper limb. Clinically patient has widespread loss of reflexes."
+      "A 30 years old boy presented with rapidly ascending muscle weakness from lower to upper limb. Clinically patient has widespread loss of reflexes.",
+      "What is the most probable diagnosis?",
+      "How will you establish the diagnosis?",
+      "Discuss the management plan of this patient."
      ],
-     "a": "<ul><li>What is the most probable diagnosis?</li><li>How will you establish the diagnosis?</li><li>Discuss the management plan of this patient.</li></ul>\n\n<ul><li><b>Most probable diagnosis:</b> GBS</li><li><b>Establish of diagnosis:</b> Please see above</li><li><b>Management plan:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Most probable diagnosis:</b> GBS</li><li><b>Establish of diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0139",
      "q": [
-      "A housewife presents with ascending type of paraplegia following a diarrhoeal episode. On examination she looked well and was oriented. She had a symmetrical weakness in her limbs, reflexes were absent."
+      "A housewife presents with ascending type of paraplegia following a diarrhoeal episode. On examination she looked well and was oriented. She had a symmetrical weakness in her limbs, reflexes were absent.",
+      "What is the most likely diagnosis?",
+      "Write down 2 differential diagnoses.",
+      "How will you regular monitor the patient and write down the important causes of immediate death of such cases?",
+      "Write down the lines of treatment."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down 2 differential diagnoses.</li><li>How will you regular monitor the patient and write down the important causes of immediate death of such cases?</li><li>Write down the lines of treatment.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> GBS.</li><li><b>D/D:</b><ul><li>Hypokalaemic paralysis.</li><li>Spinal shock.</li></ul></li><li><b>Regular monitoring:</b> Please see above Immediate cause of death: Respiratory failure.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> GBS.</li><li><b>D/D:</b><ul><li>Hypokalaemic paralysis.</li><li>Spinal shock.</li></ul></li><li><b>Regular monitoring:</b> <a data-see=\"p2-c22-0134\" href=\"#\">See the answer: A 22 years old man presented with progressive weakness of both lower limbs foll…</a>Immediate cause of death: Respiratory failure.</li><li><b>Treatment:</b> <a data-see=\"p2-c22-0134\" href=\"#\">See the answer: A 22 years old man presented with progressive weakness of both lower limbs foll…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0140",
      "q": [
-      "A young man presented with sudden onset of inability to walk for last 2 days. His both lower limb jerks are absent."
+      "A young man presented with sudden onset of inability to walk for last 2 days. His both lower limb jerks are absent.",
+      "What is the likely diagnosis? Write down the 5 important causes for absent jerks.",
+      "Write down outline of management for this patient."
      ],
-     "a": "<ul><li>What is the likely diagnosis? Write down the 5 important causes for absent jerks.</li><li>Write down outline of management for this patient.</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> GBS.</li></ul>\n<p><b>5 important causes of absent jerk:</b></p>\n<ul><li>GBS.</li><li>Peripheral neuropathy.</li><li>Spinal shock.</li><li>Hypokalaemia.</li><li>Chronic demyelinating inflammatory polyneuropathy (CIDP).<ul><li><b>Management of GBS:</b> Please see above.</li></ul></li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> GBS.</li></ul>\n<p><b>5 important causes of absent jerk:</b></p>\n<ul><li>GBS.</li><li>Peripheral neuropathy.</li><li>Spinal shock.</li><li>Hypokalaemia.</li><li>Chronic demyelinating inflammatory polyneuropathy (CIDP).<ul><li><b>Management of GBS:</b> <a data-see=\"p2-c22-0138\" href=\"#\">See the answer: A 30 years old boy presented with rapidly ascending muscle weakness from lower…</a></li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0141",
      "q": [
-      "A 25 year old male presented with weakness of all four limbs for seven days with history of short duration of diarrhoea two weeks back. Examination revealed absent all deep tendon reflexes with preserved all modalities of sensation."
+      "A 25 year old male presented with weakness of all four limbs for seven days with history of short duration of diarrhoea two weeks back. Examination revealed absent all deep tendon reflexes with preserved all modalities of sensation.",
+      "What is the most likely diagnosis?",
+      "Mention investigations to support your diagnosis along with expected findings.",
+      "How would you manage him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention investigations to support your diagnosis along with expected findings.</li><li>How would you manage him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Guillain-Barre Syndrome (GBS).</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Guillain-Barre Syndrome (GBS).</li><li><b>Investigations:</b> <a data-see=\"p2-c22-0136\" href=\"#\">See the answer: A 30 years old man presented with H/O diarrhea 7 days ago and weakness of limbs…</a></li><li><b>Management:</b> <a data-see=\"p2-c22-0140\" href=\"#\">See the answer: A young man presented with sudden onset of inability to walk for last 2 days. H…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0142",
      "q": [
-      "A 30-year-old male patient presented with acute onset of muscle weakness of both lower and upper limbs. His bowel and bladder habit is normal. Neurological examination shows intact cranial nerves and sensory functions but wide spread loss of tendon reflexes."
+      "A 30-year-old male patient presented with acute onset of muscle weakness of both lower and upper limbs. His bowel and bladder habit is normal. Neurological examination shows intact cranial nerves and sensory functions but wide spread loss of tendon reflexes.",
+      "What is the most likely diagnosis? How will you investigate him?",
+      "How will you treat him? What complications you may encounter?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis? How will you investigate him?</li><li>How will you treat him? What complications you may encounter?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> GBS. Investigations: Please see above.</li><li><b>Treatment:</b> Please see above. Complications: Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> GBS. Investigations: <a data-see=\"p2-c22-0141\" href=\"#\">See the answer: A 25 year old male presented with weakness of all four limbs for seven days wit…</a></li><li><b>Treatment:</b> <a data-see=\"p2-c22-0139\" href=\"#\">See the answer: A housewife presents with ascending type of paraplegia following a diarrhoeal e…</a> Complications: <a data-see=\"p2-c22-0139\" href=\"#\">See the answer: A housewife presents with ascending type of paraplegia following a diarrhoeal e…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0143",
      "q": [
-      "A 24 years old male developed ascending type of paralysis following a diarrhoeal episode. On examination, flaccid weakness of both lower limbs with no reflexes were found."
+      "A 24 years old male developed ascending type of paralysis following a diarrhoeal episode. On examination, flaccid weakness of both lower limbs with no reflexes were found.",
+      "What is your probable diagnosis?",
+      "What investigations you will suggest for this patient?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>What investigations you will suggest for this patient?</li><li>How will you treat this patient?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Guillain-Barre Syndrome (GBS).</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>\n<p>Viva</p>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Guillain-Barre Syndrome (GBS).</li><li><b>Investigations:</b> <a data-see=\"p2-c22-0141\" href=\"#\">See the answer: A 25 year old male presented with weakness of all four limbs for seven days wit…</a></li><li><b>Treatment:</b> <a data-see=\"p2-c22-0139\" href=\"#\">See the answer: A housewife presents with ascending type of paraplegia following a diarrhoeal e…</a></li></ul>\n<p>Viva</p>",
      "tags": [],
      "topics": []
     },
@@ -1555,9 +1683,12 @@
     {
      "id": "p2-c22-0148",
      "q": [
-      "A young man presented with loss of sensation in gloves and stocking pattern in the hand and feet."
+      "A young man presented with loss of sensation in gloves and stocking pattern in the hand and feet.",
+      "What is your clinical diagnosis?",
+      "What are the drugs causing peripheral neuropathy?",
+      "Write 5 important causes peripheral neuropathy?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>What are the drugs causing peripheral neuropathy?</li><li>Write 5 important causes peripheral neuropathy?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Peripheral neuropathy.</li><li><b>Drugs causing peripheral neuropathy:</b> Please see above.</li><li><b>5 important causes of peripheral neuropathy:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Peripheral neuropathy.</li><li><b>Drugs causing peripheral neuropathy:</b> <a data-see=\"p2-c22-0147\" href=\"#\">See the answer: How will you diagnose a case of peripheral neuropathy?</a></li><li><b>5 important causes of peripheral neuropathy:</b> <a data-see=\"p2-c22-0146\" href=\"#\">See the answer: Enumerate the causes / common causes of peripheral neuropathy?</a></li></ul>",
      "tags": [
       "DU",
       "15J"
@@ -1598,9 +1729,12 @@
     {
      "id": "p2-c22-0152",
      "q": [
-      "A 20 years old student brought to you with complaints of speech and visual disturbance, unable to walk, worsening of symptoms towards the end of the day or following exercise, there is no sensory sign."
+      "A 20 years old student brought to you with complaints of speech and visual disturbance, unable to walk, worsening of symptoms towards the end of the day or following exercise, there is no sensory sign.",
+      "What is the most likely diagnosis?",
+      "Mention investigation to support your diagnosis along with expected findings.",
+      "How would you manage him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention investigation to support your diagnosis along with expected findings.</li><li>How would you manage him?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Myasthenia gravis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Myasthenia gravis.</li><li><b>Investigations:</b> <a data-see=\"p2-c22-0143\" href=\"#\">See the answer: A 24 years old male developed ascending type of paralysis following a diarrhoea…</a></li><li><b>Management:</b> <a data-see=\"p2-c22-0140\" href=\"#\">See the answer: A young man presented with sudden onset of inability to walk for last 2 days. H…</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1695,9 +1829,12 @@
     {
      "id": "p2-c22-0160",
      "q": [
-      "A 70 years old male presented with fever & loss of consciousness. Examination of nervous system revealed bilateral extensor plantar reflex."
+      "A 70 years old male presented with fever & loss of consciousness. Examination of nervous system revealed bilateral extensor plantar reflex.",
+      "What are your 4 differential diagnoses?",
+      "What other clinical signs would you look for?",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What are your 4 differential diagnoses?</li><li>What other clinical signs would you look for?</li><li>How will you investigate this patient?</li></ul>\n\n<ul><li><b>4 D/D:</b><ul><li>Meningitis</li><li>Encephalitis</li><li>Cerebral malaria</li><li>Septicaemia</li></ul></li><li><b>Other clinical signs:</b><ul><li>Neck rigidity / stiffness.</li><li>Kernig's sign.</li><li>Brudzinski's sign.</li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC.</li><li>ESR.</li><li>Chest X-ray P/A view.</li><li>CSF study.</li><li>Blood culture.</li><li>Blood film for malaria parasite.</li></ul></li></ul>\n<p>Pyogenic meningitis</p>",
+     "a": "<ul><li><b>4 D/D:</b><ul><li>Meningitis</li><li>Encephalitis</li><li>Cerebral malaria</li><li>Septicaemia</li></ul></li><li><b>Other clinical signs:</b><ul><li>Neck rigidity / stiffness.</li><li>Kernig's sign.</li><li>Brudzinski's sign.</li></ul></li><li><b>Investigations:</b><ul><li>Blood for TC &amp; DC of WBC.</li><li>ESR.</li><li>Chest X-ray P/A view.</li><li>CSF study.</li><li>Blood culture.</li><li>Blood film for malaria parasite.</li></ul></li></ul>\n<p>Pyogenic meningitis</p>",
      "tags": [],
      "topics": []
     },
@@ -1758,45 +1895,60 @@
     {
      "id": "p2-c22-0166",
      "q": [
-      "A 30-year-old male presented with fever followed by unconsciousness. On examination, neck rigidity and Kernig's sign were present."
+      "A 30-year-old male presented with fever followed by unconsciousness. On examination, neck rigidity and Kernig's sign were present.",
+      "What is the possible etiology of this clinical condition?",
+      "How will you treat pyogenic meningitis?"
      ],
-     "a": "<ul><li>What is the possible etiology of this clinical condition?</li><li>How will you treat pyogenic meningitis?</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is meningitis.</p>\n<ul><li><b>Etiology / causes of meningitis:</b> Please see above.</li><li><b>Treatment of pyogenic meningitis:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is meningitis.</p>\n<ul><li><b>Etiology / causes of meningitis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment of pyogenic meningitis:</b> <a data-see=\"p2-c22-0165\" href=\"#\">See the answer: Mention clinical findings of pyogenic meningitis.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0167",
      "q": [
-      "A 30 years lady presented with fever, loss of consciousness, neck rigidity and convulsion."
+      "A 30 years lady presented with fever, loss of consciousness, neck rigidity and convulsion.",
+      "What is your diagnosis?",
+      "How will you investigate this case?",
+      "Outline the treatment plan."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate this case?</li><li>Outline the treatment plan.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0168",
      "q": [
-      "A 24 year-old man admitted in hospital with high grade fever, headache and impaired consciousness for 5 days. On examination, neck stiffness present."
+      "A 24 year-old man admitted in hospital with high grade fever, headache and impaired consciousness for 5 days. On examination, neck stiffness present.",
+      "What is the most likely diagnosis?",
+      "Name two other causes of neck stiffness.",
+      "How will you investigate the patient?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Name two other causes of neck stiffness.</li><li>How will you investigate the patient?</li><li>How will you treat him?</li></ul>\n\n<p>Most likely diagnosis: Meningitis.</p>\n<p><b>Two other causes of neck stiffness:</b></p>\n<ul><li>Sub-arachnoid hemorrhage.</li><li>Meningo-encephalitis.</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Meningitis.</p>\n<p><b>Two other causes of neck stiffness:</b></p>\n<ul><li>Sub-arachnoid hemorrhage.</li><li>Meningo-encephalitis.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c22-0143\" href=\"#\">See the answer: A 24 years old male developed ascending type of paralysis following a diarrhoea…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c22-0139\" href=\"#\">See the answer: A housewife presents with ascending type of paraplegia following a diarrhoeal e…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0169",
      "q": [
-      "A 28 years old man brought to hospital in a state of unconsciousness. He had high grade fever for last three days, altered behaviors and vomiting for 1 day. His GCS is 4/15."
+      "A 28 years old man brought to hospital in a state of unconsciousness. He had high grade fever for last three days, altered behaviors and vomiting for 1 day. His GCS is 4/15.",
+      "Mention two differential diagnosis.",
+      "How will you differentiate them clinically?",
+      "Give a management outline of any one of this condition."
      ],
-     "a": "<ul><li>Mention two differential diagnosis.</li><li>How will you differentiate them clinically?</li><li>Give a management outline of any one of this condition.</li></ul>\n\n<p>Two differential diagnosis:</p>\n<ul><li>Encephalitis</li><li>Meningoencephalitis Difference between meningitis and encephalitis: Please see above.</li></ul>\n<p><b>Management Plan:</b> Please see above.</p>",
+     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Encephalitis</li><li>Meningoencephalitis Difference between meningitis and encephalitis: <a data-see=\"p2-c22-0154\" href=\"#\">See the answer: How will you differentiate between meningitis and encephalitis?</a></li></ul>\n<p><b>Management Plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0170",
      "q": [
-      "A 42 years old male presented with fever and impaired consciousness for 3 days. On examination neck rigidity is present."
+      "A 42 years old male presented with fever and impaired consciousness for 3 days. On examination neck rigidity is present.",
+      "How will you investigate the patient?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>How will you investigate the patient?</li><li>How will you treat the case?</li></ul>\n\n<p>Investigations: Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Investigations: <a data-see=\"p2-c22-0143\" href=\"#\">See the answer: A 24 years old male developed ascending type of paralysis following a diarrhoea…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c22-0134\" href=\"#\">See the answer: A 22 years old man presented with progressive weakness of both lower limbs foll…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -1805,43 +1957,55 @@
      "q": [
       "A 30-year-old man presented with fever for 07 days with neck stiffness and photophobia."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? How do you confirm the diagnosis?</li><li>How do you differentiate between pyogenic meningitis and TB meningitis? Answer</li><li><b>Most likely diagnosis:</b> Pyogenic meningitis.</li></ul>\n<p>Confirmation: Please see above.</p>\n<ul><li><b>Differences between pyogenic and tubercular meningitis:</b> Please see below.</li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis? How do you confirm the diagnosis?</li><li>How do you differentiate between pyogenic meningitis and TB meningitis? Answer</li><li><b>Most likely diagnosis:</b> Pyogenic meningitis.</li></ul>\n<p>Confirmation: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Differences between pyogenic and tubercular meningitis:</b> <a data-see=\"p2-c22-0187\" href=\"#\">See the answer: How can you differentiate between tubercular &amp; viral meningitis?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0172",
      "q": [
-      "A young adult patient presented with high grade fever and headache for 3 days. On examination there is neck stiffness."
+      "A young adult patient presented with high grade fever and headache for 3 days. On examination there is neck stiffness.",
+      "What is the most likely diagnosis?",
+      "Mention the CSF findings of viral, pyogenic and tubercular meningitis."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention the CSF findings of viral, pyogenic and tubercular meningitis.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0173",
      "q": [
-      "A 50 years old female presents with headache, high grade fever and disorientation for 3 days. On examination she has neck stiffness. CSF study shows cloudy appearance, glucose 30 mg/dl, protein 60 mg/dl, cell count 1000/cu mm (neutrophil – 90%)."
+      "A 50 years old female presents with headache, high grade fever and disorientation for 3 days. On examination she has neck stiffness. CSF study shows cloudy appearance, glucose 30 mg/dl, protein 60 mg/dl, cell count 1000/cu mm (neutrophil – 90%).",
+      "What is your diagnosis?",
+      "What are the common organisms causing such condition?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the common organisms causing such condition?</li><li>How will you manage this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Pyogenic meningitis.</li><li><b>Common organisms:</b><ul><li>Streptococcus pneumoniae</li><li>Haemophilus influenzae</li><li>Neisseria meningitidis</li><li>E. coli</li></ul></li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Pyogenic meningitis.</li><li><b>Common organisms:</b><ul><li>Streptococcus pneumoniae</li><li>Haemophilus influenzae</li><li>Neisseria meningitidis</li><li>E. coli</li></ul></li><li><b>Management:</b> <a data-see=\"p2-c22-0169\" href=\"#\">See the answer: A 28 years old man brought to hospital in a state of unconsciousness. He had hi…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0174",
      "q": [
-      "A 20 years old male patient admitted in your hospital with fever, headache, and repeated vomiting for 4 days. On examination, neck rigidity is present."
+      "A 20 years old male patient admitted in your hospital with fever, headache, and repeated vomiting for 4 days. On examination, neck rigidity is present.",
+      "What is your likely diagnosis?",
+      "What are the investigations to be done for diagnosis?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What is your likely diagnosis?</li><li>What are the investigations to be done for diagnosis?</li><li>How will you treat him?</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Pyogenic meningitis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Pyogenic meningitis.</li><li><b>Investigations:</b> <a data-see=\"p2-c22-0143\" href=\"#\">See the answer: A 24 years old male developed ascending type of paralysis following a diarrhoea…</a></li><li><b>Treatment:</b> <a data-see=\"p2-c22-0139\" href=\"#\">See the answer: A housewife presents with ascending type of paraplegia following a diarrhoeal e…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0175",
      "q": [
-      "A 16 years old boy presented with high fever and headache. CSF pressure is high, turbid in colour, cell count – 50/cmm with polymorph – 80%, glucose – 20 mg/dl and protein – 60 mg/dl."
+      "A 16 years old boy presented with high fever and headache. CSF pressure is high, turbid in colour, cell count – 50/cmm with polymorph – 80%, glucose – 20 mg/dl and protein – 60 mg/dl.",
+      "What is your likely diagnosis?",
+      "Which antibiotic will be appropriate for him?",
+      "What complications do you expect if he is left untreated?"
      ],
-     "a": "<ul><li>What is your likely diagnosis?</li><li>Which antibiotic will be appropriate for him?</li><li>What complications do you expect if he is left untreated?</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Pyogenic meningitis.</li><li><b>Appropriate antibiotic:</b><ul><li>Cefotaxime 2 g i.v. 6-hourly Or, Ceftriaxone 2 g i.v. 12-hourly.</li></ul></li><li><b>Complications of pyogenic meningitis if left untreated:</b><ul><li><b>Death:</b> Mortality rate is around 80% if untreated.</li><li>Shock.</li><li>Intravascular coagulation.</li><li>Renal failure.</li><li>Peripheral gangrene.</li><li>Arthritis (septic or reactive).</li><li>Pericarditis (septic or reactive).</li></ul></li><li>Write down the common possibilities.</li><li>How will you assess clinically &amp; investigationally to differentiate them?</li><li>Write down the management of cerebral malaria.</li></ul>\n\n<ul><li><b>Common possibilities:</b><ul><li>Meningitis (pyogenic cause).</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li><li>Systemic sepsis.</li></ul></li><li>Assess clinically &amp; investigationally to differentiate them: Please see above.</li></ul>\n<p>Tubercular meningitis</p>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Pyogenic meningitis.</li><li><b>Appropriate antibiotic:</b><ul><li>Cefotaxime 2 g i.v. 6-hourly Or, Ceftriaxone 2 g i.v. 12-hourly.</li></ul></li><li><b>Complications of pyogenic meningitis if left untreated:</b><ul><li><b>Death:</b> Mortality rate is around 80% if untreated.</li><li>Shock.</li><li>Intravascular coagulation.</li><li>Renal failure.</li><li>Peripheral gangrene.</li><li>Arthritis (septic or reactive).</li><li>Pericarditis (septic or reactive).</li></ul></li><li>Write down the common possibilities.</li><li>How will you assess clinically &amp; investigationally to differentiate them?</li><li>Write down the management of cerebral malaria.</li></ul>\n\n<ul><li><b>Common possibilities:</b><ul><li>Meningitis (pyogenic cause).</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li><li>Systemic sepsis.</li></ul></li><li>Assess clinically &amp; investigationally to differentiate them: <a data-see=\"p2-c22-0169\" href=\"#\">See the answer: A 28 years old man brought to hospital in a state of unconsciousness. He had hi…</a></li></ul>\n<p>Tubercular meningitis</p>",
      "tags": [],
      "topics": []
     },
@@ -1862,74 +2026,100 @@
     {
      "id": "p2-c22-0177",
      "q": [
-      "A 40 years-old man presented with low grade fever for 3 weeks followed by deterioration of consciousness. He has neck stiffness and right 6th cranial nerve palsy."
+      "A 40 years-old man presented with low grade fever for 3 weeks followed by deterioration of consciousness. He has neck stiffness and right 6th cranial nerve palsy.",
+      "What physical history and examination you will do reach your diagnosis?",
+      "Mention the most relevant investigation with interpretation.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What physical history and examination you will do reach your diagnosis?</li><li>Mention the most relevant investigation with interpretation.</li><li>How will you treat this patient?</li></ul>\n\n<p>Physical history and examination:</p>\n<p>Please see above.</p>\n<p><b>Relevant investigation with interpretation:</b></p>\n<p>Please see above CSF examination.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Physical history and examination:</p>\n<p>Please see above.</p>\n<p><b>Relevant investigation with interpretation:</b></p>\n<p>Please see above CSF examination.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0178",
      "q": [
-      "A 35 years old man presented with fever with headache for three weeks with vomiting and confusion for seven days. He has neck rigidity and left 6th cranial nerve palsy."
+      "A 35 years old man presented with fever with headache for three weeks with vomiting and confusion for seven days. He has neck rigidity and left 6th cranial nerve palsy.",
+      "What is your likely diagnosis?",
+      "Give the relevant investigation to establish your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your likely diagnosis?</li><li>Give the relevant investigation to establish your diagnosis.</li><li>How will you treat this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0179",
      "q": [
-      "A 35 years old male presented to emergency department with disorientation for 36 hours and fever for last 1 and ½ month. He has neck rigidity and right 6th cranial nerve palsy."
+      "A 35 years old male presented to emergency department with disorientation for 36 hours and fever for last 1 and ½ month. He has neck rigidity and right 6th cranial nerve palsy.",
+      "What is your provisional diagnosis?",
+      "How will you assess this patient clinically and by investigations?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you assess this patient clinically and by investigations?</li><li>How will you treat this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0180",
      "q": [
-      "A 30 years old lady presented with H/O low grade fever, headache, & vomiting. Examination revealed the patient is confused, disoriented, neck rigidity with 3rd cranial nerve palsy."
+      "A 30 years old lady presented with H/O low grade fever, headache, & vomiting. Examination revealed the patient is confused, disoriented, neck rigidity with 3rd cranial nerve palsy.",
+      "What is the possible diagnosis?",
+      "How will you investigate the patient?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is the possible diagnosis?</li><li>How will you investigate the patient?</li><li>How will you manage the patient?</li></ul>\n\n<p>Possible diagnosis: Tubercular meningitis.</p>\n<p><b>Investigation:</b> Please write from above.</p>\n<p><b>Management:</b> Please write from above.</p>",
+     "a": "<p>Possible diagnosis: Tubercular meningitis.</p>\n<p><b>Investigation:</b> <a data-see=\"p2-c22-0177\" href=\"#\">See the answer: A 40 years-old man presented with low grade fever for 3 weeks followed by deter…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c22-0169\" href=\"#\">See the answer: A 28 years old man brought to hospital in a state of unconsciousness. He had hi…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0181",
      "q": [
-      "A 40 years known diabetic male presented with H/O high grade fever, headache, vomiting and cough with productive sputum for five days. Examination revealed the patient is confused, disoriented, neck rigidity with 3rd cranial nerve palsy and respiratory examination revealed features of consolidation."
+      "A 40 years known diabetic male presented with H/O high grade fever, headache, vomiting and cough with productive sputum for five days. Examination revealed the patient is confused, disoriented, neck rigidity with 3rd cranial nerve palsy and respiratory examination revealed features of consolidation.",
+      "What is your probable clinical diagnosis?",
+      "How will you investigate the patient?",
+      "How will you manage the patient? Answer"
      ],
-     "a": "<ul><li>What is your probable clinical diagnosis?</li><li>How will you investigate the patient?</li><li>How will you manage the patient? Answer</li></ul>\n<p>Probable diagnosis: Tubercular meningitis.</p>\n<p>Investigation: Please see above.</p>\n<p>Management: Please see above.</p>",
+     "a": "<p>Probable diagnosis: Tubercular meningitis.</p>\n<p>Investigation: <a data-see=\"p2-c22-0177\" href=\"#\">See the answer: A 40 years-old man presented with low grade fever for 3 weeks followed by deter…</a></p>\n<p>Management: <a data-see=\"p2-c22-0169\" href=\"#\">See the answer: A 28 years old man brought to hospital in a state of unconsciousness. He had hi…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0182",
      "q": [
-      "A 25 year old lady presented with fever and loss of consciousness."
+      "A 25 year old lady presented with fever and loss of consciousness.",
+      "What are your differential diagnoses?",
+      "State the management of tubercular meningitis."
      ],
-     "a": "<ul><li>What are your differential diagnoses?</li><li>State the management of tubercular meningitis.</li></ul>\n\n<ul><li><b>D/D:</b><ul><li>Meningitis.</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li><li>Systemic sepsis.</li></ul></li><li><b>Management of tubercular meningitis:</b> Please see in the respective portion.</li></ul>",
+     "a": "<ul><li><b>D/D:</b><ul><li>Meningitis.</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li><li>Systemic sepsis.</li></ul></li><li><b>Management of tubercular meningitis:</b> Please see in the respective portion.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0183",
      "q": [
-      "A 20 years male admitted in the hospital with the complaints of low grade fever, headache, irritability for one month. On examination: Neck rigidity present."
+      "A 20 years male admitted in the hospital with the complaints of low grade fever, headache, irritability for one month. On examination: Neck rigidity present.",
+      "What is your probable diagnosis?",
+      "How will you investigate the patient?",
+      "Write down the treatment of this patient."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How will you investigate the patient?</li><li>Write down the treatment of this patient.</li></ul>\n\n<p>Probable diagnosis: Tubercular meningitis.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Probable diagnosis: Tubercular meningitis.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c22-0174\" href=\"#\">See the answer: A 20 years old male patient admitted in your hospital with fever, headache, and…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c22-0165\" href=\"#\">See the answer: Mention clinical findings of pyogenic meningitis.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0184",
      "q": [
-      "A 45 years old man presented with fever with headache for three weeks with vomiting and confusion for seven days. He has neck rigidity and left 6th cranial nerve palsy."
+      "A 45 years old man presented with fever with headache for three weeks with vomiting and confusion for seven days. He has neck rigidity and left 6th cranial nerve palsy.",
+      "What is your likely diagnosis?",
+      "Give the relevant investigation to establish your diagnosis.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your likely diagnosis?</li><li>Give the relevant investigation to establish your diagnosis.</li><li>How will you treat this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c22-0185",
@@ -1986,34 +2176,43 @@
      "q": [
       "A 30 year farmer presented with fever for 3 months and weakness of both lower limbs."
      ],
-     "a": "<p>Examination revealed gibbus in mid dorsal spine. [RMU-22M]</p>\n<ul><li>What is your provisional diagnosis? What other neurological signs do you expect in lower limbs?</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Spinal tuberculosis (Pott's disease).</li></ul>\n<p><b>Other neurological signs in lower limbs:</b> Please see above.</p>\n<ul><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<p>Examination revealed gibbus in mid dorsal spine. [RMU-22M]</p>\n<ul><li>What is your provisional diagnosis? What other neurological signs do you expect in lower limbs?</li><li>How will you manage him?</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Spinal tuberculosis (Pott's disease).</li></ul>\n<p><b>Other neurological signs in lower limbs:</b> <a data-see=\"p2-c22-0142\" href=\"#\">See the answer: A 30-year-old male patient presented with acute onset of muscle weakness of bot…</a></p>\n<ul><li><b>Management:</b> <a data-see=\"p2-c22-0182\" href=\"#\">See the answer: A 25 year old lady presented with fever and loss of consciousness.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0190",
      "q": [
-      "A 45 years old male presented with weakness of both lower limb for 5 days and retention of urine for one day. On query, he gives history of fever, upper back pain and weight loss for 3 months. On examination, there is gibbus in the thoracic region, spastic paraplegia with definitive sensory level upto T10."
+      "A 45 years old male presented with weakness of both lower limb for 5 days and retention of urine for one day. On query, he gives history of fever, upper back pain and weight loss for 3 months. On examination, there is gibbus in the thoracic region, spastic paraplegia with definitive sensory level upto T10.",
+      "What is your diagnosis?",
+      "How will you investigate the patient?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate the patient?</li><li>How will you treat this patient?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Pott's disease</p>\n<p><b>Investigations:</b></p>\n<ul><li>CBC ➢ PBF ➢ X-ray Dorsal spine ➢ X- ray chest PA view ➢ MT test ➢ Sputum for AFB, Gene Xpert</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Anti-tubercular Chemotherapy ➢ Corticosteroids ➢ For pain – NSAIDs, Pregabalin, Tricyclic antidepressant</li></ul>",
+     "a": "<p>Diagnosis:</p>\n<p>Pott's disease</p>\n<p><b>Investigations:</b></p>\n<ul><li>CBC ➢ PBF ➢ X-ray Dorsal spine ➢ X- ray chest PA view ➢ MT test ➢ Sputum for AFB, Gene Xpert</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Anti-tubercular Chemotherapy ➢ Corticosteroids ➢ For pain – NSAIDs, Pregabalin, Tricyclic antidepressant</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0191",
      "q": [
-      "A 32 years female housewife presented to emergency room with progressive spastic paraplegia for 10 days. She has a long H/O low grade fever with mild to moderate low back pain on activities & marked weight loss."
+      "A 32 years female housewife presented to emergency room with progressive spastic paraplegia for 10 days. She has a long H/O low grade fever with mild to moderate low back pain on activities & marked weight loss.",
+      "What is the most likely diagnosis?",
+      "Mention the clinical signs which you expect from such patient?",
+      "How will you investigate her with possible findings?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention the clinical signs which you expect from such patient?</li><li>How will you investigate her with possible findings?</li></ul>\n\n<p>Most likely diagnosis: Pott's disease.</p>\n<p><b>Clinical signs:</b> Please see above.</p>\n<p><b>Investigations with positive findings:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Pott's disease.</p>\n<p><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Investigations with positive findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c22-0192",
      "q": [
-      "A 30 years old farmer presented to you with fever for 8 weeks, loss of appetite & gradual development of weakness in both lower limbs. Examination of the spine reveals gibbus in the mid-dorsal region."
+      "A 30 years old farmer presented to you with fever for 8 weeks, loss of appetite & gradual development of weakness in both lower limbs. Examination of the spine reveals gibbus in the mid-dorsal region.",
+      "What is your provisional diagnosis?",
+      "What neurological signs you expect in the lower limbs of this patient?",
+      "Write down the management plan of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What neurological signs you expect in the lower limbs of this patient?</li><li>Write down the management plan of this patient.</li></ul>\n\n<p>Provisional diagnosis: Pott's disease.</p>\n<p><b>Neurological signs:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Pott's disease.</p>\n<p><b>Neurological signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c22-0182\" href=\"#\">See the answer: A 25 year old lady presented with fever and loss of consciousness.</a></p>",
      "tags": [],
      "topics": []
     }

@@ -68,9 +68,10 @@
       "Write down the major components of mental state examination (MSE).",
       "How can you take history from a patient of psychiatric disorder?"
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p><b>Diagnosis of psychiatric disorders:</b></p>\n<ul><li><b>Psychiatric history:</b><ul><li><b>Presenting problem:</b></li></ul></li></ul>\n<p>Reason for referral Presenting complaints History of present illness</p>\n<ul><li>The course of the illness, nature, duration and severity of symptoms.</li><li><b>Background information:</b></li></ul>\n<p>Family history Personal history</p>\n<ul><li>Birth history, education, occupational history, relationship(s), social circumstances.</li></ul>\n<p>Previous medical and psychiatric history</p>\n<ul><li>Previous health, accidents and operations, alcohol, tobacco and other drugs.</li></ul>\n<p>Previous personality</p>\n<ul><li>The patterns of behaviour and thinking.</li><li><b>Mental state examination (MSE):</b></li></ul>\n<p><b>General appearance and behavior:</b></p>\n<ul><li>Any abnormalities of alertness or motor behaviour, such as restlessness or retardation.</li><li>Level of consciousness.</li><li><b>Speech:</b> Speed and fluency, including slow (retarded) speech and word-finding difficulty.</li><li><b>Mood:</b> Sad or depressed, anxious, worried or tense, or elevated mood.</li><li><b>Thoughts:</b></li><li>Is thinking negative, guilty or hopeless suggesting depression?</li><li>Are there thoughts of self harm?</li><li>Does the patient think that he or she is especially powerful, important or gifted (grandiose thoughts), suggesting mania or is he/she excessively worried about many things, suggesting anxiety?</li><li><b>Abnormal beliefs:</b> Delusion.</li><li><b>Abnormal perceptions:</b> Illusions.</li><li><b>Cognitive function:</b></li><li>Orientation (Time, place, person) ➢ Attention ➢ Memory ➢ Concentration ➢ Visuospatial abilities ➢ Executive function, <i>etc.</i></li><li><b>Patients understanding of illness (insight):</b> Lack of insight is a failure to accept that one is ill, and is characteristic of acute psychosis.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c24-0005"
     },
     {
      "id": "p2-c24-0007",
@@ -270,19 +271,22 @@
      "q": [
       "Define illusion and Hallucination."
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p><b>Illusion:</b> Illusions are abnormal perceptions of real stimuli.</p>\n<p><b>Example:</b> A person misinterpret a rope as a snake.</p>",
      "tags": [],
      "topics": [
       "P2-delusion",
       "P2-hallucination"
-     ]
+     ],
+     "see": "p2-c24-0020"
     },
     {
      "id": "p2-c24-0022",
      "q": [
-      "A young man suspected that his mother would kill him. He also heard voices with abusive language. His work performance is gradually decreasing for last 6 months."
+      "A young man suspected that his mother would kill him. He also heard voices with abusive language. His work performance is gradually decreasing for last 6 months.",
+      "Define delusion with example.",
+      "Name the diagnosis and give treatment of the case."
      ],
-     "a": "<ul><li>Define delusion with example.</li><li>Name the diagnosis and give treatment of the case.</li></ul>\n\n<p><b>Definition of delusion with example:</b></p>\n<p>Please see above.</p>\n<p><b>Diagnosis:</b></p>\n<p>Schizophrenia.</p>\n<p><b>Treatment:</b></p>\n<p>Please see below.</p>",
+     "a": "<p><b>Definition of delusion with example:</b></p>\n<p>Please see above.</p>\n<p><b>Diagnosis:</b></p>\n<p>Schizophrenia.</p>\n<p><b>Treatment:</b></p>\n<p>Please see below.</p>",
      "tags": [],
      "topics": [
       "P2-delusion",
@@ -341,9 +345,11 @@
     {
      "id": "p2-c24-0027",
      "q": [
-      "After breaking of love affairs a young female college student was missing and found by the police 40 miles apart from her home after two days. When inquired about she was unable to mention her identity and whereabouts. Appropriate investigations reveal no morbidity."
+      "After breaking of love affairs a young female college student was missing and found by the police 40 miles apart from her home after two days. When inquired about she was unable to mention her identity and whereabouts. Appropriate investigations reveal no morbidity.",
+      "What is your provisional diagnosis?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you manage this case?</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Acute stress disorder.</p>\n<p><b>Management:</b></p>\n<ul><li>Handover to appropriate guardians</li><li>Reassurance</li><li>Short term anxiolytics</li></ul>\n<p>Anxiety disorders</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Acute stress disorder.</p>\n<p><b>Management:</b></p>\n<ul><li>Handover to appropriate guardians</li><li>Reassurance</li><li>Short term anxiolytics</li></ul>\n<p>Anxiety disorders</p>",
      "tags": [],
      "topics": []
     },
@@ -514,126 +520,167 @@
     {
      "id": "p2-c24-0040",
      "q": [
-      "A patient presented with anxiety."
+      "A patient presented with anxiety.",
+      "What organic workup are you going to carry out for excluding medical cause?",
+      "Outline the non-pharmacological management of generalized anxiety disorder."
      ],
-     "a": "<ul><li>What organic workup are you going to carry out for excluding medical cause?</li><li>Outline the non-pharmacological management of generalized anxiety disorder.</li></ul>\n\n<p>Organic workup for excluding medical cause:</p>\n<ul><li><b>Are there any features of thyrotoxicosis:</b> Weight loss, heat intolerance, hyperdefecation, diarrhoea, palpitation, swaeting, tremor any eye sign.</li><li><b>Any features of hypoglycemia:</b> sweating, trembling, palpitation, hunger, anxiety with confusion, drowsiness, poor concentration.</li><li><b>Any features of IHD:</b> cheast pain, chocking, heaviness or tightness in the chest.</li><li><b>Paroxysmal arrhythmia:</b> may present as panic anxiety disorder with the fatures of panic attack.</li><li><b>Features of phaeochromocytoma:</b> intermittent headache, palpitation and sweating.</li></ul>\n<p><b>Non pharmacological management of GAD:</b> Please see above.</p>",
+     "a": "<p>Organic workup for excluding medical cause:</p>\n<ul><li><b>Are there any features of thyrotoxicosis:</b> Weight loss, heat intolerance, hyperdefecation, diarrhoea, palpitation, swaeting, tremor any eye sign.</li><li><b>Any features of hypoglycemia:</b> sweating, trembling, palpitation, hunger, anxiety with confusion, drowsiness, poor concentration.</li><li><b>Any features of IHD:</b> cheast pain, chocking, heaviness or tightness in the chest.</li><li><b>Paroxysmal arrhythmia:</b> may present as panic anxiety disorder with the fatures of panic attack.</li><li><b>Features of phaeochromocytoma:</b> intermittent headache, palpitation and sweating.</li></ul>\n<p><b>Non pharmacological management of GAD:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0041",
      "q": [
-      "A 40 year-old school teacher has poor concentration on his work for 1 year. He also gave history of undue worry, palpitation, sweating, restlessness and insomnia."
+      "A 40 year-old school teacher has poor concentration on his work for 1 year. He also gave history of undue worry, palpitation, sweating, restlessness and insomnia.",
+      "What is the most likely diagnosis?",
+      "‘Hand shaking of this patient can reveal whether he has thyrotoxicosis or anxiety’ How?",
+      "Write down psychological and pharmacological treatment of the case."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>‘Hand shaking of this patient can reveal whether he has thyrotoxicosis or anxiety’ How?</li><li>Write down psychological and pharmacological treatment of the case.</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p>Generalized anxiety disorder.</p>\n<p><b>Hand shaking:</b> If warm and sweaty → thyrotoxicosis, if cold and sweaty → anxiety. Psychological and pharmacological treatment:</p>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p>Generalized anxiety disorder.</p>\n<p><b>Hand shaking:</b> If warm and sweaty → thyrotoxicosis, if cold and sweaty → anxiety. Psychological and pharmacological treatment:</p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0042",
      "q": [
-      "Your professor on a grand round said that “Physicians see more patients with anxiety disorder than that of diabetes and hypertension”."
+      "Your professor on a grand round said that “Physicians see more patients with anxiety disorder than that of diabetes and hypertension”.",
+      "Name the common anxiety disorder.",
+      "Outline principle characteristics of such variant of anxiety patient."
      ],
-     "a": "<ul><li>Name the common anxiety disorder.</li><li>Outline principle characteristics of such variant of anxiety patient.</li></ul>\n\n<p>Common anxiety disorder:</p>\n<p>Please see above.</p>\n<p><b>Principle characteristics of anxiety disorder:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Common anxiety disorder:</p>\n<p>Please see above.</p>\n<p><b>Principle characteristics of anxiety disorder:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0043",
      "q": [
-      "A 25 years old housewife presented with headache, worrying thoughts, dry mouth, irritability at all situations. She had sleep disturbance but no other systemic problem."
+      "A 25 years old housewife presented with headache, worrying thoughts, dry mouth, irritability at all situations. She had sleep disturbance but no other systemic problem.",
+      "What may be provisional diagnosis?",
+      "Name two differential diagnoses.",
+      "What are the treatment options?",
+      "Mention side effects of benzodiazepines."
      ],
-     "a": "<ul><li>What may be provisional diagnosis?</li><li>Name two differential diagnoses.</li><li>What are the treatment options?</li><li>Mention side effects of benzodiazepines.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Generalized anxiety disorder.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Thyrotoxicosis.</li><li>Phaeochromocytoma.</li></ul>\n<p><b>Treatment option:</b></p>\n<p>Please see above.</p>\n<p><b>Side effect of benzodiazepine:</b></p>\n<p>Please see in poisoning chapter.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Generalized anxiety disorder.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Thyrotoxicosis.</li><li>Phaeochromocytoma.</li></ul>\n<p><b>Treatment option:</b></p>\n<p>Please see above.</p>\n<p><b>Side effect of benzodiazepine:</b></p>\n<p>Please see in poisoning chapter.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0044",
      "q": [
-      "A 25 years old female worker was brought to you with the complaints of avoidance of going to market place due to irrational fear of sudden death by heart attack. Her caregivers also mention about intense anxiety whenever anybody force her to go out for shopping."
+      "A 25 years old female worker was brought to you with the complaints of avoidance of going to market place due to irrational fear of sudden death by heart attack. Her caregivers also mention about intense anxiety whenever anybody force her to go out for shopping.",
+      "What is your clinical diagnosis?",
+      "Mention two most common contents of obsessive thought.",
+      "Mention four psychological symptoms of generalized anxiety disorder.",
+      "Write down the name of four non benzodiazepine anti-anxiety drugs."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention two most common contents of obsessive thought.</li><li>Mention four psychological symptoms of generalized anxiety disorder.</li><li>Write down the name of four non benzodiazepine anti-anxiety drugs.</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Agoraphobia (Phobic anxiety disorder).</p>\n<p><b>Two most common content of obsessive throught:</b></p>\n<ul><li>Contamination</li><li>Ruminations</li></ul>\n<p><b>Four psychological symptoms of generalized anxiety disorder:</b></p>\n<p>Please see above.</p>\n<p><b>Four non benzodiazepine anti-anxiety disorder:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Agoraphobia (Phobic anxiety disorder).</p>\n<p><b>Two most common content of obsessive throught:</b></p>\n<ul><li>Contamination</li><li>Ruminations</li></ul>\n<p><b>Four psychological symptoms of generalized anxiety disorder:</b></p>\n<p>Please see above.</p>\n<p><b>Four non benzodiazepine anti-anxiety disorder:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0045",
      "q": [
-      "A 27 years old female air hostess submitted an application for resignation due to irrational fear of negative evaluation by the passengers on board. Her husband also mentioned that, she has had anticipatory worry and avoidance of social parties."
+      "A 27 years old female air hostess submitted an application for resignation due to irrational fear of negative evaluation by the passengers on board. Her husband also mentioned that, she has had anticipatory worry and avoidance of social parties.",
+      "What is your provisional diagnosis?",
+      "Name four other disorder of this category.",
+      "What pharmacotherapy will you suggest for treatment of this case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name four other disorder of this category.</li><li>What pharmacotherapy will you suggest for treatment of this case?</li></ul>\n\n<p>Provisional disgnosis:</p>\n<p>Phobic anxiety disorder, most likely agoraphobia.</p>\n<p><b>Other disorder of this category:</b></p>\n<p>Please see above.</p>\n<p><b>Pharmacotherapy:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional disgnosis:</p>\n<p>Phobic anxiety disorder, most likely agoraphobia.</p>\n<p><b>Other disorder of this category:</b></p>\n<p>Please see above.</p>\n<p><b>Pharmacotherapy:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0046",
      "q": [
-      "A 30 years old businessman presented with headache, restlessness, dry mouth, worrying thoughts at all situation. He has sleep disturbance but no other systemic disturbance."
+      "A 30 years old businessman presented with headache, restlessness, dry mouth, worrying thoughts at all situation. He has sleep disturbance but no other systemic disturbance.",
+      "What may be the probable diagnosis?",
+      "Mention 2 differential diagnoses?",
+      "How can you treat the patient?"
      ],
-     "a": "<ul><li>What may be the probable diagnosis?</li><li>Mention 2 differential diagnoses?</li><li>How can you treat the patient?</li></ul>\n\n<p>Probabale diagnosis:</p>\n<p>Generalized anxiety disorder.</p>\n<p>2 differential diagnoses:</p>\n<ul><li>Thyrotoxicosis.</li><li><b>Paroxysmal arrhythmias Treatment:</b> Please see above.</li></ul>",
+     "a": "<p>Probabale diagnosis:</p>\n<p>Generalized anxiety disorder.</p>\n<p>2 differential diagnoses:</p>\n<ul><li>Thyrotoxicosis.</li><li><b>Paroxysmal arrhythmias Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0047",
      "q": [
-      "A 27 years old female front desk clerk presented to her primary care physician with complaints of recurrent headache. She also admitted that she is very worried and can't relax and restlessness."
+      "A 27 years old female front desk clerk presented to her primary care physician with complaints of recurrent headache. She also admitted that she is very worried and can't relax and restlessness.",
+      "What is your provisional diagnosis?",
+      "Name 4 other disorder of this category.",
+      "What pharmacotherapy you will suggest for the treatment of this case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name 4 other disorder of this category.</li><li>What pharmacotherapy you will suggest for the treatment of this case?</li></ul>\n\n<p>Provisional diagnosis: Anxiety disorder.</p>\n<p><b>4 other disorder in this category:</b></p>\n<p>Please see above.</p>\n<p><b>What pharmacotherapy:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Anxiety disorder.</p>\n<p><b>4 other disorder in this category:</b></p>\n<p>Please see above.</p>\n<p><b>What pharmacotherapy:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0048",
      "q": [
-      "A 25 years old male was brought to you with the complaints of avoidance to go social gathering due to irrational fear of negative evaluation. His care giver also mentioned about intense anxiety whenever anybody forces him to interact with unknown people."
+      "A 25 years old male was brought to you with the complaints of avoidance to go social gathering due to irrational fear of negative evaluation. His care giver also mentioned about intense anxiety whenever anybody forces him to interact with unknown people.",
+      "What is your provisional diagnosis?",
+      "Mention 2 common contents of obsessive thoughts.",
+      "Mention 3 somatic symptoms of generalized anxiety disorder.",
+      "Write down the name of 4 benzodiazepines antianxiety drugs."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 2 common contents of obsessive thoughts.</li><li>Mention 3 somatic symptoms of generalized anxiety disorder.</li><li>Write down the name of 4 benzodiazepines antianxiety drugs.</li></ul>\n\n<p>Provisional diagnosis: Agoraphobia (Phobic anxiety disorder).</p>\n<p><b>Two common content of obsessive through:</b></p>\n<ul><li>Contamination</li><li>Ruminations</li></ul>\n<p><b>3 somatic symptoms of generalized anxiety disorder:</b></p>\n<p>Please see above.</p>\n<p>4 Benzodiazepine antianxiety drugs:</p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Agoraphobia (Phobic anxiety disorder).</p>\n<p><b>Two common content of obsessive through:</b></p>\n<ul><li>Contamination</li><li>Ruminations</li></ul>\n<p><b>3 somatic symptoms of generalized anxiety disorder:</b></p>\n<p>Please see above.</p>\n<p>4 Benzodiazepine antianxiety drugs:</p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0049",
      "q": [
-      "A 20 years old college student became house bound out of fear of negative evaluation of her peers. She avoided all social gatherings with anticipatory anxiety for the last four months."
+      "A 20 years old college student became house bound out of fear of negative evaluation of her peers. She avoided all social gatherings with anticipatory anxiety for the last four months.",
+      "What is your provisional diagnosis?",
+      "Write the name of four disorders in this category other than the one mentioned above.",
+      "Outline the management of above disorder mentioned in the vignette."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write the name of four disorders in this category other than the one mentioned above.</li><li>Outline the management of above disorder mentioned in the vignette.</li></ul>\n\n<p>Provisional diagnosis: Agoraphobia (Phobic anxiety disorder)</p>\n<p><b>Four disorders of this category:</b></p>\n<ul><li>Phobic anxiety disorder</li><li>Panic disorder</li><li>Generalized anxiety disorder</li><li>Obsessive-compulsive disorder</li></ul>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Agoraphobia (Phobic anxiety disorder)</p>\n<p><b>Four disorders of this category:</b></p>\n<ul><li>Phobic anxiety disorder</li><li>Panic disorder</li><li>Generalized anxiety disorder</li><li>Obsessive-compulsive disorder</li></ul>\n<p><b>Management:</b> <a data-see=\"p2-c24-0040\" href=\"#\">See the answer: A patient presented with anxiety.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0050",
      "q": [
-      "A 27 years old female front desk clerk presented to her primary care physician with complaints of recurrent headaches. She also admitted that she is very worried and can't relax during her off time. Nowadays she used to make mistakes at her jobs due to poor concentration and restlessness."
+      "A 27 years old female front desk clerk presented to her primary care physician with complaints of recurrent headaches. She also admitted that she is very worried and can't relax during her off time. Nowadays she used to make mistakes at her jobs due to poor concentration and restlessness.",
+      "What is your provisional diagnosis?",
+      "Name four other disorder of this diagnosis.",
+      "What pharmacotherapy will you suggest for treatment of this case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name four other disorder of this diagnosis.</li><li>What pharmacotherapy will you suggest for treatment of this case?</li></ul>\n\n<p>Provisional diagnosis: Anxiety disorder.</p>\n<p><b>Four other disorders:</b></p>\n<ul><li>Phobic anxiety disorder</li><li>Panic disorder</li><li>Generalized anxiety disorder</li><li><b>Obsessive-compulsive disorder Pharmacotherapy:</b> Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis: Anxiety disorder.</p>\n<p><b>Four other disorders:</b></p>\n<ul><li>Phobic anxiety disorder</li><li>Panic disorder</li><li>Generalized anxiety disorder</li><li><b>Obsessive-compulsive disorder Pharmacotherapy:</b> <a data-see=\"p2-c24-0060\" href=\"#\">See the answer: Write short note on: Obsessive compulsive disorder.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0051",
      "q": [
-      "A 19 years old student of MBBS attended the psychiatry OPD with the complaints of anxiety symptoms started after admission into medical college. She described symptoms of palpitation, dry mouth, tremor and shortness of breath when she appears in any oral examination. So most of the time she tried to avoid the examinations."
+      "A 19 years old student of MBBS attended the psychiatry OPD with the complaints of anxiety symptoms started after admission into medical college. She described symptoms of palpitation, dry mouth, tremor and shortness of breath when she appears in any oral examination. So most of the time she tried to avoid the examinations.",
+      "What is the probable diagnosis and why?",
+      "Give treatment protocol.",
+      "What may be outcome of this case?"
      ],
-     "a": "<ul><li>What is the probable diagnosis and why?</li><li>Give treatment protocol.</li><li>What may be outcome of this case?</li></ul>\n\n<p>Probable diagnosis:</p>\n<p>Phobic anxiety disorder.</p>\n<p>Because symptoms start after exposure into situation and she try to avoid the condition.</p>\n<p><b>Treatment Protocol:</b></p>\n<p>Please see above.</p>\n<p><b>Outcome of this case:</b></p>\n<p>Outcome is poor if the symptoms are not controlled by adequate measure. In long term follow up increased risk of alcoholism, depression and deliberate self herm among these patients.</p>",
+     "a": "<p>Probable diagnosis:</p>\n<p>Phobic anxiety disorder.</p>\n<p>Because symptoms start after exposure into situation and she try to avoid the condition.</p>\n<p><b>Treatment Protocol:</b></p>\n<p>Please see above.</p>\n<p><b>Outcome of this case:</b></p>\n<p>Outcome is poor if the symptoms are not controlled by adequate measure. In long term follow up increased risk of alcoholism, depression and deliberate self herm among these patients.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0052",
      "q": [
-      "A 23 year-old woman arrives at the emergency room complaining of overwhelming fear associated with choking and pounding heart (palpitation). While she was experiencing them, she feared that she was dying or going crazy."
+      "A 23 year-old woman arrives at the emergency room complaining of overwhelming fear associated with choking and pounding heart (palpitation). While she was experiencing them, she feared that she was dying or going crazy.",
+      "What is the most likely diagnosis?",
+      "Name two other disorder of this category.",
+      "Name four pharmacological agents used to treat anxiety disorder."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Name two other disorder of this category.</li><li>Name four pharmacological agents used to treat anxiety disorder.</li></ul>\n\n<p>Most likely diagnosis: Panic disorder.</p>\n<p><b>Two other disorder of this category:</b></p>\n<ul><li>Phobic anxiety disorder</li><li>Generalized anxiety disorder Four pharmacological agents used to treat anxiety disorder: Please see above.</li></ul>",
+     "a": "<p>Most likely diagnosis: Panic disorder.</p>\n<p><b>Two other disorder of this category:</b></p>\n<ul><li>Phobic anxiety disorder</li><li>Generalized anxiety disorder Four pharmacological agents used to treat anxiety disorder: <a data-see=\"p2-c24-0050\" href=\"#\">See the answer: A 27 years old female front desk clerk presented to her primary care physician…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0053",
      "q": [
-      "A 23 year old woman arrives at emergency room with the complaints of overwhelming fear, associated with choking and a pounding heart (palpitation). While she was experienced for five times for the last one month."
+      "A 23 year old woman arrives at emergency room with the complaints of overwhelming fear, associated with choking and a pounding heart (palpitation). While she was experienced for five times for the last one month.",
+      "What is the most likely diagnosis?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p>Panic anxiety disorder.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p>Panic anxiety disorder.</p>",
      "tags": [],
      "topics": []
     },
@@ -751,7 +798,7 @@
      "q": [
       "Name two drugs that work better in OCD?"
      ],
-     "a": "<p>Two drug for OCD:</p>\n<ul><li><b>Antidepressant:</b> Clomipramine</li><li><b>SSRI:</b> Escitalopram</li><li><b>Obsession:</b> Please see below.</li><li><b>Compulsion:</b> Please see below.</li></ul>",
+     "a": "<p>Two drug for OCD:</p>\n<ul><li><b>Antidepressant:</b> Clomipramine</li><li><b>SSRI:</b> Escitalopram</li><li><b>Obsession:</b> <a data-see=\"p2-c24-0063\" href=\"#\">See the answer: Define obsession.</a></li><li><b>Compulsion:</b> <a data-see=\"p2-c24-0064\" href=\"#\">See the answer: Define compulsion.</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -785,54 +832,71 @@
     {
      "id": "p2-c24-0066",
      "q": [
-      "A middle-aged woman presented with complaints of taking longer time than usual in the bathroom. She was distressed due to repeated thoughts of dirt and contamination."
+      "A middle-aged woman presented with complaints of taking longer time than usual in the bathroom. She was distressed due to repeated thoughts of dirt and contamination.",
+      "Mention the diagnosis with diagnostic criteria.",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>Mention the diagnosis with diagnostic criteria.</li><li>How will you treat this patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0067",
      "q": [
-      "A 40 years old man had admitted to hospital with fungal infection nail beds due to washing of hands."
+      "A 40 years old man had admitted to hospital with fungal infection nail beds due to washing of hands.",
+      "Mention the psychiatry disorder of the man.",
+      "Write down the diagnostic criteria of psychiatry disorder of this man.",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>Mention the psychiatry disorder of the man.</li><li>Write down the diagnostic criteria of psychiatry disorder of this man.</li><li>How will you treat the case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0068",
      "q": [
-      "A 30 year old lady admitted to hospital with the complaints of repeated hand washing and taking longer time than usual in the bathroom."
+      "A 30 year old lady admitted to hospital with the complaints of repeated hand washing and taking longer time than usual in the bathroom.",
+      "Name the diagnosis of the case with diagnostic criteria.",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>Name the diagnosis of the case with diagnostic criteria.</li><li>How will you treat the case?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0069",
      "q": [
-      "A middle aged woman complains of repeated hand washing and taking longer time than usual in the bathroom. She was distressed due to repeated thoughts of dirt and contamination."
+      "A middle aged woman complains of repeated hand washing and taking longer time than usual in the bathroom. She was distressed due to repeated thoughts of dirt and contamination.",
+      "What is your diagnosis?",
+      "Outline the management plan."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Outline the management plan.</li></ul>\n\n<p><b>Name of the diagnosis:</b> OCD. Diagnostic criteria:</p>\n<p>Please see above.</p>\n<p><b>Tretment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p><b>Name of the diagnosis:</b> OCD. Diagnostic criteria:</p>\n<p>Please see above.</p>\n<p><b>Tretment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0070",
      "q": [
-      "Mr K is referred by his dermatologist to psychiatric unit as his chapped hands were not improving with adequate management due to his practice of excessive washing of hands."
+      "Mr K is referred by his dermatologist to psychiatric unit as his chapped hands were not improving with adequate management due to his practice of excessive washing of hands.",
+      "How would you define such presenting problem?",
+      "What other symptoms you should look for? Briefly write the principle of management."
      ],
-     "a": "<ul><li>How would you define such presenting problem?</li><li>What other symptoms you should look for? Briefly write the principle of management.</li></ul>\n\n<p>Diagnosis of the presenting problem:</p>\n<p>Obsessive compulsive disorder.</p>\n<p><b>Others symptoms:</b></p>\n<ul><li>Features of anxiety disorder</li><li>Feature of major psychiatric disorder – Delusion, Hallucination</li><li><b>Alternative skin diagnosis Management:</b></li></ul>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis of the presenting problem:</p>\n<p>Obsessive compulsive disorder.</p>\n<p><b>Others symptoms:</b></p>\n<ul><li>Features of anxiety disorder</li><li>Feature of major psychiatric disorder – Delusion, Hallucination</li><li><b>Alternative skin diagnosis Management:</b></li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0071",
      "q": [
-      "Mr. K was referred for psychiatric evaluation of repeated checking of door handle. He spent so much time in checking that often he was late in his job."
+      "Mr. K was referred for psychiatric evaluation of repeated checking of door handle. He spent so much time in checking that often he was late in his job.",
+      "What is your immediate diagnosis?",
+      "Write the common presenting symptoms.",
+      "Outline its management."
      ],
-     "a": "<ul><li>What is your immediate diagnosis?</li><li>Write the common presenting symptoms.</li><li>Outline its management.</li></ul>\n\n<p>Immediate diagnosis:</p>\n<p>Obsessive compulsive disorder.</p>\n<p><b>Common presenting symptoms:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Immediate diagnosis:</p>\n<p>Obsessive compulsive disorder.</p>\n<p><b>Common presenting symptoms:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -841,7 +905,7 @@
      "q": [
       "A middle aged female presented at psychiatry OPD with complaints of frequent hand washing. How will you manage her?"
      ],
-     "a": "<p>Clinical diagnosis: Obsessive compulsive disorder.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis: Obsessive compulsive disorder.</p>\n<p><b>Management:</b> <a data-see=\"p2-c24-0069\" href=\"#\">See the answer: A middle aged woman complains of repeated hand washing and taking longer time t…</a></p>",
      "tags": [
       "DU",
       "14Ju"
@@ -851,27 +915,35 @@
     {
      "id": "p2-c24-0073",
      "q": [
-      "A 24 years old man has severely chapped hands due to repeated hand washing."
+      "A 24 years old man has severely chapped hands due to repeated hand washing.",
+      "What is your diagnosis? How can you explain his behavior?",
+      "How would you manage such a case?"
      ],
-     "a": "<ul><li>What is your diagnosis? How can you explain his behavior?</li><li>How would you manage such a case?</li></ul>\n\n<p>Diagnosis: Obsessive-compulsive disorder (OCD).</p>\n<p><b>Explanation of his behavior:</b></p>\n<p>There is an obsession in his mind that his hand is always dirty and this thinking comes spontaneously and cannot remove. In response to this obsession he repeatedly washes his hand to overcome the anxiety.</p>\n<p><b>Management:</b></p>\n<ul><li><b>Psychological and behavioral therapy:</b></li><li>✓ Specific behavioral intervention.</li><li>Cognitive behavioural therapy (CBT).</li><li><b>Pharmacotherapy:</b></li></ul>\n<p>OCD usually responds to antidepressant drugs.</p>\n<p>SSRI is treatment of choice.</p>",
+     "a": "<p>Diagnosis: Obsessive-compulsive disorder (OCD).</p>\n<p><b>Explanation of his behavior:</b></p>\n<p>There is an obsession in his mind that his hand is always dirty and this thinking comes spontaneously and cannot remove. In response to this obsession he repeatedly washes his hand to overcome the anxiety.</p>\n<p><b>Management:</b></p>\n<ul><li><b>Psychological and behavioral therapy:</b></li><li>✓ Specific behavioral intervention.</li><li>Cognitive behavioural therapy (CBT).</li><li><b>Pharmacotherapy:</b></li></ul>\n<p>OCD usually responds to antidepressant drugs.</p>\n<p>SSRI is treatment of choice.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0074",
      "q": [
-      "A 25 years married female presented to you with the complaints of repeated hand washing and checking rituals."
+      "A 25 years married female presented to you with the complaints of repeated hand washing and checking rituals.",
+      "What is your probable diagnosis?",
+      "What other symptoms of this disorder?",
+      "How will you treat her?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>What other symptoms of this disorder?</li><li>How will you treat her?</li></ul>\n\n<p>Probable diagnosis: Obsessive compulsive disorder Other symptoms: Please see above Treatment: Please see above</p>",
+     "a": "<p>Probable diagnosis: Obsessive compulsive disorder Other symptoms: <a data-see=\"p2-c24-0060\" href=\"#\">See the answer: Write short note on: Obsessive compulsive disorder.</a>Treatment: <a data-see=\"p2-c24-0060\" href=\"#\">See the answer: Write short note on: Obsessive compulsive disorder.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0075",
      "q": [
-      "A 28 years old taxi driver is chronically consumed by repeated intrusive thoughts of having accidentally run over a pedestrian. Although he tries to convince himself that his worries are silly and resist the thoughts. Despite that his anxiety continues to mount until he drives back to the scene of the accident repeatedly and proves to himself that nobody lies hurt in the street."
+      "A 28 years old taxi driver is chronically consumed by repeated intrusive thoughts of having accidentally run over a pedestrian. Although he tries to convince himself that his worries are silly and resist the thoughts. Despite that his anxiety continues to mount until he drives back to the scene of the accident repeatedly and proves to himself that nobody lies hurt in the street.",
+      "What is your psychiatric diagnosis?",
+      "How will you manage this case?",
+      "Mention two common types of obsessive rituals."
      ],
-     "a": "<ul><li>What is your psychiatric diagnosis?</li><li>How will you manage this case?</li><li>Mention two common types of obsessive rituals.</li></ul>\n\n<p>Psychiatric diagnosis: Obsessive-compulsive disorder.</p>\n<p><b>Management:</b> Please see above.</p>\n<p><b>Two common obsessive rituals:</b></p>\n<ul><li>Repeated hand washing</li><li>Repeated checking Mood disorders / Affective disorders</li></ul>",
+     "a": "<p>Psychiatric diagnosis: Obsessive-compulsive disorder.</p>\n<p><b>Management:</b> <a data-see=\"p2-c24-0071\" href=\"#\">See the answer: Mr. K was referred for psychiatric evaluation of repeated checking of door hand…</a></p>\n<p><b>Two common obsessive rituals:</b></p>\n<ul><li>Repeated hand washing</li><li>Repeated checking Mood disorders / Affective disorders</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1066,14 +1138,15 @@
      "q": [
       "Write different classes of anti-depressive drugs along with their side effect."
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p>Side effects of commonly used antidepressants:</p>\n<p><b>Tricyclic antidepressants (TCAs):</b></p>\n<ul><li>Postural hypotension.</li><li>Anticholinergic effects.</li><li>Lowering of the seizure threshold.</li><li>Cardiotoxicity.</li></ul>\n<p><b>Selective serotonin reuptake inhibitors (SSRIs):</b></p>\n<ul><li>Headache.</li><li>Nausea.</li><li>Anorexia.</li><li>Sexual dysfunction.</li><li>Cardiotoxicity.</li><li>Sedation.</li><li>Anticholinergic effects.</li></ul>",
      "tags": [
       "DU",
       "24M"
      ],
      "topics": [
       "P2-depression"
-     ]
+     ],
+     "see": "p2-c24-0088"
     },
     {
      "id": "p2-c24-0090",
@@ -1104,7 +1177,7 @@
      "q": [
       "Write short note on: Tricyclic antidepressants."
      ],
-     "a": "<p>Drugs under TCAs: Please see above.</p>\n<p><b>Indications:</b> Please see above.</p>\n<p><b>Adverse effects:</b> Please see above.</p>",
+     "a": "<p>Drugs under TCAs: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Indications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Adverse effects:</b> <a data-see=\"p2-c24-0088\" href=\"#\">See the answer: Name 3 antidepressant drugs with their side effects.</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1115,7 +1188,7 @@
      "q": [
       "Write short note on: Selective serotonin re-uptake inhibitors (SSRIs)."
      ],
-     "a": "<p>Drugs under SSRIs: Please see above.</p>\n<p><b>Indications:</b> Please see above.</p>\n<p><b>Adverse effects:</b> Please see above.</p>\n<p><b>Advantageous in clinical practice:</b> Because -</p>\n<ul><li>Less cardiotoxic than TCAs.</li><li>Less sedative than TCAs.</li><li>Fewer anticholinergic effects than TCAs.</li></ul>",
+     "a": "<p>Drugs under SSRIs: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Indications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Adverse effects:</b> <a data-see=\"p2-c24-0088\" href=\"#\">See the answer: Name 3 antidepressant drugs with their side effects.</a></p>\n<p><b>Advantageous in clinical practice:</b> Because -</p>\n<ul><li>Less cardiotoxic than TCAs.</li><li>Less sedative than TCAs.</li><li>Fewer anticholinergic effects than TCAs.</li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1124,9 +1197,12 @@
     {
      "id": "p2-c24-0094",
      "q": [
-      "A 55-year-old woman presents in the psychiatry outpatient department with lack of interest, reduced self-esteem, suicidal thinking, disturbed sleep and loss of enjoyment for 3 months. Routine investigations revealed Hb%- 12.5 gm/dl, total WBC - 5000/cmm with normal differentials, ESR - 15 mm in the first hour, random plasma glucose - 5 mmol/l, serum creatinine - 0.9mg/dl and a normal chest x-ray."
+      "A 55-year-old woman presents in the psychiatry outpatient department with lack of interest, reduced self-esteem, suicidal thinking, disturbed sleep and loss of enjoyment for 3 months. Routine investigations revealed Hb%- 12.5 gm/dl, total WBC - 5000/cmm with normal differentials, ESR - 15 mm in the first hour, random plasma glucose - 5 mmol/l, serum creatinine - 0.9mg/dl and a normal chest x-ray.",
+      "What is the most likely diagnosis?",
+      "Mention other differential diagnoses.",
+      "How would you treat her?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention other differential diagnoses.</li><li>How would you treat her?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Depression.</li><li><b>D/D:</b><ul><li>Hypothyroidism</li><li>Cushing syndrome</li><li>Cerebral tumor</li></ul></li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Depression.</li><li><b>D/D:</b><ul><li>Hypothyroidism</li><li>Cushing syndrome</li><li>Cerebral tumor</li></ul></li><li><b>Treatment:</b> <a data-see=\"p2-c24-0051\" href=\"#\">See the answer: A 19 years old student of MBBS attended the psychiatry OPD with the complaints…</a></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -1138,9 +1214,12 @@
     {
      "id": "p2-c24-0095",
      "q": [
-      "A 32 year-old unmarried man, lives with his mother and brother in semi-urban area. He had no close friends since early life. When he entered college, he became shaky during speaking to strangers, classmates and friends."
+      "A 32 year-old unmarried man, lives with his mother and brother in semi-urban area. He had no close friends since early life. When he entered college, he became shaky during speaking to strangers, classmates and friends.",
+      "What is your provisional diagnosis?",
+      "Name two other disorder of this category.",
+      "Write the management of this disorder mentioned in the vignette."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name two other disorder of this category.</li><li>Write the management of this disorder mentioned in the vignette.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Depressive disorder.</p>\n<p><b>Two other disorder:</b></p>\n<ul><li>Hypothyroidism</li><li><b>Cerebral tumor Management:</b></li></ul>\n<p>Please see the treatment of depression.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Depressive disorder.</p>\n<p><b>Two other disorder:</b></p>\n<ul><li>Hypothyroidism</li><li><b>Cerebral tumor Management:</b></li></ul>\n<p>Please see the treatment of depression.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1149,9 +1228,12 @@
     {
      "id": "p2-c24-0096",
      "q": [
-      "A 35 year-old lady presented with low mood, lack of interest, constipation, fatigue and sleep disturbance for last 2 months."
+      "A 35 year-old lady presented with low mood, lack of interest, constipation, fatigue and sleep disturbance for last 2 months.",
+      "What is your probable diagnosis?",
+      "Mention 3 differential diagnoses.",
+      "How can you treat such a case? What may be the risk of this patient?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Mention 3 differential diagnoses.</li><li>How can you treat such a case? What may be the risk of this patient?</li></ul>\n\n<p>Probable diagnosis:</p>\n<p>Depressive disorder.</p>\n<p>3 differential diagnoses:</p>\n<ul><li>Hypothyroidism</li><li>Cushing syndrome</li><li><b>Cerebral tumor Treatment:</b></li></ul>\n<p>Please see above.</p>\n<p><b>Risk of this patient:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable diagnosis:</p>\n<p>Depressive disorder.</p>\n<p>3 differential diagnoses:</p>\n<ul><li>Hypothyroidism</li><li>Cushing syndrome</li><li><b>Cerebral tumor Treatment:</b></li></ul>\n<p>Please see above.</p>\n<p><b>Risk of this patient:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1160,9 +1242,11 @@
     {
      "id": "p2-c24-0097",
      "q": [
-      "A 35 year old housewife admitted in hospital after trying to commit suicide. She was feeling sad and had sleep disturbance for three weeks."
+      "A 35 year old housewife admitted in hospital after trying to commit suicide. She was feeling sad and had sleep disturbance for three weeks.",
+      "What are the differential diagnoses?",
+      "Write the diagnostic criteria of the provisional diagnosis."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Write the diagnostic criteria of the provisional diagnosis.</li></ul>\n\n<p>Differential diagnoses:</p>\n<ul><li>Major depressive disorder</li><li>Schizophrenia</li><li>Bipolar disorder Diagnostic criteria of the provisional diagnosis:</li></ul>\n<p>My provisional diagnosis is major depressive disorder. Please see above diagnostic criteria.</p>",
+     "a": "<p>Differential diagnoses:</p>\n<ul><li>Major depressive disorder</li><li>Schizophrenia</li><li>Bipolar disorder Diagnostic criteria of the provisional diagnosis:</li></ul>\n<p>My provisional diagnosis is major depressive disorder. <a data-see=\"p2-c24-0087\" href=\"#\">See the answer: How will you manage a case of depressive illness?</a>diagnostic criteria.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1171,9 +1255,13 @@
     {
      "id": "p2-c24-0098",
      "q": [
-      "A 30 year old lady presents with decreased sleep, feeling of worthlessness, lack of pleasure, slowness of her activities most of the time for 1 month."
+      "A 30 year old lady presents with decreased sleep, feeling of worthlessness, lack of pleasure, slowness of her activities most of the time for 1 month.",
+      "What is your most likely diagnosis?",
+      "Mention at least 3 differential diagnoses.",
+      "What investigations do you suggest?",
+      "Write down the principles of management for her."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Mention at least 3 differential diagnoses.</li><li>What investigations do you suggest?</li><li>Write down the principles of management for her.</li></ul>\n<p>Depressive disorder.</p>\n<p>3 differential diagnoses:</p>\n<ul><li>Hypothyroidism</li><li>Cushing syndrome</li><li><b>Cerebral tumor Investigations:</b><ul><li>S. FT3, S. FT4, TSH.</li><li>Serum cortisol level.</li><li>MRI of brain.</li></ul></li></ul>\n<p>Management: Please see above.</p>",
+     "a": "<p>Depressive disorder.</p>\n<p>3 differential diagnoses:</p>\n<ul><li>Hypothyroidism</li><li>Cushing syndrome</li><li><b>Cerebral tumor Investigations:</b><ul><li>S. FT3, S. FT4, TSH.</li><li>Serum cortisol level.</li><li>MRI of brain.</li></ul></li></ul>\n<p>Management: <a data-see=\"p2-c24-0095\" href=\"#\">See the answer: A 32 year-old unmarried man, lives with his mother and brother in semi-urban ar…</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1182,9 +1270,14 @@
     {
      "id": "p2-c24-0099",
      "q": [
-      "A 50 years old widow was brought to emergency department with attempted hanging. For the last two months she was increasingly tearful, had insomnia with inappropriate guilt for her husband's death."
+      "A 50 years old widow was brought to emergency department with attempted hanging. For the last two months she was increasingly tearful, had insomnia with inappropriate guilt for her husband's death.",
+      "What is the probable diagnosis?",
+      "Mention at least 2 differential diagnoses.",
+      "What immediate treatment will be appropriate for this patient?",
+      "Write down two common side effects of SSRI.",
+      "Mention the name of two atypical antidepressants."
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>Mention at least 2 differential diagnoses.</li><li>What immediate treatment will be appropriate for this patient?</li><li>Write down two common side effects of SSRI.</li><li>Mention the name of two atypical antidepressants.</li></ul>\n\n<p>Probable diagnosis: Depressive disorder.</p>\n<p>2 differential diagnosis:</p>\n<ul><li><b>Bipolar mood disorder ➢ Hypothyroidism Immediate treatment:</b> Anti-depressent 2 common side effect of SSRi:</li><li>Headache.</li><li>Nausea.a</li><li>Anorexia.</li><li>Sexual dysfunction</li><li>Cardiotoxicity.</li><li>Sedation.</li></ul>\n<p><b>Two atypical antidepressant:</b></p>\n<ul><li>Venlafaxine.</li><li>Mitrazapine.</li><li>Fluoxetine.</li></ul>",
+     "a": "<p>Probable diagnosis: Depressive disorder.</p>\n<p>2 differential diagnosis:</p>\n<ul><li><b>Bipolar mood disorder ➢ Hypothyroidism Immediate treatment:</b> Anti-depressent 2 common side effect of SSRi:</li><li>Headache.</li><li>Nausea.a</li><li>Anorexia.</li><li>Sexual dysfunction</li><li>Cardiotoxicity.</li><li>Sedation.</li></ul>\n<p><b>Two atypical antidepressant:</b></p>\n<ul><li>Venlafaxine.</li><li>Mitrazapine.</li><li>Fluoxetine.</li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1204,9 +1297,11 @@
     {
      "id": "p2-c24-0101",
      "q": [
-      "A 25 years old student Shibly, came to consult psychiatrist after failure to attend last examination for his depression, loss of interest, sleeplessness, avoidance tendency of friends gathering for four months."
+      "A 25 years old student Shibly, came to consult psychiatrist after failure to attend last examination for his depression, loss of interest, sleeplessness, avoidance tendency of friends gathering for four months.",
+      "What are the probable and differential diagnoses?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What are the probable and differential diagnoses?</li><li>How will you manage the case?</li></ul>\n<p>FOR ...</p>",
+     "a": "<p>FOR ...</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1215,9 +1310,11 @@
     {
      "id": "p2-c24-0102",
      "q": [
-      "A 25 years old Fahim, university student came to consult psychiatrist after failure to attend last term examination for his depression, loss of interest, sleeplessness, avoidance of attending friends gathering for 04 months."
+      "A 25 years old Fahim, university student came to consult psychiatrist after failure to attend last term examination for his depression, loss of interest, sleeplessness, avoidance of attending friends gathering for 04 months.",
+      "What is the probable and differential diagnosis?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is the probable and differential diagnosis?</li><li>How will you manage the case?</li></ul>\n\n<p>Probable diagnosis: Depressive disorder.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Bipolar mood disorder.</li></ul>\n<p>Organic depressive disorder:</p>\n<ul><li>Hypothyroidism</li><li><b>Cerebral tumour Management:</b> Please see above.</li></ul>",
+     "a": "<p>Probable diagnosis: Depressive disorder.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Bipolar mood disorder.</li></ul>\n<p>Organic depressive disorder:</p>\n<ul><li>Hypothyroidism</li><li><b>Cerebral tumour Management:</b> <a data-see=\"p2-c24-0187\" href=\"#\">See the answer: What are the psychiatric and cerebral consequences of alcohol misuse?</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1226,9 +1323,13 @@
     {
      "id": "p2-c24-0103",
      "q": [
-      "A lady of 34 years age presented with feeling of heaviness in her head, tearfulness, waking early, neglecting children, loss of appetite and libido for about months."
+      "A lady of 34 years age presented with feeling of heaviness in her head, tearfulness, waking early, neglecting children, loss of appetite and libido for about months.",
+      "What is the probable diagnosis? Mention the points in favour of your diagnosis.",
+      "Mention at least 2 differential diagnoses.",
+      "What investigations you will suggest?",
+      "What medications will you suggest for the patient?"
      ],
-     "a": "<ul><li>What is the probable diagnosis? Mention the points in favour of your diagnosis.</li><li>Mention at least 2 differential diagnoses.</li><li>What investigations you will suggest?</li><li>What medications will you suggest for the patient?</li></ul>\n\n<p>Probable diagnosis: Depressive disorder.</p>\n<p><b>Points in favour of your diagnosis:</b></p>\n<ul><li>Tearfulness ✓ Waking early ✓ Neglecting children ✓ Loss of appetite ✓ Loss of libido Differential diagnosis:</li><li>Bipolar mood disorder</li><li><b>Hypothyroidism Investigations:</b></li><li>CBC ✓ T3, T4 and TSH ✓ CT scan of brain ✓ TPHA form blood and CSF Medication:</li><li><b>Tricyclic antidepressant:</b> Amitriptyline.</li><li><b>Benzodiazepine:</b> Clonazepam.</li></ul>",
+     "a": "<p>Probable diagnosis: Depressive disorder.</p>\n<p><b>Points in favour of your diagnosis:</b></p>\n<ul><li>Tearfulness ✓ Waking early ✓ Neglecting children ✓ Loss of appetite ✓ Loss of libido Differential diagnosis:</li><li>Bipolar mood disorder</li><li><b>Hypothyroidism Investigations:</b></li><li>CBC ✓ T3, T4 and TSH ✓ CT scan of brain ✓ TPHA form blood and CSF Medication:</li><li><b>Tricyclic antidepressant:</b> Amitriptyline.</li><li><b>Benzodiazepine:</b> Clonazepam.</li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1237,9 +1338,11 @@
     {
      "id": "p2-c24-0104",
      "q": [
-      "A 42 years old man is suffering from depression."
+      "A 42 years old man is suffering from depression.",
+      "Mention 4 biological symptom you will look for.",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>Mention 4 biological symptom you will look for.</li><li>How will you manage him?</li></ul>\n\n<p>4 biological symptoms of depression: Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>4 biological symptoms of depression: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1250,7 +1353,7 @@
      "q": [
       "A 30 years male presented with lack of interest in any activities, constipation, fatigue and sleep disturbance for last 2 months."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Tell us three important differential diagnoses.</li><li>How can you treat such a case?</li><li>What may be the risk of this patient?</li></ul>\n\n<p>Probable diagnosis:</p>\n<p><b>Depressive disorder Three differential diagnosis:</b></p>\n<ul><li>Bipolar mood disorder</li><li>Hypothyroidism</li><li><b>Hyperparathyroidism Treatment:</b> Please see above.</li></ul>\n<p><b>Risk:</b> Increased risk of suicide.</p>",
+     "a": "<ul><li>What is your probable diagnosis?</li><li>Tell us three important differential diagnoses.</li><li>How can you treat such a case?</li><li>What may be the risk of this patient?</li></ul>\n\n<p>Probable diagnosis:</p>\n<p><b>Depressive disorder Three differential diagnosis:</b></p>\n<ul><li>Bipolar mood disorder</li><li>Hypothyroidism</li><li><b>Hyperparathyroidism Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p><b>Risk:</b> Increased risk of suicide.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1259,9 +1362,13 @@
     {
      "id": "p2-c24-0106",
      "q": [
-      "A 35 year old lady attended psychiatry OPD with lack of pleasure, irritability, hopelessness, insomnia and remain lethargic most of the time for last 3 weeks and fail to maintain her daily household activities satisfactorily."
+      "A 35 year old lady attended psychiatry OPD with lack of pleasure, irritability, hopelessness, insomnia and remain lethargic most of the time for last 3 weeks and fail to maintain her daily household activities satisfactorily.",
+      "What is your diagnosis?",
+      "Mention the D/D?",
+      "Write down the treatment plan.",
+      "What will be the prognosis?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Mention the D/D?</li><li>Write down the treatment plan.</li><li>What will be the prognosis?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Depressive disorder.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Bipolar mood disorder</li><li>Hypothyroidism</li><li>Cushing syndrome</li><li><b>Early parkinsonism Treatment plan:</b> Please see above.</li></ul>\n<p><b>Prognosis / outcome of depression:</b></p>\n<ul><li>Over 50% of people who have had one depressive episode and over 90% of people who have had three or more episodes will have another.</li><li>The risk of suicide in an individual who has had a depressive disorder is ten times greater than in the general population.</li></ul>",
+     "a": "<p>Diagnosis:</p>\n<p>Depressive disorder.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Bipolar mood disorder</li><li>Hypothyroidism</li><li>Cushing syndrome</li><li><b>Early parkinsonism Treatment plan:</b> <a data-see=\"p2-c24-0140\" href=\"#\">See the answer: What are the steps of management of anti-psychotic induced parkinsonism?</a></li></ul>\n<p><b>Prognosis / outcome of depression:</b></p>\n<ul><li>Over 50% of people who have had one depressive episode and over 90% of people who have had three or more episodes will have another.</li><li>The risk of suicide in an individual who has had a depressive disorder is ten times greater than in the general population.</li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1270,9 +1377,13 @@
     {
      "id": "p2-c24-0107",
      "q": [
-      "A 30 year old lady attended psychiatry OPD with the complaints of insomnia, feeling of worthlessness, lack of pleasure, excessive slowness of most of the time for last 1 month and fails to maintain her daily household activities satisfactorily."
+      "A 30 year old lady attended psychiatry OPD with the complaints of insomnia, feeling of worthlessness, lack of pleasure, excessive slowness of most of the time for last 1 month and fails to maintain her daily household activities satisfactorily.",
+      "What is the probable diagnosis?",
+      "Mention at least 3 differential diagnoses?",
+      "What investigations do you suggest?",
+      "Write down the principle of management."
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>Mention at least 3 differential diagnoses?</li><li>What investigations do you suggest?</li><li>Write down the principle of management.</li></ul>\n\n<p>Probable diagnosis: Depressive disorder.</p>\n<p>3 differential diagnoses:</p>\n<ul><li>Bipolar mood disorder</li><li>Hypothyroidism</li><li>Neurosyphilis</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Diagnosis of depressive disorder is mainly clinical.</li><li>Investigations are usually done to detect organic cause of depression.</li><li><b>Thyroid profile:</b> T3, T4, TSH.</li><li>CT scan of brain.</li><li>TPHA in blood and CSF.</li></ul>\n<p><b>Principle of management:</b> Please see above.</p>",
+     "a": "<p>Probable diagnosis: Depressive disorder.</p>\n<p>3 differential diagnoses:</p>\n<ul><li>Bipolar mood disorder</li><li>Hypothyroidism</li><li>Neurosyphilis</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Diagnosis of depressive disorder is mainly clinical.</li><li>Investigations are usually done to detect organic cause of depression.</li><li><b>Thyroid profile:</b> T3, T4, TSH.</li><li>CT scan of brain.</li><li>TPHA in blood and CSF.</li></ul>\n<p><b>Principle of management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1292,9 +1403,13 @@
     {
      "id": "p2-c24-0109",
      "q": [
-      "A 70 years old ex principal of a college was brought to the chamber of a psychiatrist with the complaints of increasing sad, tearful, insomniac and inappropriate guilt for his past misdeed. He also has intense death wish."
+      "A 70 years old ex principal of a college was brought to the chamber of a psychiatrist with the complaints of increasing sad, tearful, insomniac and inappropriate guilt for his past misdeed. He also has intense death wish.",
+      "What is your provisional diagnosis?",
+      "What immediate treatment you will suggest for any patient of this sort of disorder with suicidal attempt and persistent suicidal thought?",
+      "Write down the name of four most appropriate psychotropic to treat his illness.",
+      "If this patient subsequently develops Mania than what will be tha longitudinal diagnosis?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What immediate treatment you will suggest for any patient of this sort of disorder with suicidal attempt and persistent suicidal thought?</li><li>Write down the name of four most appropriate psychotropic to treat his illness.</li><li>If this patient subsequently develops Mania than what will be tha longitudinal diagnosis?</li></ul>\n\n<p>Provisional diagnosis: Major depressive disorder.</p>\n<p><b>Immediate treatment:</b></p>\n<p>Electroconvulsive therapy.</p>\n<p><b>Four most appropriate treatment:</b></p>\n<p>Please see above.</p>\n<p><b>Longitudinal diagnosis:</b></p>\n<p>Bipolar mood disorder.</p>",
+     "a": "<p>Provisional diagnosis: Major depressive disorder.</p>\n<p><b>Immediate treatment:</b></p>\n<p>Electroconvulsive therapy.</p>\n<p><b>Four most appropriate treatment:</b></p>\n<p>Please see above.</p>\n<p><b>Longitudinal diagnosis:</b></p>\n<p>Bipolar mood disorder.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1303,9 +1418,14 @@
     {
      "id": "p2-c24-0110",
      "q": [
-      "A 55 years old widow was brought to the emergency department with attempted hanging. For the last one month she was increasingly sad, tearful, insomnic with inappropriate guilt for her husband's death."
+      "A 55 years old widow was brought to the emergency department with attempted hanging. For the last one month she was increasingly sad, tearful, insomnic with inappropriate guilt for her husband's death.",
+      "What is your provisional diagnosis?",
+      "Mention two differential diagnoses.",
+      "What immediate treatment will be appropriate for this case?",
+      "Mention two common side effects of SSRI.",
+      "Mention the name of two atypical antidepressants."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention two differential diagnoses.</li><li>What immediate treatment will be appropriate for this case?</li><li>Mention two common side effects of SSRI.</li><li>Mention the name of two atypical antidepressants.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Major depressive disorder.</p>\n<p><b>Two differential diagnoses:</b> Please see above.</p>\n<p><b>Immediate treatment:</b> Electroconvulsive therapy.</p>\n<p><b>Two common side effect of SSRI:</b> Please see above.</p>\n<p><b>Name of atypical antipsychotic:</b> Please see below.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Major depressive disorder.</p>\n<p><b>Two differential diagnoses:</b> <a data-see=\"p2-c24-0107\" href=\"#\">See the answer: A 30 year old lady attended psychiatry OPD with the complaints of insomnia, fee…</a></p>\n<p><b>Immediate treatment:</b> Electroconvulsive therapy.</p>\n<p><b>Two common side effect of SSRI:</b> <a data-see=\"p2-c24-0099\" href=\"#\">See the answer: A 50 years old widow was brought to emergency department with attempted hanging…</a></p>\n<p><b>Name of atypical antipsychotic:</b> <a data-see=\"p2-c24-0130\" href=\"#\">See the answer: Name 3 typical and 3 atypical antipsychotic drugs.</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1314,9 +1434,13 @@
     {
      "id": "p2-c24-0111",
      "q": [
-      "A 75 years old retired high official was brought to the chamber of a psychiatrist with the complaints of increasingly sad, tearful, insomnia with inappropriate guilt for his past misdeed. He also has intense death wish."
+      "A 75 years old retired high official was brought to the chamber of a psychiatrist with the complaints of increasingly sad, tearful, insomnia with inappropriate guilt for his past misdeed. He also has intense death wish.",
+      "What is your provisional diagnosis?",
+      "What immediate treatment you will suggest for any patient of this sort of disorder with suicidal attempts and persistent suicidal toughts.",
+      "Write down 4 alternative diagnosis of major depressive disorder.",
+      "Write down the management of Mania."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What immediate treatment you will suggest for any patient of this sort of disorder with suicidal attempts and persistent suicidal toughts.</li><li>Write down 4 alternative diagnosis of major depressive disorder.</li><li>Write down the management of Mania.</li></ul>\n\n<p>Provisional diagnosis: Major depressive disorder.</p>\n<p><b>Immediate treatment:</b> Electroconvulsive therapy.</p>\n<p><b>4 alternative diagnosis of major depressive disorder:</b></p>\n<ul><li>Bipolar mood disorder</li><li>Schizophrenia (negative symptoms)</li><li>Hypothyroidism</li><li>Neurosyphilis</li></ul>\n<p><b>Management of mania:</b> Please see below.</p>",
+     "a": "<p>Provisional diagnosis: Major depressive disorder.</p>\n<p><b>Immediate treatment:</b> Electroconvulsive therapy.</p>\n<p><b>4 alternative diagnosis of major depressive disorder:</b></p>\n<ul><li>Bipolar mood disorder</li><li>Schizophrenia (negative symptoms)</li><li>Hypothyroidism</li><li>Neurosyphilis</li></ul>\n<p><b>Management of mania:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1325,9 +1449,12 @@
     {
      "id": "p2-c24-0112",
      "q": [
-      "A 40 years old housewife attended in psychiatry OPD with lack of pleasure, irritability, hopelessness and insomnia. She remains lethargic most of the time for last 3 weeks and failed to maintain her daily household activities satisfactorily."
+      "A 40 years old housewife attended in psychiatry OPD with lack of pleasure, irritability, hopelessness and insomnia. She remains lethargic most of the time for last 3 weeks and failed to maintain her daily household activities satisfactorily.",
+      "What are the MSE findings you search for to reach a diagnosis?",
+      "Mention your diagnosis.’",
+      "Mention pharmacological and psychological treatment options for this lady."
      ],
-     "a": "<ul><li>What are the MSE findings you search for to reach a diagnosis?</li><li>Mention your diagnosis.’</li><li>Mention pharmacological and psychological treatment options for this lady.</li></ul>\n\n<p>MSE findings: Please see above.</p>\n<p><b>Diagnosis:</b> Depressive disorder.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>MSE findings: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Diagnosis:</b> Depressive disorder.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c24-0111\" href=\"#\">See the answer: A 75 years old retired high official was brought to the chamber of a psychiatri…</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1336,9 +1463,11 @@
     {
      "id": "p2-c24-0113",
      "q": [
-      "On the first day of your internship you were assigned to do a psychiatric assessment of a patient with depressed mood."
+      "On the first day of your internship you were assigned to do a psychiatric assessment of a patient with depressed mood.",
+      "What inquiry would you carry out in such case?",
+      "How to assess the severity of suicidal intent?"
      ],
-     "a": "<ul><li>What inquiry would you carry out in such case?</li><li>How to assess the severity of suicidal intent?</li></ul>\n\n<p>Inquiry about depressed mood: Please see above.</p>\n<p><b>Risk / Assessment of severity of suicide:</b> Please see above risk of suicide.</p>",
+     "a": "<p>Inquiry about depressed mood: <a data-see=\"p2-c24-0126\" href=\"#\">See the answer: After rescued from attempted hanging a 48 years old man was admitted to the psy…</a></p>\n<p><b>Risk / Assessment of severity of suicide:</b> <a data-see=\"p2-c24-0086\" href=\"#\">See the answer: \"Depression has relation with suicide\" communicates this message highlighting t…</a>risk of suicide.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1347,9 +1476,11 @@
     {
      "id": "p2-c24-0114",
      "q": [
-      "An 18 years old male patient was brought to psychiatry out patient department by his parents with history of attempted suicide."
+      "An 18 years old male patient was brought to psychiatry out patient department by his parents with history of attempted suicide.",
+      "What are the possible causes?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What are the possible causes?</li><li>How will you manage this patient?</li></ul>\n\n<p>Possible causes of suicide: Please see above – Risk factors for suicide.</p>\n<p><b>Management:</b></p>\n<ul><li>Identify risk factor for suicide and manage accordingly.</li><li>Psychiatric admission is necessary if suicidal tendency persist.</li><li>Electro-convulsive therapy in severe case.</li><li>Antidepressant in depression.</li><li>Social support.</li></ul>",
+     "a": "<p>Possible causes of suicide: <a data-see=\"p2-c24-0086\" href=\"#\">See the answer: \"Depression has relation with suicide\" communicates this message highlighting t…</a>– Risk factors for suicide.</p>\n<p><b>Management:</b></p>\n<ul><li>Identify risk factor for suicide and manage accordingly.</li><li>Psychiatric admission is necessary if suicidal tendency persist.</li><li>Electro-convulsive therapy in severe case.</li><li>Antidepressant in depression.</li><li>Social support.</li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1360,7 +1491,7 @@
      "q": [
       "A middle aged man with diabetes mellitus is also having depressive disorder came to you."
      ],
-     "a": "<ul><li>What symptoms you would look for?</li><li>Tale your care plan.</li></ul>\n\n<p>Symptoms: Please see above.</p>\n<p><b>Care plan:</b></p>\n<p>Management of diabetes</p>\n<ul><li>Lifestyle changes along with dietary management</li><li>Appropriate drug</li></ul>\n<p><b>Management of depression:</b> Please see above- Management of depression.</p>",
+     "a": "<ul><li>What symptoms you would look for?</li><li>Tale your care plan.</li></ul>\n\n<p>Symptoms: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Care plan:</b></p>\n<p>Management of diabetes</p>\n<ul><li>Lifestyle changes along with dietary management</li><li>Appropriate drug</li></ul>\n<p><b>Management of depression:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>- Management of depression.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1371,7 +1502,7 @@
      "q": [
       "A middle aged woman with carcinoma breast came to you with depressive symptoms."
      ],
-     "a": "<ul><li>What other symptoms would you consider for diagnosis of a depressive disorder?</li><li>How will you treat her?</li></ul>\n\n<p>Other symptoms for diagnosis of depressive disorder: Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<ul><li>What other symptoms would you consider for diagnosis of a depressive disorder?</li><li>How will you treat her?</li></ul>\n\n<p>Other symptoms for diagnosis of depressive disorder: <a data-see=\"p2-c24-0100\" href=\"#\">See the answer: A young lady of 23 year presented with multiple physical symptoms in the medici…</a></p>\n<p><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1380,9 +1511,11 @@
     {
      "id": "p2-c24-0117",
      "q": [
-      "A 50 years old man brought in psychiatry OPD for low mood, lack of interest in all activities, feeling of worthlessness for last 1 month. He had sleep disturbance, loss of appetite and memory impairment."
+      "A 50 years old man brought in psychiatry OPD for low mood, lack of interest in all activities, feeling of worthlessness for last 1 month. He had sleep disturbance, loss of appetite and memory impairment.",
+      "What is your clinical diagnosis?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you treat the case?</li></ul>\n\n<p>Clinical diagnosis: Major depressive illness.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis: Major depressive illness.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c24-0112\" href=\"#\">See the answer: A 40 years old housewife attended in psychiatry OPD with lack of pleasure, irri…</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1391,9 +1524,14 @@
     {
      "id": "p2-c24-0118",
      "q": [
-      "A 55 years old widow was brought to emergency department with attempted hanging. For the last one month she was increasingly sad, tearful, and insomnic with inappropriate guilt for her husband's death."
+      "A 55 years old widow was brought to emergency department with attempted hanging. For the last one month she was increasingly sad, tearful, and insomnic with inappropriate guilt for her husband's death.",
+      "What is your provisional diagnosis?",
+      "Mention two differential diagnoses.",
+      "What immediate treatment will be appropriate for this case?",
+      "Mention two common side effect of SSRI.",
+      "Mention the name of two atypical antidepressants."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention two differential diagnoses.</li><li>What immediate treatment will be appropriate for this case?</li><li>Mention two common side effect of SSRI.</li><li>Mention the name of two atypical antidepressants.</li></ul>\n\n<p>Provisional diagnosis: Major depressive disorder.</p>\n<p><b>Two differential diagnoses:</b></p>\n<ul><li>Schizophrenia</li><li><b>Bipolar disorder Immediate treatment:</b></li><li>Immediate hospitalization</li><li>Antidepressant drug with antipsychotics</li><li><b>Electroconvulsive therapy (ECT) Two side effect of SSRI:</b> Please see above.</li></ul>\n<p><b>Two atypical antidepressants:</b></p>\n<ul><li>Mirtazapine</li><li>Trazodone MANIA &amp; BIPOLAR DISORDER</li></ul>",
+     "a": "<p>Provisional diagnosis: Major depressive disorder.</p>\n<p><b>Two differential diagnoses:</b></p>\n<ul><li>Schizophrenia</li><li><b>Bipolar disorder Immediate treatment:</b></li><li>Immediate hospitalization</li><li>Antidepressant drug with antipsychotics</li><li><b>Electroconvulsive therapy (ECT) Two side effect of SSRI:</b> <a data-see=\"p2-c24-0088\" href=\"#\">See the answer: Name 3 antidepressant drugs with their side effects.</a></li></ul>\n<p><b>Two atypical antidepressants:</b></p>\n<ul><li>Mirtazapine</li><li>Trazodone MANIA &amp; BIPOLAR DISORDER</li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1438,9 +1576,11 @@
     {
      "id": "p2-c24-0121",
      "q": [
-      "A 25 year-old man was trying to enter into the chief advisor's office and engaged in fighting with the security guards. On questioning he claimed that he is the newly appointed chief advisor and had a scheduled meeting with president of USA."
+      "A 25 year-old man was trying to enter into the chief advisor's office and engaged in fighting with the security guards. On questioning he claimed that he is the newly appointed chief advisor and had a scheduled meeting with president of USA.",
+      "Mention the diagnosis of his mental condition with types of episodes.",
+      "How will you treat this disorder?"
      ],
-     "a": "<ul><li>Mention the diagnosis of his mental condition with types of episodes.</li><li>How will you treat this disorder?</li></ul>\n\n<p>Diagnosis of his mental condition with types of episodes: Bipolar disorder in mania episode.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis of his mental condition with types of episodes: Bipolar disorder in mania episode.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c24-0111\" href=\"#\">See the answer: A 75 years old retired high official was brought to the chamber of a psychiatri…</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1449,9 +1589,11 @@
     {
      "id": "p2-c24-0122",
      "q": [
-      "A middle age man was brought to you after vocally abusive behavior with the cleaners in the street. He claimed to be the mayor of the city and planned to build green city and talking too much."
+      "A middle age man was brought to you after vocally abusive behavior with the cleaners in the street. He claimed to be the mayor of the city and planned to build green city and talking too much.",
+      "Name the diagnosis of this case with specific calss of drug required to treat.",
+      "After 6 months the nam presented with features of depression. How will you treat him?"
      ],
-     "a": "<ul><li>Name the diagnosis of this case with specific calss of drug required to treat.</li><li>After 6 months the nam presented with features of depression. How will you treat him?</li></ul>\n\n<p>Diagnosis: Mania.</p>\n<p><b>Specific class of drug:</b></p>\n<p>Mood stabilizer.</p>\n<p><b>Treatment:</b></p>\n<p>Please see the treatment of bipolar disorder.</p>",
+     "a": "<p>Diagnosis: Mania.</p>\n<p><b>Specific class of drug:</b></p>\n<p>Mood stabilizer.</p>\n<p><b>Treatment:</b></p>\n<p>Please see the treatment of bipolar disorder.</p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1460,9 +1602,11 @@
     {
      "id": "p2-c24-0123",
      "q": [
-      "A 30 years male presented with loss of interest in doing daily work, decreased sleep with early morning awakening and fatigue for 4 months."
+      "A 30 years male presented with loss of interest in doing daily work, decreased sleep with early morning awakening and fatigue for 4 months.",
+      "What is your diagnosis? What are the diagnostic features?",
+      "Write the classes of drugs to treat the conditions with example of each."
      ],
-     "a": "<ul><li>What is your diagnosis? What are the diagnostic features?</li><li>Write the classes of drugs to treat the conditions with example of each.</li></ul>\n\n<p>Diagnosis: Depressive disorder.</p>\n<p><b>Diagnostic features:</b> Please see above.</p>\n<p><b>Classes of drug with example:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Depressive disorder.</p>\n<p><b>Diagnostic features:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Classes of drug with example:</b> <a data-see=\"p2-c24-0087\" href=\"#\">See the answer: How will you manage a case of depressive illness?</a></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1471,20 +1615,29 @@
     {
      "id": "p2-c24-0124",
      "q": [
-      "A 45 years old street beggar was arrested by the police with the charge of demanding himself as a mayor of the city. While brought to the emergency it seems that, as if his thoughts were racing. He was agitated, jocular and expansive."
+      "A 45 years old street beggar was arrested by the police with the charge of demanding himself as a mayor of the city. While brought to the emergency it seems that, as if his thoughts were racing. He was agitated, jocular and expansive.",
+      "What may be likely diagnosis?",
+      "Mention two first line pharmacological agents to treat this case.",
+      "Mention the name of two commonly used antipsychotic to treat this case.",
+      "Mention five DSM diagnostic criteria of above mention vignette."
      ],
-     "a": "<ul><li>What may be likely diagnosis?</li><li>Mention two first line pharmacological agents to treat this case.</li><li>Mention the name of two commonly used antipsychotic to treat this case.</li><li>Mention five DSM diagnostic criteria of above mention vignette.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-depression"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0125",
      "q": [
-      "A 45 year old street beggar was arrested by the police with the charge of demanding himself as a mayor of the city. While brought to the emergency it seems that, as if his thoughts were racing. He was agitated, jocular and expansive."
+      "A 45 year old street beggar was arrested by the police with the charge of demanding himself as a mayor of the city. While brought to the emergency it seems that, as if his thoughts were racing. He was agitated, jocular and expansive.",
+      "What may be likely diagnosis?",
+      "Mention two first line pharmacological agents to treat this case.",
+      "Mention the name of two commonly used antipsychotic to treat this case?",
+      "Mention four DSM diagnostic criteria of above mentioned vignette."
      ],
-     "a": "<ul><li>What may be likely diagnosis?</li><li>Mention two first line pharmacological agents to treat this case.</li><li>Mention the name of two commonly used antipsychotic to treat this case?</li><li>Mention four DSM diagnostic criteria of above mentioned vignette.</li></ul>\n\n<p>Diagnosis: Mania.</p>\n<p><b>First line pharmacological agent to treat:</b></p>\n<ul><li>Lithium</li><li><b>Carbamazepine Two commonly used antipsychotic:</b></li><li>Haloperidol</li><li><b>Chlorpromazine DSM-IV diagnostic criteria:</b> Please see above.</li></ul>",
+     "a": "<p>Diagnosis: Mania.</p>\n<p><b>First line pharmacological agent to treat:</b></p>\n<ul><li>Lithium</li><li><b>Carbamazepine Two commonly used antipsychotic:</b></li><li>Haloperidol</li><li><b>Chlorpromazine DSM-IV diagnostic criteria:</b> <a data-see=\"p2-c24-0097\" href=\"#\">See the answer: A 35 year old housewife admitted in hospital after trying to commit suicide. Sh…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1493,9 +1646,13 @@
     {
      "id": "p2-c24-0126",
      "q": [
-      "After rescued from attempted hanging a 48 years old man was admitted to the psychiatry ward with depressed mood and hopelessness about his future. He had also past history of two manic attacks."
+      "After rescued from attempted hanging a 48 years old man was admitted to the psychiatry ward with depressed mood and hopelessness about his future. He had also past history of two manic attacks.",
+      "What is your provisional diagnosis?",
+      "What immediate treatment you will suggest for this patient?",
+      "Write down four alternative diagnosis of major depressive disorder.",
+      "Write down the management of mania."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What immediate treatment you will suggest for this patient?</li><li>Write down four alternative diagnosis of major depressive disorder.</li><li>Write down the management of mania.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Manic depressive episode.</p>\n<p><b>Immediate treatment:</b></p>\n<p>Electroconvulsive therapy.</p>\n<p><b>Four alternative diagnosis of major depressive episode:</b></p>\n<ul><li>Hypothyroidism</li><li>Hyperparathyroidism</li><li>Parkinsons’s disease</li><li><b>Cerebrovascular disease Management of mania:</b> Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Manic depressive episode.</p>\n<p><b>Immediate treatment:</b></p>\n<p>Electroconvulsive therapy.</p>\n<p><b>Four alternative diagnosis of major depressive episode:</b></p>\n<ul><li>Hypothyroidism</li><li>Hyperparathyroidism</li><li>Parkinsons’s disease</li><li><b>Cerebrovascular disease Management of mania:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1504,9 +1661,12 @@
     {
      "id": "p2-c24-0127",
      "q": [
-      "A 40 years old talkative shopkeeper demanding himself as “Minister” was brought to the emergency by his wife. He was elated, agitated, expansive and distractible."
+      "A 40 years old talkative shopkeeper demanding himself as “Minister” was brought to the emergency by his wife. He was elated, agitated, expansive and distractible.",
+      "What is your provisional diagnosis?",
+      "Name four differential diagnose.",
+      "Name two specific pharmacological agents usually used to treat this disorder."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name four differential diagnose.</li><li>Name two specific pharmacological agents usually used to treat this disorder.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Acute mania.</p>\n<p><b>Four differential diagnoses:</b></p>\n<ul><li>Schizoaffective disorder &gt; Acute psychosis due to any causes</li><li>Thyrotoxicosis</li><li>Brain tumour</li></ul>\n<p><b>Two pharmacological for treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Acute mania.</p>\n<p><b>Four differential diagnoses:</b></p>\n<ul><li>Schizoaffective disorder &gt; Acute psychosis due to any causes</li><li>Thyrotoxicosis</li><li>Brain tumour</li></ul>\n<p><b>Two pharmacological for treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-depression"
@@ -1599,7 +1759,7 @@
       "Name three typical and two atypical antipsychotic drugs with their side effects.",
       "Mention 3 common antipsychotic drugs with their side effects."
      ],
-     "a": "<p>3 common antipsychotic drug: Please see above.</p>\n<p><b>Side effect of antipsychotic:</b> Please see above.</p>",
+     "a": "<p>3 common antipsychotic drug: <a data-see=\"p2-c24-0133\" href=\"#\">See the answer: Name 3 antipsychotic drugs with one common side effect of each?</a></p>\n<p><b>Side effect of antipsychotic:</b> <a data-see=\"p2-c24-0133\" href=\"#\">See the answer: Name 3 antipsychotic drugs with one common side effect of each?</a></p>",
      "tags": [
       "DU",
       "16Ju"
@@ -1648,18 +1808,21 @@
     {
      "id": "p2-c24-0139",
      "q": [
-      "Your professor has asked to see a patient who is on antipsychotic medications and is complaining of side effects."
+      "Your professor has asked to see a patient who is on antipsychotic medications and is complaining of side effects.",
+      "What side effect you would look for?",
+      "How will you treat the patient?"
      ],
-     "a": "<ul><li>What side effect you would look for?</li><li>How will you treat the patient?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0140",
      "q": [
       "What are the steps of management of anti-psychotic induced parkinsonism?"
      ],
-     "a": "<p>Following side effect should be looked: Please see above.</p>\n<p><b>Treatment:</b></p>\n<ul><li>Withdrawal or reduction of the dose of drug.</li><li>Use of atypical antipsychotic over classical antipsychotic drug.</li><li>Prophylactic use of anti-cholinergic drug.</li></ul>\n\n<ul><li>Bipolar disorder.</li><li>Borderline personality disorder.</li><li>Schizoaffective disorder.</li></ul>\n<p><b>Mood stabilizing drugs:</b></p>\n<ul><li>Lithium.</li><li><b>Anticonvulsants:</b> Valproic acid, lamotrigine, carbamazepine.</li><li>Olanzapine.</li><li>Quetiapine.</li><li>Omega-3 fatty acids.</li></ul>",
+     "a": "<p>Following side effect should be looked: <a data-see=\"p2-c24-0133\" href=\"#\">See the answer: Name 3 antipsychotic drugs with one common side effect of each?</a></p>\n<p><b>Treatment:</b></p>\n<ul><li>Withdrawal or reduction of the dose of drug.</li><li>Use of atypical antipsychotic over classical antipsychotic drug.</li><li>Prophylactic use of anti-cholinergic drug.</li></ul>\n\n<ul><li>Bipolar disorder.</li><li>Borderline personality disorder.</li><li>Schizoaffective disorder.</li></ul>\n<p><b>Mood stabilizing drugs:</b></p>\n<ul><li>Lithium.</li><li><b>Anticonvulsants:</b> Valproic acid, lamotrigine, carbamazepine.</li><li>Olanzapine.</li><li>Quetiapine.</li><li>Omega-3 fatty acids.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1798,81 +1961,113 @@
     {
      "id": "p2-c24-0151",
      "q": [
-      "A 28-year-old, male, van driver was brought to you with the complaints of claiming himself as the future chairman of the locality for last 1 week. He is talking continuously and spending money unnecessarily. While he was forced not to do so, he became aggressive."
+      "A 28-year-old, male, van driver was brought to you with the complaints of claiming himself as the future chairman of the locality for last 1 week. He is talking continuously and spending money unnecessarily. While he was forced not to do so, he became aggressive.",
+      "What is the most possible diagnosis?",
+      "How will you evaluate the patient (diagnostic criteria)?",
+      "How would you manage the patient?"
      ],
-     "a": "<ul><li>What is the most possible diagnosis?</li><li>How will you evaluate the patient (diagnostic criteria)?</li><li>How would you manage the patient?</li></ul>\n\n<p>Diagnosis:</p>\n<p>Schizophrenia.</p>\n<p><b>Diagnostic criteria:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis:</p>\n<p>Schizophrenia.</p>\n<p><b>Diagnostic criteria:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0152",
      "q": [
-      "A 22 years male garment worker presented with low mood, marked apathy, social isolation and typically hear two female voices who are talking each other for him."
+      "A 22 years male garment worker presented with low mood, marked apathy, social isolation and typically hear two female voices who are talking each other for him.",
+      "What is your provisional diagnosis?",
+      "How will you treat this patient?",
+      "Name four common side effects of the drugs used for treating this condition."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you treat this patient?</li><li>Name four common side effects of the drugs used for treating this condition.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>Treatment:</b> Please see above.</p>\n<p><b>Four common side effects of antipsychotic drugs:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c24-0126\" href=\"#\">See the answer: After rescued from attempted hanging a 48 years old man was admitted to the psy…</a></p>\n<p><b>Four common side effects of antipsychotic drugs:</b> <a data-see=\"p2-c24-0141\" href=\"#\">See the answer: State the important side effects of – Lithium, carbamazepine &amp; sodium valproate.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0153",
      "q": [
-      "A 24 years old male is complaining of strange experience over the past year. The patient hears his own thought being spoken aloud, therefore other people can hear his thought as well."
+      "A 24 years old male is complaining of strange experience over the past year. The patient hears his own thought being spoken aloud, therefore other people can hear his thought as well.",
+      "What is your diagnosis?",
+      "What are the first ranked symptoms of this condition?",
+      "Which drugs are used for this disorder and what are the major side effects."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What are the first ranked symptoms of this condition?</li><li>Which drugs are used for this disorder and what are the major side effects.</li></ul>\n\n<p>Diagnosis: Schizophrenia.</p>\n<p><b>First ranked symptoms:</b> Please see above.</p>\n<p><b>Drug used with their side effects:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Schizophrenia.</p>\n<p><b>First ranked symptoms:</b> <a data-see=\"p2-c24-0146\" href=\"#\">See the answer: Mention Schneider’s first rank symptoms of acute schizophrenia.</a></p>\n<p><b>Drug used with their side effects:</b> <a data-see=\"p2-c24-0152\" href=\"#\">See the answer: A 22 years male garment worker presented with low mood, marked apathy, social i…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0154",
      "q": [
-      "For the last one year a 20-year old university student developed an abnormal belief, of being followed and kidnapped by some people. She also mentioned about hearing their voice discussing about the matter."
+      "For the last one year a 20-year old university student developed an abnormal belief, of being followed and kidnapped by some people. She also mentioned about hearing their voice discussing about the matter.",
+      "Mention your clinical diagnosis.",
+      "Mention two alternative diagnoses.",
+      "Mention two DSM V criteria of this disorder other than those mentioned in the above vignette.",
+      "Mention neurotransmitter abnormality will occur in this disorder.",
+      "Name two other delusions that may present in this disorder."
      ],
-     "a": "<ul><li>Mention your clinical diagnosis.</li><li>Mention two alternative diagnoses.</li><li>Mention two DSM V criteria of this disorder other than those mentioned in the above vignette.</li><li>Mention neurotransmitter abnormality will occur in this disorder.</li><li>Name two other delusions that may present in this disorder.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0155",
      "q": [
-      "An 18 years old male HSC examinee residing in a hostel developed an abnormal belief of being referred by his roommate as gay. He also mentioned that they destroyed his sexual arousal by amulets. He also hears several voices in favour of abnormal belief."
+      "An 18 years old male HSC examinee residing in a hostel developed an abnormal belief of being referred by his roommate as gay. He also mentioned that they destroyed his sexual arousal by amulets. He also hears several voices in favour of abnormal belief.",
+      "What is your clinical diagnosis?",
+      "Mention two alternative diagnoses.",
+      "Name another abnormal belief that may present in this sorts of patient other than that mention in the above vignette.",
+      "What neurotransmitter abnormality occurs in this disorder?",
+      "Mention two pharmacological agents frequently used to treat this disorder."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention two alternative diagnoses.</li><li>Name another abnormal belief that may present in this sorts of patient other than that mention in the above vignette.</li><li>What neurotransmitter abnormality occurs in this disorder?</li><li>Mention two pharmacological agents frequently used to treat this disorder.</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c24-0156",
      "q": [
-      "For the last 10 months a 25 years housewife developed an abnormal belief of being poisoned by other people. She also mentioned that they implanted a poisonous device within her stomach. She also hears voices, telling her that, she will die soon."
+      "For the last 10 months a 25 years housewife developed an abnormal belief of being poisoned by other people. She also mentioned that they implanted a poisonous device within her stomach. She also hears voices, telling her that, she will die soon.",
+      "What is your clinical diagnosis?",
+      "Mention two alternative diagnoses.",
+      "Mention two DSM-IV diagnostic criteria of this disorder other than those mentioned in above vignette.",
+      "What neurotransmitter abnormality occurs will occur in this disorder?",
+      "Name two other delusions that may be present in this disorder."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention two alternative diagnoses.</li><li>Mention two DSM-IV diagnostic criteria of this disorder other than those mentioned in above vignette.</li><li>What neurotransmitter abnormality occurs will occur in this disorder?</li><li>Name two other delusions that may be present in this disorder.</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Schizophrenia.</p>\n<p><b>Two alternative diagnosis:</b></p>\n<ul><li>Delusional disorder ➢ Schizoaffective disorder Two other DSM IV criteria:</li><li>Negative symptoms ➢ Catatonic behavior Neurotransmitter abnormality: Dopamine.</li></ul>\n<p><b>Two pharmacological agents:</b></p>\n<p>Please see above.</p>\n<p><b>Two other delusions:</b></p>\n<ul><li>Delusion about possession of thought (thought broadcasting).</li><li>Somatic delusion.</li></ul>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Schizophrenia.</p>\n<p><b>Two alternative diagnosis:</b></p>\n<ul><li>Delusional disorder ➢ Schizoaffective disorder Two other DSM IV criteria:</li><li>Negative symptoms ➢ Catatonic behavior Neurotransmitter abnormality: Dopamine.</li></ul>\n<p><b>Two pharmacological agents:</b></p>\n<p>Please see above.</p>\n<p><b>Two other delusions:</b></p>\n<ul><li>Delusion about possession of thought (thought broadcasting).</li><li>Somatic delusion.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0157",
      "q": [
-      "A school teacher suspects that her colleagues are conspiring against her. She also hears abusive voices. Symptoms are gradually increasing for 7 months."
+      "A school teacher suspects that her colleagues are conspiring against her. She also hears abusive voices. Symptoms are gradually increasing for 7 months.",
+      "Write the diagnosis with DMS 5 diagnostic criteria?",
+      "Classify anti-psychotic drugs with example."
      ],
-     "a": "<ul><li>Write the diagnosis with DMS 5 diagnostic criteria?</li><li>Classify anti-psychotic drugs with example.</li></ul>\n\n<p>Diagnosis: Schizophrenia.</p>\n<p>Please see above.</p>\n<p><b>Classification of anti-psychotic drugs:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Schizophrenia.</p>\n<p>Please see above.</p>\n<p><b>Classification of anti-psychotic drugs:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0158",
      "q": [
-      "A young man presented with complaints of hearing of voices, suspicious of his wife, poor self care and sudden aggressiveness for 1 month. His function was gradually deteriorating for 6 months."
+      "A young man presented with complaints of hearing of voices, suspicious of his wife, poor self care and sudden aggressiveness for 1 month. His function was gradually deteriorating for 6 months.",
+      "What is the diagnosis of this case?",
+      "Name 4 drugs what can be used to treat this condition."
      ],
-     "a": "<ul><li>What is the diagnosis of this case?</li><li>Name 4 drugs what can be used to treat this condition.</li></ul>\n\n<p>Diagnosis:</p>\n<p>Schizophrenia.</p>\n<p><b>4 drugs to treat this condition:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis:</p>\n<p>Schizophrenia.</p>\n<p><b>4 drugs to treat this condition:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0159",
      "q": [
-      "A 19 year old boy is referred to you by a local doctor suspecting that the boy might have schizophrenia and requires admission."
+      "A 19 year old boy is referred to you by a local doctor suspecting that the boy might have schizophrenia and requires admission.",
+      "What features would you seek to support this diagnosis?",
+      "How will you manage him?"
      ],
-     "a": "<ul><li>What features would you seek to support this diagnosis?</li><li>How will you manage him?</li></ul>\n\n<p>Features need to seek:</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Features need to seek:</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-schizophrenia"
@@ -1883,52 +2078,66 @@
      "q": [
       "A 22 years old lady came to psychiatric OPD with irrelevant talking, assaultive behaviour, lack of self care, hearing multiple voice talking to one another about her and sleepiness for last 7 months following accidental death of her only child."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention one differential diagnosis.</li><li>write the treatment options of such a case.</li><li>Evaluate the prognosis with points.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>One differential diagnosis:</b> Depressive disorder.</p>\n<p><b>Treatment options:</b> Please see above.</p>\n<p><b>Prognosis:</b> One third of the patient develop chronic, incapacitating schizophrenia, and the remainder largely recover after each episode but suffer relapse.</p>",
+     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention one differential diagnosis.</li><li>write the treatment options of such a case.</li><li>Evaluate the prognosis with points.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>One differential diagnosis:</b> Depressive disorder.</p>\n<p><b>Treatment options:</b> <a data-see=\"p2-c24-0112\" href=\"#\">See the answer: A 40 years old housewife attended in psychiatry OPD with lack of pleasure, irri…</a></p>\n<p><b>Prognosis:</b> One third of the patient develop chronic, incapacitating schizophrenia, and the remainder largely recover after each episode but suffer relapse.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0161",
      "q": [
-      "For the last three years 22 years old college student was increasingly withdrawn, with poor self-care. His caregivers saw him muttering with self with clinging the house members out of fearfulness of being killed."
+      "For the last three years 22 years old college student was increasingly withdrawn, with poor self-care. His caregivers saw him muttering with self with clinging the house members out of fearfulness of being killed.",
+      "What is your provisional diagnosis?",
+      "Write down the diagnosis if symptoms were for three month.",
+      "Mention four negative symptoms of schizophrenia.",
+      "Mention the name of one atypical antipsychotic with dose."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write down the diagnosis if symptoms were for three month.</li><li>Mention four negative symptoms of schizophrenia.</li><li>Mention the name of one atypical antipsychotic with dose.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Schizoaffective disorder.</p>\n<p><b>Diagnosis after 3 months:</b></p>\n<p>Schizophrenia.</p>\n<p><b>Four negative symptoms of schizophrenia:</b></p>\n<p>Please see above.</p>\n<p><b>One atypical antipsychotic with dose:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Schizoaffective disorder.</p>\n<p><b>Diagnosis after 3 months:</b></p>\n<p>Schizophrenia.</p>\n<p><b>Four negative symptoms of schizophrenia:</b></p>\n<p>Please see above.</p>\n<p><b>One atypical antipsychotic with dose:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0162",
      "q": [
-      "An 18 year old boy came to psychiatry OPD with irrelevant talking, lack of self care, assaultive behavior, and hears multiple voices calling his name. He also believes people are following him."
+      "An 18 year old boy came to psychiatry OPD with irrelevant talking, lack of self care, assaultive behavior, and hears multiple voices calling his name. He also believes people are following him.",
+      "What are the perceptual and thought disorders present in this case?",
+      "What is the possible diagnosis of this case?",
+      "Outline the management of this case."
      ],
-     "a": "<ul><li>What are the perceptual and thought disorders present in this case?</li><li>What is the possible diagnosis of this case?</li><li>Outline the management of this case.</li></ul>\n\n<p>Perceptual &amp; thought disorders:</p>\n<p>Delusional perception, passivity of thought.</p>\n<p><b>Diagnosis:</b></p>\n<p>Schizophrenia.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Perceptual &amp; thought disorders:</p>\n<p>Delusional perception, passivity of thought.</p>\n<p><b>Diagnosis:</b></p>\n<p>Schizophrenia.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0163",
      "q": [
-      "A 15 year-old boy has been brought by his father with the complaints, he believes that whatever he thinks are spread by news media e.g. newspaper anyway."
+      "A 15 year-old boy has been brought by his father with the complaints, he believes that whatever he thinks are spread by news media e.g. newspaper anyway.",
+      "What psychopathological phenomenon is this?",
+      "Mention 04 other symptoms/signs you expect in such a Case.",
+      "Name 04 drugs which can be used for such case. Mention common side effects of any one."
      ],
-     "a": "<ul><li>What psychopathological phenomenon is this?</li><li>Mention 04 other symptoms/signs you expect in such a Case.</li><li>Name 04 drugs which can be used for such case. Mention common side effects of any one.</li></ul>\n\n<ul><li>This is called throught broadcasting.</li><li><b>Four other symptoms / signs:</b> Please see above</li><li><b>Four drugs treatment:</b> Please see above</li><li><b>Side effects of antipsychotic:</b> Please see above</li></ul>",
+     "a": "<ul><li>This is called throught broadcasting.</li><li><b>Four other symptoms / signs:</b> <a data-see=\"p2-c24-0161\" href=\"#\">See the answer: For the last three years 22 years old college student was increasingly withdraw…</a></li><li><b>Four drugs treatment:</b> <a data-see=\"p2-c24-0036\" href=\"#\">See the answer: How will you manage anxiety disorder / anxiety neurosis?</a></li><li><b>Side effects of antipsychotic:</b> <a data-see=\"p2-c24-0135\" href=\"#\">See the answer: What are the extrapyramidal side effects of antipsychotic drug?</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0164",
      "q": [
-      "A young lady presented with false belief with absolute subjective certainty, but with no evidence."
+      "A young lady presented with false belief with absolute subjective certainty, but with no evidence.",
+      "How would you explain such condition of psychiatric perspective?",
+      "Name the common variants and correlate them with diagnosis of two psychiatric diagnoses."
      ],
-     "a": "<ul><li>How would you explain such condition of psychiatric perspective?</li><li>Name the common variants and correlate them with diagnosis of two psychiatric diagnoses.</li></ul>\n\n<p>This patient is having delusional thought.</p>\n<p><b>Common variants of delusion with psychiatric perspective:</b> Please see above.</p>",
+     "a": "<p>This patient is having delusional thought.</p>\n<p><b>Common variants of delusion with psychiatric perspective:</b> <a data-see=\"p2-c24-0075\" href=\"#\">See the answer: A 28 years old taxi driver is chronically consumed by repeated intrusive though…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0165",
      "q": [
-      "A 19 years old young remains withdrawn, isolated for last 03 months. He does not want to mix with others, hears voices commenting on his activities. He believes peoples are discussing behind about him."
+      "A 19 years old young remains withdrawn, isolated for last 03 months. He does not want to mix with others, hears voices commenting on his activities. He believes peoples are discussing behind about him.",
+      "What types of delusion and hallucination the individual have?",
+      "Write down the positive and negative symptoms of schizophrenia."
      ],
-     "a": "<ul><li>What types of delusion and hallucination the individual have?</li><li>Write down the positive and negative symptoms of schizophrenia.</li></ul>\n\n<ul><li><b>Type of delusion:</b> Delusion of Persecution.</li><li><b>Type of Hallucination:</b> Auditory hallucination.</li><li><b>Positive and negative symptoms of Schizophrenia:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Type of delusion:</b> Delusion of Persecution.</li><li><b>Type of Hallucination:</b> Auditory hallucination.</li><li><b>Positive and negative symptoms of Schizophrenia:</b> <a data-see=\"p2-c24-0161\" href=\"#\">See the answer: For the last three years 22 years old college student was increasingly withdraw…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-others-osteoporosis"
@@ -1948,9 +2157,13 @@
     {
      "id": "p2-c24-0167",
      "q": [
-      "A 22 years old rickshaw puller was arrested by the police with the charge of killing his passenger. On mental state examination he firmly told that, some outside alien forces control all his activities and he heard the voices demanding to kill the person, because he is satan."
+      "A 22 years old rickshaw puller was arrested by the police with the charge of killing his passenger. On mental state examination he firmly told that, some outside alien forces control all his activities and he heard the voices demanding to kill the person, because he is satan.",
+      "What is your provisional diagnosis?",
+      "Write down 2 diagnostic criteria of above vignette other than those mentioned above.",
+      "Mention 4 negative symptoms of schizophrenia.",
+      "Mention the name of one atypical antipsychotic with dose."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write down 2 diagnostic criteria of above vignette other than those mentioned above.</li><li>Mention 4 negative symptoms of schizophrenia.</li><li>Mention the name of one atypical antipsychotic with dose.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>2 diagnostic criteria:</b> Please see above.</p>\n<p><b>Negative symptoms:</b> Please see above.</p>\n<p><b>Atypical antipsychotic with dose:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>2 diagnostic criteria:</b> <a data-see=\"p2-c24-0157\" href=\"#\">See the answer: A school teacher suspects that her colleagues are conspiring against her. She a…</a></p>\n<p><b>Negative symptoms:</b> <a data-see=\"p2-c24-0165\" href=\"#\">See the answer: A 19 years old young remains withdrawn, isolated for last 03 months. He does no…</a></p>\n<p><b>Atypical antipsychotic with dose:</b> <a data-see=\"p2-c24-0161\" href=\"#\">See the answer: For the last three years 22 years old college student was increasingly withdraw…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -1972,7 +2185,7 @@
      "q": [
       "Your professor on grand round suspected a lady to be of catatonia."
      ],
-     "a": "<ul><li>What symptoms you would have in your checklist for the confirmation of the diagnosis?</li><li>How you are going to manage?</li></ul>\n\n<p>Symptoms of catatonia: Please see above Management:</p>\n<ul><li>General care – Nutritional, eye care, skin, bowel and bladder care.</li><li>Pharmacotherapy – benzodiazepine, carbamazepine, muscle relaxant, lithium carbonate <i>etc.</i></li><li>Electroconvulsive therapy.</li></ul>",
+     "a": "<ul><li>What symptoms you would have in your checklist for the confirmation of the diagnosis?</li><li>How you are going to manage?</li></ul>\n\n<p>Symptoms of catatonia: <a data-see=\"p2-c24-0168\" href=\"#\">See the answer: Mention four most common features of catatonia.</a>Management:</p>\n<ul><li>General care – Nutritional, eye care, skin, bowel and bladder care.</li><li>Pharmacotherapy – benzodiazepine, carbamazepine, muscle relaxant, lithium carbonate <i>etc.</i></li><li>Electroconvulsive therapy.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1981,7 +2194,7 @@
      "q": [
       "Write down the clinical features and treatment of paranoid schizophrenia."
      ],
-     "a": "<p>Clinical features of paranoid schizophrenia:</p>\n<ul><li><b>Age:</b> Usually after 40 years.</li><li><b>Sex:</b> Male &gt; Female.</li><li><b>Onset:</b> Insidious.</li><li>Prominent well systematized persecutory or grandiose delusion and hallucinations.</li><li>Delusional jealousy.</li><li>Mood and thought processes relatively spared.</li><li>Patient may appeal normal until his abnormal beliefs are uncovered.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Treatment of schizophrenia (Please see above).</li></ul>",
+     "a": "<p>Clinical features of paranoid schizophrenia:</p>\n<ul><li><b>Age:</b> Usually after 40 years.</li><li><b>Sex:</b> Male &gt; Female.</li><li><b>Onset:</b> Insidious.</li><li>Prominent well systematized persecutory or grandiose delusion and hallucinations.</li><li>Delusional jealousy.</li><li>Mood and thought processes relatively spared.</li><li>Patient may appeal normal until his abnormal beliefs are uncovered.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Treatment of schizophrenia <span class=\"see-miss\">(covered earlier in this chapter)</span>.</li></ul>",
      "tags": [],
      "topics": [
       "P2-schizophrenia"
@@ -2025,52 +2238,72 @@
      "q": [
       "A 22 years old lady came to psychiatric OPD with irrelevant talking, assaultive behaviour, lack of self care, hearing of multiple voices talking to one another about her and speechless for last 7 months following accidental death of her only child."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention one differential diagnosis.</li><li>Write the treatment option for such case.</li><li>Evaluate the prognosis with points.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>One differential diagnosis:</b> Post traumatic stress disorder.</p>\n<p><b>Treatment option:</b> Please see above.</p>\n<p><b>Evaluation:</b></p>\n<p>One third of the patient develop chronic, incapacitating schizophrenia, and the remainder largely recover after each episode but suffer relapse.</p>",
+     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention one differential diagnosis.</li><li>Write the treatment option for such case.</li><li>Evaluate the prognosis with points.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>One differential diagnosis:</b> Post traumatic stress disorder.</p>\n<p><b>Treatment option:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Evaluation:</b></p>\n<p>One third of the patient develop chronic, incapacitating schizophrenia, and the remainder largely recover after each episode but suffer relapse.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0175",
      "q": [
-      "A 22 years old shopkeeper was arrested by the police with the charge of killing his peer. On mental state examination he firmly told that, some outside alien forces control all his activities and he heard their voices demanding to kill the person, because he is satan."
+      "A 22 years old shopkeeper was arrested by the police with the charge of killing his peer. On mental state examination he firmly told that, some outside alien forces control all his activities and he heard their voices demanding to kill the person, because he is satan.",
+      "What is your provisional diagnosis?",
+      "Write down two diagnostic criteria of above vignette other than these mentioned."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write down two diagnostic criteria of above vignette other than these mentioned.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>Two other diagnostic criteria:</b></p>\n<ul><li>Auditory hallucination</li><li>Throught broadcasting</li></ul>",
+     "a": "<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>Two other diagnostic criteria:</b></p>\n<ul><li>Auditory hallucination</li><li>Throught broadcasting</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0176",
      "q": [
-      "A 16 years old SSC examinee residing in hostel developed an abnormal belief, of being poisoned by his roommate. He also mentioned that they destroyed his sexual arousal by amulets. He also hears several voices, in favour of his abnormal belief."
+      "A 16 years old SSC examinee residing in hostel developed an abnormal belief, of being poisoned by his roommate. He also mentioned that they destroyed his sexual arousal by amulets. He also hears several voices, in favour of his abnormal belief.",
+      "What is your clinical diagnosis?",
+      "Mention two alternative diagnoses.",
+      "Name one important delusion that weighs much in favour of the diagnosis other than that mentioned in the above vignette.",
+      "What neurotransmitter abnormality will occur in this disorder?",
+      "Name one pharmacological agent with dose frequently used to treat this disorder."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention two alternative diagnoses.</li><li>Name one important delusion that weighs much in favour of the diagnosis other than that mentioned in the above vignette.</li><li>What neurotransmitter abnormality will occur in this disorder?</li><li>Name one pharmacological agent with dose frequently used to treat this disorder.</li></ul>\n\n<p>Clinical diagnosis: Schizophrenia.</p>\n<p><b>Two alternative diagnoses:</b></p>\n<ul><li>Schizoaffective disorder</li><li>Delusional disorder Important delusion present in schizophrenia: Delusion of thought.</li></ul>\n<p><b>Neurotransmitter involved:</b> Dopamine.</p>\n<p><b>One pharmacological agent with dose:</b> Risperidone: 2 – 16 mg daily.</p>",
+     "a": "<p>Clinical diagnosis: Schizophrenia.</p>\n<p><b>Two alternative diagnoses:</b></p>\n<ul><li>Schizoaffective disorder</li><li>Delusional disorder Important delusion present in schizophrenia: Delusion of thought.</li></ul>\n<p><b>Neurotransmitter involved:</b> Dopamine.</p>\n<p><b>One pharmacological agent with dose:</b> Risperidone: 2 – 16 mg daily.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0177",
      "q": [
-      "A 25 years old male became violent on his father on several occasions. He heard multiple voices for few weeks which eventually ceased. Since then he sits up all night, mostly remains in the bed at day time, smokes continuously, eats very irregularly and keeps to himself as much as possible for about a year."
+      "A 25 years old male became violent on his father on several occasions. He heard multiple voices for few weeks which eventually ceased. Since then he sits up all night, mostly remains in the bed at day time, smokes continuously, eats very irregularly and keeps to himself as much as possible for about a year.",
+      "What is the probable diagnosis?",
+      "Write 2 differential diagnoses?",
+      "Enumerate the management of this patient.",
+      "What is possible outcome of this patient?"
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>Write 2 differential diagnoses?</li><li>Enumerate the management of this patient.</li><li>What is possible outcome of this patient?</li></ul>\n\n<p>Probable diagnosis: Schizophrenia.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Schizoaffective disorder</li><li><b>Delusional disorder Management:</b> Please see above Possible outcome:</li></ul>\n<p>One third of the patients develop chronic, incapacitating schizophrenia, and the remainder largely recover after each episode but suffer relapse.</p>",
+     "a": "<p>Probable diagnosis: Schizophrenia.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Schizoaffective disorder</li><li><b>Delusional disorder Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>Possible outcome:</li></ul>\n<p>One third of the patients develop chronic, incapacitating schizophrenia, and the remainder largely recover after each episode but suffer relapse.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0178",
      "q": [
-      "A 25 years university student started to behave in an increasingly odd way, he appeared angry and told his friend that he was being harm his brain with poisonous gas and take away his thoughts for last six months."
+      "A 25 years university student started to behave in an increasingly odd way, he appeared angry and told his friend that he was being harm his brain with poisonous gas and take away his thoughts for last six months.",
+      "What is your provisional diagnosis?",
+      "What is the treatment plan for above case?",
+      "What are the antidopaminergic side effects of antipsychotic drugs?",
+      "Write down the D/D of such case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What is the treatment plan for above case?</li><li>What are the antidopaminergic side effects of antipsychotic drugs?</li><li>Write down the D/D of such case.</li></ul>\n\n<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>Treatment plan:</b> Please see above.</p>\n<p><b>Antidopaminergic side effect of antipsychotic:</b></p>\n<ul><li>Parkinsonism ✓ Akathisia ✓ Acute dystonia ✓ Tardive dyskinesia ✓ Gynecomastia ✓ Galactorrhoea Differential diagnosis of this case:</li><li>Schizoaffective disorder</li><li>Delusional disorder</li></ul>",
+     "a": "<p>Provisional diagnosis: Schizophrenia.</p>\n<p><b>Treatment plan:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Antidopaminergic side effect of antipsychotic:</b></p>\n<ul><li>Parkinsonism ✓ Akathisia ✓ Acute dystonia ✓ Tardive dyskinesia ✓ Gynecomastia ✓ Galactorrhoea Differential diagnosis of this case:</li><li>Schizoaffective disorder</li><li>Delusional disorder</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0179",
      "q": [
-      "For the last 7 month, a 17 years college student developed an abnormal belief, of being control by alien forces from Mars by virtue of electromagnetic wave. He also mentioned that they implanted a receiving antenna within his brain. He also hears their voices, commanding him to kill a famous politician."
+      "For the last 7 month, a 17 years college student developed an abnormal belief, of being control by alien forces from Mars by virtue of electromagnetic wave. He also mentioned that they implanted a receiving antenna within his brain. He also hears their voices, commanding him to kill a famous politician.",
+      "What is your clinical diagnosis?",
+      "Mention two alternative diagnoses.",
+      "Mention two DSM-IV criteria of this disorder other than those mentioned in the above vignette.",
+      "What neurotransmitter abnormality will occur in this disorder?",
+      "Name two other delusions that may be present in this disorder."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention two alternative diagnoses.</li><li>Mention two DSM-IV criteria of this disorder other than those mentioned in the above vignette.</li><li>What neurotransmitter abnormality will occur in this disorder?</li><li>Name two other delusions that may be present in this disorder.</li></ul>\n\n<p>Clinical diagnosis: Schizophrenia.</p>\n<p><b>Two alternative diagnoses:</b></p>\n<ul><li>Schizoaffective disorder</li><li><b>Delusional disorder Two other DSM – IV criteria:</b></li></ul>\n<p>Please see above.</p>\n<p><b>Neurotransmitter abnormality in schizophrenia:</b></p>\n<p>Please see above.</p>\n<p><b>Two other delusion present in Schizophrenia:</b></p>\n<ul><li>Persecutory delusion</li><li>Delusion of reference and control</li><li>Delusion about possession of thought (thought broadcasting)</li></ul>\n<p>Alcohol misuse</p>",
+     "a": "<p>Clinical diagnosis: Schizophrenia.</p>\n<p><b>Two alternative diagnoses:</b></p>\n<ul><li>Schizoaffective disorder</li><li><b>Delusional disorder Two other DSM – IV criteria:</b></li></ul>\n<p>Please see above.</p>\n<p><b>Neurotransmitter abnormality in schizophrenia:</b></p>\n<p>Please see above.</p>\n<p><b>Two other delusion present in Schizophrenia:</b></p>\n<ul><li>Persecutory delusion</li><li>Delusion of reference and control</li><li>Delusion about possession of thought (thought broadcasting)</li></ul>\n<p>Alcohol misuse</p>",
      "tags": [],
      "topics": []
     },
@@ -2253,18 +2486,23 @@
     {
      "id": "p2-c24-0198",
      "q": [
-      "A young man of 25 years old taking heroin for long time. He had stopped taking the drugs for last 6 hours and developed restlessness."
+      "A young man of 25 years old taking heroin for long time. He had stopped taking the drugs for last 6 hours and developed restlessness.",
+      "What other symptoms do you expect to find?",
+      "Write the causes of drug abuse in Bangladesh."
      ],
-     "a": "<ul><li>What other symptoms do you expect to find?</li><li>Write the causes of drug abuse in Bangladesh.</li></ul>\n\n<ul><li><b>Others symptoms:</b> Please see above</li><li><b>Causes of drug in Bangladesh:</b> Please see above</li></ul>",
+     "a": "<p>Features of benzodiazepine &amp; opioid withdrawal:</p>\n<ul><li>Anxiety</li><li>Heightened sensory perception</li><li>Hallucinations</li><li>Epileptic seizures</li><li>Ataxia</li><li>Paranoid delusions</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c24-0196"
     },
     {
      "id": "p2-c24-0199",
      "q": [
-      "A young colourfully dressed, talkative lady was brought to hospital for her extravagant behavior during last three weeks."
+      "A young colourfully dressed, talkative lady was brought to hospital for her extravagant behavior during last three weeks.",
+      "What is possible diagnosis?",
+      "What is the composition of YABA?"
      ],
-     "a": "<ul><li>What is possible diagnosis?</li><li>What is the composition of YABA?</li></ul>\n\n<p>Possible diagnosis: Mania.</p>\n<p><b>Composition of YABA:</b> Methamphetamine.</p>",
+     "a": "<p>Possible diagnosis: Mania.</p>\n<p><b>Composition of YABA:</b> Methamphetamine.</p>",
      "tags": [],
      "topics": []
     },
@@ -2273,7 +2511,7 @@
      "q": [
       "A young man came to you suspected opioid withdrawal symptoms."
      ],
-     "a": "<ul><li>What are the withdrawal symptoms you would look for?</li><li>Tell its symptomatic management.</li></ul>\n\n<p>Symptoms of withdrawal symptoms: Please see above.</p>\n<p><b>Symptomatic management:</b></p>\n<ul><li>Determine whether patient wish to stop drug or not.</li><li>Use methadone and gradually tapering the dose.</li><li>Lofexidine, a centrally acting α agonist can be useful for the treatment of autonomic symptoms of opioids withdrawal.</li></ul>\n<p>Delirium, dementia and organic disorders</p>",
+     "a": "<ul><li>What are the withdrawal symptoms you would look for?</li><li>Tell its symptomatic management.</li></ul>\n\n<p>Symptoms of withdrawal symptoms: <a data-see=\"p2-c24-0196\" href=\"#\">See the answer: Mention benzodiazepine withdrawal symptoms.</a></p>\n<p><b>Symptomatic management:</b></p>\n<ul><li>Determine whether patient wish to stop drug or not.</li><li>Use methadone and gradually tapering the dose.</li><li>Lofexidine, a centrally acting α agonist can be useful for the treatment of autonomic symptoms of opioids withdrawal.</li></ul>\n<p>Delirium, dementia and organic disorders</p>",
      "tags": [],
      "topics": []
     },
@@ -2297,9 +2535,11 @@
     {
      "id": "p2-c24-0202",
      "q": [
-      "A 70 years old man presented with the history of irrelevant behavior along with altered consciousness for 1 day."
+      "A 70 years old man presented with the history of irrelevant behavior along with altered consciousness for 1 day.",
+      "Write down the risk factors for this condition.",
+      "How will you investigate the patient?"
      ],
-     "a": "<ul><li>Write down the risk factors for this condition.</li><li>How will you investigate the patient?</li></ul>\n\n<p>Risk factors:</p>\n<p>Please see above causes of delirium.</p>\n<p><b>Investigation:</b></p>\n<p>Please see above investigations of delirium.</p>",
+     "a": "<p>Risk factors:</p>\n<p>Please see above causes of delirium.</p>\n<p><b>Investigation:</b></p>\n<p>Please see above investigations of delirium.</p>",
      "tags": [],
      "topics": []
     },
@@ -2489,7 +2729,7 @@
       "Write down the clinical features of hysteric hyperventilation / psychogenic hyperventilation.",
       "Write down the management of hysterical hyperventilation."
      ],
-     "a": "<p>Clinical features of hysteric hyperventilation / psychogenic hyperventilation:</p>\n<ul><li>'Inability to take a deep breath'.</li><li>Frequent sighing/erratic ventilation at rest.</li><li>Short breath-holding time in the absence of severe respiratory disease.</li><li>Difficulty in performing/inconsistent spirometry manoeuvres.</li><li>High score (over 26) on Nijmegen questionnaire.</li><li>Induction of symptoms during submaximal hyperventilation.</li><li>Resting end-tidal CO2 &lt; 4.5%.</li><li>Associated digital paraesthesiae.</li><li>No cyanosis.</li><li>No heart or lung signs.</li></ul>\n<p><b>Treatment:</b> Please see above - \"treatment of somatoform disorders\".</p>",
+     "a": "<p>Clinical features of hysteric hyperventilation / psychogenic hyperventilation:</p>\n<ul><li>'Inability to take a deep breath'.</li><li>Frequent sighing/erratic ventilation at rest.</li><li>Short breath-holding time in the absence of severe respiratory disease.</li><li>Difficulty in performing/inconsistent spirometry manoeuvres.</li><li>High score (over 26) on Nijmegen questionnaire.</li><li>Induction of symptoms during submaximal hyperventilation.</li><li>Resting end-tidal CO2 &lt; 4.5%.</li><li>Associated digital paraesthesiae.</li><li>No cyanosis.</li><li>No heart or lung signs.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c24-0215\" href=\"#\">See the answer: Write down the clinical features of conversion disorders with its treatment pla…</a>- \"treatment of somatoform disorders\".</p>",
      "tags": [],
      "topics": []
     },
@@ -2539,63 +2779,87 @@
     {
      "id": "p2-c24-0222",
      "q": [
-      "A housewife admitted in the hospital with complications of repeated fit and convulsion for last 2 days. Her husband is planning to fly to Malaysia as migrant worker leaving his small business in small village."
+      "A housewife admitted in the hospital with complications of repeated fit and convulsion for last 2 days. Her husband is planning to fly to Malaysia as migrant worker leaving his small business in small village.",
+      "What is your diagnosis?",
+      "Outline the diagnostic criteria of this disease.",
+      "Write down the differences between seizure and pseudo-seizure."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Outline the diagnostic criteria of this disease.</li><li>Write down the differences between seizure and pseudo-seizure.</li></ul>\n\n<p>Diagnosis: Conversion disorder.</p>\n<p><b>Diagnostic criteria:</b></p>\n<p>According to Diagnostic and Statistical Manual of Mental Disorders (DSM-5) criteria for conversion disorder:</p>\n<ul><li>One or more symptoms that affect body movement or your senses.</li><li>Symptoms can't be explained by a neurological or other medical condition or another mental health disorder.</li></ul>\n<p><b>Differences between seizure and pseudo-seizure:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Conversion disorder.</p>\n<p><b>Diagnostic criteria:</b></p>\n<p>According to Diagnostic and Statistical Manual of Mental Disorders (DSM-5) criteria for conversion disorder:</p>\n<ul><li>One or more symptoms that affect body movement or your senses.</li><li>Symptoms can't be explained by a neurological or other medical condition or another mental health disorder.</li></ul>\n<p><b>Differences between seizure and pseudo-seizure:</b> <a data-see=\"p2-c24-0225\" href=\"#\">See the answer: After breaking of love affairs a young female college student was missing and w…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0223",
      "q": [
-      "A 25 year married female presented with repeated attack of right sided paralysis with aphonia. On examination no neurological deficits have been found."
+      "A 25 year married female presented with repeated attack of right sided paralysis with aphonia. On examination no neurological deficits have been found.",
+      "What is your probable diagnosis?",
+      "How will you manage such a patient?",
+      "What are the common psychiatric emergencies?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How will you manage such a patient?</li><li>What are the common psychiatric emergencies?</li></ul>\n\n<p>Probable diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Common psychiatric emergencies:</b></p>\n<ul><li>Schizophrenia.</li><li>Mania.</li><li>Acute depression.</li><li>Postpartum psychosis.</li><li>Attempted suicide.</li><li>Alcohol intoxication.</li></ul>",
+     "a": "<p>Probable diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Common psychiatric emergencies:</b></p>\n<ul><li>Schizophrenia.</li><li>Mania.</li><li>Acute depression.</li><li>Postpartum psychosis.</li><li>Attempted suicide.</li><li>Alcohol intoxication.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0224",
      "q": [
-      "A 25 years married female presented with repeated attack of right sided paralysis with aphonia following discord with her husband. On examination no neurological deficits have been found."
+      "A 25 years married female presented with repeated attack of right sided paralysis with aphonia following discord with her husband. On examination no neurological deficits have been found.",
+      "What is your probable diagnosis?",
+      "Write down the management plan of such patient?",
+      "How will you differentiate psychosis from neurosis?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the management plan of such patient?</li><li>How will you differentiate psychosis from neurosis?</li></ul>\n\n<p>Probable diagnosis: Conversion disorder.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Probable diagnosis: Conversion disorder.</p>\n<p><b>Management:</b> <a data-see=\"p2-c24-0217\" href=\"#\">See the answer: Write down the clinical features of hysteric hyperventilation / psychogenic hyp…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0225",
      "q": [
-      "After breaking of love affairs a young female college student was missing and was found by the police 40 miles apart from her home after two days. When inquired about she was unable to mention her identity and whereabouts. Appropriate investigations reveals no abnormality."
+      "After breaking of love affairs a young female college student was missing and was found by the police 40 miles apart from her home after two days. When inquired about she was unable to mention her identity and whereabouts. Appropriate investigations reveals no abnormality.",
+      "What is your provisional diagnosis?",
+      "How will you manage this case?",
+      "Mention two important motor symptoms of deficit of Conversion disorder.",
+      "Mention two important differences between true seizure and pseudoseizure."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you manage this case?</li><li>Mention two important motor symptoms of deficit of Conversion disorder.</li><li>Mention two important differences between true seizure and pseudoseizure.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Dissociative (Conversion) disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Two motor symptoms of conversion disorder:</b></p>\n<p>Please see above.</p>\n<p><b>Two difference between true seizure and pseudoseizure:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Dissociative (Conversion) disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Two motor symptoms of conversion disorder:</b></p>\n<p>Please see above.</p>\n<p><b>Two difference between true seizure and pseudoseizure:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0226",
      "q": [
-      "A newly married female suddenly developed repeated attacks of fits and convulsion. Neurological examinations reveal no abnormality."
+      "A newly married female suddenly developed repeated attacks of fits and convulsion. Neurological examinations reveal no abnormality.",
+      "What is your probable diagnosis?",
+      "How can you manage the patient?",
+      "What are the difference between seizure and pseudoseizure?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How can you manage the patient?</li><li>What are the difference between seizure and pseudoseizure?</li></ul>\n\n<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Management:</b> Please see above.</p>\n<p><b>Difference between true and pseudoseizure:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Management:</b> <a data-see=\"p2-c24-0224\" href=\"#\">See the answer: A 25 years married female presented with repeated attack of right sided paralys…</a></p>\n<p><b>Difference between true and pseudoseizure:</b> <a data-see=\"p2-c24-0225\" href=\"#\">See the answer: After breaking of love affairs a young female college student was missing and w…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0227",
      "q": [
-      "After physical punishment, 14 years old school boy developed inability to move his right arm with aphonia. After proper clinical and laboratory investigations, no physical morbidity could be identified."
+      "After physical punishment, 14 years old school boy developed inability to move his right arm with aphonia. After proper clinical and laboratory investigations, no physical morbidity could be identified.",
+      "Whay is your provisional; diagnosis?",
+      "Write down the psychological treatment of this case.",
+      "Write down two important differences between this case and malingering.",
+      "Write down two important differences between this case and true seizure.",
+      "Mention the two presenting symptoms of dissociate disorder."
      ],
-     "a": "<ul><li>Whay is your provisional; diagnosis?</li><li>Write down the psychological treatment of this case.</li><li>Write down two important differences between this case and malingering.</li><li>Write down two important differences between this case and true seizure.</li><li>Mention the two presenting symptoms of dissociate disorder.</li></ul>\n\n<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Psychological treatment:</b> Please see above.</p>\n<p><b>Two difference between conversion and malingering:</b></p>\n<p>Please see above, Two difference between conversion and pseudoseizure:</p>\n<p>Please see above.</p>\n<ul><li>Dissociative amnesia &gt; Dissociative identity disorder</li></ul>",
+     "a": "<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Psychological treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Two difference between conversion and malingering:</b></p>\n<p>Please see above, Two difference between conversion and pseudoseizure:</p>\n<p>Please see above.</p>\n<ul><li>Dissociative amnesia &gt; Dissociative identity disorder</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0228",
      "q": [
-      "A 13 years old girl, student of class VIII, examinee of JSC brought by her mother to emergency room with the complaints of headache, unable to walk and repeated unconsciousness for 15 days and on examination no neurological deficit was found."
+      "A 13 years old girl, student of class VIII, examinee of JSC brought by her mother to emergency room with the complaints of headache, unable to walk and repeated unconsciousness for 15 days and on examination no neurological deficit was found.",
+      "What is your psychiatric diagnosis?",
+      "Write down of management plan of such a case.",
+      "Write down two important differences between malingering and conversion disorder."
      ],
-     "a": "<ul><li>What is your psychiatric diagnosis?</li><li>Write down of management plan of such a case.</li><li>Write down two important differences between malingering and conversion disorder.</li></ul>\n\n<p>Psychiatric diagnosis: Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Two differences between malingering and conversion disorder:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Psychiatric diagnosis: Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Two differences between malingering and conversion disorder:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -2620,63 +2884,86 @@
     {
      "id": "p2-c24-0231",
      "q": [
-      "After divorce of young female house wife suddenly developed inability to move her both legs. She seemed indifference about her severe disability. Appropriate investigations reveal no morbidity."
+      "After divorce of young female house wife suddenly developed inability to move her both legs. She seemed indifference about her severe disability. Appropriate investigations reveal no morbidity.",
+      "What is your provisional diagnosis?",
+      "How will you manage this case?",
+      "Mention two important presenting symptoms of Dissociative disorder."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you manage this case?</li><li>Mention two important presenting symptoms of Dissociative disorder.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Presenting symptoms of dissociative disorder:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Presenting symptoms of dissociative disorder:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0232",
      "q": [
-      "A newly married female suddenly developed repeated attacks of fits and convulsions. Physiological examination reveals no abnormality."
+      "A newly married female suddenly developed repeated attacks of fits and convulsions. Physiological examination reveals no abnormality.",
+      "What is your probable diagnosis?",
+      "How can you manage the patient?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How can you manage the patient?</li></ul>\n\n<p>Probable diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0233",
      "q": [
-      "After breaking of love affair a young female college student was missing and found by the police 40 miles apart from her house after 2 days. When inquired about she was unable to mention her identity and whereabouts. An appropriate investigation reveals no morbidity."
+      "After breaking of love affair a young female college student was missing and found by the police 40 miles apart from her house after 2 days. When inquired about she was unable to mention her identity and whereabouts. An appropriate investigation reveals no morbidity.",
+      "What is your provisional diagnosis?",
+      "How will you manage this case?",
+      "Mention two important motor symptoms or deficit of conversion disorder.",
+      "Mention two important differences between true seizure and pseudoseizure."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you manage this case?</li><li>Mention two important motor symptoms or deficit of conversion disorder.</li><li>Mention two important differences between true seizure and pseudoseizure.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Two motor symptoms of conversion:</b></p>\n<p>Please see above.</p>\n<p><b>Difference between true seizure and pseudoseizure:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Conversion disorder.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>\n<p><b>Two motor symptoms of conversion:</b></p>\n<p>Please see above.</p>\n<p><b>Difference between true seizure and pseudoseizure:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0234",
      "q": [
-      "After breakup of love relationship a 22 years old college student developed perceived loss of consciousness, convulsion and body rolling movement. On proper clinical and laboratory examination, no identifiable organic causes were found."
+      "After breakup of love relationship a 22 years old college student developed perceived loss of consciousness, convulsion and body rolling movement. On proper clinical and laboratory examination, no identifiable organic causes were found.",
+      "What is your provisional diagnosis?",
+      "Mention 2 presentation of dissociated disorder.",
+      "Write down 2 diagnostic criteria of somatoform disorder.",
+      "How will you manage the case of conversion disorder?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 2 presentation of dissociated disorder.</li><li>Write down 2 diagnostic criteria of somatoform disorder.</li><li>How will you manage the case of conversion disorder?</li></ul>\n\n<p><b>Presentation of dissociated disorder:</b></p>\n<ul><li>Dissociative amnesia ➢ Dissociative identity disorder Management of conversion disorder:</li></ul>\n<p>Please see above.</p>",
+     "a": "<p><b>Presentation of dissociated disorder:</b></p>\n<ul><li>Dissociative amnesia ➢ Dissociative identity disorder Management of conversion disorder:</li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0235",
      "q": [
-      "After failing in SSC examination a 16 years old adolescent girl developed forgetfulness about her past student life. On mental state examination it was found that, she retained the ability to learn new information."
+      "After failing in SSC examination a 16 years old adolescent girl developed forgetfulness about her past student life. On mental state examination it was found that, she retained the ability to learn new information.",
+      "Mention your provisional diagnosis.",
+      "Mention your presentation of conversion disorder.",
+      "Write down two diagnostic criteria of somatoform disorder.",
+      "How will you manage a case of conversion disorder?"
      ],
-     "a": "<ul><li>Mention your provisional diagnosis.</li><li>Mention your presentation of conversion disorder.</li><li>Write down two diagnostic criteria of somatoform disorder.</li><li>How will you manage a case of conversion disorder?</li></ul>\n\n<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Presentation of conversion disorder:</b> Please see above.</p>\n<p><b>Two diagnostic criteria of somatoform disorder:</b> Pleae see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Presentation of conversion disorder:</b> <a data-see=\"p2-c24-0234\" href=\"#\">See the answer: After breakup of love relationship a 22 years old college student developed per…</a></p>\n<p><b>Two diagnostic criteria of somatoform disorder:</b> Pleae <a data-see=\"p2-c24-0234\" href=\"#\">See the answer: After breakup of love relationship a 22 years old college student developed per…</a></p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0236",
      "q": [
-      "After physical punishment a 16 years old school boy developed the inability to move his right arm with difficulty in speech. After proper clinical and laboratory examination no physical morbidity could be identified."
+      "After physical punishment a 16 years old school boy developed the inability to move his right arm with difficulty in speech. After proper clinical and laboratory examination no physical morbidity could be identified.",
+      "What is your provisional diagnosis?",
+      "Write the name of four disorders in this category other than the one mentioned above.",
+      "Outline the management of above disorder mentioned in the vignette."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Write the name of four disorders in this category other than the one mentioned above.</li><li>Outline the management of above disorder mentioned in the vignette.</li></ul>\n\n<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Another 4 disorders in this category:</b></p>\n<ul><li>Somatisation disorder (Briquet's syndrome).</li><li>Hypochondriacal disorder.</li><li>Body dysmorphic disorder.</li><li><b>Somatoform autonomic dysfunction Management:</b> Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis: Conversion disorder.</p>\n<p><b>Another 4 disorders in this category:</b></p>\n<ul><li>Somatisation disorder (Briquet's syndrome).</li><li>Hypochondriacal disorder.</li><li>Body dysmorphic disorder.</li><li><b>Somatoform autonomic dysfunction Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c24-0237",
      "q": [
-      "A young girl of 16 years developed repeated attacks of fit and restlessness for variable duration. All relevant clinical and laboratory examinations are within normal limit. These symptoms developed just after knowing her failure in SSC exam."
+      "A young girl of 16 years developed repeated attacks of fit and restlessness for variable duration. All relevant clinical and laboratory examinations are within normal limit. These symptoms developed just after knowing her failure in SSC exam.",
+      "Write the probable diagnosis and mention 2 causes of fit relevant to this oatient.",
+      "How will you proceed to take history of this patient?",
+      "Outline treatment plan for this patient in hospital setting."
      ],
-     "a": "<ul><li>Write the probable diagnosis and mention 2 causes of fit relevant to this oatient.</li><li>How will you proceed to take history of this patient?</li><li>Outline treatment plan for this patient in hospital setting.</li></ul>\n\n<p>Probable diagnosis: Conversion disorder.</p>\n<p><b>Csuase of fit:</b></p>\n<ul><li>Conversion disorder</li><li><b>Malingering How to take history:</b></li><li>Take a full sympathetic history</li><li>Exclude disease but avoid unnecessary investigation or referral</li><li>Seek specific treatable psychiatric syndrome</li><li>Demonstrate to patient that you believe their complaints</li><li>Establish a collaborative relationship</li><li>Give a positive explanation for the symptoms, including but not over emphasising psychiatric factors</li><li><b>Encourage a return of normal functioning Treatment plan:</b> Please see above.</li></ul>\n<p>Puerperal psychiatric disorders</p>",
+     "a": "<p>Probable diagnosis: Conversion disorder.</p>\n<p><b>Csuase of fit:</b></p>\n<ul><li>Conversion disorder</li><li><b>Malingering How to take history:</b></li><li>Take a full sympathetic history</li><li>Exclude disease but avoid unnecessary investigation or referral</li><li>Seek specific treatable psychiatric syndrome</li><li>Demonstrate to patient that you believe their complaints</li><li>Establish a collaborative relationship</li><li>Give a positive explanation for the symptoms, including but not over emphasising psychiatric factors</li><li><b>Encourage a return of normal functioning Treatment plan:</b> <a data-see=\"p2-c24-0094\" href=\"#\">See the answer: A 55-year-old woman presents in the psychiatry outpatient department with lack…</a></li></ul>\n<p>Puerperal psychiatric disorders</p>",
      "tags": [],
      "topics": []
     },
@@ -2706,7 +2993,7 @@
      "q": [
       "You are asked to write a referral note to psychiatric unit by your mentor of obstetric unit."
      ],
-     "a": "<ul><li>What may be the possible events for which such patient need refer to psychiatric unit?</li><li>How will you manage the common psychiatric illness presented in the reproductive life of woman?</li></ul>\n\n<p>Possible events of this patient:</p>\n<ul><li>Post partum blue › Post partum depression › Post partum psychosis Management of these psychiatric illness: Please see above.</li></ul>",
+     "a": "<ul><li>What may be the possible events for which such patient need refer to psychiatric unit?</li><li>How will you manage the common psychiatric illness presented in the reproductive life of woman?</li></ul>\n\n<p>Possible events of this patient:</p>\n<ul><li>Post partum blue › Post partum depression › Post partum psychosis Management of these psychiatric illness: <a data-see=\"p2-c24-0239\" href=\"#\">See the answer: Write the difference between maternity blue and postpartum depression.</a></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -2794,7 +3081,7 @@
      "q": [
       "One of your non medical friends, by going through a news-clipping suspected Autism in his nephew."
      ],
-     "a": "<ul><li>How you would make him understand about the symptoms of autism sprectum disorder?</li><li>How will you help the family?</li></ul>\n\n<p>Symptoms of Autism sprectum disorder: Please see above.</p>\n<p><b>Help / treatment:</b> Please see above.</p>",
+     "a": "<ul><li>How you would make him understand about the symptoms of autism sprectum disorder?</li><li>How will you help the family?</li></ul>\n\n<p>Symptoms of Autism sprectum disorder: <a data-see=\"p2-c24-0247\" href=\"#\">See the answer: Some of your neighbors asking you about autism spectrum disorder.</a></p>\n<p><b>Help / treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": []
     },

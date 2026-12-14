@@ -159,29 +159,40 @@
     {
      "id": "p2-c17-0015",
      "q": [
-      "A 30 year old man known hypertensive presents with recurrent episodes of haematuria for last five years. On examination he has bilateral palpable kidney. His father and one of his brothers have same type of illness."
+      "A 30 year old man known hypertensive presents with recurrent episodes of haematuria for last five years. On examination he has bilateral palpable kidney. His father and one of his brothers have same type of illness.",
+      "What type of genetic disorder the patient has inherited?",
+      "Write down four other type of example of similar genetic disorder.",
+      "Write down the characteristics of such type of genetic disorder."
      ],
-     "a": "<ul><li>What type of genetic disorder the patient has inherited?</li><li>Write down four other type of example of similar genetic disorder.</li><li>Write down the characteristics of such type of genetic disorder.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-others-osteoporosis"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c17-0016",
      "q": [
-      "A 20 year-old man has bilateral palpable kidneys. Ultrasound shows bilateral polycystic kidneys."
+      "A 20 year-old man has bilateral palpable kidneys. Ultrasound shows bilateral polycystic kidneys.",
+      "What type of genetic disorder the patient has inherited?",
+      "Write down four other examples of similar genetic disorder.",
+      "Write down the characteristics of such type of genetic disorder?"
      ],
-     "a": "<ul><li>What type of genetic disorder the patient has inherited?</li><li>Write down four other examples of similar genetic disorder.</li><li>Write down the characteristics of such type of genetic disorder?</li></ul>",
+     "a": "",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c17-0017",
      "q": [
-      "A 26 years old lady known hypertensive presented to you with recurrent episode of haematuria for last 3 years. On examination she has bilateral palpable kidneys. Her father and one of his brothers are also affected in similar type of illness."
+      "A 26 years old lady known hypertensive presented to you with recurrent episode of haematuria for last 3 years. On examination she has bilateral palpable kidneys. Her father and one of his brothers are also affected in similar type of illness.",
+      "What type of genetic disorder the patient has inherited?",
+      "Write down four other examples of similar genetic disorder.",
+      "Write down the characteristics of such type of genetic disorder?"
      ],
-     "a": "<ul><li>What type of genetic disorder the patient has inherited?</li><li>Write down four other examples of similar genetic disorder.</li><li>Write down the characteristics of such type of genetic disorder?</li></ul>\n\n<p>According to this clinical scenario, the most likely diagnosis is adult polycystic kidney disease.</p>\n<ul><li><b>Genetic disorder:</b> Autosomal dominant disease.</li><li><b>4 other autosomal dominant disease:</b> Please see above.</li><li><b>Characteristics of autosomal dominant disorders:</b> Please see above.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is adult polycystic kidney disease.</p>\n<ul><li><b>Genetic disorder:</b> Autosomal dominant disease.</li><li><b>4 other autosomal dominant disease:</b> <a data-see=\"p2-c17-0007\" href=\"#\">See the answer: How will you diagnose genetic disease?</a></li><li><b>Characteristics of autosomal dominant disorders:</b> <a data-see=\"p2-c17-0014\" href=\"#\">See the answer: Name some autosomal dominant disorders.</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-others-osteoporosis"
@@ -192,9 +203,10 @@
      "q": [
       "Write short note on: Autosomal dominant disease with example."
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<p>Some autosomal dominant disorders:</p>\n<ul><li>Marfan's syndrome.</li><li>Ehlers-Danlos syndrome.</li><li>Neurofibromatosis.</li><li>Tuberous sclerosis.</li><li>Adult polycystic kidney disease.</li><li>Hereditary spherocytosis.</li><li>Hereditary haemorrhagic telangiectasia.</li><li>Familial adenomatous polyposis coli.</li><li>Osteogenesis imperfecta.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c17-0014"
     },
     {
      "id": "p2-c17-0019",
@@ -230,9 +242,10 @@
      "q": [
       "Mention the patterns of disease inheritance with example."
      ],
-     "a": "<p>Please see above.</p>",
+     "a": "<p>Some autosomal dominant disorders:</p>\n<ul><li>Marfan's syndrome.</li><li>Ehlers-Danlos syndrome.</li><li>Neurofibromatosis.</li><li>Tuberous sclerosis.</li><li>Adult polycystic kidney disease.</li><li>Hereditary spherocytosis.</li><li>Hereditary haemorrhagic telangiectasia.</li><li>Familial adenomatous polyposis coli.</li><li>Osteogenesis imperfecta.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c17-0018"
     },
     {
      "id": "p2-c17-0022",
@@ -246,27 +259,36 @@
     {
      "id": "p2-c17-0023",
      "q": [
-      "A 18 years old boy presented with pallor, weakness and yellow discoloration of eye and history of 2 unit blood transfusion in childhood. One of his sisters is suffering from similar disease."
+      "A 18 years old boy presented with pallor, weakness and yellow discoloration of eye and history of 2 unit blood transfusion in childhood. One of his sisters is suffering from similar disease.",
+      "What type of inheritance of this disease?",
+      "What are the characteristics of this inheritance?",
+      "How will you diagnose a genetic disease?"
      ],
-     "a": "<ul><li>What type of inheritance of this disease?</li><li>What are the characteristics of this inheritance?</li><li>How will you diagnose a genetic disease?</li></ul>\n\n<p><b>Inheritance type:</b> Autosomal recessive.</p>\n<p><b>Characteristics of autosomal recessive disorder:</b> Please see above.</p>\n<p><b>Diagnosis of a genetic disease:</b> Please see above.</p>",
+     "a": "<p><b>Inheritance type:</b> Autosomal recessive.</p>\n<p><b>Characteristics of autosomal recessive disorder:</b> <a data-see=\"p2-c17-0020\" href=\"#\">See the answer: What are the characteristics features of autosomal recessive disorders?</a></p>\n<p><b>Diagnosis of a genetic disease:</b> <a data-see=\"p2-c17-0006\" href=\"#\">See the answer: Mention four methods used in prenatal diagnosis of genetic disorders.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c17-0024",
      "q": [
-      "A 10 years old boy has history of repeated blood transfusion for his anaemia. One of his sisters is suffering from similar disease. His parents are consanguineously related."
+      "A 10 years old boy has history of repeated blood transfusion for his anaemia. One of his sisters is suffering from similar disease. His parents are consanguineously related.",
+      "What is your probable diagnosis and type of inheritance of this disease?",
+      "What are the characteristics of this inheritance?",
+      "Write 4 example of this type inheritance."
      ],
-     "a": "<ul><li>What is your probable diagnosis and type of inheritance of this disease?</li><li>What are the characteristics of this inheritance?</li><li>Write 4 example of this type inheritance.</li></ul>\n\n<p><b>Probable diagnosis:</b> Thalassemia.</p>\n<p><b>Inheritance type:</b> Autosomal recessive.</p>\n<p><b>Characteristics of autosomal recessive disorder:</b> Please see above.</p>\n<p><b>4 example of this inheritance:</b> Please see above.</p>",
+     "a": "<p><b>Probable diagnosis:</b> Thalassemia.</p>\n<p><b>Inheritance type:</b> Autosomal recessive.</p>\n<p><b>Characteristics of autosomal recessive disorder:</b> <a data-see=\"p2-c17-0020\" href=\"#\">See the answer: What are the characteristics features of autosomal recessive disorders?</a></p>\n<p><b>4 example of this inheritance:</b> <a data-see=\"p2-c17-0021\" href=\"#\">See the answer: Mention the patterns of disease inheritance with example.</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c17-0025",
      "q": [
-      "A 20 years lady presented with exertional breathlessness for 10 days. On examination, she is moderately anaemic, mildly icteric and had splenomegaly. She has history of repeated blood transfusion since childhood."
+      "A 20 years lady presented with exertional breathlessness for 10 days. On examination, she is moderately anaemic, mildly icteric and had splenomegaly. She has history of repeated blood transfusion since childhood.",
+      "What type of genetic disorder the patient has inherited?",
+      "Write down 4 others example of similar genetic disorder?",
+      "Write down the characteristic of such type of genetic disorder?"
      ],
-     "a": "<ul><li>What type of genetic disorder the patient has inherited?</li><li>Write down 4 others example of similar genetic disorder?</li><li>Write down the characteristic of such type of genetic disorder?</li></ul>\n\n<p>Genetic disorder: Autosomal recessive.</p>\n<p><b>4 others example of similar genetic disor:</b> Please see above.</p>\n<p><b>Characteristic of such type of genetic disorder:</b> Please see above.</p>",
+     "a": "<p>Genetic disorder: Autosomal recessive.</p>\n<p><b>4 others example of similar genetic disor:</b> <a data-see=\"p2-c17-0024\" href=\"#\">See the answer: A 10 years old boy has history of repeated blood transfusion for his anaemia. O…</a></p>\n<p><b>Characteristic of such type of genetic disorder:</b> <a data-see=\"p2-c17-0017\" href=\"#\">See the answer: A 26 years old lady known hypertensive presented to you with recurrent episode…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -304,7 +326,7 @@
      "q": [
       "A 20 years old male presented to you with recurrent episode of joint swelling and hospitalization for last 10 years. He has also frequent history of gum bleeding in last 7 years."
      ],
-     "a": "<p>One of his maternal uncles has been suffering in similar type of illness. [SUST-20N]</p>\n<ul><li>What is your probable diagnosis?</li><li>What is the mode of inheritance of this disease?</li><li>Write down the characteristics of such type of genetic inheritance.</li></ul>\n\n<p>Probable diagnosis: Haemophilia.</p>\n<p><b>Characteristics of X linked recessive disorder:</b> Please see above.</p>",
+     "a": "<p>One of his maternal uncles has been suffering in similar type of illness. [SUST-20N]</p>\n<ul><li>What is your probable diagnosis?</li><li>What is the mode of inheritance of this disease?</li><li>Write down the characteristics of such type of genetic inheritance.</li></ul>\n\n<p>Probable diagnosis: Haemophilia.</p>\n<p><b>Characteristics of X linked recessive disorder:</b> <a data-see=\"p2-c17-0026\" href=\"#\">See the answer: Mention the characteristics of X-linked disorders.</a></p>",
      "tags": [],
      "topics": []
     },
@@ -362,9 +384,10 @@
      "q": [
       "Write down karyotyping of following diseases – i) Down’s syndrome, ii) Klinefelter’s syndrome, iii) Turner’s syndrome."
      ],
-     "a": "<p>Please see below in the respective topic.</p>",
+     "a": "<p>Down syndrome / trisomy 21: It is the most common chromosomal disorder (in United states, 1 in 700 births).</p>\n<p><b>Karyotypic features:</b></p>\n<ul><li><b>Trisomy-21 type:</b> About 95% have a complete extra chromosome 21 (47, XY + 21).</li><li><b>A translocation variant:</b> Making up 4% of all cases, has extra chromosomal material derived from inheritance of a parental chromosome bearing a translocation of the long arm of chromosome 21 to chromosome 22 or 14.</li><li><b>Mosaic variants:</b> Make up about 1% of all cases. They have a mixture of cells with normal chromosome numbers and cells with an extra chromosome 21.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li>Flat facies with oblique palpebral fissures and epicanthic folds.</li><li>Single palmar crease (Simian crease).</li><li>Severe mental retardation.</li><li>Congenital heart disease, especially atrial &amp; ventricular septal defects and A-V valve malformation, responsible for the majority of deaths in infancy and childhood.</li><li>10 to 20 fold increased risk of developing acute leukaemia (both ALL &amp; AML).</li><li>Neuropathologic changes after 40 years, characteristic of Alzheimer disease.</li><li>Increased risk of umbilical hernia.</li><li>Generalized muscular hypotonia.</li><li><b>Increased gap between first and second toe. TRISOMY 21:</b> DOWN SYNDROME Incidence: 1 in 700 births Karyotypes:</li></ul>\n<p><i>Ref: Robbins / 10th / 166</i></p>\n<p><b>Trisomy 21 type:</b> 47,XX, +21 Translocation type: 46,XX,der(14;21)(q10;q10),+21 Mosaic type: 46,XX/47,XX, +21 Figure: Clinical features of Down syndrome (trisomy-21).</p>\n<p><b>Antenatal screening for Down’s syndrome:</b></p>\n<ul><li><b>First trimester (11-14 weeks):</b> Nuchal translucency, human chorionic gonadotrophin (hCG) and pregnancy-associated plasma protein-A (PAPP-A).</li><li><b>Second trimester (13-20 weeks):</b> Triple test (hCG, α-fetoprotein, unconjugated oestriol, uE3).</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Karyotyping:</b> Trisomy 21 (47, XY + 21).</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Advice.</li><li>Genetic counseling.</li><li>Treatment of complications.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c17-0036"
     }
    ]
   },
@@ -392,9 +415,12 @@
     {
      "id": "p2-c17-0037",
      "q": [
-      "A 3 year old child presented with hypotonia, single palmar crease and flat face profile."
+      "A 3 year old child presented with hypotonia, single palmar crease and flat face profile.",
+      "What is your most likely diagnosis?",
+      "Write down 3 association of this condition.",
+      "Write 3 sex linked recessive disease."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Write down 3 association of this condition.</li><li>Write 3 sex linked recessive disease.</li></ul>\n\n<p>Most likely diagnosis: Down syndrome.</p>\n<p><b>3 association of down syndrome:</b></p>\n<ul><li>Congenital heart disease</li><li>Increased chance of haematological malignancy</li><li>Increased chance of early dementia</li></ul>\n<p><b>3 sex linked recessive disoreder:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Down syndrome.</p>\n<p><b>3 association of down syndrome:</b></p>\n<ul><li>Congenital heart disease</li><li>Increased chance of haematological malignancy</li><li>Increased chance of early dementia</li></ul>\n<p><b>3 sex linked recessive disoreder:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -403,12 +429,13 @@
      "q": [
       "Write short note on: Down’s syndrome."
      ],
-     "a": "<p>Please write from above discussion.</p>",
+     "a": "<p>Down syndrome / trisomy 21: It is the most common chromosomal disorder (in United states, 1 in 700 births).</p>\n<p><b>Karyotypic features:</b></p>\n<ul><li><b>Trisomy-21 type:</b> About 95% have a complete extra chromosome 21 (47, XY + 21).</li><li><b>A translocation variant:</b> Making up 4% of all cases, has extra chromosomal material derived from inheritance of a parental chromosome bearing a translocation of the long arm of chromosome 21 to chromosome 22 or 14.</li><li><b>Mosaic variants:</b> Make up about 1% of all cases. They have a mixture of cells with normal chromosome numbers and cells with an extra chromosome 21.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li>Flat facies with oblique palpebral fissures and epicanthic folds.</li><li>Single palmar crease (Simian crease).</li><li>Severe mental retardation.</li><li>Congenital heart disease, especially atrial &amp; ventricular septal defects and A-V valve malformation, responsible for the majority of deaths in infancy and childhood.</li><li>10 to 20 fold increased risk of developing acute leukaemia (both ALL &amp; AML).</li><li>Neuropathologic changes after 40 years, characteristic of Alzheimer disease.</li><li>Increased risk of umbilical hernia.</li><li>Generalized muscular hypotonia.</li><li><b>Increased gap between first and second toe. TRISOMY 21:</b> DOWN SYNDROME Incidence: 1 in 700 births Karyotypes:</li></ul>\n<p><i>Ref: Robbins / 10th / 166</i></p>\n<p><b>Trisomy 21 type:</b> 47,XX, +21 Translocation type: 46,XX,der(14;21)(q10;q10),+21 Mosaic type: 46,XX/47,XX, +21 Figure: Clinical features of Down syndrome (trisomy-21).</p>\n<p><b>Antenatal screening for Down’s syndrome:</b></p>\n<ul><li><b>First trimester (11-14 weeks):</b> Nuchal translucency, human chorionic gonadotrophin (hCG) and pregnancy-associated plasma protein-A (PAPP-A).</li><li><b>Second trimester (13-20 weeks):</b> Triple test (hCG, α-fetoprotein, unconjugated oestriol, uE3).</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Karyotyping:</b> Trisomy 21 (47, XY + 21).</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Advice.</li><li>Genetic counseling.</li><li>Treatment of complications.</li></ul>",
      "tags": [
       "DU",
       "11J"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p2-c17-0036"
     },
     {
      "id": "p2-c17-0039",
@@ -432,27 +459,34 @@
     {
      "id": "p2-c17-0040",
      "q": [
-      "A 18 years old short statured young female presented with the history of primary amenorrhoea and clinically she has webbing of neck."
+      "A 18 years old short statured young female presented with the history of primary amenorrhoea and clinically she has webbing of neck.",
+      "What is your clinical diagnosis?",
+      "Write down the karyotype of this patient.",
+      "Write other clinical features of this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Write down the karyotype of this patient.</li><li>Write other clinical features of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Turner’s syndrome</li><li><b>Karyotype:</b> Normally 45XO, but in mosaic form 45XO/46XX or 45XO/46XY.</li><li><b>Other clinical features:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Turner’s syndrome</li><li><b>Karyotype:</b> Normally 45XO, but in mosaic form 45XO/46XX or 45XO/46XY.</li><li><b>Other clinical features:</b> <a data-see=\"p2-c17-0039\" href=\"#\">See the answer: Write short note on: Turner's syndrome.</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c17-0041",
      "q": [
-      "A 25 years old short statured lady having H/O primary amenorrhoea. On examination patient has webbed neck, pulse 90 bpm, there is radio-femoral delay."
+      "A 25 years old short statured lady having H/O primary amenorrhoea. On examination patient has webbed neck, pulse 90 bpm, there is radio-femoral delay.",
+      "What is your diagnosis? What is the cause of radio-femoral delay?",
+      "Write the genotype of this disorder and how will you confirm her genotype by genetic testing?",
+      "Mention the principle of diagnosis of Genetic disease."
      ],
-     "a": "<ul><li>What is your diagnosis? What is the cause of radio-femoral delay?</li><li>Write the genotype of this disorder and how will you confirm her genotype by genetic testing?</li><li>Mention the principle of diagnosis of Genetic disease.</li></ul>\n\n<p>Diagnosis: Turner syndrome.</p>\n<p><b>Cause of radio-femoral delay:</b> Co-arctation of aorta.</p>\n<p><b>Genotyre disorder:</b> Please see above.</p>\n<p><b>Principle of management:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Turner syndrome.</p>\n<p><b>Cause of radio-femoral delay:</b> Co-arctation of aorta.</p>\n<p><b>Genotyre disorder:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Principle of management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c17-0042",
      "q": [
-      "An 18-year-old short statured young female presented with the history of primary amenorrhoea and webbing of neck."
+      "An 18-year-old short statured young female presented with the history of primary amenorrhoea and webbing of neck.",
+      "What is your diagnosis? Write down the karyotype."
      ],
-     "a": "<ul><li>What is your diagnosis? Write down the karyotype.</li></ul>\n\n<ul><li><b>Diagnosis:</b> Turner syndrome</li><li><b>Karyotype:</b> Normally 45XO, but in mosaic form 45XO/46XX or 45XO/46XY.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Turner syndrome</li><li><b>Karyotype:</b> Normally 45XO, but in mosaic form 45XO/46XX or 45XO/46XY.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -461,7 +495,7 @@
      "q": [
       "A young female lady was admitted in medicine ward, who is short in stature & mentally retard."
      ],
-     "a": "<ul><li>Write down two important diagnoses along with important physical signs in favor of each of them.</li><li>Define aneuploidy, deletion &amp; translocation.</li><li>A hemophilic man married an unaffected female. What do you expect to his sons, daughters &amp; a daughter with Turner's syndrome?</li></ul>\n\n<ul><li><b>Two important diagnoses:</b><ul><li><b>Turner syndrome:</b> [For important physical signs please see in the respective portion]</li><li><b>Down syndrome:</b> [For important physical signs please see in the respective portion]</li></ul></li><li><b>Definition of aneuploidy, deletion &amp; translocation:</b> Please see above.</li><li><b>A hemophilic with unaffected female:</b><ul><li>Sons → unaffected.</li><li>Daughter → carrier.</li><li>A daughter with Turner's syndrome → hemophilic.</li></ul></li></ul>\n<p>Klinefelter's Syndrome</p>",
+     "a": "<ul><li>Write down two important diagnoses along with important physical signs in favor of each of them.</li><li>Define aneuploidy, deletion &amp; translocation.</li><li>A hemophilic man married an unaffected female. What do you expect to his sons, daughters &amp; a daughter with Turner's syndrome?</li></ul>\n\n<ul><li><b>Two important diagnoses:</b><ul><li><b>Turner syndrome:</b> [For important physical signs please see in the respective portion]</li><li><b>Down syndrome:</b> [For important physical signs please see in the respective portion]</li></ul></li><li><b>Definition of aneuploidy, deletion &amp; translocation:</b> <a data-see=\"p2-c17-0033\" href=\"#\">See the answer: Define aneuploidy, deletion &amp; translocation.</a></li><li><b>A hemophilic with unaffected female:</b><ul><li>Sons → unaffected.</li><li>Daughter → carrier.</li><li>A daughter with Turner's syndrome → hemophilic.</li></ul></li></ul>\n<p>Klinefelter's Syndrome</p>",
      "tags": [],
      "topics": []
     },

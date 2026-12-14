@@ -1,5 +1,6 @@
 import '../qa.css'
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Link, useParams } from 'react-router-dom'
 import { useCore, useFlag, useSetting, useTopic } from '../lib/hooks'
 import { LENSES, EXAM_LABEL, loadCrosswalk, loadNotesIndex, loadNotesSubject, loadQaChapter, loadQaIndex, loadTeacherOnly } from '../lib/content'
@@ -20,7 +21,42 @@ function prep(html: string) {
     .replace(/<table/g, '<div class="tw"><table').replace(/<\/table>/g, '</table></div>')
 }
 
-export function QaCard({ qa, hideAll, n }: { qa: QaItem; hideAll: boolean; n?: number }) {
+const isScenario = (q: string[]) => q.length > 1 && (q[0].length > 120 || /years old|presented|complains/i.test(q[0]))
+
+type Lookup = (id: string) => QaItem | undefined | Promise<QaItem | undefined>
+
+function SeeBox({ id, lookup, onClose }: { id: string; lookup?: Lookup; onClose: () => void }) {
+  const [t, setT] = useState<QaItem | null | undefined>(undefined)
+  useEffect(() => { let live = true; Promise.resolve(lookup?.(id)).then(x => { if (live) setT(x || null) }).catch(() => { if (live) setT(null) }); return () => { live = false } }, [id, lookup])
+  const html = useMemo(() => t && !t.noAnswer ? prep(t.a) : '', [t])
+  return (
+    <div className="qa-nested">
+      <button className="qa-nested-x" aria-label="Close" onClick={onClose}>×</button>
+      {t === undefined ? <div className="small muted">Loading…</div>
+        : t === null ? <div className="small muted">Answer not available.</div>
+          : <>
+            <p className="qa-nested-q"><b>{t.q[0]}</b></p>
+            {t.noAnswer ? <p className="small muted">The source gives no written answer for this question.</p> : <div className="qa-body" dangerouslySetInnerHTML={{ __html: html }} />}
+          </>}
+    </div>
+  )
+}
+
+export function QaCard({ qa, hideAll, n, seePos, lookup }: { qa: QaItem; hideAll: boolean; n?: number; seePos?: number; lookup?: Lookup }) {
+  const [open, setOpen] = useState<{ id: string; host: HTMLElement } | null>(null)
+  const onBody = (e: React.MouseEvent<HTMLDivElement>) => {
+    const a = (e.target as HTMLElement).closest?.('a[data-see]') as HTMLElement | null
+    if (!a) return
+    e.preventDefault()
+    const id = a.getAttribute('data-see') || ''
+    if (open?.id === id && open.host.previousElementSibling === (a.closest('li,p,td,div') || null)) { open.host.remove(); setOpen(null); return }
+    open?.host.remove()
+    const blk = (a.closest('li,p,td') || a.parentElement) as HTMLElement
+    const host = document.createElement('div')
+    blk.after(host)
+    setOpen({ id, host })
+  }
+  useEffect(() => () => { open?.host.remove() }, [open])
   const core = useCore()
   const nameOf = (id: string) => core?.topics.find(t => t.id === id)?.name || id
   const [hid, setHid] = useState<boolean | null>(null)
@@ -30,7 +66,9 @@ export function QaCard({ qa, hideAll, n }: { qa: QaItem; hideAll: boolean; n?: n
   const du = qa.tags.filter(t => t !== 'DU')
   const isDu = qa.tags.includes('DU')
   const html = useMemo(() => hidden ? '' : prep(qa.a), [hidden, qa.a])
+  useEffect(() => { if (hidden && open) { open.host.remove(); setOpen(null) } }, [hidden, open])
   const long = qa.a.length > 1200
+  const scen = isScenario(qa.q)
   return (
     <article className="qa-card">
       <div className="qa-top">
@@ -38,13 +76,24 @@ export function QaCard({ qa, hideAll, n }: { qa: QaItem; hideAll: boolean; n?: n
         {isDu && <span className="qa-du">DU</span>}
         {du.map(t => <span key={t} className="qa-sit">{sitting(t)}</span>)}
       </div>
-      <h3 className="qa-q">{qa.q[0]}</h3>
-      {qa.q.slice(1).map((x, i) => <p key={i} className="qa-also"><b>Also asked as:</b>{x}</p>)}
-      {hidden
+      {scen
+        ? <>
+          <p className="qa-scn">{qa.q[0]}</p>
+          <ol className="qa-subs" style={{ fontWeight: 700, margin: '6px 0 8px', paddingLeft: '1.4em' }}>{qa.q.slice(1).map((x, i) => <li key={i}>{x}</li>)}</ol>
+        </>
+        : <>
+          <h3 className="qa-q">{qa.q[0]}</h3>
+          {qa.q.slice(1).map((x, i) => <p key={i} className="qa-also"><b>Also asked as:</b>{x}</p>)}
+        </>}
+      {qa.noAnswer
+        ? <p className="qa-none">The source gives no written answer for this question.</p>
+        : hidden
         ? <button className="qa-show" onClick={() => setHid(false)}>Show answer</button>
         : <div className="qa-ans">
+          {qa.see && <p className="qa-see" style={{ color: 'var(--plum, #7b3f7b)', fontSize: '0.85em', margin: '0 0 6px' }}>{seePos ? `Same answer as Q ${seePos}` : 'Same answer as an earlier question'}</p>}
           <div className="qa-ah"><span>Answer</span><button className="qa-txt" onClick={() => setHid(true)}>Hide</button></div>
-          <div className={`qa-body ${long && !full ? 'clamp' : ''}`} dangerouslySetInnerHTML={{ __html: html }} />
+          <div className={`qa-body ${long && !full ? 'clamp' : ''}`} onClick={onBody} dangerouslySetInnerHTML={{ __html: html }} />
+          {open && createPortal(<SeeBox id={open.id} lookup={lookup} onClose={() => { open.host.remove(); setOpen(null) }} />, open.host)}
           {long && <button className="qa-more" aria-expanded={full} onClick={() => setFull(!full)}>{full ? 'Show less' : 'Read full answer'}</button>}
         </div>}
       {qa.topics.length > 0 && <div className="qa-topics">{qa.topics.map(id => <Link key={id} to={`/read/topic/${id}`}>{nameOf(id)}</Link>)}</div>}
@@ -63,6 +112,7 @@ export function QaChapter() {
   const [read, setRead] = useFlag(`read:qa:${slug}`)
   useEffect(() => { setCh(undefined); setShown(3); loadQaChapter(slug).then(c => { setCh(c); if (c) setPaper(c.paper) }) }, [slug])
   useEffect(() => { loadQaIndex() }, [])
+  const lookup = useCallback((id: string) => ch?.sections.flatMap(s => s.qa).find(x => x.id === id), [ch])
   const back = `/library/paper-${paper}`
   const ql = q.trim().toLowerCase()
   const secs = useMemo(() => (ch?.sections || []).map((s, i) => ({
@@ -97,7 +147,7 @@ export function QaChapter() {
           {visible.map(s => (
             <section key={s.i} id={`qs-${s.i}`} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <h2 className="qa-h"><span>{s.h}</span><small>{s.qa.length} question{s.qa.length === 1 ? '' : 's'}</small></h2>
-              {s.qa.map((x, k) => <QaCard key={x.id} qa={x} hideAll={hideAll} n={k + 1} />)}
+              {s.qa.map((x, k) => <QaCard key={x.id} qa={x} hideAll={hideAll} n={k + 1} lookup={lookup} seePos={x.see ? s.qa.findIndex(y => y.id === x.see) + 1 || undefined : undefined} />)}
             </section>
           ))}
           {!filtering && shown < secs.length && <button className="btn" onClick={() => setShown(shown + 3)}>Show more sections ({secs.length - shown} left)</button>}
@@ -108,6 +158,13 @@ export function QaChapter() {
   )
 }
 
+const lookupAny: Lookup = async (id) => {
+  const m = /^(p\d+-c\d+)-/.exec(id)
+  if (!m) return undefined
+  const ch = await loadQaChapter(m[1])
+  return ch?.sections.flatMap(s => s.qa).find(x => x.id === id)
+}
+
 function TopicQa({ paper, id, items }: { paper: number; id: string; items: QaItem[] | null }) {
   void paper; void id
   const [hideAll] = useState(true)
@@ -116,7 +173,7 @@ function TopicQa({ paper, id, items }: { paper: number; id: string; items: QaIte
   return (
     <section id="sec-qa" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
       <h2 className="sec">Final Prof Q&amp;A <span className="small muted">({items.length})</span></h2>
-      {items.map(x => <QaCard key={x.id} qa={x} hideAll={hideAll} />)}
+      {items.map(x => <QaCard key={x.id} qa={x} hideAll={hideAll} lookup={lookupAny} />)}
     </section>
   )
 }

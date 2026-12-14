@@ -62,39 +62,48 @@
     {
      "id": "p2-c19-0006",
      "q": [
-      "A 21 years male presented with high grade continued fever for 5 days without any localizing signs."
+      "A 21 years male presented with high grade continued fever for 5 days without any localizing signs.",
+      "What are the important differential diagnoses in context of Bangladesh?",
+      "How will you proceed to diagnose him?"
      ],
-     "a": "<ul><li>What are the important differential diagnoses in context of Bangladesh?</li><li>How will you proceed to diagnose him?</li></ul>\n\n<ul><li><b>Important DD in context of Bangladesh:</b><ul><li>Enteric fever.</li><li>Viral fevers.</li></ul></li><li><b>Diagnosis:</b><ul><li><b>Clinical features:</b></li><li><b>Enteric fever:</b></li><li>Fever with headache, myalgia.</li><li>Relative bradycardia.</li><li>Constipation.</li><li>Diarrhoea and vomiting in children.</li><li>Rarely mild splenomegaly.</li><li><b>Viral fevers:</b></li><li>Fever.</li><li>Headache, body ache, arthralgia.</li><li>Pain on eye movement (dengue).</li><li>Anorexia, nausea, vomiting.</li><li>Relative bradycardia.</li><li>Common cold.</li><li><b>Investigations:</b></li><li>Complete blood count. ➤ ESR, CRP.</li><li>Blood, urine or stool culture.</li><li>Chest X-ray (if features of respiratory tract infection).</li></ul></li></ul>",
+     "a": "<ul><li><b>Important DD in context of Bangladesh:</b><ul><li>Enteric fever.</li><li>Viral fevers.</li></ul></li><li><b>Diagnosis:</b><ul><li><b>Clinical features:</b></li><li><b>Enteric fever:</b></li><li>Fever with headache, myalgia.</li><li>Relative bradycardia.</li><li>Constipation.</li><li>Diarrhoea and vomiting in children.</li><li>Rarely mild splenomegaly.</li><li><b>Viral fevers:</b></li><li>Fever.</li><li>Headache, body ache, arthralgia.</li><li>Pain on eye movement (dengue).</li><li>Anorexia, nausea, vomiting.</li><li>Relative bradycardia.</li><li>Common cold.</li><li><b>Investigations:</b></li><li>Complete blood count. ➤ ESR, CRP.</li><li>Blood, urine or stool culture.</li><li>Chest X-ray (if features of respiratory tract infection).</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0007",
      "q": [
-      "A 45 year old man has presented with history of fever for 2 months and hepatosplenomegaly."
+      "A 45 year old man has presented with history of fever for 2 months and hepatosplenomegaly.",
+      "Mention 5 common causes with 2 key clinical features of each of them.",
+      "How would you investigate the patient?"
      ],
-     "a": "<ul><li>Mention 5 common causes with 2 key clinical features of each of them.</li><li>How would you investigate the patient?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "21M"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0008",
      "q": [
-      "A 40 year old man has presented with history of fever for 3 months and hepatosplenomegaly."
+      "A 40 year old man has presented with history of fever for 3 months and hepatosplenomegaly.",
+      "What are the possibilities?",
+      "How would you investigate the patient?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How would you investigate the patient?</li></ul>\n\n<p>5 common causes with 2 cilnical features of each:</p>\n<ul><li><b>Kala-azar:</b></li><li>&gt; Fever.</li><li>&gt; Splenomegaly.</li><li><b>Malaria:</b></li><li>&gt; Fever</li><li>&gt; Hepatosplenomegaly.</li><li><b>CML:</b></li><li>&gt; Purpura &amp; bruise.</li><li>&gt; Hepatosplenomegaly.</li><li><b>Disseminated tuberculosis:</b></li><li>&gt; Patient may be cachectic.</li><li>&gt; Lymphadenopathy.</li><li><b>Lymphoma:</b></li><li>&gt; Lymphadenopathy.</li><li>&gt; Hepatosplenomegaly.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>CBC with ESR</li><li>Peripheral blood film</li><li>ICT for Malaria, kala-azar</li><li>Chest X-ray</li><li>Lymph node biopsy and histopathology</li><li>Bone marrow examination</li></ul>",
+     "a": "<p>5 common causes with 2 cilnical features of each:</p>\n<ul><li><b>Kala-azar:</b></li><li>&gt; Fever.</li><li>&gt; Splenomegaly.</li><li><b>Malaria:</b></li><li>&gt; Fever</li><li>&gt; Hepatosplenomegaly.</li><li><b>CML:</b></li><li>&gt; Purpura &amp; bruise.</li><li>&gt; Hepatosplenomegaly.</li><li><b>Disseminated tuberculosis:</b></li><li>&gt; Patient may be cachectic.</li><li>&gt; Lymphadenopathy.</li><li><b>Lymphoma:</b></li><li>&gt; Lymphadenopathy.</li><li>&gt; Hepatosplenomegaly.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>CBC with ESR</li><li>Peripheral blood film</li><li>ICT for Malaria, kala-azar</li><li>Chest X-ray</li><li>Lymph node biopsy and histopathology</li><li>Bone marrow examination</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0009",
      "q": [
-      "A 50 years old man presents with cervical lymphadenopathy with fever-"
+      "A 50 years old man presents with cervical lymphadenopathy with fever-",
+      "What clinical information will you search for aetiology?",
+      "What investigations will you do for the patient?"
      ],
-     "a": "<ul><li>What clinical information will you search for aetiology?</li><li>What investigations will you do for the patient?</li></ul>\n\n<ul><li><b>Clinical information to be searched for:</b><ul><li><b>History:</b></li><li>Duration of fever – Acute or chronic.</li><li>Grading of fever – High grade or low grade.</li><li>History of infection in oral cavity or scalp.</li><li>Any bleeding manifestation.</li><li>Any chronic cough &amp; haemoptysis.<ul><li><b>Signs:</b></li></ul></li><li>Examination of the lymph node in details.</li><li>Bony tenderness.</li><li>Hepatomegaly.</li><li>Splenomegaly.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.<ul><li>Peripheral blood film.</li><li>Chest X-ray.</li><li>Lymph node biopsy and histopathology.</li><li>Bone marrow examination, if necessary.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Clinical information to be searched for:</b><ul><li><b>History:</b></li><li>Duration of fever – Acute or chronic.</li><li>Grading of fever – High grade or low grade.</li><li>History of infection in oral cavity or scalp.</li><li>Any bleeding manifestation.</li><li>Any chronic cough &amp; haemoptysis.<ul><li><b>Signs:</b></li></ul></li><li>Examination of the lymph node in details.</li><li>Bony tenderness.</li><li>Hepatomegaly.</li><li>Splenomegaly.</li></ul></li><li><b>Investigations:</b><ul><li>Complete blood count with ESR.<ul><li>Peripheral blood film.</li><li>Chest X-ray.</li><li>Lymph node biopsy and histopathology.</li><li>Bone marrow examination, if necessary.</li></ul></li></ul></li></ul>",
      "tags": [
       "DU",
       "15J"
@@ -107,30 +116,38 @@
     {
      "id": "p2-c19-0010",
      "q": [
-      "A young man has come to you with the complaints of fever for 3 months. He has huge hepatosplenomegaly."
+      "A young man has come to you with the complaints of fever for 3 months. He has huge hepatosplenomegaly.",
+      "What are the differential diagnoses?",
+      "Make a checklist of relevant questions you would ask the patient.",
+      "Mention the probable other clinical signs according to your differential diagnoses."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Make a checklist of relevant questions you would ask the patient.</li><li>Mention the probable other clinical signs according to your differential diagnoses.</li></ul>\n\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Kala-azar</li><li>Malaria</li><li>CML (Chronic myeloid leukaemia)</li><li>Disseminated TB</li><li>Lymphoma</li></ul>\n<p><b>Checklist of relevant questions:</b></p>\n<ul><li><b>Intensity:</b> Low grade or high grade.</li><li><b>Character:</b> Continued, intermittent or remittent.</li><li><b>Diurnal variation:</b> Evening rise of temperature in tuberculosis.</li></ul>\n<p><b>Associated symptoms:</b></p>\n<ul><li>Chills &amp; rigor in malaria.</li><li>Unconsciousness in cerebral malaria.</li><li>Night sweats in lymphoma, TB <i>etc.</i></li><li>Chronic cough with sputum production in tuberculosis.</li><li>Purpura &amp; bleeding manifestations in leukaemia.</li><li>Tiredness and palpitation (features of anaemia) in aplastic anaemia &amp; leukaemia.</li><li><b>Relieving factors:</b> Whether it is subsided by taking paracetamol.</li><li><b>Contact history:</b> Contact with the patient of tuberculosis.</li><li><b>Weight loss:</b> In TB, kala-azar, leukaemia, lymphoma.</li><li><b>Residence &amp; traveling history:</b> For malaria &amp; kala-azar.</li></ul>\n<p><b>Positive clinical findings according to D/D:</b></p>\n<ul><li><b>Kala-azar:</b><ul><li>Anaemia.</li><li>Splenomegaly.</li><li>Hepatomegaly.</li><li>Weight loss.</li></ul></li><li><b>Malaria:</b><ul><li>Anaemia.</li><li>Jaundice.</li><li>Hepatosplenomegaly.</li></ul></li><li><b>CML:</b><ul><li>Anaemia.</li><li>Purpura &amp; bruise.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li><li><b>Disseminated tuberculosis:</b><ul><li>Patient may be cachectic.</li><li>Lymphadenopathy.</li><li>Features of pleural effusion.</li></ul></li><li><b>Lymphoma:</b><ul><li>Anaemia.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul>",
+     "a": "<p><b>Differential diagnoses:</b></p>\n<ul><li>Kala-azar</li><li>Malaria</li><li>CML (Chronic myeloid leukaemia)</li><li>Disseminated TB</li><li>Lymphoma</li></ul>\n<p><b>Checklist of relevant questions:</b></p>\n<ul><li><b>Intensity:</b> Low grade or high grade.</li><li><b>Character:</b> Continued, intermittent or remittent.</li><li><b>Diurnal variation:</b> Evening rise of temperature in tuberculosis.</li></ul>\n<p><b>Associated symptoms:</b></p>\n<ul><li>Chills &amp; rigor in malaria.</li><li>Unconsciousness in cerebral malaria.</li><li>Night sweats in lymphoma, TB <i>etc.</i></li><li>Chronic cough with sputum production in tuberculosis.</li><li>Purpura &amp; bleeding manifestations in leukaemia.</li><li>Tiredness and palpitation (features of anaemia) in aplastic anaemia &amp; leukaemia.</li><li><b>Relieving factors:</b> Whether it is subsided by taking paracetamol.</li><li><b>Contact history:</b> Contact with the patient of tuberculosis.</li><li><b>Weight loss:</b> In TB, kala-azar, leukaemia, lymphoma.</li><li><b>Residence &amp; traveling history:</b> For malaria &amp; kala-azar.</li></ul>\n<p><b>Positive clinical findings according to D/D:</b></p>\n<ul><li><b>Kala-azar:</b><ul><li>Anaemia.</li><li>Splenomegaly.</li><li>Hepatomegaly.</li><li>Weight loss.</li></ul></li><li><b>Malaria:</b><ul><li>Anaemia.</li><li>Jaundice.</li><li>Hepatosplenomegaly.</li></ul></li><li><b>CML:</b><ul><li>Anaemia.</li><li>Purpura &amp; bruise.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li><li><b>Disseminated tuberculosis:</b><ul><li>Patient may be cachectic.</li><li>Lymphadenopathy.</li><li>Features of pleural effusion.</li></ul></li><li><b>Lymphoma:</b><ul><li>Anaemia.</li><li>Lymphadenopathy.</li><li>Hepatosplenomegaly.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0011",
      "q": [
-      "A 20 years old man presented with history of fever for 3 months and hepatosplenomegaly."
+      "A 20 years old man presented with history of fever for 3 months and hepatosplenomegaly.",
+      "Mention 4 common differentials with 2 key clinical features of each of them.",
+      "Mention investigations for this patient with reasons."
      ],
-     "a": "<ul><li>Mention 4 common differentials with 2 key clinical features of each of them.</li><li>Mention investigations for this patient with reasons.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20M"
      ],
-     "topics": []
+     "topics": [],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0012",
      "q": [
-      "A 20 years old man presented with history of fever for 3 months and hepatosplenomegaly."
+      "A 20 years old man presented with history of fever for 3 months and hepatosplenomegaly.",
+      "Mention 4 common causes with key clinical features.",
+      "Mention investigations of this patient."
      ],
-     "a": "<ul><li>Mention 4 common causes with key clinical features.</li><li>Mention investigations of this patient.</li></ul>\n\n<p><b>4 causes with key clinical features:</b> Please see above.</p>\n<p><b>Investigations:</b> Please see above.</p>",
+     "a": "<p><b>4 causes with key clinical features:</b> <a data-see=\"p2-c19-0010\" href=\"#\">See the answer: A young man has come to you with the complaints of fever for 3 months. He has h…</a></p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0009\" href=\"#\">See the answer: A 50 years old man presents with cervical lymphadenopathy with fever-</a></p>",
      "tags": [
       "DU",
       "18Ju"
@@ -188,18 +205,22 @@
     {
      "id": "p2-c19-0018",
      "q": [
-      "A 30 years old male patient was admitted into medicine ward with fever and unconsciousness for 3 days."
+      "A 30 years old male patient was admitted into medicine ward with fever and unconsciousness for 3 days.",
+      "What are the possibilities?",
+      "How history and clinical examination will help you to reach diagnosis?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How history and clinical examination will help you to reach diagnosis?</li></ul>\n\n<ul><li><b>Possibilities:</b><ul><li>Meningitis.</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li></ul></li><li><b>History and clinical examination:</b><ul><li>High grade fever, headache, drowsiness, skin rash, features of meningism → Meningitis</li><li>Low grade fever, prodromal features, convulsion → Encephalitis</li><li>Travelling malaria endemic zone, fever with chills &amp; rigor, fever subsides with sweating, hepatosplenomegaly → Cerebral malaria</li><li>High grade fever, convulsion, features of ICSOL → Cerebral abscess.</li></ul></li></ul>",
+     "a": "<ul><li><b>Possibilities:</b><ul><li>Meningitis.</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li></ul></li><li><b>History and clinical examination:</b><ul><li>High grade fever, headache, drowsiness, skin rash, features of meningism → Meningitis</li><li>Low grade fever, prodromal features, convulsion → Encephalitis</li><li>Travelling malaria endemic zone, fever with chills &amp; rigor, fever subsides with sweating, hepatosplenomegaly → Cerebral malaria</li><li>High grade fever, convulsion, features of ICSOL → Cerebral abscess.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0019",
      "q": [
-      "A 30 years old male patient was admitted into medicine ward with fever and unconsciousness for 3 days."
+      "A 30 years old male patient was admitted into medicine ward with fever and unconsciousness for 3 days.",
+      "What are the possibilities?",
+      "Give the outline of management of this patient."
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>Give the outline of management of this patient.</li></ul>\n\n<ul><li><b>Possibilities:</b><ul><li>Meningitis.</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li><li>Septicaemia.</li></ul></li><li><b>Outline of management:</b><ul><li><b>General supportive management:</b><ul><li>Maintenance of airway, breathing, circulation.</li><li>NG feeding.</li><li>Care of skin, bowel, urinary bladder.</li><li>Regular passive exercise to prevent DVT.</li><li><b>Specific management:</b> According to diagnosis.</li></ul></li></ul></li></ul>",
+     "a": "<ul><li><b>Possibilities:</b><ul><li>Meningitis.</li><li>Encephalitis.</li><li>Cerebral malaria.</li><li>Cerebral abscess.</li><li>Septicaemia.</li></ul></li><li><b>Outline of management:</b><ul><li><b>General supportive management:</b><ul><li>Maintenance of airway, breathing, circulation.</li><li>NG feeding.</li><li>Care of skin, bowel, urinary bladder.</li><li>Regular passive exercise to prevent DVT.</li><li><b>Specific management:</b> According to diagnosis.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": []
     }
@@ -245,9 +266,10 @@
      "id": "p2-c19-0023",
      "q": [
       "What are the causes of fever with skin rash?",
-      "A patient presented with fever & maculopapular rash."
+      "A patient presented with fever & maculopapular rash.",
+      "Mention 5 important D/D."
      ],
-     "a": "<ul><li>Mention 5 important D/D.</li></ul>\n\n<p>Causes of fever and rash:</p>\n<ul><li><b>Macular / maculopapular rash:</b> Dengue, measles, typhoid, rickettsial infections, rubella, enterovirus, HIV-1, EBV, CMV, secondary syphilis.</li><li><b>Petechial or purpuric rash:</b> Viral haemorrhagic fevers (VHF), yellow fever, meningococcal sepsis, leptospirosis, rickettsial spotted fevers, malaria, any septicaemia with DIC.</li><li><b>Vesicular rash:</b> Monkey pox, insect bites, rickettsial pox, chicken pox, shingles (herpes zoster virus), herpes simplex virus.</li><li><b>Urticarial rash:</b> Katayama fever (Schistosomiasis), Toxocara spp., Strongyloides stercoralis, Fascioliasis, cutaneous larva migrans.</li><li><b>Ulcers:</b> Leishmaniasis, Mycobacterium ulcerans (Buruli ulcer), Dracunculosis, tropical ulcer (Fusobacterium ulcerans and Treponemma vincentii), anthrax, rickettsial eschar, erythema (staphylococci, streptococci).</li><li><b>Papules:</b> Scabies, insect bites, prickly heat, ringworm.</li><li><b>Nodules or plaques:</b> Leprosy, chromoblastomycosis, dimorphic fungi, trypanosomiasis, myiasis (larvae of Tumbu or bot fly), tungiasis (Tunga penetrans).</li><li><b>Migratory linear rash:</b> Cutaneous larva migrans (dog hookworms), Strongyloides stercoralis.</li><li><b>Migratory papules / nodules:</b> Loa loa, Gnathosomiasis, Schistosomiasis.</li><li><b>Thickened skin:</b> Elephantiasis (filariasis), Mycetoma (fungi / Nocardia spp.).</li></ul>",
+     "a": "<p>Causes of fever and rash:</p>\n<ul><li><b>Macular / maculopapular rash:</b> Dengue, measles, typhoid, rickettsial infections, rubella, enterovirus, HIV-1, EBV, CMV, secondary syphilis.</li><li><b>Petechial or purpuric rash:</b> Viral haemorrhagic fevers (VHF), yellow fever, meningococcal sepsis, leptospirosis, rickettsial spotted fevers, malaria, any septicaemia with DIC.</li><li><b>Vesicular rash:</b> Monkey pox, insect bites, rickettsial pox, chicken pox, shingles (herpes zoster virus), herpes simplex virus.</li><li><b>Urticarial rash:</b> Katayama fever (Schistosomiasis), Toxocara spp., Strongyloides stercoralis, Fascioliasis, cutaneous larva migrans.</li><li><b>Ulcers:</b> Leishmaniasis, Mycobacterium ulcerans (Buruli ulcer), Dracunculosis, tropical ulcer (Fusobacterium ulcerans and Treponemma vincentii), anthrax, rickettsial eschar, erythema (staphylococci, streptococci).</li><li><b>Papules:</b> Scabies, insect bites, prickly heat, ringworm.</li><li><b>Nodules or plaques:</b> Leprosy, chromoblastomycosis, dimorphic fungi, trypanosomiasis, myiasis (larvae of Tumbu or bot fly), tungiasis (Tunga penetrans).</li><li><b>Migratory linear rash:</b> Cutaneous larva migrans (dog hookworms), Strongyloides stercoralis.</li><li><b>Migratory papules / nodules:</b> Loa loa, Gnathosomiasis, Schistosomiasis.</li><li><b>Thickened skin:</b> Elephantiasis (filariasis), Mycetoma (fungi / Nocardia spp.).</li></ul>",
      "tags": [
       "DU",
       "12Ju"
@@ -281,55 +303,67 @@
     {
      "id": "p2-c19-0026",
      "q": [
-      "A 25-year-old man presents with fever for 5 days and rash."
+      "A 25-year-old man presents with fever for 5 days and rash.",
+      "What information you will ask from history for diagnosis?",
+      "How will you investigate them?"
      ],
-     "a": "<ul><li>What information you will ask from history for diagnosis?</li><li>How will you investigate them?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "20N"
      ],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0027",
      "q": [
-      "A 20 year old man presented with history of fever with purpuric rashes for 8 days."
+      "A 20 year old man presented with history of fever with purpuric rashes for 8 days.",
+      "What clinical history would you search to reach a diagnosis?",
+      "How would you investigate him?"
      ],
-     "a": "<ul><li>What clinical history would you search to reach a diagnosis?</li><li>How would you investigate him?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "22M"
      ],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0028",
      "q": [
-      "A 26 years male patient presented with fever for 6 days with rashes over limbs and trunk."
+      "A 26 years male patient presented with fever for 6 days with rashes over limbs and trunk.",
+      "What are the possibilities?",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you investigate this patient?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0029",
      "q": [
-      "A 25 years old man presents with fever and rash for 7 days."
+      "A 25 years old man presents with fever and rash for 7 days.",
+      "Mention three common differentials with their key clinical features.",
+      "How will you investigate them?"
      ],
-     "a": "<ul><li>Mention three common differentials with their key clinical features.</li><li>How will you investigate them?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "17J"
      ],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0030",
@@ -357,9 +391,12 @@
     {
      "id": "p2-c19-0032",
      "q": [
-      "A 40 years old female presented with vomiting and diarrhoea for three days."
+      "A 40 years old female presented with vomiting and diarrhoea for three days.",
+      "What history and clinical examination will you do in this patient?",
+      "Mention the important investigations.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What history and clinical examination will you do in this patient?</li><li>Mention the important investigations.</li><li>How will you manage this patient?</li></ul>\n\n<p>History</p>\n<ul><li>Foods ingested.</li><li>Duration and frequency of diarrhoea.</li><li>Traveling.</li><li>Presence of blood or steatorrhoea.</li><li>Abdominal pain and tenesmus.</li><li>Endemic diarrhoea.</li></ul>\n<p><b>Clinical examination:</b></p>\n<ul><li>Fever.</li><li>Signs of dehydration.</li><li>Abdominal tenderness.</li><li>Jaundice.</li><li>Palpable liver.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>S. creatinine</li><li>SGPT</li><li>S. electrolyte</li><li>ECG</li><li>USG of whole abdomen</li></ul>\n<p><b>Management:</b></p>\n<ul><li>Infusion of cholera saline.</li><li>Correction of electrolyte imbalance.</li><li>Antiemetic.</li><li>Antibiotic if indicated.</li><li>Treatment of cause.</li></ul>",
+     "a": "<p>History</p>\n<ul><li>Foods ingested.</li><li>Duration and frequency of diarrhoea.</li><li>Traveling.</li><li>Presence of blood or steatorrhoea.</li><li>Abdominal pain and tenesmus.</li><li>Endemic diarrhoea.</li></ul>\n<p><b>Clinical examination:</b></p>\n<ul><li>Fever.</li><li>Signs of dehydration.</li><li>Abdominal tenderness.</li><li>Jaundice.</li><li>Palpable liver.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>S. creatinine</li><li>SGPT</li><li>S. electrolyte</li><li>ECG</li><li>USG of whole abdomen</li></ul>\n<p><b>Management:</b></p>\n<ul><li>Infusion of cholera saline.</li><li>Correction of electrolyte imbalance.</li><li>Antiemetic.</li><li>Antibiotic if indicated.</li><li>Treatment of cause.</li></ul>",
      "tags": [],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
@@ -368,9 +405,12 @@
     {
      "id": "p2-c19-0033",
      "q": [
-      "A 50 years old man presented with passage of loose watery stool and abdominal pain for two days."
+      "A 50 years old man presented with passage of loose watery stool and abdominal pain for two days.",
+      "What clinical information do you search to evaluate the patient?",
+      "Write down the possible aetiology of this condition.",
+      "Write down the indication of antibiotic for this condition."
      ],
-     "a": "<ul><li>What clinical information do you search to evaluate the patient?</li><li>Write down the possible aetiology of this condition.</li><li>Write down the indication of antibiotic for this condition.</li></ul>\n\n<p>Clinical information:</p>\n<ul><li>Foods ingested</li><li>Duration and frequency of diarrhoea</li><li>Presence of blood or steatorrhoea</li><li>Abdominal pain and tenesmus</li><li>Endemic diarrhoea</li><li>Fever</li></ul>\n<p><b>Possible aetiology:</b></p>\n<p>Please see above.</p>\n<p><b>Indication of antibiotic in diarrhoea:</b></p>\n<ul><li>Systemic involvement</li><li>Immunocompromise or significant comorbidity</li><li>Shigella dysenteriae infection</li><li>Invasive salmonellosis - in particular, typhoid fever</li><li><b>Cholera epidemics For more curiosity:</b></li></ul>\n\n<p><b>Antidiarrhoeal, antimotility and antisecretory agents:</b></p>\n<ul><li>These agents are not recommended in acute infective diarrhoea.</li><li>Loperamide, diphenoxylate and opiates are potentially dangerous in dysentery in childhood, causing intussusception.</li><li>Antisecretory agents, such as bismuth and chlorpromazine, may make the stools appear bulkier but do not reduce stool fluid losses and may cause significant sedation.</li></ul>",
+     "a": "<p>Clinical information:</p>\n<ul><li>Foods ingested</li><li>Duration and frequency of diarrhoea</li><li>Presence of blood or steatorrhoea</li><li>Abdominal pain and tenesmus</li><li>Endemic diarrhoea</li><li>Fever</li></ul>\n<p><b>Possible aetiology:</b></p>\n<p>Please see above.</p>\n<p><b>Indication of antibiotic in diarrhoea:</b></p>\n<ul><li>Systemic involvement</li><li>Immunocompromise or significant comorbidity</li><li>Shigella dysenteriae infection</li><li>Invasive salmonellosis - in particular, typhoid fever</li><li><b>Cholera epidemics For more curiosity:</b></li></ul>\n\n<p><b>Antidiarrhoeal, antimotility and antisecretory agents:</b></p>\n<ul><li>These agents are not recommended in acute infective diarrhoea.</li><li>Loperamide, diphenoxylate and opiates are potentially dangerous in dysentery in childhood, causing intussusception.</li><li>Antisecretory agents, such as bismuth and chlorpromazine, may make the stools appear bulkier but do not reduce stool fluid losses and may cause significant sedation.</li></ul>",
      "tags": [],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
@@ -415,9 +455,13 @@
      "id": "p2-c19-0037",
      "q": [
       "How will you manage a case of giardiasis?",
-      "A patient presented to you with the complaints of passage of yellowish & greasy stools & persistent loose motion."
+      "A patient presented to you with the complaints of passage of yellowish & greasy stools & persistent loose motion.",
+      "What is your diagnosis?",
+      "How you investigate the case?",
+      "How to treat the case?",
+      "What is the organism responsible for this condition?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How you investigate the case?</li><li>How to treat the case?</li><li>What is the organism responsible for this condition?</li></ul>\n\n<p>Diagnosis: Giardiasis.</p>\n<p><b>Management:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li>Diarrhoea &amp; abdominal pain.</li><li>Weakness.</li><li>Anorexia, nausea, vomiting.</li><li>On examination - Abdominal distension &amp; tenderness.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Microscopic examination of stool – Cysts or trophozoites.</li><li>Examination of endoscopically obtained duodenal or jejunal aspiration.</li><li>Antigen detection in stool.</li><li>Jejunal biopsy.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Metronidazole, 400 mg 8-hourly for 10 days, or ✓ Single dose of Tinidazole 2 gm.</li></ul>\n<p><b>Organism responsible:</b> Giardia lamblia.</p>",
+     "a": "<p>Diagnosis: Giardiasis.</p>\n<p><b>Management:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li>Diarrhoea &amp; abdominal pain.</li><li>Weakness.</li><li>Anorexia, nausea, vomiting.</li><li>On examination - Abdominal distension &amp; tenderness.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Microscopic examination of stool – Cysts or trophozoites.</li><li>Examination of endoscopically obtained duodenal or jejunal aspiration.</li><li>Antigen detection in stool.</li><li>Jejunal biopsy.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Metronidazole, 400 mg 8-hourly for 10 days, or ✓ Single dose of Tinidazole 2 gm.</li></ul>\n<p><b>Organism responsible:</b> Giardia lamblia.</p>",
      "tags": [],
      "topics": [
       "P2-pyrexia-of-unknown-origin-puo"
@@ -453,9 +497,12 @@
     {
      "id": "p2-c19-0040",
      "q": [
-      "A patient presented to you with abdominal pain and fever. He has the history of loose motion over 10 times and stool is bright red in colour."
+      "A patient presented to you with abdominal pain and fever. He has the history of loose motion over 10 times and stool is bright red in colour.",
+      "What is your diagnosis?",
+      "How will you investigate the case?",
+      "Write down the treatment of this case."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you investigate the case?</li><li>Write down the treatment of this case.</li></ul>\n\n<p>Diagnosis: Bacillary dysentery.</p>\n<p><b>Investigation:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Bacillary dysentery.</p>\n<p><b>Investigation:</b> <a data-see=\"p2-c19-0067\" href=\"#\">See the answer: A 40 year old lady presented with fever, cough and respiratory distress for 4 d…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0106\" href=\"#\">See the answer: A 35 years old man coming from Dhaka presented with fever, arthralgia, retro-or…</a></p>",
      "tags": [],
      "topics": [
       "P2-dysentery"
@@ -494,9 +541,11 @@
     {
      "id": "p2-c19-0043",
      "q": [
-      "A 35 year old woman presents with frequent loose motion and abdominal cramps for 3 days."
+      "A 35 year old woman presents with frequent loose motion and abdominal cramps for 3 days.",
+      "How will you differentiate amoebic and bacillary dysentery in this patient?",
+      "How will you manage a case of amoebic dysentery?"
      ],
-     "a": "<ul><li>How will you differentiate amoebic and bacillary dysentery in this patient?</li><li>How will you manage a case of amoebic dysentery?</li></ul>\n\n<ul><li><b>Differences between amoebic and bacillary dysentery:</b> Please see above.</li><li><b>Management of amoebic dysentery:</b> Please see above.</li></ul>\n<p>Viral infections</p>",
+     "a": "<ul><li><b>Differences between amoebic and bacillary dysentery:</b> <a data-see=\"p2-c19-0042\" href=\"#\">See the answer: How will you differentiate amoebic and bacillary dysentery?</a></li><li><b>Management of amoebic dysentery:</b> <a data-see=\"p2-c19-0042\" href=\"#\">See the answer: How will you differentiate amoebic and bacillary dysentery?</a></li></ul>\n<p>Viral infections</p>",
      "tags": [
       "DU",
       "22N"
@@ -527,9 +576,10 @@
       "Write short notes on: COVID-19.",
       "Write short note on: SARS-COV2 infection."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Clinical classifications of COVID-19 infection:</p>\n<p>Mild Influenza like illness Moderate Pneumonia (CRB 65 score- 0) Severe pneumonia Critical ARDS, Sepsis, Septic shock</p>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c19-0047"
     },
     {
      "id": "p2-c19-0046",
@@ -730,36 +780,46 @@
     {
      "id": "p2-c19-0067",
      "q": [
-      "A 40 year old lady presented with fever, cough and respiratory distress for 4 days. On examination, oxygen saturation was 88% and investigation showed CRP-48 mg/l and serum ferritin 420 ng/ml."
+      "A 40 year old lady presented with fever, cough and respiratory distress for 4 days. On examination, oxygen saturation was 88% and investigation showed CRP-48 mg/l and serum ferritin 420 ng/ml.",
+      "What is your provisional diagnosis?",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you manage this patient?</li></ul>\n<p>Severe COVID-19.</p>\n<p>Management:</p>\n<p>Please see above.</p>",
+     "a": "<p>Severe COVID-19.</p>\n<p>Management:</p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0068",
      "q": [
-      "A 30 years old man recently comes from UAE, presented to you with fever and cough, sore throat for 3 days and shortness of breath for last 18 hours."
+      "A 30 years old man recently comes from UAE, presented to you with fever and cough, sore throat for 3 days and shortness of breath for last 18 hours.",
+      "What is your clinical diagnosis?",
+      "Name four necessary investigations for confirming your diagnosis.",
+      "Give an outline of management of this patient."
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Name four necessary investigations for confirming your diagnosis.</li><li>Give an outline of management of this patient.</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> COVID-19.</li><li><b>Necessary investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> COVID-19.</li><li><b>Necessary investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p2-c19-0019\" href=\"#\">See the answer: A 30 years old male patient was admitted into medicine ward with fever and unco…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0069",
      "q": [
-      "A 50 years old man presented to you fever and dry cough for 6 days, shortness of breath for 1 days. On query he has anosmia and throat pain. His oxygen saturation 87%."
+      "A 50 years old man presented to you fever and dry cough for 6 days, shortness of breath for 1 days. On query he has anosmia and throat pain. His oxygen saturation 87%.",
+      "What is the most probable diagnosis?",
+      "Write down the name of investigations with their expected findings to reach your diagnosis?"
      ],
-     "a": "<ul><li>What is the most probable diagnosis?</li><li>Write down the name of investigations with their expected findings to reach your diagnosis?</li></ul>\n\n<ul><li><b>Most probable diagnosis:</b> COVID-19 infection.</li><li><b>Investigations and possible finding:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most probable diagnosis:</b> COVID-19 infection.</li><li><b>Investigations and possible finding:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0070",
      "q": [
-      "A 45 years male patient reported to you out patient department with fever, dry cough and myalgia for 3 days. He has moderate respiratory distress for last 06 hours."
+      "A 45 years male patient reported to you out patient department with fever, dry cough and myalgia for 3 days. He has moderate respiratory distress for last 06 hours.",
+      "What are the differential diagnoses?",
+      "What precaution will you take to attend the patient?",
+      "How will you investigate this patient?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>What precaution will you take to attend the patient?</li><li>How will you investigate this patient?</li></ul>\n\n<ul><li><b>Differential diagnosis:</b><ul><li>COVID-19 ➢ Pneumonia ➢ Heart failure (Viral myocarditis)</li></ul></li><li><b>Precaution before attend the patient:</b></li></ul>\n<p>I will wear Personal Protective Equipment (PPE) which includes</p>\n<ul><li>Gown with shoe and head cover</li><li>Mask - N95 / FFP 2 mask</li><li>Googles</li><li>Face shield</li><li>Hand gloves</li><li><b>Investigations:</b></li><li>CBC ➢ Chest X-ray ➢ Pulse Oximetry ➢ Arterial blood gas analysis ➢ ECG ➢ RT-PCR for SARS CoV-2</li></ul>",
+     "a": "<ul><li><b>Differential diagnosis:</b><ul><li>COVID-19 ➢ Pneumonia ➢ Heart failure (Viral myocarditis)</li></ul></li><li><b>Precaution before attend the patient:</b></li></ul>\n<p>I will wear Personal Protective Equipment (PPE) which includes</p>\n<ul><li>Gown with shoe and head cover</li><li>Mask - N95 / FFP 2 mask</li><li>Googles</li><li>Face shield</li><li>Hand gloves</li><li><b>Investigations:</b></li><li>CBC ➢ Chest X-ray ➢ Pulse Oximetry ➢ Arterial blood gas analysis ➢ ECG ➢ RT-PCR for SARS CoV-2</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -768,12 +828,13 @@
      "q": [
       "How will you diagnose COVID-19 disease in children according to national guideline?"
      ],
-     "a": "<p>Diagnosis of COVID -19 in children: Please see above (Investigations are same as adult).</p>",
+     "a": "<p>Investigations for covid-19 infection:</p>\n<ul><li><b>Detection of virus:</b><ul><li>RT-PCR for SARS CoV-2.</li><li>Specimen - Oropharyngeal swab, nasal swab, nasopharyngeal secretion, sputum, bronchoalveolar lavage, airway secretion.</li><li><b>Timing:</b> Mostly positive after 3- 5 days.</li><li><b>Antibody detection:</b> Usually positive after 5 days.</li></ul></li><li><b>Radiology and imaging:</b><ul><li>Chest X-ray &gt; CT scan</li></ul></li><li><b>Supportive investigations:</b><ul><li><b>CBC:</b> Lymphopenia, leucopenia, leucovytosis, thrombocytopenia. Neutrophil to Lyphocyte ratio (NLR) – more than 3.5 indicates poor prognosis.</li></ul></li><li>CRP - raised</li><li>Prolactin - Normal</li><li>Blood culture - negative</li><li>Liver and Renal function test – may be abnormal depending on severity</li><li>Serum ferritin, LDH, D-dimer – usually raised</li><li><b>Exclusion of differential:</b> Malaria, Dengue, TB.</li></ul>\n<p><b>Note:</b> Combination of Low WBC, Elevated CRP and Bilateral pneumonia in CXR or Ground glass opacity in HRCT is highly suggestive of COVID -19 irrespective of RT-PCR result.</p>",
      "tags": [
       "DU",
       "20M"
      ],
-     "topics": []
+     "topics": [],
+     "see": "p2-c19-0048"
     },
     {
      "id": "p2-c19-0072",
@@ -861,14 +922,16 @@
      "id": "p2-c19-0079",
      "q": [
       "What is the case definition of dengue fever, dengue haemorrhagic fever and dengue shock syndrome according to national guideline?",
-      "A 23 year old male presented with fever for 2 days, you diagnose him a patient of dengue fever."
+      "A 23 year old male presented with fever for 2 days, you diagnose him a patient of dengue fever.",
+      "How will you investigate him?"
      ],
-     "a": "<ul><li>How will you investigate him?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-dengue-fever",
       "P2-dengue-fever-child"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0080",
@@ -1092,9 +1155,10 @@
     {
      "id": "p2-c19-0099",
      "q": [
-      "A 20 year old man presented with history of fever with retro-orbital pain for 5 days and purpuric rashes for 1 day."
+      "A 20 year old man presented with history of fever with retro-orbital pain for 5 days and purpuric rashes for 1 day.",
+      "What other clinical features from history will you search to reach a diagnosis?"
      ],
-     "a": "<ul><li>What other clinical features from history will you search to reach a diagnosis?</li></ul>\n\n<p>Clinical features from history:</p>\n<p>Please see above clinical features of dengue fever.</p>\n<p><b>Investigations:</b> Please see above.</p>",
+     "a": "<p>Clinical features from history:</p>\n<p>Please see above clinical features of dengue fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0078\" href=\"#\">See the answer: How will you investigate a case of dengue fever?</a></p>",
      "tags": [
       "DU",
       "24N"
@@ -1104,9 +1168,11 @@
     {
      "id": "p2-c19-0100",
      "q": [
-      "A 20 year old man presents with history of fever and retro-orbital pain for 4 days and purpuric rashes for 1 day."
+      "A 20 year old man presents with history of fever and retro-orbital pain for 4 days and purpuric rashes for 1 day.",
+      "What other clinical features from history will you search to reach a diagnosis?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li>What other clinical features from history will you search to reach a diagnosis?</li><li>How will you treat him?</li></ul>\n\n<p>Clinical features from history:</p>\n<p>Please see above clinical features of dengue fever. Treatment: Please see above.</p>",
+     "a": "<p>Clinical features from history:</p>\n<p>Please see above clinical features of dengue fever. Treatment: <a data-see=\"p2-c19-0078\" href=\"#\">See the answer: How will you investigate a case of dengue fever?</a></p>",
      "tags": [
       "DU",
       "22N"
@@ -1116,162 +1182,211 @@
     {
      "id": "p2-c19-0101",
      "q": [
-      "A 30 years old man presented with fever, headache, myalgia and retro-orbital pain for five days with maculopapular rash for one day."
+      "A 30 years old man presented with fever, headache, myalgia and retro-orbital pain for five days with maculopapular rash for one day.",
+      "What is your diagnosis?",
+      "How will you assess severity of this patient?",
+      "What complications may arise in this patient?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you assess severity of this patient?</li><li>What complications may arise in this patient?</li></ul>\n\n<ul><li><b>My diagnosis:</b></li></ul>\n<p>Dengue fever.</p>\n<ul><li><b>Assessment of severity:</b></li></ul>\n<p>Please see above severity grading of dengue fever.</p>\n<ul><li><b>Complications:</b></li></ul>\n<p>Please see above.</p>",
+     "a": "<ul><li><b>My diagnosis:</b></li></ul>\n<p>Dengue fever.</p>\n<ul><li><b>Assessment of severity:</b></li></ul>\n<p>Please see above severity grading of dengue fever.</p>\n<ul><li><b>Complications:</b></li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0102",
      "q": [
-      "A 20-year-old boy presented with history of sudden onset high grade fever associated with headache, body ache, backache for which he took paracetamol for initial 4 days. At 5th day he noticed maculopapular rash all over the body."
+      "A 20-year-old boy presented with history of sudden onset high grade fever associated with headache, body ache, backache for which he took paracetamol for initial 4 days. At 5th day he noticed maculopapular rash all over the body.",
+      "What is the probable diagnosis?",
+      "How will you asses the patient?",
+      "What investigations you will do now?",
+      "Give a management plan for him."
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>How will you asses the patient?</li><li>What investigations you will do now?</li><li>Give a management plan for him.</li></ul>\n\n<p>My diagnosis:</p>\n<p>Dengue fever.</p>\n<p><b>Assessment:</b></p>\n<p>Please see above.</p>\n<p><b>Investigation:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>My diagnosis:</p>\n<p>Dengue fever.</p>\n<p><b>Assessment:</b></p>\n<p>Please see above.</p>\n<p><b>Investigation:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0103",
      "q": [
-      "A 30 years lady presented with 4 days fever, rash and generalized body ache. She recently travels from Dhaka."
+      "A 30 years lady presented with 4 days fever, rash and generalized body ache. She recently travels from Dhaka.",
+      "What is the most likely diagnosis?",
+      "How will you manage of this condition?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you manage of this condition?</li></ul>\n\n<ul><li><b>Likely diagnosis:</b> Dengue fever.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Dengue fever.</li><li><b>Management:</b> <a data-see=\"p2-c19-0102\" href=\"#\">See the answer: A 20-year-old boy presented with history of sudden onset high grade fever assoc…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0104",
      "q": [
-      "A 20 years Male presents with fever for 5 days, severe body ache and ocular pain for same duration. He has history of recent travel to Dhaka. Investigations reveal thrombocytopenia with leucopenia, haematocrit 45%."
+      "A 20 years Male presents with fever for 5 days, severe body ache and ocular pain for same duration. He has history of recent travel to Dhaka. Investigations reveal thrombocytopenia with leucopenia, haematocrit 45%.",
+      "What is the most probable diagnosis?",
+      "What are the warning signs do you search during evaluation of the patient?",
+      "How will you treat and follow up the patient?"
      ],
-     "a": "<ul><li>What is the most probable diagnosis?</li><li>What are the warning signs do you search during evaluation of the patient?</li><li>How will you treat and follow up the patient?</li></ul>\n\n<p>Probable diagnosis: Dengue Warning signs:</p>\n<p>Please see above.</p>\n<p><b>Treatment and follow up:</b></p>\n<p>Please see above.</p>\n<p>Please see above.</p>",
+     "a": "<p>Probable diagnosis: Dengue Warning signs:</p>\n<p>Please see above.</p>\n<p><b>Treatment and follow up:</b></p>\n<p>Please see above.</p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0105",
      "q": [
-      "A 45 year old businessman presented to you with fever, bodyache, peri-orbital pain and backache for 3 days. He has a recent history of travelling in Dhaka city."
+      "A 45 year old businessman presented to you with fever, bodyache, peri-orbital pain and backache for 3 days. He has a recent history of travelling in Dhaka city.",
+      "What is your most likely diagnosis?",
+      "How will you investigate this patient and what are your positive findings?",
+      "How will you manage the person?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>How will you investigate this patient and what are your positive findings?</li><li>How will you manage the person?</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p>Dengue fever.</p>\n<p><b>Investigations with expected findings:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p>Dengue fever.</p>\n<p><b>Investigations with expected findings:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0106",
      "q": [
-      "A 35 years old man coming from Dhaka presented with fever, arthralgia, retro-orbital pain and maculopapular rash. On examination tourniquet test is positive and petechiae are present."
+      "A 35 years old man coming from Dhaka presented with fever, arthralgia, retro-orbital pain and maculopapular rash. On examination tourniquet test is positive and petechiae are present.",
+      "What is your diagnosis?",
+      "What is your investigation and treatment plan?",
+      "Mention the warning sign's you will look for?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is your investigation and treatment plan?</li><li>Mention the warning sign's you will look for?</li></ul>\n\n<p>My diagnosis:</p>\n<p>Dengue hemorrhagic fever.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment plan:</b></p>\n<p>Please see above.</p>\n<p><b>Warning's sign:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>My diagnosis:</p>\n<p>Dengue hemorrhagic fever.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment plan:</b></p>\n<p>Please see above.</p>\n<p><b>Warning's sign:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0107",
      "q": [
-      "A 30 years old man presented with fever, headache, myalgia and retro-orbital pain for five days with maculopapular rash for one day."
+      "A 30 years old man presented with fever, headache, myalgia and retro-orbital pain for five days with maculopapular rash for one day.",
+      "What is your diagnosis?",
+      "How will you assess severity of this patient?",
+      "How will you manage the patient if he is in shock?"
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>How will you assess severity of this patient?</li><li>How will you manage the patient if he is in shock?</li></ul>\n\n<ul><li><b>My diagnosis:</b></li></ul>\n<p>Dengue fever.</p>\n<ul><li><b>Assessment of severity:</b></li></ul>\n<p>Please see above severity grading of dengue fever.</p>\n<ul><li><b>Treatment of dengue shock syndrome:</b></li></ul>\n<p>Please see above.</p>",
+     "a": "<ul><li><b>My diagnosis:</b></li></ul>\n<p>Dengue fever.</p>\n<ul><li><b>Assessment of severity:</b></li></ul>\n<p>Please see above severity grading of dengue fever.</p>\n<ul><li><b>Treatment of dengue shock syndrome:</b></li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0108",
      "q": [
-      "A 35 year old lady presented with 5 days fever, purpuric rash and generalized bodyache. She had recent travel history from Dhaka."
+      "A 35 year old lady presented with 5 days fever, purpuric rash and generalized bodyache. She had recent travel history from Dhaka.",
+      "What is your clinical diagnosis?",
+      "How will you investigate and treat her?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>How will you investigate and treat her?</li></ul>\n\n<ul><li><b>Clinical diagnosis:</b> Dengue fever.</li><li><b>Investigations &amp; treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Dengue fever.</li><li><b>Investigations &amp; treatment:</b> <a data-see=\"p2-c19-0106\" href=\"#\">See the answer: A 35 years old man coming from Dhaka presented with fever, arthralgia, retro-or…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0109",
      "q": [
-      "A 30 years old man presented with maculopapular rash whole over the body for one day with preceding history of fever for last 4 days. He has headache and arthralgia for last 5 days."
+      "A 30 years old man presented with maculopapular rash whole over the body for one day with preceding history of fever for last 4 days. He has headache and arthralgia for last 5 days.",
+      "What is your provisional diagnosis?",
+      "Mention any four warning signs that you will look for?",
+      "Mention two relevant investigations with expected findings to reach diagnosis."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention any four warning signs that you will look for?</li><li>Mention two relevant investigations with expected findings to reach diagnosis.</li></ul>\n\n<p>Provisional diagnosis: Dengue fever.</p>\n<p><b>Four warning signs:</b> Please see above.</p>\n<p><b>Two relevant investigations with expected findings:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Dengue fever.</p>\n<p><b>Four warning signs:</b> <a data-see=\"p2-c19-0104\" href=\"#\">See the answer: A 20 years Male presents with fever for 5 days, severe body ache and ocular pai…</a></p>\n<p><b>Two relevant investigations with expected findings:</b> <a data-see=\"p2-c19-0069\" href=\"#\">See the answer: A 50 years old man presented to you fever and dry cough for 6 days, shortness o…</a></p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0110",
      "q": [
-      "A 19 years old boy presented with fever, generalized body ache, headache, abdominal pain and vomiting for 04 days and skin rash for 01 day."
+      "A 19 years old boy presented with fever, generalized body ache, headache, abdominal pain and vomiting for 04 days and skin rash for 01 day.",
+      "What is the most likely diagnosis?",
+      "What are the physical signs you will look for this patient?",
+      "Write down the treatment plan for this patient."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What are the physical signs you will look for this patient?</li><li>Write down the treatment plan for this patient.</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p>Dengue fever.</p>\n<p><b>Physical signs:</b></p>\n<ul><li><b>Pulse:</b> Small volume pulse, tachycardia.</li><li><b>BP:</b> Hypotension, narrow pulse pressure.</li><li><b>Capillary refilling:</b> Delayed in case of shock &gt; Features of pleural effusion or ascites.</li><li>Dehydration status &gt; Bleeding manifestation Treatment plan:</li></ul>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p>Dengue fever.</p>\n<p><b>Physical signs:</b></p>\n<ul><li><b>Pulse:</b> Small volume pulse, tachycardia.</li><li><b>BP:</b> Hypotension, narrow pulse pressure.</li><li><b>Capillary refilling:</b> Delayed in case of shock &gt; Features of pleural effusion or ascites.</li><li>Dehydration status &gt; Bleeding manifestation Treatment plan:</li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0111",
      "q": [
-      "A 25 years old female presented with fever headache and retro-orbital pain for 7 days. She developed rash over the whole body on 6th day onwards."
+      "A 25 years old female presented with fever headache and retro-orbital pain for 7 days. She developed rash over the whole body on 6th day onwards.",
+      "What is your provisional diagnosis?",
+      "How will you assess the patient clinically and by investigations?",
+      "Write down the principle of management."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you assess the patient clinically and by investigations?</li><li>Write down the principle of management.</li></ul>\n\n<p>Provisional diagnosis: Dengue fever.</p>\n<p><b>Clinical assessment and investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Principle of management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Dengue fever.</p>\n<p><b>Clinical assessment and investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Principle of management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0112",
      "q": [
-      "A 45 years male businessman presented with fever, body ache, periorbital pain and backache for three days. He has recent H/O travelling in capital city."
+      "A 45 years male businessman presented with fever, body ache, periorbital pain and backache for three days. He has recent H/O travelling in capital city.",
+      "What is the most likely diagnosis?",
+      "How will you investigate patient?",
+      "How will you manage and risk assessment for this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate patient?</li><li>How will you manage and risk assessment for this patient?</li></ul>\n\n<ul><li><b>Diagnosis:</b> Dengue fever.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management &amp; risk assessment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Dengue fever.</li><li><b>Investigations:</b> <a data-see=\"p2-c19-0111\" href=\"#\">See the answer: A 25 years old female presented with fever headache and retro-orbital pain for…</a></li><li><b>Management &amp; risk assessment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0113",
      "q": [
-      "A 19 years old boy presented with fever, generalized body ache, headache, abdominal pain and vomiting for 4 days and skin rash for 1 day."
+      "A 19 years old boy presented with fever, generalized body ache, headache, abdominal pain and vomiting for 4 days and skin rash for 1 day.",
+      "What is the most likely diagnosis?",
+      "What are the physical sign you will look in this patient?",
+      "Write down the treatment plan for this patient."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>What are the physical sign you will look in this patient?</li><li>Write down the treatment plan for this patient.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Dengue fever</li><li><b>Physical signs:</b></li></ul>\n<p>Please see above</p>\n<ul><li><b>Treatment plan:</b></li></ul>\n<p>Please see above</p>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Dengue fever</li><li><b>Physical signs:</b></li></ul>\n<p>Please see above</p>\n<ul><li><b>Treatment plan:</b></li></ul>\n<p>Please see above</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0114",
      "q": [
-      "A 15 years old boy presented with high fever for 3 days. You suspect him as a case of dengue."
+      "A 15 years old boy presented with high fever for 3 days. You suspect him as a case of dengue.",
+      "How will you investigate him?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>How will you investigate him?</li><li>How will you manage the case?</li></ul>\n\n<p>Investigations:</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Investigations:</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0115",
      "q": [
-      "A five year child presented with high grade fever for 6 days. On examination he has maculopapular rash. He has history of travelling to Dhaka 1 week before illness."
+      "A five year child presented with high grade fever for 6 days. On examination he has maculopapular rash. He has history of travelling to Dhaka 1 week before illness.",
+      "What is the diagnosis?",
+      "How will you investigate the child?"
      ],
-     "a": "<ul><li>What is the diagnosis?</li><li>How will you investigate the child?</li></ul>\n\n<p>Diagnosis: Dengue fever.</p>\n<p><b>Investigation:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Dengue fever.</p>\n<p><b>Investigation:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0116",
      "q": [
-      "A patient presented with history of fever and myalgia for 2 days. He had visited Dhaka before the illness."
+      "A patient presented with history of fever and myalgia for 2 days. He had visited Dhaka before the illness.",
+      "Enumerate the warning signs of this patient.",
+      "What are the investigations to diagnose him?"
      ],
-     "a": "<ul><li>Enumerate the warning signs of this patient.</li><li>What are the investigations to diagnose him?</li></ul>\n\n<p>Warning signs of Dengue:</p>\n<p>Please see above.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Warning signs of Dengue:</p>\n<p>Please see above.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0117",
      "q": [
-      "A 20 year old medical student presents with high fever and body ache for 02 days. Her platelet count is 50000."
+      "A 20 year old medical student presents with high fever and body ache for 02 days. Her platelet count is 50000.",
+      "What is the most likely diagnosis? Suggest relevant investigations.",
+      "How do you manage the case?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis? Suggest relevant investigations.</li><li>How do you manage the case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Dengue fever.</li><li><b>Relevant investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Dengue fever.</li><li><b>Relevant investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p2-c19-0111\" href=\"#\">See the answer: A 25 years old female presented with fever headache and retro-orbital pain for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c19-0118",
      "q": [
-      "A 25 years old female presented with fever for six days. On examination, erythematous maculopapular rash is found in the trunk, face & limbs including the palm & sole. There is also non-tender generalized lymphadenopathy."
+      "A 25 years old female presented with fever for six days. On examination, erythematous maculopapular rash is found in the trunk, face & limbs including the palm & sole. There is also non-tender generalized lymphadenopathy.",
+      "Mention few important differential diagnoses.",
+      "How will you investigate her with interpretation?",
+      "Write down the treatment of dengue fever."
      ],
-     "a": "<ul><li>Mention few important differential diagnoses.</li><li>How will you investigate her with interpretation?</li><li>Write down the treatment of dengue fever.</li></ul>\n\n<ul><li><b>Differential diagnosis:</b></li></ul>\n<p>Ø Rickettsial fever Ø Dengue fever Ø Acute leukaemia Ø HIV infection (seroconversion weakness)</p>\n<ul><li><b>Investigations with interpretation:</b></li></ul>\n<p><b>Ø Complete blood count with peripheral blood flim:</b></p>\n<ul><li>Thrombocytopenia in rickettsial fever</li><li>Leucopenia and thrombocytopenia in dengue fever</li><li>High cell count with blast cell in acute leukaemia Ø Liver enzyme (ALT, AST): increased in rickettsial and dengue fever.</li></ul>\n<p><b>Ø For rickettsial fever:</b> antibody detection by PCR Ø For Dengue Fever: NS1 antigen, PCR, antibody detection Ø Acute leukaemia: Bone marrow study</p>\n<ul><li><b>Treatment of dengue fever:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Differential diagnosis:</b></li></ul>\n<p>Ø Rickettsial fever Ø Dengue fever Ø Acute leukaemia Ø HIV infection (seroconversion weakness)</p>\n<ul><li><b>Investigations with interpretation:</b></li></ul>\n<p><b>Ø Complete blood count with peripheral blood flim:</b></p>\n<ul><li>Thrombocytopenia in rickettsial fever</li><li>Leucopenia and thrombocytopenia in dengue fever</li><li>High cell count with blast cell in acute leukaemia Ø Liver enzyme (ALT, AST): increased in rickettsial and dengue fever.</li></ul>\n<p><b>Ø For rickettsial fever:</b> antibody detection by PCR Ø For Dengue Fever: NS1 antigen, PCR, antibody detection Ø Acute leukaemia: Bone marrow study</p>\n<ul><li><b>Treatment of dengue fever:</b> <a data-see=\"p2-c19-0114\" href=\"#\">See the answer: A 15 years old boy presented with high fever for 3 days. You suspect him as a c…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -1379,7 +1494,7 @@
      "q": [
       "A 30 year old male returned from Dhaka, develops high fever, painful swelling of large and small joints of body and generalized maculopapular rash."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name 4 differential diagnoses.</li><li>How will you manage and prevent this disease? Answer</li><li><b>Provisional diagnosis:</b> Chikungunya fever.</li><li><b>Differential diagnosis:</b> Please see above.</li><li><b>Management and prevention:</b> Please see above.</li></ul>",
+     "a": "<ul><li>What is your provisional diagnosis?</li><li>Name 4 differential diagnoses.</li><li>How will you manage and prevent this disease? Answer</li><li><b>Provisional diagnosis:</b> Chikungunya fever.</li><li><b>Differential diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management and prevention:</b> <a data-see=\"p2-c19-0126\" href=\"#\">See the answer: What public health measure will you take for reducing transmission or preventio…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1388,11 +1503,12 @@
      "q": [
       "Write short note on: Chikungunya fever."
      ],
-     "a": "<p><b>Chikungunya fever:</b></p>\n<p>Please write from above discussion.</p>",
+     "a": "<p>Management of Chikungunya fever:</p>\n<p><b>A. Home management:</b></p>\n<ul><li>Consume plenty of water with electrolyte (approximately 2 liter of home available fluid with salt in 24 hour)</li><li>Take paracetamol tablet during period of fever (up to 1000mg four times daily) in person with pre-existing liver or kidney disease.</li><li>Adequate rest in warm environment.</li><li>Cold compress may help in reducing joint damage. Heat may increase joint pain.</li><li>Refrain from exertion.</li><li>Avoid self-medication with aspirin or NSAIDs.</li><li>Antihistamine can be used for itching.</li></ul>\n<p><b>B. Admission criteria:</b></p>\n<ul><li>If the person is haemodynamically unstable (frequent syncopal attacks, hypotension with systolic BP less than 90 mmHg or a pulse pressure less than 30 mmHg)</li><li>Oliguria (urine output less than 500 ml in 24 hour)</li><li>Altered sensorium</li><li>Bleeding manifestation</li><li>Persons not responding or having persistent pain or disabling arthritis even after three days of symptomatic treatment</li><li>Persons above sixty years</li><li>Infants (below one year)</li><li>Pregnancy</li><li>High risk group</li></ul>\n<p><b>C. Hospital management:</b></p>\n<ul><li>Assess for dehydration and institute proper rehydration therapy.</li><li>Take paracetamol tablet during period of fever (up to 1000mg four times daily) in person with pre-existing liver or kidney disease.</li><li>Antibiotic for secondary bacterial infection.</li><li>Antihistamine for itching.</li><li>Cold compress may help in reducing joint damage. Heat may increase joint pain.</li><li>Refrain from exertion.</li><li>Aspirin or NSAIDs should be avoided during first 10 days. NSAIDs can be used in Chikungunya only when dengue fever is adequately excluded.</li><li>Steroid has no role.</li><li>If any ophthalmic symptoms consult with ophthalmologist.</li></ul>\n<p>[National guideline on Clinical Management of Chikungunya fever]</p>",
      "tags": [],
      "topics": [
       "P2-chikungunya"
-     ]
+     ],
+     "see": "p2-c19-0125"
     }
    ]
   },
@@ -1440,31 +1556,44 @@
     {
      "id": "p2-c19-0132",
      "q": [
-      "A 60 years old man has diabetes presented with numbness and burning sensation followed by multiple painful grouped blisters over right thoracic dermatome for 5 days."
+      "A 60 years old man has diabetes presented with numbness and burning sensation followed by multiple painful grouped blisters over right thoracic dermatome for 5 days.",
+      "What is your provisional diagnosis?",
+      "Mention 4 complications of this disease.",
+      "Discuss treatment modalities."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 4 complications of this disease.</li><li>Discuss treatment modalities.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-herpes-zoster"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0133",
      "q": [
-      "A 70 years old diabetic man came to you with the complaints of painful, grouped vesicular eruption at the right chest for three days."
+      "A 70 years old diabetic man came to you with the complaints of painful, grouped vesicular eruption at the right chest for three days.",
+      "What is your probable diagnosis?",
+      "What is the etiology responsible for this diagnosis?",
+      "Write three treatment modalities of this condition.",
+      "Write down three complications of this condition."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>What is the etiology responsible for this diagnosis?</li><li>Write three treatment modalities of this condition.</li><li>Write down three complications of this condition.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-herpes-zoster"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0134",
      "q": [
-      "A 50 years old diabetic woman came to you with complaints of painful, grouped vesicular eruption at the right upper chest."
+      "A 50 years old diabetic woman came to you with complaints of painful, grouped vesicular eruption at the right upper chest.",
+      "What is your diagnosis?",
+      "What is the etiology responsible for this condition?",
+      "Write down three treatment modalities.",
+      "Write down three complication of this condition."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>What is the etiology responsible for this condition?</li><li>Write down three treatment modalities.</li><li>Write down three complication of this condition.</li></ul>\n\n<p>Diagnosis: Herpes zoster.</p>\n<p><b>Etiology:</b> Varicella zoster virus.</p>\n<p><b>Three treatment modalities:</b> Please see above.</p>\n<p><b>Complications:</b></p>\n<ul><li>Post herpetic neuralgia</li><li>Secondary infection</li><li>Reactivation</li><li>Encephalitis</li></ul>",
+     "a": "<p>Diagnosis: Herpes zoster.</p>\n<p><b>Etiology:</b> Varicella zoster virus.</p>\n<p><b>Three treatment modalities:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b></p>\n<ul><li>Post herpetic neuralgia</li><li>Secondary infection</li><li>Reactivation</li><li>Encephalitis</li></ul>",
      "tags": [],
      "topics": [
       "P2-herpes-zoster"
@@ -1473,9 +1602,11 @@
     {
      "id": "p2-c19-0135",
      "q": [
-      "A 70 years old diabetic man presented with painful grouped vesicle on his left side of the chest in an unilateral dermatomal involvement for last 2 days."
+      "A 70 years old diabetic man presented with painful grouped vesicle on his left side of the chest in an unilateral dermatomal involvement for last 2 days.",
+      "What is your provisional diagnosis? Name 3 painful skin diseases.",
+      "How will you diagnose and manage the case?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis? Name 3 painful skin diseases.</li><li>How will you diagnose and manage the case?</li></ul>\n\n<p>Provisional diagnosis: Herpes zoster.</p>\n<p>3 painful skin disease:</p>\n<ul><li>Herpes zoster &gt; Erythema nodosum &gt; Insect bite Management: Please see above.</li></ul>",
+     "a": "<p>Provisional diagnosis: Herpes zoster.</p>\n<p>3 painful skin disease:</p>\n<ul><li>Herpes zoster &gt; Erythema nodosum &gt; Insect bite Management: <a data-see=\"p2-c19-0131\" href=\"#\">See the answer: Write short notes on: Herpes zoster.</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-herpes-zoster"
@@ -1484,9 +1615,12 @@
     {
      "id": "p2-c19-0136",
      "q": [
-      "A patient came to you with abrupt onset of painful grouped blisters on one side of the trunk in dermatomal distribution."
+      "A patient came to you with abrupt onset of painful grouped blisters on one side of the trunk in dermatomal distribution.",
+      "What is your diagnosis?",
+      "Give 2 differential diagnoses.",
+      "Give 2 confirmatory diagnostic tests."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Give 2 differential diagnoses.</li><li>Give 2 confirmatory diagnostic tests.</li></ul>\n\n<p>Diagnosis: Herpes zoster.</p>\n<p>2 D/D:</p>\n<ul><li>Dermatitis herpetiformis.</li><li>Insect bite.</li></ul>\n<p><b>Confirmatory diagnostic test:</b></p>\n<ul><li>Demonstration of virus in vesicular fluid by direct immunofluorescence or culture.</li><li>Demonstration of viral DNA by PCR.</li></ul>",
+     "a": "<p>Diagnosis: Herpes zoster.</p>\n<p>2 D/D:</p>\n<ul><li>Dermatitis herpetiformis.</li><li>Insect bite.</li></ul>\n<p><b>Confirmatory diagnostic test:</b></p>\n<ul><li>Demonstration of virus in vesicular fluid by direct immunofluorescence or culture.</li><li>Demonstration of viral DNA by PCR.</li></ul>",
      "tags": [],
      "topics": [
       "P2-herpes-zoster"
@@ -1538,9 +1672,12 @@
     {
      "id": "p2-c19-0140",
      "q": [
-      "A 30 year fisherman is presented with 7 days of fever, purpuric skin rashes with large area of bruising, jaundice and oliguria."
+      "A 30 year fisherman is presented with 7 days of fever, purpuric skin rashes with large area of bruising, jaundice and oliguria.",
+      "What is the possible diagnosis?",
+      "Mention 3 other differential diagnoses.",
+      "How will you investigate and manage this case?"
      ],
-     "a": "<ul><li>What is the possible diagnosis?</li><li>Mention 3 other differential diagnoses.</li><li>How will you investigate and manage this case?</li></ul>\n\n<ul><li><b>Possible diagnosis:</b> Leptospirosis.</li><li><b>3 D/D:</b><ul><li>Dengue haemorrhagic fever.</li><li>Septicaemia.</li><li>Severe malaria.</li></ul></li><li><b>Investigations &amp; management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possible diagnosis:</b> Leptospirosis.</li><li><b>3 D/D:</b><ul><li>Dengue haemorrhagic fever.</li><li>Septicaemia.</li><li>Severe malaria.</li></ul></li><li><b>Investigations &amp; management:</b> <a data-see=\"p2-c19-0117\" href=\"#\">See the answer: A 20 year old medical student presents with high fever and body ache for 02 day…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1700,9 +1837,12 @@
     {
      "id": "p2-c19-0151",
      "q": [
-      "A 40 years old woman presented with multiple patches on ear, face and extremities with loss of sensation and thickened peripheral nerves for 3 months."
+      "A 40 years old woman presented with multiple patches on ear, face and extremities with loss of sensation and thickened peripheral nerves for 3 months.",
+      "What is your provisional diagnosis?",
+      "Mention 4 compilations. How will you investigate this disease?",
+      "What treatment will you suggest?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention 4 compilations. How will you investigate this disease?</li><li>What treatment will you suggest?</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Leprosy.</p>\n<p>4 complications:</p>\n<p>Please see above.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Leprosy.</p>\n<p>4 complications:</p>\n<p>Please see above.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1711,9 +1851,12 @@
     {
      "id": "p2-c19-0152",
      "q": [
-      "A 50 years male patient reported to you with hypopigmented patch over left side of neck for 06 months."
+      "A 50 years male patient reported to you with hypopigmented patch over left side of neck for 06 months.",
+      "What are the differential diagnoses?",
+      "What bedside examination will you do?",
+      "How will you investigate and treat the case?"
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>What bedside examination will you do?</li><li>How will you investigate and treat the case?</li></ul>\n\n<p>Differential diagnosis:</p>\n<ul><li>Leprosy &gt; Vitiligo &gt; Tinea or Dermatophyte infection Bedside examination: Examination of sensation over the patch.</li></ul>\n<p><b>Investigation and treatment:</b> Please see above.</p>",
+     "a": "<p>Differential diagnosis:</p>\n<ul><li>Leprosy &gt; Vitiligo &gt; Tinea or Dermatophyte infection Bedside examination: Examination of sensation over the patch.</li></ul>\n<p><b>Investigation and treatment:</b> <a data-see=\"p2-c19-0151\" href=\"#\">See the answer: A 40 years old woman presented with multiple patches on ear, face and extremiti…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1722,9 +1865,12 @@
     {
      "id": "p2-c19-0153",
      "q": [
-      "A nurse working in the TB clinic presents with an anaesthetic patch on the left forearm with thickened left ulnar nerve."
+      "A nurse working in the TB clinic presents with an anaesthetic patch on the left forearm with thickened left ulnar nerve.",
+      "What is your provisional diagnosis?",
+      "How will you confirm diagnosis?",
+      "Write the treatment schedule of this patient."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you confirm diagnosis?</li><li>Write the treatment schedule of this patient.</li></ul>\n\n<p>Provisional Diagnosis: Leprosy.</p>\n<p><b>Investigations for confirm diagnosis:</b> Please see above.</p>\n<p><b>Treatment schedule:</b> Please see above.</p>",
+     "a": "<p>Provisional Diagnosis: Leprosy.</p>\n<p><b>Investigations for confirm diagnosis:</b> <a data-see=\"p2-c19-0154\" href=\"#\">See the answer: A 35 years health assistant presents with an anaesthetic patches and thickened…</a></p>\n<p><b>Treatment schedule:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1733,9 +1879,12 @@
     {
      "id": "p2-c19-0154",
      "q": [
-      "A 35 years health assistant presents with an anaesthetic patches and thickened right ulnar nerves."
+      "A 35 years health assistant presents with an anaesthetic patches and thickened right ulnar nerves.",
+      "What is your provisional diagnosis?",
+      "How will you confirm your diagnosis?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>How will you confirm your diagnosis?</li><li>How will you manage the patient?</li></ul>\n\n<p>Provisional diagnosis: Leprosy.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Leprosy.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0117\" href=\"#\">See the answer: A 20 year old medical student presents with high fever and body ache for 02 day…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0153\" href=\"#\">See the answer: A nurse working in the TB clinic presents with an anaesthetic patch on the left…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1744,9 +1893,12 @@
     {
      "id": "p2-c19-0155",
      "q": [
-      "A 30 years old man presented to you with hypo-pigmentated anaesthetic patches and thickened peripheral nerves."
+      "A 30 years old man presented to you with hypo-pigmentated anaesthetic patches and thickened peripheral nerves.",
+      "What is your provisional diagnosis?",
+      "What investigations will you do to diagnose the case?",
+      "Mention the treatment of the case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>What investigations will you do to diagnose the case?</li><li>Mention the treatment of the case.</li></ul>\n\n<p>Provisional diagnosis: Leprosy.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Leprosy.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0117\" href=\"#\">See the answer: A 20 year old medical student presents with high fever and body ache for 02 day…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0153\" href=\"#\">See the answer: A nurse working in the TB clinic presents with an anaesthetic patch on the left…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1755,9 +1907,12 @@
     {
      "id": "p2-c19-0156",
      "q": [
-      "A young lady presented with a hypopigmented patch over right arm with loss of sensation for 06 months."
+      "A young lady presented with a hypopigmented patch over right arm with loss of sensation for 06 months.",
+      "What is your likely diagnosis?",
+      "How will you confirm the diagnosis?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is your likely diagnosis?</li><li>How will you confirm the diagnosis?</li><li>How will you treat this case?</li></ul>\n\n<p><b>Confirmation:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0155\" href=\"#\">See the answer: A 30 years old man presented to you with hypo-pigmentated anaesthetic patches a…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1768,7 +1923,7 @@
      "q": [
       "A patient has been diagnosed as a case of tuberculoid leprosy."
      ],
-     "a": "<ul><li>Write down the clinical features and complications of this patient.</li><li>Classify lepra reaction. How will you manage lepra reaction? Mention antileprotic drugs with dose and duration.</li></ul>\n\n<p>Clinical features of tuberculoid leprosy: Please see above.</p>\n<p><b>Complications of leprosy:</b> Please see above.</p>\n<p><b>Classification of lepra reaction:</b> Please see above.</p>\n<p><b>Management of lepra reaction:</b> Please see above.</p>\n<p><b>Dose and duration of antileprotic drugs:</b> Please see above.</p>",
+     "a": "<ul><li>Write down the clinical features and complications of this patient.</li><li>Classify lepra reaction. How will you manage lepra reaction? Mention antileprotic drugs with dose and duration.</li></ul>\n\n<p>Clinical features of tuberculoid leprosy: <a data-see=\"p2-c19-0144\" href=\"#\">See the answer: Write down the clinical features of tuberculoid leprosy.</a></p>\n<p><b>Complications of leprosy:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Classification of lepra reaction:</b> <a data-see=\"p2-c19-0147\" href=\"#\">See the answer: What do you mean by lepra reactions? Mention their mechanism, clinical features…</a></p>\n<p><b>Management of lepra reaction:</b> <a data-see=\"p2-c19-0147\" href=\"#\">See the answer: What do you mean by lepra reactions? Mention their mechanism, clinical features…</a></p>\n<p><b>Dose and duration of antileprotic drugs:</b> <a data-see=\"p2-c19-0148\" href=\"#\">See the answer: How will you investigate and treat a case of leprosy?</a></p>",
      "tags": [],
      "topics": [
       "P2-leprosy",
@@ -1778,9 +1933,12 @@
     {
      "id": "p2-c19-0158",
      "q": [
-      "A housewife was admitted into the medicine ward with the complaint of accidental burning of her right palm while cooking which did not hurt at all; she has noticed some hypo-pigmented anaesthetic lesions on her trunk and legs as well."
+      "A housewife was admitted into the medicine ward with the complaint of accidental burning of her right palm while cooking which did not hurt at all; she has noticed some hypo-pigmented anaesthetic lesions on her trunk and legs as well.",
+      "What is your provisional diagnosis? What important point you will look for while examining her?",
+      "Suggest some investigations to establish the diagnosis.",
+      "Describe in short the pharmacotherapy required for her."
      ],
-     "a": "<ul><li>What is your provisional diagnosis? What important point you will look for while examining her?</li><li>Suggest some investigations to establish the diagnosis.</li><li>Describe in short the pharmacotherapy required for her.</li></ul>\n\n<p>Provisional diagnosis: Leprosy.</p>\n<p><b>Important point in examination:</b></p>\n<ul><li>Sensory loss over the lesion.</li><li>Thickening of peripheral nerves.</li></ul>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Pharmacotherapy:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Leprosy.</p>\n<p><b>Important point in examination:</b></p>\n<ul><li>Sensory loss over the lesion.</li><li>Thickening of peripheral nerves.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0155\" href=\"#\">See the answer: A 30 years old man presented to you with hypo-pigmentated anaesthetic patches a…</a></p>\n<p><b>Pharmacotherapy:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1789,31 +1947,44 @@
     {
      "id": "p2-c19-0159",
      "q": [
-      "A 40 years male patient presented to you bilateral nodular eruption on his face, ear lobule and great auricular nerve enlargement."
+      "A 40 years male patient presented to you bilateral nodular eruption on his face, ear lobule and great auricular nerve enlargement.",
+      "What is your clinical diagnosis?",
+      "Mention 2 differential diagnoses.",
+      "How will you investigate this case?",
+      "What are the treatment options of this case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention 2 differential diagnoses.</li><li>How will you investigate this case?</li><li>What are the treatment options of this case?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-rabies"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0160",
      "q": [
-      "A 40 years old male came to you with multiple nodules on his ear lobes, face and body, which is bilateral and symmetrical. Examination reveals bilateral great auricular and ulnar nerve enlargement."
+      "A 40 years old male came to you with multiple nodules on his ear lobes, face and body, which is bilateral and symmetrical. Examination reveals bilateral great auricular and ulnar nerve enlargement.",
+      "Mention your clinical diagnosis with two differential diagnosis.",
+      "How will you establish your diagnosis?",
+      "What treatment will you prescribe for him?"
      ],
-     "a": "<ul><li>Mention your clinical diagnosis with two differential diagnosis.</li><li>How will you establish your diagnosis?</li><li>What treatment will you prescribe for him?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-rabies"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0161",
      "q": [
-      "A 40 years old male presented with multiple bilateral nodular eruption on his face, ear lobules and bilateral great auricular nerve enlargement."
+      "A 40 years old male presented with multiple bilateral nodular eruption on his face, ear lobules and bilateral great auricular nerve enlargement.",
+      "What is your clinical diagnosis?",
+      "Mention two differential diagnoses?",
+      "How will you investigate the patient?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What is your clinical diagnosis?</li><li>Mention two differential diagnoses?</li><li>How will you investigate the patient?</li><li>How will you treat the case?</li></ul>\n\n<p>Clinical diagnosis:</p>\n<p>Leprosy.</p>\n<p><b>Two differential diagnoses:</b></p>\n<ul><li>PKDL (post kala azar dermal leshmaniasis)</li><li><b>Amyloidosis Investigations:</b> Please see the above.</li></ul>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Leprosy.</p>\n<p><b>Two differential diagnoses:</b></p>\n<ul><li>PKDL (post kala azar dermal leshmaniasis)</li><li><b>Amyloidosis Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0155\" href=\"#\">See the answer: A 30 years old man presented to you with hypo-pigmentated anaesthetic patches a…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -1848,12 +2019,13 @@
      "q": [
       "Outline the management of enteric fever."
      ],
-     "a": "<p>Management of enteric fever: Please write from below discussion.</p>",
+     "a": "<p>Clinical features of typhoid fever:</p>\n<ul><li>First week Fever Headache Myalgia Relative bradycardia Constipation Diarrhoea and vomiting in children</li><li>End of first week Rose spots on trunk Splenomegaly Cough Abdominal distension Diarrhoea</li><li>End of second week Delirium, complications, then coma and death (if untreated)</li></ul>",
      "tags": [],
      "topics": [
       "P2-enteric-fever",
       "P2-rabies"
-     ]
+     ],
+     "see": "p2-c19-0165"
     },
     {
      "id": "p2-c19-0165",
@@ -1924,7 +2096,7 @@
       "How will you treat a case of Enteric fever in 2nd trimester of pregnancy?",
       "How do you manage a pregnant female patient suffering from enteric fever?"
      ],
-     "a": "<p>Management:</p>\n<p>For clinical feature and investigation please see above.</p>\n<p><b>Treatment:</b></p>\n<ul><li>Inj. Ceftriaxone 1 to 2 gm daily for 14 days.</li></ul>\n<p>Or ✓ Tab. Azithromycin 500 mg daily for 14 days.</p>\n<p>Or ✓ Cap. Ampicillin 750mg 4 times daily for 14 days.</p>",
+     "a": "<p>Management:</p>\n<p>For clinical feature and investigation <a data-see=\"p2-c19-0145\" href=\"#\">See the answer: How will you differentiate tuberculoid leprosy from lepromatous leprosy?</a></p>\n<p><b>Treatment:</b></p>\n<ul><li>Inj. Ceftriaxone 1 to 2 gm daily for 14 days.</li></ul>\n<p>Or ✓ Tab. Azithromycin 500 mg daily for 14 days.</p>\n<p>Or ✓ Cap. Ampicillin 750mg 4 times daily for 14 days.</p>",
      "tags": [
       "DU",
       "17Ju",
@@ -1970,9 +2142,12 @@
     {
      "id": "p2-c19-0172",
      "q": [
-      "A 25 year old man presented with a history of fever for two weeks associated with recently developed loose motion. Examination revealed a coated tongue and mild splenomegaly."
+      "A 25 year old man presented with a history of fever for two weeks associated with recently developed loose motion. Examination revealed a coated tongue and mild splenomegaly.",
+      "What is the most likely diagnosis?",
+      "How would you investigate him?",
+      "Mention the complications if the patient is left untreated."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you investigate him?</li><li>Mention the complications if the patient is left untreated.</li></ul>\n\n<p>Diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0155\" href=\"#\">See the answer: A 30 years old man presented to you with hypo-pigmentated anaesthetic patches a…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0170\" href=\"#\">See the answer: What are the complications of Enteric fever?</a></p>",
      "tags": [
       "DU",
       "24M"
@@ -1986,7 +2161,7 @@
      "q": [
       "A 25 years old man developed fever for two weeks and he developed loose motion for the last 3 days. Physical examination revealed coated tongue and mild splenomegaly."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Select investigation to establish diagnosis with expected findings.</li><li>Mention complications if he is left untreated.</li></ul>\n\n<p><b>Likely diagnosis:</b> Enteric fever.</p>\n<p><b>Investigation with findings:</b> Stool cultures are often positive in the second and third weeks.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<ul><li>What is the most likely diagnosis?</li><li>Select investigation to establish diagnosis with expected findings.</li><li>Mention complications if he is left untreated.</li></ul>\n\n<p><b>Likely diagnosis:</b> Enteric fever.</p>\n<p><b>Investigation with findings:</b> Stool cultures are often positive in the second and third weeks.</p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0172\" href=\"#\">See the answer: A 25 year old man presented with a history of fever for two weeks associated wi…</a></p>",
      "tags": [
       "DU",
       "23M"
@@ -1998,9 +2173,12 @@
     {
      "id": "p2-c19-0174",
      "q": [
-      "A 10 year old girl presented with fever for 10 days associated with abdominal pain and anorexia. She has history of taking street food. On examination, she is toxic and tongue is coated."
+      "A 10 year old girl presented with fever for 10 days associated with abdominal pain and anorexia. She has history of taking street food. On examination, she is toxic and tongue is coated.",
+      "What is the most likely diagnosis?",
+      "Mention the investigations with interpretation.",
+      "How will you treat the child and prevent the disease in future?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention the investigations with interpretation.</li><li>How will you treat the child and prevent the disease in future?</li></ul>\n\n<p>Diagnosis: Enteric fever.</p>\n<p><b>Investigations and interpretation:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>\n<p><b>Prevention:</b></p>\n<ul><li>General personal hygienic measures are necessary.</li><li>Sanitation should be improved.</li><li>Safe water should be taken.</li><li>Carrier must be treated.</li></ul>",
+     "a": "<p>Diagnosis: Enteric fever.</p>\n<p><b>Investigations and interpretation:</b> <a data-see=\"p2-c19-0118\" href=\"#\">See the answer: A 25 years old female presented with fever for six days. On examination, erythe…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0155\" href=\"#\">See the answer: A 30 years old man presented to you with hypo-pigmentated anaesthetic patches a…</a></p>\n<p><b>Prevention:</b></p>\n<ul><li>General personal hygienic measures are necessary.</li><li>Sanitation should be improved.</li><li>Safe water should be taken.</li><li>Carrier must be treated.</li></ul>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2009,9 +2187,12 @@
     {
      "id": "p2-c19-0175",
      "q": [
-      "A 20 year-old student presented with high grade fever, headache and abdominal pain for 12 days. He has diarrhoea for 2 days. On examination he has coated tongue and just palpable spleen."
+      "A 20 year-old student presented with high grade fever, headache and abdominal pain for 12 days. He has diarrhoea for 2 days. On examination he has coated tongue and just palpable spleen.",
+      "What is your probable diagnosis?",
+      "Make an investigation plan with expected findings.",
+      "Name two empirical antimicrobial agents."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Make an investigation plan with expected findings.</li><li>Name two empirical antimicrobial agents.</li></ul>\n\n<p>Probable diagnosis:</p>\n<p>Enteric fever.</p>\n<p><b>Investigation plan:</b></p>\n<p>Please see above.</p>\n<p><b>Empirical antibiotic:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable diagnosis:</p>\n<p>Enteric fever.</p>\n<p><b>Investigation plan:</b></p>\n<p>Please see above.</p>\n<p><b>Empirical antibiotic:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2020,9 +2201,12 @@
     {
      "id": "p2-c19-0176",
      "q": [
-      "A 30 years old man presented with high grade fever for 10 days. He has just palpable spleen."
+      "A 30 years old man presented with high grade fever for 10 days. He has just palpable spleen.",
+      "What are the differential diagnoses?",
+      "Give the investigation plan to differentiate them.",
+      "Mention the plan of treatment of any one of them."
      ],
-     "a": "<ul><li>What are the differential diagnoses?</li><li>Give the investigation plan to differentiate them.</li><li>Mention the plan of treatment of any one of them.</li></ul>\n\n<p>Differential diagnoses:</p>\n<ul><li>Enteric fever</li><li>Dengue</li><li>Malaria</li><li>Infective endocarditis</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>IgM, IgG for Dengue</li><li>ICT and blood film for malaria</li><li>Blood culture</li><li>Echocardiography.</li></ul>\n<p><b>Treatment plan:</b></p>\n<p>Please see treatment of Enteric fever.</p>",
+     "a": "<p>Differential diagnoses:</p>\n<ul><li>Enteric fever</li><li>Dengue</li><li>Malaria</li><li>Infective endocarditis</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>IgM, IgG for Dengue</li><li>ICT and blood film for malaria</li><li>Blood culture</li><li>Echocardiography.</li></ul>\n<p><b>Treatment plan:</b></p>\n<p>Please see treatment of Enteric fever.</p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2031,9 +2215,12 @@
     {
      "id": "p2-c19-0177",
      "q": [
-      "A 10 years old girl presented with fever for 10 days associated with abdominal pain, nausea and loss of appetite. She has history of taking street food few days back. On exam: she is toxic and coated tongue."
+      "A 10 years old girl presented with fever for 10 days associated with abdominal pain, nausea and loss of appetite. She has history of taking street food few days back. On exam: she is toxic and coated tongue.",
+      "What is the most likely diagnosis?",
+      "Write down the investigations with expected findings.",
+      "Mention the specific treatment with duration."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down the investigations with expected findings.</li><li>Mention the specific treatment with duration.</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations with findings:</b> Please see above.</p>\n<p><b>specific treatment with duration:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations with findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>specific treatment with duration:</b> <a data-see=\"p2-c19-0183\" href=\"#\">See the answer: An 8 years old boy presented with high fever for 10 days associated with abdomi…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2042,9 +2229,12 @@
     {
      "id": "p2-c19-0178",
      "q": [
-      "A 30 years old male has presented with high grade fever for 10 days and diarrhoea for 2 days. He has mild splenomegaly."
+      "A 30 years old male has presented with high grade fever for 10 days and diarrhoea for 2 days. He has mild splenomegaly.",
+      "What is the most likely diagnosis?",
+      "Name 3 relevant investigations to reach your diagnosis.",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Name 3 relevant investigations to reach your diagnosis.</li><li>How will you manage the patient?</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>3 relevant investigations:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>3 relevant investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c19-0111\" href=\"#\">See the answer: A 25 years old female presented with fever headache and retro-orbital pain for…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0172\" href=\"#\">See the answer: A 25 year old man presented with a history of fever for two weeks associated wi…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2053,9 +2243,12 @@
     {
      "id": "p2-c19-0179",
      "q": [
-      "A 30 years old male presented with high grade fever for 10 days. He has mild splenomegaly."
+      "A 30 years old male presented with high grade fever for 10 days. He has mild splenomegaly.",
+      "What is the most likely diagnosis?",
+      "Name two relevant investigations to reach a diagnosis?",
+      "How will you manage the patient and mention GIT complication?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Name two relevant investigations to reach a diagnosis?</li><li>How will you manage the patient and mention GIT complication?</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>\n<p><b>GIT complications:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0178\" href=\"#\">See the answer: A 30 years old male has presented with high grade fever for 10 days and diarrho…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c19-0111\" href=\"#\">See the answer: A 25 years old female presented with fever headache and retro-orbital pain for…</a></p>\n<p><b>GIT complications:</b> <a data-see=\"p2-c19-0172\" href=\"#\">See the answer: A 25 year old man presented with a history of fever for two weeks associated wi…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2064,9 +2257,12 @@
     {
      "id": "p2-c19-0180",
      "q": [
-      "A 30 years old male is admitted in medicine department with the history of fever, abdominal pain for 10 days and loose stool for 3 days. On examination he is febrile and has mild splenomegaly."
+      "A 30 years old male is admitted in medicine department with the history of fever, abdominal pain for 10 days and loose stool for 3 days. On examination he is febrile and has mild splenomegaly.",
+      "What is your probable diagnosis?",
+      "How will you investigate the patient?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>How will you investigate the patient?</li><li>How will you manage the patient?</li></ul>\n\n<p>Probable diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Probable diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0179\" href=\"#\">See the answer: A 30 years old male presented with high grade fever for 10 days. He has mild sp…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c19-0111\" href=\"#\">See the answer: A 25 years old female presented with fever headache and retro-orbital pain for…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2075,9 +2271,13 @@
     {
      "id": "p2-c19-0181",
      "q": [
-      "A 34-year-old man presented with fever and abdominal pain for ten days. On examination, he has coated tongue and splenomegaly."
+      "A 34-year-old man presented with fever and abdominal pain for ten days. On examination, he has coated tongue and splenomegaly.",
+      "What is your most likely diagnosis?",
+      "How will you investigate him?",
+      "Discuss about drug treatment for him.",
+      "Give a list of complications he may develop."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>How will you investigate him?</li><li>Discuss about drug treatment for him.</li><li>Give a list of complications he may develop.</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Drug treatment:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0179\" href=\"#\">See the answer: A 30 years old male presented with high grade fever for 10 days. He has mild sp…</a></p>\n<p><b>Drug treatment:</b> <a data-see=\"p2-c19-0188\" href=\"#\">See the answer: A 25 year old male presented with history of fever for two weeks associated wit…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0172\" href=\"#\">See the answer: A 25 year old man presented with a history of fever for two weeks associated wi…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2098,9 +2298,12 @@
     {
      "id": "p2-c19-0183",
      "q": [
-      "An 8 years old boy presented with high fever for 10 days associated with abdominal pain, nausea and loss of appetite. On examination he is toxic with coated tongue and splenomegaly."
+      "An 8 years old boy presented with high fever for 10 days associated with abdominal pain, nausea and loss of appetite. On examination he is toxic with coated tongue and splenomegaly.",
+      "What is your most likely diagnosis?",
+      "Write down the investigations with expected findings.",
+      "Mention about the specific treatment with duration."
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Write down the investigations with expected findings.</li><li>Mention about the specific treatment with duration.</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations with findings:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations with findings:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2109,9 +2312,13 @@
     {
      "id": "p2-c19-0184",
      "q": [
-      "A 22 years old young male presented with high fever for the last 10 days. Recently he developed loose motion. On examination he is toxic, tongue is coated, there is maculopapular rash on upper abdomen. Abdomen examination reveals mild hepatomegaly with just palpable spleen."
+      "A 22 years old young male presented with high fever for the last 10 days. Recently he developed loose motion. On examination he is toxic, tongue is coated, there is maculopapular rash on upper abdomen. Abdomen examination reveals mild hepatomegaly with just palpable spleen.",
+      "What is the most likely diagnosis?",
+      "Write down the investigations to establish diagnosis along with expected findings methodically.",
+      "Mention 4 important complications of the patient if not treated appropriately.",
+      "How would you treat him?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Write down the investigations to establish diagnosis along with expected findings methodically.</li><li>Mention 4 important complications of the patient if not treated appropriately.</li><li>How would you treat him?</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0183\" href=\"#\">See the answer: An 8 years old boy presented with high fever for 10 days associated with abdomi…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0181\" href=\"#\">See the answer: A 34-year-old man presented with fever and abdominal pain for ten days. On exam…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0183\" href=\"#\">See the answer: An 8 years old boy presented with high fever for 10 days associated with abdomi…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2120,9 +2327,11 @@
     {
      "id": "p2-c19-0185",
      "q": [
-      "A patient presented with fever with maculo-papular rash."
+      "A patient presented with fever with maculo-papular rash.",
+      "Mention 5 important differential diagnoses.",
+      "Outline the management of enteric fever."
      ],
-     "a": "<ul><li>Mention 5 important differential diagnoses.</li><li>Outline the management of enteric fever.</li></ul>\n\n<p>Differential diagnosis:</p>\n<ul><li>Dengue fever &gt; Chikungunya fever &gt; Measles &gt; Enteric fever &gt; Rickettsial fever Management of enteric fever:</li></ul>\n<p>Please see above.</p>",
+     "a": "<p>Differential diagnosis:</p>\n<ul><li>Dengue fever &gt; Chikungunya fever &gt; Measles &gt; Enteric fever &gt; Rickettsial fever Management of enteric fever:</li></ul>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2131,9 +2340,11 @@
     {
      "id": "p2-c19-0186",
      "q": [
-      "A 20-year-old male patient presented with high grade continuous fever, alteration of bowel habit, coated tongue and relative bradycardia."
+      "A 20-year-old male patient presented with high grade continuous fever, alteration of bowel habit, coated tongue and relative bradycardia.",
+      "What is your diagnosis? How do you investigate this patient?",
+      "Write down the management plan for this patient."
      ],
-     "a": "<ul><li>What is your diagnosis? How do you investigate this patient?</li><li>Write down the management plan for this patient.</li></ul>\n\n<p>Diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0184\" href=\"#\">See the answer: A 22 years old young male presented with high fever for the last 10 days. Recen…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c19-0185\" href=\"#\">See the answer: A patient presented with fever with maculo-papular rash.</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2142,9 +2353,11 @@
     {
      "id": "p2-c19-0187",
      "q": [
-      "A 20 years old garment worker presented with fever for 10 days with mild splenomegaly."
+      "A 20 years old garment worker presented with fever for 10 days with mild splenomegaly.",
+      "What are the possibilities?",
+      "How will you manage this case?"
      ],
-     "a": "<ul><li>What are the possibilities?</li><li>How will you manage this case?</li></ul>\n\n<p>Possibilities:</p>\n<ul><li><b>Enteric fever &gt; Rickettsial fever Management:</b></li><li><b>For enteric fever:</b> Please see above.</li><li><b>For rickettsial fever:</b> Please see below.</li></ul>",
+     "a": "<p>Possibilities:</p>\n<ul><li><b>Enteric fever &gt; Rickettsial fever Management:</b></li><li><b>For enteric fever:</b> <a data-see=\"p2-c19-0185\" href=\"#\">See the answer: A patient presented with fever with maculo-papular rash.</a></li><li><b>For rickettsial fever:</b> <a data-see=\"p2-c19-0213\" href=\"#\">See the answer: Outline the management of rickettsial fever?</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2153,9 +2366,13 @@
     {
      "id": "p2-c19-0188",
      "q": [
-      "A 25 year old male presented with history of fever for two weeks associated with recently developed loose motion. Examination revealed coated tongue and mild splenomegaly."
+      "A 25 year old male presented with history of fever for two weeks associated with recently developed loose motion. Examination revealed coated tongue and mild splenomegaly.",
+      "What is the most likely diagnosis?",
+      "How would you investigate him?",
+      "Mention complications if the patient was left untreated.",
+      "Mention drug of choice to treat this condition."
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How would you investigate him?</li><li>Mention complications if the patient was left untreated.</li><li>Mention drug of choice to treat this condition.</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>\n<p><b>Drug of choice:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0184\" href=\"#\">See the answer: A 22 years old young male presented with high fever for the last 10 days. Recen…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0184\" href=\"#\">See the answer: A 22 years old young male presented with high fever for the last 10 days. Recen…</a></p>\n<p><b>Drug of choice:</b> <a data-see=\"p2-c19-0181\" href=\"#\">See the answer: A 34-year-old man presented with fever and abdominal pain for ten days. On exam…</a></p>",
      "tags": [
       "DU",
       "17Ju"
@@ -2167,20 +2384,25 @@
     {
      "id": "p2-c19-0189",
      "q": [
-      "A 10 years old boy having fever for 10 days, which is high grade with coated tongue and he looks toxic."
+      "A 10 years old boy having fever for 10 days, which is high grade with coated tongue and he looks toxic.",
+      "What is your diagnosis? What investigations you want to do?",
+      "Write down the management of this patient."
      ],
-     "a": "<ul><li>What is your diagnosis? What investigations you want to do?</li><li>Write down the management of this patient.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-rabies"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0190",
      "q": [
-      "A 35 years old lady admitted to hospital with 10 days history of high continued fever. Clinically she has relative bradycardia and coated tongue."
+      "A 35 years old lady admitted to hospital with 10 days history of high continued fever. Clinically she has relative bradycardia and coated tongue.",
+      "What is your clinical diagnosis and how will you establish the diagnosis?",
+      "Mention the complications if the patient remains untreated."
      ],
-     "a": "<ul><li>What is your clinical diagnosis and how will you establish the diagnosis?</li><li>Mention the complications if the patient remains untreated.</li></ul>\n\n<p>Clinical diagnosis: Enteric fever.</p>\n<p><b>Investigations for confirmation:</b> Please see above.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Clinical diagnosis: Enteric fever.</p>\n<p><b>Investigations for confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0188\" href=\"#\">See the answer: A 25 year old male presented with history of fever for two weeks associated wit…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2189,9 +2411,12 @@
     {
      "id": "p2-c19-0191",
      "q": [
-      "A 30 years old school teacher came to you with the complaints of fever, headache and myalgia. Physical examination revealed rose spot on trunk, relative bradycardia and splenomegaly. Full blood count revealed leucopenia."
+      "A 30 years old school teacher came to you with the complaints of fever, headache and myalgia. Physical examination revealed rose spot on trunk, relative bradycardia and splenomegaly. Full blood count revealed leucopenia.",
+      "What is your most likely diagnosis?",
+      "Write down the single most important investigation.",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>Write down the single most important investigation.</li><li>How will you treat this case?</li></ul>\n\n<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Single most important investigation:</b> Blood culture.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Enteric fever.</p>\n<p><b>Single most important investigation:</b> Blood culture.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0183\" href=\"#\">See the answer: An 8 years old boy presented with high fever for 10 days associated with abdomi…</a></p>",
      "tags": [],
      "topics": [
       "P2-rabies"
@@ -2345,7 +2570,7 @@
      "q": [
       "How will you treat tubercular pericardial effusion?"
      ],
-     "a": "<p>Treatment of tubercular pericardial effusion:</p>\n<ul><li><b>Anti-TB drugs:</b> Please write from above.</li><li><b>Therapeutic aspiration of pleural fluid:</b> Sometimes needed to reduce respiratory distress (not more than 1.5L at a time).</li><li><b>Oral prednisolone:</b> 0.5-1 mg/kg body weight for 1 month, then gradual tapering.</li></ul>",
+     "a": "<p>Treatment of tubercular pericardial effusion:</p>\n<ul><li><b>Anti-TB drugs:</b> <a data-see=\"p2-c19-0202\" href=\"#\">See the answer: What are the indications of steroid along with anti-TB drugs?</a></li><li><b>Therapeutic aspiration of pleural fluid:</b> Sometimes needed to reduce respiratory distress (not more than 1.5L at a time).</li><li><b>Oral prednisolone:</b> 0.5-1 mg/kg body weight for 1 month, then gradual tapering.</li></ul>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -2403,9 +2628,12 @@
     {
      "id": "p2-c19-0208",
      "q": [
-      "A young man presented with 02 months history of low-grade fever, weight loss. On clinical examination he had left cervical lymph node."
+      "A young man presented with 02 months history of low-grade fever, weight loss. On clinical examination he had left cervical lymph node.",
+      "Mention 2 differential diagnoses.",
+      "What investigations will you do in this case?",
+      "What are the complications of anti TB treatment and how you will treat them?"
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>What investigations will you do in this case?</li><li>What are the complications of anti TB treatment and how you will treat them?</li></ul>\n\n<p>2 differential diagnosis:</p>\n<ul><li>Tuberculosis</li><li><b>Lymphoma Investigations:</b><ul><li>Complete blood count with Peripheral blood film.</li><li>X-ray chest P/A view &gt; Mantoux test</li><li>Lymph node biopsy Complications of anti TB drugs and treatment:</li><li><b>Peripheral neuropathy:</b> Pyridoxine (B6).</li><li><b>Drug induced hepatitis:</b></li></ul></li></ul>\n<p>to stop treatment.</p>\n<p>to allow any symptoms to subside and the liver function tests to recover.</p>\n<ul><li>to commence stepwise re-introduction of the individual drugs.</li><li>less hepatotoxic regimens may be considered, including streptomycin, ethambutol and fluoroquinolones.</li><li><b>Retro-bulbar neuritis:</b> This condition usually reverses, provided the drug is stopped when symptoms develop.</li><li><b>GI upset:</b> Anti-emetics.</li><li><b>Rash, itching:</b> Anti-histamine.</li></ul>",
+     "a": "<p>2 differential diagnosis:</p>\n<ul><li>Tuberculosis</li><li><b>Lymphoma Investigations:</b><ul><li>Complete blood count with Peripheral blood film.</li><li>X-ray chest P/A view &gt; Mantoux test</li><li>Lymph node biopsy Complications of anti TB drugs and treatment:</li><li><b>Peripheral neuropathy:</b> Pyridoxine (B6).</li><li><b>Drug induced hepatitis:</b></li></ul></li></ul>\n<p>to stop treatment.</p>\n<p>to allow any symptoms to subside and the liver function tests to recover.</p>\n<ul><li>to commence stepwise re-introduction of the individual drugs.</li><li>less hepatotoxic regimens may be considered, including streptomycin, ethambutol and fluoroquinolones.</li><li><b>Retro-bulbar neuritis:</b> This condition usually reverses, provided the drug is stopped when symptoms develop.</li><li><b>GI upset:</b> Anti-emetics.</li><li><b>Rash, itching:</b> Anti-histamine.</li></ul>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -2448,7 +2676,7 @@
      "q": [
       "What are the stages of tubercular meningitis?"
      ],
-     "a": "<p>Stages of tubercular meningitis:</p>\n<ul><li><b>Stage I (early):</b> Non-specific symptoms and signs without alteration of consciousness.</li><li><b>Stage II (Intermediate):</b> Altered consciousness without coma or delirium + minor focal neurological signs.</li><li><b>Stage III (advanced):</b> Stupor or coma, severe neurological deficits, seizure or abnormal movements.</li></ul>\n\n<p><b>Chapter 133 Tuberculous pericarditis Clinical features:</b></p>\n<ul><li>Chronic malaise, weight loss and a low-grade fever.</li><li>An effusion usually develops and the pericardium may become thick and unyielding, leading to pericardial constriction or tamponade.</li><li>Breathlessness and abdominal swelling.</li><li>An associated pleural effusion is often present.</li></ul>\n<p><b>Symptoms and signs:</b></p>\n<ul><li>Pulsus paradoxus,</li><li>Raised JVP,</li><li>Hepatomegaly,</li><li>Prominent ascites and peripheral oedema are common,</li><li>Pericardial effusion is associated with increased pericardial dullness.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Globular enlarged heart on chest X-ray.</li><li>The diagnosis may be confirmed by aspiration of the fluid and direct examination or culture for tubercle bacilli.</li></ul>\n<p><b>Management:</b></p>\n<ul><li><b>Anti-TB drugs:</b> Please write from above.</li><li><b>Therapeutic aspiration of pericardial fluid:</b> Sometimes needed if pericardial tamponade develops or moderate to severe effusion.</li><li><b>Oral prednisolone:</b> 0.5-1 mg/kg body weight for 1 month, then gradual tapering. RICKETTSIAL FEVERS</li></ul>",
+     "a": "<p>Stages of tubercular meningitis:</p>\n<ul><li><b>Stage I (early):</b> Non-specific symptoms and signs without alteration of consciousness.</li><li><b>Stage II (Intermediate):</b> Altered consciousness without coma or delirium + minor focal neurological signs.</li><li><b>Stage III (advanced):</b> Stupor or coma, severe neurological deficits, seizure or abnormal movements.</li></ul>\n\n<p><b>Chapter 133 Tuberculous pericarditis Clinical features:</b></p>\n<ul><li>Chronic malaise, weight loss and a low-grade fever.</li><li>An effusion usually develops and the pericardium may become thick and unyielding, leading to pericardial constriction or tamponade.</li><li>Breathlessness and abdominal swelling.</li><li>An associated pleural effusion is often present.</li></ul>\n<p><b>Symptoms and signs:</b></p>\n<ul><li>Pulsus paradoxus,</li><li>Raised JVP,</li><li>Hepatomegaly,</li><li>Prominent ascites and peripheral oedema are common,</li><li>Pericardial effusion is associated with increased pericardial dullness.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Globular enlarged heart on chest X-ray.</li><li>The diagnosis may be confirmed by aspiration of the fluid and direct examination or culture for tubercle bacilli.</li></ul>\n<p><b>Management:</b></p>\n<ul><li><b>Anti-TB drugs:</b> <a data-see=\"p2-c19-0202\" href=\"#\">See the answer: What are the indications of steroid along with anti-TB drugs?</a></li><li><b>Therapeutic aspiration of pericardial fluid:</b> Sometimes needed if pericardial tamponade develops or moderate to severe effusion.</li><li><b>Oral prednisolone:</b> 0.5-1 mg/kg body weight for 1 month, then gradual tapering. RICKETTSIAL FEVERS</li></ul>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -2473,7 +2701,7 @@
      "q": [
       "Outline the management of rickettsial fever?"
      ],
-     "a": "<p><b>Clinical features of rickettsial fevers:</b></p>\n<p><b>Spotted fever group:</b></p>\n<p><b>Rocky Mountain spotted fever:</b></p>\n<ul><li>The rash appears on about the 3rd or 4th day of illness, looking at first like measles, but in a few hours a typical maculopapular eruption develops.</li><li>Rash spreads in 24 – 48 hours from wrists, forearms and ankles to the buttock, limbs and chest, and then to the abdomen, where it is least pronounced.</li><li>Larger cutaneous and subcutaneous haemorrhages may appear in severe cases.</li><li>The liver and spleen become palpable.</li><li>At the extremes of life the mortality is 2 – 12%.</li></ul>\n<p><b>Other spotted fevers:</b></p>\n<ul><li>Diagnostic eschar.</li><li>Maculopapular rash on trunk, limbs, palms and soles.</li><li>There may be delirium and meningeal signs in severe infections.</li></ul>\n<p><b>Typhus group:</b></p>\n<p><b>Scrub typhus fever:</b> (Found in Bangladesh, Pakistan, Myanmar, India, Indonesia)</p>\n<ul><li>Eschar, surrounded by an area of cellulitis.</li><li>Enlargement of regional lymph nodes.</li><li>Headache.</li><li>Fever.</li><li>Malaise, weakness.</li><li>Cough.</li><li>Apathy &amp; prostration.</li><li>An erythematous maculopapular rash often appears on 5th – 7th day and spreads to the trunk, face and limbs including the palms and soles.</li><li>Generalized painless lymphadenopathy.</li><li>The rash fades by the 14th day.</li><li>Remittent fever (<i>i.e.</i> the difference between maximum and minimum temperature exceeds 1 0C).</li><li>Sweating.</li><li>In severe infection, cough, pneumonia, confusion, deafness.</li><li>Cardiac failure, renal failure and haemorrhage may develop.</li><li>Tachycardia may persist for some weeks.</li></ul>\n<p><b>Epidemic (louse-borne) typhus:</b></p>\n<ul><li>Few days of malaise.</li><li>Rigors.</li><li>Fever.</li><li>Frontal headache.</li><li>Pain in the back and limbs.</li><li>Constipation.</li><li>Bronchitis.</li><li>The face is flushed and cyanotic.</li><li>The eyes are congested.</li><li>The patient becomes confused.</li><li>The rash appears on 4th – 6th day. In its early stages it disappears on pressure but soon becomes petechial with subcutaneous mottling.</li><li>Rash first appears on the anterior folds of the axillae, sides of the abdomen or backs of the hands, then on the trunks and forearms.</li><li>During the 2nd weeks – sore on the lips, tongue becomes dry, brown, shrunken and tremulous.</li><li>Palpable spleen.</li><li>Patient becomes stuporous and delirious.</li><li>Temperature falls rapidly at the end of the 2nd week.</li><li>In fatal cases the patient usually dies in the 2nd week from toxaemia, cardiac or renal failure, or pneumonia.</li></ul>\n<p><b>Endemic (flea-borne) typhus:</b></p>\n<ul><li>The symptoms resemble those of a mild louse-borne typhus. (see above)</li><li>The rash may be scanty and transient.</li></ul>\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Malaria</li><li>Typhoid</li><li>Meningococcal sepsis</li><li>Leptospirosis.</li></ul>\n<p><b>Investigations of rickettsial infection:</b></p>\n<ul><li>Routine blood investigations are not diagnostic.</li><li>Malaria must be excluded by blood film examination.</li><li>There is usually hepatitis and thrombocytopenia.</li><li>Diagnosis is made on clinical grounds and response to treatment.</li><li>Species-specific antibodies may be detected in specialized laboratories.</li><li>The Weil-Felix reaction is the agglutination of the somatic antigens of non-motile Proteus species by the patient's serum. It is now seldom used due to its lack of specificity and sensitivity.</li></ul>\n<p><b>Treatment of rickettsial fevers:</b></p>\n<ul><li>Tetracycline 500 mg 6-hourly for 7 days.</li><li>Or</li><li>Doxycycline 200 mg daily for 7 days.</li><li>Or</li><li>Chloramphenicol 500 mg 6-hourly for 7 days.</li><li>Chloramphenicol and doxycycline resistant strains of O. tsutsugamushi is treated with rifampicin.</li><li>Nursing care is important.</li><li>Sedation may be required for delirium.</li><li>Blood transfusion may be required for haemorrhage.</li><li>Treatment of complications.</li></ul>\n<p><b>Prevention:</b> Lice, fleas, ticks and mites need to be controlled with insecticides.</p>",
+     "a": "<p><b>Clinical features of rickettsial fevers:</b></p>\n<p><b>Spotted fever group:</b></p>\n<p><b>Rocky Mountain spotted fever:</b></p>\n<ul><li>The rash appears on about the 3rd or 4th day of illness, looking at first like measles, but in a few hours a typical maculopapular eruption develops.</li><li>Rash spreads in 24 – 48 hours from wrists, forearms and ankles to the buttock, limbs and chest, and then to the abdomen, where it is least pronounced.</li><li>Larger cutaneous and subcutaneous haemorrhages may appear in severe cases.</li><li>The liver and spleen become palpable.</li><li>At the extremes of life the mortality is 2 – 12%.</li></ul>\n<p><b>Other spotted fevers:</b></p>\n<ul><li>Diagnostic eschar.</li><li>Maculopapular rash on trunk, limbs, palms and soles.</li><li>There may be delirium and meningeal signs in severe infections.</li></ul>\n<p><b>Typhus group:</b></p>\n<p><b>Scrub typhus fever:</b> (Found in Bangladesh, Pakistan, Myanmar, India, Indonesia)</p>\n<ul><li>Eschar, surrounded by an area of cellulitis.</li><li>Enlargement of regional lymph nodes.</li><li>Headache.</li><li>Fever.</li><li>Malaise, weakness.</li><li>Cough.</li><li>Apathy &amp; prostration.</li><li>An erythematous maculopapular rash often appears on 5th – 7th day and spreads to the trunk, face and limbs including the palms and soles.</li><li>Generalized painless lymphadenopathy.</li><li>The rash fades by the 14th day.</li><li>Remittent fever (<i>i.e.</i> the difference between maximum and minimum temperature exceeds 1 0C).</li><li>Sweating.</li><li>In severe infection, cough, pneumonia, confusion, deafness.</li><li>Cardiac failure, renal failure and haemorrhage may develop.</li><li>Tachycardia may persist for some weeks.</li></ul>\n<p><b>Epidemic (louse-borne) typhus:</b></p>\n<ul><li>Few days of malaise.</li><li>Rigors.</li><li>Fever.</li><li>Frontal headache.</li><li>Pain in the back and limbs.</li><li>Constipation.</li><li>Bronchitis.</li><li>The face is flushed and cyanotic.</li><li>The eyes are congested.</li><li>The patient becomes confused.</li><li>The rash appears on 4th – 6th day. In its early stages it disappears on pressure but soon becomes petechial with subcutaneous mottling.</li><li>Rash first appears on the anterior folds of the axillae, sides of the abdomen or backs of the hands, then on the trunks and forearms.</li><li>During the 2nd weeks – sore on the lips, tongue becomes dry, brown, shrunken and tremulous.</li><li>Palpable spleen.</li><li>Patient becomes stuporous and delirious.</li><li>Temperature falls rapidly at the end of the 2nd week.</li><li>In fatal cases the patient usually dies in the 2nd week from toxaemia, cardiac or renal failure, or pneumonia.</li></ul>\n<p><b>Endemic (flea-borne) typhus:</b></p>\n<ul><li>The symptoms resemble those of a mild louse-borne typhus. <a data-see=\"p2-c19-0074\" href=\"#\">See the answer: Name some mosquito borne infections.</a></li><li>The rash may be scanty and transient.</li></ul>\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Malaria</li><li>Typhoid</li><li>Meningococcal sepsis</li><li>Leptospirosis.</li></ul>\n<p><b>Investigations of rickettsial infection:</b></p>\n<ul><li>Routine blood investigations are not diagnostic.</li><li>Malaria must be excluded by blood film examination.</li><li>There is usually hepatitis and thrombocytopenia.</li><li>Diagnosis is made on clinical grounds and response to treatment.</li><li>Species-specific antibodies may be detected in specialized laboratories.</li><li>The Weil-Felix reaction is the agglutination of the somatic antigens of non-motile Proteus species by the patient's serum. It is now seldom used due to its lack of specificity and sensitivity.</li></ul>\n<p><b>Treatment of rickettsial fevers:</b></p>\n<ul><li>Tetracycline 500 mg 6-hourly for 7 days.</li><li>Or</li><li>Doxycycline 200 mg daily for 7 days.</li><li>Or</li><li>Chloramphenicol 500 mg 6-hourly for 7 days.</li><li>Chloramphenicol and doxycycline resistant strains of O. tsutsugamushi is treated with rifampicin.</li><li>Nursing care is important.</li><li>Sedation may be required for delirium.</li><li>Blood transfusion may be required for haemorrhage.</li><li>Treatment of complications.</li></ul>\n<p><b>Prevention:</b> Lice, fleas, ticks and mites need to be controlled with insecticides.</p>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -2580,9 +2808,11 @@
     {
      "id": "p2-c19-0222",
      "q": [
-      "A 50 years old farmer presented with one month fever. He has splenomegaly."
+      "A 50 years old farmer presented with one month fever. He has splenomegaly.",
+      "What are the possibilities? How will you treat him if his blood film shows MP?",
+      "What complications he may develop?"
      ],
-     "a": "<ul><li>What are the possibilities? How will you treat him if his blood film shows MP?</li><li>What complications he may develop?</li></ul>\n\n<p>Possibilities:</p>\n<ul><li>Chronic malaria.</li><li>Chronic kala-azar.</li><li>CML.</li></ul>\n<p><b>Treatment:</b> Please see below.</p>\n<p><b>Complications:</b> Please see above.</p>",
+     "a": "<p>Possibilities:</p>\n<ul><li>Chronic malaria.</li><li>Chronic kala-azar.</li><li>CML.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0241\" href=\"#\">See the answer: A 28 years old tribal male was brought to medicine ward with high fever for 4 d…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c19-0208\" href=\"#\">See the answer: A young man presented with 02 months history of low-grade fever, weight loss. O…</a></p>",
      "tags": [
       "DU",
       "08Ju"
@@ -2609,7 +2839,7 @@
       "What are the clinical features of cerebral malaria?",
       "What are the neurological manifestations and complications of cerebral malaria?"
      ],
-     "a": "<p>Cerebral malaria: Cerebral malaria is defined as falciparum malaria with diminished consciousness, confusion and convulsions, often progressing to coma and death. [Ref- <i>Kumar &amp; Clark</i> / 10th / 565] Neurological manifestations of cerebral malaria:</p>\n<ul><li>Diminished consciousness and confusion. Focal neurological signs are rare.</li><li>Convulsions - Focal or generalized.</li><li>Muscle tone may be increased or decreased.</li><li>Tendon reflexes are variable.</li><li>Motor abnormalities such as decerebrate rigidity (arms &amp; legs both stretched).</li><li>Mild neck stiffness may occur.</li></ul>\n<p><b>Complications of cerebral malaria:</b> Please see above.</p>",
+     "a": "<p>Cerebral malaria: Cerebral malaria is defined as falciparum malaria with diminished consciousness, confusion and convulsions, often progressing to coma and death. [Ref- <i>Kumar &amp; Clark</i> / 10th / 565] Neurological manifestations of cerebral malaria:</p>\n<ul><li>Diminished consciousness and confusion. Focal neurological signs are rare.</li><li>Convulsions - Focal or generalized.</li><li>Muscle tone may be increased or decreased.</li><li>Tendon reflexes are variable.</li><li>Motor abnormalities such as decerebrate rigidity (arms &amp; legs both stretched).</li><li>Mild neck stiffness may occur.</li></ul>\n<p><b>Complications of cerebral malaria:</b> <a data-see=\"p2-c19-0226\" href=\"#\">See the answer: What do you mean by severe malaria?</a></p>",
      "tags": [
       "DU",
       "16J"
@@ -2625,7 +2855,7 @@
       "How would you treat a case of severe malaria?",
       "Write down the treatment of -"
      ],
-     "a": "<ul><li>Uncomplicated malaria confirmed / uncomplicated P. falciparum malaria.</li><li>Uncomplicated malaria presumptive.</li><li>Plasmodium vivax &amp; P. ovale malaria.</li><li>Severe malaria.</li></ul>\n\n<p>Treatment of uncomplicated malaria confirmed (UMC) / uncomplicated P. falciparum malaria:</p>\n<ul><li>Tab. Co-artem (Artemether + Lumefantrine) 24 tablets in 6 divided dosages for adults.</li><li>00 h → 4 tablets</li><li>08 h → 4 tablets</li><li>24 h → 4 tablets</li><li>36 h → 4 tablets</li><li>48 h → 4 tablets</li><li>60 h → 4 tablets</li><li>Or,</li><li>Quinine 600 mg 8 hourly for 7 days</li><li>Or,</li><li>Quinine 600 mg 8 hourly for 7 days</li></ul>\n<p>+</p>\n<ul><li>Doxycycline 100 mg 12 hourly for 7 days (or, Tetracycline 250 mg 6 hourly for 7 days)</li></ul>\n<p><b>Treatment of uncomplicated malaria presumptive (UMP):</b></p>\n<ul><li>Chloroquine (150 mg)</li><li>4 tablets in 1st day</li><li>4 tablets in 2nd day &amp;</li><li>2 tablets in 3rd day</li></ul>\n<p><b>Treatment of Plasmodium vivax &amp; P. ovale malaria:</b></p>\n<ul><li>Chloroquine (150 mg)</li><li>4 tablets in 1st day</li><li>4 tablets in 2nd day &amp;</li><li>2 tablets in 3rd day</li></ul>\n<p><b>For radical cure:</b></p>\n<ul><li>Chloroquine (150 mg), 4 tablets in 1st day, 4 tablets in 2nd day &amp; 2 tablets in 3rd day.</li></ul>\n<p>+</p>\n<ul><li>Primaquine 15 mg daily for 14 days</li></ul>\n<p><b>In occasional case of chloroquine resistance:</b></p>\n<ul><li>Quinine 600 mg 8 hourly for 7 days</li></ul>\n<p>+</p>\n<ul><li>Doxycycline 100 mg 12 hourly for 7 days</li></ul>\n<p>+</p>\n<ul><li>Primaquine 15 mg daily for 14 days</li></ul>\n<p><b>Treatment of severe malaria:</b> Please see below.</p>",
+     "a": "<ul><li>Uncomplicated malaria confirmed / uncomplicated P. falciparum malaria.</li><li>Uncomplicated malaria presumptive.</li><li>Plasmodium vivax &amp; P. ovale malaria.</li><li>Severe malaria.</li></ul>\n\n<p>Treatment of uncomplicated malaria confirmed (UMC) / uncomplicated P. falciparum malaria:</p>\n<ul><li>Tab. Co-artem (Artemether + Lumefantrine) 24 tablets in 6 divided dosages for adults.</li><li>00 h → 4 tablets</li><li>08 h → 4 tablets</li><li>24 h → 4 tablets</li><li>36 h → 4 tablets</li><li>48 h → 4 tablets</li><li>60 h → 4 tablets</li><li>Or,</li><li>Quinine 600 mg 8 hourly for 7 days</li><li>Or,</li><li>Quinine 600 mg 8 hourly for 7 days</li></ul>\n<p>+</p>\n<ul><li>Doxycycline 100 mg 12 hourly for 7 days (or, Tetracycline 250 mg 6 hourly for 7 days)</li></ul>\n<p><b>Treatment of uncomplicated malaria presumptive (UMP):</b></p>\n<ul><li>Chloroquine (150 mg)</li><li>4 tablets in 1st day</li><li>4 tablets in 2nd day &amp;</li><li>2 tablets in 3rd day</li></ul>\n<p><b>Treatment of Plasmodium vivax &amp; P. ovale malaria:</b></p>\n<ul><li>Chloroquine (150 mg)</li><li>4 tablets in 1st day</li><li>4 tablets in 2nd day &amp;</li><li>2 tablets in 3rd day</li></ul>\n<p><b>For radical cure:</b></p>\n<ul><li>Chloroquine (150 mg), 4 tablets in 1st day, 4 tablets in 2nd day &amp; 2 tablets in 3rd day.</li></ul>\n<p>+</p>\n<ul><li>Primaquine 15 mg daily for 14 days</li></ul>\n<p><b>In occasional case of chloroquine resistance:</b></p>\n<ul><li>Quinine 600 mg 8 hourly for 7 days</li></ul>\n<p>+</p>\n<ul><li>Doxycycline 100 mg 12 hourly for 7 days</li></ul>\n<p>+</p>\n<ul><li>Primaquine 15 mg daily for 14 days</li></ul>\n<p><b>Treatment of severe malaria:</b> <a data-see=\"p2-c19-0226\" href=\"#\">See the answer: What do you mean by severe malaria?</a></p>",
      "tags": [
       "DU",
       "18Ju",
@@ -2680,7 +2910,7 @@
      "q": [
       "Write short note on: Cerebral malaria."
      ],
-     "a": "<p>Clinical features of cerebral malaria:</p>\n<ul><li>Travel from or residence in endemic area.</li><li>High fever.</li><li>Neurological involvement –</li><li>Sudden unconsciousness</li><li>Convulsions</li></ul>\n<p><b>Investigations:</b> Please see above – The investigations of severe malaria.</p>\n<p><b>Treatment:</b> Please see above – The treatment of severe malaria.</p>",
+     "a": "<p>Clinical features of cerebral malaria:</p>\n<ul><li>Travel from or residence in endemic area.</li><li>High fever.</li><li>Neurological involvement –</li><li>Sudden unconsciousness</li><li>Convulsions</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0226\" href=\"#\">See the answer: What do you mean by severe malaria?</a>– The investigations of severe malaria.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0226\" href=\"#\">See the answer: What do you mean by severe malaria?</a>– The treatment of severe malaria.</p>",
      "tags": [],
      "topics": [
       "P2-malaria",
@@ -2692,7 +2922,7 @@
      "q": [
       "Write short note on: Black water fever."
      ],
-     "a": "<p>Black water fever:</p>\n<p>It is a severe manifestation of falciparum malaria, which is characterized by fever and dark urine resulting from sudden intravascular haemolysis, affecting both parasitized and unparasitized red cells.</p>\n<p><i>Ref: Kumar &amp; Clark / 10th / 565] Patient profile:</i></p>\n<ul><li>It is invariably associated with falciparum malaria, in those who took antimalarial drug irregularly or in non-immune person, who have taken irregular antimalarial prophylaxis.</li><li>Common in glucose 6-phosphate dehydrogenase deficient patient.</li></ul>\n<p><b>Pathogenesis / mechanism:</b></p>\n<p>Probable mechanism is due to antibody like haemolysin, which is formed due to autoimmune reaction against RBC that have been altered by parasite, drug or both.</p>\n<p>With some precipitating factors like cold, trauma, fatigue there is increased formation and release of haemolysin causing haemolysis.</p>\n<p><b>Clinical features:</b></p>\n<ul><li>High fever with chills &amp; rigor</li><li>Vomiting</li><li>Diarrhoea</li><li>Dark to black urine (haemoglobinuria)</li><li>Collapse</li><li>Renal failure.</li></ul>\n<p><b>Diagnosis:</b></p>\n<p>Mostly clinical &amp; by history.</p>\n<p>MP is not found in blood during attack.</p>\n<p><b>Treatment:</b></p>\n<ul><li>Antimalarial treatment as complicated malaria (see above).</li><li>Treatment of organ failure (Renal failure).</li><li>Blood transfusion in severely anaemic patient.</li></ul>\n<p><i>Ref: National guideline of malaria, Bangladesh</i></p>",
+     "a": "<p>Black water fever:</p>\n<p>It is a severe manifestation of falciparum malaria, which is characterized by fever and dark urine resulting from sudden intravascular haemolysis, affecting both parasitized and unparasitized red cells.</p>\n<p><i>Ref: Kumar &amp; Clark / 10th / 565] Patient profile:</i></p>\n<ul><li>It is invariably associated with falciparum malaria, in those who took antimalarial drug irregularly or in non-immune person, who have taken irregular antimalarial prophylaxis.</li><li>Common in glucose 6-phosphate dehydrogenase deficient patient.</li></ul>\n<p><b>Pathogenesis / mechanism:</b></p>\n<p>Probable mechanism is due to antibody like haemolysin, which is formed due to autoimmune reaction against RBC that have been altered by parasite, drug or both.</p>\n<p>With some precipitating factors like cold, trauma, fatigue there is increased formation and release of haemolysin causing haemolysis.</p>\n<p><b>Clinical features:</b></p>\n<ul><li>High fever with chills &amp; rigor</li><li>Vomiting</li><li>Diarrhoea</li><li>Dark to black urine (haemoglobinuria)</li><li>Collapse</li><li>Renal failure.</li></ul>\n<p><b>Diagnosis:</b></p>\n<p>Mostly clinical &amp; by history.</p>\n<p>MP is not found in blood during attack.</p>\n<p><b>Treatment:</b></p>\n<ul><li>Antimalarial treatment as complicated malaria <span class=\"see-miss\">(covered earlier in this chapter)</span>.</li><li>Treatment of organ failure (Renal failure).</li><li>Blood transfusion in severely anaemic patient.</li></ul>\n<p><i>Ref: National guideline of malaria, Bangladesh</i></p>",
      "tags": [],
      "topics": [
       "P2-malaria",
@@ -2713,9 +2943,11 @@
     {
      "id": "p2-c19-0232",
      "q": [
-      "A 25 years old male presents with fever for 1 month. Examination reveals cervical lymphadenopathy."
+      "A 25 years old male presents with fever for 1 month. Examination reveals cervical lymphadenopathy.",
+      "What investigation would you suggest for this patient?",
+      "How would you manage a case of severe malaria?"
      ],
-     "a": "<ul><li>What investigation would you suggest for this patient?</li><li>How would you manage a case of severe malaria?</li></ul>\n\n<p>Investigations of this patient:</p>\n<ul><li>Complete blood count with peripheral blood film.</li><li>X-ray chest P/A view.</li><li>Mantoux test.</li><li>Lymph node biopsy.</li></ul>\n<p><b>Treatment of severe malaria:</b> Please see above.</p>",
+     "a": "<p>Investigations of this patient:</p>\n<ul><li>Complete blood count with peripheral blood film.</li><li>X-ray chest P/A view.</li><li>Mantoux test.</li><li>Lymph node biopsy.</li></ul>\n<p><b>Treatment of severe malaria:</b> <a data-see=\"p2-c19-0226\" href=\"#\">See the answer: What do you mean by severe malaria?</a></p>",
      "tags": [
       "DU",
       "18J"
@@ -2729,9 +2961,12 @@
     {
      "id": "p2-c19-0233",
      "q": [
-      "A 35-year-old male presented with high fever for five days, three episodes of convulsion and impairment of consciousness. He has recent H/O travel to Ramu Cox's Bazar."
+      "A 35-year-old male presented with high fever for five days, three episodes of convulsion and impairment of consciousness. He has recent H/O travel to Ramu Cox's Bazar.",
+      "What is the most likely diagnosis?",
+      "How will you investigate such a patient?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate such a patient?</li><li>How will you manage the patient?</li></ul>\n\n<p>Probable clinical diagnosis:</p>\n<p>Cerebral Malaria.</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable clinical diagnosis:</p>\n<p>Cerebral Malaria.</p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2740,9 +2975,12 @@
     {
      "id": "p2-c19-0234",
      "q": [
-      "A 28-year-old male recently travelled to Hill tracts, 2 weeks later of returning back to his residence, he developed fever. He took some antibiotic and paracetamol from a local pharmacy. He became drowsy on 4th day of his illness. He was brought to the hospital by his attendant at 5th day of illness."
+      "A 28-year-old male recently travelled to Hill tracts, 2 weeks later of returning back to his residence, he developed fever. He took some antibiotic and paracetamol from a local pharmacy. He became drowsy on 4th day of his illness. He was brought to the hospital by his attendant at 5th day of illness.",
+      "What is the most likely diagnosis? Mention two differential diagnoses?",
+      "What clinical features you might get in him?",
+      "What important investigation might help you, what would be the expected findings?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis? Mention two differential diagnoses?</li><li>What clinical features you might get in him?</li><li>What important investigation might help you, what would be the expected findings?</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p>Cerebral malaria.</p>\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Encephalitis.</li><li>Cerebral abscess.</li></ul>\n<p><b>Clinical features:</b></p>\n<p>Please see above.</p>\n<p><b>Important investigation with findings:</b></p>\n<p>Thick and thin blood film to detect malaria parasite.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p>Cerebral malaria.</p>\n<p><b>Differential diagnoses:</b></p>\n<ul><li>Encephalitis.</li><li>Cerebral abscess.</li></ul>\n<p><b>Clinical features:</b></p>\n<p>Please see above.</p>\n<p><b>Important investigation with findings:</b></p>\n<p>Thick and thin blood film to detect malaria parasite.</p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2751,9 +2989,12 @@
     {
      "id": "p2-c19-0235",
      "q": [
-      "A 25 year-old soldier evacuated from Chattrogram hill tract by helicopter presented to E & C department with high grade fever, headache for 3 days followed by unconsciousness for 12 hours. On examination he is toxic, mildly icteric and mild splenomegaly present."
+      "A 25 year-old soldier evacuated from Chattrogram hill tract by helicopter presented to E & C department with high grade fever, headache for 3 days followed by unconsciousness for 12 hours. On examination he is toxic, mildly icteric and mild splenomegaly present.",
+      "What is your most probable diagnosis?",
+      "How will you treat him?",
+      "Mention the complication of such case."
      ],
-     "a": "<ul><li>What is your most probable diagnosis?</li><li>How will you treat him?</li><li>Mention the complication of such case.</li></ul>\n\n<p>Most probable diagnosis:</p>\n<p>Cerebral malaria.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>\n<p><b>Complication:</b></p>\n<p>Please see the complications of malaria.</p>",
+     "a": "<p>Most probable diagnosis:</p>\n<p>Cerebral malaria.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>\n<p><b>Complication:</b></p>\n<p>Please see the complications of malaria.</p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2762,9 +3003,11 @@
     {
      "id": "p2-c19-0236",
      "q": [
-      "A 40 years old truck driver came from Chittagong presented with high fever for 7 days. On examination patient is icteric and has hepato-splenomegaly."
+      "A 40 years old truck driver came from Chittagong presented with high fever for 7 days. On examination patient is icteric and has hepato-splenomegaly.",
+      "What is the most likely diagnosis?",
+      "How will you investigate and treat the patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate and treat the patient?</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p><b>Malaria Investigation:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p><b>Malaria Investigation:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-malaria",
@@ -2774,9 +3017,12 @@
     {
      "id": "p2-c19-0237",
      "q": [
-      "A 40 years old man has admitted in Medicine ward with the complaint of high fever for 7 days, two episodes of convulsion and impairment of consciousness for one day. He has recent H/O travel to Hill tracts."
+      "A 40 years old man has admitted in Medicine ward with the complaint of high fever for 7 days, two episodes of convulsion and impairment of consciousness for one day. He has recent H/O travel to Hill tracts.",
+      "What is your probable clinical diagnosis?",
+      "How will you investigate the patient?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is your probable clinical diagnosis?</li><li>How will you investigate the patient?</li><li>How will you manage the patient?</li></ul>\n\n<p>Probable clinical diagnosis:</p>\n<p>Cerebral Malaria.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable clinical diagnosis:</p>\n<p>Cerebral Malaria.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2785,9 +3031,12 @@
     {
      "id": "p2-c19-0238",
      "q": [
-      "A 32 years old man presented with H/O fever for 5 days followed by disorientation for last 1 day. His GCS was 10/15, temp 102° F."
+      "A 32 years old man presented with H/O fever for 5 days followed by disorientation for last 1 day. His GCS was 10/15, temp 102° F.",
+      "Name 3 differential diagnoses.",
+      "What important clinical findings will you search for?",
+      "Write down the relevant investigations."
      ],
-     "a": "<ul><li>Name 3 differential diagnoses.</li><li>What important clinical findings will you search for?</li><li>Write down the relevant investigations.</li></ul>\n\n<p>Differential diagnoses:</p>\n<ul><li>Meningitis</li><li>Encephalitis</li><li>Cerebral malaria.</li></ul>\n<p><b>Clinical findings:</b> Please see signs of above diseases.</p>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>ICT for Malaria</li><li>CSF study</li><li>Basic investigations – RBS, Serum electrolyte, Serum creatinine.</li></ul>",
+     "a": "<p>Differential diagnoses:</p>\n<ul><li>Meningitis</li><li>Encephalitis</li><li>Cerebral malaria.</li></ul>\n<p><b>Clinical findings:</b> Please see signs of above diseases.</p>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>ICT for Malaria</li><li>CSF study</li><li>Basic investigations – RBS, Serum electrolyte, Serum creatinine.</li></ul>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2796,31 +3045,42 @@
     {
      "id": "p2-c19-0239",
      "q": [
-      "A 28 years old tribal male was brought to medicine ward with high fever for 4 days followed by deterioration of consciousness for 1 day."
+      "A 28 years old tribal male was brought to medicine ward with high fever for 4 days followed by deterioration of consciousness for 1 day.",
+      "Mention 2 differential diagnoses.",
+      "What investigation will you do to reach a diagnosis?",
+      "Mention the treatment of any one of them."
      ],
-     "a": "<ul><li>Mention 2 differential diagnoses.</li><li>What investigation will you do to reach a diagnosis?</li><li>Mention the treatment of any one of them.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-malaria"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0240",
      "q": [
-      "A 14 months aged boy from Rangamati, presented with fever, convulsions and unconsciousness. On examination he had severe pallor but there is no signs of meningeal irritation."
+      "A 14 months aged boy from Rangamati, presented with fever, convulsions and unconsciousness. On examination he had severe pallor but there is no signs of meningeal irritation.",
+      "Write down the provisional diagnosis?",
+      "Mention 2 investigations to reach diagnosis.",
+      "Outline the management plan."
      ],
-     "a": "<ul><li>Write down the provisional diagnosis?</li><li>Mention 2 investigations to reach diagnosis.</li><li>Outline the management plan.</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-malaria"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0241",
      "q": [
-      "A 28 years old tribal male was brought to medicine ward with high fever for 4 days followed by deterioration of consciousness for one day."
+      "A 28 years old tribal male was brought to medicine ward with high fever for 4 days followed by deterioration of consciousness for one day.",
+      "Mention 2 differential diagnosis.",
+      "What investigations you will do to reach diagnosis?",
+      "Mention the treatment any of them."
      ],
-     "a": "<ul><li>Mention 2 differential diagnosis.</li><li>What investigations you will do to reach diagnosis?</li><li>Mention the treatment any of them.</li></ul>\n\n<p>Provisional diagnosis:</p>\n<p>Cerebral malaria.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Cerebral malaria</li><li>Encephalitis</li><li>Cerebral abscess.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>ICT for Malaria</li><li>CSF study</li><li>Basic investigations – RBS, Serum electrolyte, Serum creatinine.</li></ul>\n<p><b>Treatment of cerebral malaria:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>Cerebral malaria.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Cerebral malaria</li><li>Encephalitis</li><li>Cerebral abscess.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CBC</li><li>ICT for Malaria</li><li>CSF study</li><li>Basic investigations – RBS, Serum electrolyte, Serum creatinine.</li></ul>\n<p><b>Treatment of cerebral malaria:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2829,9 +3089,11 @@
     {
      "id": "p2-c19-0242",
      "q": [
-      "A young soldier evacuated by helicopter from CHT with history of intermittent fever associated with chills and rigor followed by unconsciousness."
+      "A young soldier evacuated by helicopter from CHT with history of intermittent fever associated with chills and rigor followed by unconsciousness.",
+      "What is your most likely diagnosis and how will you establish the diagnosis?",
+      "Write down the treatment of the patient."
      ],
-     "a": "<ul><li>What is your most likely diagnosis and how will you establish the diagnosis?</li><li>Write down the treatment of the patient.</li></ul>\n\n<p>Diagnosis: Cerebral malaria.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Diagnosis: Cerebral malaria.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0241\" href=\"#\">See the answer: A 28 years old tribal male was brought to medicine ward with high fever for 4 d…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0241\" href=\"#\">See the answer: A 28 years old tribal male was brought to medicine ward with high fever for 4 d…</a></p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2840,9 +3102,12 @@
     {
      "id": "p2-c19-0243",
      "q": [
-      "A 40 years old farmer from Khagrachari, Chittagong got admitted to the hospital with a history of fever for 5 days and yellowish discolouration of eyes. The fever is high grade, comes with chills and rigor. Over the last 24 hours, he became increasingly confused and developed convulsions."
+      "A 40 years old farmer from Khagrachari, Chittagong got admitted to the hospital with a history of fever for 5 days and yellowish discolouration of eyes. The fever is high grade, comes with chills and rigor. Over the last 24 hours, he became increasingly confused and developed convulsions.",
+      "What is the provisional diagnosis?",
+      "Mention three differential diagnoses.",
+      "Outline the management of your provisional diagnosis."
      ],
-     "a": "<ul><li>What is the provisional diagnosis?</li><li>Mention three differential diagnoses.</li><li>Outline the management of your provisional diagnosis.</li></ul>\n\n<p>Provisional diagnosis: Cerebral malaria.</p>\n<p>3 D/D:</p>\n<ul><li>Acute liver failure.</li><li>Leptospirosis.</li><li>Septicaemia.</li></ul>\n<p><b>Management of cerebral malaria:</b> Please see above.</p>",
+     "a": "<p>Provisional diagnosis: Cerebral malaria.</p>\n<p>3 D/D:</p>\n<ul><li>Acute liver failure.</li><li>Leptospirosis.</li><li>Septicaemia.</li></ul>\n<p><b>Management of cerebral malaria:</b> <a data-see=\"p2-c19-0229\" href=\"#\">See the answer: Write short note on: Cerebral malaria.</a></p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2851,9 +3116,12 @@
     {
      "id": "p2-c19-0244",
      "q": [
-      "A 40 years old man coming from Cox's bazar presented with the complaints of fever, headache, confusion, seizure and coma, without any localizing signs."
+      "A 40 years old man coming from Cox's bazar presented with the complaints of fever, headache, confusion, seizure and coma, without any localizing signs.",
+      "What is your diagnosis?",
+      "Write down the investigations.",
+      "Give the outline of management."
      ],
-     "a": "<ul><li>What is your diagnosis?</li><li>Write down the investigations.</li><li>Give the outline of management.</li></ul>\n\n<p>Diagnosis: Cerebral malaria.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Cerebral malaria.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0241\" href=\"#\">See the answer: A 28 years old tribal male was brought to medicine ward with high fever for 4 d…</a></p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2862,9 +3130,12 @@
     {
      "id": "p2-c19-0245",
      "q": [
-      "A 30 years old businessman who recently travelled Chittagong, presented to emergency department with three days high fever with unconsciousness for last 12 hours. On examination, he is toxic, mild icteric with mild splenomegaly."
+      "A 30 years old businessman who recently travelled Chittagong, presented to emergency department with three days high fever with unconsciousness for last 12 hours. On examination, he is toxic, mild icteric with mild splenomegaly.",
+      "What is the most possible diagnosis?",
+      "Mention five complications of severe falciparum malaria.",
+      "How will you treat such case?"
      ],
-     "a": "<ul><li>What is the most possible diagnosis?</li><li>Mention five complications of severe falciparum malaria.</li><li>How will you treat such case?</li></ul>\n\n<p>Most possible diagnosis: Cerebral malaria.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Most possible diagnosis: Cerebral malaria.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0242\" href=\"#\">See the answer: A young soldier evacuated by helicopter from CHT with history of intermittent f…</a></p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2873,9 +3144,12 @@
     {
      "id": "p2-c19-0246",
      "q": [
-      "A 25 years old young male from Kanaighat came to you in unconscious state with the history of high grade fever for 2 days associated with severe headache. O/E his jerks were normal, no neck stiffness, bilaterally flexor plantar reflex."
+      "A 25 years old young male from Kanaighat came to you in unconscious state with the history of high grade fever for 2 days associated with severe headache. O/E his jerks were normal, no neck stiffness, bilaterally flexor plantar reflex.",
+      "What is the most likely diagnosis?",
+      "Mention two investigations you will suggest to reach your diagnosis.",
+      "How will you manage this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>Mention two investigations you will suggest to reach your diagnosis.</li><li>How will you manage this patient?</li></ul>\n\n<p>Most likely diagnosis: Cerebral malaria.</p>\n<p><b>2 investigations to reach the diagnosis:</b></p>\n<ul><li>Blood film for malaria parasite.</li><li>ICT for malaria.</li></ul>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Cerebral malaria.</p>\n<p><b>2 investigations to reach the diagnosis:</b></p>\n<ul><li>Blood film for malaria parasite.</li><li>ICT for malaria.</li></ul>\n<p><b>Management:</b> <a data-see=\"p2-c19-0244\" href=\"#\">See the answer: A 40 years old man coming from Cox's bazar presented with the complaints of fev…</a></p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2884,9 +3158,12 @@
     {
      "id": "p2-c19-0247",
      "q": [
-      "A 20 years old boy admitted into the medicine ward from Companygonj, Sylhet in an unconscious state. He has pyrexia for last 3 days."
+      "A 20 years old boy admitted into the medicine ward from Companygonj, Sylhet in an unconscious state. He has pyrexia for last 3 days.",
+      "Write down 3 important differential diagnoses.",
+      "How will you investigate this case to establish your diagnosis?",
+      "How will you manage such a case if it is cerebral malaria?"
      ],
-     "a": "<ul><li>Write down 3 important differential diagnoses.</li><li>How will you investigate this case to establish your diagnosis?</li><li>How will you manage such a case if it is cerebral malaria?</li></ul>\n\n<p>3 important D/D:</p>\n<ul><li>Cerebral malaria</li><li>Meningitis</li><li><b>Encephalitis Investigations:</b> Please see above.</li></ul>\n<p><b>Management of cerebral malaria:</b> Please see above.</p>",
+     "a": "<p>3 important D/D:</p>\n<ul><li>Cerebral malaria</li><li>Meningitis</li><li><b>Encephalitis Investigations:</b> <a data-see=\"p2-c19-0044\" href=\"#\">See the answer: Write short note on: Nipah Encephalitis.</a></li></ul>\n<p><b>Management of cerebral malaria:</b> <a data-see=\"p2-c19-0229\" href=\"#\">See the answer: Write short note on: Cerebral malaria.</a></p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2895,9 +3172,12 @@
     {
      "id": "p2-c19-0248",
      "q": [
-      "A 30 years old lady has admitted in medicine ward with high fever for 4 days, 2 episode of convulsion and impairment of consciousness. She has recent H/O travel to Khagrachory."
+      "A 30 years old lady has admitted in medicine ward with high fever for 4 days, 2 episode of convulsion and impairment of consciousness. She has recent H/O travel to Khagrachory.",
+      "What is the most likely diagnosis?",
+      "How will you investigate the patient?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate the patient?</li><li>How will you manage the patient?</li></ul>\n\n<p>Most likely diagnosis: Severe malaria.</p>\n<p><b>Investigations:</b> Please see above.</p>\n<p><b>Management:</b> Please see above.</p>",
+     "a": "<p>Most likely diagnosis: Severe malaria.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c19-0246\" href=\"#\">See the answer: A 25 years old young male from Kanaighat came to you in unconscious state with…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c19-0244\" href=\"#\">See the answer: A 40 years old man coming from Cox's bazar presented with the complaints of fev…</a></p>",
      "tags": [],
      "topics": [
       "P2-malaria"
@@ -2955,20 +3235,26 @@
     {
      "id": "p2-c19-0253",
      "q": [
-      "A 47 year old man from Gazipur reported to you with 2 months history of irregular fever. Physical examination revealed moderate anaemia with hepatosplenomegaly."
+      "A 47 year old man from Gazipur reported to you with 2 months history of irregular fever. Physical examination revealed moderate anaemia with hepatosplenomegaly.",
+      "What is the most likely diagnosis?",
+      "How will you investigate the patient?",
+      "How will you treat this patient?"
      ],
-     "a": "<ul><li>What is the most likely diagnosis?</li><li>How will you investigate the patient?</li><li>How will you treat this patient?</li></ul>",
+     "a": "",
      "tags": [],
      "topics": [
       "P2-kala-azar"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0254",
      "q": [
-      "A 45 years old male hailing from Godagari presented with fever, blackening of skin and abdominal distension for 2 months. O/E he has huge hepatosplenomegaly."
+      "A 45 years old male hailing from Godagari presented with fever, blackening of skin and abdominal distension for 2 months. O/E he has huge hepatosplenomegaly.",
+      "What is the most likely diagnosis? Write important investigations?",
+      "Mention the name of medication for the treatment."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? Write important investigations?</li><li>Mention the name of medication for the treatment.</li></ul>\n\n<p>Most likely diagnosis:</p>\n<p>Kala azar.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Name of medication for treatment:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Most likely diagnosis:</p>\n<p>Kala azar.</p>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Name of medication for treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -2988,9 +3274,12 @@
     {
      "id": "p2-c19-0256",
      "q": [
-      "A 40 years old man hailing from Tangail district presented with fever for 3 months and abdominal distension. On examination he is moderately anaemic and has huge splenomegaly."
+      "A 40 years old man hailing from Tangail district presented with fever for 3 months and abdominal distension. On examination he is moderately anaemic and has huge splenomegaly.",
+      "What is the most preferred diagnosis?",
+      "How will you investigate him?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What is the most preferred diagnosis?</li><li>How will you investigate him?</li><li>How will you treat the case?</li></ul>\n\n<ul><li><b>Most preferred diagnosis:</b> Kala-azar.</li><li><b>Investigations of Kala-azar:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most preferred diagnosis:</b> Kala-azar.</li><li><b>Investigations of Kala-azar:</b> <a data-see=\"p2-c19-0255\" href=\"#\">See the answer: A patient diagnosed in the ward as a case of kala-azar.</a></li><li><b>Treatment:</b> <a data-see=\"p2-c19-0254\" href=\"#\">See the answer: A 45 years old male hailing from Godagari presented with fever, blackening of s…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -2999,23 +3288,25 @@
     {
      "id": "p2-c19-0257",
      "q": [
-      "A 30 year old man is suffering from fever for two months. On examination he has splenomegaly."
+      "A 30 year old man is suffering from fever for two months. On examination he has splenomegaly.",
+      "How can you diagnose kala azar in such a patient?"
      ],
-     "a": "<ul><li>How can you diagnose kala azar in such a patient?</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "16J"
      ],
      "topics": [
       "P2-kala-azar"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0258",
      "q": [
       "How you diagnose a case of kala-azar? What is the mainstay in serological diagnosis?"
      ],
-     "a": "<p>Diagnosis of kala-azar:</p>\n<p><b>History:</b></p>\n<ul><li>Endemic zone.</li><li>Chronic fever.</li></ul>\n<p><b>Clinical features:</b> Please see above.</p>\n<p><b>Investigations:</b></p>\n<p><b>Indirect test (Serological test):</b></p>\n<ul><li>ICT for kala-azar (Rapid dipstick rk39 test) [Positive in 95% to 100% patients]. The test becomes positive after 2 weeks.</li><li><b>Other serological tests:</b><ul><li>Napier’s aldehyde test (positive after 3 months).</li><li>DAT.</li><li>ELISA.</li><li>IFAT (Indirect fluorescent antibody test).</li><li>LAT (Latex agglutinition test).</li></ul></li></ul>\n<p><b>Direct evidence:</b> Demonstration of parasites (LD body) by –</p>\n<ul><li>Microscopic examination of biopsy material. Smear prepared from –<ul><li>Splenic aspirates (Amastigote)</li><li>Bone marrow (Amastigote)</li><li>Buffy coat</li><li>Liver biopsy</li><li>Lymph node biopsy</li><li>Skin lesion (PKDL)</li></ul></li><li>Culture of biopsy material – In NNN media.</li><li>PCR for DNA defection of LD body from peripheral blood and tissue.</li></ul>\n<p><b>Haematological &amp; biochemical tests:</b></p>\n<p><b>Blood for:</b></p>\n<ul><li>TC &amp; DC of WBC – Leukopenia with relative lymphocytosis &amp; monocytosis.</li><li>Hb% – Reduced (anaemia).</li><li>ESR – Markedly raised.</li><li>Platelet count – Thrombocytopenia.</li></ul>\n<p><b>Biochemical investigation:</b></p>\n<ul><li>Serum bilirubin</li><li>SGOT</li><li>SGPT</li><li>Serum albumin – Hypoalbuminaemia.</li><li>Serum globulin – Hypergammaglobulinaemia.</li><li>Urea, creatinine.</li></ul>\n<p><i>Ref: National Guideline of kala-azar</i></p>\n<p>Viva</p>",
+     "a": "<p>Diagnosis of kala-azar:</p>\n<p><b>History:</b></p>\n<ul><li>Endemic zone.</li><li>Chronic fever.</li></ul>\n<p><b>Clinical features:</b> <a data-see=\"p2-c19-0251\" href=\"#\">See the answer: Write down the clinical features of kala-azar.</a></p>\n<p><b>Investigations:</b></p>\n<p><b>Indirect test (Serological test):</b></p>\n<ul><li>ICT for kala-azar (Rapid dipstick rk39 test) [Positive in 95% to 100% patients]. The test becomes positive after 2 weeks.</li><li><b>Other serological tests:</b><ul><li>Napier’s aldehyde test (positive after 3 months).</li><li>DAT.</li><li>ELISA.</li><li>IFAT (Indirect fluorescent antibody test).</li><li>LAT (Latex agglutinition test).</li></ul></li></ul>\n<p><b>Direct evidence:</b> Demonstration of parasites (LD body) by –</p>\n<ul><li>Microscopic examination of biopsy material. Smear prepared from –<ul><li>Splenic aspirates (Amastigote)</li><li>Bone marrow (Amastigote)</li><li>Buffy coat</li><li>Liver biopsy</li><li>Lymph node biopsy</li><li>Skin lesion (PKDL)</li></ul></li><li>Culture of biopsy material – In NNN media.</li><li>PCR for DNA defection of LD body from peripheral blood and tissue.</li></ul>\n<p><b>Haematological &amp; biochemical tests:</b></p>\n<p><b>Blood for:</b></p>\n<ul><li>TC &amp; DC of WBC – Leukopenia with relative lymphocytosis &amp; monocytosis.</li><li>Hb% – Reduced (anaemia).</li><li>ESR – Markedly raised.</li><li>Platelet count – Thrombocytopenia.</li></ul>\n<p><b>Biochemical investigation:</b></p>\n<ul><li>Serum bilirubin</li><li>SGOT</li><li>SGPT</li><li>Serum albumin – Hypoalbuminaemia.</li><li>Serum globulin – Hypergammaglobulinaemia.</li><li>Urea, creatinine.</li></ul>\n<p><i>Ref: National Guideline of kala-azar</i></p>\n<p>Viva</p>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3049,9 +3340,12 @@
     {
      "id": "p2-c19-0261",
      "q": [
-      "A 10 years old boy hailing from Tangail reported paediatric OPD with the complaints of fever for one month and gradual loss of weight. Mother noticed progressive pallor and darkening of skin."
+      "A 10 years old boy hailing from Tangail reported paediatric OPD with the complaints of fever for one month and gradual loss of weight. Mother noticed progressive pallor and darkening of skin.",
+      "What is the most probable diagnosis?",
+      "How do you plan to investigate?",
+      "What are the treatment and preventive measures for this disease?"
      ],
-     "a": "<ul><li>What is the most probable diagnosis?</li><li>How do you plan to investigate?</li><li>What are the treatment and preventive measures for this disease?</li></ul>\n\n<ul><li><b>Most probable diagnosis:</b> Kala azar.</li><li><b>Investigations:</b> Please see above</li><li><b>Treatment and prevention:</b> Please see above</li></ul>",
+     "a": "<ul><li><b>Most probable diagnosis:</b> Kala azar.</li><li><b>Investigations:</b> <a data-see=\"p2-c19-0254\" href=\"#\">See the answer: A 45 years old male hailing from Godagari presented with fever, blackening of s…</a></li><li><b>Treatment and prevention:</b> <a data-see=\"p2-c19-0126\" href=\"#\">See the answer: What public health measure will you take for reducing transmission or preventio…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3060,9 +3354,12 @@
     {
      "id": "p2-c19-0262",
      "q": [
-      "A 45 years old male hailing from Mymensingh district presented with fever, weight loss and abdominal distension for two months. On examination, he is cachexic, moderately anaemic and huge splenomegaly."
+      "A 45 years old male hailing from Mymensingh district presented with fever, weight loss and abdominal distension for two months. On examination, he is cachexic, moderately anaemic and huge splenomegaly.",
+      "What is your most preferred diagnosis?",
+      "How will you investigate the patient?",
+      "How will you manage the patient?"
      ],
-     "a": "<ul><li>What is your most preferred diagnosis?</li><li>How will you investigate the patient?</li><li>How will you manage the patient?</li></ul>\n\n<p>Most preferred diagnosis:</p>\n<p>Visceral leishmaniasis or Kala azar.</p>\n<p><b>Investigations:</b></p>\n<p>Please sees above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Most preferred diagnosis:</p>\n<p>Visceral leishmaniasis or Kala azar.</p>\n<p><b>Investigations:</b></p>\n<p>Please sees above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3073,7 +3370,7 @@
      "q": [
       "Mention the clinical feature, diagnosis and treatment of kala azar."
      ],
-     "a": "<p>Clinical features: Please see above.</p>\n<p><b>Diagnosis:</b> Please see above.</p>\n<p><b>Treatment:</b> Please see above.</p>",
+     "a": "<p>Clinical features: <a data-see=\"p2-c19-0251\" href=\"#\">See the answer: Write down the clinical features of kala-azar.</a></p>\n<p><b>Diagnosis:</b> <a data-see=\"p2-c19-0261\" href=\"#\">See the answer: A 10 years old boy hailing from Tangail reported paediatric OPD with the compla…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c19-0261\" href=\"#\">See the answer: A 10 years old boy hailing from Tangail reported paediatric OPD with the compla…</a></p>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3082,23 +3379,28 @@
     {
      "id": "p2-c19-0264",
      "q": [
-      "A 25 year old male presents with history of fever for 3 months and having anaemia and hepatosplenomegaly."
+      "A 25 year old male presents with history of fever for 3 months and having anaemia and hepatosplenomegaly.",
+      "Mention 4 common causes with suggestive clinical features.",
+      "Mention your plan of investigations for this patient."
      ],
-     "a": "<ul><li>Mention 4 common causes with suggestive clinical features.</li><li>Mention your plan of investigations for this patient.</li></ul>",
+     "a": "",
      "tags": [
       "DU",
       "16Ju"
      ],
      "topics": [
       "P2-kala-azar"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p2-c19-0265",
      "q": [
-      "A 25 year old male patient is admitted to hospital with one week history of high irregular fever. Clinically, he has splenomegaly."
+      "A 25 year old male patient is admitted to hospital with one week history of high irregular fever. Clinically, he has splenomegaly.",
+      "Write down common differential diagnoses.",
+      "How do you establish the diagnosis?"
      ],
-     "a": "<ul><li>Write down common differential diagnoses.</li><li>How do you establish the diagnosis?</li></ul>\n\n<p>4 common causes:</p>\n<ul><li>Kala azar</li><li>Disseminated TB</li><li>Chronic leukaemia</li><li><b>Lymphoma Suggestive clinical features:</b><ul><li><b>Kala azar:</b> history of residing in endemic area, fever initially high grade then subsided, weight loss, recurrent pneumonia, recurrent diarhorea due to immunocomromisation. &gt; Disseminated TB: fever with evening rise of temperature with night sweating, history of previous TB or contact with TB, weight loss, chronic cough.</li><li><b>Chronic leukaemia:</b> lymphadenopathy, bleeding manifestation.</li><li><b>Lymphoma:</b> fever, weight loss, lymphadenopathy.</li></ul></li></ul>\n<p><b>Plan of investigations:</b></p>\n<ul><li>Complete blood count with peripheral blood flim</li><li>ICT for kala azar</li><li>Splenic smear for Giemsa stain to detect LD body</li><li>MT</li><li>Chest X-ray</li><li>Sputum for AFB</li><li>Lymph node biopsy (If present)</li><li>Serum LDH</li></ul>",
+     "a": "<p>4 common causes:</p>\n<ul><li>Kala azar</li><li>Disseminated TB</li><li>Chronic leukaemia</li><li><b>Lymphoma Suggestive clinical features:</b><ul><li><b>Kala azar:</b> history of residing in endemic area, fever initially high grade then subsided, weight loss, recurrent pneumonia, recurrent diarhorea due to immunocomromisation. &gt; Disseminated TB: fever with evening rise of temperature with night sweating, history of previous TB or contact with TB, weight loss, chronic cough.</li><li><b>Chronic leukaemia:</b> lymphadenopathy, bleeding manifestation.</li><li><b>Lymphoma:</b> fever, weight loss, lymphadenopathy.</li></ul></li></ul>\n<p><b>Plan of investigations:</b></p>\n<ul><li>Complete blood count with peripheral blood flim</li><li>ICT for kala azar</li><li>Splenic smear for Giemsa stain to detect LD body</li><li>MT</li><li>Chest X-ray</li><li>Sputum for AFB</li><li>Lymph node biopsy (If present)</li><li>Serum LDH</li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3107,9 +3409,12 @@
     {
      "id": "p2-c19-0266",
      "q": [
-      "A 50 years old male got admitted in medicine ward with the complaints of insidious onset of low grade fever, weight loss despite good appetite, wasting and increased pigmentation of skin for the last 6 months. On examination, he had non-tender huge splenomegaly and hepatomegaly and he was anaemic."
+      "A 50 years old male got admitted in medicine ward with the complaints of insidious onset of low grade fever, weight loss despite good appetite, wasting and increased pigmentation of skin for the last 6 months. On examination, he had non-tender huge splenomegaly and hepatomegaly and he was anaemic.",
+      "What is the probable diagnosis?",
+      "How will you investigate this case?",
+      "How will you treat this case?"
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>How will you investigate this case?</li><li>How will you treat this case?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Kala-azar.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Kala-azar.</li><li><b>Investigations:</b> <a data-see=\"p2-c19-0254\" href=\"#\">See the answer: A 45 years old male hailing from Godagari presented with fever, blackening of s…</a></li><li><b>Treatment:</b> <a data-see=\"p2-c19-0261\" href=\"#\">See the answer: A 10 years old boy hailing from Tangail reported paediatric OPD with the compla…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3118,9 +3423,12 @@
     {
      "id": "p2-c19-0267",
      "q": [
-      "A 40 years old man hailing from Tangail district presented with fever for 3 months and abdominal distension. On examination he is moderately anaemic and has huge splenomegaly."
+      "A 40 years old man hailing from Tangail district presented with fever for 3 months and abdominal distension. On examination he is moderately anaemic and has huge splenomegaly.",
+      "What is your most preferred diagnosis?",
+      "How will you investigate him?",
+      "How will you treat the case?"
      ],
-     "a": "<ul><li>What is your most preferred diagnosis?</li><li>How will you investigate him?</li><li>How will you treat the case?</li></ul>\n\n<ul><li><b>Most preferred diagnosis:</b> Kala-azar.</li><li><b>Investigations:</b> Please see above.</li><li><b>Treatment:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most preferred diagnosis:</b> Kala-azar.</li><li><b>Investigations:</b> <a data-see=\"p2-c19-0254\" href=\"#\">See the answer: A 45 years old male hailing from Godagari presented with fever, blackening of s…</a></li><li><b>Treatment:</b> <a data-see=\"p2-c19-0261\" href=\"#\">See the answer: A 10 years old boy hailing from Tangail reported paediatric OPD with the compla…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3129,9 +3437,12 @@
     {
      "id": "p2-c19-0268",
      "q": [
-      "A patient from Mymensingh district is admitted in the hospital with the history of fever for one month and progressive darkening of the skin. He is moderately anaemic and has hepatosplenomegaly."
+      "A patient from Mymensingh district is admitted in the hospital with the history of fever for one month and progressive darkening of the skin. He is moderately anaemic and has hepatosplenomegaly.",
+      "What is the most likely diagnosis with three important differentials?",
+      "What investigations you do suggest with interpretations?",
+      "Mention four important drugs to treat this condition with side effects."
      ],
-     "a": "<ul><li>What is the most likely diagnosis with three important differentials?</li><li>What investigations you do suggest with interpretations?</li><li>Mention four important drugs to treat this condition with side effects.</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Kala-azar.</li></ul>\n<p>3 D/D:</p>\n<ul><li>Malaria.</li><li>Leukaemia</li><li>Lymphoma<ul><li><b>Investigations:</b> Please see above.</li><li><b>Drugs:</b> Please see above.</li></ul></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Kala-azar.</li></ul>\n<p>3 D/D:</p>\n<ul><li>Malaria.</li><li>Leukaemia</li><li>Lymphoma<ul><li><b>Investigations:</b> <a data-see=\"p2-c19-0254\" href=\"#\">See the answer: A 45 years old male hailing from Godagari presented with fever, blackening of s…</a></li><li><b>Drugs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3140,9 +3451,11 @@
     {
      "id": "p2-c19-0269",
      "q": [
-      "A 32 years old febrile patient presented with moderate splenomegaly, weight loss in spite good appetite."
+      "A 32 years old febrile patient presented with moderate splenomegaly, weight loss in spite good appetite.",
+      "What is your most likely diagnosis?",
+      "How will you manage the case?"
      ],
-     "a": "<ul><li>What is your most likely diagnosis?</li><li>How will you manage the case?</li></ul>\n\n<ul><li><b>Most likely diagnosis:</b> Kala-azar.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Kala-azar.</li><li><b>Management:</b> <a data-see=\"p2-c19-0244\" href=\"#\">See the answer: A 40 years old man coming from Cox's bazar presented with the complaints of fev…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3206,9 +3519,11 @@
     {
      "id": "p2-c19-0275",
      "q": [
-      "A 25 years old farmer complains of low grade fever for 2 months. On examination there was hepato-splenomegaly."
+      "A 25 years old farmer complains of low grade fever for 2 months. On examination there was hepato-splenomegaly.",
+      "What were the possibilities?",
+      "How would you treat a case of kala-azar?"
      ],
-     "a": "<ul><li>What were the possibilities?</li><li>How would you treat a case of kala-azar?</li></ul>\n\n<ul><li><b>Possibilities:</b><ul><li>Kala-azar.</li><li>Malaria.</li><li>CML.</li><li>Disseminated TB.</li></ul></li><li><b>Treatment of kala-azar:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Possibilities:</b><ul><li>Kala-azar.</li><li>Malaria.</li><li>CML.</li><li>Disseminated TB.</li></ul></li><li><b>Treatment of kala-azar:</b> <a data-see=\"p2-c19-0270\" href=\"#\">See the answer: How will you assess response to treatment of a kala-azar patient?</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-kala-azar",
@@ -3218,9 +3533,12 @@
     {
      "id": "p2-c19-0276",
      "q": [
-      "A young man presents with a history of fever & weight loss despite good appetite & lump on the left of his abdomen."
+      "A young man presents with a history of fever & weight loss despite good appetite & lump on the left of his abdomen.",
+      "What is the probable diagnosis?",
+      "What parasitic diseases are common in Bangladesh?",
+      "What physical signs are typical of kala-azar & how is kala-azar treated?"
      ],
-     "a": "<ul><li>What is the probable diagnosis?</li><li>What parasitic diseases are common in Bangladesh?</li><li>What physical signs are typical of kala-azar &amp; how is kala-azar treated?</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Kala-azar.</li><li><b>Parasitic diseases common in Bangladesh:</b><ul><li>Malaria</li><li>Kala-azar</li><li>Filariasis</li><li>Worm infestationshook worm, round worm, pin worm <i>etc.</i></li></ul></li><li><b>Typical physical signs of kala-azar:</b><ul><li>Raised temperature.</li><li>Anaemia (moderate to severe).</li><li>Splenomegaly.</li><li>Hepatomegaly.</li><li>Blackish discoloration of skin.</li></ul></li></ul>\n<p><b>Treatment of kala-azar:</b> Please see above.</p>",
+     "a": "<ul><li><b>Probable diagnosis:</b> Kala-azar.</li><li><b>Parasitic diseases common in Bangladesh:</b><ul><li>Malaria</li><li>Kala-azar</li><li>Filariasis</li><li>Worm infestationshook worm, round worm, pin worm <i>etc.</i></li></ul></li><li><b>Typical physical signs of kala-azar:</b><ul><li>Raised temperature.</li><li>Anaemia (moderate to severe).</li><li>Splenomegaly.</li><li>Hepatomegaly.</li><li>Blackish discoloration of skin.</li></ul></li></ul>\n<p><b>Treatment of kala-azar:</b> <a data-see=\"p2-c19-0270\" href=\"#\">See the answer: How will you assess response to treatment of a kala-azar patient?</a></p>",
      "tags": [],
      "topics": [
       "P2-kala-azar"
@@ -3338,9 +3656,10 @@
      "q": [
       "Write short note on: Ascariasis."
      ],
-     "a": "<p>Please write from below discussion.</p>",
+     "a": "<p>Clinical features of ascariasis:</p>\n<ul><li>Occasional vague abdominal pain.</li><li>Nausea, vomiting.</li><li>Anorexia.</li><li>Occasionally adult worms emerge from the mouth or the anus.</li><li>Features of malnutrition.</li><li>Features of complications.</li></ul>\n<p><b>Complications of ascariasis:</b></p>\n<p><b>Medical conditions:</b></p>\n<ul><li>Local &amp; general hypersensitivity</li><li>Pneumonitis (by larvae)</li><li>Pulmonary eosinophilia (by larvae)</li><li><b>Urticaria Surgical conditions:</b></li><li>Intestinal obstruction, that may results to intussusception, volvulus, haemorrhagic infarction &amp; perforation.</li><li>Blockage of bile or pancreatic duct</li><li>Obstruction of appendix, resulting in appendicitis.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c19-0287"
     },
     {
      "id": "p2-c19-0287",
@@ -3398,16 +3717,20 @@
      "q": [
       "Write short note on: Treatment of lymphatic filariasis."
      ],
-     "a": "<p>Treatment of lymphatic filariasis:</p>\n<p>Please see above.</p>",
+     "a": "<p>Management of filariasis:</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Acute filarial lymphangitis presents with –<ul><li>Fever</li><li>Pain</li><li>Tenderness and erythema along the course of inflamed lymphatic vessels.</li></ul></li><li>Inflammation of spermatic cord, epididymis and testis is common.</li><li>Temporary oedema becomes more persistent.</li><li>Regional lymph nodes enlarge.</li><li>Progressive enlargement, coarsening, corrugation, fissuring and bacterial infection of the skin and subcutaneous tissue develop gradually, causing irreversible ‘elephantiasis’.</li><li>The scrotum may reach an enormous size.</li><li>There may be chiluria (milky and opalescent urine).</li><li>Tropical pulmonary eosinophilia is manifested by cough, wheeze and fever.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>TC &amp; DC of WBC:</b> Eosinophilia.</li><li><b>Serological tests:</b> ELISA, indirect fluorescence &amp; CFT for filaria.</li><li><b>Peripheral blood film:</b> Microfilaria may be found.</li><li>Microfilaria or adult worm may be found in hydrocele fluid.</li><li><b>X-ray:</b> Calcified filaria may be demonstrated.</li><li><b>Scrotal USG:</b> Movement of adult worms can be seen.</li><li>PCR-based tests for detection of Wuchereria bancrofti and B. malayi DNA from blood have been developed.</li><li>Highly sensitive and specific immunochromatographic card tests are now commercially available.</li><li>In tropical pulmonary eosinophilia –<ul><li>IgE levels are massively elevated.</li><li>Chest X-ray shows miliary changes or mottled opacities.</li><li>Pulmonary function tests show a restrictive picture.</li></ul></li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Diethylcarbamazine (DEC):</b> 6 mg/kg daily orally in 3 divided doses for 12 days. ✓ To control allergic phenomena: Antihistamine &amp; corticosteroid.</li><li>A single dose of either ivermectin (200 µg/kg) or albendazole (400 mg) in combination with DEC (300 mg) also eliminates microfilariae for 1 year.</li><li><b>For tropical pulmonary eosinophilia:</b> Diethylcarbamazine 6 mg/kg daily orally in three divided doses for 14 days.</li><li><b>Established elephantiasis:</b> Plastic surgery.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c19-0291"
     },
     {
      "id": "p2-c19-0293",
      "q": [
-      "A patient has come from the northern zone of Bangladesh with unilateral leg swelling which is non-pitting clinically."
+      "A patient has come from the northern zone of Bangladesh with unilateral leg swelling which is non-pitting clinically.",
+      "What is your provisional diagnosis?",
+      "Mention four investigations for this case.",
+      "Write down the steps of management of this case."
      ],
-     "a": "<ul><li>What is your provisional diagnosis?</li><li>Mention four investigations for this case.</li><li>Write down the steps of management of this case.</li></ul>\n\n<ul><li><b>Provisional diagnosis:</b> Filariasis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Filariasis.</li><li><b>Investigations:</b> <a data-see=\"p2-c19-0268\" href=\"#\">See the answer: A patient from Mymensingh district is admitted in the hospital with the history…</a></li><li><b>Management:</b> <a data-see=\"p2-c19-0244\" href=\"#\">See the answer: A 40 years old man coming from Cox's bazar presented with the complaints of fev…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -3416,7 +3739,7 @@
      "q": [
       "A 30 years male hailing from Dinajpur admitted to the hospital with the complaints of swelling both legs & scrotum for 2 months. On examination there is non-pitting oedema."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the investigations to reach diagnosis.</li><li>How will you manage the patient? Answer</li><li><b>Probable diagnosis:</b> Lymphatic filariasis.</li><li><b>Investigations:</b> Please see above.</li><li><b>Management:</b> Please see above.</li></ul>\n<p>FOR ... &amp; VIVA For more curiosity Life cycle and pathogenesis of Wuchereria bancrofti and Brugia malayi: Figure: Wuchereria bancrofti and Brugia malayi.</p>\n<p>Life cycle of organisms and pathogenesis of lymphatic filariasis. HYDATID CYST Helminth responsible: Echinococcus granulosus.</p>\n<p>Life cycle of Echinococcus granulosus:</p>\n<p>Figure: Life cycle of Echinococcus granulosus.</p>",
+     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the investigations to reach diagnosis.</li><li>How will you manage the patient? Answer</li><li><b>Probable diagnosis:</b> Lymphatic filariasis.</li><li><b>Investigations:</b> <a data-see=\"p2-c19-0293\" href=\"#\">See the answer: A patient has come from the northern zone of Bangladesh with unilateral leg swe…</a></li><li><b>Management:</b> <a data-see=\"p2-c19-0293\" href=\"#\">See the answer: A patient has come from the northern zone of Bangladesh with unilateral leg swe…</a></li></ul>\n<p>FOR ... &amp; VIVA For more curiosity Life cycle and pathogenesis of Wuchereria bancrofti and Brugia malayi: Figure: Wuchereria bancrofti and Brugia malayi.</p>\n<p>Life cycle of organisms and pathogenesis of lymphatic filariasis. HYDATID CYST Helminth responsible: Echinococcus granulosus.</p>\n<p>Life cycle of Echinococcus granulosus:</p>\n<p>Figure: Life cycle of Echinococcus granulosus.</p>",
      "tags": [],
      "topics": []
     },
@@ -3425,9 +3748,10 @@
      "q": [
       "Write short note on: Hydatid cyst."
      ],
-     "a": "<p>Please write from below.</p>",
+     "a": "<p>Complications of hydatid cyst:</p>\n<p><b>Rupture of cyst (most common):</b> Anaphylactic reaction.</p>\n<ul><li>Pruritus</li><li>Urticaria</li><li>Bronchospasm</li><li>Fever</li><li>Secondary infection of cyst.</li><li>Formation of secondary hydatid cyst.</li></ul>",
      "tags": [],
-     "topics": []
+     "topics": [],
+     "see": "p2-c19-0297"
     },
     {
      "id": "p2-c19-0296",
