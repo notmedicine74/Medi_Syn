@@ -38,6 +38,16 @@
    "slug": "endocrinology-diabetes-and-metabolic-medicine",
    "name": "Endocrinology, Diabetes and Metabolic Medicine",
    "file": "endocrinology-diabetes-and-metabolic-medicine.md"
+  },
+  {
+   "slug": "gastroenterology-and-hepatology",
+   "name": "Gastroenterology and Hepatology",
+   "file": "gastroenterology-and-hepatology.md"
+  },
+  {
+   "slug": "genetics",
+   "name": "Genetics",
+   "file": "genetics.md"
   }
  ]
 }
