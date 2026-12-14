@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { EXAM_LABEL, loadNotesIndex, loadNotesSubject, type NotesLib, type NotesSubject } from '../lib/content'
+import { EXAM_LABEL, loadCrosswalk, loadNotesIndex, loadNotesSubject, type NotesLib, type NotesSubject } from '../lib/content'
 import { db } from '../lib/db'
-import { useFlag } from '../lib/hooks'
+import { useCore, useFlag } from '../lib/hooks'
 import { Back, Md, Row, Icon } from '../components/ui'
 import { InkLayer } from '../components/Ink'
 
@@ -62,6 +62,9 @@ export function NotesReader() {
   const [read, setRead] = useFlag(`read:${src}:${slug}:${n}`)
   useEffect(() => { setData(undefined); loadNotesSubject(src, slug).then(setData) }, [src, slug])
   const lib = libs?.find(l => l.id === src)
+  const core = useCore()
+  const [tid, setTid] = useState<string | undefined>()
+  useEffect(() => { setTid(undefined); loadCrosswalk().then(c => setTid(c.notesTopic[`${src}/${slug}/${n}`])) }, [src, slug, n])
   const idx = useMemo(() => data?.topics.findIndex(t => String(t.n) === n) ?? -1, [data, n])
   if (data === undefined || !libs) return <div className="page"><div className="empty">Loading…</div></div>
   const t = data?.topics[idx]
@@ -72,6 +75,7 @@ export function NotesReader() {
       <Back to={`/notes/${src}/${slug}`} label={data.subject} />
       <div className="kicker">{lib.title} · {EXAM_LABEL[lib.exam] || lib.exam}</div>
       <h1 className="title">{t.title.toUpperCase()}</h1>
+      {tid && core?.topics.some(x => x.id === tid) && <Link className="small" to={`/read/topic/${tid}`}>Also in Final Prof: {core.topics.find(x => x.id === tid)!.name}</Link>}
       <div className="chips">
         <span className="pill tag">{data.subject} · {idx + 1} of {data.topics.length}</span>
         <button className={`pill ${read ? 'tag ok' : 'tag'}`} style={{ border: 0 }} onClick={() => setRead(!read)}>{read ? 'Read ✓' : 'Mark as read'}</button>

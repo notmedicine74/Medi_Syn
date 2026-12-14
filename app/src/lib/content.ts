@@ -63,3 +63,11 @@ export function loadQaChapter(slug: string): Promise<QaChapter | null> {
   if (!qaCh.has(slug)) qaCh.set(slug, fetch(`./packs/qa/finalprof/${slug}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null))
   return qaCh.get(slug)!
 }
+
+export interface Crosswalk { qaTopic: Record<string, string>; qaSystem: Record<string, string>; chapterSystems: Record<string, string[]>; notesTopic: Record<string, string> }
+let cwPromise: Promise<Crosswalk> | null = null
+export function loadCrosswalk(): Promise<Crosswalk> {
+  if (!cwPromise) cwPromise = fetch('./packs/crosswalk.json').then(r => (r.ok ? r.json() : null)).catch(() => null)
+    .then(x => x || { qaTopic: {}, qaSystem: {}, chapterSystems: {}, notesTopic: {} })
+  return cwPromise
+}

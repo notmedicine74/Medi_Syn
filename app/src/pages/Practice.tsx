@@ -7,6 +7,8 @@ import { Back, Icon, PrPill, Row } from '../components/ui'
 import { PR_ORDER } from '../lib/content'
 import type { Priority } from '../lib/types'
 import { Scene } from '../components/Mascot'
+import { useEffect } from 'react'
+import { loadBank } from './McqPractice'
 
 const MODES = ['written', 'viva', 'long', 'short', 'osce', 'ospe'] as const
 type Mode = typeof MODES[number]
@@ -16,6 +18,8 @@ const nf = (n: number) => n.toLocaleString('en-US')
 export default function Practice() {
   const { mode } = useParams()
   const core = useCore()
+  const [nMcq, setNMcq] = useState<number | null>(null)
+  useEffect(() => { loadBank().then(b => setNMcq(b.length)).catch(() => {}) }, [])
   const attempts = useLiveQuery(() => db.attempts.toArray(), []) || []
   if (!core) return <div className="page"><div className="empty">Loading…</div></div>
 
@@ -46,6 +50,11 @@ export default function Practice() {
               <div className="ts">{status[m]}</div>
             </Link>
           ))}
+          <Link to="/practice/mcq" className="tilecard">
+            <Scene id="written" small />
+            <div className="tt">MCQ</div>
+            <div className="ts">{nMcq == null ? 'Single best answer and true/false' : `${nf(nMcq)} questions`}</div>
+          </Link>
         </div>
       </div>
     )

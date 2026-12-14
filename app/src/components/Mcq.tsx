@@ -6,7 +6,7 @@ import { Md, toast } from './ui'
 
 type Conf = 'sure' | 'think' | 'guess'
 
-export function McqPlayer({ items, topicId }: { items: Mcq[]; topicId: string }) {
+export function McqPlayer({ items, topicId }: { items: (Mcq & { topic?: string | null })[]; topicId?: string }) {
   const [i, setI] = useState(0)
   const [conf, setConf] = useState<Conf | null>(null)
   const [pick, setPick] = useState<number | null>(null)
@@ -15,6 +15,7 @@ export function McqPlayer({ items, topicId }: { items: Mcq[]; topicId: string })
   const [score, setScore] = useState({ got: 0, of: 0 })
   if (!items.length) return <div className="empty">No MCQs for this lens yet.</div>
   const m = items[i]
+  const tid = m.topic || topicId || 'mcq'
   const done = i >= items.length - 1 && shown
 
   function submit() {
@@ -22,8 +23,8 @@ export function McqPlayer({ items, topicId }: { items: Mcq[]; topicId: string })
     if (m.type === 'SBA') { s = m.opts![pick!].ok ? 1 : 0 }
     else { of = m.items!.length; s = m.items!.reduce((acc, it, k) => acc + (tf[k] === it.ok ? 1 : 0), 0) }
     setShown(true); setScore(x => ({ got: x.got + s, of: x.of + of }))
-    record({ kind: 'mcq', topicId, ref: `${topicId}#${m.id}`, score: s, of, confidence: conf || undefined })
-    if (s < of && m.flip) addCard({ id: `miss:${topicId}:${m.id}`, topicId, front: m.stem.slice(0, 300), back: m.flip, source: 'miss' })
+    record({ kind: 'mcq', topicId: tid, ref: `${tid}#${m.id}`, score: s, of, confidence: conf || undefined })
+    if (s < of && m.flip) addCard({ id: `miss:${tid}:${m.id}`, topicId: tid, front: m.stem.slice(0, 300), back: m.flip, source: 'miss' })
     if (s < of && conf === 'sure') toast('Sure but wrong: added to your error notebook')
   }
   function next() { setI(i + 1); setPick(null); setTf([]); setShown(false); setConf(null) }
