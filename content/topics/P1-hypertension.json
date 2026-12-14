@@ -1,0 +1,1293 @@
+{
+ "id": "P1-hypertension",
+ "title": "Hypertension",
+ "status": "unchecked",
+ "author": "ai",
+ "updated": "2026-12-13",
+ "sources": [
+  {
+   "book": "Davidson's Principles & Practice of Medicine",
+   "ed": "24",
+   "page": "p. ?"
+  },
+  {
+   "book": "NICE NG136 Hypertension in adults: diagnosis and management",
+   "ed": "2019, updated 2023",
+   "page": "n/a"
+  },
+  {
+   "book": "ESC Guidelines for the management of elevated blood pressure and hypertension",
+   "ed": "2024",
+   "page": "p. ?"
+  },
+  {
+   "book": "ESC/ESH Guidelines for the management of arterial hypertension",
+   "ed": "2018",
+   "page": "p. ?"
+  },
+  {
+   "book": "NICE NG203 Chronic kidney disease: assessment and management",
+   "ed": "2021",
+   "page": "n/a"
+  },
+  {
+   "book": "NICE NG133 Hypertension in pregnancy",
+   "ed": "2019, updated 2023",
+   "page": "n/a"
+  },
+  {
+   "book": "ESC/ERS Guidelines for pulmonary hypertension",
+   "ed": "2022",
+   "page": "p. ?"
+  },
+  {
+   "book": "British National Formulary (BNF)",
+   "ed": "current",
+   "page": "n/a"
+  }
+ ],
+ "notes": [
+  {
+   "h": "Definition and classification",
+   "md": "- **Hypertension**: sustained elevation of arterial BP above the level at which treatment has been shown to reduce cardiovascular risk. In practice this is **clinic BP ≥140/90 mmHg**, confirmed out of the clinic.\n- **Out-of-office confirmation**:\n  - NICE: ABPM or HBPM average **≥135/85 mmHg**.\n  - ESC 2024: home ≥135/85 mmHg, 24-h ambulatory ≥130/80 mmHg.\n\n**NICE NG136 stages**\n| Stage | Clinic BP | ABPM/HBPM average |\n|---|---|---|\n| Stage 1 | 140/90 to 159/99 | 135/85 to 149/94 |\n| Stage 2 | 160/100 to 179/119 | ≥150/95 |\n| Severe | SBP ≥180 or DBP ≥120 | – |\n\n**ESC 2024 categories** (office BP)\n- Non-elevated: <120/70.\n- **Elevated BP**: 120–139/70–89.\n- **Hypertension**: ≥140/90.\n\n**Other definitions**\n- ACC/AHA 2017 (USA) uses a lower threshold: stage 1 = 130–139/80–89.\n- **Primary (essential) hypertension**: no single identifiable cause. This is the large majority of patients (Davidson's p. ?).\n- **Secondary hypertension**: due to an identifiable, sometimes curable cause.\n- **White-coat hypertension**: raised clinic BP with normal out-of-office BP.\n- **Masked hypertension**: normal clinic BP with raised out-of-office BP.\n- **Resistant hypertension**: BP above target despite optimal doses of 3 drugs (including a diuretic), with adherence confirmed.\n- **Hypertensive emergency**: severe BP (usually ≥180/110–120) **with acute target-organ damage**.\n- **Urgency**: severe BP without acute TOD.\n- **Malignant (accelerated) hypertension**: severe BP with grade III–IV retinopathy (haemorrhages/exudates ± papilloedema), often with AKI.\n\n**Correct BP measurement**\n- Seated and rested 5 min; arm supported at heart level; correct cuff size.\n- Measure both arms at the first visit. If they differ by >15 mmHg, use the arm with the **higher** reading (NICE).\n- Take ≥2 readings 1–2 min apart.\n- Check standing BP in the elderly, diabetics and those with postural symptoms.",
+   "src": "NICE NG136 Hypertension in adults (2019, updated 2023); ESC Guidelines for the management of elevated BP and hypertension 2024 p. ?; Davidson's 24e p. ?"
+  },
+  {
+   "h": "Causes (primary vs secondary)",
+   "md": "**Primary (essential) hypertension: contributing factors**\n- Genetic predisposition and family history; increasing age.\n- High salt intake; obesity / insulin resistance; physical inactivity.\n- Excess alcohol; low potassium intake; psychosocial stress.\n\n**Secondary hypertension: classify, then list**\n1. **Renal parenchymal disease**: chronic glomerulonephritis, diabetic nephropathy, adult polycystic kidney disease, chronic pyelonephritis/reflux nephropathy.\n2. **Renovascular disease**: fibromuscular dysplasia (young women), atherosclerotic renal artery stenosis (older, arteriopaths), Takayasu arteritis.\n3. **Endocrine**: primary hyperaldosteronism (Conn's adenoma or bilateral adrenal hyperplasia), phaeochromocytoma, Cushing's syndrome, acromegaly, thyroid disease, primary hyperparathyroidism.\n4. **Coarctation of the aorta**.\n5. **Drugs/toxins**: combined oral contraceptive, NSAIDs, corticosteroids, sympathomimetics (decongestants, amphetamine, cocaine), liquorice, ciclosporin/tacrolimus, erythropoietin, alcohol excess.\n- Others: obstructive sleep apnoea, pregnancy (pre-eclampsia), congenital adrenal hyperplasia.\n\n**When to suspect a secondary cause**\n- Young onset (<40 y; NICE suggests specialist evaluation).\n- Severe or resistant hypertension, or abrupt onset/worsening of previously controlled BP.\n- Malignant hypertension.\n- Hypokalaemia (spontaneous or diuretic-induced).\n- Abnormal urine or renal function; flash pulmonary oedema; rise in creatinine after ACEi/ARB.\n- Paroxysmal symptoms; suggestive clinical features (Cushingoid, radio-femoral delay, renal bruit).\n- No family history.\n\n**Common causes by age**\n- **Young (<30–40 y)**: renal parenchymal disease (glomerulonephritis), coarctation, fibromuscular dysplasia, Takayasu arteritis, primary aldosteronism, phaeochromocytoma, drugs (OCP, stimulants).\n- **Older**: atherosclerotic renal artery stenosis, CKD, OSA, primary aldosteronism, drugs (NSAIDs).",
+   "src": "Davidson's 24e p. ?; ESC Guidelines for the management of elevated BP and hypertension 2024 p. ?"
+  },
+  {
+   "h": "Pathophysiology and target organ damage",
+   "md": "- **BP = cardiac output × total peripheral resistance.** In established essential hypertension, raised peripheral resistance from arteriolar narrowing and stiffening is the main abnormality.\n- **Mechanisms**:\n  - Abnormal renal sodium handling (pressure–natriuresis reset).\n  - **RAAS** and **sympathetic** overactivity.\n  - Endothelial dysfunction (low NO, more endothelin).\n  - Vascular remodelling, insulin resistance.\n- **Arteriolar pathology**:\n  - **Hyaline arteriolosclerosis** (benign, long-standing hypertension) gives a granular, contracted kidney.\n  - **Hyperplastic \"onion-skin\" arteriolosclerosis with fibrinoid necrosis** occurs in malignant hypertension and gives a \"flea-bitten\" kidney.\n\n**Target organ damage (TOD)**\n- **Heart**: LVH, diastolic dysfunction, HFpEF then HFrEF, IHD/MI, AF.\n- **Brain**:\n  - Ischaemic stroke and lacunar infarcts.\n  - Intracerebral haemorrhage (Charcot–Bouchard microaneurysms).\n  - Subarachnoid haemorrhage, vascular dementia, hypertensive encephalopathy.\n- **Eyes: hypertensive retinopathy** (Keith–Wagener–Barker grades)\n  - Grade I: arteriolar narrowing, tortuosity, increased light reflex (silver/copper wiring).\n  - Grade II: plus **AV nipping**.\n  - Grade III: plus **flame haemorrhages, cotton-wool spots, hard exudates**.\n  - Grade IV: plus **papilloedema**.\n- **Kidney**: albuminuria, hypertensive nephrosclerosis, CKD; AKI in malignant hypertension.\n- **Vessels**: atherosclerosis (carotid, coronary, peripheral arterial disease), **aortic dissection**, abdominal aortic aneurysm.",
+   "src": "Davidson's 24e p. ?"
+  },
+  {
+   "h": "Clinical features and checklist for a secondary cause",
+   "md": "**Symptoms**\n- Usually **asymptomatic** and found on routine check (\"silent killer\").\n- Headache (especially occipital, morning), dizziness, epistaxis, blurred vision.\n- Symptoms of TOD: dyspnoea, chest pain, stroke.\n\n**History checklist for a secondary cause**\n- Age at onset (<40 y), severity, abrupt onset, resistance to ≥3 drugs, **no family history**.\n- **Renal**: puffy face/oedema, haematuria (cola-coloured urine), frothy urine, past nephritis, recurrent UTI, nocturia/polyuria, family history of polycystic kidney.\n- **Renovascular**: flash pulmonary oedema, worsening renal function after an ACEi/ARB, arm claudication or absent pulses (Takayasu).\n- **Conn's**: muscle weakness, cramps, polyuria/nocturia (hypokalaemia).\n- **Phaeochromocytoma**: episodic **headache, palpitation, sweating**, pallor, anxiety attacks, BP surges.\n- **Cushing's**: weight gain, easy bruising, proximal weakness, steroid use.\n- **Acromegaly**: enlarging hands/feet (ring or shoe size), coarse features.\n- **Thyroid**: heat or cold intolerance, weight change.\n- **Coarctation**: leg claudication, cold feet, headaches/epistaxis.\n- **OSA**: loud snoring, witnessed apnoeas, daytime sleepiness.\n- **Drugs**: OCP, NSAIDs, steroids, decongestants, liquorice, alcohol, recreational stimulants.\n- **Pregnancy** (women), and lifestyle: salt intake, smoking/smokeless tobacco, alcohol, exercise.\n- **Target organ damage symptoms**: chest pain, dyspnoea, visual blurring, TIA/stroke.\n\n**Physical signs checklist for a secondary cause**\n- BP in **both arms** and **a leg**; **radio-femoral delay**, weak femoral pulses, scapular collaterals, systolic murmur at the back (**coarctation**).\n- Unequal or absent pulses with arterial bruits (**Takayasu**).\n- **Abdominal/renal bruit** (renal artery stenosis); **bilateral ballotable kidneys** (polycystic kidney disease).\n- Pallor, oedema, uraemic features (CKD).\n- **Cushingoid** features: moon face, plethora, purple striae, central obesity, buffalo hump, proximal myopathy, bruising.\n- **Acromegalic** features: large hands/feet, prognathism, macroglossia.\n- **Phaeochromocytoma**: tachycardia, sweating, tremor, postural hypotension; neurofibromas/café-au-lait spots (NF1).\n- Goitre / thyroid signs.\n- Obesity, large neck circumference (OSA).\n- Plus **target organ damage**: fundoscopy (retinopathy), heaving apex/S4 (LVH), signs of heart failure.\n\n**Clinical evaluation of target organ damage (TOD)**\n- **Heart**: angina, dyspnoea, orthopnoea, palpitation; heaving non-displaced apex (LVH), S4, signs of LVF (crackles, S3), irregular pulse (AF).\n- **Brain**: history of TIA/stroke, focal deficit, cognitive decline; headache, confusion or seizures (hypertensive encephalopathy).\n- **Eyes (fundoscopy)**: arteriolar narrowing, AV nipping, flame haemorrhages, cotton-wool spots, hard exudates, papilloedema.\n- **Kidney**: nocturia, oedema, frothy urine; signs of CKD.\n- **Vessels**: absent or weak peripheral pulses, carotid/femoral/renal bruits, abdominal aortic aneurysm, claudication; sudden tearing chest pain (dissection).",
+   "src": "Davidson's 24e p. ?"
+  },
+  {
+   "h": "Investigations",
+   "md": "**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected.\n\n**Expected findings / how to interpret**\n- **ECG LVH**:\n  - Sokolow–Lyon: S(V1) + R(V5 or V6) **>35 mm**.\n  - Cornell: R(aVL) + S(V3) >28 mm in men, >20 mm in women.\n  - A strain pattern = lateral ST depression/T inversion.\n- **Hypokalaemia** with metabolic alkalosis, not on diuretics → think primary aldosteronism.\n- **Raised creatinine with haematuria/proteinuria/casts** → renal parenchymal cause. ACR ≥3 mg/mmol = albuminuria (TOD).\n- **Echo**: concentric LVH, diastolic dysfunction; coarctation gradient.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |",
+   "src": "NICE NG136 Hypertension in adults (2019, updated 2023); ESC Guidelines for the management of elevated BP and hypertension 2024 p. ?; Davidson's 24e p. ?"
+  },
+  {
+   "h": "Management",
+   "md": "### 1. Lifestyle (everyone)\n- **Salt** <5 g/day (about 2 g sodium); avoid extra table salt, pickles, processed foods.\n- Weight loss; regular aerobic exercise (about 150 min/week).\n- DASH-type diet: vegetables, fruit, low-fat dairy.\n- Limit alcohol; **stop smoking and smokeless tobacco**; limit caffeine excess.\n\n### 2. When to start drugs\n- **NICE NG136**:\n  - Treat all stage 2.\n  - Treat stage 1 if age <80 with TOD, established CVD, renal disease, diabetes or 10-year CVD risk ≥10%.\n  - Consider treatment in stage 1 if age <60 with risk <10%.\n- **ESC 2024**:\n  - Drugs for confirmed BP ≥140/90 regardless of risk.\n  - For elevated BP 130–139/80–89 **with** high CVD risk, after 3 months of lifestyle measures.\n\n### 3. Targets\n- **NICE**:\n  - Age <80: clinic <140/90 (ABPM/HBPM <135/85).\n  - Age ≥80: clinic <150/90 (<145/85).\n  - CKD with ACR ≥70 mg/mmol: SBP 120–129 and DBP <80 (NICE NG203).\n- **ESC 2024**: **SBP 120–129 mmHg** for most adults if tolerated. In the frail, very old or those with orthostatic hypotension, aim \"as low as reasonably achievable\".\n\n### 4. Drug choice\n**NICE NG136 step-wise plan**\n- **Step 1**:\n  - ACEi or ARB if age <55 (not of Black African/African-Caribbean origin) **or** type 2 diabetes at any age.\n  - **CCB** if age ≥55 or Black African/African-Caribbean origin (without diabetes).\n- **Step 2**: ACEi/ARB + CCB, or + thiazide-like diuretic.\n- **Step 3**: ACEi/ARB + CCB + thiazide-like diuretic.\n- **Step 4 (resistant)**: confirm with ABPM, check adherence, then:\n  - **K+ ≤4.5 mmol/L**: add low-dose **spironolactone**.\n  - **K+ >4.5 mmol/L**: add an α-blocker or β-blocker.\n  - Refer to a specialist.\n\n**ESC 2024 plan**\n- Start most patients on a **low-dose two-drug single-pill combination**: RAS blocker + CCB or thiazide/thiazide-like.\n- Step up to a triple combination, then spironolactone.\n- Monotherapy only for elevated BP, the frail, or age ≥85.\n- β-blockers can be added at any step when there is a specific indication (angina, post-MI, HFrEF, AF rate control).\n\n**Never combine an ACEi with an ARB** (hyperkalaemia, AKI, no benefit).\n\n### 5. Common drugs and doses (BNF; all available as generics in Bangladesh)\n| Drug | Usual adult dose |\n|---|---|\n| Amlodipine | 5 mg OD, max 10 mg |\n| Losartan | 50 mg OD, up to 100 mg |\n| Telmisartan | 40 mg OD, up to 80 mg |\n| Ramipril | 1.25–2.5 mg OD initially, up to 10 mg |\n| Indapamide | 2.5 mg OD (or 1.5 mg modified-release OD) |\n| Hydrochlorothiazide | 12.5–25 mg OD (often in combination) |\n| Bisoprolol | 5–10 mg OD |\n| Spironolactone (resistant) | 25 mg OD |\n\n### 6. Comorbidity-guided choice (frequently asked)\n| Comorbidity | Prefer | Avoid / caution |\n|---|---|---|\n| Diabetes, CKD with albuminuria | ACEi/ARB | – |\n| Heart failure (HFrEF) | ACEi/ARB/ARNI, β-blocker, MRA, diuretic | Verapamil/diltiazem |\n| Angina / post-MI | β-blocker, ACEi; CCB for angina | – |\n| AF | β-blocker (rate control) | – |\n| Asthma | CCB, ACEi/ARB | β-blockers |\n| Gout | Losartan, CCB | Thiazides |\n| Pregnancy | **Labetalol**, nifedipine MR, methyldopa | **ACEi/ARB** (teratogenic), diuretics |\n| Benign prostatic hyperplasia | α-blocker (add-on) | – |\n| Bilateral renal artery stenosis | CCB | ACEi/ARB (risk of AKI) |\n| Heart block / bradycardia | – | β-blocker, verapamil/diltiazem |\n| Elderly with isolated systolic hypertension | CCB, thiazide-like | Postural hypotension |\n| Hyperkalaemia | Thiazide, CCB | ACEi/ARB, MRA |\n\n### 7. Hypertensive emergency\n- Admit to HDU/ICU and use IV, titratable drugs:\n  - **Labetalol IV**: 50 mg over ≥1 min, repeat after 5 min; max 200 mg. Or infusion 2 mg/min (BNF).\n  - **GTN**: drug of choice with pulmonary oedema or ACS.\n  - **Sodium nitroprusside** or nicardipine where available.\n- **Speed of BP reduction** (ESC/ESH 2018):\n  - Most emergencies, including malignant hypertension: lower MAP by 20–25% over several hours. Encephalopathy: by 20–25% immediately.\n  - **Acute pulmonary oedema or ACS**: SBP <140 immediately.\n  - **Aortic dissection**: SBP <120 and HR <60 immediately.\n  - **Eclampsia/severe pre-eclampsia**: SBP <160 and DBP <105 immediately.\n- **Avoid sublingual nifedipine.**\n- **Urgency (no acute TOD)**: oral agents, reduce over 24–48 h, close follow-up.\n\n### 8. Treat the secondary cause\n- Adrenalectomy for a Conn's adenoma; spironolactone/eplerenone for bilateral adrenal hyperplasia.\n- Phaeochromocytoma: **α-blockade first (phenoxybenzamine), then β-blocker**, then surgery.\n- Angioplasty ± stent for fibromuscular dysplasia; surgical or stent repair of coarctation.\n- Stop offending drugs; CPAP for OSA.\n- Add a **statin** if CVD risk is high.",
+   "src": "NICE NG136 Hypertension in adults (2019, updated 2023); ESC Guidelines for the management of elevated BP and hypertension 2024 p. ?; ESC/ESH Arterial Hypertension Guidelines 2018 (hypertensive emergencies table) p. ?; NICE NG203; BNF (current); Davidson's 24e p. ?"
+  },
+  {
+   "h": "Complications",
+   "md": "- **Cardiac**: LVH, heart failure (HFpEF, then HFrEF), IHD/MI, AF, sudden death.\n- **Cerebral**: ischaemic stroke, intracerebral haemorrhage, lacunar infarcts, vascular dementia, hypertensive encephalopathy.\n- **Renal**: nephrosclerosis, proteinuria, CKD/ESKD; AKI in malignant hypertension.\n- **Ocular**: hypertensive retinopathy, retinal vein/artery occlusion, visual loss.\n- **Vascular**: aortic dissection, aortic aneurysm, peripheral arterial disease.\n- **Hypertensive crisis**: malignant hypertension, encephalopathy, acute pulmonary oedema.\n- **Pregnancy**: pre-eclampsia/eclampsia, placental abruption.",
+   "src": "Davidson's 24e p. ?"
+  },
+  {
+   "h": "Bangladesh context",
+   "md": "- **Common local risk factors**: high salt intake (extra raw salt at the table, pickles, dried fish, salty snacks), smokeless tobacco (zarda, sadapata/gul with betel quid), smoking, urban inactivity, abdominal obesity and diabetes.\n- **Young hypertensives** in the exam are usually a \"secondary cause\" question. Locally important causes:\n  - **Chronic glomerulonephritis/CKD**: ask about past puffy face and cola-coloured urine.\n  - **Takayasu arteritis** (young women; check all pulses and bruits).\n  - **Coarctation**: radio-femoral delay.\n  - Endocrine causes.\n- **Adherence**: awareness and long-term adherence are often poor; patients stop drugs when they feel well or because of cost.\n  - Prefer once-daily, cheap generics (amlodipine, losartan, ramipril, indapamide/HCT combinations, bisoprolol).\n  - Explain that hypertension is lifelong.\n- **Women**: ask about pregnancy and use of OCPs/injectable contraceptives before using an ACEi/ARB in a woman of child-bearing age.\n- **Limited access to tests**: ABPM and aldosterone:renin ratio may not be available outside tertiary centres. Use repeated clinic or home readings with a validated automatic device, and refer for specialised tests.",
+   "src": "Davidson's 24e p. ? (principles; no local statistics quoted)"
+  },
+  {
+   "h": "Viva points",
+   "md": "- **Most common cause of secondary hypertension**: renal parenchymal disease.\n- **Commonest endocrine cause**: primary aldosteronism.\n- **Triad of phaeochromocytoma**: episodic headache, palpitation, sweating.\n  - Classic teaching is the \"rule of 10s\"; the familial proportion is now known to be much higher.\n  - Give **α-blocker before β-blocker**: unopposed α-stimulation causes a hypertensive crisis.\n- **Radio-femoral delay** = coarctation. Also look for rib notching on CXR (inferior borders, about the 3rd–8th ribs) and the \"3\" sign.\n- **Hypokalaemia + hypertension + metabolic alkalosis** → primary aldosteronism; screen with the aldosterone:renin ratio.\n- **ACEi + bilateral renal artery stenosis** → AKI. NICE: if eGFR falls by ≥25% or creatinine rises by ≥30% after starting, stop it and investigate.\n- **Isolated systolic hypertension of the elderly**: stiff arteries; CCB or thiazide-like diuretic.\n- **Why no sublingual nifedipine?** Uncontrolled fall in BP, causing stroke or MI.\n- **Pulmonary hypertension** (long-case link with mitral stenosis):\n  - **Definition**: mean PA pressure >20 mmHg at rest on right heart catheterisation (ESC/ERS 2022; older definition ≥25 mmHg).\n  - **Signs**: left parasternal heave, palpable and loud P2, prominent 'a' wave in JVP, RV S4, Graham Steell early diastolic murmur (PR), TR murmur, and later signs of right heart failure.\n  - **Investigations**: CXR (prominent pulmonary conus/arteries with peripheral pruning); ECG (RVH, right axis, P pulmonale); echo (raised estimated PA systolic pressure).",
+   "src": "Davidson's 24e p. ?; ESC/ERS PH 2022; NICE NG136 Hypertension in adults (2019, updated 2023)"
+  }
+ ],
+ "lens": {
+  "FCPS1": "- **Physiology**: MAP = CO × TPR; MAP ≈ DBP + ⅓ pulse pressure. Baroreceptors (carotid sinus via IX, aortic arch via X) buffer short-term changes; the kidney (pressure–natriuresis) sets long-term BP (Guyton).\n- **RAAS**: renin (juxtaglomerular cells) → angiotensin I → ACE (lung) → angiotensin II → AT1 vasoconstriction, aldosterone, ADH, thirst.\n- **Pathology**: hyaline arteriolosclerosis (benign); hyperplastic onion-skin arteriolosclerosis + fibrinoid necrosis (malignant); Charcot–Bouchard microaneurysms → ICH (basal ganglia, thalamus, pons).\n- **Pharmacology (1)**: ACEi cough/angioedema via bradykinin; ARBs block AT1; dihydropyridine CCBs cause ankle oedema (precapillary dilatation).\n- **Pharmacology (2)**: thiazides act on the NCC in the DCT (↓K+, ↑Ca2+, ↑urate, ↑glucose); spironolactone is an aldosterone antagonist.\n- Methyldopa is a central α2-agonist (Coombs-positive haemolysis).",
+  "MD": "- Know the definitions and the four classification systems (NICE stages, ESC 2024 categories, ESC/ESH grades, ACC/AHA 2017).\n- Most common secondary cause: renal parenchymal disease; most common endocrine cause: primary aldosteronism.\n- Screening tests: ARR for aldosteronism; plasma free metanephrines for phaeochromocytoma; 1 mg overnight dexamethasone suppression test for Cushing's.\n- Drug of choice: pregnancy = labetalol (or nifedipine/methyldopa); diabetes with proteinuria = ACEi/ARB; phaeochromocytoma = phenoxybenzamine then β-blocker.\n- Retinopathy grade IV = papilloedema; malignant hypertension shows fibrinoid necrosis.\n- Hypertensive emergency: lower MAP by ≤25% in the first hour/hours, except in aortic dissection (SBP <120 at once).",
+  "MRCP": "- **NICE NG136**: offer ABPM to confirm if clinic BP 140/90 to <180/120. Same-day specialist referral if ≥180/120 with retinal haemorrhage/papilloedema or life-threatening symptoms (or suspected phaeochromocytoma).\n- **Steps**: A (or C if ≥55 y / Black) → A+C or A+D → A+C+D → spironolactone if K+ ≤4.5 mmol/L, else α/β-blocker.\n- Refer patients <40 y for evaluation of secondary causes and lifetime risk.\n- **NICE NG133 (pregnancy)**: target 135/85 mmHg; labetalol first line, then nifedipine MR, then methyldopa; aspirin 75–150 mg from 12 weeks if at high risk of pre-eclampsia.\n- **CKD (NG203)**: ACR ≥70 mg/mmol → SBP 120–129 and DBP <80.\n- SI units: K+ mmol/L, creatinine µmol/L, ACR mg/mmol.",
+  "USMLE": "- **ACC/AHA 2017**: elevated 120–129/<80; stage 1 130–139/80–89; stage 2 ≥140/90; general target <130/80.\n- **First-line**: thiazide, ACEi/ARB or CCB; in Black patients thiazide or CCB.\n- **Clue → next step**: young woman with abdominal bruit → FMD → renal duplex/CTA; hypokalaemia + alkalosis → aldosterone:renin ratio.\n- Episodic spells → plasma free metanephrines; rising creatinine on ACEi in an arteriopath → bilateral RAS.\n- Upper > lower limb BP with rib notching → coarctation (Turner syndrome).\n- Cocaine-induced hypertension: benzodiazepines first; avoid pure β-blockers.\n- US units: K+ mEq/L, creatinine mg/dL."
+ },
+ "saq": [
+  {
+   "id": "saq1",
+   "past": 1,
+   "q": "A 30-year-old man recently detected as hypertensive for 2 months. (a) Write down 5 causes of secondary hypertension. (b) Make a checklist of history and physical signs to find out the causes of secondary hypertension.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Any 5 correct causes from different groups (renal parenchymal, renovascular, endocrine, coarctation, drugs, OSA) – 1 each",
+     "m": 5,
+     "must": true
+    },
+    {
+     "t": "History: renal symptoms, episodic headache/palpitation/sweating, muscle weakness/polyuria, Cushingoid/acromegalic symptoms, drugs, snoring",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Signs: both-arm and leg BP, radio-femoral delay, renal bruit, palpable kidneys, Cushingoid features, absent pulses (Takayasu)",
+     "m": 2.5,
+     "must": true
+    }
+   ],
+   "model": "**(a) Five causes of secondary hypertension**\n1. **Renal parenchymal disease**: chronic glomerulonephritis, diabetic nephropathy, adult polycystic kidney disease, chronic pyelonephritis/reflux nephropathy.\n2. **Renovascular disease**: fibromuscular dysplasia (young women), atherosclerotic renal artery stenosis (older, arteriopaths), Takayasu arteritis.\n3. **Endocrine**: primary hyperaldosteronism (Conn's adenoma or bilateral adrenal hyperplasia), phaeochromocytoma, Cushing's syndrome, acromegaly, thyroid disease, primary hyperparathyroidism.\n4. **Coarctation of the aorta**.\n5. **Drugs/toxins**: combined oral contraceptive, NSAIDs, corticosteroids, sympathomimetics (decongestants, amphetamine, cocaine), liquorice, ciclosporin/tacrolimus, erythropoietin, alcohol excess.\n- Others: obstructive sleep apnoea, pregnancy (pre-eclampsia), congenital adrenal hyperplasia.\n\n**(b)**\n**History checklist for a secondary cause**\n- Age at onset (<40 y), severity, abrupt onset, resistance to ≥3 drugs, **no family history**.\n- **Renal**: puffy face/oedema, haematuria (cola-coloured urine), frothy urine, past nephritis, recurrent UTI, nocturia/polyuria, family history of polycystic kidney.\n- **Renovascular**: flash pulmonary oedema, worsening renal function after an ACEi/ARB, arm claudication or absent pulses (Takayasu).\n- **Conn's**: muscle weakness, cramps, polyuria/nocturia (hypokalaemia).\n- **Phaeochromocytoma**: episodic **headache, palpitation, sweating**, pallor, anxiety attacks, BP surges.\n- **Cushing's**: weight gain, easy bruising, proximal weakness, steroid use.\n- **Acromegaly**: enlarging hands/feet (ring or shoe size), coarse features.\n- **Thyroid**: heat or cold intolerance, weight change.\n- **Coarctation**: leg claudication, cold feet, headaches/epistaxis.\n- **OSA**: loud snoring, witnessed apnoeas, daytime sleepiness.\n- **Drugs**: OCP, NSAIDs, steroids, decongestants, liquorice, alcohol, recreational stimulants.\n- **Pregnancy** (women), and lifestyle: salt intake, smoking/smokeless tobacco, alcohol, exercise.\n- **Target organ damage symptoms**: chest pain, dyspnoea, visual blurring, TIA/stroke.\n\n**Physical signs checklist for a secondary cause**\n- BP in **both arms** and **a leg**; **radio-femoral delay**, weak femoral pulses, scapular collaterals, systolic murmur at the back (**coarctation**).\n- Unequal or absent pulses with arterial bruits (**Takayasu**).\n- **Abdominal/renal bruit** (renal artery stenosis); **bilateral ballotable kidneys** (polycystic kidney disease).\n- Pallor, oedema, uraemic features (CKD).\n- **Cushingoid** features: moon face, plethora, purple striae, central obesity, buffalo hump, proximal myopathy, bruising.\n- **Acromegalic** features: large hands/feet, prognathism, macroglossia.\n- **Phaeochromocytoma**: tachycardia, sweating, tremor, postural hypotension; neurofibromas/café-au-lait spots (NF1).\n- Goitre / thyroid signs.\n- Obesity, large neck circumference (OSA).\n- Plus **target organ damage**: fundoscopy (retinopathy), heaving apex/S4 (LVH), signs of heart failure."
+  },
+  {
+   "id": "saq2",
+   "past": 2,
+   "q": "A 20-year-old male recently detected as hypertensive. [Source stem truncated; parts reconstructed] (a) What are the possible causes of his hypertension? (b) How will you investigate him?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "States that secondary hypertension is likely at 20 y",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Causes: renal parenchymal (GN, PKD), renovascular (FMD, Takayasu), coarctation, endocrine (Conn's, phaeo, Cushing's), drugs/stimulants",
+     "m": 4,
+     "must": true
+    },
+    {
+     "t": "Confirm diagnosis (repeated/ABPM) and baseline tests: urine RME/ACR, creatinine, electrolytes, glucose, lipids, ECG, fundoscopy",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Targeted tests: renal USG/Doppler/CTA, aldosterone:renin ratio, metanephrines, dexamethasone suppression, echo/CTA for coarctation",
+     "m": 2.5,
+     "must": true
+    }
+   ],
+   "model": "**(a) Possible causes**: at 20 y a **secondary cause must be excluded**.\n- **Renal**: chronic glomerulonephritis (commonest), reflux nephropathy, adult polycystic kidney disease.\n- **Renovascular**: fibromuscular dysplasia, Takayasu arteritis.\n- **Coarctation of aorta.**\n- **Endocrine**: primary aldosteronism, phaeochromocytoma, Cushing's syndrome, thyrotoxicosis.\n- **Drugs/toxins**: steroids, stimulants/amphetamine, anabolic steroids, energy-drink/caffeine excess, liquorice.\n- Essential hypertension remains possible (strong family history, obesity).\n\n**(b) Investigations**\n**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |"
+  },
+  {
+   "id": "saq3",
+   "past": 3,
+   "q": "A 50-year-old man is admitted with a long history of uncontrolled hypertension. (a) How do you clinically evaluate the patient to find out target organ damage? (b) Suggest necessary investigations with expected findings.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Heart: angina/dyspnoea; heaving apex, S4, LVF signs, AF",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Brain: TIA/stroke history, focal deficits, cognition",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Eyes: fundoscopy with retinopathy grades",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Kidney and vessels: nocturia/oedema; pulses, bruits, AAA",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "ECG (LVH, ischaemia, AF) and echo (LVH, LVEF, diastolic dysfunction)",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Urine ACR/dipstick (albuminuria), creatinine/eGFR, electrolytes",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "CXR, glucose/HbA1c, lipids; CT/MRI brain if neurological signs; renal USG",
+     "m": 1.5,
+     "must": false
+    }
+   ],
+   "model": "**(a)**\n**Clinical evaluation of target organ damage (TOD)**\n- **Heart**: angina, dyspnoea, orthopnoea, palpitation; heaving non-displaced apex (LVH), S4, signs of LVF (crackles, S3), irregular pulse (AF).\n- **Brain**: history of TIA/stroke, focal deficit, cognitive decline; headache, confusion or seizures (hypertensive encephalopathy).\n- **Eyes (fundoscopy)**: arteriolar narrowing, AV nipping, flame haemorrhages, cotton-wool spots, hard exudates, papilloedema.\n- **Kidney**: nocturia, oedema, frothy urine; signs of CKD.\n- **Vessels**: absent or weak peripheral pulses, carotid/femoral/renal bruits, abdominal aortic aneurysm, claudication; sudden tearing chest pain (dissection).\n\n**(b) Investigations with expected findings**\n| Test | Expected finding |\n|---|---|\n| ECG | LVH (Sokolow–Lyon >35 mm) ± strain, Q waves, AF |\n| Echo | Concentric LVH, diastolic dysfunction, reduced LVEF, LA enlargement |\n| CXR | Cardiomegaly, unfolded aorta, pulmonary congestion |\n| Urine dipstick/ACR | Proteinuria / albuminuria (ACR ≥3 mg/mmol) |\n| Creatinine, eGFR, electrolytes | CKD; hypokalaemia suggests aldosteronism |\n| Fundoscopy | Grade I–IV retinopathy |\n| Glucose/HbA1c, lipids | Diabetes, dyslipidaemia (risk) |\n| Renal USG | Small echogenic kidneys; size asymmetry (RAS) |\n| CT/MRI brain (if signs) | Old infarcts, lacunes, haemorrhage |\n| Carotid Doppler / ABPI | Atherosclerosis, PAD |"
+  },
+  {
+   "id": "saq4",
+   "past": 4,
+   "q": "Write down five (5) causes of secondary hypertension.",
+   "marks": 5,
+   "points": [
+    {
+     "t": "Renal parenchymal disease (e.g. chronic GN, PKD, diabetic nephropathy)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Renovascular (RAS – atherosclerotic, FMD, Takayasu)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Endocrine (primary aldosteronism, phaeochromocytoma, Cushing's, acromegaly, thyroid)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Coarctation of the aorta",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Drugs (OCP, NSAIDs, steroids, sympathomimetics) / OSA / pregnancy",
+     "m": 1,
+     "must": true
+    }
+   ],
+   "model": "1. **Renal parenchymal disease**: chronic glomerulonephritis, diabetic nephropathy, adult polycystic kidney disease, chronic pyelonephritis/reflux nephropathy.\n2. **Renovascular disease**: fibromuscular dysplasia (young women), atherosclerotic renal artery stenosis (older, arteriopaths), Takayasu arteritis.\n3. **Endocrine**: primary hyperaldosteronism (Conn's adenoma or bilateral adrenal hyperplasia), phaeochromocytoma, Cushing's syndrome, acromegaly, thyroid disease, primary hyperparathyroidism.\n4. **Coarctation of the aorta**.\n5. **Drugs/toxins**: combined oral contraceptive, NSAIDs, corticosteroids, sympathomimetics (decongestants, amphetamine, cocaine), liquorice, ciclosporin/tacrolimus, erythropoietin, alcohol excess.\n- Others: obstructive sleep apnoea, pregnancy (pre-eclampsia), congenital adrenal hyperplasia."
+  },
+  {
+   "id": "saq5",
+   "past": 5,
+   "q": "Mention target organ damage of hypertension.",
+   "marks": 5,
+   "points": [
+    {
+     "t": "Heart: LVH, heart failure, IHD, AF",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Brain: stroke (infarct/haemorrhage), TIA, vascular dementia, encephalopathy",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Eyes: hypertensive retinopathy (grades I–IV)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Kidney: albuminuria, nephrosclerosis, CKD",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Vessels: atherosclerosis/PAD, aortic dissection, aneurysm",
+     "m": 1,
+     "must": true
+    }
+   ],
+   "model": "- **Heart**: LVH, diastolic then systolic heart failure, IHD/MI, AF.\n- **Brain**: ischaemic stroke, lacunar infarcts, intracerebral haemorrhage, TIA, vascular dementia, hypertensive encephalopathy.\n- **Eyes**: hypertensive retinopathy. Grade I: arteriolar narrowing. Grade II: AV nipping. Grade III: haemorrhages, exudates, cotton-wool spots. Grade IV: papilloedema.\n- **Kidney**: microalbuminuria/proteinuria, nephrosclerosis, CKD, AKI in malignant hypertension.\n- **Blood vessels**: atherosclerosis (carotid, peripheral arterial disease), aortic dissection, abdominal aortic aneurysm."
+  },
+  {
+   "id": "saq6",
+   "past": 6,
+   "q": "A 30-year-old man presented with high blood pressure (170/100 mmHg) on repeated occasions. (a) What clinical information would you look for to identify the aetiology? (b) Write the baseline investigations for him.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "History for renal, endocrine (Conn's, phaeo, Cushing's, thyroid), coarctation, drugs, OSA, family history",
+     "m": 3,
+     "must": true
+    },
+    {
+     "t": "Signs: arm/leg BP, radio-femoral delay, renal bruit, ballotable kidneys, Cushingoid/acromegalic features, pulses",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Urine dipstick/RME + ACR; creatinine/eGFR + electrolytes",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Glucose/HbA1c, lipid profile, ECG",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Fundoscopy; ABPM/HBPM to confirm; renal USG",
+     "m": 1,
+     "must": false
+    }
+   ],
+   "model": "**(a)**\n**History checklist for a secondary cause**\n- Age at onset (<40 y), severity, abrupt onset, resistance to ≥3 drugs, **no family history**.\n- **Renal**: puffy face/oedema, haematuria (cola-coloured urine), frothy urine, past nephritis, recurrent UTI, nocturia/polyuria, family history of polycystic kidney.\n- **Renovascular**: flash pulmonary oedema, worsening renal function after an ACEi/ARB, arm claudication or absent pulses (Takayasu).\n- **Conn's**: muscle weakness, cramps, polyuria/nocturia (hypokalaemia).\n- **Phaeochromocytoma**: episodic **headache, palpitation, sweating**, pallor, anxiety attacks, BP surges.\n- **Cushing's**: weight gain, easy bruising, proximal weakness, steroid use.\n- **Acromegaly**: enlarging hands/feet (ring or shoe size), coarse features.\n- **Thyroid**: heat or cold intolerance, weight change.\n- **Coarctation**: leg claudication, cold feet, headaches/epistaxis.\n- **OSA**: loud snoring, witnessed apnoeas, daytime sleepiness.\n- **Drugs**: OCP, NSAIDs, steroids, decongestants, liquorice, alcohol, recreational stimulants.\n- **Pregnancy** (women), and lifestyle: salt intake, smoking/smokeless tobacco, alcohol, exercise.\n- **Target organ damage symptoms**: chest pain, dyspnoea, visual blurring, TIA/stroke.\n\n**Physical signs checklist for a secondary cause**\n- BP in **both arms** and **a leg**; **radio-femoral delay**, weak femoral pulses, scapular collaterals, systolic murmur at the back (**coarctation**).\n- Unequal or absent pulses with arterial bruits (**Takayasu**).\n- **Abdominal/renal bruit** (renal artery stenosis); **bilateral ballotable kidneys** (polycystic kidney disease).\n- Pallor, oedema, uraemic features (CKD).\n- **Cushingoid** features: moon face, plethora, purple striae, central obesity, buffalo hump, proximal myopathy, bruising.\n- **Acromegalic** features: large hands/feet, prognathism, macroglossia.\n- **Phaeochromocytoma**: tachycardia, sweating, tremor, postural hypotension; neurofibromas/café-au-lait spots (NF1).\n- Goitre / thyroid signs.\n- Obesity, large neck circumference (OSA).\n- Plus **target organ damage**: fundoscopy (retinopathy), heaving apex/S4 (LVH), signs of heart failure.\n\n**(b)**\n**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected."
+  },
+  {
+   "id": "saq7",
+   "past": 7,
+   "q": "A 20-year-old man presents with blood pressure of 180/110 mmHg. (a) Mention clinical information you will search to find the possible underlying aetiology. (b) Write down investigations for a newly detected hypertensive patient.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "History checklist (renal, endocrine, coarctation, drugs/stimulants, OSA, family history)",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Signs checklist (both arms + leg BP, radio-femoral delay, bruits, kidneys, endocrine features)",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Assess acute TOD at 180/110 (fundus for haemorrhage/papilloedema, neuro, cardiac)",
+     "m": 1,
+     "must": false
+    },
+    {
+     "t": "Baseline: urine (dipstick, ACR), creatinine/electrolytes, glucose, lipids, ECG, fundoscopy",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Secondary-cause tests: renal USG/Doppler, ARR, metanephrines, echo",
+     "m": 1.5,
+     "must": true
+    }
+   ],
+   "model": "**(a)** At 20 y with BP 180/110, secondary hypertension is likely. First exclude a hypertensive emergency: check the fundus for haemorrhages/papilloedema, neurological signs and signs of heart failure.\n\n**History checklist for a secondary cause**\n- Age at onset (<40 y), severity, abrupt onset, resistance to ≥3 drugs, **no family history**.\n- **Renal**: puffy face/oedema, haematuria (cola-coloured urine), frothy urine, past nephritis, recurrent UTI, nocturia/polyuria, family history of polycystic kidney.\n- **Renovascular**: flash pulmonary oedema, worsening renal function after an ACEi/ARB, arm claudication or absent pulses (Takayasu).\n- **Conn's**: muscle weakness, cramps, polyuria/nocturia (hypokalaemia).\n- **Phaeochromocytoma**: episodic **headache, palpitation, sweating**, pallor, anxiety attacks, BP surges.\n- **Cushing's**: weight gain, easy bruising, proximal weakness, steroid use.\n- **Acromegaly**: enlarging hands/feet (ring or shoe size), coarse features.\n- **Thyroid**: heat or cold intolerance, weight change.\n- **Coarctation**: leg claudication, cold feet, headaches/epistaxis.\n- **OSA**: loud snoring, witnessed apnoeas, daytime sleepiness.\n- **Drugs**: OCP, NSAIDs, steroids, decongestants, liquorice, alcohol, recreational stimulants.\n- **Pregnancy** (women), and lifestyle: salt intake, smoking/smokeless tobacco, alcohol, exercise.\n- **Target organ damage symptoms**: chest pain, dyspnoea, visual blurring, TIA/stroke.\n\n**Physical signs checklist for a secondary cause**\n- BP in **both arms** and **a leg**; **radio-femoral delay**, weak femoral pulses, scapular collaterals, systolic murmur at the back (**coarctation**).\n- Unequal or absent pulses with arterial bruits (**Takayasu**).\n- **Abdominal/renal bruit** (renal artery stenosis); **bilateral ballotable kidneys** (polycystic kidney disease).\n- Pallor, oedema, uraemic features (CKD).\n- **Cushingoid** features: moon face, plethora, purple striae, central obesity, buffalo hump, proximal myopathy, bruising.\n- **Acromegalic** features: large hands/feet, prognathism, macroglossia.\n- **Phaeochromocytoma**: tachycardia, sweating, tremor, postural hypotension; neurofibromas/café-au-lait spots (NF1).\n- Goitre / thyroid signs.\n- Obesity, large neck circumference (OSA).\n- Plus **target organ damage**: fundoscopy (retinopathy), heaving apex/S4 (LVH), signs of heart failure.\n\n**(b)**\n**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |"
+  },
+  {
+   "id": "saq8",
+   "past": 8,
+   "q": "A 30-year-old man recently detected as having hypertension. (a) Make a checklist of clinical history to find out the causes of hypertension. (b) Write down an investigation plan for him.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Renal history (GN, haematuria, UTI, PKD family history)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Endocrine history (episodic symptoms, weakness/polyuria, Cushingoid, acromegaly, thyroid)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Drug, lifestyle, OSA, coarctation symptoms, family history",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Baseline investigations (urine, renal function, electrolytes, glucose, lipids, ECG, fundus)",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Second-line targeted tests for secondary causes",
+     "m": 2.5,
+     "must": true
+    }
+   ],
+   "model": "**(a)**\n**History checklist for a secondary cause**\n- Age at onset (<40 y), severity, abrupt onset, resistance to ≥3 drugs, **no family history**.\n- **Renal**: puffy face/oedema, haematuria (cola-coloured urine), frothy urine, past nephritis, recurrent UTI, nocturia/polyuria, family history of polycystic kidney.\n- **Renovascular**: flash pulmonary oedema, worsening renal function after an ACEi/ARB, arm claudication or absent pulses (Takayasu).\n- **Conn's**: muscle weakness, cramps, polyuria/nocturia (hypokalaemia).\n- **Phaeochromocytoma**: episodic **headache, palpitation, sweating**, pallor, anxiety attacks, BP surges.\n- **Cushing's**: weight gain, easy bruising, proximal weakness, steroid use.\n- **Acromegaly**: enlarging hands/feet (ring or shoe size), coarse features.\n- **Thyroid**: heat or cold intolerance, weight change.\n- **Coarctation**: leg claudication, cold feet, headaches/epistaxis.\n- **OSA**: loud snoring, witnessed apnoeas, daytime sleepiness.\n- **Drugs**: OCP, NSAIDs, steroids, decongestants, liquorice, alcohol, recreational stimulants.\n- **Pregnancy** (women), and lifestyle: salt intake, smoking/smokeless tobacco, alcohol, exercise.\n- **Target organ damage symptoms**: chest pain, dyspnoea, visual blurring, TIA/stroke.\n\n**(b) Investigation plan**\n**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |"
+  },
+  {
+   "id": "saq9",
+   "past": 9,
+   "q": "A 35-year-old male recently detected as hypertensive for 3 months. (a) Make a checklist of history and physical signs to find out the causes of hypertension. (b) Write down the investigation plan for him.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "History checklist",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Physical signs checklist",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Baseline investigations",
+     "m": 2.5,
+     "must": true
+    },
+    {
+     "t": "Targeted secondary-cause investigations",
+     "m": 2.5,
+     "must": true
+    }
+   ],
+   "model": "**(a)**\n**History checklist for a secondary cause**\n- Age at onset (<40 y), severity, abrupt onset, resistance to ≥3 drugs, **no family history**.\n- **Renal**: puffy face/oedema, haematuria (cola-coloured urine), frothy urine, past nephritis, recurrent UTI, nocturia/polyuria, family history of polycystic kidney.\n- **Renovascular**: flash pulmonary oedema, worsening renal function after an ACEi/ARB, arm claudication or absent pulses (Takayasu).\n- **Conn's**: muscle weakness, cramps, polyuria/nocturia (hypokalaemia).\n- **Phaeochromocytoma**: episodic **headache, palpitation, sweating**, pallor, anxiety attacks, BP surges.\n- **Cushing's**: weight gain, easy bruising, proximal weakness, steroid use.\n- **Acromegaly**: enlarging hands/feet (ring or shoe size), coarse features.\n- **Thyroid**: heat or cold intolerance, weight change.\n- **Coarctation**: leg claudication, cold feet, headaches/epistaxis.\n- **OSA**: loud snoring, witnessed apnoeas, daytime sleepiness.\n- **Drugs**: OCP, NSAIDs, steroids, decongestants, liquorice, alcohol, recreational stimulants.\n- **Pregnancy** (women), and lifestyle: salt intake, smoking/smokeless tobacco, alcohol, exercise.\n- **Target organ damage symptoms**: chest pain, dyspnoea, visual blurring, TIA/stroke.\n\n**Physical signs checklist for a secondary cause**\n- BP in **both arms** and **a leg**; **radio-femoral delay**, weak femoral pulses, scapular collaterals, systolic murmur at the back (**coarctation**).\n- Unequal or absent pulses with arterial bruits (**Takayasu**).\n- **Abdominal/renal bruit** (renal artery stenosis); **bilateral ballotable kidneys** (polycystic kidney disease).\n- Pallor, oedema, uraemic features (CKD).\n- **Cushingoid** features: moon face, plethora, purple striae, central obesity, buffalo hump, proximal myopathy, bruising.\n- **Acromegalic** features: large hands/feet, prognathism, macroglossia.\n- **Phaeochromocytoma**: tachycardia, sweating, tremor, postural hypotension; neurofibromas/café-au-lait spots (NF1).\n- Goitre / thyroid signs.\n- Obesity, large neck circumference (OSA).\n- Plus **target organ damage**: fundoscopy (retinopathy), heaving apex/S4 (LVH), signs of heart failure.\n\n**(b)**\n**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |"
+  },
+  {
+   "id": "saq10",
+   "past": 10,
+   "q": "A 25-year-old woman has presented with repeated recordings of blood pressure above 160/110 mmHg. (a) What history and clinical signs would you look for? (b) What are the factors affecting the choice of antihypertensive drugs?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Woman-specific: pregnancy/post-partum, OCP use, FMD, Takayasu (pulses, bruits), SLE/renal disease",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "General secondary-cause history and signs (renal, endocrine, coarctation, drugs)",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "TOD assessment (fundus, heart, kidney)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Factors: age and ethnicity",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Factors: comorbidities/compelling indications and contraindications (with examples)",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Factors: pregnancy/child-bearing potential (avoid ACEi/ARB; use labetalol, nifedipine, methyldopa)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Factors: side-effects, interactions, cost/availability, adherence (once-daily/single-pill), patient preference",
+     "m": 1,
+     "must": false
+    }
+   ],
+   "model": "**(a) History and signs.** A secondary cause is likely in a young woman.\n- **Pregnancy** (pre-eclampsia if >20 weeks) and **combined OCP / injectable contraceptive** use.\n- **Fibromuscular dysplasia**: abdominal/flank bruit.\n- **Takayasu arteritis**: arm claudication, absent or unequal radial pulses, arm BP difference, bruits.\n- **Renal**: past GN, haematuria, UTI/reflux, SLE (rash, arthralgia), family history of PKD.\n- **Endocrine**: episodic headache/palpitation/sweating; weakness/polyuria; Cushingoid features; thyroid symptoms.\n- **Coarctation**: radio-femoral delay.\n- Drugs/supplements; OSA.\n- **TOD**: fundoscopy, LVH, proteinuria.\n\n**(b) Factors affecting the choice of antihypertensive**\n1. **Age and ethnicity**: ACEi/ARB if <55 y (NICE); CCB if ≥55 y or Black African/Caribbean.\n2. **Pregnancy or planning pregnancy**: avoid ACEi/ARB (teratogenic). Use labetalol, nifedipine MR or methyldopa (NICE NG133). This matters in this 25-year-old.\n3. **Compelling indications**: diabetes/CKD with albuminuria (ACEi/ARB); HFrEF (ACEi, β-blocker, MRA); angina/post-MI (β-blocker); BPH (α-blocker).\n4. **Contraindications**: asthma (β-blocker); gout (thiazide); bilateral RAS (ACEi/ARB); heart block (β-blocker, verapamil); hyperkalaemia (ACEi/ARB/MRA).\n5. **Secondary cause**: e.g. phaeochromocytoma (α-blocker first), aldosteronism (spironolactone).\n6. **Side-effect profile, drug interactions, cost and availability** (cheap generics in Bangladesh), once-daily dosing, single-pill combinations, patient preference."
+  },
+  {
+   "id": "saq11",
+   "past": 11,
+   "q": "(a) A 53-year-old patient with hypertension. Write down clinical information you would search for identification of underlying causes of secondary hypertension. (b) Mention the comorbidities which influence the selection of antihypertensive medication, with examples.",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Age-relevant causes: atherosclerotic RAS (arteriopath, flash pulmonary oedema, creatinine rise on ACEi, bruit), CKD/diabetic nephropathy, OSA, primary aldosteronism, drugs (NSAIDs)",
+     "m": 3,
+     "must": true
+    },
+    {
+     "t": "Other endocrine clues and signs (phaeo, Cushing's, thyroid, acromegaly)",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Diabetes/CKD → ACEi/ARB; HFrEF → ACEi/BB/MRA, avoid non-DHP CCB",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "IHD/post-MI → β-blocker/ACEi; AF → β-blocker",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Asthma → avoid β-blocker; gout → avoid thiazide; BPH → α-blocker",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Bilateral RAS → avoid ACEi/ARB; elderly ISH → CCB/thiazide; hyperkalaemia → avoid ACEi/MRA",
+     "m": 1,
+     "must": false
+    }
+   ],
+   "model": "**(a) Clinical information at 53 y**\n- **Atherosclerotic renal artery stenosis**:\n  - Smoker, diabetic, other vascular disease (IHD, PAD).\n  - Flash pulmonary oedema; rise in creatinine after ACEi/ARB.\n  - Abdominal bruit; unequal kidney size.\n- **CKD/diabetic nephropathy**: frothy urine, oedema, long-standing diabetes.\n- **Primary aldosteronism**: weakness, cramps, polyuria, hypokalaemia, resistant BP.\n- **OSA**: snoring, daytime sleepiness, obesity, large neck.\n- **Phaeochromocytoma**: paroxysms of headache, palpitation, sweating.\n- **Cushing's**: Cushingoid habitus, striae, steroid use.\n- **Thyroid / acromegaly / hyperparathyroidism**: specific features.\n- **Drugs**: NSAIDs, steroids, decongestants, alcohol.\n\n**(b) Comorbidities that influence drug choice**\n| Comorbidity | Preferred | Avoid |\n|---|---|---|\n| Diabetes / CKD with albuminuria | ACEi or ARB | – |\n| HFrEF | ACEi/ARB/ARNI, β-blocker, MRA, diuretic | Verapamil, diltiazem |\n| Angina / post-MI | β-blocker, ACEi | – |\n| AF | β-blocker | – |\n| Asthma | CCB, ACEi | β-blocker |\n| Gout | Losartan, CCB | Thiazide |\n| BPH | α-blocker | – |\n| Bilateral RAS | CCB | ACEi/ARB |\n| Elderly isolated systolic hypertension | CCB, thiazide-like | – |"
+  },
+  {
+   "id": "saq12",
+   "past": 12,
+   "q": "Write down the causes of secondary hypertension.",
+   "marks": 5,
+   "points": [
+    {
+     "t": "Renal parenchymal",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Renovascular",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Endocrine (≥3 examples)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Coarctation / vascular",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Drugs, OSA, pregnancy, others",
+     "m": 1,
+     "must": true
+    }
+   ],
+   "model": "1. **Renal parenchymal disease**: chronic glomerulonephritis, diabetic nephropathy, adult polycystic kidney disease, chronic pyelonephritis/reflux nephropathy.\n2. **Renovascular disease**: fibromuscular dysplasia (young women), atherosclerotic renal artery stenosis (older, arteriopaths), Takayasu arteritis.\n3. **Endocrine**: primary hyperaldosteronism (Conn's adenoma or bilateral adrenal hyperplasia), phaeochromocytoma, Cushing's syndrome, acromegaly, thyroid disease, primary hyperparathyroidism.\n4. **Coarctation of the aorta**.\n5. **Drugs/toxins**: combined oral contraceptive, NSAIDs, corticosteroids, sympathomimetics (decongestants, amphetamine, cocaine), liquorice, ciclosporin/tacrolimus, erythropoietin, alcohol excess.\n- Others: obstructive sleep apnoea, pregnancy (pre-eclampsia), congenital adrenal hyperplasia."
+  },
+  {
+   "id": "saq13",
+   "past": 13,
+   "q": "Write down the clinical signs you will search for in a case of secondary hypertension.",
+   "marks": 5,
+   "points": [
+    {
+     "t": "BP both arms + leg; radio-femoral delay; collaterals/murmur (coarctation)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Renal bruit; ballotable kidneys; signs of CKD",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Cushingoid / acromegalic features",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Absent/unequal pulses (Takayasu); neurofibromas/café-au-lait, sweating, tachycardia (phaeo); goitre",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Fundoscopy / TOD; obesity, neck size (OSA)",
+     "m": 1,
+     "must": true
+    }
+   ],
+   "model": "**Physical signs checklist for a secondary cause**\n- BP in **both arms** and **a leg**; **radio-femoral delay**, weak femoral pulses, scapular collaterals, systolic murmur at the back (**coarctation**).\n- Unequal or absent pulses with arterial bruits (**Takayasu**).\n- **Abdominal/renal bruit** (renal artery stenosis); **bilateral ballotable kidneys** (polycystic kidney disease).\n- Pallor, oedema, uraemic features (CKD).\n- **Cushingoid** features: moon face, plethora, purple striae, central obesity, buffalo hump, proximal myopathy, bruising.\n- **Acromegalic** features: large hands/feet, prognathism, macroglossia.\n- **Phaeochromocytoma**: tachycardia, sweating, tremor, postural hypotension; neurofibromas/café-au-lait spots (NF1).\n- Goitre / thyroid signs.\n- Obesity, large neck circumference (OSA).\n- Plus **target organ damage**: fundoscopy (retinopathy), heaving apex/S4 (LVH), signs of heart failure."
+  },
+  {
+   "id": "saq14",
+   "past": 14,
+   "q": "A 50-year-old male presents with BP 180/100 mmHg. How will you investigate him?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Confirm sustained hypertension (repeat, ABPM/HBPM) and exclude emergency (fundus, symptoms)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Urine: dipstick, RME, ACR",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Creatinine/eGFR, electrolytes (K+)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Glucose/HbA1c, lipid profile, CVD risk score",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "ECG ± echo for LVH",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Fundoscopy",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Targeted secondary tests if indicated: renal USG/Doppler, ARR, metanephrines, sleep study",
+     "m": 1.5,
+     "must": true
+    }
+   ],
+   "model": "First confirm the BP is sustained (repeated readings, ABPM/HBPM) and check that there is no acute target organ damage (fundus, neurology, chest pain, dyspnoea).\n\n**Baseline investigations for every newly diagnosed hypertensive** (NICE NG136 / ESC 2024)\n- **Confirm the diagnosis**: ABPM (daytime average ≥135/85 mmHg) or HBPM (NICE).\n- **Urine**: dipstick for blood and protein; **albumin:creatinine ratio (ACR)**.\n- **Blood**: serum **creatinine + eGFR, electrolytes (K+, Na+)**, **HbA1c/fasting glucose**, **lipid profile** (total and HDL cholesterol), FBC, uric acid, ± TSH/calcium.\n- **12-lead ECG**: LVH, ischaemia, AF.\n- **Fundoscopy**: hypertensive retinopathy.\n- **CVD risk estimate** (QRISK3 in NICE; SCORE2 in ESC).\n- **Echo** if ECG/clinical LVH or HF; renal ultrasound if renal disease is suspected.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |"
+  },
+  {
+   "id": "saq15",
+   "past": 15,
+   "q": "A 50-year-old man has presented with headache and BP 180/110 mmHg. (a) How do you clinically evaluate his cardiovascular risk? (b) How do you manage him?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Risk factors: age, sex, smoking/smokeless tobacco, diabetes, lipids, family history of premature CVD, obesity, inactivity, CKD",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Existing CVD/TOD: angina, MI, stroke, PAD, LVH, retinopathy, proteinuria",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Use a risk score (QRISK3/SCORE2/WHO chart)",
+     "m": 0.5,
+     "must": false
+    },
+    {
+     "t": "Exclude hypertensive emergency (encephalopathy, papilloedema, LVF, ACS)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Lifestyle advice (salt, weight, exercise, alcohol, tobacco)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Drugs: start treatment; ACEi/ARB or CCB (by age/comorbidity) or single-pill combination; step-up plan",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Target (NICE <140/90; ESC 120–129 systolic if tolerated); statin if high risk; follow-up",
+     "m": 1.5,
+     "must": true
+    }
+   ],
+   "model": "**(a) Clinical evaluation of CVD risk**\n- **Non-modifiable**: age, male sex, family history of premature CVD, South Asian ethnicity.\n- **Modifiable**:\n  - Smoking and smokeless tobacco.\n  - Diabetes (symptoms, acanthosis), dyslipidaemia (xanthelasma, arcus).\n  - Obesity (BMI, waist), physical inactivity, diet, alcohol, CKD.\n- **Established disease / TOD**: angina/MI, stroke/TIA, claudication; LVH (heaving apex), retinopathy, bruits, proteinuria.\n- Then calculate a risk score (QRISK3 / SCORE2 / WHO-ISH chart) once lipids and glucose are known.\n\n**(b) Management**\n1. **Is it an emergency?**\n   - Headache with BP 180/110: check for confusion, seizure, focal signs, papilloedema/haemorrhages, chest pain, pulmonary oedema, renal failure.\n   - If present → **hypertensive emergency**: admit and give IV labetalol/GTN; reduce MAP by 20–25% over hours (ESC/ESH 2018).\n2. **If no acute TOD (urgency/severe hypertension)**: start oral therapy and reduce over days to weeks. Follow up closely.\n3. **Lifestyle**: salt <5 g/day, weight loss, exercise, stop tobacco, limit alcohol.\n4. **Drugs**:\n   - NICE (age ≥50, non-diabetic): CCB first if ≥55 y, ACEi/ARB if <55 y.\n   - ESC 2024: start with a two-drug single-pill combination, e.g. amlodipine 5 mg + losartan 50 mg.\n   - Step up to A+C+D, then spironolactone (BNF doses).\n5. **Statin** if 10-year CVD risk is high; treat diabetes; aspirin only for established CVD.\n6. **Targets**: NICE <140/90 (<135/85 home); ESC systolic 120–129 if tolerated. Review monthly until controlled, then every 3–6 months."
+  },
+  {
+   "id": "saq16",
+   "past": 16,
+   "q": "A 30-year-old male with no family history of hypertension presented with BP 200/110 mmHg. (a) What could be the secondary causes? (b) How will you plan to investigate him?",
+   "marks": 10,
+   "points": [
+    {
+     "t": "Recognise high likelihood of secondary cause (young, severe, no family history)",
+     "m": 1,
+     "must": true
+    },
+    {
+     "t": "Lists renal, renovascular, endocrine, coarctation, drug causes",
+     "m": 3,
+     "must": true
+    },
+    {
+     "t": "Immediate: fundoscopy, ECG, urine, creatinine/electrolytes to look for emergency/TOD",
+     "m": 2,
+     "must": true
+    },
+    {
+     "t": "Baseline tests (glucose, lipids, echo)",
+     "m": 1.5,
+     "must": true
+    },
+    {
+     "t": "Targeted: renal USG/Doppler/CTA, ARR, metanephrines, cortisol tests, echo/CTA for coarctation",
+     "m": 2.5,
+     "must": true
+    }
+   ],
+   "model": "**(a) Secondary causes.** Young age, very high BP and no family history make secondary hypertension likely.\n1. **Renal parenchymal disease**: chronic glomerulonephritis, diabetic nephropathy, adult polycystic kidney disease, chronic pyelonephritis/reflux nephropathy.\n2. **Renovascular disease**: fibromuscular dysplasia (young women), atherosclerotic renal artery stenosis (older, arteriopaths), Takayasu arteritis.\n3. **Endocrine**: primary hyperaldosteronism (Conn's adenoma or bilateral adrenal hyperplasia), phaeochromocytoma, Cushing's syndrome, acromegaly, thyroid disease, primary hyperparathyroidism.\n4. **Coarctation of the aorta**.\n5. **Drugs/toxins**: combined oral contraceptive, NSAIDs, corticosteroids, sympathomimetics (decongestants, amphetamine, cocaine), liquorice, ciclosporin/tacrolimus, erythropoietin, alcohol excess.\n- Others: obstructive sleep apnoea, pregnancy (pre-eclampsia), congenital adrenal hyperplasia.\n\n**(b) Investigation plan**\n1. **Urgent: is this an emergency?**\n   - Fundoscopy (grade III/IV = malignant hypertension).\n   - ECG, troponin if chest pain.\n   - Urine dipstick, creatinine/electrolytes (AKI, hypokalaemia); CT brain if neurological signs.\n2. **Baseline**: urine RME and ACR, eGFR, electrolytes, glucose/HbA1c, lipids, ECG, echo.\n\n**Targeted tests for a secondary cause**\n| Suspected cause | Test (expected finding) |\n|---|---|\n| Renal parenchymal | Urine RME (haematuria, proteinuria, casts), ACR, creatinine, renal USG (small kidneys / cysts) |\n| Renal artery stenosis / FMD / Takayasu | Renal Doppler USG, CT or MR angiography (stenosis; \"string of beads\" in FMD); kidney size asymmetry |\n| Primary aldosteronism | Serum K+ (low/normal), **aldosterone:renin ratio** (high); confirmatory test; adrenal CT |\n| Phaeochromocytoma | **Plasma free or 24-h urine metanephrines** (raised); then adrenal CT/MRI |\n| Cushing's | Overnight 1 mg dexamethasone suppression test (failure to suppress) or 24-h urinary free cortisol |\n| Coarctation | CXR (rib notching, \"3\" sign), echo, CT/MR angiography |\n| Thyroid / parathyroid / acromegaly | TSH, calcium, IGF-1 |\n| OSA | Sleep study (polysomnography) |"
+  }
+ ],
+ "mcq": [
+  {
+   "id": "m1",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MD",
+    "USMLE"
+   ],
+   "stem": "A 28-year-old woman has BP 170/105 mmHg on several visits. She takes no drugs. Serum K+ is 2.9 mmol/L and bicarbonate 32 mmol/L. What is the most appropriate initial investigation?",
+   "opts": [
+    {
+     "t": "Plasma aldosterone:renin ratio",
+     "ok": true,
+     "why": "Correct. Hypertension with spontaneous hypokalaemia and metabolic alkalosis suggests primary aldosteronism. The ARR is the screening test (correct K+ first)."
+    },
+    {
+     "t": "Plasma free metanephrines",
+     "ok": false,
+     "why": "For suspected phaeochromocytoma (episodic headache, palpitation, sweating); hypokalaemic alkalosis is not typical."
+    },
+    {
+     "t": "Renal artery Doppler ultrasound",
+     "ok": false,
+     "why": "Renovascular disease can cause secondary aldosteronism with hypokalaemia, but renin would be high. Biochemistry (ARR) comes first."
+    },
+    {
+     "t": "Overnight 1 mg dexamethasone suppression test",
+     "ok": false,
+     "why": "Screens for Cushing's syndrome; no Cushingoid features are described."
+    },
+    {
+     "t": "CT scan of the adrenal glands",
+     "ok": false,
+     "why": "Imaging comes after biochemical confirmation; incidental adrenal adenomas are common and would mislead."
+    }
+   ],
+   "flip": "If she had episodic headache, palpitations and sweating with normal K+, plasma free metanephrines would be first."
+  },
+  {
+   "id": "m2",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MRCP",
+    "MD"
+   ],
+   "stem": "A 60-year-old man with type 2 diabetes and urine ACR 35 mg/mmol has a confirmed BP of 158/96 mmHg. Which is the most appropriate first-line antihypertensive?",
+   "opts": [
+    {
+     "t": "Losartan (or another ACEi/ARB)",
+     "ok": true,
+     "why": "Correct. In diabetes, especially with albuminuria, ACEi/ARB are first line at any age (NICE NG136). They reduce albuminuria and slow CKD progression."
+    },
+    {
+     "t": "Amlodipine",
+     "ok": false,
+     "why": "CCB is first line for age ≥55 without diabetes (NICE). Here diabetes with albuminuria takes precedence."
+    },
+    {
+     "t": "Bisoprolol",
+     "ok": false,
+     "why": "β-blockers are not first line for uncomplicated hypertension. Use them for compelling indications (angina, post-MI, HFrEF)."
+    },
+    {
+     "t": "Hydrochlorothiazide",
+     "ok": false,
+     "why": "A thiazide is a step-2 agent here and worsens glycaemia and urate. It is not the best first choice with albuminuria."
+    },
+    {
+     "t": "Prazosin",
+     "ok": false,
+     "why": "α-blockers are reserved for resistant hypertension or BPH."
+    }
+   ],
+   "flip": "If the patient were a pregnant woman, ACEi/ARB would be contraindicated and labetalol would be first line."
+  },
+  {
+   "id": "m3",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "FCPS1",
+    "MD"
+   ],
+   "stem": "On fundoscopy of a hypertensive patient, which finding defines grade IV (Keith–Wagener–Barker) hypertensive retinopathy?",
+   "opts": [
+    {
+     "t": "Silver-wiring of arterioles",
+     "ok": false,
+     "why": "Grade I: thickened arteriolar wall with increased light reflex."
+    },
+    {
+     "t": "Arteriovenous nipping",
+     "ok": false,
+     "why": "Grade II."
+    },
+    {
+     "t": "Cotton-wool spots",
+     "ok": false,
+     "why": "Grade III (retinal nerve fibre layer infarcts)."
+    },
+    {
+     "t": "Flame-shaped haemorrhages",
+     "ok": false,
+     "why": "Grade III."
+    },
+    {
+     "t": "Papilloedema",
+     "ok": true,
+     "why": "Correct. Optic disc swelling defines grade IV and indicates malignant (accelerated) hypertension."
+    }
+   ],
+   "flip": "If asked which grade first shows haemorrhages and exudates, the answer is grade III."
+  },
+  {
+   "id": "m4",
+   "type": "SBA",
+   "exam": [
+    "FINAL",
+    "MRCP",
+    "USMLE"
+   ],
+   "stem": "A 52-year-old man with BP 230/130 mmHg is confused and has papilloedema. CT brain is normal. What is the appropriate initial BP goal?",
+   "opts": [
+    {
+     "t": "Lower mean arterial pressure by about 20–25%",
+     "ok": true,
+     "why": "Correct. In hypertensive encephalopathy, lower MAP by 20–25% promptly with IV titratable agents (e.g. labetalol). Further reduction is gradual, to avoid cerebral hypoperfusion (ESC/ESH 2018)."
+    },
+    {
+     "t": "Normalise BP to <130/80 within one hour",
+     "ok": false,
+     "why": "A rapid fall to normal risks cerebral, coronary and renal ischaemia because autoregulation is shifted."
+    },
+    {
+     "t": "Lower SBP to <120 mmHg within minutes",
+     "ok": false,
+     "why": "That aggressive target is only for acute aortic dissection (with HR <60)."
+    },
+    {
+     "t": "Sublingual nifedipine 10 mg stat",
+     "ok": false,
+     "why": "Unpredictable, precipitous fall; not recommended."
+    },
+    {
+     "t": "Start oral amlodipine and discharge",
+     "ok": false,
+     "why": "This is an emergency with acute TOD; it needs admission and IV therapy."
+    }
+   ],
+   "flip": "If he had tearing chest pain radiating to the back (aortic dissection), the target would be SBP <120 mmHg and HR <60 immediately."
+  },
+  {
+   "id": "m5",
+   "type": "SBA",
+   "exam": [
+    "MRCP",
+    "FINAL"
+   ],
+   "stem": "A 58-year-old man's ABPM average is 152/94 mmHg despite ramipril 10 mg, amlodipine 10 mg and indapamide 2.5 mg, with confirmed adherence. K+ is 3.9 mmol/L. Per NICE NG136, what is the next step?",
+   "opts": [
+    {
+     "t": "Add spironolactone 25 mg daily",
+     "ok": true,
+     "why": "Correct. Resistant hypertension with K+ ≤4.5 mmol/L: add low-dose spironolactone and monitor K+ and renal function."
+    },
+    {
+     "t": "Add losartan",
+     "ok": false,
+     "why": "Dual RAS blockade (ACEi + ARB) is not recommended: it raises the risk of hyperkalaemia and AKI without benefit."
+    },
+    {
+     "t": "Add bisoprolol",
+     "ok": false,
+     "why": "NICE chooses an α- or β-blocker when K+ is >4.5 mmol/L."
+    },
+    {
+     "t": "Increase amlodipine to 20 mg",
+     "ok": false,
+     "why": "10 mg is the licensed maximum."
+    },
+    {
+     "t": "Add furosemide",
+     "ok": false,
+     "why": "Loop diuretics are not standard step-4 agents unless there is CKD/fluid overload."
+    }
+   ],
+   "flip": "If K+ were 4.8 mmol/L, an α-blocker (e.g. doxazosin) or β-blocker would be added instead."
+  },
+  {
+   "id": "m6",
+   "type": "MTF",
+   "exam": [
+    "FINAL",
+    "FCPS1"
+   ],
+   "stem": "Recognised causes of secondary hypertension in a young adult include:",
+   "items": [
+    {
+     "t": "Coarctation of the aorta",
+     "ok": true,
+     "why": "Upper-limb hypertension with radio-femoral delay."
+    },
+    {
+     "t": "Fibromuscular dysplasia",
+     "ok": true,
+     "why": "Renovascular cause, typically in young women."
+    },
+    {
+     "t": "Addison's disease",
+     "ok": false,
+     "why": "Adrenal insufficiency causes hypotension, not hypertension."
+    },
+    {
+     "t": "Primary hyperaldosteronism",
+     "ok": true,
+     "why": "The commonest endocrine cause; may have hypokalaemia."
+    },
+    {
+     "t": "Diabetes insipidus",
+     "ok": false,
+     "why": "Causes polyuria and dehydration; it does not cause hypertension."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "type": "MTF",
+   "exam": [
+    "FINAL",
+    "MD",
+    "MRCP"
+   ],
+   "stem": "The following drug–condition pairs should be avoided:",
+   "items": [
+    {
+     "t": "ACE inhibitor in pregnancy",
+     "ok": true,
+     "why": "Teratogenic (fetal renal damage, oligohydramnios); use labetalol, nifedipine or methyldopa."
+    },
+    {
+     "t": "Non-selective β-blocker in asthma",
+     "ok": true,
+     "why": "Risk of bronchospasm."
+    },
+    {
+     "t": "Amlodipine in diabetes",
+     "ok": false,
+     "why": "CCBs are metabolically neutral and safe in diabetes."
+    },
+    {
+     "t": "Thiazide diuretic in gout",
+     "ok": true,
+     "why": "Thiazides raise urate and can precipitate gout."
+    },
+    {
+     "t": "α-blocker in benign prostatic hyperplasia",
+     "ok": false,
+     "why": "α-blockers relieve BPH symptoms; a useful add-on in this case."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "type": "MTF",
+   "exam": [
+    "FINAL",
+    "MRCP"
+   ],
+   "stem": "Regarding BP measurement and diagnosis (NICE NG136):",
+   "items": [
+    {
+     "t": "ABPM daytime average ≥135/85 mmHg confirms hypertension",
+     "ok": true,
+     "why": "This is the out-of-office confirmation threshold for stage 1."
+    },
+    {
+     "t": "A cuff that is too small overestimates BP",
+     "ok": true,
+     "why": "An undersized bladder needs more pressure to occlude the artery, giving falsely high readings."
+    },
+    {
+     "t": "If the two arms differ by >15 mmHg, use the arm with the lower reading",
+     "ok": false,
+     "why": "Use the arm with the **higher** reading for subsequent measurements."
+    },
+    {
+     "t": "White-coat hypertension means raised clinic BP with normal ambulatory BP",
+     "ok": true,
+     "why": "This is the definition; it is why ABPM/HBPM confirmation is needed."
+    },
+    {
+     "t": "Smoking or caffeine just before measurement does not affect the reading",
+     "ok": false,
+     "why": "Both acutely raise BP; the patient should avoid them for about 30 min before."
+    }
+   ]
+  }
+ ],
+ "viva": [
+  {
+   "id": "v1",
+   "lvl": 1,
+   "q": "Define hypertension. How is it classified?",
+   "pts": [
+    {
+     "t": "Clinic BP ≥140/90 confirmed by ABPM/HBPM ≥135/85 (NICE)",
+     "must": true
+    },
+    {
+     "t": "Stages 1, 2 and severe (NICE) or grades; primary vs secondary",
+     "must": true
+    },
+    {
+     "t": "ESC 2024 'elevated BP' 120–139/70–89; ACC/AHA uses ≥130/80",
+     "must": false
+    }
+   ],
+   "if_missed": "What BP level on ambulatory monitoring confirms the diagnosis?"
+  },
+  {
+   "id": "v2",
+   "lvl": 1,
+   "q": "How do you measure blood pressure correctly?",
+   "pts": [
+    {
+     "t": "Rested, seated 5 min, arm supported at heart level, correct cuff size",
+     "must": true
+    },
+    {
+     "t": "Both arms at first visit; use the higher arm; ≥2 readings",
+     "must": true
+    },
+    {
+     "t": "Standing BP in elderly/diabetics",
+     "must": false
+    }
+   ],
+   "if_missed": "What happens to the reading if the cuff is too small?"
+  },
+  {
+   "id": "v3",
+   "lvl": 2,
+   "q": "What are the causes of secondary hypertension?",
+   "pts": [
+    {
+     "t": "Renal parenchymal (commonest)",
+     "must": true
+    },
+    {
+     "t": "Renovascular: atherosclerotic RAS, FMD, Takayasu",
+     "must": true
+    },
+    {
+     "t": "Endocrine: Conn's, phaeochromocytoma, Cushing's, acromegaly, thyroid",
+     "must": true
+    },
+    {
+     "t": "Coarctation, drugs (OCP, NSAIDs, steroids), OSA, pregnancy",
+     "must": true
+    }
+   ],
+   "if_missed": "Which is the commonest endocrine cause?"
+  },
+  {
+   "id": "v4",
+   "lvl": 2,
+   "q": "When will you suspect secondary hypertension? What will you look for at the bedside?",
+   "pts": [
+    {
+     "t": "Age <40, severe/resistant/abrupt onset, hypokalaemia, abnormal urine/renal function, no family history",
+     "must": true
+    },
+    {
+     "t": "Radio-femoral delay, renal bruit, palpable kidneys, Cushingoid features, unequal pulses",
+     "must": true
+    }
+   ],
+   "if_missed": "How do you check for coarctation in this patient?"
+  },
+  {
+   "id": "v5",
+   "lvl": 3,
+   "q": "How do you evaluate target organ damage? Grade the retinopathy.",
+   "pts": [
+    {
+     "t": "Heart (LVH, HF), brain (stroke), eye (fundus), kidney (ACR/eGFR), vessels (pulses, bruits, AAA)",
+     "must": true
+    },
+    {
+     "t": "Grades: I narrowing, II AV nipping, III haemorrhages/exudates/cotton-wool spots, IV papilloedema",
+     "must": true
+    }
+   ],
+   "if_missed": "What does papilloedema in a hypertensive tell you?"
+  },
+  {
+   "id": "v6",
+   "lvl": 3,
+   "q": "What baseline investigations will you do for every new hypertensive?",
+   "pts": [
+    {
+     "t": "Urine dipstick + ACR; creatinine/eGFR, electrolytes",
+     "must": true
+    },
+    {
+     "t": "HbA1c/glucose, lipids, ECG, fundoscopy",
+     "must": true
+    },
+    {
+     "t": "CVD risk score; echo if LVH suspected",
+     "must": false
+    }
+   ],
+   "if_missed": "Which ECG criteria do you use for LVH?"
+  },
+  {
+   "id": "v7",
+   "lvl": 3,
+   "q": "What are the features of pulmonary hypertension? (from the mitral stenosis long case)",
+   "pts": [
+    {
+     "t": "Mean PA pressure >20 mmHg at rest (ESC/ERS 2022)",
+     "must": true
+    },
+    {
+     "t": "Left parasternal heave, palpable/loud P2, prominent a wave, Graham Steell murmur, TR",
+     "must": true
+    },
+    {
+     "t": "ECG RVH/right axis/P pulmonale; CXR prominent pulmonary conus with pruning",
+     "must": false
+    }
+   ],
+   "if_missed": "Why did you say this mitral stenosis patient has pulmonary hypertension?"
+  },
+  {
+   "id": "v8",
+   "lvl": 4,
+   "q": "How will you choose an antihypertensive for a given patient?",
+   "pts": [
+    {
+     "t": "Age/ethnicity rule (NICE): ACEi/ARB <55 or diabetic; CCB ≥55 or Black",
+     "must": true
+    },
+    {
+     "t": "Compelling indications/contraindications (DM, HF, IHD, asthma, gout, pregnancy, RAS)",
+     "must": true
+    },
+    {
+     "t": "ESC: start with a single-pill two-drug combination; avoid ACEi + ARB",
+     "must": false
+    }
+   ],
+   "if_missed": "Which drug would you give a 25-year-old woman planning pregnancy?"
+  },
+  {
+   "id": "v9",
+   "lvl": 4,
+   "q": "What is a hypertensive emergency and how fast will you lower the BP?",
+   "pts": [
+    {
+     "t": "Severe BP with acute TOD (encephalopathy, LVF, ACS, dissection, AKI, malignant HTN, eclampsia)",
+     "must": true
+    },
+    {
+     "t": "IV titratable drugs; MAP fall 20–25% over hours, but dissection SBP <120 and pulmonary oedema/ACS SBP <140 at once",
+     "must": true
+    },
+    {
+     "t": "Avoid sublingual nifedipine",
+     "must": false
+    }
+   ],
+   "if_missed": "Why is rapid normalisation dangerous?"
+  },
+  {
+   "id": "v10",
+   "lvl": 5,
+   "q": "Should we aim for systolic BP below 130 in everyone? What is the place of renal denervation?",
+   "pts": [
+    {
+     "t": "ESC 2024 targets 120–129 systolic if tolerated (supported by SPRINT-type trials); NICE keeps <140/90 for <80 y",
+     "must": true
+    },
+    {
+     "t": "Individualise: frailty, orthostatic hypotension, very old → as low as reasonably achievable",
+     "must": true
+    },
+    {
+     "t": "Renal denervation: an option for resistant hypertension in selected patients at experienced centres (ESC 2024); not routine",
+     "must": false
+    }
+   ],
+   "if_missed": "What are the risks of an intensive target in an 85-year-old?"
+  }
+ ],
+ "cards": [
+  {
+   "f": "NICE confirmation of hypertension",
+   "b": "Clinic ≥140/90 and ABPM/HBPM average ≥135/85 mmHg"
+  },
+  {
+   "f": "NICE stage 2 hypertension",
+   "b": "Clinic 160/100 to 179/119; ABPM/HBPM ≥150/95"
+  },
+  {
+   "f": "ESC 2024 'elevated BP'",
+   "b": "Office 120–139/70–89 mmHg"
+  },
+  {
+   "f": "Commonest cause of secondary hypertension",
+   "b": "Renal parenchymal disease"
+  },
+  {
+   "f": "Commonest endocrine cause of hypertension",
+   "b": "Primary aldosteronism"
+  },
+  {
+   "f": "Screening test for primary aldosteronism",
+   "b": "Aldosterone:renin ratio (correct K+ first)"
+  },
+  {
+   "f": "Screening test for phaeochromocytoma",
+   "b": "Plasma free or 24-h urine fractionated metanephrines"
+  },
+  {
+   "f": "Pre-op drug order in phaeochromocytoma",
+   "b": "α-blocker (phenoxybenzamine) first, then β-blocker"
+  },
+  {
+   "f": "Radio-femoral delay + rib notching",
+   "b": "Coarctation of the aorta"
+  },
+  {
+   "f": "Grade IV hypertensive retinopathy",
+   "b": "Papilloedema (malignant hypertension)"
+  },
+  {
+   "f": "Sokolow–Lyon LVH criterion",
+   "b": "S(V1) + R(V5/V6) >35 mm"
+  },
+  {
+   "f": "NICE step 1 drug: age <55 or T2DM",
+   "b": "ACEi or ARB"
+  },
+  {
+   "f": "NICE step 1 drug: age ≥55 or Black African/Caribbean",
+   "b": "Calcium-channel blocker"
+  },
+  {
+   "f": "NICE step 4 if K+ ≤4.5 mmol/L",
+   "b": "Add low-dose spironolactone (25 mg)"
+  },
+  {
+   "f": "First-line antihypertensive in pregnancy (NICE NG133)",
+   "b": "Labetalol (then nifedipine MR, methyldopa)"
+  },
+  {
+   "f": "BP target in aortic dissection",
+   "b": "SBP <120 mmHg and HR <60 immediately"
+  },
+  {
+   "f": "BP target in hypertensive acute pulmonary oedema",
+   "b": "SBP <140 mmHg immediately (IV nitrate + loop diuretic)"
+  },
+  {
+   "f": "Pulmonary hypertension definition (ESC/ERS 2022)",
+   "b": "Mean PA pressure >20 mmHg at rest on right heart catheterisation"
+  },
+  {
+   "f": "Which combination is never used in hypertension?",
+   "b": "ACE inhibitor + ARB (dual RAS blockade)"
+  }
+ ],
+ "images": [
+  {
+   "slot": 1,
+   "route": "real",
+   "shows": "Fundus photographs of hypertensive retinopathy: AV nipping, flame haemorrhages, cotton-wool spots, papilloedema (grade III–IV)",
+   "prompt": "Open-licensed fundus photographs (Wikimedia Commons / Radiopaedia / EyeRounds under its licence). Prefer a pair: grade III and grade IV. Record licence and attribution.",
+   "check": "Davidson's 24e p. ?"
+  },
+  {
+   "slot": 2,
+   "route": "real",
+   "shows": "12-lead ECG with LVH by Sokolow–Lyon voltage and lateral strain pattern",
+   "prompt": "Open-licensed ECG (LITFL under its licence terms or Wikimedia Commons). Record licence.",
+   "check": "Davidson's 24e p. ?"
+  },
+  {
+   "slot": 3,
+   "route": "real",
+   "shows": "Chest X-ray of coarctation of the aorta showing inferior rib notching and the '3' sign",
+   "prompt": "Open-licensed CXR from Radiopaedia/Wikimedia Commons. Record licence and attribution.",
+   "check": "Davidson's 24e p. ?"
+  },
+  {
+   "slot": 4,
+   "route": "svg",
+   "shows": "Mind-map of secondary hypertension: Renal (parenchymal, renovascular), Endocrine (Conn's, phaeo, Cushing's, acromegaly, thyroid, PTH), Vascular (coarctation, Takayasu), Drugs, Other (OSA, pregnancy); with one bedside clue and one screening test per cause",
+   "prompt": "Radial mind-map with central node 'Secondary HTN', five coloured branches, each leaf showing clue + test.",
+   "check": "Davidson's 24e p. ?; ESC Guidelines for the management of elevated BP and hypertension 2024 p. ?"
+  },
+  {
+   "slot": 5,
+   "route": "svg",
+   "shows": "Drug algorithm side by side: NICE NG136 steps 1–4 (A/C → A+C or A+D → A+C+D → spironolactone if K+ ≤4.5) and ESC 2024 (single-pill dual → triple → spironolactone), with compelling-indication sidebar",
+   "prompt": "Two parallel vertical ladders with matching step colours; sidebar table of comorbidity → preferred drug.",
+   "check": "NICE NG136 Hypertension in adults (2019, updated 2023); ESC Guidelines for the management of elevated BP and hypertension 2024 p. ?"
+  },
+  {
+   "slot": 6,
+   "route": "flow",
+   "shows": "Correct seated BP measurement technique",
+   "prompt": "Clean, realistic medical illustration of a South Asian adult patient seated in a chair with back supported, feet flat on the floor, legs uncrossed, bare upper arm resting on a table at heart level, an upper-arm BP cuff correctly placed; a doctor in a white coat beside them; calm clinic room, soft daylight. No text, no labels, no numbers, no letters, no display digits anywhere in the image.",
+   "check": "NICE NG136 Hypertension in adults (2019, updated 2023)"
+  }
+ ]
+}
