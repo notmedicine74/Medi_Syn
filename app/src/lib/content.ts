@@ -33,3 +33,18 @@ export const LENSES = [
 ] as const
 
 export function yearOf(y: string): number { const m = y.match(/(\d{4})/); return m ? +m[1] : 0 }
+
+export interface NotesLib { id: string; title: string; exam: string; credit: string; subjects: { slug: string; name: string; topics: { n: number; title: string }[] }[] }
+export interface NotesSubject { subject: string; topics: { n: number; title: string; md: string }[] }
+let notesIdx: Promise<NotesLib[]> | null = null
+const notesSub = new Map<string, Promise<NotesSubject | null>>()
+export function loadNotesIndex(): Promise<NotesLib[]> {
+  if (!notesIdx) notesIdx = fetch('./packs/notes/index.json').then(r => (r.ok ? r.json() : [])).catch(() => [])
+  return notesIdx
+}
+export function loadNotesSubject(src: string, slug: string): Promise<NotesSubject | null> {
+  const k = `${src}/${slug}`
+  if (!notesSub.has(k)) notesSub.set(k, fetch(`./packs/notes/${src}/${slug}.json`).then(r => (r.ok ? r.json() : null)).catch(() => null))
+  return notesSub.get(k)!
+}
+export const EXAM_LABEL: Record<string, string> = { FINAL: 'Final Prof', FCPS1: 'FCPS Part-I', MD: 'MD Part-1', MRCP1: 'MRCP Part 1', MRCP2: 'MRCP Part 2', USMLE: 'USMLE' }

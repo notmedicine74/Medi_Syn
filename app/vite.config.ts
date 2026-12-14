@@ -25,7 +25,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json}'],
-        globIgnores: ['**/*.woff'],
+        globIgnores: ['**/*.woff', 'packs/notes/**/img/**'],
+        runtimeCaching: [{ urlPattern: /\/packs\/notes\/.*\/img\//, handler: 'CacheFirst', options: { cacheName: 'note-images', expiration: { maxEntries: 2000 } } }],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),

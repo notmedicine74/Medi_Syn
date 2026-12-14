@@ -47,6 +47,7 @@ export default function Library() {
     <div className="page">
       <div className="head"><div><div className="kicker">Final Prof · Medicine</div><h1 className="title">LIBRARY</h1></div>
         <span className="small muted">{list.length} of {core.topics.length}</span></div>
+      <div className="list"><Row to="/notes" tile={<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z" /><path d="M4 19V5" /></svg>} title="Notes library" sub="PashTaste 1 · MRCP Part 1 notes, more to come" /></div>
       <input className="input" placeholder="Search topics and past questions" value={q} onChange={e => setQ(e.target.value)} aria-label="Search topics" />
       <div className="seg" role="tablist" aria-label="Group by">
         <button className={view === 'system' ? 'on' : ''} onClick={() => setView('system')}>By system</button>

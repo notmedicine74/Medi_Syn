@@ -146,3 +146,14 @@ textarea.answer { width: 100%; min-height: 180px; resize: vertical; padding: 12p
 .toast { position: fixed; left: 50%; bottom: calc(var(--navh) + 20px); transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 12px; font: 500 14px/1.2 var(--ui); z-index: 50; }
 details.box > summary { cursor: pointer; list-style: none; }
 details.box > summary::-webkit-details-marker { display: none; }
+.read img { max-width: 100%; height: auto; border-radius: 10px; display: block; margin: 8px auto; background: #fff; }
+.read { overflow-wrap: break-word; }
+.read th, .read td { hyphens: auto; -webkit-hyphens: auto; }
+.notes-body .read th { font: 400 14.5px/1.45 var(--read); background: none; }
+.notes-body .read tr > th:first-child { font-weight: 700; background: var(--cream); min-width: 92px; }
+.notes-body .read table { display: block; overflow-x: auto; max-width: 100%; }
+.read blockquote { margin: 0; padding: 0; }
+.read h2 { font-size: 19px; color: var(--plum); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 16px; }
+.read h2:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+.read h3 { font-size: 16.5px; color: var(--rose); }
+.read sub, .read sup { line-height: 0; }

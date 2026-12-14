@@ -15,6 +15,7 @@ import Cards from './pages/Cards'
 import More from './pages/More'
 import Search from './pages/Search'
 import Exam from './pages/Exam'
+import { NotesHome, NotesSubjectPage, NotesReader } from './pages/Notes'
 
 function ScrollTop() {
   const { pathname } = useLocation()
@@ -39,6 +40,9 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/more" element={<More />} />
           <Route path="/search" element={<Search />} />
           <Route path="/exam" element={<Exam />} />
+          <Route path="/notes" element={<NotesHome />} />
+          <Route path="/notes/:src/:slug" element={<NotesSubjectPage />} />
+          <Route path="/notes/:src/:slug/:n" element={<NotesReader />} />
         </Routes>
       </div>
       <Nav />

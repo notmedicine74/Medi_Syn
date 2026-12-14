@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import MiniSearch from 'minisearch'
 import { useCore } from '../lib/hooks'
+import { loadNotesIndex } from '../lib/content'
 import { Back } from '../components/ui'
 
 interface Doc { id: string; kind: string; title: string; text: string; to: string }
@@ -19,6 +20,11 @@ export default function Search() {
     }
     for (const s of core.cases) for (const c of s.cases) c.sec.forEach((sec, si) => sec.items.forEach((it, ii) =>
       docs.push({ id: `c:${c.id}:${si}:${ii}`, kind: 'Case question', title: c.t, text: it.q, to: `/case/${c.id}` })))
+    loadNotesIndex().then(libs => {
+      const extra: Doc[] = []
+      for (const l of libs) for (const s of l.subjects) for (const x of s.topics) extra.push({ id: `n:${l.id}:${s.slug}:${x.n}`, kind: l.title, title: x.title, text: s.name, to: `/notes/${l.id}/${s.slug}/${x.n}` })
+      m.addAll(extra); setMs(null); setMs(m)
+    })
     const m = new MiniSearch<Doc>({ fields: ['title', 'text'], storeFields: ['kind', 'title', 'text', 'to'], searchOptions: { prefix: true, fuzzy: 0.2, boost: { title: 2 } } })
     m.addAll(docs); setMs(m)
   }, [core])

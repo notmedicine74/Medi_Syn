@@ -85,5 +85,54 @@ const tOnly = {};
 for (const [id, list] of Object.entries(teachers)) if (!authored[id]) tOnly[id] = list;
 fs.writeFileSync(path.join(OUT, 'teachers.json'), JSON.stringify(tOnly));
 
+
+// ---------- notes libraries (content/notes/<source>/meta.json + <subject>.md + img/) ----------
+const nDir = C('notes');
+const notesIndex = [];
+const cleanMd = md => {
+  let lines = md.split('\n').filter(l => !/^#{1,6}\s*$/.test(l));
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    const m = lines[i].match(/^(#{1,6})\s/);
+    if (m) { // drop a heading with no content before the next heading of the same or higher level
+      let j = i + 1; while (j < lines.length && !lines[j].trim()) j++;
+      const n = j < lines.length && lines[j].match(/^(#{1,6})\s/);
+      if (n && n[1].length <= m[1].length) continue;
+    }
+    out.push(lines[i]);
+  }
+  return out.join('\n').replace(/\\<(https?:\/\/[^\s>\\]+)\\?>/g, '$1').replace(/\n{3,}/g, '\n\n').trim();
+};
+for (const src of fs.existsSync(nDir) ? fs.readdirSync(nDir) : []) {
+  const metaP = path.join(nDir, src, 'meta.json'); if (!fs.existsSync(metaP)) continue;
+  const meta = JSON.parse(fs.readFileSync(metaP, 'utf8'));
+  const outDir = path.join(OUT, 'notes', src); fs.mkdirSync(outDir, { recursive: true });
+  const subs = [];
+  for (const s of meta.subjects) {
+    const raw = fs.readFileSync(path.join(nDir, src, s.file), 'utf8').replaceAll('@IMG@', `./packs/notes/${src}/img/${s.slug}`);
+    const parts = raw.split(/<!--\s*Tab\s*\d+\s*-->/).map(x => x.trim()).filter(Boolean);
+    const seen = new Set(), titles = {};
+    const topics = [];
+    for (const part of parts) {
+      const m = part.match(/^#\s+(.+)$/m);
+      let title = m ? m[1].trim() : `Topic ${topics.length + 1}`;
+      const md = cleanMd(m ? part.replace(m[0], '') : part);
+      if (seen.has(title + '\u0000' + md)) continue; // identical duplicate tab
+      seen.add(title + '\u0000' + md);
+      titles[title] = (titles[title] || 0) + 1;
+      if (titles[title] > 1) title = `${title} (${titles[title]})`;
+      topics.push({ n: topics.length + 1, title, md });
+    }
+    fs.writeFileSync(path.join(outDir, `${s.slug}.json`), JSON.stringify({ subject: s.name, topics }));
+    subs.push({ slug: s.slug, name: s.name, topics: topics.map(x => ({ n: x.n, title: x.title })) });
+    const imgSrc = path.join(nDir, src, 'img', s.slug);
+    if (fs.existsSync(imgSrc)) fs.cpSync(imgSrc, path.join(outDir, 'img', s.slug), { recursive: true });
+  }
+  notesIndex.push({ id: meta.id, title: meta.title, exam: meta.exam, credit: meta.credit, subjects: subs });
+}
+fs.mkdirSync(path.join(OUT, 'notes'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'notes', 'index.json'), JSON.stringify(notesIndex));
+console.log(`notes libraries ${notesIndex.length} · topics ${notesIndex.reduce((a, l) => a + l.subjects.reduce((b, s) => b + s.topics.length, 0), 0)}`);
+
 console.log(`topics ${topics.length} · authored ${Object.keys(authored).length} · teacher files ${Object.values(teachers).flat().length} · case systems ${cases.length}`);
 if (errors.length) { console.error('ERRORS:\n' + errors.join('\n')); process.exitCode = 1; }

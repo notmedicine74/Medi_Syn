@@ -1,0 +1,33 @@
+{
+ "id": "pashtaste1",
+ "title": "PashTaste 1 \u00b7 Notes",
+ "exam": "MRCP1",
+ "credit": "Source: PashTaste 1 \u00b7 used with permission",
+ "subjects": [
+  {
+   "slug": "cardiology",
+   "name": "Cardiology",
+   "file": "cardiology.md"
+  },
+  {
+   "slug": "cell-molecular-and-membrane-biology",
+   "name": "Cell-Molecular and Membrane Biology",
+   "file": "cell-molecular-and-membrane-biology.md"
+  },
+  {
+   "slug": "clinical-biochemistry-and-metabolism",
+   "name": "Clinical Biochemistry and Metabolism",
+   "file": "clinical-biochemistry-and-metabolism.md"
+  },
+  {
+   "slug": "clinical-pharmacology-and-therapeutics",
+   "name": "Clinical Pharmacology and Therapeutics",
+   "file": "clinical-pharmacology-and-therapeutics.md"
+  },
+  {
+   "slug": "clinical-physiology",
+   "name": "Clinical Physiology",
+   "file": "clinical-physiology.md"
+  }
+ ]
+}
