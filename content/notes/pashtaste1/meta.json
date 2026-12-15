@@ -68,6 +68,11 @@
    "slug": "medical-ophthalmology",
    "name": "Medical Ophthalmology",
    "file": "medical-ophthalmology.md"
+  },
+  {
+   "slug": "neurology",
+   "name": "Neurology",
+   "file": "neurology.md"
   }
  ]
 }
