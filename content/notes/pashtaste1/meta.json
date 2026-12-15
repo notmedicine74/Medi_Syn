@@ -73,6 +73,21 @@
    "slug": "neurology",
    "name": "Neurology",
    "file": "neurology.md"
+  },
+  {
+   "slug": "oncology",
+   "name": "Oncology",
+   "file": "oncology.md"
+  },
+  {
+   "slug": "palliative-medicine-and-end-of-life-care",
+   "name": "Palliative Medicine and End of Life Care",
+   "file": "palliative-medicine-and-end-of-life-care.md"
+  },
+  {
+   "slug": "psychiatry",
+   "name": "Psychiatry",
+   "file": "psychiatry.md"
   }
  ]
 }
