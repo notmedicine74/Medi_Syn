@@ -52,9 +52,11 @@ export default function Today() {
   const readSet = new Set(reads.map(r => r.id))
   let nextNote: { to: string; title: string; lib: string } | null = null
   let notesTotal = 0, notesRead = 0
+  const libStats: Record<string, { total: number; read: number }> = {}
   for (const l of libs) for (const s of l.subjects) for (const t of s.topics) {
     notesTotal++
-    if (readSet.has(`read:${l.id}:${s.slug}:${t.n}`)) notesRead++
+    const st = (libStats[l.id] ||= { total: 0, read: 0 }); st.total++
+    if (readSet.has(`read:${l.id}:${s.slug}:${t.n}`)) { notesRead++; st.read++ }
     else if (!nextNote) nextNote = { to: `/notes/${l.id}/${s.slug}/${t.n}`, title: t.title, lib: l.title }
   }
 
@@ -134,13 +136,14 @@ export default function Today() {
         <div className="list">{weak.map(w => <Row key={w.id} to={`/topic/${w.id}`} title={core?.topics.find(t => t.id === w.id)?.name || w.id} sub={`Average ${w.pct}%`} />)}</div>
       </>}
 
-      {notesTotal > 0 && <>
-        <h2 className="sec">MRCP Part 1 notes</h2>
-        <Link to="/library/mrcp-1" className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-          <div className="stat"><span>PashTaste 1 · Notes</span><span className="muted">{notesRead} / {notesTotal}</span></div>
-          <div className="track"><i style={{ width: `${(100 * notesRead) / notesTotal}%`, background: 'var(--rose)' }} /></div>
-        </Link>
-      </>}
+      {notesTotal > 0 && libs.map(l => { const st = libStats[l.id]; if (!st) return null; const to = l.exam === 'MRCP2' ? '/library/mrcp-2' : '/library/mrcp-1'; return (
+        <div key={l.id} style={{ display: 'contents' }}>
+          <h2 className="sec">{l.exam === 'MRCP2' ? 'MRCP Part 2 notes' : 'MRCP Part 1 notes'}</h2>
+          <Link to={to} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+            <div className="stat"><span>{l.title}</span><span className="muted">{st.read} / {st.total}</span></div>
+            <div className="track"><i style={{ width: `${(100 * st.read) / st.total}%`, background: 'var(--rose)' }} /></div>
+          </Link>
+        </div>) })}
 
     </div>
   )

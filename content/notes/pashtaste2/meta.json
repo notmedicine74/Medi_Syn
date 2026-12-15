@@ -1,0 +1,13 @@
+{
+ "id": "pashtaste2",
+ "title": "PashTaste 2 \u00b7 Notes",
+ "exam": "MRCP2",
+ "credit": "Source: PashTaste 2 \u00b7 used with permission",
+ "subjects": [
+  {
+   "slug": "cardiology",
+   "name": "Cardiology",
+   "file": "cardiology.md"
+  }
+ ]
+}
