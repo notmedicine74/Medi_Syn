@@ -88,6 +88,26 @@
    "slug": "psychiatry",
    "name": "Psychiatry",
    "file": "psychiatry.md"
+  },
+  {
+   "slug": "renal-medicine",
+   "name": "Renal Medicine",
+   "file": "renal-medicine.md"
+  },
+  {
+   "slug": "respiratory-medicine",
+   "name": "Respiratory Medicine",
+   "file": "respiratory-medicine.md"
+  },
+  {
+   "slug": "rheumatology",
+   "name": "Rheumatology",
+   "file": "rheumatology.md"
+  },
+  {
+   "slug": "statistics-epidemiology-and-evidence-based-medicine",
+   "name": "Statistics, Epidemiology and Evidence-Based Medicine",
+   "file": "statistics-epidemiology-and-evidence-based-medicine.md"
   }
  ]
 }
