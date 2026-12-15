@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import { db, exportBackup, importBackup } from '../lib/db'
 import { useCore, useSetting } from '../lib/hooks'
 import { readiness } from '../lib/stats'
+import { getTheme, setTheme, type Theme } from '../lib/theme'
 import { toast } from '../components/ui'
 
 export default function More() {
@@ -11,6 +12,7 @@ export default function More() {
   const [examDate, setExamDate] = useSetting<string>('examDate', '')
   const attempts = useLiveQuery(() => db.attempts.toArray(), []) || []
   const external = useLiveQuery(() => db.external.orderBy('at').reverse().toArray(), []) || []
+  const [theme, setT] = useState<Theme>(getTheme)
   const file = useRef<HTMLInputElement>(null)
   const [bank, setBank] = useState('AMBOSS'); const [ext, setExt] = useState(''); const [extTopic, setExtTopic] = useState('')
 
@@ -57,6 +59,12 @@ export default function More() {
         <input className="input" placeholder="What you got wrong, in one line" value={ext} onChange={e => setExt(e.target.value)} />
         <button className="btn sm" onClick={addExt}>Log it</button>
         {external.slice(0, 8).map(e => <div key={e.id} className="small read" style={{ borderTop: '1px solid var(--line)', paddingTop: 6 }}><b>{e.bank}</b>{e.topicId ? ` · ${name(e.topicId)}` : ''}: {e.note}</div>)}
+      </div>
+
+      <h2 className="sec">Theme</h2>
+      <div className="themeseg" role="group" aria-label="Theme">
+        {([['rose', 'Rose', '#B54B69'], ['gold', 'Matte gold', '#D9A520']] as const).map(([k, l, c]) => (
+          <button key={k} className={theme === k ? 'on' : ''} aria-pressed={theme === k} onClick={() => { setTheme(k); setT(k) }}><i style={{ background: c }} />{l}</button>))}
       </div>
 
       <h2 className="sec">Settings and backup</h2>

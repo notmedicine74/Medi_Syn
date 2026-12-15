@@ -74,8 +74,8 @@ export default function Today() {
 
       <div className="banner">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-          <span className="kicker" style={{ color: '#fff', opacity: .9 }}>Final Prof · Medicine</span>
-          <Link to="/more" className="pill" style={{ background: 'rgba(255,255,255,.18)', color: '#fff' }}>
+          <span className="kicker" style={{ color: 'var(--on-plum)', opacity: .9 }}>Final Prof · Medicine</span>
+          <Link to="/more" className="pill" style={{ background: 'var(--glass)', color: 'var(--on-plum)' }}>
             {days == null ? 'Set exam date' : days >= 0 ? `${days} days left` : 'Exam passed'}
           </Link>
         </div>

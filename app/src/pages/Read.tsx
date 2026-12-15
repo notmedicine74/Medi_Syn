@@ -90,7 +90,7 @@ export function QaCard({ qa, hideAll, n, seePos, lookup }: { qa: QaItem; hideAll
         : hidden
         ? <button className="qa-show" onClick={() => setHid(false)}>Show answer</button>
         : <div className="qa-ans">
-          {qa.see && <p className="qa-see" style={{ color: 'var(--plum, #7b3f7b)', fontSize: '0.85em', margin: '0 0 6px' }}>{seePos ? `Same answer as Q ${seePos}` : 'Same answer as an earlier question'}</p>}
+          {qa.see && <p className="qa-see" style={{ color: 'var(--plumt)', fontSize: '0.85em', margin: '0 0 6px' }}>{seePos ? `Same answer as Q ${seePos}` : 'Same answer as an earlier question'}</p>}
           <div className="qa-ah"><span>Answer</span><button className="qa-txt" onClick={() => setHid(true)}>Hide</button></div>
           <div className={`qa-body ${long && !full ? 'clamp' : ''}`} onClick={onBody} dangerouslySetInnerHTML={{ __html: html }} />
           {open && createPortal(<SeeBox id={open.id} lookup={lookup} onClose={() => { open.host.remove(); setOpen(null) }} />, open.host)}
