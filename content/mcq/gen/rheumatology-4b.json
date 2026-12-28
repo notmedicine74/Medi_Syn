@@ -1,0 +1,401 @@
+[
+ {
+  "id": "mrcp1g-rheumatology-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteoarthritis",
+  "stem": "Regarding osteoarthritis:",
+  "items": [
+   {
+    "t": "Heberden's nodes affect the distal interphalangeal joints.",
+    "ok": true,
+    "why": "Heberden's = DIP; Bouchard's = PIP."
+   },
+   {
+    "t": "Radiographs typically show periarticular osteopenia.",
+    "ok": false,
+    "why": "Osteopenia is a feature of RA; OA shows subchondral sclerosis."
+   },
+   {
+    "t": "Loss of joint space, osteophytes, subchondral sclerosis and cysts are classic X-ray findings.",
+    "ok": true,
+    "why": "The four LOSS radiographic features."
+   },
+   {
+    "t": "NICE advises imaging is usually not needed to diagnose OA in a person aged 45 or over with typical activity-related pain and morning stiffness under 30 minutes.",
+    "ok": true,
+    "why": "NICE NG226 clinical diagnosis."
+   },
+   {
+    "t": "Intra-articular hyaluronan injections are recommended by NICE.",
+    "ok": false,
+    "why": "NICE recommends against hyaluronan injections."
+   }
+  ],
+  "flip": "OA: clinical diagnosis; LOSS on X-ray; exercise and weight loss first-line.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyalgia Rheumatica",
+  "stem": "Regarding polymyalgia rheumatica:",
+  "items": [
+   {
+    "t": "It rarely occurs before the age of 50 years.",
+    "ok": true,
+    "why": "Age over 50 is a classification criterion."
+   },
+   {
+    "t": "Creatine kinase is typically markedly raised.",
+    "ok": false,
+    "why": "CK is normal; raised CK suggests myositis."
+   },
+   {
+    "t": "A rapid response to prednisolone 15 mg daily supports the diagnosis.",
+    "ok": true,
+    "why": "Dramatic improvement within days is expected."
+   },
+   {
+    "t": "Proximal muscle weakness is the cardinal symptom.",
+    "ok": false,
+    "why": "Pain and stiffness predominate; true weakness suggests another diagnosis."
+   },
+   {
+    "t": "Patients should be asked about headache and jaw claudication.",
+    "ok": true,
+    "why": "Overlap with giant cell arteritis."
+   }
+  ],
+  "flip": "PMR: >50, girdle pain/stiffness, raised ESR/CRP, normal CK, steroid-responsive.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyositis",
+  "stem": "Regarding polymyositis:",
+  "items": [
+   {
+    "t": "Anti-Jo-1 antibodies are associated with interstitial lung disease.",
+    "ok": true,
+    "why": "Part of the antisynthetase syndrome."
+   },
+   {
+    "t": "Muscle weakness is typically distal and asymmetrical.",
+    "ok": false,
+    "why": "Symmetrical proximal weakness is typical."
+   },
+   {
+    "t": "Serum creatine kinase is usually elevated.",
+    "ok": true,
+    "why": "CK reflects muscle necrosis."
+   },
+   {
+    "t": "Muscle biopsy shows endomysial inflammation with CD8+ T cells.",
+    "ok": true,
+    "why": "Contrasts with perifascicular pattern in dermatomyositis."
+   },
+   {
+    "t": "An underlying malignancy should never be considered unless skin signs are present.",
+    "ok": false,
+    "why": "Malignancy screening is considered in inflammatory myopathy, though the association is stronger in dermatomyositis."
+   }
+  ],
+  "flip": "Polymyositis: proximal weakness, high CK, anti-Jo-1, biopsy diagnostic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Pseudogout",
+  "stem": "Regarding calcium pyrophosphate deposition (pseudogout):",
+  "items": [
+   {
+    "t": "Crystals are weakly positively birefringent under polarised light.",
+    "ok": true,
+    "why": "Rhomboid, weakly positive; urate is needle-shaped, negative."
+   },
+   {
+    "t": "The knee is the most commonly affected joint.",
+    "ok": true,
+    "why": "Knee, then wrist."
+   },
+   {
+    "t": "Haemochromatosis is a recognised cause in younger patients.",
+    "ok": true,
+    "why": "Also hyperparathyroidism and hypomagnesaemia."
+   },
+   {
+    "t": "Hypermagnesaemia predisposes to crystal deposition.",
+    "ok": false,
+    "why": "Hypomagnesaemia, not hyper, predisposes."
+   },
+   {
+    "t": "Chondrocalcinosis on X-ray excludes septic arthritis.",
+    "ok": false,
+    "why": "Infection must be excluded by aspiration and culture."
+   }
+  ],
+  "flip": "CPPD: rhomboid positively birefringent crystals; screen for metabolic causes if young.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteomyelitis",
+  "stem": "Regarding osteomyelitis:",
+  "items": [
+   {
+    "t": "Staphylococcus aureus is the most common causative organism overall.",
+    "ok": true,
+    "why": "Most common in all age groups."
+   },
+   {
+    "t": "Salmonella is a characteristic cause in sickle cell disease.",
+    "ok": true,
+    "why": "Classic association, though S. aureus remains common."
+   },
+   {
+    "t": "Plain radiographs are usually abnormal within the first 48 hours.",
+    "ok": false,
+    "why": "Changes take 10-14 days to appear."
+   },
+   {
+    "t": "MRI is the imaging modality of choice.",
+    "ok": true,
+    "why": "Most sensitive and specific."
+   },
+   {
+    "t": "In adults, haematogenous spread most commonly affects the long bone metaphysis.",
+    "ok": false,
+    "why": "In adults the vertebrae are most commonly affected; metaphysis in children."
+   }
+  ],
+  "flip": "Osteomyelitis: S. aureus; MRI best; X-ray late.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-06",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Pseudogout",
+  "stem": "A 74-year-old woman presents with a hot, swollen right knee. Joint aspirate shows rhomboid-shaped, weakly positively birefringent crystals. (a) What is the diagnosis? (b) Which investigation must still be performed on the aspirate? (c) Give two first-line treatment options.",
+  "answer": "- (a) Acute calcium pyrophosphate crystal arthritis (pseudogout)\n- (b) Gram stain and culture to exclude septic arthritis\n- (c) NSAID (with PPI) or colchicine; intra-articular corticosteroid once infection excluded",
+  "points": [
+   "CPPD / pseudogout",
+   "Gram stain and culture",
+   "NSAID or colchicine",
+   "Intra-articular steroid after excluding sepsis"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-07",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyalgia Rheumatica",
+  "stem": "A 71-year-old man has 3 weeks of bilateral shoulder and hip girdle pain with morning stiffness lasting 2 hours. ESR is 62 mm/h and CK is normal. (a) What is the most likely diagnosis? (b) What initial treatment is given? (c) Name two measures to protect against treatment-related complications.",
+  "answer": "- (a) Polymyalgia rheumatica\n- (b) Prednisolone 15 mg daily, tapering slowly\n- (c) Bone protection (calcium/vitamin D, consider bisphosphonate); steroid card / sick-day rules; PPI if GI risk",
+  "points": [
+   "PMR",
+   "Prednisolone 15 mg",
+   "Bone protection",
+   "Steroid card / sick-day advice"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-08",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyositis",
+  "stem": "A 52-year-old woman has 2 months of difficulty climbing stairs and rising from a chair, and a dry cough. CK is 4500 U/L. (a) What is the likely diagnosis? (b) Which autoantibody is most associated with her cough? (c) Which investigation confirms the diagnosis?",
+  "answer": "- (a) Polymyositis (antisynthetase syndrome)\n- (b) Anti-Jo-1 (interstitial lung disease)\n- (c) Muscle biopsy (supported by EMG and MRI)",
+  "points": [
+   "Polymyositis",
+   "Anti-Jo-1",
+   "Interstitial lung disease",
+   "Muscle biopsy"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-09",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteomyelitis",
+  "stem": "A 58-year-old man with type 2 diabetes has a foot ulcer over the first metatarsal head; a probe reaches bone. (a) What complication is suspected? (b) What is the imaging of choice? (c) What is the most likely organism?",
+  "answer": "- (a) Osteomyelitis\n- (b) MRI\n- (c) Staphylococcus aureus (often polymicrobial in diabetic foot)",
+  "points": [
+   "Osteomyelitis",
+   "Positive probe-to-bone test",
+   "MRI",
+   "Staphylococcus aureus"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-10",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteoarthritis",
+  "stem": "A 63-year-old woman has painful knees worse on walking, with morning stiffness under 30 minutes. BMI is 34. (a) Is imaging required for diagnosis? (b) List two core non-pharmacological measures. (c) What is the first-line analgesic for knee OA per NICE?",
+  "answer": "- (a) No, clinical diagnosis if typical\n- (b) Therapeutic exercise; weight loss\n- (c) Topical NSAID",
+  "points": [
+   "Clinical diagnosis without imaging",
+   "Exercise",
+   "Weight loss",
+   "Topical NSAID first-line"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Brodie’s Abscess",
+  "stem": "Regarding Brodie's abscess:",
+  "items": [
+   {
+    "t": "It is a form of subacute osteomyelitis.",
+    "ok": true,
+    "why": "Localised walled-off abscess."
+   },
+   {
+    "t": "It most often affects the tibial metaphysis.",
+    "ok": true,
+    "why": "Distal/proximal tibia is classic."
+   },
+   {
+    "t": "Staphylococcus aureus is the usual organism.",
+    "ok": true,
+    "why": "Most common isolate."
+   },
+   {
+    "t": "X-ray typically shows a lucent lesion with a sclerotic rim.",
+    "ok": true,
+    "why": "Characteristic appearance."
+   },
+   {
+    "t": "Systemic features such as high fever are usually prominent.",
+    "ok": false,
+    "why": "Often indolent with local pain and few systemic signs."
+   }
+  ],
+  "flip": "Brodie's: subacute, tibial metaphysis, lucency with sclerotic rim.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteomyelitis",
+  "stem": "Regarding management of osteomyelitis:",
+  "items": [
+   {
+    "t": "Flucloxacillin is the usual first-line antibiotic in the UK.",
+    "ok": true,
+    "why": "Covers S. aureus."
+   },
+   {
+    "t": "Clindamycin is an option in penicillin allergy.",
+    "ok": true,
+    "why": "Good bone penetration."
+   },
+   {
+    "t": "Antibiotic therapy for acute osteomyelitis is usually around 6 weeks.",
+    "ok": true,
+    "why": "Typical duration."
+   },
+   {
+    "t": "Vancomycin is first-line for MRSA osteomyelitis.",
+    "ok": true,
+    "why": "Glycopeptide for MRSA."
+   },
+   {
+    "t": "Surgical debridement is never required.",
+    "ok": false,
+    "why": "Needed for necrotic bone, abscess or chronic disease."
+   }
+  ],
+  "flip": "Osteomyelitis: flucloxacillin ~6 weeks; vancomycin if MRSA; debride dead bone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyalgia Rheumatica",
+  "stem": "A 76-year-old woman being treated for polymyalgia rheumatica develops new right temporal headache and pain on chewing. (a) What complication is suspected? (b) What is the immediate management? (c) Name the confirmatory investigation.",
+  "answer": "- (a) Giant cell arteritis\n- (b) Urgent high-dose prednisolone (40-60 mg) without waiting for tests; IV methylprednisolone if visual loss\n- (c) Temporal artery biopsy or temporal artery ultrasound (halo sign)",
+  "points": [
+   "Giant cell arteritis",
+   "Start high-dose steroid immediately",
+   "IV methylprednisolone if visual symptoms",
+   "Temporal artery biopsy / ultrasound"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Pseudogout",
+  "stem": "A 45-year-old man presents with chondrocalcinosis of both knees on X-ray. (a) Why is this unusual at his age? (b) List three metabolic causes to screen for.",
+  "answer": "- (a) CPPD is usually a disease of older people; young onset suggests a secondary cause\n- (b) Haemochromatosis (ferritin/transferrin saturation); hyperparathyroidism (calcium/PTH); hypomagnesaemia; hypophosphatasia",
+  "points": [
+   "Young onset implies secondary cause",
+   "Haemochromatosis",
+   "Hyperparathyroidism",
+   "Hypomagnesaemia"
+  ],
+  "check": false
+ }
+]

@@ -12,7 +12,7 @@
   --ivory: #FAF7F3; --white: #FFFCFA; --cream: #F5F0E8; --beige: #EFE6DF; --sand: #E6DDC8;
   --ink: #30252D; --char: #383038; --grey: #A69AA0; --line: #E8DDE0;
   --ok: #4F8965; --okt: #355B48; --warn: #C47B42; --err: #B84A50; --amber: #E5B96B;
-  --plumt: #673147; --on: var(--on); --on-plum: var(--on); --on-blush: #673147; --on-ok: var(--on); --on-err: var(--on); --on-ink: var(--on);
+  --plumt: #673147; --on: #FFFFFF; --on-plum: var(--on); --on-blush: #673147; --on-ok: var(--on); --on-err: var(--on); --on-ink: var(--on);
   --okbg: #EEF4EF; --okbg2: #E6F1EA; --glass: rgba(255,255,255,.22); --overlay: rgba(250,247,243,.88); --imgbg: var(--on); --shadow: rgba(48,37,45,.12); --mqok: rgba(46,160,90,.14);
   --display: 'Anton', 'Oswald', sans-serif;
   --ui: 'Oswald', system-ui, sans-serif;

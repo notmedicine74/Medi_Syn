@@ -1,0 +1,629 @@
+[
+ {
+  "id": "mrcp1g-psychiatry-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Anorexia Nervosa",
+  "stem": "Regarding laboratory findings in anorexia nervosa:",
+  "items": [
+   {
+    "t": "Hypokalaemia may occur, particularly with purging behaviours",
+    "ok": true,
+    "why": "Vomiting and laxative/diuretic misuse cause potassium loss."
+   },
+   {
+    "t": "Growth hormone levels are typically raised",
+    "ok": true,
+    "why": "Starvation causes GH resistance with raised GH and low IGF-1."
+   },
+   {
+    "t": "Serum cortisol is typically raised",
+    "ok": true,
+    "why": "Starvation is a physiological stress with HPA axis activation."
+   },
+   {
+    "t": "Serum cholesterol is typically low",
+    "ok": false,
+    "why": "Hypercholesterolaemia is a recognised finding in anorexia."
+   },
+   {
+    "t": "Serum T3 is typically raised",
+    "ok": false,
+    "why": "Low T3 (sick euthyroid pattern) is typical."
+   }
+  ],
+  "flip": "Anorexia: high GH, cortisol and cholesterol; low T3, LH/FSH, oestrogen and IGF-1.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Narcolepsy",
+  "stem": "Regarding narcolepsy with cataplexy (type 1):",
+  "items": [
+   {
+    "t": "It is strongly associated with HLA-DQB1*06:02",
+    "ok": true,
+    "why": "Present in the large majority of type 1 cases."
+   },
+   {
+    "t": "CSF orexin (hypocretin) is low",
+    "ok": true,
+    "why": "Loss of hypothalamic orexin neurons is the underlying defect."
+   },
+   {
+    "t": "The multiple sleep latency test typically shows sleep-onset REM periods",
+    "ok": true,
+    "why": "Short mean sleep latency with two or more SOREMPs supports the diagnosis."
+   },
+   {
+    "t": "Cataplexy is accompanied by loss of consciousness",
+    "ok": false,
+    "why": "Consciousness is preserved during cataplectic attacks."
+   },
+   {
+    "t": "Hypnagogic hallucinations occur on waking from sleep",
+    "ok": false,
+    "why": "Hypnagogic = falling asleep; hypnopompic = waking."
+   }
+  ],
+  "flip": "Narcolepsy type 1 = low CSF orexin, HLA-DQB1*06:02, SOREMPs on MSLT, cataplexy with preserved consciousness.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychogenic Polydipsia",
+  "stem": "Regarding psychogenic polydipsia:",
+  "items": [
+   {
+    "t": "Urine osmolality is typically low (dilute urine)",
+    "ok": true,
+    "why": "ADH is appropriately suppressed by the water load."
+   },
+   {
+    "t": "Urine concentrates during a water deprivation test",
+    "ok": true,
+    "why": "ADH secretion and renal response are intact, unlike diabetes insipidus."
+   },
+   {
+    "t": "Plasma osmolality is typically high-normal or raised",
+    "ok": false,
+    "why": "Plasma osmolality is low-normal or low; it is high-normal in DI."
+   },
+   {
+    "t": "It is particularly associated with schizophrenia",
+    "ok": true,
+    "why": "Seen most often in chronic psychotic illness, often institutionalised patients."
+   },
+   {
+    "t": "Desmopressin is the first-line treatment",
+    "ok": false,
+    "why": "Desmopressin risks severe hyponatraemia; management is fluid restriction and behavioural measures."
+   }
+  ],
+  "flip": "Polydipsia: low plasma and urine osmolality; concentrates on water deprivation; never give desmopressin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Tourette Syndrome",
+  "stem": "Regarding Tourette syndrome:",
+  "items": [
+   {
+    "t": "Diagnosis requires multiple motor tics and at least one vocal tic for more than one year",
+    "ok": true,
+    "why": "DSM-5 criterion; tics need not be simultaneous."
+   },
+   {
+    "t": "Onset must be before the age of 18 years",
+    "ok": true,
+    "why": "Onset is usually in childhood, typically 5-7 years."
+   },
+   {
+    "t": "Coprolalia is present in the majority of patients",
+    "ok": false,
+    "why": "Coprolalia occurs in only a minority (about 10-15%)."
+   },
+   {
+    "t": "ADHD and OCD are common comorbidities",
+    "ok": true,
+    "why": "Most patients have at least one comorbid neuropsychiatric condition."
+   },
+   {
+    "t": "Tics cannot be voluntarily suppressed",
+    "ok": false,
+    "why": "Tics can be suppressed temporarily, often preceded by a premonitory urge."
+   }
+  ],
+  "flip": "Tourette: motor + vocal tics >1 year, onset <18, suppressible with premonitory urge; coprolalia is uncommon.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Post-Traumatic Stress Disorder",
+  "stem": "Regarding post-traumatic stress disorder (PTSD):",
+  "items": [
+   {
+    "t": "Trauma-focused CBT or EMDR are first-line treatments",
+    "ok": true,
+    "why": "NICE recommends trauma-focused psychological therapy first line."
+   },
+   {
+    "t": "Single-session psychological debriefing is recommended to prevent PTSD",
+    "ok": false,
+    "why": "Routine debriefing is not recommended and may be harmful."
+   },
+   {
+    "t": "Symptoms must persist for more than one month for a DSM-5 diagnosis",
+    "ok": true,
+    "why": "Under one month is acute stress disorder."
+   },
+   {
+    "t": "Benzodiazepines are recommended first-line drug treatment",
+    "ok": false,
+    "why": "Not recommended; venlafaxine or an SSRI if drug treatment is chosen."
+   },
+   {
+    "t": "Hypervigilance and an exaggerated startle response are features",
+    "ok": true,
+    "why": "Hyperarousal is a core symptom cluster."
+   }
+  ],
+  "flip": "PTSD: trauma-focused CBT/EMDR first; no debriefing, no benzodiazepines.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Bulimia Nervosa",
+  "stem": "Regarding bulimia nervosa:",
+  "items": [
+   {
+    "t": "BMI is usually within or above the normal range",
+    "ok": true,
+    "why": "Low BMI with bingeing/purging points to anorexia (binge-purge type)."
+   },
+   {
+    "t": "Russell's sign refers to calluses on the dorsum of the hand",
+    "ok": true,
+    "why": "Caused by repeated contact with the teeth when inducing vomiting."
+   },
+   {
+    "t": "Recurrent vomiting causes a hypochloraemic hypokalaemic metabolic alkalosis",
+    "ok": true,
+    "why": "Loss of gastric acid and secondary hyperaldosteronism."
+   },
+   {
+    "t": "When fluoxetine is used, the usual dose is 20 mg daily",
+    "ok": false,
+    "why": "Higher dose (60 mg daily) is used in bulimia."
+   },
+   {
+    "t": "Serum amylase is typically reduced",
+    "ok": false,
+    "why": "Salivary amylase is often raised with parotid enlargement."
+   }
+  ],
+  "flip": "Bulimia: normal BMI, Russell's sign, parotid swelling, raised amylase, hypokalaemic alkalosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Non-epileptic Attack Disorder",
+  "stem": "In distinguishing non-epileptic attacks from epileptic seizures:",
+  "items": [
+   {
+    "t": "Eyes held closed during the event favours a non-epileptic attack",
+    "ok": true,
+    "why": "Eyes are usually open in epileptic seizures."
+   },
+   {
+    "t": "A raised serum prolactin 10-20 minutes after a generalised event supports an epileptic seizure",
+    "ok": true,
+    "why": "Prolactin rises after generalised tonic-clonic seizures, not NEAD."
+   },
+   {
+    "t": "Video-EEG telemetry capturing a typical event is the gold-standard investigation",
+    "ok": true,
+    "why": "Shows no ictal EEG change during a typical attack."
+   },
+   {
+    "t": "Pelvic thrusting and side-to-side head movements favour an epileptic seizure",
+    "ok": false,
+    "why": "These favour NEAD (though can occur in frontal lobe seizures)."
+   },
+   {
+    "t": "Events lasting under 30 seconds strongly favour a non-epileptic attack",
+    "ok": false,
+    "why": "Prolonged events (over 2 minutes) favour NEAD."
+   }
+  ],
+  "flip": "NEAD: eyes closed, long fluctuating events, pelvic thrust, no prolactin rise; video-EEG confirms.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Panic Disorder",
+  "stem": "Regarding management of panic disorder (NICE):",
+  "items": [
+   {
+    "t": "CBT is a first-line treatment",
+    "ok": true,
+    "why": "Psychological therapy is recommended in the stepped-care model."
+   },
+   {
+    "t": "An SSRI is the first-line drug treatment",
+    "ok": true,
+    "why": "Licensed SSRI if medication is chosen."
+   },
+   {
+    "t": "Benzodiazepines are recommended for long-term management",
+    "ok": false,
+    "why": "Associated with poorer long-term outcome; should not be prescribed."
+   },
+   {
+    "t": "Imipramine or clomipramine may be considered if an SSRI fails after 12 weeks",
+    "ok": true,
+    "why": "NICE second-line drug option."
+   },
+   {
+    "t": "Panic attacks in panic disorder are always triggered by a specific situation",
+    "ok": false,
+    "why": "Attacks are recurrent and unexpected, unlike phobic anxiety."
+   }
+  ],
+  "flip": "Panic disorder: CBT or SSRI; then imipramine/clomipramine; avoid benzodiazepines.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Obsessive Compulsive Disorder",
+  "stem": "Regarding obsessive-compulsive disorder:",
+  "items": [
+   {
+    "t": "Compulsions temporarily reduce anxiety",
+    "ok": true,
+    "why": "This negative reinforcement maintains the cycle."
+   },
+   {
+    "t": "Obsessions are typically experienced as ego-syntonic",
+    "ok": false,
+    "why": "They are ego-dystonic: unwanted and recognised as the patient's own thoughts."
+   },
+   {
+    "t": "Exposure and response prevention is the psychological therapy of choice",
+    "ok": true,
+    "why": "CBT including ERP is recommended by NICE."
+   },
+   {
+    "t": "Clomipramine is a treatment option",
+    "ok": true,
+    "why": "Used if SSRIs are ineffective or not tolerated."
+   },
+   {
+    "t": "Preserved insight is required for the diagnosis",
+    "ok": false,
+    "why": "DSM-5 allows good, poor or absent insight specifiers."
+   }
+  ],
+  "flip": "OCD: ego-dystonic obsessions; ERP plus SSRI (higher dose, slower response); clomipramine next.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Personality Disorders",
+  "stem": "Regarding personality disorders:",
+  "items": [
+   {
+    "t": "Dialectical behaviour therapy has evidence in emotionally unstable (borderline) personality disorder",
+    "ok": true,
+    "why": "Particularly for reducing self-harm in women."
+   },
+   {
+    "t": "Cluster A includes paranoid, schizoid and schizotypal personality disorders",
+    "ok": true,
+    "why": "Cluster A = odd or eccentric."
+   },
+   {
+    "t": "Antisocial personality disorder requires evidence of conduct disorder before age 15",
+    "ok": true,
+    "why": "DSM-5 criterion; diagnosis made at age 18 or over."
+   },
+   {
+    "t": "Avoidant personality disorder is a cluster B disorder",
+    "ok": false,
+    "why": "It is cluster C (anxious/fearful)."
+   },
+   {
+    "t": "NICE recommends drug treatment as first-line management of borderline personality disorder",
+    "ok": false,
+    "why": "Drugs are not recommended for the disorder itself; psychological therapy is used."
+   }
+  ],
+  "flip": "Clusters: A odd, B dramatic, C anxious; borderline PD treated with psychological therapy (e.g. DBT).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Factitious Disorder",
+  "stem": "Regarding factitious disorder and related conditions:",
+  "items": [
+   {
+    "t": "In factitious disorder symptoms are intentionally produced",
+    "ok": true,
+    "why": "Deliberate feigning or induction of illness."
+   },
+   {
+    "t": "In factitious disorder the motivation is to adopt the sick role rather than external gain",
+    "ok": true,
+    "why": "External incentives define malingering instead."
+   },
+   {
+    "t": "Malingering is driven by external incentives such as compensation",
+    "ok": true,
+    "why": "E.g. financial gain, avoiding work or prosecution."
+   },
+   {
+    "t": "In somatic symptom (somatisation) disorder symptoms are intentionally produced",
+    "ok": false,
+    "why": "Symptoms are not consciously produced."
+   },
+   {
+    "t": "Factitious disorder imposed on another has no safeguarding implications",
+    "ok": false,
+    "why": "It is a form of child (or vulnerable adult) abuse requiring safeguarding."
+   }
+  ],
+  "flip": "Factitious = intentional, sick role; malingering = intentional, external gain; somatisation = not intentional.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Suicide",
+  "stem": "Regarding suicide risk:",
+  "items": [
+   {
+    "t": "Male sex is associated with higher completed suicide rates in the UK",
+    "ok": true,
+    "why": "Around three-quarters of UK suicides are men."
+   },
+   {
+    "t": "Previous self-harm is one of the strongest predictors of suicide",
+    "ok": true,
+    "why": "Risk is markedly increased in the year after self-harm."
+   },
+   {
+    "t": "Being married increases suicide risk",
+    "ok": false,
+    "why": "Being single, divorced or widowed increases risk."
+   },
+   {
+    "t": "NICE recommends using risk assessment scales to predict future suicide",
+    "ok": false,
+    "why": "NICE advises against using tools/scales to predict suicide or decide care."
+   },
+   {
+    "t": "Risk is particularly high in the weeks after discharge from psychiatric inpatient care",
+    "ok": true,
+    "why": "Early post-discharge period carries the highest risk."
+   }
+  ],
+  "flip": "Suicide risk: male, previous self-harm, single/divorced, recent discharge; don't use scales to predict.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Anorexia Nervosa",
+  "stem": "An 18-year-old woman with anorexia nervosa (BMI 12.8 kg/m2, minimal intake for 2 weeks) is admitted for nutritional rehabilitation. On day 3 of feeding she develops weakness and confusion. (a) Name the syndrome and the most characteristic electrolyte abnormality. (b) Explain the mechanism. (c) List three measures to prevent it.",
+  "answer": "- (a) Refeeding syndrome; hypophosphataemia (also hypokalaemia, hypomagnesaemia)\n- (b) Carbohydrate load triggers insulin release, driving phosphate, potassium and magnesium into cells; increased thiamine demand\n- (c) Start feeding cautiously (NICE CG32 high risk: no more than 10 kcal/kg/day, 5 kcal/kg/day if extreme) and increase gradually\n- Give thiamine and B vitamins before and during feeding\n- Check and replace phosphate, potassium and magnesium; monitor daily in first week, with fluid balance and ECG if needed",
+  "points": [
+   "Refeeding syndrome",
+   "Hypophosphataemia",
+   "Insulin-driven intracellular shift",
+   "Cautious calorie start with gradual increase",
+   "Thiamine before feeding",
+   "Daily electrolyte monitoring and replacement"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychogenic Polydipsia",
+  "stem": "A 39-year-old man with chronic schizophrenia is found drowsy on the ward. Sodium 119 mmol/L, plasma osmolality 252 mOsm/kg, urine osmolality 70 mOsm/kg, urine sodium 12 mmol/L. Staff report he drinks from taps constantly. (a) What is the most likely diagnosis? (b) How do the urine results help distinguish this from SIADH? (c) Outline management.",
+  "answer": "- (a) Psychogenic polydipsia causing dilutional hyponatraemia\n- (b) Maximally dilute urine (osmolality <100 mOsm/kg) shows ADH is suppressed; in SIADH urine is inappropriately concentrated (>100) with urine Na usually >30 mmol/L\n- (c) Fluid restriction with supervised access and daily weights; avoid over-rapid correction (limit ~8-10 mmol/L in 24 h) because aquaresis can cause rapid rise - risk of osmotic demyelination\n- Hypertonic saline only if severe symptoms (seizures, reduced consciousness)\n- Review psychiatric treatment (clozapine may help); avoid desmopressin",
+  "points": [
+   "Psychogenic polydipsia",
+   "Urine osmolality <100 = ADH suppressed",
+   "SIADH has concentrated urine",
+   "Fluid restriction",
+   "Avoid over-rapid sodium correction / ODS",
+   "Hypertonic saline only for severe symptoms"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Narcolepsy",
+  "stem": "A 20-year-old student falls asleep in lectures despite sleeping 8 hours a night. When she laughs, her knees buckle and her jaw drops, but she remains aware. She sometimes cannot move on waking. (a) What is the diagnosis and name the episodes triggered by laughter? (b) Name two investigations that support the diagnosis. (c) Name one drug for daytime sleepiness and one for the laughter-triggered episodes.",
+  "answer": "- (a) Narcolepsy type 1 (with cataplexy); cataplexy\n- (b) Overnight polysomnography followed by multiple sleep latency test (mean sleep latency <=8 min with >=2 sleep-onset REM periods); CSF orexin (hypocretin) low; HLA-DQB1*06:02 supportive\n- (c) Sleepiness: modafinil (alternatives pitolisant, methylphenidate); cataplexy: sodium oxybate (alternatives antidepressants such as venlafaxine or clomipramine)\n- Plus sleep hygiene and scheduled daytime naps; DVLA notification",
+  "points": [
+   "Narcolepsy with cataplexy",
+   "Cataplexy with preserved consciousness",
+   "PSG + MSLT with SOREMPs",
+   "Low CSF orexin",
+   "Modafinil for sleepiness",
+   "Sodium oxybate for cataplexy"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Attention Deficit Hyperactivity Disorder",
+  "stem": "An 8-year-old boy is diagnosed with ADHD by a specialist. Environmental modifications and parent training have not helped. (a) What is the first-line drug? (b) List the baseline and ongoing monitoring required. (c) Name two common adverse effects.",
+  "answer": "- (a) Methylphenidate (stimulant) for children aged 5 and over\n- (b) Baseline: height, weight, heart rate, blood pressure, cardiovascular history/examination; ECG if cardiac history or abnormal findings\n- Ongoing: height and weight (plotted on growth chart), pulse and BP after each dose change and every 6 months\n- (c) Reduced appetite and weight loss/growth slowing; insomnia; headache; abdominal pain; raised heart rate and BP; irritability",
+  "points": [
+   "Methylphenidate first line",
+   "Baseline height, weight, HR, BP",
+   "ECG if cardiac history",
+   "Growth monitoring on centile chart",
+   "Appetite suppression/insomnia"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Conversion Disorder",
+  "stem": "A 32-year-old woman presents with sudden inability to move her right leg after an argument. Tone, reflexes and plantars are normal. When she flexes her left hip against resistance, the right hip extends strongly. (a) Name this clinical sign and what it indicates. (b) Name the likely diagnosis. (c) Outline management.",
+  "answer": "- (a) Hoover's sign: involuntary extension of the 'weak' leg during contralateral hip flexion shows preserved power - a positive sign of functional weakness\n- (b) Functional neurological symptom disorder (conversion disorder)\n- (c) Clear, non-judgemental explanation of the diagnosis as genuine and potentially reversible, based on positive signs\n- Avoid unnecessary repeated investigations\n- Physiotherapy; psychological therapy (CBT); treat comorbid anxiety/depression",
+  "points": [
+   "Hoover's sign",
+   "Positive sign of functional weakness",
+   "Functional neurological disorder/conversion",
+   "Explain diagnosis non-judgementally",
+   "Physiotherapy and CBT",
+   "Avoid unnecessary investigations"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Panic Disorder",
+  "stem": "A 27-year-old man has had recurrent, unexpected episodes of palpitations, chest tightness, tremor and fear of dying, each peaking within 10 minutes, for 3 months. He now avoids going out alone. (a) What is the likely diagnosis? (b) List three organic conditions to exclude. (c) Outline NICE-recommended treatment.",
+  "answer": "- (a) Panic disorder (with agoraphobic avoidance)\n- (b) Hyperthyroidism (TFTs); arrhythmia (ECG); phaeochromocytoma; hypoglycaemia; substance misuse/caffeine or withdrawal\n- (c) Stepped care: psychoeducation/self-help, then CBT or an SSRI\n- If SSRI ineffective after 12 weeks: imipramine or clomipramine\n- Avoid benzodiazepines, sedating antihistamines and antipsychotics",
+  "points": [
+   "Panic disorder",
+   "Exclude hyperthyroidism",
+   "Exclude arrhythmia (ECG)",
+   "Exclude phaeochromocytoma/hypoglycaemia/substances",
+   "CBT or SSRI",
+   "Avoid benzodiazepines"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Bereavement",
+  "stem": "A 62-year-old man's wife died 4 months ago. He cries daily, sleeps poorly and briefly 'heard' her voice calling him. He still enjoys seeing his grandchildren and denies worthlessness. (a) Is this normal grief? Justify. (b) Give three features suggesting depression instead. (c) When would prolonged grief disorder be diagnosed (ICD-11)?",
+  "answer": "- (a) Yes - normal grief: within expected timescale; brief pseudohallucinations of the deceased are common; self-esteem and capacity for pleasure preserved\n- (b) Pervasive low mood and anhedonia unrelated to the loss; worthlessness/guilt not related to the deceased; active suicidal ideation; psychomotor retardation; marked functional impairment\n- (c) Persistent pervasive longing for or preoccupation with the deceased with intense emotional pain lasting at least 6 months after the loss and exceeding cultural norms, causing significant impairment",
+  "points": [
+   "Normal grief",
+   "Pseudohallucinations of deceased are normal",
+   "Preserved self-esteem/enjoyment",
+   "Worthlessness, anhedonia, suicidality suggest depression",
+   "Prolonged grief disorder >=6 months (ICD-11)",
+   "Functional impairment beyond cultural norms"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Suicide",
+  "stem": "A 55-year-old divorced man is medically fit for discharge after a paracetamol overdose. He took it in a hotel room after leaving a note and was found by chance. (a) List four features of this overdose that indicate high suicidal intent. (b) List four further demographic or clinical risk factors to ask about. (c) What should happen before discharge?",
+  "answer": "- (a) Planning in advance; isolation (hotel room); precautions against discovery; suicide note/final acts; belief that the method would be lethal; regret at survival\n- (b) Male, middle-aged, divorced/living alone; previous self-harm; psychiatric illness (depression, psychosis); alcohol/substance misuse; chronic physical illness/pain; unemployment, debt; family history of suicide; access to means\n- (c) Psychosocial assessment by a mental health professional before discharge (not a risk scale); safety plan, means restriction, involve family with consent, follow-up arranged",
+  "points": [
+   "Planning and isolation",
+   "Precautions against discovery",
+   "Suicide note/final acts",
+   "Demographic risks: male, divorced, alone",
+   "Previous self-harm/psychiatric illness/alcohol",
+   "Specialist psychosocial assessment before discharge"
+  ],
+  "check": false
+ }
+]

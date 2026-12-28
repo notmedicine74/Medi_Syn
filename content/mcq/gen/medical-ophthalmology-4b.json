@@ -1,0 +1,624 @@
+[
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Horner Syndrome",
+  "stem": "Regarding Horner syndrome:",
+  "items": [
+   {
+    "t": "The ptosis is partial because only Muller's muscle loses sympathetic supply.",
+    "ok": true,
+    "why": "Levator (oculomotor) is intact; only the sympathetically supplied Muller's muscle is weak."
+   },
+   {
+    "t": "Anisocoria is greatest in bright light.",
+    "ok": false,
+    "why": "The miotic pupil fails to dilate, so anisocoria is greatest in dim light."
+   },
+   {
+    "t": "Apraclonidine drops cause reversal of anisocoria in an established Horner pupil.",
+    "ok": true,
+    "why": "Apraclonidine is an alpha-2 agonist with weak alpha-1 activity; denervation-supersensitive alpha-1 receptors make the Horner pupil dilate."
+   },
+   {
+    "t": "Anhidrosis of the whole hemiface suggests a postganglionic lesion.",
+    "ok": false,
+    "why": "Facial sweating fibres leave with the external carotid; widespread anhidrosis indicates a central or preganglionic lesion."
+   },
+   {
+    "t": "Acute painful Horner syndrome with neck pain should prompt urgent imaging for carotid dissection.",
+    "ok": true,
+    "why": "Carotid artery dissection is the key emergency cause of painful Horner syndrome."
+   }
+  ],
+  "flip": "Horner: partial ptosis, miosis worse in the dark, apraclonidine reverses anisocoria; painful = dissection until proven otherwise.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Cranial Nerve Palsy",
+  "stem": "Regarding ocular cranial nerve palsies:",
+  "items": [
+   {
+    "t": "A compressive third nerve palsy typically spares the pupil.",
+    "ok": false,
+    "why": "Parasympathetic fibres lie superficially, so compression (e.g. PCom aneurysm) usually involves the pupil."
+   },
+   {
+    "t": "A microvascular third nerve palsy in a diabetic usually spares the pupil.",
+    "ok": true,
+    "why": "Ischaemia affects the core of the nerve, sparing the peripheral pupillomotor fibres."
+   },
+   {
+    "t": "A fourth nerve palsy causes vertical diplopia worse on looking down, such as descending stairs.",
+    "ok": true,
+    "why": "Superior oblique depresses the adducted eye; patients often tilt the head away from the affected side."
+   },
+   {
+    "t": "A sixth nerve palsy can be a false localising sign of raised intracranial pressure.",
+    "ok": true,
+    "why": "The long intracranial course makes the abducens vulnerable to stretch from raised ICP."
+   },
+   {
+    "t": "A sixth nerve palsy causes horizontal diplopia that is worse for near than for distance.",
+    "ok": false,
+    "why": "Lateral rectus weakness gives horizontal diplopia worse in the distance and on gaze to the affected side."
+   }
+  ],
+  "flip": "Painful pupil-involving III = aneurysm; pupil-sparing III = microvascular; VI palsy may be false localising.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Episcleritis and Scleritis",
+  "stem": "Regarding episcleritis and scleritis:",
+  "items": [
+   {
+    "t": "Episcleral injection blanches with topical phenylephrine 10%.",
+    "ok": true,
+    "why": "Superficial episcleral vessels blanch; the deep scleral plexus does not."
+   },
+   {
+    "t": "Scleritis characteristically causes severe boring pain that may wake the patient at night.",
+    "ok": true,
+    "why": "Deep, boring pain radiating to the face is typical of scleritis."
+   },
+   {
+    "t": "Rheumatoid arthritis is the commonest systemic association of scleritis.",
+    "ok": true,
+    "why": "RA is the most frequent associated systemic disease."
+   },
+   {
+    "t": "Necrotising scleritis is usually managed with topical corticosteroids alone.",
+    "ok": false,
+    "why": "Necrotising scleritis needs systemic immunosuppression (steroids plus agents such as cyclophosphamide or rituximab)."
+   },
+   {
+    "t": "Episcleritis typically causes marked reduction in visual acuity.",
+    "ok": false,
+    "why": "Episcleritis is benign, self-limiting and spares vision."
+   }
+  ],
+  "flip": "Phenylephrine blanches episcleritis, not scleritis; scleritis = painful, RA-associated, needs systemic treatment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "Regarding drugs used in glaucoma:",
+  "items": [
+   {
+    "t": "Latanoprost lowers intraocular pressure mainly by increasing uveoscleral outflow.",
+    "ok": true,
+    "why": "Prostaglandin analogues increase uveoscleral outflow."
+   },
+   {
+    "t": "Latanoprost may cause permanent darkening of iris colour.",
+    "ok": true,
+    "why": "Increased iris pigmentation (brown) is a recognised irreversible effect."
+   },
+   {
+    "t": "Topical timolol is safe in a patient with asthma.",
+    "ok": false,
+    "why": "Systemic absorption of topical beta-blockers can precipitate bronchospasm; avoid in asthma."
+   },
+   {
+    "t": "Pilocarpine lowers pressure by contracting the ciliary muscle and opening the trabecular meshwork.",
+    "ok": true,
+    "why": "Muscarinic agonism causes miosis and increases trabecular outflow."
+   },
+   {
+    "t": "Acetazolamide increases aqueous humour production.",
+    "ok": false,
+    "why": "Carbonic anhydrase inhibitors reduce aqueous production."
+   }
+  ],
+  "flip": "PGAs: uveoscleral outflow, iris darkening; beta-blockers and CAIs reduce aqueous production; avoid timolol in asthma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Optic Neuritis",
+  "stem": "Regarding optic neuritis:",
+  "items": [
+   {
+    "t": "Pain on eye movement is a common presenting feature.",
+    "ok": true,
+    "why": "Around 90% have periocular pain worse on eye movement."
+   },
+   {
+    "t": "A relative afferent pupillary defect is expected in unilateral disease.",
+    "ok": true,
+    "why": "Asymmetric optic nerve dysfunction produces an RAPD."
+   },
+   {
+    "t": "Colour vision is typically preserved.",
+    "ok": false,
+    "why": "Red desaturation/dyschromatopsia is characteristic."
+   },
+   {
+    "t": "High-dose intravenous methylprednisolone improves final visual outcome.",
+    "ok": false,
+    "why": "Steroids hasten recovery but do not change long-term visual outcome (ONTT)."
+   },
+   {
+    "t": "White matter lesions on MRI brain increase the risk of developing multiple sclerosis.",
+    "ok": true,
+    "why": "Abnormal baseline MRI substantially raises the risk of MS."
+   }
+  ],
+  "flip": "Optic neuritis: painful eye movement, RAPD, red desaturation; steroids speed but do not improve recovery.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Age-related Macular Degeneration",
+  "stem": "Regarding age-related macular degeneration (AMD):",
+  "items": [
+   {
+    "t": "Smoking is the strongest modifiable risk factor.",
+    "ok": true,
+    "why": "Smoking roughly doubles to triples the risk of AMD."
+   },
+   {
+    "t": "Wet AMD is caused by choroidal neovascularisation driven by VEGF.",
+    "ok": true,
+    "why": "VEGF-driven choroidal new vessels leak fluid and blood under the retina."
+   },
+   {
+    "t": "Dry AMD accounts for the minority of cases.",
+    "ok": false,
+    "why": "Dry (non-neovascular) AMD accounts for about 85-90% of cases."
+   },
+   {
+    "t": "Intravitreal anti-VEGF agents such as aflibercept are first-line treatment for wet AMD.",
+    "ok": true,
+    "why": "Anti-VEGF injections (ranibizumab, aflibercept, faricimab) are standard first-line therapy."
+   },
+   {
+    "t": "Metamorphopsia on an Amsler grid suggests peripheral retinal disease.",
+    "ok": false,
+    "why": "Distortion of straight lines indicates macular pathology, classically wet AMD."
+   }
+  ],
+  "flip": "AMD: smoking is key modifiable risk; wet = VEGF-driven CNV treated with intravitreal anti-VEGF.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinal Artery Occlusion",
+  "stem": "Regarding central retinal artery occlusion (CRAO):",
+  "items": [
+   {
+    "t": "A cherry-red spot at the macula is a characteristic fundal finding.",
+    "ok": true,
+    "why": "The thin fovea shows the intact choroidal circulation against a pale oedematous retina."
+   },
+   {
+    "t": "Giant cell arteritis should be excluded urgently in patients over 50 years.",
+    "ok": true,
+    "why": "Check ESR/CRP and ask about GCA symptoms; arteritic CRAO threatens the other eye."
+   },
+   {
+    "t": "Painful loss of vision is typical.",
+    "ok": false,
+    "why": "CRAO causes sudden painless monocular visual loss."
+   },
+   {
+    "t": "CRAO should be managed as a stroke equivalent with vascular risk factor assessment.",
+    "ok": true,
+    "why": "CRAO is an ocular stroke; patients need urgent stroke pathway work-up."
+   },
+   {
+    "t": "Embolic CRAO most commonly arises from the vertebral arteries.",
+    "ok": false,
+    "why": "Emboli most often arise from carotid atheroma or the heart."
+   }
+  ],
+  "flip": "CRAO: painless sudden loss, cherry-red spot; exclude GCA and treat as a stroke.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinal Venous Occlusion",
+  "stem": "Regarding retinal vein occlusion (RVO):",
+  "items": [
+   {
+    "t": "Hypertension is the commonest associated risk factor.",
+    "ok": true,
+    "why": "Hypertension is the most frequent systemic association."
+   },
+   {
+    "t": "Fundoscopy in central RVO shows widespread flame haemorrhages and dilated tortuous veins.",
+    "ok": true,
+    "why": "The classic 'stormy sunset' or 'blood and thunder' appearance."
+   },
+   {
+    "t": "Raised intraocular pressure (glaucoma) is a risk factor.",
+    "ok": true,
+    "why": "Open-angle glaucoma/ocular hypertension predisposes to CRVO."
+   },
+   {
+    "t": "Neovascular glaucoma is a recognised complication of ischaemic central RVO.",
+    "ok": true,
+    "why": "Retinal ischaemia drives iris neovascularisation and secondary glaucoma."
+   },
+   {
+    "t": "Systemic anticoagulation is the standard treatment for RVO.",
+    "ok": false,
+    "why": "Treatment targets macular oedema (anti-VEGF, steroid implants) and ischaemia (laser); anticoagulation is not routine."
+   }
+  ],
+  "flip": "RVO: hypertension and glaucoma are risks; watch for macular oedema and neovascular glaucoma after ischaemic CRVO.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Iritis",
+  "stem": "Regarding acute anterior uveitis (iritis):",
+  "items": [
+   {
+    "t": "HLA-B27 positivity is associated with recurrent acute anterior uveitis.",
+    "ok": true,
+    "why": "HLA-B27 spondyloarthropathies are the commonest systemic association."
+   },
+   {
+    "t": "The pupil is typically fixed and mid-dilated.",
+    "ok": false,
+    "why": "The pupil is small, often irregular from posterior synechiae; a fixed mid-dilated pupil suggests acute angle closure."
+   },
+   {
+    "t": "Ciliary (circumcorneal) injection is typical.",
+    "ok": true,
+    "why": "Redness is most marked at the limbus."
+   },
+   {
+    "t": "Cycloplegic drops relieve pain and help prevent posterior synechiae.",
+    "ok": true,
+    "why": "Cyclopentolate or atropine relieve ciliary spasm and keep the pupil mobile."
+   },
+   {
+    "t": "A hypopyon may be seen in severe disease.",
+    "ok": true,
+    "why": "Layered white cells in the anterior chamber occur in severe uveitis, e.g. HLA-B27 or Behcet's."
+   }
+  ],
+  "flip": "Iritis: small irregular pupil, ciliary flush, HLA-B27; treat with topical steroid plus cycloplegic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinal Detachment",
+  "stem": "Regarding rhegmatogenous retinal detachment:",
+  "items": [
+   {
+    "t": "High myopia is a risk factor.",
+    "ok": true,
+    "why": "Axial myopia predisposes to lattice degeneration and retinal tears."
+   },
+   {
+    "t": "Flashes and floaters followed by a progressive curtain-like field defect are typical.",
+    "ok": true,
+    "why": "Photopsia and floaters precede the shadow of the advancing detachment."
+   },
+   {
+    "t": "Pain is a prominent symptom.",
+    "ok": false,
+    "why": "Retinal detachment is painless."
+   },
+   {
+    "t": "A macula-on detachment requires more urgent repair than a macula-off detachment.",
+    "ok": true,
+    "why": "Repair aims to prevent macular involvement, which determines visual outcome."
+   },
+   {
+    "t": "Previous cataract surgery reduces the risk of detachment.",
+    "ok": false,
+    "why": "Cataract surgery (pseudophakia) increases risk."
+   }
+  ],
+  "flip": "RRD: painless flashes, floaters and curtain; macula-on is the surgical emergency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Lens Dislocation (Ectopia Lentis)",
+  "stem": "Regarding ectopia lentis:",
+  "items": [
+   {
+    "t": "In Marfan syndrome the lens typically dislocates superotemporally.",
+    "ok": true,
+    "why": "Upward (superotemporal) subluxation is classic in Marfan syndrome."
+   },
+   {
+    "t": "In homocystinuria the lens typically dislocates inferonasally.",
+    "ok": true,
+    "why": "Downward (inferonasal) displacement is classic in homocystinuria."
+   },
+   {
+    "t": "Marfan syndrome is caused by mutations in the fibrillin-1 gene.",
+    "ok": true,
+    "why": "FBN1 on chromosome 15; zonular fibres are fibrillin-rich."
+   },
+   {
+    "t": "Homocystinuria is inherited in an autosomal dominant pattern.",
+    "ok": false,
+    "why": "Classic homocystinuria (cystathionine beta-synthase deficiency) is autosomal recessive."
+   },
+   {
+    "t": "Iridodonesis (tremulous iris) is a recognised sign.",
+    "ok": true,
+    "why": "Loss of lens support makes the iris quiver with eye movement."
+   }
+  ],
+  "flip": "Marfan = up and out (AD, FBN1); homocystinuria = down and in (AR, thrombosis risk).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Corneal Ulcers and Keratitis",
+  "stem": "Regarding infective keratitis:",
+  "items": [
+   {
+    "t": "Contact lens wear is the commonest risk factor for bacterial keratitis in developed countries.",
+    "ok": true,
+    "why": "Contact lens wear, especially overnight, is the leading risk factor."
+   },
+   {
+    "t": "Pseudomonas aeruginosa is a common cause in contact lens wearers.",
+    "ok": true,
+    "why": "Pseudomonas causes rapidly progressive ulcers in lens wearers."
+   },
+   {
+    "t": "Herpes simplex keratitis characteristically produces a dendritic ulcer on fluorescein staining.",
+    "ok": true,
+    "why": "Branching dendritic epithelial ulcer is typical of HSV."
+   },
+   {
+    "t": "Topical corticosteroids are first-line treatment for active dendritic ulcers.",
+    "ok": false,
+    "why": "Steroids worsen active epithelial HSV keratitis; use topical antivirals such as aciclovir or ganciclovir."
+   },
+   {
+    "t": "Acanthamoeba keratitis is associated with rinsing contact lenses in tap water and severe pain.",
+    "ok": true,
+    "why": "Pain disproportionate to signs is typical; associated with water exposure."
+   }
+  ],
+  "flip": "Keratitis: contact lenses and Pseudomonas; HSV dendrites need antivirals, never steroids alone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 68-year-old long-sighted woman presents 2 hours after the onset of a severely painful red right eye, haloes around lights, headache and vomiting. Visual acuity is reduced; the cornea is hazy and the pupil fixed and mid-dilated.\n\n(a) What is the most likely diagnosis?\n(b) List the immediate medical treatments.\n(c) What is the definitive treatment, and what should be offered to the other eye?",
+  "answer": "- (a) Acute angle-closure glaucoma (primary angle closure)\n- (b) Urgent same-day ophthalmology; IV/oral acetazolamide; topical beta-blocker (timolol), alpha-2 agonist (apraclonidine/brimonidine) and steroid; pilocarpine once IOP is falling; analgesia and antiemetic; consider IV mannitol if refractory; lie supine\n- (c) Laser peripheral iridotomy (or lens extraction); prophylactic laser iridotomy to the fellow eye",
+  "points": [
+   "Acute angle-closure glaucoma",
+   "Acetazolamide",
+   "Topical pressure-lowering drops including pilocarpine/beta-blocker",
+   "Urgent ophthalmology referral",
+   "Laser peripheral iridotomy",
+   "Prophylactic iridotomy of fellow eye"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Sudden Loss of Vision",
+  "stem": "A 76-year-old woman reports sudden loss of vision in her left eye this morning. She has had 4 weeks of headache, scalp tenderness and pain in her jaw when eating. The left optic disc is pale and swollen.\n\n(a) What is the most likely diagnosis?\n(b) Which investigations would you request?\n(c) Outline immediate management.",
+  "answer": "- (a) Arteritic anterior ischaemic optic neuropathy due to giant cell arteritis\n- (b) ESR and CRP (plus FBC, platelets); temporal artery ultrasound (halo sign) and/or temporal artery biopsy\n- (c) Start high-dose steroids immediately without waiting for results (with visual loss: IV methylprednisolone, then high-dose oral prednisolone); urgent ophthalmology/rheumatology; bone and gastric protection",
+  "points": [
+   "Giant cell arteritis / arteritic AION",
+   "ESR and CRP",
+   "Temporal artery biopsy or ultrasound",
+   "Immediate high-dose corticosteroids before results",
+   "IV methylprednisolone given visual loss"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Horner Syndrome",
+  "stem": "A 58-year-old man with a 40 pack-year smoking history has a 2-month history of right shoulder pain radiating down the inner arm, and wasting of the small muscles of the right hand. He has a mild right ptosis and a smaller right pupil.\n\n(a) What eye syndrome is present and what is the likely cause?\n(b) Which investigation would you request first?",
+  "answer": "- (a) Right Horner syndrome (ptosis, miosis, possibly anhidrosis) from a Pancoast (superior sulcus) tumour of the right lung apex invading the sympathetic chain and lower brachial plexus (C8/T1)\n- (b) Chest X-ray, followed by CT chest (and tissue diagnosis)",
+  "points": [
+   "Horner syndrome",
+   "Pancoast / apical lung tumour",
+   "Sympathetic chain involvement (preganglionic)",
+   "T1 brachial plexus involvement explains hand wasting",
+   "Chest X-ray then CT chest"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Ocular Ischaemic Syndrome",
+  "stem": "A 71-year-old man with peripheral vascular disease and type 2 diabetes has gradual loss of vision in his right eye with an aching periorbital pain. Fundoscopy shows narrowed retinal arteries, dilated but non-tortuous veins and mid-peripheral dot-blot haemorrhages; there is new vessel growth on the iris.\n\n(a) What is the most likely diagnosis?\n(b) What is the usual underlying cause and how would you confirm it?\n(c) Give two management priorities.",
+  "answer": "- (a) Ocular ischaemic syndrome (chronic ocular hypoperfusion)\n- (b) Severe ipsilateral carotid artery stenosis or occlusion (usually >90%); carotid duplex ultrasound, then CTA/MRA\n- (c) Vascular referral for carotid endarterectomy/stenting where appropriate; panretinal photocoagulation and/or anti-VEGF for neovascularisation; control IOP (neovascular glaucoma); aggressive cardiovascular risk factor management (antiplatelet, statin, BP, glycaemia)",
+  "points": [
+   "Ocular ischaemic syndrome",
+   "Severe ipsilateral carotid stenosis",
+   "Carotid duplex ultrasound",
+   "Carotid revascularisation referral",
+   "PRP/anti-VEGF for neovascularisation",
+   "Cardiovascular risk reduction"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 54-year-old woman with seropositive rheumatoid arthritis complains of gritty, burning eyes and a dry mouth. Visual acuity is normal and the eyes are white.\n\n(a) What is the most likely ocular diagnosis and underlying syndrome?\n(b) Name a bedside test to confirm reduced tear production.\n(c) Outline first-line management.",
+  "answer": "- (a) Keratoconjunctivitis sicca (dry eye) due to secondary Sjogren syndrome\n- (b) Schirmer test (wetting <5 mm in 5 minutes); fluorescein/lissamine staining and tear break-up time support it\n- (c) Preservative-free artificial tears/lubricants, lubricating ointment at night; lid hygiene; punctal plugs or topical ciclosporin if refractory; optimise RA control",
+  "points": [
+   "Keratoconjunctivitis sicca",
+   "Secondary Sjogren syndrome",
+   "Schirmer test",
+   "Artificial tears / lubricants",
+   "Escalation e.g. punctal plugs or topical ciclosporin"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Strabismus",
+  "stem": "An 18-month-old child is brought by her parents, who have noticed that her left eye turns inwards in photographs. On examination the corneal light reflex is displaced in the left eye and the left red reflex appears white.\n\n(a) What is the most important diagnosis to exclude, and how urgently should she be referred?\n(b) If no structural cause is found, what visual complication of the squint must be prevented?\n(c) How is this complication treated?",
+  "answer": "- (a) Retinoblastoma (leukocoria with secondary strabismus); urgent referral to ophthalmology (seen within 2 weeks, or sooner per local pathway)\n- (b) Amblyopia (lazy eye) from suppression of the deviating eye\n- (c) Correct refractive error with glasses, then occlusion (patching) of the good eye or atropine penalisation; surgery for cosmesis/alignment if persistent",
+  "points": [
+   "Leukocoria",
+   "Retinoblastoma",
+   "Urgent ophthalmology referral",
+   "Amblyopia",
+   "Glasses then patching or atropine penalisation"
+  ],
+  "check": true
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinitis Pigmentosa",
+  "stem": "A 24-year-old man has had difficulty seeing in the dark since his teens and now keeps bumping into objects at the sides. His central acuity is good. Fundoscopy shows peripheral black pigment clumps, attenuated arterioles and a waxy pale optic disc.\n\n(a) What is the diagnosis?\n(b) Which investigation is most useful to confirm it and what would it show?\n(c) Name two systemic syndromes associated with this condition.",
+  "answer": "- (a) Retinitis pigmentosa (rod-cone dystrophy)\n- (b) Electroretinography (ERG): reduced/absent rod (scotopic) responses, later cone responses; visual fields show constriction/ring scotoma; genetic testing\n- (c) Any two: Usher syndrome (deafness), Refsum disease (raised phytanic acid), abetalipoproteinaemia (Bassen-Kornzweig), Kearns-Sayre syndrome, Bardet-Biedl syndrome",
+  "points": [
+   "Retinitis pigmentosa",
+   "Night blindness and peripheral (tunnel) field loss",
+   "Bone-spicule pigmentation, arteriolar attenuation, waxy disc",
+   "Electroretinogram reduced rod responses",
+   "Associated syndrome e.g. Usher, Refsum, abetalipoproteinaemia, Kearns-Sayre"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Episcleritis and Scleritis",
+  "stem": "A 33-year-old woman with Crohn's disease has a 2-day history of a red left eye with mild discomfort but no visual change. There is a sectoral area of redness in the temporal white of the eye.\n\n(a) Give two possible diagnoses for this sectoral red eye.\n(b) Which bedside clinical feature or test helps distinguish them?\n(c) How would you manage the more benign diagnosis?",
+  "answer": "- (a) Episcleritis (most likely) and scleritis\n- (b) Phenylephrine 10% drops blanch superficial episcleral vessels but not deep scleral vessels; episcleral vessels are mobile over the sclera; scleritis is severely painful, tender and bluish-violet\n- (c) Reassurance (self-limiting); cool compresses and lubricants; oral NSAID or short course of topical steroid if symptomatic; treat underlying IBD; refer if pain, visual change or no improvement",
+  "points": [
+   "Episcleritis",
+   "Scleritis",
+   "Phenylephrine blanching test",
+   "Pain and vessel mobility distinguish",
+   "Reassurance, lubricants, NSAID for episcleritis"
+  ],
+  "check": false
+ }
+]

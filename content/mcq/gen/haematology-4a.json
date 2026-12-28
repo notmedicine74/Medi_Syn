@@ -1,0 +1,785 @@
+[
+ {
+  "id": "mrcp1g-haematology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Microangiopathic Haemolytic Anaemia",
+  "stem": "A 32-year-old woman presents with confusion and fever. Hb 78 g/L, platelets 18 x10^9/L, creatinine 145 umol/L, LDH 1450 U/L, reticulocytes raised. The blood film shown is from this patient. PT and APTT are normal. Direct antiglobulin test is negative. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Thrombotic thrombocytopenic purpura",
+    "ok": true,
+    "why": "MAHA, thrombocytopenia, neurology, fever, renal impairment with normal clotting = TTP (ADAMTS13 deficiency)."
+   },
+   {
+    "t": "Disseminated intravascular coagulation",
+    "ok": false,
+    "why": "DIC prolongs PT/APTT and lowers fibrinogen."
+   },
+   {
+    "t": "Autoimmune haemolytic anaemia",
+    "ok": false,
+    "why": "DAT would be positive and spherocytes, not schistocytes, seen."
+   },
+   {
+    "t": "Immune thrombocytopenic purpura",
+    "ok": false,
+    "why": "ITP causes isolated thrombocytopenia without haemolysis."
+   },
+   {
+    "t": "Paroxysmal nocturnal haemoglobinuria",
+    "ok": false,
+    "why": "PNH causes DAT-negative haemolysis but not schistocytes with neurological features."
+   }
+  ],
+  "flip": "Film shows schistocytes (fragmented red cells). MAHA + low platelets + normal clotting + neuro signs = TTP: urgent plasma exchange.",
+  "check": false,
+  "img": "./packs/notes/pashtaste1/img/haematology/image1.webp"
+ },
+ {
+  "id": "mrcp1g-haematology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thalassaemias",
+  "stem": "A 24-year-old man of Cypriot origin has a routine FBC: Hb 112 g/L, MCV 62 fL, MCH 19 pg, red cell count 6.1 x10^12/L, ferritin 85 ug/L. Which investigation is most likely to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Haemoglobin electrophoresis/HPLC showing raised HbA2",
+    "ok": true,
+    "why": "Microcytosis with high RCC and normal ferritin suggests beta-thalassaemia trait, confirmed by HbA2 >3.5%."
+   },
+   {
+    "t": "Bone marrow iron stain",
+    "ok": false,
+    "why": "Invasive and unnecessary; ferritin already excludes iron deficiency."
+   },
+   {
+    "t": "Serum transferrin saturation",
+    "ok": false,
+    "why": "Would not confirm thalassaemia."
+   },
+   {
+    "t": "Direct antiglobulin test",
+    "ok": false,
+    "why": "Tests for immune haemolysis, not haemoglobinopathy."
+   },
+   {
+    "t": "Osmotic fragility test",
+    "ok": false,
+    "why": "Used historically for hereditary spherocytosis."
+   }
+  ],
+  "flip": "Low MCV, high RCC, normal ferritin: think beta-thalassaemia trait, check HbA2.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Heparin",
+  "stem": "A 66-year-old man on unfractionated heparin after vascular surgery has a platelet count fall from 260 to 95 x10^9/L on day 7 and develops a new DVT. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Stop heparin and start a non-heparin anticoagulant such as argatroban",
+    "ok": true,
+    "why": "Suspected HIT with thrombosis requires stopping all heparin and alternative anticoagulation."
+   },
+   {
+    "t": "Switch to low-molecular-weight heparin",
+    "ok": false,
+    "why": "LMWH cross-reacts with HIT antibodies."
+   },
+   {
+    "t": "Give platelet transfusion",
+    "ok": false,
+    "why": "Platelets may worsen thrombosis in HIT."
+   },
+   {
+    "t": "Start warfarin alone immediately",
+    "ok": false,
+    "why": "Warfarin alone may cause venous limb gangrene in acute HIT."
+   },
+   {
+    "t": "Continue heparin and repeat platelets in 48 hours",
+    "ok": false,
+    "why": "Continuing heparin risks further thrombosis."
+   }
+  ],
+  "flip": "HIT: 5-10 days after heparin, platelets fall >50%, thrombosis; stop heparin, use argatroban/fondaparinux.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Vitamin B12 Deficiency",
+  "stem": "A 58-year-old woman with vitiligo has Hb 88 g/L, MCV 118 fL, WCC 3.2 x10^9/L, platelets 110 x10^9/L, bilirubin 32 umol/L and LDH raised. The film shows hypersegmented neutrophils. Which test is most specific for the underlying cause?",
+  "opts": [
+   {
+    "t": "Intrinsic factor antibodies",
+    "ok": true,
+    "why": "Highly specific for pernicious anaemia, the likely autoimmune cause of B12 deficiency."
+   },
+   {
+    "t": "Gastric parietal cell antibodies",
+    "ok": false,
+    "why": "More sensitive but much less specific."
+   },
+   {
+    "t": "Serum folate",
+    "ok": false,
+    "why": "Does not identify the cause of B12 deficiency."
+   },
+   {
+    "t": "Haptoglobin",
+    "ok": false,
+    "why": "Low in ineffective erythropoiesis but non-specific."
+   },
+   {
+    "t": "Thyroid peroxidase antibodies",
+    "ok": false,
+    "why": "Associated autoimmunity only."
+   }
+  ],
+  "flip": "Intrinsic factor antibodies: specific; parietal cell antibodies: sensitive.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Splenectomy and Hyposplenism",
+  "stem": "A blood film from a 45-year-old man taken two months after traumatic splenectomy is reported. Which finding would be expected?",
+  "opts": [
+   {
+    "t": "Howell-Jolly bodies",
+    "ok": true,
+    "why": "Nuclear remnants normally removed by the spleen persist after splenectomy."
+   },
+   {
+    "t": "Bite cells",
+    "ok": false,
+    "why": "Seen in oxidative haemolysis such as G6PD deficiency."
+   },
+   {
+    "t": "Smear cells",
+    "ok": false,
+    "why": "Typical of CLL."
+   },
+   {
+    "t": "Tear-drop cells",
+    "ok": false,
+    "why": "Typical of myelofibrosis."
+   },
+   {
+    "t": "Rouleaux",
+    "ok": false,
+    "why": "Seen with high plasma proteins such as myeloma."
+   }
+  ],
+  "flip": "Post-splenectomy film: Howell-Jolly bodies, target cells, Pappenheimer bodies, thrombocytosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Acute Myeloid Leukaemia",
+  "stem": "A 35-year-old man presents with gum bleeding and bruising. WCC 2.1 x10^9/L, Hb 84 g/L, platelets 22 x10^9/L, PT 19 s, APTT 45 s, fibrinogen 0.8 g/L, D-dimer markedly raised. The film shows abnormal promyelocytes with multiple Auer rods. Which treatment should be started immediately?",
+  "opts": [
+   {
+    "t": "All-trans retinoic acid (ATRA)",
+    "ok": true,
+    "why": "Suspected APL (t(15;17)) with DIC: start ATRA at once, before genetic confirmation."
+   },
+   {
+    "t": "Imatinib",
+    "ok": false,
+    "why": "Used for BCR-ABL positive CML/ALL."
+   },
+   {
+    "t": "Rituximab",
+    "ok": false,
+    "why": "Anti-CD20 for B-cell lymphoid disease."
+   },
+   {
+    "t": "Hydroxycarbamide alone",
+    "ok": false,
+    "why": "Cytoreduction only; does not treat APL or its coagulopathy."
+   },
+   {
+    "t": "Unfractionated heparin",
+    "ok": false,
+    "why": "Not first-line; coagulopathy is corrected by ATRA and blood products."
+   }
+  ],
+  "flip": "APL = t(15;17), Auer rods, DIC; give ATRA immediately.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Hairy Cell Leukaemia",
+  "stem": "A 52-year-old man has fatigue and massive splenomegaly without lymphadenopathy. Hb 95 g/L, WCC 1.8 x10^9/L (monocytes 0.0), platelets 70 x10^9/L. Film shows lymphoid cells with fine cytoplasmic projections. Bone marrow aspiration yields a dry tap. Which marker is most characteristic?",
+  "opts": [
+   {
+    "t": "TRAP positivity / BRAF V600E mutation",
+    "ok": true,
+    "why": "Hairy cell leukaemia: TRAP-positive B cells, BRAF V600E, CD11c/CD25/CD103."
+   },
+   {
+    "t": "BCR-ABL fusion",
+    "ok": false,
+    "why": "CML."
+   },
+   {
+    "t": "JAK2 V617F",
+    "ok": false,
+    "why": "Myeloproliferative neoplasms such as PV, ET and myelofibrosis."
+   },
+   {
+    "t": "CD5 and CD23 co-expression",
+    "ok": false,
+    "why": "Typical of CLL."
+   },
+   {
+    "t": "t(11;14) with cyclin D1",
+    "ok": false,
+    "why": "Mantle cell lymphoma."
+   }
+  ],
+  "flip": "Pancytopenia, monocytopenia, splenomegaly, dry tap, hairy projections = HCL (TRAP+, BRAF V600E); cladribine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Methaemoglobinaemia",
+  "stem": "A 28-year-old woman given dapsone develops breathlessness and grey-blue lips. SpO2 is 85% on 15 L oxygen but arterial PaO2 is 32 kPa. The blood is chocolate-brown. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Intravenous methylthioninium chloride (methylene blue)",
+    "ok": true,
+    "why": "Treats symptomatic methaemoglobinaemia (saturation gap with high PaO2)."
+   },
+   {
+    "t": "Hyperbaric oxygen",
+    "ok": false,
+    "why": "For carbon monoxide poisoning."
+   },
+   {
+    "t": "Hydroxocobalamin",
+    "ok": false,
+    "why": "For cyanide poisoning."
+   },
+   {
+    "t": "Intravenous N-acetylcysteine",
+    "ok": false,
+    "why": "For paracetamol toxicity."
+   },
+   {
+    "t": "Exchange transfusion as first line",
+    "ok": false,
+    "why": "Reserved for refractory cases or G6PD deficiency."
+   }
+  ],
+  "flip": "Saturation gap + chocolate blood after oxidant drug = methaemoglobinaemia; methylene blue (avoid in G6PD deficiency).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Haemolytic Uraemic Syndrome",
+  "stem": "A 4-year-old boy develops bloody diarrhoea, then reduced urine output 5 days later. Hb 72 g/L, platelets 40 x10^9/L, urea 28 mmol/L, creatinine 310 umol/L. Film shows schistocytes. Which organism is most likely responsible?",
+  "opts": [
+   {
+    "t": "E. coli O157:H7",
+    "ok": true,
+    "why": "Shiga toxin-producing E. coli is the commonest cause of typical HUS."
+   },
+   {
+    "t": "Campylobacter jejuni",
+    "ok": false,
+    "why": "Associated with Guillain-Barre syndrome rather than HUS."
+   },
+   {
+    "t": "Salmonella enteritidis",
+    "ok": false,
+    "why": "Rarely causes HUS."
+   },
+   {
+    "t": "Clostridioides difficile",
+    "ok": false,
+    "why": "Antibiotic-associated colitis."
+   },
+   {
+    "t": "Rotavirus",
+    "ok": false,
+    "why": "Non-bloody diarrhoea."
+   }
+  ],
+  "flip": "HUS triad: MAHA, thrombocytopenia, AKI; typically after STEC O157 diarrhoea.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Essential Thrombocytosis",
+  "stem": "A 61-year-old woman has platelets of 980 x10^9/L on three occasions, Hb 136 g/L, WCC 8.2 x10^9/L, normal ferritin and CRP. She has erythromelalgia. Her blood film is shown. Which mutation is most likely?",
+  "opts": [
+   {
+    "t": "JAK2 V617F",
+    "ok": true,
+    "why": "Found in about half of essential thrombocythaemia cases (CALR and MPL account for most of the rest)."
+   },
+   {
+    "t": "BCR-ABL1",
+    "ok": false,
+    "why": "Should be excluded as CML can present with thrombocytosis, but not the most likely."
+   },
+   {
+    "t": "PML-RARA",
+    "ok": false,
+    "why": "Acute promyelocytic leukaemia."
+   },
+   {
+    "t": "BRAF V600E",
+    "ok": false,
+    "why": "Hairy cell leukaemia."
+   },
+   {
+    "t": "FLT3-ITD",
+    "ok": false,
+    "why": "AML adverse prognostic mutation."
+   }
+  ],
+  "flip": "Film shows markedly increased platelets with normal red cells. ET: persistent platelets >450, JAK2 ~50%, CALR ~25%, MPL; treat high risk with aspirin + hydroxycarbamide.",
+  "check": false,
+  "img": "./packs/notes/pashtaste1/img/haematology/image7.webp"
+ },
+ {
+  "id": "mrcp1g-haematology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "Ten minutes into a red cell transfusion, a 70-year-old woman develops fever 39.5 C, rigors, loin pain and hypotension. Which is the most likely cause?",
+  "opts": [
+   {
+    "t": "ABO-incompatible acute haemolytic transfusion reaction",
+    "ok": true,
+    "why": "Rapid fever, loin pain and shock early in transfusion suggest ABO incompatibility; stop transfusion."
+   },
+   {
+    "t": "Febrile non-haemolytic transfusion reaction",
+    "ok": false,
+    "why": "Mild fever without haemodynamic compromise."
+   },
+   {
+    "t": "Transfusion-associated circulatory overload",
+    "ok": false,
+    "why": "Causes hypertension and pulmonary oedema."
+   },
+   {
+    "t": "Delayed haemolytic transfusion reaction",
+    "ok": false,
+    "why": "Occurs 5-10 days later."
+   },
+   {
+    "t": "Transfusion-associated graft-versus-host disease",
+    "ok": false,
+    "why": "Occurs 1-2 weeks later."
+   }
+  ],
+  "flip": "Early fever, loin pain, hypotension = ABO incompatibility: stop, check patient ID, supportive care.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thrombophilia",
+  "stem": "A 29-year-old woman has a second-trimester miscarriage and a previous DVT. APTT is 48 s (ref 25-35) and does not correct on 50:50 mixing with normal plasma. PT and platelets are normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Antiphospholipid syndrome (lupus anticoagulant)",
+    "ok": true,
+    "why": "Prolonged APTT not correcting on mixing indicates an inhibitor; with thrombosis and pregnancy loss = APS."
+   },
+   {
+    "t": "Haemophilia A",
+    "ok": false,
+    "why": "Factor deficiency corrects on mixing and causes bleeding."
+   },
+   {
+    "t": "Factor V Leiden",
+    "ok": false,
+    "why": "Does not prolong the APTT."
+   },
+   {
+    "t": "Protein C deficiency",
+    "ok": false,
+    "why": "Does not prolong the APTT."
+   },
+   {
+    "t": "Von Willebrand disease",
+    "ok": false,
+    "why": "Bleeding disorder; APTT corrects on mixing."
+   }
+  ],
+  "flip": "Prolonged APTT + thrombosis + no correction on mixing = lupus anticoagulant.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Aplastic Anaemia",
+  "stem": "A 22-year-old man has Hb 72 g/L, neutrophils 0.3 x10^9/L, platelets 9 x10^9/L, reticulocytes 10 x10^9/L. No splenomegaly or lymphadenopathy. Film shows no abnormal cells. Which investigation is diagnostic?",
+  "opts": [
+   {
+    "t": "Bone marrow trephine biopsy",
+    "ok": true,
+    "why": "Shows hypocellular marrow replaced by fat, confirming aplastic anaemia."
+   },
+   {
+    "t": "Peripheral flow cytometry for CD55/CD59",
+    "ok": false,
+    "why": "Screens for PNH clone, associated but not diagnostic."
+   },
+   {
+    "t": "Serum B12 and folate",
+    "ok": false,
+    "why": "Would not explain the low reticulocytes and pancytopenia."
+   },
+   {
+    "t": "Direct antiglobulin test",
+    "ok": false,
+    "why": "For immune haemolysis."
+   },
+   {
+    "t": "Lymph node biopsy",
+    "ok": false,
+    "why": "No lymphadenopathy."
+   }
+  ],
+  "flip": "Pancytopenia + low reticulocytes + no splenomegaly: trephine shows hypocellular marrow in aplastic anaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Anaemia of Chronic Kidney Disease",
+  "stem": "A 64-year-old man with CKD stage 4 has Hb 92 g/L, MCV 86 fL, ferritin 70 ug/L and transferrin saturation 14%. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Intravenous iron before considering an erythropoiesis-stimulating agent",
+    "ok": true,
+    "why": "Functional/absolute iron deficiency (ferritin <100, TSAT <20%) should be corrected first."
+   },
+   {
+    "t": "Start erythropoietin immediately without iron",
+    "ok": false,
+    "why": "ESA response is poor with iron deficiency."
+   },
+   {
+    "t": "Red cell transfusion",
+    "ok": false,
+    "why": "Not indicated at this Hb without symptoms; risks sensitisation before transplant."
+   },
+   {
+    "t": "Oral folic acid",
+    "ok": false,
+    "why": "No evidence of folate deficiency."
+   },
+   {
+    "t": "Bone marrow biopsy",
+    "ok": false,
+    "why": "Normocytic anaemia explained by CKD and iron deficiency."
+   }
+  ],
+  "flip": "CKD anaemia: correct iron (ferritin >100, TSAT >20%) before ESA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Hodgkin’s Lymphoma",
+  "stem": "A 23-year-old woman has painless cervical lymphadenopathy, night sweats and itch. The lymph node biopsy shown contains a large binucleate cell with prominent nucleoli. Which immunophenotype is typical of these cells?",
+  "opts": [
+   {
+    "t": "CD15 and CD30 positive",
+    "ok": true,
+    "why": "Reed-Sternberg cells in classical Hodgkin lymphoma are CD15+ CD30+."
+   },
+   {
+    "t": "CD5 and CD23 positive",
+    "ok": false,
+    "why": "CLL/SLL."
+   },
+   {
+    "t": "CD10 and BCL2 positive",
+    "ok": false,
+    "why": "Follicular lymphoma."
+   },
+   {
+    "t": "CD138 positive",
+    "ok": false,
+    "why": "Plasma cells/myeloma."
+   },
+   {
+    "t": "CD34 and TdT positive",
+    "ok": false,
+    "why": "Lymphoblasts in ALL."
+   }
+  ],
+  "flip": "Reed-Sternberg cells: owl-eye, CD15+ CD30+; nodular sclerosing commonest.",
+  "check": false,
+  "img": "./packs/notes/pashtaste1/img/haematology/image11.webp"
+ },
+ {
+  "id": "mrcp1g-haematology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Acute Lymphoblastic Leukaemia",
+  "stem": "A 4-year-old girl has bone pain, pallor and petechiae. WCC 48 x10^9/L with blasts, Hb 70 g/L, platelets 25 x10^9/L. Flow cytometry shows CD10, CD19 and TdT positive blasts. Which cytogenetic finding confers the best prognosis?",
+  "opts": [
+   {
+    "t": "Hyperdiploidy (or t(12;21) ETV6-RUNX1)",
+    "ok": true,
+    "why": "Favourable cytogenetics in childhood B-ALL."
+   },
+   {
+    "t": "t(9;22) BCR-ABL1",
+    "ok": false,
+    "why": "Philadelphia-positive ALL is poor prognosis."
+   },
+   {
+    "t": "t(4;11) KMT2A rearrangement",
+    "ok": false,
+    "why": "Poor prognosis, especially in infants."
+   },
+   {
+    "t": "Hypodiploidy",
+    "ok": false,
+    "why": "Poor prognosis."
+   },
+   {
+    "t": "Complex karyotype",
+    "ok": false,
+    "why": "Poor prognosis."
+   }
+  ],
+  "flip": "Childhood ALL: hyperdiploidy and t(12;21) good; t(9;22), t(4;11), hypodiploidy poor.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Heparin",
+  "stem": "A 75-year-old woman on IV unfractionated heparin has APTT ratio >5 and develops haematemesis. What is the most appropriate reversal agent?",
+  "opts": [
+   {
+    "t": "Protamine sulfate",
+    "ok": true,
+    "why": "Fully reverses unfractionated heparin (only partially reverses LMWH)."
+   },
+   {
+    "t": "Vitamin K",
+    "ok": false,
+    "why": "Reverses warfarin."
+   },
+   {
+    "t": "Idarucizumab",
+    "ok": false,
+    "why": "Reverses dabigatran."
+   },
+   {
+    "t": "Andexanet alfa",
+    "ok": false,
+    "why": "Reverses factor Xa inhibitors."
+   },
+   {
+    "t": "Tranexamic acid alone",
+    "ok": false,
+    "why": "Antifibrinolytic, not a heparin antidote."
+   }
+  ],
+  "flip": "UFH monitored by APTT, reversed by protamine; LMWH by anti-Xa, partially reversed.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thalassaemias",
+  "stem": "A 14-year-old with beta-thalassaemia major on regular transfusions has ferritin 3200 ug/L and cardiac MRI T2* of 9 ms. What is the main cause of mortality this monitoring aims to prevent?",
+  "opts": [
+   {
+    "t": "Cardiac failure/arrhythmia from iron overload",
+    "ok": true,
+    "why": "Low cardiac T2* (<10 ms) signifies severe myocardial iron; needs intensified chelation."
+   },
+   {
+    "t": "Hepatocellular carcinoma",
+    "ok": false,
+    "why": "A risk but not the main cause of death."
+   },
+   {
+    "t": "Diabetes mellitus",
+    "ok": false,
+    "why": "An endocrine complication, not the leading cause of death."
+   },
+   {
+    "t": "Osteoporotic fracture",
+    "ok": false,
+    "why": "Morbidity rather than leading mortality."
+   },
+   {
+    "t": "Transfusion-transmitted infection",
+    "ok": false,
+    "why": "Rare with modern screening."
+   }
+  ],
+  "flip": "Thalassaemia major: cardiac iron overload is the leading cause of death; monitor T2* and chelate (desferrioxamine, deferasirox).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Immunodeficiency",
+  "stem": "A 10-month-old boy has recurrent bacterial pneumonia since 6 months of age. Serum IgG, IgA and IgM are all very low and flow cytometry shows absent CD19+ B cells. Which gene is most likely mutated?",
+  "opts": [
+   {
+    "t": "BTK",
+    "ok": true,
+    "why": "X-linked agammaglobulinaemia: absent B cells, low all immunoglobulins, presents after maternal IgG wanes."
+   },
+   {
+    "t": "CD40 ligand",
+    "ok": false,
+    "why": "Hyper-IgM syndrome with normal/high IgM."
+   },
+   {
+    "t": "WAS",
+    "ok": false,
+    "why": "Wiskott-Aldrich: eczema, thrombocytopenia, small platelets."
+   },
+   {
+    "t": "ADA",
+    "ok": false,
+    "why": "SCID with absent T cells."
+   },
+   {
+    "t": "22q11 deletion",
+    "ok": false,
+    "why": "DiGeorge: T-cell defect, hypocalcaemia."
+   }
+  ],
+  "flip": "XLA (BTK): boys, infections after 6 months, absent B cells, all Ig low.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "A 58-year-old man on warfarin (INR 8.5) presents with an acute intracranial haemorrhage. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Stop warfarin, give prothrombin complex concentrate and IV vitamin K",
+    "ok": true,
+    "why": "Major bleeding on warfarin requires PCC plus 5-10 mg IV vitamin K."
+   },
+   {
+    "t": "Fresh frozen plasma alone",
+    "ok": false,
+    "why": "Slower and less effective than PCC; use only if PCC unavailable."
+   },
+   {
+    "t": "Oral vitamin K 1 mg alone",
+    "ok": false,
+    "why": "For high INR without major bleeding."
+   },
+   {
+    "t": "Platelet transfusion",
+    "ok": false,
+    "why": "Does not reverse warfarin."
+   },
+   {
+    "t": "Protamine sulfate",
+    "ok": false,
+    "why": "Reverses heparin."
+   }
+  ],
+  "flip": "Major warfarin bleed: stop warfarin, PCC + IV vitamin K 5-10 mg.",
+  "check": false
+ }
+]

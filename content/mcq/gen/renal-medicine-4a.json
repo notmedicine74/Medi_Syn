@@ -1,0 +1,704 @@
+[
+ {
+  "id": "mrcp1g-renal-medicine-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "A 71-year-old man with AKI (creatinine 486 umol/L) has potassium 7.3 mmol/L. ECG shows tall peaked T waves, absent P waves and a QRS duration of 150 ms. What is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "IV 10% calcium gluconate 30 mL",
+    "ok": true,
+    "why": "ECG changes of hyperkalaemia: stabilise the myocardium first."
+   },
+   {
+    "t": "IV insulin 10 units with 25 g glucose",
+    "ok": false,
+    "why": "Shifts potassium into cells but does not protect the myocardium; give after calcium."
+   },
+   {
+    "t": "Nebulised salbutamol 10 mg",
+    "ok": false,
+    "why": "Adjunct to shift potassium; not first with ECG changes."
+   },
+   {
+    "t": "Oral sodium zirconium cyclosilicate",
+    "ok": false,
+    "why": "Removes potassium slowly; not for the emergency."
+   },
+   {
+    "t": "IV sodium bicarbonate 8.4% 50 mL",
+    "ok": false,
+    "why": "Not routine; only considered in severe acidosis."
+   }
+  ],
+  "flip": "Hyperkalaemia with ECG changes: IV calcium first, then insulin-glucose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Tubular Necrosis",
+  "stem": "A 66-year-old woman became oliguric 3 days after a prolonged hypotensive episode with sepsis. Creatinine has risen from 82 to 402 umol/L. Urine: sodium 64 mmol/L, osmolality 290 mOsm/kg, fractional excretion of sodium 3.2%; microscopy shows muddy brown granular casts. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Acute tubular necrosis",
+    "ok": true,
+    "why": "High urine sodium, FENa >2%, isosthenuric urine and granular casts."
+   },
+   {
+    "t": "Prerenal AKI",
+    "ok": false,
+    "why": "Would give urine sodium <20 mmol/L, FENa <1% and concentrated urine."
+   },
+   {
+    "t": "Acute interstitial nephritis",
+    "ok": false,
+    "why": "White cell casts and eosinophiluria, usually drug-related."
+   },
+   {
+    "t": "Rapidly progressive glomerulonephritis",
+    "ok": false,
+    "why": "Red cell casts and haematuria expected."
+   },
+   {
+    "t": "Bilateral ureteric obstruction",
+    "ok": false,
+    "why": "Bland urine; hydronephrosis on ultrasound."
+   }
+  ],
+  "flip": "ATN: urine Na >40, FENa >2%, osmolality <350, muddy brown casts.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Contrast-induced Nephropathy",
+  "stem": "A 74-year-old man with diabetes and eGFR 24 mL/min/1.73m2 needs a contrast-enhanced CT of the abdomen. Which measure has the best evidence for reducing the risk of contrast-induced nephropathy?",
+  "opts": [
+   {
+    "t": "IV isotonic sodium chloride 0.9% before and after the scan",
+    "ok": true,
+    "why": "Volume expansion with isotonic crystalloid is the main preventive measure."
+   },
+   {
+    "t": "Oral N-acetylcysteine",
+    "ok": false,
+    "why": "Trials (e.g. PRESERVE) showed no benefit."
+   },
+   {
+    "t": "Prophylactic haemodialysis after the scan",
+    "ok": false,
+    "why": "No benefit and possible harm."
+   },
+   {
+    "t": "IV furosemide after contrast",
+    "ok": false,
+    "why": "May worsen injury by causing volume depletion."
+   },
+   {
+    "t": "Using high-osmolar contrast",
+    "ok": false,
+    "why": "High-osmolar agents raise risk; use low- or iso-osmolar contrast."
+   }
+  ],
+  "flip": "Prevent CIN: IV isotonic fluid, lowest dose of low/iso-osmolar contrast.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Chronic Kidney Disease Mineral and Bone Disorder",
+  "stem": "A 58-year-old woman with CKD stage 4 (eGFR 18) has followed a low-phosphate diet for 3 months. Bloods: adjusted calcium 2.18 mmol/L, phosphate 2.1 mmol/L, PTH 38 pmol/L (1.6-6.9). What is the most appropriate first-line drug?",
+  "opts": [
+   {
+    "t": "Calcium acetate",
+    "ok": true,
+    "why": "NICE first-line phosphate binder in CKD when diet fails."
+   },
+   {
+    "t": "Cinacalcet",
+    "ok": false,
+    "why": "Calcimimetic for refractory tertiary hyperparathyroidism on dialysis, not first line."
+   },
+   {
+    "t": "Alendronic acid",
+    "ok": false,
+    "why": "Bisphosphonates are avoided in advanced CKD."
+   },
+   {
+    "t": "Colecalciferol 2000 units daily alone",
+    "ok": false,
+    "why": "Does not control hyperphosphataemia."
+   },
+   {
+    "t": "Aluminium hydroxide long term",
+    "ok": false,
+    "why": "Aluminium toxicity (bone disease, encephalopathy)."
+   }
+  ],
+  "flip": "CKD-MBD with high phosphate despite diet: calcium acetate first.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Medullary Sponge Kidney",
+  "stem": "A 38-year-old woman has recurrent calcium stones and microscopic haematuria. CT urography shows linear striations of contrast in the renal papillae (a 'paintbrush' appearance) and clusters of medullary calcification in both kidneys, with normal cortex. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Medullary sponge kidney",
+    "ok": true,
+    "why": "Dilated papillary collecting ducts give a paintbrush/bouquet pattern with medullary nephrocalcinosis."
+   },
+   {
+    "t": "Autosomal dominant polycystic kidney disease",
+    "ok": false,
+    "why": "Large kidneys with many cortical and medullary cysts."
+   },
+   {
+    "t": "Papillary necrosis",
+    "ok": false,
+    "why": "Ring shadows and sloughed papillae, often with analgesic use or diabetes."
+   },
+   {
+    "t": "Renal tuberculosis",
+    "ok": false,
+    "why": "Calyceal distortion, strictures and cortical scarring."
+   },
+   {
+    "t": "Primary hyperoxaluria",
+    "ok": false,
+    "why": "Diffuse cortical and medullary nephrocalcinosis with early renal failure."
+   }
+  ],
+  "flip": "Paintbrush papillae + medullary calcification = medullary sponge kidney.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "A 34-year-old man is found confused after drinking an unknown liquid from a garage. ABG on air: pH 7.08, PaCO2 2.6 kPa, HCO3- 7 mmol/L, lactate 2.1 mmol/L. Na 140, Cl 101 mmol/L, creatinine 268 umol/L. Measured osmolality 332 mOsm/kg, calculated 296 mOsm/kg. Urine microscopy shows envelope-shaped crystals. What is the most appropriate specific treatment?",
+  "opts": [
+   {
+    "t": "IV fomepizole",
+    "ok": true,
+    "why": "Raised anion gap and osmolar gap with calcium oxalate crystals: ethylene glycol; block alcohol dehydrogenase."
+   },
+   {
+    "t": "IV N-acetylcysteine",
+    "ok": false,
+    "why": "Antidote for paracetamol."
+   },
+   {
+    "t": "IV sodium bicarbonate alone",
+    "ok": false,
+    "why": "Supportive only; does not stop toxic metabolite formation."
+   },
+   {
+    "t": "Oral activated charcoal",
+    "ok": false,
+    "why": "Does not bind alcohols."
+   },
+   {
+    "t": "IV naloxone",
+    "ok": false,
+    "why": "Opioid reversal; irrelevant here."
+   }
+  ],
+  "flip": "High anion gap + osmolar gap + oxalate crystals = ethylene glycol: fomepizole ± haemodialysis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Minimal Change Disease",
+  "stem": "A 4-year-old boy has 1 week of facial and leg swelling. BP 96/60 mmHg. Urine dipstick protein 4+, no blood. Serum albumin 14 g/L, creatinine 32 umol/L, complement C3 and C4 normal. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Oral prednisolone without renal biopsy",
+    "ok": true,
+    "why": "Typical childhood nephrotic syndrome is presumed minimal change and treated with steroids first."
+   },
+   {
+    "t": "Renal biopsy before any treatment",
+    "ok": false,
+    "why": "Biopsy only for atypical features or steroid resistance."
+   },
+   {
+    "t": "Oral ciclosporin",
+    "ok": false,
+    "why": "Second-line for steroid-dependent or resistant disease."
+   },
+   {
+    "t": "IV cyclophosphamide",
+    "ok": false,
+    "why": "Not first line."
+   },
+   {
+    "t": "Rituximab",
+    "ok": false,
+    "why": "Reserved for frequently relapsing or steroid-dependent disease."
+   }
+  ],
+  "flip": "Child with nephrotic syndrome, no haematuria, normal complement: steroids, no biopsy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Focal Segmental Glomerulosclerosis",
+  "stem": "A 36-year-old man of West African descent with untreated HIV infection has heavy proteinuria (urine PCR 900 mg/mmol) and rapidly rising creatinine. Ultrasound shows large echogenic kidneys. What is the most likely finding on renal biopsy?",
+  "opts": [
+   {
+    "t": "Collapsing focal segmental glomerulosclerosis",
+    "ok": true,
+    "why": "HIV-associated nephropathy: collapsing FSGS with tubular microcysts, linked to APOL1 variants."
+   },
+   {
+    "t": "Minimal change disease",
+    "ok": false,
+    "why": "Normal light microscopy; not typical of HIVAN."
+   },
+   {
+    "t": "Membranous nephropathy",
+    "ok": false,
+    "why": "Linked with hepatitis B, malignancy and anti-PLA2R."
+   },
+   {
+    "t": "Mesangial IgA deposition",
+    "ok": false,
+    "why": "IgA nephropathy presents with haematuria."
+   },
+   {
+    "t": "Crescentic glomerulonephritis",
+    "ok": false,
+    "why": "Causes nephritic picture with haematuria."
+   }
+  ],
+  "flip": "HIVAN = collapsing FSGS, large echogenic kidneys.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Interstitial Nephritis",
+  "stem": "A 69-year-old woman started omeprazole 6 weeks ago. She has a rash and low-grade fever. Creatinine has risen from 78 to 252 umol/L. Eosinophils 1.1 x10^9/L. Urine: protein 1+, white cells ++, no nitrites, culture sterile, white cell casts seen. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Stop omeprazole",
+    "ok": true,
+    "why": "Drug-induced acute interstitial nephritis: withdraw the culprit first; steroids considered if no recovery."
+   },
+   {
+    "t": "Start oral trimethoprim",
+    "ok": false,
+    "why": "Sterile pyuria; not a UTI, and trimethoprim may worsen the creatinine."
+   },
+   {
+    "t": "Start IV cyclophosphamide",
+    "ok": false,
+    "why": "Not used for AIN."
+   },
+   {
+    "t": "Plasma exchange",
+    "ok": false,
+    "why": "For anti-GBM disease, not AIN."
+   },
+   {
+    "t": "Arrange urgent haemodialysis",
+    "ok": false,
+    "why": "No stated indication."
+   }
+  ],
+  "flip": "AIN: rash, fever, eosinophilia, sterile pyuria, WCC casts after a new drug: stop it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Membranous Nephropathy",
+  "stem": "A 52-year-old man has nephrotic syndrome. Urine has no red cells. Renal biopsy shows thickened glomerular basement membranes with subepithelial 'spikes' on silver stain. Which blood test best supports primary disease?",
+  "opts": [
+   {
+    "t": "Anti-phospholipase A2 receptor (PLA2R) antibody",
+    "ok": true,
+    "why": "Positive in about 70-80% of primary membranous nephropathy."
+   },
+   {
+    "t": "Anti-GBM antibody",
+    "ok": false,
+    "why": "Anti-GBM disease: linear IgG, nephritic."
+   },
+   {
+    "t": "ANCA",
+    "ok": false,
+    "why": "Pauci-immune crescentic GN."
+   },
+   {
+    "t": "Anti-streptolysin O titre",
+    "ok": false,
+    "why": "Post-streptococcal GN with subepithelial humps."
+   },
+   {
+    "t": "Low C3 with normal C4",
+    "ok": false,
+    "why": "Suggests post-infectious or C3 glomerulopathy."
+   }
+  ],
+  "flip": "Membranous: subepithelial spikes; anti-PLA2R = primary disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "An 82-year-old man has 3 days of reduced urine output and lower abdominal discomfort. Creatinine 612 umol/L (baseline 95), potassium 5.9 mmol/L. Renal ultrasound shows bilateral hydronephrosis with dilated ureters and a bladder volume of 1100 mL. What is the most appropriate immediate step?",
+  "opts": [
+   {
+    "t": "Insert a urethral catheter",
+    "ok": true,
+    "why": "Bladder outflow obstruction causing post-renal AKI: decompress the bladder."
+   },
+   {
+    "t": "Bilateral nephrostomies",
+    "ok": false,
+    "why": "For obstruction above the bladder, or if catheterisation fails."
+   },
+   {
+    "t": "Start tamsulosin and review in 1 week",
+    "ok": false,
+    "why": "Too slow for obstructive AKI with retention."
+   },
+   {
+    "t": "Urgent haemodialysis",
+    "ok": false,
+    "why": "Relieve obstruction first; no stated indication."
+   },
+   {
+    "t": "IV 0.9% sodium chloride and recheck creatinine",
+    "ok": false,
+    "why": "Does not treat the cause."
+   }
+  ],
+  "flip": "Bilateral hydronephrosis + large bladder = outflow obstruction: catheterise; watch for post-obstructive diuresis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Chronic Kidney Disease Mineral and Bone Disorder",
+  "stem": "A 49-year-old man on haemodialysis for 8 years has bone pain. Lateral spine X-ray shows alternating sclerotic bands at the upper and lower vertebral endplates with lucent central bands. Bloods: adjusted calcium 2.32 mmol/L, phosphate 2.3 mmol/L, ALP 410 U/L, PTH 96 pmol/L. What is the most likely cause of the X-ray appearance?",
+  "opts": [
+   {
+    "t": "Secondary hyperparathyroidism (renal osteodystrophy)",
+    "ok": true,
+    "why": "'Rugger jersey' spine is typical of CKD-related hyperparathyroid bone disease."
+   },
+   {
+    "t": "Osteopetrosis",
+    "ok": false,
+    "why": "Diffuse dense bones; 'bone-in-bone', not linked to CKD bloods."
+   },
+   {
+    "t": "Paget disease of bone",
+    "ok": false,
+    "why": "Picture-frame vertebra with enlargement; normal PTH."
+   },
+   {
+    "t": "Dialysis-related beta-2 microglobulin amyloidosis",
+    "ok": false,
+    "why": "Carpal tunnel and bone cysts, not endplate sclerosis."
+   },
+   {
+    "t": "Adynamic bone disease",
+    "ok": false,
+    "why": "Low PTH and low turnover."
+   }
+  ],
+  "flip": "Rugger jersey spine = renal osteodystrophy from secondary hyperparathyroidism.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "IgA Nephropathy",
+  "stem": "A 22-year-old man has visible haematuria that began 1 day after the start of a sore throat. BP 128/78 mmHg. Creatinine 84 umol/L, urine PCR 40 mg/mmol, C3 and C4 normal. He had a similar episode last year. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "IgA nephropathy",
+    "ok": true,
+    "why": "Synpharyngitic haematuria 1-2 days after infection, recurrent, normal complement."
+   },
+   {
+    "t": "Post-streptococcal glomerulonephritis",
+    "ok": false,
+    "why": "Haematuria 1-3 weeks after infection with low C3."
+   },
+   {
+    "t": "Thin basement membrane disease",
+    "ok": false,
+    "why": "Persistent microscopic haematuria, not episodic visible haematuria with infection."
+   },
+   {
+    "t": "Alport syndrome",
+    "ok": false,
+    "why": "Haematuria with deafness and family history."
+   },
+   {
+    "t": "Membranoproliferative glomerulonephritis",
+    "ok": false,
+    "why": "Usually low complement."
+   }
+  ],
+  "flip": "Haematuria within 1-2 days of URTI = IgA nephropathy; 1-3 weeks with low C3 = post-strep GN.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Drug Nephrotoxicity",
+  "stem": "A 63-year-old woman is on day 10 of IV treatment for infective endocarditis. Urine output is 1.8 L/day but creatinine has risen from 70 to 224 umol/L. Bloods: magnesium 0.48 mmol/L, potassium 3.1 mmol/L. Urine shows granular casts. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Gentamicin",
+    "ok": true,
+    "why": "Aminoglycosides cause non-oliguric ATN with magnesium and potassium wasting, usually after 5-10 days."
+   },
+   {
+    "t": "Benzylpenicillin",
+    "ok": false,
+    "why": "Rarely causes AIN; no magnesium wasting."
+   },
+   {
+    "t": "Vancomycin",
+    "ok": false,
+    "why": "Nephrotoxic, but magnesium wasting is typical of aminoglycosides."
+   },
+   {
+    "t": "Flucloxacillin",
+    "ok": false,
+    "why": "Associated with cholestasis and AIN."
+   },
+   {
+    "t": "Rifampicin",
+    "ok": false,
+    "why": "Rarely causes AIN; no magnesium wasting."
+   }
+  ],
+  "flip": "Non-oliguric ATN + low Mg/K after 1 week of IV antibiotics = aminoglycoside.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Glomerulonephritis (Nephrotic and Nephritic syndrome)",
+  "stem": "A 24-year-old man who smokes has haemoptysis and creatinine rising from 110 to 540 umol/L over 5 days. Urine: blood 3+, protein 2+, red cell casts. Chest X-ray shows bilateral alveolar shadowing. Renal biopsy shows crescents with linear IgG along the glomerular basement membrane. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Plasma exchange with corticosteroids and cyclophosphamide",
+    "ok": true,
+    "why": "Anti-GBM (Goodpasture) disease: remove antibody and suppress its production."
+   },
+   {
+    "t": "Corticosteroids alone",
+    "ok": false,
+    "why": "Not enough for anti-GBM disease."
+   },
+   {
+    "t": "Rituximab alone",
+    "ok": false,
+    "why": "Not standard first line in anti-GBM disease."
+   },
+   {
+    "t": "Supportive care with ACE inhibitor",
+    "ok": false,
+    "why": "Rapidly progressive disease needs urgent immunosuppression."
+   },
+   {
+    "t": "IV immunoglobulin",
+    "ok": false,
+    "why": "Not standard treatment."
+   }
+  ],
+  "flip": "Linear IgG + pulmonary haemorrhage = anti-GBM: plasma exchange + steroids + cyclophosphamide.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "An 80-year-old woman has 4 days of diarrhoea and vomiting. BP 92/54 mmHg, HR 108. Creatinine 198 umol/L (baseline 76), urea 24 mmol/L. Urine: sodium 9 mmol/L, osmolality 640 mOsm/kg, FENa 0.4%, bland sediment. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "IV crystalloid fluid resuscitation",
+    "ok": true,
+    "why": "Prerenal AKI: low urine sodium, FENa <1%, concentrated urine; restore perfusion."
+   },
+   {
+    "t": "IV furosemide",
+    "ok": false,
+    "why": "Worsens volume depletion."
+   },
+   {
+    "t": "Urgent renal biopsy",
+    "ok": false,
+    "why": "No features of intrinsic renal disease."
+   },
+   {
+    "t": "Urgent haemodialysis",
+    "ok": false,
+    "why": "No indication."
+   },
+   {
+    "t": "IV methylprednisolone",
+    "ok": false,
+    "why": "No glomerulonephritis or AIN."
+   }
+  ],
+  "flip": "Prerenal: urine Na <20, FENa <1%, osmolality >500 - give fluids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Minimal Change Disease",
+  "stem": "A 67-year-old man has taken naproxen daily for 2 months for knee pain. He now has marked oedema, serum albumin 17 g/L, urine PCR 780 mg/mmol and bland urine sediment. Which renal biopsy finding is most likely?",
+  "opts": [
+   {
+    "t": "Normal light microscopy with diffuse podocyte foot process effacement on electron microscopy",
+    "ok": true,
+    "why": "NSAIDs can cause minimal change disease (often with interstitial nephritis)."
+   },
+   {
+    "t": "Subepithelial spikes on silver stain",
+    "ok": false,
+    "why": "Membranous nephropathy."
+   },
+   {
+    "t": "Mesangial IgA deposits",
+    "ok": false,
+    "why": "IgA nephropathy with haematuria."
+   },
+   {
+    "t": "Linear IgG along the GBM",
+    "ok": false,
+    "why": "Anti-GBM disease."
+   },
+   {
+    "t": "Kimmelstiel-Wilson nodules",
+    "ok": false,
+    "why": "Diabetic nephropathy."
+   }
+  ],
+  "flip": "NSAID-induced nephrotic syndrome: minimal change with foot process effacement on EM.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Contrast-induced Nephropathy",
+  "stem": "A 70-year-old man had coronary angiography 3 days ago. Creatinine has risen from 130 to 205 umol/L. Urine output is normal and he is euvolaemic. Which feature best supports contrast-induced nephropathy rather than atheroembolic renal disease?",
+  "opts": [
+   {
+    "t": "Creatinine rising within 48-72 hours and expected to peak at 3-5 days",
+    "ok": true,
+    "why": "CIN is early and usually recovers within 1-3 weeks."
+   },
+   {
+    "t": "Livedo reticularis on the feet",
+    "ok": false,
+    "why": "Suggests cholesterol emboli."
+   },
+   {
+    "t": "Eosinophilia and low complement",
+    "ok": false,
+    "why": "Typical of atheroembolic disease."
+   },
+   {
+    "t": "Progressive decline over several weeks",
+    "ok": false,
+    "why": "Points to atheroemboli."
+   },
+   {
+    "t": "Retinal Hollenhorst plaques",
+    "ok": false,
+    "why": "Cholesterol emboli."
+   }
+  ],
+  "flip": "CIN: creatinine up at 24-72 h, peaks 3-5 days; atheroemboli: weeks, livedo, eosinophilia, low C3.",
+  "check": true
+ }
+]

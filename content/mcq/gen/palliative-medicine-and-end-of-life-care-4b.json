@@ -1,0 +1,616 @@
+[
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "Regarding opioid prescribing in palliative care:",
+  "items": [
+   {
+    "t": "The breakthrough dose of oral morphine is usually one-sixth of the total 24-hour dose.",
+    "ok": true,
+    "why": "NICE: breakthrough = 1/10 to 1/6 of daily dose; 1/6 is the classic figure."
+   },
+   {
+    "t": "Oral morphine is approximately twice as potent as subcutaneous morphine.",
+    "ok": false,
+    "why": "Subcutaneous morphine is about twice as potent as oral; divide the oral dose by 2."
+   },
+   {
+    "t": "Oxycodone is preferred over morphine in mild to moderate renal impairment.",
+    "ok": true,
+    "why": "Morphine metabolites (M3G/M6G) accumulate in renal failure; oxycodone is safer."
+   },
+   {
+    "t": "A laxative should be co-prescribed routinely with regular opioids.",
+    "ok": true,
+    "why": "Tolerance does not develop to opioid-induced constipation."
+   },
+   {
+    "t": "Nausea from opioids typically persists unchanged for as long as the drug is taken.",
+    "ok": false,
+    "why": "Opioid nausea is usually transient, settling within about a week."
+   }
+  ],
+  "flip": "Breakthrough = 1/6 daily dose; SC morphine = half oral dose; always add a laxative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "Regarding laxatives in palliative care:",
+  "items": [
+   {
+    "t": "Lactulose is an osmotic laxative.",
+    "ok": true,
+    "why": "It draws water into the colonic lumen."
+   },
+   {
+    "t": "Senna is a stimulant laxative.",
+    "ok": true,
+    "why": "It stimulates colonic myenteric activity."
+   },
+   {
+    "t": "Bulk-forming laxatives are first choice for opioid-induced constipation.",
+    "ok": false,
+    "why": "Bulk-formers need high fluid intake and are ineffective for opioid constipation; use stimulant plus softener."
+   },
+   {
+    "t": "Methylnaltrexone is a peripherally acting mu-opioid receptor antagonist.",
+    "ok": true,
+    "why": "It does not cross the blood-brain barrier, so analgesia is preserved."
+   },
+   {
+    "t": "Stimulant laxatives are safe to use in suspected complete bowel obstruction.",
+    "ok": false,
+    "why": "Stimulants are contraindicated in complete obstruction (colic, perforation risk)."
+   }
+  ],
+  "flip": "Opioid constipation: stimulant + softener; methylnaltrexone if refractory; no stimulants in obstruction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "Regarding motor neurone disease (MND):",
+  "items": [
+   {
+    "t": "Sensory loss is a typical feature.",
+    "ok": false,
+    "why": "MND is a pure motor disorder; objective sensory loss suggests another diagnosis."
+   },
+   {
+    "t": "External ocular movements are usually spared.",
+    "ok": true,
+    "why": "Eye movements and sphincters are characteristically spared."
+   },
+   {
+    "t": "Riluzole acts by reducing glutamate release.",
+    "ok": true,
+    "why": "It is an anti-glutamatergic agent that prolongs survival by a few months."
+   },
+   {
+    "t": "Mutations in SOD1 are associated with familial MND.",
+    "ok": true,
+    "why": "SOD1 (and C9orf72) are recognised familial causes."
+   },
+   {
+    "t": "Non-invasive ventilation shortens survival in MND with respiratory failure.",
+    "ok": false,
+    "why": "NIV improves both survival and quality of life."
+   }
+  ],
+  "flip": "MND: no sensory loss, eyes and sphincters spared; riluzole and NIV prolong survival.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "Regarding hepatic encephalopathy:",
+  "items": [
+   {
+    "t": "Gastrointestinal bleeding is a recognised precipitant.",
+    "ok": true,
+    "why": "Blood in the gut is a protein load that increases ammonia production."
+   },
+   {
+    "t": "Lactulose acts partly by acidifying colonic contents, trapping ammonia as ammonium.",
+    "ok": true,
+    "why": "Low pH converts NH3 to non-absorbable NH4+."
+   },
+   {
+    "t": "Rifaximin is used for secondary prevention of hepatic encephalopathy.",
+    "ok": true,
+    "why": "NICE recommends rifaximin to reduce recurrence, usually added to lactulose."
+   },
+   {
+    "t": "Asterixis is specific to hepatic encephalopathy.",
+    "ok": false,
+    "why": "Flapping tremor also occurs in uraemia and CO2 retention."
+   },
+   {
+    "t": "Long-term protein restriction is routinely recommended.",
+    "ok": false,
+    "why": "Protein restriction worsens malnutrition; normal protein intake is advised."
+   }
+  ],
+  "flip": "HE: treat the precipitant, lactulose, then rifaximin for prevention; do not restrict protein.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "Regarding aspiration pneumonia:",
+  "items": [
+   {
+    "t": "In an upright patient, the right lower lobe is the most commonly affected site.",
+    "ok": true,
+    "why": "The right main bronchus is wider, shorter and more vertical."
+   },
+   {
+    "t": "In a supine patient, the posterior segment of the right upper lobe may be affected.",
+    "ok": true,
+    "why": "Dependent segments when lying flat include the posterior upper lobe and apical lower lobe segments."
+   },
+   {
+    "t": "Reduced conscious level is a recognised risk factor.",
+    "ok": true,
+    "why": "Loss of airway protective reflexes allows aspiration."
+   },
+   {
+    "t": "Chemical pneumonitis after aspiration of gastric acid always requires antibiotics.",
+    "ok": false,
+    "why": "Aspiration pneumonitis is a chemical injury; antibiotics are not routinely needed unless infection develops."
+   },
+   {
+    "t": "Stroke patients should be given oral food before a swallow screen is completed.",
+    "ok": false,
+    "why": "Swallow screening is required before oral intake after stroke."
+   }
+  ],
+  "flip": "Upright aspiration = right lower lobe; pneumonitis is chemical, pneumonia is infective.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "Regarding renal handling of drugs:",
+  "items": [
+   {
+    "t": "Only unbound (free) drug is filtered at the glomerulus.",
+    "ok": true,
+    "why": "Protein-bound drug is too large to be filtered."
+   },
+   {
+    "t": "Alkalinisation of urine increases elimination of weak acids such as salicylate.",
+    "ok": true,
+    "why": "Ionised drug is trapped in alkaline urine (ion trapping)."
+   },
+   {
+    "t": "Probenecid reduces tubular secretion of penicillin.",
+    "ok": true,
+    "why": "It competes for the organic anion transporter."
+   },
+   {
+    "t": "Digoxin dosing is unaffected by renal impairment.",
+    "ok": false,
+    "why": "Digoxin is renally excreted; dose reduction is needed."
+   },
+   {
+    "t": "A drug with renal clearance greater than GFR must undergo net tubular secretion.",
+    "ok": true,
+    "why": "Clearance above GFR can only be explained by secretion."
+   }
+  ],
+  "flip": "Clearance > GFR = secretion; alkaline urine traps weak acids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "Regarding anticipatory medicines for the last days of life:",
+  "items": [
+   {
+    "t": "Hyoscine butylbromide may be used for respiratory secretions.",
+    "ok": true,
+    "why": "Antimuscarinic; does not cross the blood-brain barrier, so less sedating than hyoscine hydrobromide."
+   },
+   {
+    "t": "Midazolam is used for terminal agitation.",
+    "ok": true,
+    "why": "Subcutaneous midazolam is first line for terminal agitation/anxiety."
+   },
+   {
+    "t": "Levomepromazine is a recognised antiemetic in palliative care.",
+    "ok": true,
+    "why": "Broad-spectrum antiemetic, also sedating."
+   },
+   {
+    "t": "Metoclopramide is the antiemetic of choice in complete bowel obstruction with colic.",
+    "ok": false,
+    "why": "Prokinetics are avoided in complete obstruction with colic; use cyclizine or hyoscine butylbromide."
+   },
+   {
+    "t": "Haloperidol is first line for opioid-induced nausea.",
+    "ok": true,
+    "why": "Chemically mediated nausea (CTZ) responds to haloperidol."
+   }
+  ],
+  "flip": "Secretions: hyoscine butylbromide; agitation: midazolam; no prokinetic in obstruction with colic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "Regarding opioid toxicity and switching:",
+  "items": [
+   {
+    "t": "Myoclonus and hallucinations suggest opioid toxicity.",
+    "ok": true,
+    "why": "Classic neurotoxicity signs, often with renal impairment."
+   },
+   {
+    "t": "Pinpoint pupils with respiratory rate 6/min warrant naloxone.",
+    "ok": true,
+    "why": "Life-threatening opioid toxicity is reversed with titrated naloxone."
+   },
+   {
+    "t": "Transdermal fentanyl is suitable for rapidly changing, unstable pain.",
+    "ok": false,
+    "why": "Patches take 12-24 h to reach steady state; reserved for stable pain."
+   },
+   {
+    "t": "Oral oxycodone is roughly 1.5-2 times as potent as oral morphine.",
+    "ok": true,
+    "why": "10 mg oxycodone is approximately 15-20 mg morphine."
+   },
+   {
+    "t": "Fentanyl is predominantly renally excreted as active metabolites.",
+    "ok": false,
+    "why": "Fentanyl is hepatically metabolised to inactive metabolites; useful in renal failure."
+   }
+  ],
+  "flip": "Opioid toxicity: myoclonus, hallucinations; fentanyl for renal failure but only for stable pain.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "Regarding adjuvant analgesia in cancer pain:",
+  "items": [
+   {
+    "t": "Neuropathic pain may be treated with amitriptyline, duloxetine, gabapentin or pregabalin.",
+    "ok": true,
+    "why": "NICE first-line options for neuropathic pain."
+   },
+   {
+    "t": "Bone metastasis pain often responds to single-fraction palliative radiotherapy.",
+    "ok": true,
+    "why": "A single 8 Gy fraction is effective for painful bone metastases."
+   },
+   {
+    "t": "Bisphosphonates can reduce pain from bone metastases.",
+    "ok": true,
+    "why": "They reduce skeletal-related events and bone pain."
+   },
+   {
+    "t": "Dexamethasone has a role in liver capsule pain.",
+    "ok": true,
+    "why": "Reduces peritumoural oedema and capsular stretch."
+   },
+   {
+    "t": "NSAIDs have no role in pain from bone metastases.",
+    "ok": false,
+    "why": "NSAIDs are useful adjuvants for bone pain."
+   }
+  ],
+  "flip": "Bone mets: NSAID, radiotherapy, bisphosphonate; capsule pain: dexamethasone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "Regarding causes of constipation:",
+  "items": [
+   {
+    "t": "Hypercalcaemia can cause constipation.",
+    "ok": true,
+    "why": "Reduced smooth muscle contractility."
+   },
+   {
+    "t": "Hypothyroidism can cause constipation.",
+    "ok": true,
+    "why": "Slowed gut transit."
+   },
+   {
+    "t": "Hyperkalaemia is a common cause of constipation.",
+    "ok": false,
+    "why": "Hypokalaemia, not hyperkalaemia, causes ileus/constipation."
+   },
+   {
+    "t": "Ondansetron can cause constipation.",
+    "ok": true,
+    "why": "5-HT3 antagonists slow colonic transit."
+   },
+   {
+    "t": "Spinal cord compression can present with constipation.",
+    "ok": true,
+    "why": "Autonomic bowel dysfunction is a late feature."
+   }
+  ],
+  "flip": "Constipation: check calcium, potassium, thyroid and drugs (opioids, ondansetron).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "Regarding the clinical patterns of MND:",
+  "items": [
+   {
+    "t": "Amyotrophic lateral sclerosis has both upper and lower motor neurone signs.",
+    "ok": true,
+    "why": "Mixed UMN and LMN signs are typical of ALS."
+   },
+   {
+    "t": "Progressive muscular atrophy has a better prognosis than ALS.",
+    "ok": true,
+    "why": "LMN-only disease progresses more slowly."
+   },
+   {
+    "t": "Primary lateral sclerosis is predominantly a lower motor neurone disorder.",
+    "ok": false,
+    "why": "PLS is an upper motor neurone disorder."
+   },
+   {
+    "t": "Frontotemporal dementia is associated with MND.",
+    "ok": true,
+    "why": "Particularly with C9orf72 expansions."
+   },
+   {
+    "t": "Gastrostomy should be considered once weight loss exceeds 10%.",
+    "ok": true,
+    "why": "NICE: consider gastrostomy early, with weight loss and before respiratory decline."
+   }
+  ],
+  "flip": "ALS = UMN + LMN; PMA = LMN (best prognosis); PLS = UMN.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "Regarding grading and precipitants of hepatic encephalopathy:",
+  "items": [
+   {
+    "t": "West Haven grade IV is coma.",
+    "ok": true,
+    "why": "Grade IV denotes coma."
+   },
+   {
+    "t": "Constipation is a recognised precipitant.",
+    "ok": true,
+    "why": "Increased ammonia absorption from the colon."
+   },
+   {
+    "t": "Benzodiazepines may precipitate hepatic encephalopathy.",
+    "ok": true,
+    "why": "Sedatives worsen encephalopathy."
+   },
+   {
+    "t": "Hyperkalaemia is a common precipitant.",
+    "ok": false,
+    "why": "Hypokalaemia increases renal ammonia production and precipitates HE."
+   },
+   {
+    "t": "Serum ammonia level correlates closely with severity and is essential to diagnosis.",
+    "ok": false,
+    "why": "HE is a clinical diagnosis; ammonia correlates poorly with severity."
+   }
+  ],
+  "flip": "HE precipitants: bleeding, infection, constipation, hypokalaemia, sedatives.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 68-year-old woman with metastatic lung cancer takes modified-release morphine 60 mg twice daily. (a) What oral immediate-release breakthrough dose would you prescribe? (b) She can no longer swallow; what 24-hour subcutaneous morphine dose via syringe driver is equivalent?",
+  "answer": "- (a) Total daily oral = 120 mg; breakthrough = 1/6 = **20 mg oral morphine IR PRN**\n- (b) SC morphine is ~2x as potent: **60 mg over 24 h** by syringe driver\n- SC breakthrough = 1/6 of 60 = 10 mg",
+  "points": [
+   "Total daily dose 120 mg",
+   "Breakthrough 20 mg (1/6)",
+   "SC dose = half oral = 60 mg/24 h",
+   "SC breakthrough 10 mg"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 74-year-old man with metastatic prostate cancer on regular oral morphine develops twitching jerks and visual hallucinations. eGFR has fallen to 18 mL/min/1.73 m2. (a) What is the likely diagnosis? (b) Why has it occurred? (c) Outline management.",
+  "answer": "- (a) **Opioid toxicity** (neurotoxicity: myoclonus, hallucinations)\n- (b) Accumulation of renally excreted active metabolites (morphine-6- and morphine-3-glucuronide) in renal impairment\n- (c) Reduce/stop morphine; switch to an opioid safer in renal failure (e.g. alfentanil or fentanyl, seek palliative advice); hydrate, treat reversible cause; naloxone only if respiratory depression",
+  "points": [
+   "Opioid toxicity",
+   "Metabolite (M3G/M6G) accumulation in renal failure",
+   "Reduce/switch opioid (fentanyl/alfentanil)",
+   "Naloxone only if respiratory depression"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 59-year-old man with alcohol-related cirrhosis presents confused with a flapping tremor. He had melaena yesterday. (a) Name the diagnosis. (b) List two precipitants to look for. (c) Give first-line drug treatment and the drug used to prevent recurrence.",
+  "answer": "- (a) **Hepatic encephalopathy**\n- (b) GI bleed (present), infection/SBP, constipation, hypokalaemia/electrolyte disturbance, sedatives, dehydration/diuretics\n- (c) **Lactulose** (titrate to 2-3 soft stools/day); **rifaximin** for secondary prevention",
+  "points": [
+   "Hepatic encephalopathy",
+   "Precipitants: GI bleed, infection, constipation, hypokalaemia, sedatives",
+   "Lactulose first line",
+   "Rifaximin for prevention"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 63-year-old man has 6 months of progressive weakness, wasting and fasciculations in the hands with brisk reflexes and extensor plantars. Sensation is normal. (a) What is the most likely diagnosis? (b) Name the disease-modifying drug and its mechanism. (c) Name two interventions that improve survival or quality of life.",
+  "answer": "- (a) **Motor neurone disease (ALS)** - mixed UMN and LMN signs, no sensory loss\n- (b) **Riluzole** - reduces glutamate release (anti-glutamatergic)\n- (c) Non-invasive ventilation for respiratory failure; gastrostomy for dysphagia/weight loss; MDT care",
+  "points": [
+   "MND/ALS",
+   "Mixed UMN + LMN signs, sensation spared",
+   "Riluzole - anti-glutamate",
+   "NIV improves survival",
+   "Gastrostomy for nutrition"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 71-year-old woman with metastatic breast cancer on regular oxycodone has not opened her bowels for 6 days. (a) List three causes to consider other than opioids. (b) Which laxative regimen is first line? (c) Name a drug option if this fails.",
+  "answer": "- (a) Hypercalcaemia, dehydration, reduced mobility/intake, spinal cord compression, bowel obstruction, hypothyroidism, other drugs (ondansetron, antimuscarinics)\n- (b) **Stimulant (senna) plus softener** (e.g. docusate), or osmotic e.g. macrogol\n- (c) **Methylnaltrexone** SC (peripheral opioid antagonist) once obstruction excluded",
+  "points": [
+   "Hypercalcaemia",
+   "Spinal cord compression / obstruction",
+   "Stimulant + softener first line",
+   "Methylnaltrexone if refractory",
+   "Exclude obstruction before stimulants"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "An 84-year-old man 3 days after a stroke develops fever and crackles at the right base after being fed despite a failed swallow screen. (a) What is the likely diagnosis? (b) Why is the right lower lobe typically affected? (c) Give two preventive measures.",
+  "answer": "- (a) **Aspiration pneumonia**\n- (b) Right main bronchus is wider, shorter and more vertical\n- (c) Nil by mouth until SALT swallow assessment; texture-modified diet/thickened fluids; upright positioning; oral hygiene; NG feeding if needed",
+  "points": [
+   "Aspiration pneumonia",
+   "Right main bronchus wider and more vertical",
+   "Swallow screen/SALT before oral intake",
+   "Upright positioning, modified diet, oral care"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 78-year-old woman is recognised to be in the last days of life from metastatic colorectal cancer. (a) Name four symptoms for which anticipatory medicines should be prescribed. (b) Give a suitable drug for each.",
+  "answer": "- Pain: **morphine** SC (or oxycodone/alfentanil if renal impairment)\n- Agitation/anxiety: **midazolam** SC\n- Nausea/vomiting: **levomepromazine** or haloperidol SC\n- Respiratory secretions: **hyoscine butylbromide** (or glycopyrronium) SC",
+  "points": [
+   "Pain - SC opioid",
+   "Agitation - midazolam",
+   "Nausea - levomepromazine/haloperidol",
+   "Secretions - hyoscine butylbromide/glycopyrronium"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "A 30-year-old woman presents after a salicylate overdose with a rising plasma level. (a) Explain how urinary alkalinisation increases salicylate elimination. (b) What agent is used? (c) Give one indication for haemodialysis.",
+  "answer": "- (a) **Ion trapping**: salicylate is a weak acid; alkaline urine increases its ionised fraction, which cannot be reabsorbed across the tubule\n- (b) IV **sodium bicarbonate** (target urine pH 7.5-8.5)\n- (c) Very high salicylate level (e.g. >700 mg/L), severe acidosis, seizures/coma, AKI, pulmonary oedema",
+  "points": [
+   "Weak acid ionised in alkaline urine",
+   "Ion trapping reduces tubular reabsorption",
+   "IV sodium bicarbonate",
+   "Haemodialysis for very high level, acidosis, CNS features, AKI or pulmonary oedema"
+  ],
+  "check": false
+ }
+]

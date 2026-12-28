@@ -1,0 +1,783 @@
+[
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperaldosteronism",
+  "stem": "A 44-year-old man has resistant hypertension. Serum potassium 3.1 mmol/L, sodium 143 mmol/L. Plasma aldosterone is raised and renin is suppressed (high aldosterone:renin ratio); saline infusion fails to suppress aldosterone. Adrenal CT shows a 1.6 cm well-defined, low-attenuation (<10 HU) nodule in the left adrenal with a normal right adrenal. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Adrenal vein sampling",
+    "ok": true,
+    "why": "CT cannot reliably distinguish a functioning adenoma from bilateral hyperplasia with an incidental nodule; AVS lateralises before surgery."
+   },
+   {
+    "t": "Immediate left laparoscopic adrenalectomy",
+    "ok": false,
+    "why": "Surgery without lateralisation risks removing a non-functioning incidentaloma."
+   },
+   {
+    "t": "Lifelong spironolactone without further tests",
+    "ok": false,
+    "why": "A surgically curable cause should be sought in a fit patient willing to have surgery."
+   },
+   {
+    "t": "CT-guided adrenal biopsy",
+    "ok": false,
+    "why": "Biopsy has no role in characterising a likely benign adenoma and risks complications."
+   },
+   {
+    "t": "Dexamethasone suppression of aldosterone",
+    "ok": false,
+    "why": "This is for glucocorticoid-remediable aldosteronism, not lateralisation."
+   }
+  ],
+  "flip": "Confirmed primary hyperaldosteronism + adrenal nodule: adrenal vein sampling before adrenalectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Pituitary Apoplexy",
+  "stem": "A 58-year-old man presents with sudden severe headache, vomiting and double vision. BP 92/54 mmHg. He has a right ptosis with a down-and-out eye and bitemporal field loss. Sodium 128 mmol/L, glucose 3.6 mmol/L. MRI pituitary shows a 2.5 cm sellar mass with suprasellar extension and heterogeneous T1 hyperintensity in keeping with haemorrhage. What is the most urgent treatment?",
+  "opts": [
+   {
+    "t": "Intravenous hydrocortisone",
+    "ok": true,
+    "why": "Acute ACTH deficiency causing hypotension, hyponatraemia and hypoglycaemia is the immediate threat to life."
+   },
+   {
+    "t": "Oral cabergoline",
+    "ok": false,
+    "why": "Only for prolactinoma; not the immediate priority in apoplexy."
+   },
+   {
+    "t": "Intravenous levothyroxine",
+    "ok": false,
+    "why": "Thyroid replacement before steroids can precipitate adrenal crisis."
+   },
+   {
+    "t": "Lumbar puncture",
+    "ok": false,
+    "why": "Imaging has already shown the cause; LP is not needed."
+   },
+   {
+    "t": "Intravenous mannitol",
+    "ok": false,
+    "why": "Not a treatment for pituitary apoplexy."
+   }
+  ],
+  "flip": "Pituitary apoplexy: give IV hydrocortisone first, then consider neurosurgical decompression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperprolactinaemia and Prolactinoma",
+  "stem": "A 29-year-old woman has 8 months of amenorrhoea and galactorrhoea. Serum prolactin 4,800 mU/L (normal <500), pregnancy test negative, TSH normal. MRI pituitary shows a 14 mm hypointense adenoma on T1 with mild suprasellar extension not reaching the chiasm. Visual fields are normal. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Cabergoline",
+    "ok": true,
+    "why": "Dopamine agonists are first line for macroprolactinoma, shrinking the tumour and normalising prolactin."
+   },
+   {
+    "t": "Trans-sphenoidal surgery",
+    "ok": false,
+    "why": "Reserved for dopamine agonist intolerance/resistance or rare urgent cases."
+   },
+   {
+    "t": "Pituitary radiotherapy",
+    "ok": false,
+    "why": "Third-line with risk of hypopituitarism."
+   },
+   {
+    "t": "Combined oral contraceptive pill",
+    "ok": false,
+    "why": "Does not treat the adenoma."
+   },
+   {
+    "t": "Octreotide",
+    "ok": false,
+    "why": "Used in acromegaly/TSHoma, not prolactinoma."
+   }
+  ],
+  "flip": "Prolactinoma, even macroadenoma with chiasmal compression: dopamine agonist (cabergoline) first line.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetic Ketoacidosis",
+  "stem": "A 19-year-old with type 1 diabetes presents with vomiting. Glucose 28 mmol/L, venous pH 7.08, bicarbonate 8 mmol/L, capillary ketones 5.8 mmol/L, potassium 5.9 mmol/L, sodium 131 mmol/L. After 1 L of 0.9% sodium chloride, what is the most appropriate insulin regimen?",
+  "opts": [
+   {
+    "t": "Fixed-rate IV insulin infusion at 0.1 units/kg/hour",
+    "ok": true,
+    "why": "UK JBDS guidance uses weight-based fixed-rate insulin, continuing basal insulin."
+   },
+   {
+    "t": "Variable-rate IV insulin titrated to glucose",
+    "ok": false,
+    "why": "DKA treatment targets ketone clearance, so a fixed rate is used."
+   },
+   {
+    "t": "IV insulin bolus of 10 units then stop",
+    "ok": false,
+    "why": "Boluses are not routinely recommended."
+   },
+   {
+    "t": "Subcutaneous rapid-acting insulin hourly",
+    "ok": false,
+    "why": "Not standard UK adult DKA management."
+   },
+   {
+    "t": "Withhold insulin until potassium below 5.5 mmol/L",
+    "ok": false,
+    "why": "Insulin is not delayed for hyperkalaemia; potassium falls with insulin."
+   }
+  ],
+  "flip": "Adult DKA (JBDS): fixed-rate IV insulin 0.1 units/kg/h; add potassium once <5.5 mmol/L.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Pseudohypoparathyroidism",
+  "stem": "A 16-year-old boy has short stature, round face and short 4th and 5th metacarpals. Calcium 1.88 mmol/L (2.2-2.6), phosphate 2.1 mmol/L (0.8-1.5), PTH 14.2 pmol/L (1.6-6.9), 25-OH vitamin D and renal function normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Pseudohypoparathyroidism type 1a",
+    "ok": true,
+    "why": "Low calcium, high phosphate with high PTH (end-organ resistance) plus Albright hereditary osteodystrophy."
+   },
+   {
+    "t": "Pseudopseudohypoparathyroidism",
+    "ok": false,
+    "why": "AHO phenotype but normal calcium and PTH."
+   },
+   {
+    "t": "Primary hypoparathyroidism",
+    "ok": false,
+    "why": "PTH would be low."
+   },
+   {
+    "t": "Vitamin D deficiency",
+    "ok": false,
+    "why": "Phosphate would be low, vitamin D low."
+   },
+   {
+    "t": "Chronic kidney disease",
+    "ok": false,
+    "why": "Renal function is normal."
+   }
+  ],
+  "flip": "Hypocalcaemia + hyperphosphataemia + high PTH + AHO = pseudohypoparathyroidism 1a (GNAS).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Acromegaly",
+  "stem": "A 47-year-old man has coarse facial features, enlarging hands and sweating. IGF-1 is twice the upper limit of normal. During a 75 g oral glucose tolerance test, GH fails to suppress below 1 microgram/L. MRI pituitary shows a 9 mm adenoma confined to the sella. What is the treatment of choice?",
+  "opts": [
+   {
+    "t": "Trans-sphenoidal surgery",
+    "ok": true,
+    "why": "First-line treatment for GH-secreting adenoma, with high cure rates for microadenomas."
+   },
+   {
+    "t": "Octreotide",
+    "ok": false,
+    "why": "Used if surgery fails, is contraindicated, or preoperatively."
+   },
+   {
+    "t": "Pegvisomant",
+    "ok": false,
+    "why": "GH receptor antagonist used in resistant disease."
+   },
+   {
+    "t": "Cabergoline",
+    "ok": false,
+    "why": "Modest efficacy; adjunct only."
+   },
+   {
+    "t": "External beam radiotherapy",
+    "ok": false,
+    "why": "Reserved for residual disease after surgery."
+   }
+  ],
+  "flip": "Acromegaly: diagnose with non-suppression of GH on OGTT; trans-sphenoidal surgery first line.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypothyroidism",
+  "stem": "A 34-year-old woman on levothyroxine 100 micrograms daily for Hashimoto thyroiditis has a positive pregnancy test at 6 weeks. TSH is 2.1 mU/L. What is the most appropriate action?",
+  "opts": [
+   {
+    "t": "Increase levothyroxine dose by about 25-30% now",
+    "ok": true,
+    "why": "Requirements rise early in pregnancy; dose should be increased on confirmation and TSH monitored."
+   },
+   {
+    "t": "Continue the same dose and recheck after delivery",
+    "ok": false,
+    "why": "Risks maternal hypothyroidism affecting fetal neurodevelopment."
+   },
+   {
+    "t": "Stop levothyroxine as TSH is normal",
+    "ok": false,
+    "why": "She has established hypothyroidism."
+   },
+   {
+    "t": "Switch to liothyronine",
+    "ok": false,
+    "why": "T4 is preferred as fetal brain relies on maternal T4."
+   },
+   {
+    "t": "Add carbimazole",
+    "ok": false,
+    "why": "No indication."
+   }
+  ],
+  "flip": "Hypothyroid women: increase levothyroxine as soon as pregnancy confirmed; aim trimester-specific TSH.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Multiple Endocrine Neoplasia",
+  "stem": "A 32-year-old man has hypertension with palpitations. Plasma metanephrines are markedly raised. Calcitonin is elevated and neck ultrasound shows a thyroid nodule. Adrenal CT shows bilateral heterogeneous adrenal masses. Which gene is most likely mutated?",
+  "opts": [
+   {
+    "t": "RET",
+    "ok": true,
+    "why": "MEN2: medullary thyroid carcinoma, phaeochromocytoma, plus hyperparathyroidism (2A) or marfanoid habitus/neuromas (2B)."
+   },
+   {
+    "t": "MEN1 (menin)",
+    "ok": false,
+    "why": "MEN1 causes parathyroid, pancreatic and pituitary tumours."
+   },
+   {
+    "t": "VHL",
+    "ok": false,
+    "why": "Phaeochromocytoma but not medullary thyroid cancer."
+   },
+   {
+    "t": "NF1",
+    "ok": false,
+    "why": "Phaeochromocytoma with neurofibromas and cafe-au-lait macules."
+   },
+   {
+    "t": "SDHB",
+    "ok": false,
+    "why": "Paragangliomas, not medullary thyroid cancer."
+   }
+  ],
+  "flip": "MTC + phaeochromocytoma = MEN2 (RET proto-oncogene); remove phaeo before thyroidectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Sheehan Syndrome",
+  "stem": "A 31-year-old woman had a 2.5 L postpartum haemorrhage 3 weeks ago. Since delivery she has been unable to breastfeed and now feels tired and dizzy. Which hormone deficiency typically presents first?",
+  "opts": [
+   {
+    "t": "Prolactin",
+    "ok": true,
+    "why": "Failure to lactate is usually the earliest sign of Sheehan syndrome."
+   },
+   {
+    "t": "ACTH",
+    "ok": false,
+    "why": "Can occur but lactation failure is typically the earliest feature."
+   },
+   {
+    "t": "TSH",
+    "ok": false,
+    "why": "Secondary hypothyroidism usually develops later."
+   },
+   {
+    "t": "ADH",
+    "ok": false,
+    "why": "Diabetes insipidus is uncommon in Sheehan syndrome."
+   },
+   {
+    "t": "LH/FSH",
+    "ok": false,
+    "why": "Amenorrhoea becomes apparent later."
+   }
+  ],
+  "flip": "Sheehan syndrome: early sign is failure to lactate after major PPH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypopituitarism and Growth Hormone Deficiency in Adults",
+  "stem": "A 50-year-old man has hypopituitarism after pituitary surgery. Free T4 is 7 pmol/L (12-22) with TSH 1.2 mU/L (0.4-4.0). 9 am cortisol is 85 nmol/L. Which treatment should be started first?",
+  "opts": [
+   {
+    "t": "Hydrocortisone",
+    "ok": true,
+    "why": "Glucocorticoid must be replaced before thyroxine to avoid precipitating adrenal crisis."
+   },
+   {
+    "t": "Levothyroxine",
+    "ok": false,
+    "why": "Should follow glucocorticoid replacement."
+   },
+   {
+    "t": "Testosterone",
+    "ok": false,
+    "why": "Not urgent."
+   },
+   {
+    "t": "Growth hormone",
+    "ok": false,
+    "why": "Considered later if quality of life impaired."
+   },
+   {
+    "t": "Desmopressin",
+    "ok": false,
+    "why": "No evidence of diabetes insipidus."
+   }
+  ],
+  "flip": "Low T4 with inappropriately normal TSH = secondary hypothyroidism; replace cortisol before T4.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Paraneoplastic Conditions",
+  "stem": "A 66-year-old smoker has weakness and ankle oedema. BP 168/96 mmHg. Potassium 2.6 mmol/L, bicarbonate 34 mmol/L, glucose 13 mmol/L. 9 am cortisol 1,100 nmol/L; ACTH markedly raised. Cortisol fails to suppress on high-dose dexamethasone. Chest CT shows a central hilar mass. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Ectopic ACTH secretion from small cell lung cancer",
+    "ok": true,
+    "why": "Very high ACTH, hypokalaemic alkalosis and non-suppression on high-dose dexamethasone suggest ectopic ACTH."
+   },
+   {
+    "t": "Cushing disease",
+    "ok": false,
+    "why": "Pituitary ACTH usually suppresses on high-dose dexamethasone and ACTH is less markedly raised."
+   },
+   {
+    "t": "Adrenal adenoma",
+    "ok": false,
+    "why": "ACTH would be suppressed."
+   },
+   {
+    "t": "Primary hyperaldosteronism",
+    "ok": false,
+    "why": "Does not explain the very high cortisol and ACTH."
+   },
+   {
+    "t": "Squamous cell lung cancer secreting PTHrP",
+    "ok": false,
+    "why": "Causes hypercalcaemia, not Cushing syndrome."
+   }
+  ],
+  "flip": "Rapid Cushing with hypokalaemic alkalosis + very high ACTH + no high-dose dex suppression = ectopic ACTH (SCLC).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Klinefelter Syndrome",
+  "stem": "A 24-year-old man attends with infertility. His physical features are illustrated in the image shown (tall with long limbs, gynaecomastia, sparse body hair, female-type pubic hair and small testes). Testosterone is low, LH and FSH are high. Semen analysis shows azoospermia. Which investigation confirms the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Karyotype",
+    "ok": true,
+    "why": "Image shows eunuchoid habitus, gynaecomastia and small testes; 47,XXY karyotype confirms Klinefelter syndrome (hypergonadotrophic hypogonadism)."
+   },
+   {
+    "t": "MRI pituitary",
+    "ok": false,
+    "why": "High gonadotrophins indicate primary testicular failure."
+   },
+   {
+    "t": "Serum prolactin",
+    "ok": false,
+    "why": "Would not explain high LH/FSH."
+   },
+   {
+    "t": "Testicular ultrasound",
+    "ok": false,
+    "why": "Not diagnostic."
+   },
+   {
+    "t": "Smell testing",
+    "ok": false,
+    "why": "For Kallmann syndrome (low LH/FSH)."
+   }
+  ],
+  "flip": "Small firm testes + high LH/FSH + azoospermia = Klinefelter; confirm on karyotype.",
+  "check": false,
+  "img": "./packs/notes/pashtaste1/img/endocrinology-diabetes-and-metabolic-medicine/endo_image1.webp"
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Homocystinuria",
+  "stem": "A 14-year-old tall boy with marfanoid habitus has downward displacement of both lenses and learning difficulty. He recently had a DVT. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Homocystinuria",
+    "ok": true,
+    "why": "Cystathionine beta-synthase deficiency: downward lens dislocation, learning difficulty, thrombosis."
+   },
+   {
+    "t": "Marfan syndrome",
+    "ok": false,
+    "why": "Lens typically dislocates upward; intellect normal; no thrombosis tendency."
+   },
+   {
+    "t": "Ehlers-Danlos syndrome",
+    "ok": false,
+    "why": "Hypermobility and skin fragility, not lens dislocation."
+   },
+   {
+    "t": "Klinefelter syndrome",
+    "ok": false,
+    "why": "No lens dislocation."
+   },
+   {
+    "t": "Factor V Leiden",
+    "ok": false,
+    "why": "Does not explain lens or habitus."
+   }
+  ],
+  "flip": "Marfanoid + downward lens dislocation + thrombosis + learning difficulty = homocystinuria.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetes in Pregnancy",
+  "stem": "A 30-year-old woman at 26 weeks has a 75 g OGTT: fasting glucose 5.8 mmol/L, 2-hour 7.2 mmol/L. What is the diagnosis by NICE criteria?",
+  "opts": [
+   {
+    "t": "Gestational diabetes",
+    "ok": true,
+    "why": "NICE thresholds: fasting >=5.6 or 2-hour >=7.8 mmol/L; fasting 5.8 meets criteria."
+   },
+   {
+    "t": "Normal glucose tolerance",
+    "ok": false,
+    "why": "Fasting value exceeds 5.6 mmol/L."
+   },
+   {
+    "t": "Impaired glucose tolerance",
+    "ok": false,
+    "why": "Not a pregnancy category in NICE."
+   },
+   {
+    "t": "Pre-existing type 2 diabetes",
+    "ok": false,
+    "why": "Would need diagnostic non-pregnant thresholds or early pregnancy HbA1c."
+   },
+   {
+    "t": "Type 1 diabetes",
+    "ok": false,
+    "why": "No features suggest autoimmune diabetes."
+   }
+  ],
+  "flip": "NICE GDM: fasting >=5.6 mmol/L or 2-hour >=7.8 mmol/L (5, 6, 7, 8 rule).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Thyroid Cancer",
+  "stem": "A 45-year-old woman has a thyroid nodule. Fine needle aspiration shows cells with Orphan Annie eye nuclei and psammoma bodies. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Papillary carcinoma",
+    "ok": true,
+    "why": "Orphan Annie nuclei and psammoma bodies are typical of papillary carcinoma."
+   },
+   {
+    "t": "Follicular carcinoma",
+    "ok": false,
+    "why": "Diagnosed by capsular/vascular invasion, not on cytology."
+   },
+   {
+    "t": "Medullary carcinoma",
+    "ok": false,
+    "why": "Parafollicular cells with amyloid; raised calcitonin."
+   },
+   {
+    "t": "Anaplastic carcinoma",
+    "ok": false,
+    "why": "Elderly, rapidly growing, undifferentiated."
+   },
+   {
+    "t": "Thyroid lymphoma",
+    "ok": false,
+    "why": "Associated with Hashimoto thyroiditis."
+   }
+  ],
+  "flip": "Psammoma bodies + Orphan Annie nuclei = papillary thyroid carcinoma (commonest, lymphatic spread).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Excessive Hair Growth",
+  "stem": "A 26-year-old woman has 6 months of rapidly progressive hirsutism, deepening voice and clitoromegaly. Serum testosterone 7.8 nmol/L (0.3-2.4). DHEAS is normal. Pelvic ultrasound shows normal ovaries. Adrenal CT is normal. What is the most likely source?",
+  "opts": [
+   {
+    "t": "Androgen-secreting ovarian tumour",
+    "ok": true,
+    "why": "Rapid virilisation with very high testosterone and normal DHEAS points to an ovarian source."
+   },
+   {
+    "t": "Polycystic ovary syndrome",
+    "ok": false,
+    "why": "Gradual onset; testosterone rarely >5 nmol/L; virilisation unusual."
+   },
+   {
+    "t": "Adrenal carcinoma",
+    "ok": false,
+    "why": "DHEAS typically very high and CT abnormal."
+   },
+   {
+    "t": "Non-classic congenital adrenal hyperplasia",
+    "ok": false,
+    "why": "Raised 17-hydroxyprogesterone, slower onset."
+   },
+   {
+    "t": "Idiopathic hirsutism",
+    "ok": false,
+    "why": "Androgens normal."
+   }
+  ],
+  "flip": "Rapid virilisation + testosterone >5 nmol/L: tumour; normal DHEAS suggests ovarian rather than adrenal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Renin\u2013Angiotensin\u2013Aldosterone System",
+  "stem": "A 39-year-old woman with hypertension has potassium 2.9 mmol/L. Plasma renin is suppressed and aldosterone is also low. She eats large amounts of liquorice. What is the mechanism of her hypertension?",
+  "opts": [
+   {
+    "t": "Inhibition of 11-beta-hydroxysteroid dehydrogenase type 2",
+    "ok": true,
+    "why": "Glycyrrhizin blocks cortisol inactivation so cortisol activates renal mineralocorticoid receptors."
+   },
+   {
+    "t": "Activation of the angiotensin II receptor",
+    "ok": false,
+    "why": "Renin and aldosterone are suppressed."
+   },
+   {
+    "t": "Aldosterone-producing adenoma",
+    "ok": false,
+    "why": "Aldosterone would be high."
+   },
+   {
+    "t": "Activation of ENaC by gain-of-function mutation",
+    "ok": false,
+    "why": "Liddle syndrome; unrelated to liquorice."
+   },
+   {
+    "t": "Increased renin secretion",
+    "ok": false,
+    "why": "Renin is suppressed."
+   }
+  ],
+  "flip": "Low renin + low aldosterone + hypokalaemic hypertension: liquorice, Liddle, CAH (11-beta/17-alpha), apparent mineralocorticoid excess.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Neuroendocrine Tumours",
+  "stem": "A 58-year-old man has episodic flushing, diarrhoea and wheeze. Examination reveals a tricuspid regurgitation murmur and hepatomegaly. Which investigation is most useful for diagnosis?",
+  "opts": [
+   {
+    "t": "24-hour urinary 5-hydroxyindoleacetic acid",
+    "ok": true,
+    "why": "Raised 5-HIAA confirms carcinoid syndrome, which implies hepatic metastases."
+   },
+   {
+    "t": "Serum gastrin",
+    "ok": false,
+    "why": "For gastrinoma."
+   },
+   {
+    "t": "Plasma metanephrines",
+    "ok": false,
+    "why": "For phaeochromocytoma."
+   },
+   {
+    "t": "Serum calcitonin",
+    "ok": false,
+    "why": "For medullary thyroid carcinoma."
+   },
+   {
+    "t": "Fasting glucose with insulin",
+    "ok": false,
+    "why": "For insulinoma."
+   }
+  ],
+  "flip": "Carcinoid syndrome: urinary 5-HIAA; right heart valve lesions; treat with somatostatin analogues.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Menopause and Hormone Replacement Therapy",
+  "stem": "A 52-year-old woman with an intact uterus has troublesome vasomotor symptoms. She has a BMI of 33 kg/m2 and no other risk factors. Which HRT regimen carries the lowest venous thromboembolism risk?",
+  "opts": [
+   {
+    "t": "Transdermal oestradiol with micronised progesterone",
+    "ok": true,
+    "why": "Transdermal oestrogen does not increase VTE risk above baseline; progestogen protects the endometrium."
+   },
+   {
+    "t": "Oral conjugated oestrogen alone",
+    "ok": false,
+    "why": "Unopposed oestrogen with a uterus risks endometrial cancer; oral raises VTE."
+   },
+   {
+    "t": "Oral oestradiol with norethisterone",
+    "ok": false,
+    "why": "Oral route increases VTE risk."
+   },
+   {
+    "t": "Tibolone",
+    "ok": false,
+    "why": "Increased stroke risk in older women; not lowest VTE."
+   },
+   {
+    "t": "Vaginal oestrogen only",
+    "ok": false,
+    "why": "Treats urogenital symptoms but not vasomotor symptoms."
+   }
+  ],
+  "flip": "HRT with uterus: add progestogen; transdermal oestrogen avoids the excess VTE risk of oral routes.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Amenorrhoea",
+  "stem": "A 22-year-old competitive runner has 9 months of secondary amenorrhoea. BMI 17.2 kg/m2. Pregnancy test negative. LH 1.1 IU/L, FSH 1.8 IU/L, oestradiol low, prolactin and TSH normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Functional hypothalamic amenorrhoea",
+    "ok": true,
+    "why": "Low energy availability suppresses GnRH: low LH/FSH and oestradiol."
+   },
+   {
+    "t": "Premature ovarian insufficiency",
+    "ok": false,
+    "why": "FSH would be high."
+   },
+   {
+    "t": "Polycystic ovary syndrome",
+    "ok": false,
+    "why": "LH normal or raised, oestrogen preserved."
+   },
+   {
+    "t": "Prolactinoma",
+    "ok": false,
+    "why": "Prolactin normal."
+   },
+   {
+    "t": "Asherman syndrome",
+    "ok": false,
+    "why": "Hormones normal; history of uterine instrumentation."
+   }
+  ],
+  "flip": "Low LH/FSH + low oestradiol + low BMI/exercise = functional hypothalamic amenorrhoea; bone density risk.",
+  "check": false
+ }
+]

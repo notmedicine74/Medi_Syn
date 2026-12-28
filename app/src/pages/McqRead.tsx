@@ -2,11 +2,11 @@ import '../qa.css'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useCore } from '../lib/hooks'
-import { Back } from '../components/ui'
+import { Back, Md } from '../components/ui'
 import { Mascot, Scene } from '../components/Mascot'
 import type { SceneId } from '../components/Mascot'
 import { sitting } from './Read'
-import { AiNote, CheckNote } from '../components/Mcq'
+import { AiNote, CheckNote, Img } from '../components/Mcq'
 import { InkLayer } from '../components/Ink'
 import { loadBank } from './McqPractice'
 import type { BankMcq } from './McqPractice'
@@ -92,21 +92,24 @@ function Sec({ sec, items }: { sec: typeof SECS[0]; items: M[] }) {
 function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: string }) {
   const core = useCore()
   const [q, setQ] = useState('')
-  const [type, setType] = useState<'All' | 'SBA' | 'MTF'>('All')
   const [du, setDu] = useState(false)
   const [show, setShow] = useState(true)
   const [view, setView] = useState<'read' | 'tf' | 'written'>('read')
   const [pk, setPk] = useState<Record<string, boolean>>({})
+  const [txt, setTxt] = useState<Record<string, string>>({})
   const [n, setN] = useState(30)
   const [open, setOpen] = useState<Record<string, boolean>>({})
   const name = group === 'other' ? 'Other' : core?.systems.find(s => s.id === group)?.name || group
   const topics = useMemo(() => new Map((core?.topics || []).map(t => [t.id, t.name])), [core])
-  const list = useMemo(() => {
+  const MT = { read: 'SBA', tf: 'MTF', written: 'SAQ' } as const
+  const inG = useMemo(() => {
     const ql = q.trim().toLowerCase()
-    return items.filter(m => (group === 'other' ? !m.system : m.system === group) && (type === 'All' || m.type === type) && (!du || (m.du && m.du.length)) &&
-      (!ql || m.stem.toLowerCase().includes(ql) || (m.opts || m.items || []).some(o => o.t.toLowerCase().includes(ql))))
-  }, [items, group, q, type, du])
-  useEffect(() => setN(30), [q, type, du])
+    return items.filter(m => (group === 'other' ? !m.system : m.system === group) && (!du || (m.du && m.du.length)) &&
+      (!ql || m.stem.toLowerCase().includes(ql) || (m.opts || m.items || []).some(o => o.t.toLowerCase().includes(ql)) || (m.answer || '').toLowerCase().includes(ql)))
+  }, [items, group, q, du])
+  const cnt = (v: keyof typeof MT) => inG.filter(m => m.type === MT[v]).length
+  const list = useMemo(() => inG.filter(m => m.type === MT[view]), [inG, view])
+  useEffect(() => setN(30), [q, du, view])
   return (
     <div className="page"><Back to={`/mcq/${sec.id}`} />
       <h1 className="title">{name}</h1>
@@ -117,57 +120,48 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
       </div>
       <div className="seg4" role="group" aria-label="Study mode">
         {([['read', 'Read'], ['tf', 'True/False'], ['written', 'Written']] as const).map(([v, l]) =>
-          <button key={v} aria-pressed={view === v} className={view === v ? 'on' : ''} onClick={() => { setView(v); setOpen({}); setPk({}) }}>{l}</button>)}
+          <button key={v} aria-pressed={view === v} className={view === v ? 'on' : ''} onClick={() => { setView(v); setOpen({}); setPk({}) }}>{l} {cnt(v)}</button>)}
         <Link to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${encodeURIComponent(group!)}`}>Quiz</Link>
       </div>
       <div className="chips">
-        {(['All', 'SBA', 'MTF'] as const).map(t => <button key={t} className={`chip ${type === t ? 'on' : ''}`} onClick={() => setType(t)}>{t}</button>)}
         <button className={`chip ${du ? 'on' : ''}`} onClick={() => setDu(!du)}>Asked in DU</button>
       </div>
-      <p className="muted">{list.length} MCQs</p>
+      {list.length ? <p className="muted">{list.length} {view === 'read' ? 'MCQs' : view === 'tf' ? 'true/false questions' : 'written questions'}</p>
+        : <p className="mode-empty muted">{view === 'read' ? 'No single-best-answer questions here yet.' : view === 'tf' ? 'No true/false questions here yet.' : 'No written questions here yet.'}</p>}
       <InkLayer page={'mcq:' + sec.id + ':' + group}>
         {list.slice(0, n).map(m => {
-          const sh = view === 'read' ? (show || open[m.id]) : !!open[m.id]
-          if (view !== 'read') {
-            const sts = m.type === 'SBA' ? (m.opts || []) : (m.items || [])
-            return (
-              <div key={m.id} className="mqc">
-                <p className="mq-stem">{m.stem}</p>
-                <CheckNote on={m.check} />
-                {view === 'tf' ? sts.map((o, i) => {
-                  const k = `${m.id}:${i}`, a = pk[k + 'v'] as unknown as boolean | undefined, done = k in pk
-                  const right = done && (pk[k] === o.ok)
-                  return (
-                    <div key={i}>
-                      <div className={`mq-o ${open[m.id] ? (o.ok ? 'ok' : '') : done ? (right ? 'ok' : 'bad') : ''}`}>
-                        <span className="mq-l">{(m.type === 'SBA' ? L[i] : L[i].toLowerCase())}</span><span style={{ flex: 1 }}>{o.t}</span>
-                        <span className="tfp">
-                          {[true, false].map(v => <button key={String(v)} aria-label={v ? 'True' : 'False'} className={(open[m.id] ? o.ok === v : done && pk[k] === v) ? 'on' : ''} onClick={() => setPk({ ...pk, [k]: v })}>{v ? 'T' : 'F'}</button>)}
-                        </span>
-                      </div>
-                      {(done || open[m.id]) && <div className="mq-why"><b>{o.ok ? 'True' : 'False'}.</b> {o.why || (m.type === 'SBA' && o.ok ? 'Best answer.' : '')}</div>}
-                      {a === undefined ? null : null}
+          const sh = show || open[m.id]
+          const head = <>{(m.tags || []).map(t => <span key={t} className="mcq-tag">{t}</span>)}<p className="mq-stem">{m.stem}</p><Img src={m.img} /><CheckNote on={m.check} /></>
+          if (view === 'written') return (
+            <div key={m.id} className="mqc saq-card">
+              {head}
+              <textarea aria-label="Your answer" rows={4} style={{ width: '100%' }} placeholder="Write your answer" value={txt[m.id] || ''} onChange={e => setTxt({ ...txt, [m.id]: e.target.value })} />
+              <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: !open[m.id] })}>{open[m.id] ? 'Hide model answer' : 'Show model answer'}</button>
+              {open[m.id] && <><Md md={m.answer || ''} className="saq-answer read" />
+                {!!m.points?.length && <ul className="saq-points">{m.points.map((p, i) => <li key={i}><label><input type="checkbox" checked={!!pk[`${m.id}:p${i}`]} onChange={e => setPk({ ...pk, [`${m.id}:p${i}`]: e.target.checked })} /> {p}</label></li>)}</ul>}</>}
+            </div>)
+          if (view === 'tf') return (
+            <div key={m.id} className="mqc">
+              {head}
+              {(m.items || []).map((o, i) => {
+                const k = `${m.id}:${i}`, done = k in pk, chk = !!open[m.id]
+                return (
+                  <div key={i}>
+                    <div className={`mq-o ${chk ? (done && pk[k] === o.ok ? 'ok' : 'bad') : ''}`}>
+                      <span className="mq-l">{L[i].toLowerCase()}</span><span style={{ flex: 1 }}>{o.t}</span>
+                      <span className="tfp">
+                        {[true, false].map(v => <button key={String(v)} aria-label={v ? 'True' : 'False'} aria-pressed={done && pk[k] === v} disabled={chk} className={done && pk[k] === v ? 'on' : ''} onClick={() => setPk({ ...pk, [k]: v })}>{v ? 'T' : 'F'}</button>)}
+                      </span>
                     </div>
-                  )
-                }) : (
-                  open[m.id] ? <>
-                    {sts.map((o, i) => (
-                      <div key={i}>
-                        <div className={`mq-o ${o.ok ? 'ok' : ''}`}><span className="mq-l">{m.type === 'SBA' ? L[i] : L[i].toLowerCase()}</span><span style={{ flex: 1 }}>{o.t}</span><span className={`mq-b ${o.ok ? 't' : ''}`}>{m.type === 'SBA' ? (o.ok ? 'Answer' : '') : o.ok ? 'T' : 'F'}</span></div>
-                        {o.why && <div className="mq-why">{o.why}</div>}
-                      </div>))}
-                    {m.flip && <div className="mq-why" style={{ marginLeft: 0 }}>{m.flip}</div>}
-                  </> : <p className="muted small" style={{ margin: 0 }}>Answer in your head or on paper, then reveal.</p>
-                )}
-                {view === 'tf' && !open[m.id] && <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: true })}>Reveal all</button>}
-                {view === 'written' && <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: !open[m.id] })}>{open[m.id] ? 'Hide answer' : 'Reveal answer'}</button>}
-              </div>
-            )
-          }
+                    {chk && <div className="mq-why"><b>{done && pk[k] === o.ok ? 'Right' : 'Wrong'}: {o.ok ? 'True' : 'False'}.</b> {o.why || ''}</div>}
+                  </div>)
+              })}
+              {open[m.id] && m.flip && <div className="mq-why" style={{ marginLeft: 0 }}>{m.flip}</div>}
+              {!open[m.id] && <button className="qa-show" onClick={() => setOpen({ ...open, [m.id]: true })}>Check answers</button>}
+            </div>)
           return (
             <div key={m.id} className="mqc">
-              <p className="mq-stem">{m.stem}</p>
-              <CheckNote on={m.check} />
+              {head}
               {m.type === 'SBA'
                 ? (m.opts || []).map((o, i) => (
                   <div key={i}>

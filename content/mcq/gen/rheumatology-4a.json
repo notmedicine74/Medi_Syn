@@ -1,0 +1,704 @@
+[
+ {
+  "id": "mrcp1g-rheumatology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Pseudogout",
+  "stem": "A 78-year-old woman develops an acutely hot, swollen right knee 3 days after a hip fracture repair. She is apyrexial. Knee X-ray shows linear calcification of the menisci. Joint aspirate: turbid fluid, white cell count 12 x 10^9/L, Gram stain negative, and polarised light microscopy shows rhomboid-shaped crystals. What is the most likely birefringence pattern of these crystals?",
+  "opts": [
+   {
+    "t": "Weakly positively birefringent",
+    "ok": true,
+    "why": "Calcium pyrophosphate crystals are rhomboid and weakly positively birefringent."
+   },
+   {
+    "t": "Strongly negatively birefringent",
+    "ok": false,
+    "why": "This describes needle-shaped monosodium urate crystals (gout)."
+   },
+   {
+    "t": "Non-birefringent",
+    "ok": false,
+    "why": "Basic calcium phosphate (hydroxyapatite) crystals are not birefringent and need special stains."
+   },
+   {
+    "t": "Maltese cross pattern",
+    "ok": false,
+    "why": "Maltese crosses are seen with lipid droplets or some steroid/apatite aggregates, not CPPD."
+   },
+   {
+    "t": "Strongly positively birefringent needles",
+    "ok": false,
+    "why": "CPPD crystals are weakly, not strongly, birefringent and are rhomboid rather than needle-shaped."
+   }
+  ],
+  "flip": "Pseudogout: chondrocalcinosis on X-ray plus rhomboid, weakly positively birefringent CPPD crystals.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Septic Arthritis",
+  "stem": "A 64-year-old man with rheumatoid arthritis on methotrexate presents with a 2-day history of a painful, hot, swollen left knee and temperature 38.6 °C. Joint aspirate: purulent fluid, white cell count 85 x 10^9/L (95% neutrophils), glucose markedly low relative to serum, no crystals seen. Gram stain is pending. What is the most likely causative organism?",
+  "opts": [
+   {
+    "t": "Staphylococcus aureus",
+    "ok": true,
+    "why": "S. aureus is the commonest cause of septic arthritis in adults, especially with RA or immunosuppression."
+   },
+   {
+    "t": "Neisseria gonorrhoeae",
+    "ok": false,
+    "why": "Commonest in young sexually active adults, often with tenosynovitis and skin pustules."
+   },
+   {
+    "t": "Streptococcus pneumoniae",
+    "ok": false,
+    "why": "An uncommon cause of septic arthritis."
+   },
+   {
+    "t": "Salmonella species",
+    "ok": false,
+    "why": "Classically associated with osteomyelitis in sickle cell disease."
+   },
+   {
+    "t": "Pseudomonas aeruginosa",
+    "ok": false,
+    "why": "Associated with intravenous drug use and penetrating injury, not the commonest overall."
+   }
+  ],
+  "flip": "Synovial WCC >50 x 10^9/L with neutrophilia and low glucose = septic until proven otherwise; S. aureus commonest.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyositis",
+  "stem": "A 52-year-old woman has 3 months of progressive difficulty climbing stairs and combing her hair, Raynaud's phenomenon, cracked roughened skin on the radial aspects of her fingers and a dry cough. Creatine kinase is 4800 U/L. HRCT chest shows bibasal reticular changes. Which autoantibody is most likely to be positive?",
+  "opts": [
+   {
+    "t": "Anti-Jo-1 (anti-histidyl tRNA synthetase)",
+    "ok": true,
+    "why": "Antisynthetase syndrome: myositis, interstitial lung disease, mechanic's hands, Raynaud's and arthritis."
+   },
+   {
+    "t": "Anti-Mi-2",
+    "ok": false,
+    "why": "Associated with classic dermatomyositis skin disease and a good prognosis, less ILD."
+   },
+   {
+    "t": "Anti-SRP",
+    "ok": false,
+    "why": "Associated with severe necrotising myopathy and cardiac involvement, not mechanic's hands."
+   },
+   {
+    "t": "Anti-centromere",
+    "ok": false,
+    "why": "Associated with limited cutaneous systemic sclerosis."
+   },
+   {
+    "t": "Anti-dsDNA",
+    "ok": false,
+    "why": "Specific for SLE."
+   }
+  ],
+  "flip": "Myositis + ILD + mechanic's hands = antisynthetase syndrome (anti-Jo-1).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteoarthritis",
+  "stem": "A 69-year-old woman has painful hands with morning stiffness lasting 15 minutes. Examination shows bony swellings of the distal interphalangeal joints. Which combination of radiographic findings is most consistent with the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Joint space narrowing, subchondral sclerosis, osteophytes and subchondral cysts",
+    "ok": true,
+    "why": "These are the four classic X-ray features of osteoarthritis (Heberden's nodes clinically)."
+   },
+   {
+    "t": "Periarticular osteopenia and marginal erosions",
+    "ok": false,
+    "why": "Typical of rheumatoid arthritis."
+   },
+   {
+    "t": "Pencil-in-cup deformity and periostitis",
+    "ok": false,
+    "why": "Typical of psoriatic arthritis."
+   },
+   {
+    "t": "Punched-out erosions with overhanging edges",
+    "ok": false,
+    "why": "Typical of chronic tophaceous gout."
+   },
+   {
+    "t": "Chondrocalcinosis of the triangular fibrocartilage only",
+    "ok": false,
+    "why": "Suggests CPPD disease, not primary nodal OA."
+   }
+  ],
+  "flip": "OA X-ray: LOSS - Loss of joint space, Osteophytes, Subchondral sclerosis, Subchondral cysts.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Ankylosing Spondylitis",
+  "stem": "A 26-year-old man has 1 year of low back pain and stiffness that is worse in the morning, improves with exercise and wakes him in the second half of the night. Schober's test is reduced. Which radiographic finding is most likely to be seen earliest?",
+  "opts": [
+   {
+    "t": "Bilateral sacroiliitis with erosions and sclerosis of the sacroiliac joints",
+    "ok": true,
+    "why": "Sacroiliitis is the earliest and most characteristic radiographic change in AS."
+   },
+   {
+    "t": "Bamboo spine",
+    "ok": false,
+    "why": "A late feature due to syndesmophytes and fusion."
+   },
+   {
+    "t": "Unilateral asymmetrical sacroiliitis",
+    "ok": false,
+    "why": "More typical of reactive or psoriatic arthritis."
+   },
+   {
+    "t": "Disc space narrowing with anterior osteophytes",
+    "ok": false,
+    "why": "Degenerative spondylosis, not inflammatory back pain."
+   },
+   {
+    "t": "Vertebral body collapse with loss of the pedicle",
+    "ok": false,
+    "why": "Suggests metastatic disease."
+   }
+  ],
+  "flip": "AS: earliest X-ray change is bilateral sacroiliitis; bamboo spine is late.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Stills Disease",
+  "stem": "A 24-year-old woman has 3 weeks of daily spiking fevers to 39.5 °C each evening, an evanescent salmon-pink rash that appears with the fever, sore throat and polyarthralgia. Blood cultures are negative. Results: WCC 21 x 10^9/L (neutrophils 18), ANA negative, rheumatoid factor negative. Which further result most supports the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Serum ferritin 12,000 µg/L",
+    "ok": true,
+    "why": "Markedly raised ferritin is characteristic of adult-onset Still's disease."
+   },
+   {
+    "t": "Anti-CCP antibody strongly positive",
+    "ok": false,
+    "why": "Suggests rheumatoid arthritis; Still's is seronegative."
+   },
+   {
+    "t": "Low complement C3 and C4",
+    "ok": false,
+    "why": "Suggests SLE or immune-complex disease."
+   },
+   {
+    "t": "Raised antistreptolysin O titre",
+    "ok": false,
+    "why": "Suggests post-streptococcal reactive arthritis or rheumatic fever."
+   },
+   {
+    "t": "Positive cANCA (PR3)",
+    "ok": false,
+    "why": "Suggests granulomatosis with polyangiitis."
+   }
+  ],
+  "flip": "Adult-onset Still's: quotidian fever, salmon rash, arthritis, neutrophilia, very high ferritin, ANA/RF negative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Gonococcal Arthritis",
+  "stem": "A 22-year-old woman has 4 days of fever, migratory polyarthralgia, pain along the dorsum of both wrists and hands, and a few painless pustules on her forearms. The right wrist is swollen. Synovial fluid white cell count is 40 x 10^9/L with no crystals; Gram stain shows no organisms. What is the most appropriate investigation to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "NAAT of urethral, cervical, rectal and pharyngeal swabs",
+    "ok": true,
+    "why": "Disseminated gonococcal infection: synovial culture is often negative, so mucosal NAAT/culture gives the diagnosis."
+   },
+   {
+    "t": "Rheumatoid factor and anti-CCP",
+    "ok": false,
+    "why": "Would not explain fever, pustules and tenosynovitis."
+   },
+   {
+    "t": "HLA-B27 typing",
+    "ok": false,
+    "why": "Not diagnostic and does not confirm infection."
+   },
+   {
+    "t": "Serum urate",
+    "ok": false,
+    "why": "Gout is unlikely at this age and no crystals were seen."
+   },
+   {
+    "t": "Antistreptolysin O titre",
+    "ok": false,
+    "why": "Rheumatic fever does not cause pustular skin lesions."
+   }
+  ],
+  "flip": "Tenosynovitis + pustules + migratory arthralgia in a young adult = disseminated gonococcal infection; swab mucosal sites.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyalgia Rheumatica",
+  "stem": "A 72-year-old woman has 6 weeks of bilateral shoulder and hip girdle pain with morning stiffness lasting 2 hours. Power is normal. Results: ESR 68 mm/h, CRP 45 mg/L, creatine kinase 90 U/L, rheumatoid factor negative. There are no headache or visual symptoms. What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Prednisolone 15 mg daily",
+    "ok": true,
+    "why": "PMR responds rapidly to prednisolone 12.5-25 mg daily; a dramatic response supports the diagnosis."
+   },
+   {
+    "t": "Prednisolone 60 mg daily",
+    "ok": false,
+    "why": "High dose is for giant cell arteritis, not uncomplicated PMR."
+   },
+   {
+    "t": "Methotrexate alone",
+    "ok": false,
+    "why": "Used as a steroid-sparing agent, not first line alone."
+   },
+   {
+    "t": "Naproxen alone",
+    "ok": false,
+    "why": "NSAIDs do not adequately control PMR."
+   },
+   {
+    "t": "Intravenous methylprednisolone",
+    "ok": false,
+    "why": "Reserved for GCA with visual loss."
+   }
+  ],
+  "flip": "PMR: girdle pain, stiffness, raised ESR/CRP, normal CK; treat with prednisolone 15 mg daily.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Felty Syndrome",
+  "stem": "A 66-year-old woman with long-standing seropositive nodular rheumatoid arthritis has recurrent chest infections. Examination shows splenomegaly. Results: Hb 112 g/L, WCC 2.1 x 10^9/L, neutrophils 0.4 x 10^9/L, platelets 160 x 10^9/L. Rheumatoid factor is strongly positive. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Felty syndrome",
+    "ok": true,
+    "why": "Triad of rheumatoid arthritis, splenomegaly and neutropenia."
+   },
+   {
+    "t": "Large granular lymphocyte leukaemia",
+    "ok": false,
+    "why": "Can mimic Felty but needs lymphocytosis of LGLs on film/flow cytometry."
+   },
+   {
+    "t": "Methotrexate-induced pancytopenia",
+    "ok": false,
+    "why": "Would usually affect all cell lines and does not cause splenomegaly."
+   },
+   {
+    "t": "Adult-onset Still's disease",
+    "ok": false,
+    "why": "Causes neutrophilia, not neutropenia, and is seronegative."
+   },
+   {
+    "t": "Sjögren's syndrome",
+    "ok": false,
+    "why": "Causes sicca symptoms; splenomegaly with neutropenia suggests Felty."
+   }
+  ],
+  "flip": "Felty: RA + splenomegaly + neutropenia, usually strongly RF-positive long-standing disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Reactive Arthritis",
+  "stem": "A 28-year-old man presents with a painful swollen left knee and right ankle, painful heels and sore red eyes. Three weeks earlier he had diarrhoea after a trip abroad. Knee aspirate: WCC 15 x 10^9/L, no crystals, Gram stain and culture negative. Which test is most strongly associated with this condition?",
+  "opts": [
+   {
+    "t": "HLA-B27",
+    "ok": true,
+    "why": "Reactive arthritis is a seronegative spondyloarthropathy strongly associated with HLA-B27."
+   },
+   {
+    "t": "Anti-CCP antibody",
+    "ok": false,
+    "why": "Associated with rheumatoid arthritis."
+   },
+   {
+    "t": "HLA-DR4",
+    "ok": false,
+    "why": "Associated with rheumatoid arthritis."
+   },
+   {
+    "t": "Anti-dsDNA",
+    "ok": false,
+    "why": "Associated with SLE."
+   },
+   {
+    "t": "Positive synovial fluid culture",
+    "ok": false,
+    "why": "Reactive arthritis is sterile; organisms are not grown from the joint."
+   }
+  ],
+  "flip": "Reactive arthritis: asymmetrical lower-limb oligoarthritis, enthesitis, conjunctivitis after GI/GU infection; sterile aspirate; HLA-B27.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Avascular Necrosis",
+  "stem": "A 34-year-old man with SLE treated with long-term high-dose prednisolone has 2 months of left groin pain on weight bearing. Hip X-ray shows a subchondral crescent-shaped lucency in the femoral head with no joint space narrowing. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Avascular necrosis of the femoral head",
+    "ok": true,
+    "why": "The crescent sign (subchondral fracture) indicates AVN; corticosteroids are a major risk factor."
+   },
+   {
+    "t": "Osteoarthritis of the hip",
+    "ok": false,
+    "why": "OA causes joint space narrowing and osteophytes first."
+   },
+   {
+    "t": "Septic arthritis of the hip",
+    "ok": false,
+    "why": "Would be acute with fever; early X-ray often normal."
+   },
+   {
+    "t": "Transient osteoporosis of the hip",
+    "ok": false,
+    "why": "Shows diffuse osteopenia, not a crescent sign."
+   },
+   {
+    "t": "Lupus arthritis",
+    "ok": false,
+    "why": "Jaccoud-type arthropathy is non-erosive and affects the hands."
+   }
+  ],
+  "flip": "Steroids + groin pain + crescent sign = femoral head AVN; MRI is most sensitive early.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Ruptured Popliteal (Baker’s) Cyst",
+  "stem": "A 61-year-old woman with knee osteoarthritis develops sudden pain and swelling of the right calf. Venous duplex ultrasound shows no deep vein thrombosis but a fluid collection tracking from the popliteal fossa into the calf. Which sign may be seen at the ankle in this condition?",
+  "opts": [
+   {
+    "t": "Crescent-shaped bruise below the medial malleolus",
+    "ok": true,
+    "why": "The 'crescent sign' of extravasated blood/fluid is classic for ruptured Baker's cyst."
+   },
+   {
+    "t": "Splinter haemorrhages",
+    "ok": false,
+    "why": "Seen in infective endocarditis."
+   },
+   {
+    "t": "Venous ulceration over the medial malleolus",
+    "ok": false,
+    "why": "Chronic venous insufficiency, not acute rupture."
+   },
+   {
+    "t": "Achilles tendon xanthoma",
+    "ok": false,
+    "why": "Familial hypercholesterolaemia."
+   },
+   {
+    "t": "Pitting oedema of both ankles",
+    "ok": false,
+    "why": "Bilateral oedema suggests systemic causes."
+   }
+  ],
+  "flip": "Ruptured Baker's cyst mimics DVT; exclude DVT with duplex; crescent bruise at malleolus.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Psoriatic Arthritis",
+  "stem": "A 45-year-old man with plaque psoriasis has painful swelling of the whole of the right third toe and left index finger, and nail pitting. Hand X-ray shows a 'pencil-in-cup' deformity at a distal interphalangeal joint. Rheumatoid factor is negative. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Psoriatic arthritis",
+    "ok": true,
+    "why": "Dactylitis, nail disease, DIP involvement and pencil-in-cup erosions."
+   },
+   {
+    "t": "Rheumatoid arthritis",
+    "ok": false,
+    "why": "Spares DIP joints; periarticular osteopenia and marginal erosions."
+   },
+   {
+    "t": "Nodal osteoarthritis",
+    "ok": false,
+    "why": "Non-inflammatory with osteophytes, no dactylitis."
+   },
+   {
+    "t": "Chronic tophaceous gout",
+    "ok": false,
+    "why": "Punched-out erosions with overhanging edges."
+   },
+   {
+    "t": "Reactive arthritis",
+    "ok": false,
+    "why": "Follows infection; no psoriatic nail changes."
+   }
+  ],
+  "flip": "Psoriatic arthritis: dactylitis, nail pitting, DIP disease, pencil-in-cup on X-ray, RF negative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Fibromyalgia",
+  "stem": "A 41-year-old woman has 1 year of widespread pain, unrefreshing sleep, fatigue and poor concentration. Examination shows multiple tender areas but no synovitis. FBC, ESR, CRP, TSH, calcium and creatine kinase are normal. Which is the most appropriate first-line management?",
+  "opts": [
+   {
+    "t": "Graded aerobic exercise programme",
+    "ok": true,
+    "why": "Exercise has the best evidence as first-line management in fibromyalgia."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Steroids are ineffective and inflammatory markers are normal."
+   },
+   {
+    "t": "Long-term opioid analgesia",
+    "ok": false,
+    "why": "Opioids are not recommended for chronic primary pain."
+   },
+   {
+    "t": "Hydroxychloroquine",
+    "ok": false,
+    "why": "No inflammatory disease to treat."
+   },
+   {
+    "t": "Muscle biopsy",
+    "ok": false,
+    "why": "CK is normal and there is no weakness."
+   }
+  ],
+  "flip": "Fibromyalgia: widespread pain, normal bloods; exercise and education first line.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Spinal Stenosis",
+  "stem": "A 70-year-old man has bilateral buttock and leg pain on walking 200 m, relieved by sitting or leaning forward over a shopping trolley. Foot pulses are normal and ankle-brachial pressure index is 1.05. Which investigation is most appropriate to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "MRI of the lumbar spine",
+    "ok": true,
+    "why": "Neurogenic claudication from lumbar canal stenosis is confirmed on MRI."
+   },
+   {
+    "t": "Arterial duplex of the lower limbs",
+    "ok": false,
+    "why": "Normal pulses and ABPI make vascular claudication unlikely."
+   },
+   {
+    "t": "Plain X-ray of the pelvis",
+    "ok": false,
+    "why": "Does not show canal narrowing."
+   },
+   {
+    "t": "Nerve conduction studies",
+    "ok": false,
+    "why": "Not diagnostic of central canal stenosis."
+   },
+   {
+    "t": "Isotope bone scan",
+    "ok": false,
+    "why": "Used for metastases or occult fracture."
+   }
+  ],
+  "flip": "Neurogenic claudication: relieved by flexion/sitting, normal pulses; MRI lumbar spine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteomyelitis",
+  "stem": "A 58-year-old man with diabetes has a foot ulcer over the first metatarsal head; a probe reaches bone. Plain X-ray of the foot is normal. CRP 85 mg/L. Which is the most sensitive imaging investigation for suspected osteomyelitis?",
+  "opts": [
+   {
+    "t": "MRI of the foot",
+    "ok": true,
+    "why": "MRI is the imaging modality of choice; X-ray changes lag 10-14 days."
+   },
+   {
+    "t": "Repeat plain X-ray in 24 hours",
+    "ok": false,
+    "why": "X-ray changes take around 2 weeks to appear."
+   },
+   {
+    "t": "Ultrasound of the foot",
+    "ok": false,
+    "why": "Poor at assessing bone marrow."
+   },
+   {
+    "t": "Arterial duplex",
+    "ok": false,
+    "why": "Assesses perfusion, not infection."
+   },
+   {
+    "t": "DEXA scan",
+    "ok": false,
+    "why": "Measures bone density."
+   }
+  ],
+  "flip": "Suspected osteomyelitis with normal X-ray: MRI is investigation of choice.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Adhesive Capsulitis",
+  "stem": "A 55-year-old woman with type 2 diabetes has 4 months of shoulder pain and stiffness. Both active and passive movements are reduced, most markedly external rotation. Shoulder X-ray is normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Adhesive capsulitis",
+    "ok": true,
+    "why": "Global loss of active and passive movement, especially external rotation, with normal X-ray; diabetes is a risk factor."
+   },
+   {
+    "t": "Rotator cuff tear",
+    "ok": false,
+    "why": "Active movement reduced but passive preserved."
+   },
+   {
+    "t": "Glenohumeral osteoarthritis",
+    "ok": false,
+    "why": "X-ray would show joint space loss and osteophytes."
+   },
+   {
+    "t": "Subacromial impingement",
+    "ok": false,
+    "why": "Painful arc with preserved passive range."
+   },
+   {
+    "t": "Polymyalgia rheumatica",
+    "ok": false,
+    "why": "Bilateral girdle pain with raised ESR."
+   }
+  ],
+  "flip": "Frozen shoulder: loss of active AND passive external rotation, normal X-ray, diabetes.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Thoracic Outlet Syndrome",
+  "stem": "A 30-year-old woman has paraesthesia of the medial forearm and little finger and wasting of the small muscles of the hand, worse with overhead activity. Which imaging finding would most support the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Cervical rib on chest or cervical spine X-ray",
+    "ok": true,
+    "why": "A cervical rib is a classic cause of neurogenic thoracic outlet syndrome (C8/T1)."
+   },
+   {
+    "t": "Pancoast tumour at the lung apex",
+    "ok": false,
+    "why": "Possible mimic but less likely in a young non-smoker."
+   },
+   {
+    "t": "Cervical disc prolapse at C5/6",
+    "ok": false,
+    "why": "Would affect C6 dermatome (thumb)."
+   },
+   {
+    "t": "Carpal tunnel narrowing",
+    "ok": false,
+    "why": "Median nerve, lateral fingers."
+   },
+   {
+    "t": "Ulnar groove osteophyte",
+    "ok": false,
+    "why": "Would not explain positional overhead symptoms."
+   }
+  ],
+  "flip": "Neurogenic TOS: C8/T1 symptoms with overhead activity; look for cervical rib.",
+  "check": false
+ }
+]

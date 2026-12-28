@@ -1,0 +1,68 @@
+[
+{"id":"mrcp1g-respiratory-medicine-4b-01","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Acute Respiratory Distress Syndrome","stem":"Regarding the diagnosis and ventilatory management of acute respiratory distress syndrome (ARDS):","items":[
+{"t":"Onset must be within 1 week of a known clinical insult or new/worsening respiratory symptoms.","ok":true,"why":"Berlin definition timing criterion is within 1 week."},
+{"t":"A pulmonary capillary wedge pressure above 18 mmHg is required to make the diagnosis.","ok":false,"why":"PCWP is not required; oedema must simply not be fully explained by cardiac failure or fluid overload."},
+{"t":"Lung-protective ventilation uses a tidal volume of about 6 mL/kg predicted body weight.","ok":true,"why":"Low tidal volume (6 mL/kg PBW) with plateau pressure <30 cmH2O reduces mortality."},
+{"t":"Prone positioning is recommended in severe ARDS.","ok":true,"why":"Prone ventilation (>12 h/day) improves survival when PaO2/FiO2 is markedly reduced."},
+{"t":"A PaO2/FiO2 ratio of 250 mmHg on PEEP 5 cmH2O indicates severe ARDS.","ok":false,"why":"200–300 mmHg is mild; severe is ≤100 mmHg."}],
+"flip":"Berlin ARDS: within 1 week, bilateral opacities, not cardiac; P/F ≤300 mild, ≤200 moderate, ≤100 severe.","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-02","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asbestos-related Disease","stem":"Regarding asbestos-related disease:","items":[
+{"t":"Pleural plaques are premalignant lesions that progress to mesothelioma.","ok":false,"why":"Plaques are benign markers of exposure and do not transform into mesothelioma."},
+{"t":"Mesothelioma typically presents several decades (often 30–40 years) after exposure.","ok":true,"why":"Latency is long, usually 20–50 years."},
+{"t":"Crocidolite (blue asbestos) is the most carcinogenic fibre type.","ok":true,"why":"Thin amphibole fibres such as crocidolite carry the highest mesothelioma risk."},
+{"t":"Smoking and asbestos exposure act synergistically on lung cancer risk.","ok":true,"why":"Combined risk is multiplicative rather than additive."},
+{"t":"Asbestosis characteristically causes upper-lobe predominant fibrosis.","ok":false,"why":"Asbestosis is lower-lobe predominant, like UIP."}],
+"flip":"Asbestos: plaques benign; asbestosis lower lobes; crocidolite worst; smoking multiplies cancer risk.","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-03","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"In an adult presenting with acute asthma, the following are correctly classified (BTS/SIGN):","items":[
+{"t":"PEF 33–50% of best or predicted indicates acute severe asthma.","ok":true,"why":"PEF 33–50% is acute severe; <33% is life-threatening."},
+{"t":"SpO2 below 92% is a life-threatening feature.","ok":true,"why":"SpO2 <92% (or PaO2 <8 kPa) is life-threatening."},
+{"t":"Heart rate of 110 beats/min or more is a life-threatening feature.","ok":false,"why":"HR ≥110 is a feature of acute severe asthma."},
+{"t":"A 'normal' PaCO2 (4.6–6.0 kPa) in a breathless patient is a life-threatening feature.","ok":true,"why":"A normal PaCO2 indicates tiring; a raised PaCO2 is near-fatal."},
+{"t":"Arrhythmia is a feature of acute severe rather than life-threatening asthma.","ok":false,"why":"Arrhythmia is a life-threatening feature."}],
+"flip":"Acute severe: PEF 33–50%, RR ≥25, HR ≥110, can't finish sentences. Life-threatening: PEF <33%, SpO2 <92%, normal PaCO2, arrhythmia, exhaustion.","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-04","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Bronchiectasis","stem":"Regarding bronchiectasis:","items":[
+{"t":"Haemophilus influenzae is the most frequently isolated organism in adult sputum.","ok":true,"why":"H. influenzae is commonest; Pseudomonas indicates more severe disease."},
+{"t":"High-resolution CT is the investigation of choice to confirm the diagnosis.","ok":true,"why":"HRCT shows bronchial dilatation and lack of tapering."},
+{"t":"The 'signet ring' sign describes a bronchus wider than its accompanying pulmonary artery.","ok":true,"why":"Broncho-arterial ratio >1 gives the signet ring appearance."},
+{"t":"Cystic fibrosis typically causes lower-lobe predominant bronchiectasis.","ok":false,"why":"CF classically affects the upper lobes."},
+{"t":"Allergic bronchopulmonary aspergillosis classically causes peripheral (distal) bronchiectasis.","ok":false,"why":"ABPA causes central (proximal) bronchiectasis."}],
+"flip":"Bronchiectasis: HRCT signet ring; H. influenzae commonest; CF upper lobes; ABPA central.","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-05","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Chronic Obstructive Pulmonary Disease","stem":"Regarding the diagnosis and management of COPD (NICE):","items":[
+{"t":"A post-bronchodilator FEV1/FVC ratio below 0.7 confirms airflow obstruction.","ok":true,"why":"Post-bronchodilator FEV1/FVC <0.7 is the diagnostic threshold."},
+{"t":"Long-term oxygen therapy is indicated if PaO2 is below 7.3 kPa when stable on two occasions at least 3 weeks apart.","ok":true,"why":"Standard NICE LTOT criterion."},
+{"t":"Long-term oxygen should be used for at least 15 hours per day to gain survival benefit.","ok":true,"why":"Survival benefit shown with ≥15 h/day."},
+{"t":"Alpha-1 antitrypsin deficiency causes upper-lobe predominant centrilobular emphysema.","ok":false,"why":"A1AT deficiency causes lower-lobe panacinar emphysema."},
+{"t":"Exacerbations should be treated with oral prednisolone 30 mg daily for 14 days.","ok":false,"why":"NICE recommends prednisolone 30 mg daily for 5 days."}],
+"flip":"COPD: FEV1/FVC <0.7; LTOT if PaO2 <7.3 (or 7.3–8 with polycythaemia/oedema/PHT), ≥15 h/day; pred 30 mg × 5 days.","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-06","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Chest Injury","stem":"Regarding thoracic trauma:","items":[
+{"t":"Flail chest occurs when two or more adjacent ribs are each fractured in two or more places.","ok":true,"why":"A free-floating segment results, moving paradoxically."},
+{"t":"Beck's triad comprises hypotension, raised JVP and muffled heart sounds.","ok":true,"why":"Classic signs of cardiac tamponade."},
+{"t":"Massive haemothorax is suggested by more than 1500 mL of blood on initial chest drain insertion.","ok":true,"why":">1500 mL immediately (or >200 mL/h) prompts thoracotomy."},
+{"t":"Tension pneumothorax should be confirmed on chest X-ray before decompression.","ok":false,"why":"It is a clinical diagnosis; decompress immediately."},
+{"t":"Pulsus paradoxus is a fall in systolic BP of more than 10 mmHg during expiration.","ok":false,"why":"The fall occurs during inspiration."}],
+"flip":"Tension pneumothorax = clinical, decompress now; tamponade = Beck's triad + pulsus paradoxus (inspiratory fall >10 mmHg).","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-07","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Bronchiolitis Obliterans","stem":"Regarding bronchiolitis obliterans (obliterative bronchiolitis):","items":[
+{"t":"It is the main manifestation of chronic rejection after lung transplantation.","ok":true,"why":"Bronchiolitis obliterans syndrome is the hallmark of chronic lung allograft dysfunction."},
+{"t":"It typically produces a restrictive spirometric pattern.","ok":false,"why":"It causes fixed airflow obstruction (reduced FEV1/FVC)."},
+{"t":"It is a recognised pulmonary complication of graft-versus-host disease after allogeneic stem cell transplantation.","ok":true,"why":"Pulmonary chronic GVHD presents as bronchiolitis obliterans."},
+{"t":"Expiratory HRCT typically shows mosaic attenuation with air trapping.","ok":true,"why":"Small airway obstruction causes air trapping on expiratory images."},
+{"t":"The airflow obstruction is usually largely reversible with bronchodilators.","ok":false,"why":"Obstruction is fixed and responds poorly to bronchodilators."}],
+"flip":"Bronchiolitis obliterans: fixed obstruction + expiratory air trapping; post lung transplant/HSCT GVHD.","check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-08","type":"SAQ","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"A 26-year-old woman with asthma presents breathless. She cannot complete sentences. RR 28/min, HR 118/min, SpO2 94% on air, PEF 42% of best. (a) Classify the severity of this attack. (b) List the immediate treatments. (c) Give two findings that would prompt ICU referral.","answer":"- (a) Acute severe asthma (PEF 33–50%, RR ≥25, HR ≥110, unable to complete sentences)\n- (b) Oxygen to SpO2 94–98%; nebulised salbutamol 5 mg (O2-driven, repeat/back-to-back); nebulised ipratropium 0.5 mg; prednisolone 40–50 mg orally (or IV hydrocortisone 100 mg); consider IV magnesium sulfate 1.2–2 g over 20 min if poor response\n- (c) ICU referral: deteriorating PEF, persisting/worsening hypoxia, normal or rising PaCO2, acidosis, exhaustion/drowsiness/confusion, respiratory arrest","points":["Acute severe asthma","High-flow oxygen to SpO2 94–98%","Nebulised salbutamol ± ipratropium","Oral prednisolone 40–50 mg or IV hydrocortisone","IV magnesium if inadequate response","Rising/normal PaCO2, exhaustion or worsening hypoxia → ICU"],"check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-09","type":"SAQ","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Chronic Obstructive Pulmonary Disease","stem":"A 70-year-old man with COPD is admitted with an exacerbation. After 1 hour of nebulised bronchodilators, prednisolone and controlled oxygen, ABG shows pH 7.29, PaCO2 8.4 kPa, PaO2 8.1 kPa, HCO3- 30 mmol/L. (a) Interpret the gas. (b) What is the next step in management? (c) What oxygen saturation target should be used?","answer":"- (a) Acute-on-chronic type 2 respiratory failure: respiratory acidosis with partial metabolic compensation (raised bicarbonate)\n- (b) Non-invasive ventilation (BiPAP), as pH <7.35 and PaCO2 >6.5 kPa persist despite optimal medical therapy; agree ceiling of care/escalation plan\n- (c) SpO2 88–92%","points":["Type 2 respiratory failure","Respiratory acidosis, acute-on-chronic (raised HCO3-)","NIV indicated: pH <7.35, PaCO2 >6.5 kPa despite medical therapy","Document escalation/ceiling of care","Target SpO2 88–92%"],"check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-10","type":"SAQ","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asbestos-related Disease","stem":"A 74-year-old retired shipyard worker has 3 months of chest pain, weight loss and breathlessness. Chest X-ray shows a large right pleural effusion with nodular pleural thickening. (a) What is the most likely diagnosis? (b) How would you confirm it? (c) Name one occupational/legal issue to address.","answer":"- (a) Malignant pleural mesothelioma\n- (b) Contrast CT thorax, then pleural biopsy (CT-guided or thoracoscopic) for histology; pleural fluid cytology has low sensitivity\n- (c) Eligible for industrial injuries compensation; death must be reported to the coroner (industrial disease)","points":["Mesothelioma","CT thorax with contrast","Histology via CT-guided or thoracoscopic pleural biopsy","Cytology often non-diagnostic","Compensation claim / coroner referral"],"check":false},
+{"id":"mrcp1g-respiratory-medicine-4b-11","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"Regarding the diagnosis and chronic management of asthma in adults:","items":[
+{"t":"An FEV1 improvement of at least 12% and 200 mL after bronchodilator supports the diagnosis.","ok":true,"why":"Standard positive reversibility threshold."},
+{"t":"A FeNO of 40 ppb or more supports the diagnosis in adults (NICE).","ok":true,"why":"NICE uses ≥40 ppb as positive in adults."},
+{"t":"Aspirin-exacerbated respiratory disease is associated with nasal polyps.","ok":true,"why":"Samter's triad: asthma, aspirin sensitivity, nasal polyps."},
+{"t":"Diurnal PEF variability above 10% is regarded as a positive test (NICE).","ok":false,"why":"NICE uses >20% variability over 2–4 weeks."},
+{"t":"A long-acting beta-2 agonist may be used as monotherapy without an inhaled corticosteroid.","ok":false,"why":"LABA without ICS increases asthma deaths and must not be used."}],
+"flip":"Asthma: reversibility ≥12% + 200 mL; FeNO ≥40 ppb; PEF variability >20%; never LABA without ICS.","check":true},
+{"id":"mrcp1g-respiratory-medicine-4b-12","type":"MTF","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Bronchiectasis","stem":"Regarding recognised causes of bronchiectasis:","items":[
+{"t":"Kartagener's syndrome comprises situs inversus, chronic sinusitis and bronchiectasis.","ok":true,"why":"A subset of primary ciliary dyskinesia."},
+{"t":"Kartagener's syndrome is inherited in an X-linked recessive pattern.","ok":false,"why":"Primary ciliary dyskinesia is usually autosomal recessive."},
+{"t":"Young's syndrome is caused by a primary ciliary defect.","ok":false,"why":"Young's syndrome has normal cilia; infertility is due to obstructive azoospermia."},
+{"t":"Serum immunoglobulins should be checked in all patients with newly diagnosed bronchiectasis.","ok":true,"why":"Hypogammaglobulinaemia is a treatable cause."},
+{"t":"Yellow nail syndrome comprises yellow nails, lymphoedema and pleural effusion and may be associated with bronchiectasis.","ok":true,"why":"Recognised lymphatic cause of bronchiectasis."}],
+"flip":"Bronchiectasis work-up: immunoglobulins, CF, PCD (Kartagener, AR), ABPA; Young's = normal cilia, obstructive azoospermia.","check":false}
+]

@@ -1,0 +1,620 @@
+[
+ {
+  "id": "mrcp1g-oncology-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "Regarding bladder cancer in the UK:",
+  "items": [
+   {
+    "t": "Transitional (urothelial) cell carcinoma is the commonest histological type.",
+    "ok": true,
+    "why": "Urothelial carcinoma accounts for about 90% of UK bladder cancers."
+   },
+   {
+    "t": "Cigarette smoking is the most important modifiable risk factor.",
+    "ok": true,
+    "why": "Smoking roughly triples risk and is the leading cause."
+   },
+   {
+    "t": "Chronic Schistosoma haematobium infection is associated mainly with adenocarcinoma.",
+    "ok": false,
+    "why": "Schistosomiasis is associated with squamous cell carcinoma."
+   },
+   {
+    "t": "Occupational exposure to aromatic amines (e.g. dye and rubber industries) increases risk.",
+    "ok": true,
+    "why": "Aromatic amines such as 2-naphthylamine are classic occupational carcinogens."
+   },
+   {
+    "t": "Painful visible haematuria is the typical presenting feature.",
+    "ok": false,
+    "why": "The classic presentation is painless visible haematuria."
+   }
+  ],
+  "flip": "Painless visible haematuria in a smoker = bladder cancer until proven otherwise; schistosomiasis = squamous.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "Regarding testicular germ cell tumours:",
+  "items": [
+   {
+    "t": "Cryptorchidism is a recognised risk factor.",
+    "ok": true,
+    "why": "Undescended testis increases risk even after orchidopexy."
+   },
+   {
+    "t": "Pure seminoma typically produces a markedly raised AFP.",
+    "ok": false,
+    "why": "A raised AFP excludes pure seminoma; it indicates a non-seminomatous component."
+   },
+   {
+    "t": "Seminomas are highly radiosensitive.",
+    "ok": true,
+    "why": "Seminoma is very radio- and chemosensitive."
+   },
+   {
+    "t": "Trans-scrotal biopsy is the standard way to obtain a tissue diagnosis.",
+    "ok": false,
+    "why": "Radical inguinal orchidectomy is used; scrotal violation risks altered lymphatic spread."
+   },
+   {
+    "t": "Beta-hCG may be raised in seminoma.",
+    "ok": true,
+    "why": "A minority of seminomas secrete hCG (syncytiotrophoblastic cells)."
+   }
+  ],
+  "flip": "Raised AFP = not a pure seminoma; diagnose by inguinal orchidectomy, never scrotal biopsy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "Regarding prostate cancer:",
+  "items": [
+   {
+    "t": "Most prostate adenocarcinomas arise in the peripheral zone.",
+    "ok": true,
+    "why": "About 70% arise in the peripheral zone, which is palpable on DRE."
+   },
+   {
+    "t": "Black men have a higher incidence than white men.",
+    "ok": true,
+    "why": "Lifetime risk is roughly double in Black men."
+   },
+   {
+    "t": "Starting an LHRH agonist alone can cause a tumour flare.",
+    "ok": true,
+    "why": "Initial LH surge raises testosterone; cover with an anti-androgen such as bicalutamide."
+   },
+   {
+    "t": "Bone metastases from prostate cancer are characteristically lytic.",
+    "ok": false,
+    "why": "They are typically sclerotic (osteoblastic)."
+   },
+   {
+    "t": "The Gleason score is derived from the two most prevalent histological patterns.",
+    "ok": true,
+    "why": "Primary plus secondary pattern grades are summed."
+   }
+  ],
+  "flip": "Prostate bone metastases are sclerotic; cover LHRH agonist initiation with an anti-androgen.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "Regarding renal cell carcinoma:",
+  "items": [
+   {
+    "t": "Clear cell carcinoma is the commonest subtype.",
+    "ok": true,
+    "why": "Clear cell accounts for about 75-80% of RCC."
+   },
+   {
+    "t": "Von Hippel-Lindau disease predisposes to bilateral clear cell RCC.",
+    "ok": true,
+    "why": "VHL loss drives HIF accumulation and clear cell RCC."
+   },
+   {
+    "t": "Polycythaemia may occur owing to ectopic erythropoietin production.",
+    "ok": true,
+    "why": "A recognised paraneoplastic feature."
+   },
+   {
+    "t": "A left-sided varicocele that fails to empty on lying down can reflect left renal vein obstruction.",
+    "ok": true,
+    "why": "The left testicular vein drains into the left renal vein."
+   },
+   {
+    "t": "RCC arises from the transitional epithelium of the renal pelvis.",
+    "ok": false,
+    "why": "RCC arises from proximal tubular epithelium; renal pelvis tumours are urothelial."
+   }
+  ],
+  "flip": "RCC = proximal tubule origin; think VHL, polycythaemia, hypercalcaemia and left varicocele.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "Regarding cervical cancer:",
+  "items": [
+   {
+    "t": "HPV types 16 and 18 cause the majority of cases.",
+    "ok": true,
+    "why": "They account for about 70% of cervical cancers."
+   },
+   {
+    "t": "HPV E6 protein promotes degradation of p53.",
+    "ok": true,
+    "why": "E6 targets p53 and E7 inactivates Rb, both tumour suppressors."
+   },
+   {
+    "t": "Squamous cell carcinoma is the commonest histological type.",
+    "ok": true,
+    "why": "About 80% are squamous; adenocarcinoma is next."
+   },
+   {
+    "t": "Smoking is protective against cervical cancer.",
+    "ok": false,
+    "why": "Smoking increases risk."
+   },
+   {
+    "t": "Combined oral contraceptive use is associated with increased risk.",
+    "ok": true,
+    "why": "Long-term COCP use is a recognised risk factor."
+   }
+  ],
+  "flip": "HPV E6 degrades p53, E7 inactivates Rb; smoking and long-term COCP increase risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "Regarding metastatic bone disease:",
+  "items": [
+   {
+    "t": "Breast, prostate, lung, kidney and thyroid cancers account for most bone metastases.",
+    "ok": true,
+    "why": "These five primaries cause the large majority."
+   },
+   {
+    "t": "The axial skeleton, especially the spine, is the commonest site.",
+    "ok": true,
+    "why": "Red-marrow-rich axial bones are favoured; thoracic spine most often."
+   },
+   {
+    "t": "An isotope bone scan reliably detects purely lytic lesions from myeloma.",
+    "ok": false,
+    "why": "Myeloma lesions are often cold on bone scan; use skeletal survey/whole-body MRI."
+   },
+   {
+    "t": "Bisphosphonates reduce skeletal-related events in metastatic bone disease.",
+    "ok": true,
+    "why": "They inhibit osteoclasts and reduce fractures and hypercalcaemia."
+   },
+   {
+    "t": "Single-fraction radiotherapy is an effective treatment for localised metastatic bone pain.",
+    "ok": true,
+    "why": "A single 8 Gy fraction gives pain relief comparable to multiple fractions."
+   }
+  ],
+  "flip": "Bone scan misses myeloma; single-fraction RT and bisphosphonates help metastatic bone pain.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "Regarding management of breathlessness in advanced cancer:",
+  "items": [
+   {
+    "t": "Low-dose oral morphine can reduce the sensation of breathlessness.",
+    "ok": true,
+    "why": "Opioids reduce dyspnoea perception and are first-line drug therapy."
+   },
+   {
+    "t": "A handheld fan directed at the face can relieve breathlessness.",
+    "ok": true,
+    "why": "Facial airflow stimulates trigeminal receptors and reduces dyspnoea."
+   },
+   {
+    "t": "Supplemental oxygen benefits all breathless palliative patients regardless of saturation.",
+    "ok": false,
+    "why": "Oxygen is generally reserved for hypoxaemic patients; not superior to air otherwise."
+   },
+   {
+    "t": "Benzodiazepines may be used where anxiety contributes to breathlessness.",
+    "ok": true,
+    "why": "E.g. lorazepam sublingual for panic-associated breathlessness."
+   },
+   {
+    "t": "Reversible causes such as pleural effusion or anaemia should be sought.",
+    "ok": true,
+    "why": "Treat effusion (drainage/pleurodesis), anaemia, infection, PE where appropriate."
+   }
+  ],
+  "flip": "Fan, opioid, benzodiazepine for anxiety; oxygen only if hypoxaemic; treat reversible causes.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "Regarding Wilms' tumour (nephroblastoma):",
+  "items": [
+   {
+    "t": "It usually presents before the age of 5 years.",
+    "ok": true,
+    "why": "Median age at diagnosis is about 3 years."
+   },
+   {
+    "t": "The commonest presentation is an abdominal mass.",
+    "ok": true,
+    "why": "Often a painless flank mass noticed by a parent."
+   },
+   {
+    "t": "It is associated with mutation of the WT1 gene on chromosome 11.",
+    "ok": true,
+    "why": "WT1 at 11p13."
+   },
+   {
+    "t": "It is associated with Beckwith-Wiedemann syndrome.",
+    "ok": true,
+    "why": "Overgrowth syndrome with 11p15 abnormalities increases risk."
+   },
+   {
+    "t": "Prognosis is poor, with fewer than 30% surviving 5 years.",
+    "ok": false,
+    "why": "Overall survival is about 90%."
+   }
+  ],
+  "flip": "Wilms: child under 5, abdominal mass, WT1, Beckwith-Wiedemann, excellent prognosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "Regarding treatment and follow-up of testicular cancer:",
+  "items": [
+   {
+    "t": "Bleomycin can cause pulmonary fibrosis.",
+    "ok": true,
+    "why": "Dose-related pneumonitis/fibrosis; monitor lung function."
+   },
+   {
+    "t": "Cisplatin is associated with ototoxicity and nephrotoxicity.",
+    "ok": true,
+    "why": "Classic platinum toxicities, plus peripheral neuropathy."
+   },
+   {
+    "t": "Leydig cell tumours may present with gynaecomastia.",
+    "ok": true,
+    "why": "They can secrete oestrogen or androgens."
+   },
+   {
+    "t": "Survivors treated with chemotherapy have an increased long-term cardiovascular risk.",
+    "ok": true,
+    "why": "Metabolic syndrome and cardiovascular events are recognised late effects."
+   },
+   {
+    "t": "Sperm banking is unnecessary because chemotherapy does not affect fertility.",
+    "ok": false,
+    "why": "BEP impairs spermatogenesis; offer sperm banking before treatment."
+   }
+  ],
+  "flip": "BEP: bleomycin lung, cisplatin ears/kidneys/nerves; offer sperm banking first.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "Regarding prostate-specific antigen (PSA):",
+  "items": [
+   {
+    "t": "PSA is a serine protease produced by prostatic epithelium.",
+    "ok": true,
+    "why": "A kallikrein that liquefies semen."
+   },
+   {
+    "t": "PSA may be raised by urinary tract infection or prostatitis.",
+    "ok": true,
+    "why": "Defer testing for several weeks after infection."
+   },
+   {
+    "t": "Benign prostatic hyperplasia can raise PSA.",
+    "ok": true,
+    "why": "PSA rises with prostate volume."
+   },
+   {
+    "t": "5-alpha-reductase inhibitors such as finasteride roughly halve the PSA.",
+    "ok": true,
+    "why": "Interpret PSA allowing for about 50% reduction."
+   },
+   {
+    "t": "A normal PSA excludes prostate cancer.",
+    "ok": false,
+    "why": "About 15% of men with a normal PSA have prostate cancer."
+   }
+  ],
+  "flip": "PSA is organ- not cancer-specific; finasteride halves it; a normal value does not exclude cancer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "Regarding management of bladder cancer:",
+  "items": [
+   {
+    "t": "Intravesical BCG is used for high-risk non-muscle-invasive disease.",
+    "ok": true,
+    "why": "BCG reduces recurrence and progression after TURBT."
+   },
+   {
+    "t": "Muscle-invasive disease is usually treated by radical cystectomy or radical radiotherapy.",
+    "ok": true,
+    "why": "Often with neoadjuvant cisplatin-based chemotherapy."
+   },
+   {
+    "t": "Carcinoma in situ of the bladder is a low-grade lesion with negligible progression risk.",
+    "ok": false,
+    "why": "CIS is high grade with substantial risk of progression."
+   },
+   {
+    "t": "A single post-TURBT intravesical dose of mitomycin C reduces recurrence in low-risk disease.",
+    "ok": true,
+    "why": "Single instillation reduces early recurrence."
+   },
+   {
+    "t": "Cystoscopic surveillance is required after treatment of non-muscle-invasive disease.",
+    "ok": true,
+    "why": "Recurrence rates are high; regular cystoscopy is needed."
+   }
+  ],
+  "flip": "NMIBC: TURBT + intravesical chemo/BCG + surveillance; MIBC: cystectomy or radical RT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "Regarding hypercalcaemia of malignancy:",
+  "items": [
+   {
+    "t": "PTHrP secretion is the commonest mechanism.",
+    "ok": true,
+    "why": "Humoral hypercalcaemia (e.g. squamous cell carcinoma) accounts for about 80%."
+   },
+   {
+    "t": "Serum PTH is typically suppressed.",
+    "ok": true,
+    "why": "High calcium suppresses parathyroid secretion."
+   },
+   {
+    "t": "Intravenous 0.9% sodium chloride is the first step in management.",
+    "ok": true,
+    "why": "Rehydrate before giving a bisphosphonate."
+   },
+   {
+    "t": "Intravenous zoledronic acid lowers calcium within about 2-4 hours.",
+    "ok": false,
+    "why": "Bisphosphonates take 2-4 days to reach maximal effect."
+   },
+   {
+    "t": "Symptoms include constipation, polyuria and confusion.",
+    "ok": true,
+    "why": "Bones, stones, groans and psychic moans."
+   }
+  ],
+  "flip": "Hypercalcaemia of malignancy: PTH low, fluids first, bisphosphonate works over days.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 66-year-old man with known metastatic prostate cancer presents with 3 days of worsening thoracic back pain, bilateral leg weakness and difficulty passing urine. (a) What is the most likely diagnosis? (b) What is the investigation of choice and its timing? (c) What immediate drug treatment should be given?",
+  "answer": "- (a) Metastatic spinal cord compression\n- (b) Whole-spine MRI, urgently (within 24 hours; immediately if neurological signs)\n- (c) Dexamethasone 16 mg orally/IV daily with PPI cover, plus analgesia\n- Then definitive radiotherapy and/or surgical decompression; consider urinary catheter",
+  "points": [
+   "Metastatic spinal cord compression",
+   "Whole-spine MRI",
+   "Urgent: within 24 hours",
+   "Dexamethasone 16 mg daily",
+   "Radiotherapy or surgical decompression"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 28-year-old man has a painless hard lump in the left testis. Ultrasound confirms an intratesticular solid mass. (a) Name three serum tumour markers to measure. (b) What is the definitive diagnostic and therapeutic procedure? (c) Which lymph node group is the first site of lymphatic spread?",
+  "answer": "- (a) AFP, beta-hCG, LDH\n- (b) Radical inguinal orchidectomy (avoid trans-scrotal approach)\n- (c) Para-aortic (retroperitoneal) lymph nodes",
+  "points": [
+   "AFP",
+   "Beta-hCG",
+   "LDH",
+   "Radical inguinal orchidectomy",
+   "Para-aortic nodes"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 59-year-old man who smokes presents with visible haematuria, a left flank mass and weight loss. Bloods show haemoglobin 192 g/L and calcium 2.95 mmol/L. (a) What is the most likely diagnosis? (b) Explain the two blood abnormalities. (c) What imaging is used for diagnosis and staging?",
+  "answer": "- (a) Renal cell carcinoma\n- (b) Polycythaemia from ectopic erythropoietin; hypercalcaemia from PTHrP secretion (or bone metastases)\n- (c) CT abdomen/pelvis with contrast plus CT chest for staging",
+  "points": [
+   "Renal cell carcinoma",
+   "Ectopic erythropoietin",
+   "PTHrP / bone metastases",
+   "Contrast CT abdomen and chest"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 70-year-old man with newly diagnosed metastatic prostate cancer is to start goserelin. (a) Explain the mechanism of action of goserelin. (b) What complication may occur in the first weeks and how is it prevented? (c) List two long-term adverse effects of androgen deprivation.",
+  "answer": "- (a) GnRH (LHRH) agonist: continuous stimulation down-regulates pituitary GnRH receptors, reducing LH and testosterone to castrate levels\n- (b) Tumour flare from initial LH/testosterone surge (bone pain, cord compression, retention); prevent with an anti-androgen e.g. bicalutamide started before and continued for first weeks\n- (c) Osteoporosis, hot flushes, loss of libido/erectile dysfunction, gynaecomastia, metabolic syndrome/cardiovascular risk",
+  "points": [
+   "GnRH agonist with receptor down-regulation",
+   "Initial testosterone surge causes tumour flare",
+   "Anti-androgen cover (bicalutamide)",
+   "Osteoporosis",
+   "Hot flushes or sexual dysfunction"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 64-year-old woman, a former 40 pack-year smoker, has one episode of painless visible haematuria. (a) What is the appropriate referral? (b) What is the key diagnostic investigation? (c) Give two risk factors for urothelial carcinoma other than smoking.",
+  "answer": "- (a) Suspected cancer pathway referral (2-week wait) to urology: age 45 or over with unexplained visible haematuria\n- (b) Flexible cystoscopy (with CT urogram for upper tract); TURBT for histology and staging\n- (c) Aromatic amines (dye, rubber, leather industries), cyclophosphamide, pelvic radiotherapy, chronic catheterisation/stones (squamous), schistosomiasis (squamous)",
+  "points": [
+   "2-week-wait urology referral",
+   "Age 45 or over with visible haematuria",
+   "Flexible cystoscopy",
+   "Occupational aromatic amines",
+   "Cyclophosphamide or pelvic radiotherapy"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 41-year-old woman presents with postcoital bleeding. She has not attended cervical screening for 9 years. Speculum examination shows an irregular friable cervical lesion. (a) What is the most likely diagnosis? (b) Name the causative virus and two oncogenic types. (c) How is the diagnosis confirmed?",
+  "answer": "- (a) Cervical carcinoma (most likely squamous cell)\n- (b) Human papillomavirus, types 16 and 18\n- (c) Urgent colposcopy (2-week-wait referral) with biopsy for histology; then MRI pelvis for staging (FIGO)",
+  "points": [
+   "Cervical carcinoma",
+   "HPV",
+   "Types 16 and 18",
+   "Colposcopy and biopsy",
+   "Do not rely on a screening smear for a visible lesion"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 72-year-old man with metastatic lung cancer under palliative care is breathless at rest. Oxygen saturation is 95% on air. Chest X-ray shows no effusion and haemoglobin is normal. (a) Give two non-pharmacological measures. (b) What is the first-line drug for breathlessness, with a typical starting dose? (c) When is oxygen indicated?",
+  "answer": "- (a) Handheld fan to face, open window, positioning, breathing control/pacing techniques, anxiety management\n- (b) Low-dose oral morphine, e.g. immediate-release 1-2.5 mg 4-hourly as needed (or modified-release 10 mg daily) in opioid-naive patients\n- (c) Only if hypoxaemic (e.g. saturations below about 90%); not routinely when normoxaemic",
+  "points": [
+   "Handheld fan",
+   "Breathing techniques or positioning",
+   "Low-dose oral morphine",
+   "Oxygen only if hypoxaemic"
+  ],
+  "check": true
+ },
+ {
+  "id": "mrcp1g-oncology-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 61-year-old woman with metastatic breast cancer presents with confusion, constipation and polyuria. Corrected calcium is 3.4 mmol/L. (a) What is the immediate management? (b) Name the next drug treatment and its mechanism. (c) Give two mechanisms of hypercalcaemia in malignancy.",
+  "answer": "- (a) Aggressive IV rehydration with 0.9% sodium chloride (e.g. 3-4 L over 24 hours as tolerated), monitor fluid balance and U&E\n- (b) IV bisphosphonate (zoledronic acid or pamidronate): inhibits osteoclast-mediated bone resorption; effect over 2-4 days\n- (c) PTHrP secretion (humoral); local osteolysis by bone metastases; ectopic calcitriol (lymphoma)",
+  "points": [
+   "IV 0.9% sodium chloride",
+   "IV bisphosphonate",
+   "Osteoclast inhibition",
+   "PTHrP",
+   "Osteolytic metastases"
+  ],
+  "check": false
+ }
+]

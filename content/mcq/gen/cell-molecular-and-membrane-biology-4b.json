@@ -1,0 +1,544 @@
+[
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Cell Cycle",
+  "stem": "Regarding the cell cycle and its regulation:",
+  "items": [
+   {
+    "t": "p53 acts as a tumour suppressor by inducing p21, which inhibits cyclin-dependent kinases at the G1/S checkpoint.",
+    "ok": true,
+    "why": "p53 transactivates p21 (CDKN1A), halting cells in G1 to allow DNA repair or apoptosis."
+   },
+   {
+    "t": "Hypophosphorylated retinoblastoma protein (Rb) binds E2F and prevents entry into S phase.",
+    "ok": true,
+    "why": "Cyclin D-CDK4/6 phosphorylates Rb, releasing E2F to drive S-phase genes."
+   },
+   {
+    "t": "DNA replication occurs during G2 phase.",
+    "ok": false,
+    "why": "DNA is replicated in S phase; G2 prepares for mitosis."
+   },
+   {
+    "t": "Taxanes such as paclitaxel act by inhibiting microtubule polymerisation.",
+    "ok": false,
+    "why": "Taxanes stabilise microtubules and prevent depolymerisation; vinca alkaloids inhibit polymerisation."
+   },
+   {
+    "t": "Palbociclib inhibits CDK4/6 and is used in hormone receptor-positive breast cancer.",
+    "ok": true,
+    "why": "CDK4/6 inhibitors block Rb phosphorylation, arresting cells in G1."
+   }
+  ],
+  "flip": "p53 and Rb guard G1/S; taxanes stabilise, vincas destabilise microtubules.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "Regarding DNA structure and repair:",
+  "items": [
+   {
+    "t": "Guanine-cytosine base pairs are joined by three hydrogen bonds.",
+    "ok": true,
+    "why": "G-C has three hydrogen bonds; A-T has two, so GC-rich DNA melts at higher temperature."
+   },
+   {
+    "t": "Purines comprise cytosine, thymine and uracil.",
+    "ok": false,
+    "why": "Purines are adenine and guanine; C, T and U are pyrimidines."
+   },
+   {
+    "t": "Defective mismatch repair genes (e.g. MLH1, MSH2) underlie Lynch syndrome.",
+    "ok": true,
+    "why": "Lynch syndrome (HNPCC) results from germline mismatch repair defects causing microsatellite instability."
+   },
+   {
+    "t": "Xeroderma pigmentosum is caused by defective nucleotide excision repair.",
+    "ok": true,
+    "why": "NER removes UV-induced thymine dimers; its loss causes photosensitivity and skin cancers."
+   },
+   {
+    "t": "DNA polymerase synthesises new strands in the 3' to 5' direction.",
+    "ok": false,
+    "why": "Synthesis proceeds 5' to 3', adding nucleotides to the 3'-OH end."
+   }
+  ],
+  "flip": "Purines = A, G; NER = xeroderma pigmentosum; MMR = Lynch.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "Regarding drug receptors and signalling:",
+  "items": [
+   {
+    "t": "The insulin receptor is a receptor tyrosine kinase.",
+    "ok": true,
+    "why": "Insulin binding causes autophosphorylation of tyrosine residues on the receptor beta subunits."
+   },
+   {
+    "t": "The nicotinic acetylcholine receptor is a G protein-coupled receptor.",
+    "ok": false,
+    "why": "Nicotinic receptors are ligand-gated ion channels; muscarinic receptors are GPCRs."
+   },
+   {
+    "t": "Beta-1 adrenoceptors act via Gs to increase intracellular cAMP.",
+    "ok": true,
+    "why": "Gs stimulates adenylyl cyclase, raising cAMP and activating protein kinase A."
+   },
+   {
+    "t": "Steroid hormones typically bind intracellular receptors that act as transcription factors.",
+    "ok": true,
+    "why": "Lipid-soluble steroids cross the membrane and bind cytoplasmic/nuclear receptors that regulate gene transcription."
+   },
+   {
+    "t": "A competitive antagonist reduces the maximal response (Emax) of an agonist.",
+    "ok": false,
+    "why": "Competitive antagonists shift the dose-response curve rightwards without changing Emax; non-competitive antagonists reduce Emax."
+   }
+  ],
+  "flip": "Competitive antagonism shifts potency, not efficacy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "Regarding cell organelles and their disorders:",
+  "items": [
+   {
+    "t": "Mitochondrial DNA is inherited exclusively from the mother.",
+    "ok": true,
+    "why": "Mitochondria in the zygote derive from the oocyte, giving maternal inheritance."
+   },
+   {
+    "t": "I-cell disease results from failure to add mannose-6-phosphate to lysosomal enzymes in the Golgi.",
+    "ok": true,
+    "why": "Without the M6P tag enzymes are secreted rather than targeted to lysosomes."
+   },
+   {
+    "t": "Peroxisomes are the principal site of oxidation of very long chain fatty acids.",
+    "ok": true,
+    "why": "VLCFA beta-oxidation begins in peroxisomes; defects cause Zellweger syndrome and adrenoleukodystrophy."
+   },
+   {
+    "t": "Rough endoplasmic reticulum is the main site of steroid hormone synthesis.",
+    "ok": false,
+    "why": "Smooth ER synthesises steroids and lipids; rough ER synthesises secretory/membrane proteins."
+   },
+   {
+    "t": "Kartagener syndrome is caused by a defect in actin filaments.",
+    "ok": false,
+    "why": "Primary ciliary dyskinesia results from dynein arm defects in microtubule-based cilia."
+   }
+  ],
+  "flip": "Smooth ER = lipids/steroids; dynein defect = Kartagener.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-05",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Angioedema",
+  "stem": "A 24-year-old woman has recurrent episodes of non-pruritic facial and lip swelling without urticaria, plus attacks of abdominal pain. Her father had similar episodes. (a) What is the most likely diagnosis? (b) Which complement tests support it? (c) Name two acute treatments.",
+  "answer": "- (a) Hereditary angioedema (C1 esterase inhibitor deficiency), autosomal dominant, bradykinin-mediated\n- (b) Low C4 (screening, especially during attacks); low C1-INH level or function; C1q normal (low in acquired form)\n- (c) Plasma-derived/recombinant C1-INH concentrate or icatibant (bradykinin B2 antagonist); secure airway\n- Antihistamines, steroids and adrenaline are usually ineffective",
+  "points": [
+   "Hereditary angioedema / C1-INH deficiency",
+   "Low C4",
+   "Low C1-INH level or function",
+   "C1-INH concentrate or icatibant",
+   "Bradykinin-mediated so antihistamines/steroids ineffective"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Alzheimer’s Disease",
+  "stem": "Regarding Alzheimer's disease:",
+  "items": [
+   {
+    "t": "Neurofibrillary tangles consist of hyperphosphorylated tau protein.",
+    "ok": true,
+    "why": "Tau hyperphosphorylation forms intracellular tangles; amyloid-beta forms extracellular plaques."
+   },
+   {
+    "t": "Trisomy 21 increases the risk of early-onset Alzheimer's disease.",
+    "ok": true,
+    "why": "The APP gene lies on chromosome 21, so extra copies increase amyloid production."
+   },
+   {
+    "t": "The APOE e2 allele is the strongest common genetic risk factor for late-onset disease.",
+    "ok": false,
+    "why": "APOE e4 increases risk; e2 is protective."
+   },
+   {
+    "t": "Donepezil is an NMDA receptor antagonist.",
+    "ok": false,
+    "why": "Donepezil is an acetylcholinesterase inhibitor; memantine is the NMDA antagonist."
+   },
+   {
+    "t": "Early disease characteristically shows atrophy of the medial temporal lobes and hippocampi.",
+    "ok": true,
+    "why": "Hippocampal atrophy on MRI reflects early episodic memory loss."
+   }
+  ],
+  "flip": "Tau tangles, amyloid plaques; APOE e4 risk; donepezil = AChEI, memantine = NMDA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Gastric Cancer",
+  "stem": "Regarding gastric cancer:",
+  "items": [
+   {
+    "t": "Helicobacter pylori infection is a major risk factor for intestinal-type gastric adenocarcinoma.",
+    "ok": true,
+    "why": "Chronic H. pylori gastritis leads to atrophy, intestinal metaplasia, dysplasia and cancer."
+   },
+   {
+    "t": "Germline CDH1 (E-cadherin) mutations predispose to hereditary diffuse gastric cancer.",
+    "ok": true,
+    "why": "Loss of E-cadherin causes discohesive signet ring cell carcinoma."
+   },
+   {
+    "t": "Signet ring cells are characteristic of the intestinal type in the Lauren classification.",
+    "ok": false,
+    "why": "Signet ring cells characterise the diffuse type."
+   },
+   {
+    "t": "A Virchow node is an enlarged right supraclavicular lymph node.",
+    "ok": false,
+    "why": "Virchow's (Troisier's sign) node is in the left supraclavicular fossa."
+   },
+   {
+    "t": "Trastuzumab may be used in advanced HER2-positive gastric adenocarcinoma.",
+    "ok": true,
+    "why": "HER2 is overexpressed in a subset of gastric cancers, and trastuzumab is added to chemotherapy."
+   }
+  ],
+  "flip": "Diffuse type = signet ring + CDH1; Virchow node = left supraclavicular.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-08",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Hypoglycaemia Unrelated to Diabetes",
+  "stem": "A 45-year-old non-diabetic nurse is found confused with capillary glucose 1.9 mmol/L. Bloods taken during hypoglycaemia show high insulin, low C-peptide. (a) What is the most likely cause? (b) What results would you expect with an insulinoma instead? (c) What is the significance of C-peptide?",
+  "answer": "- (a) Exogenous insulin administration (factitious/surreptitious)\n- (b) Insulinoma: high insulin, high C-peptide, high proinsulin, negative sulfonylurea screen\n- (c) C-peptide is cleaved from proinsulin in equimolar amounts with endogenous insulin; it is absent from pharmaceutical insulin, so it distinguishes endogenous from exogenous hyperinsulinism\n- Sulfonylurea misuse also gives high insulin and high C-peptide, so a drug screen is needed",
+  "points": [
+   "Exogenous insulin",
+   "Insulinoma: high insulin and high C-peptide",
+   "C-peptide released with endogenous insulin from proinsulin",
+   "Exogenous insulin lacks C-peptide",
+   "Sulfonylurea screen to exclude secretagogues"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-09",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Cell Cycle",
+  "stem": "A 9-month-old child has leukocoria in one eye and is diagnosed with retinoblastoma; the child's mother had bilateral retinoblastoma. (a) Which gene is involved and what is its normal function? (b) Explain the 'two-hit' hypothesis in this context. (c) Which second malignancy is classically associated?",
+  "answer": "- (a) RB1 (chromosome 13q14), a tumour suppressor; hypophosphorylated Rb binds E2F and blocks G1-to-S transition\n- (b) Knudson: both alleles must be inactivated; hereditary cases inherit one germline mutation so a single somatic hit suffices, giving early, bilateral/multifocal tumours\n- (c) Osteosarcoma (also soft tissue sarcomas)",
+  "points": [
+   "RB1 tumour suppressor on 13q14",
+   "Rb binds E2F to block G1/S",
+   "Two-hit hypothesis: both alleles inactivated",
+   "Germline carriers need only one somatic hit, so early/bilateral",
+   "Osteosarcoma"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-10",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "A patient with stable angina is started on isosorbide mononitrate. (a) Describe its intracellular mechanism of action. (b) Why does tolerance develop and how is it minimised? (c) Which drug class must be avoided with it and why?",
+  "answer": "- (a) Releases nitric oxide, which activates soluble guanylyl cyclase, raising cGMP, activating protein kinase G and lowering intracellular calcium, causing venodilation (reduced preload)\n- (b) Tolerance from continuous exposure (thiol depletion, neurohormonal counter-regulation); use asymmetric dosing to allow a nitrate-free interval\n- (c) PDE5 inhibitors (e.g. sildenafil): block cGMP breakdown, causing profound hypotension",
+  "points": [
+   "NO activates soluble guanylyl cyclase",
+   "Raised cGMP, reduced intracellular calcium, smooth muscle relaxation",
+   "Predominant venodilation reduces preload",
+   "Nitrate-free interval / asymmetric dosing prevents tolerance",
+   "Avoid PDE5 inhibitors: severe hypotension"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Angioedema",
+  "stem": "Regarding angioedema:",
+  "items": [
+   {
+    "t": "ACE inhibitor-associated angioedema is mediated by accumulation of bradykinin.",
+    "ok": true,
+    "why": "ACE (kininase II) degrades bradykinin; inhibition raises bradykinin levels."
+   },
+   {
+    "t": "ACE inhibitor angioedema can first occur after years of uneventful treatment.",
+    "ok": true,
+    "why": "Onset may be delayed for months to years after starting the drug."
+   },
+   {
+    "t": "Hereditary angioedema is inherited in an autosomal recessive pattern.",
+    "ok": false,
+    "why": "HAE (SERPING1 mutations) is autosomal dominant."
+   },
+   {
+    "t": "In acquired C1 inhibitor deficiency C1q levels are typically low.",
+    "ok": true,
+    "why": "Low C1q helps distinguish acquired (often lymphoproliferative) from hereditary forms."
+   },
+   {
+    "t": "Urticaria accompanies most attacks of hereditary angioedema.",
+    "ok": false,
+    "why": "HAE attacks are characteristically non-urticarial and non-pruritic."
+   }
+  ],
+  "flip": "Bradykinin angioedema (HAE, ACEi): no urticaria, poor response to antihistamines.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "Regarding membrane transport and the cytoskeleton:",
+  "items": [
+   {
+    "t": "The Na+/K+-ATPase pumps three sodium ions out of the cell for every two potassium ions in.",
+    "ok": true,
+    "why": "This electrogenic pump maintains the resting membrane gradient."
+   },
+   {
+    "t": "Digoxin inhibits the Na+/K+-ATPase.",
+    "ok": true,
+    "why": "Raised intracellular sodium reduces Na+/Ca2+ exchange, increasing myocyte calcium and contractility."
+   },
+   {
+    "t": "Cystic fibrosis results from a defective chloride channel of the ABC transporter family.",
+    "ok": true,
+    "why": "CFTR is an ATP-gated chloride channel in the ABC family."
+   },
+   {
+    "t": "Colchicine acts by stabilising microtubules.",
+    "ok": false,
+    "why": "Colchicine binds tubulin and inhibits microtubule polymerisation, impairing neutrophil migration."
+   },
+   {
+    "t": "Glucose enters red blood cells mainly by active transport via SGLT1.",
+    "ok": false,
+    "why": "Erythrocytes take up glucose by facilitated diffusion through GLUT1."
+   }
+  ],
+  "flip": "3 Na out, 2 K in; colchicine blocks polymerisation; RBC glucose via GLUT1.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "A 30-year-old man has colorectal cancer; his father and aunt had colorectal and endometrial cancer in their 40s. (a) What is the likely syndrome? (b) What is the molecular defect and how is it detected in the tumour? (c) Give one surveillance measure for relatives who carry the mutation.",
+  "answer": "- (a) Lynch syndrome (hereditary non-polyposis colorectal cancer), autosomal dominant\n- (b) Germline mismatch repair gene mutation (MLH1, MSH2, MSH6, PMS2); tumour shows microsatellite instability and loss of MMR protein on immunohistochemistry\n- (c) Regular colonoscopy (e.g. every 2 years from age 25 for MLH1/MSH2); aspirin chemoprevention may be offered",
+  "points": [
+   "Lynch syndrome",
+   "Mismatch repair gene mutation",
+   "Microsatellite instability",
+   "Immunohistochemistry for MMR proteins",
+   "Regular colonoscopy surveillance"
+  ],
+  "check": true
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Alzheimer’s Disease",
+  "stem": "A 72-year-old woman has an 18-month history of progressive forgetfulness of recent events, getting lost in familiar places and word-finding difficulty. (a) What is the most likely diagnosis? (b) Name the two hallmark histopathological lesions. (c) What first-line drug treatment is recommended for mild-to-moderate disease?",
+  "answer": "- (a) Alzheimer's disease\n- (b) Extracellular amyloid-beta plaques; intracellular neurofibrillary tangles of hyperphosphorylated tau\n- (c) Acetylcholinesterase inhibitor (donepezil, galantamine or rivastigmine); memantine for moderate-severe disease or if AChEI not tolerated",
+  "points": [
+   "Alzheimer's disease",
+   "Amyloid-beta plaques",
+   "Neurofibrillary tangles of tau",
+   "Acetylcholinesterase inhibitor first line",
+   "Memantine for moderate/severe or AChEI intolerance"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Gastric Cancer",
+  "stem": "A 68-year-old man has 3 months of dyspepsia, early satiety and 8 kg weight loss. Haemoglobin is 92 g/L with microcytosis. (a) What is the investigation of choice? (b) Name two risk factors for this condition. (c) How is local staging best performed?",
+  "answer": "- (a) Urgent upper GI endoscopy with biopsies\n- (b) H. pylori infection; smoking; pernicious anaemia/atrophic gastritis; high-salt/smoked foods; family history or CDH1 mutation; blood group A\n- (c) Endoscopic ultrasound for T/N stage; CT chest/abdomen/pelvis (and staging laparoscopy) for distant spread",
+  "points": [
+   "Urgent upper GI endoscopy and biopsy",
+   "H. pylori as risk factor",
+   "Other risk factor (smoking, atrophic gastritis, diet, CDH1)",
+   "Endoscopic ultrasound for local staging",
+   "CT for distant staging"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-16",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Hypoglycaemia Unrelated to Diabetes",
+  "stem": "Regarding hypoglycaemia in non-diabetic adults:",
+  "items": [
+   {
+    "t": "Whipple's triad includes resolution of symptoms when glucose is raised.",
+    "ok": true,
+    "why": "Triad: symptoms, documented low glucose, relief with glucose correction."
+   },
+   {
+    "t": "Insulinomas are most commonly malignant.",
+    "ok": false,
+    "why": "Around 90% of insulinomas are benign and solitary."
+   },
+   {
+    "t": "A prolonged supervised fast of up to 72 hours is used to diagnose insulinoma.",
+    "ok": true,
+    "why": "Most insulinomas provoke hypoglycaemia with inappropriately high insulin within 72 hours."
+   },
+   {
+    "t": "Insulinoma may be a feature of MEN type 1.",
+    "ok": true,
+    "why": "MEN1 includes parathyroid, pituitary and pancreatic neuroendocrine tumours."
+   },
+   {
+    "t": "Diazoxide treats insulinoma by stimulating insulin release.",
+    "ok": false,
+    "why": "Diazoxide opens K-ATP channels and inhibits insulin secretion."
+   }
+  ],
+  "flip": "Insulinoma: benign, MEN1, 72-hour fast; diazoxide inhibits insulin release.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-17",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "Regarding gene expression and mutation:",
+  "items": [
+   {
+    "t": "A nonsense mutation creates a premature stop codon.",
+    "ok": true,
+    "why": "Nonsense mutations truncate the protein; missense mutations substitute an amino acid."
+   },
+   {
+    "t": "Sickle cell disease results from a glutamate-to-valine substitution at position 6 of beta-globin.",
+    "ok": true,
+    "why": "The point mutation Glu6Val causes HbS polymerisation when deoxygenated."
+   },
+   {
+    "t": "Introns are retained in mature messenger RNA.",
+    "ok": false,
+    "why": "Introns are spliced out by the spliceosome; exons are retained."
+   },
+   {
+    "t": "Huntington's disease shows anticipation due to CAG trinucleotide repeat expansion.",
+    "ok": true,
+    "why": "Expansion, especially on paternal transmission, causes earlier onset in later generations."
+   },
+   {
+    "t": "Transcription of mRNA is carried out by RNA polymerase I.",
+    "ok": false,
+    "why": "RNA polymerase II transcribes mRNA; polymerase I makes rRNA."
+   }
+  ],
+  "flip": "Sickle = Glu6Val; Pol II makes mRNA; CAG repeats show anticipation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "A 19-year-old man has bilateral visual loss over weeks; his maternal uncle had the same. (a) What is the likely diagnosis? (b) Explain the inheritance pattern. (c) What is heteroplasmy?",
+  "answer": "- (a) Leber hereditary optic neuropathy (mitochondrial disorder)\n- (b) Mitochondrial (maternal) inheritance: transmitted by mothers to all children; affected men do not pass it on\n- (c) Heteroplasmy: a mixture of mutant and normal mtDNA within cells, so severity varies with the proportion of mutant mtDNA",
+  "points": [
+   "Leber hereditary optic neuropathy",
+   "Mitochondrial DNA disorder",
+   "Maternal transmission only",
+   "Affected males do not transmit",
+   "Heteroplasmy explains variable expression"
+  ],
+  "check": false
+ }
+]

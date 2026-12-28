@@ -1,0 +1,743 @@
+[
+ {
+  "id": "mrcp1g-immunology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "A 10-month-old boy has had two episodes of pneumococcal pneumonia and otitis media since age 6 months. Tonsils are not visible. Investigations: IgG 0.6 g/L (3.0-10.0), IgA <0.07 g/L, IgM 0.1 g/L; CD3+ T cells 4.1 x10^9/L (normal), CD4+ 2.8 x10^9/L (normal), CD8+ 1.2 x10^9/L (normal), CD19+ B cells 0.01 x10^9/L (<1% of lymphocytes; normal 0.6-2.7). What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "X-linked agammaglobulinaemia",
+    "ok": true,
+    "why": "Panhypogammaglobulinaemia with absent circulating B cells in a boy after maternal IgG wanes = BTK defect."
+   },
+   {
+    "t": "Common variable immunodeficiency",
+    "ok": false,
+    "why": "Usually presents later and B-cell numbers are typically normal or near normal."
+   },
+   {
+    "t": "Severe combined immunodeficiency",
+    "ok": false,
+    "why": "T-cell numbers would be markedly reduced."
+   },
+   {
+    "t": "Transient hypogammaglobulinaemia of infancy",
+    "ok": false,
+    "why": "B-cell numbers are normal; immunoglobulins recover spontaneously."
+   },
+   {
+    "t": "Hyper-IgM syndrome",
+    "ok": false,
+    "why": "IgM is normal or raised with normal B-cell numbers."
+   }
+  ],
+  "flip": "Low all Igs + absent CD19+ B cells + normal T cells in a boy = XLA (BTK).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 19-year-old man has his second episode of meningococcal meningitis; his brother had meningococcal septicaemia aged 15. Complement studies: C3 1.1 g/L (0.75-1.65), C4 0.30 g/L (0.14-0.54), classical pathway haemolytic activity (CH50) undetectable, alternative pathway haemolytic activity (AP50) undetectable. Which is the most likely underlying defect?",
+  "opts": [
+   {
+    "t": "Deficiency of a terminal complement component (C5-C9)",
+    "ok": true,
+    "why": "Both lytic assays absent with normal C3/C4 points to the shared terminal (membrane attack complex) pathway."
+   },
+   {
+    "t": "C1q deficiency",
+    "ok": false,
+    "why": "Classical pathway activity absent but alternative pathway activity normal; presents with SLE-like disease."
+   },
+   {
+    "t": "Properdin deficiency",
+    "ok": false,
+    "why": "Alternative pathway activity reduced but classical pathway activity normal."
+   },
+   {
+    "t": "C1 inhibitor deficiency",
+    "ok": false,
+    "why": "Causes angioedema with low C4, not recurrent Neisseria."
+   },
+   {
+    "t": "Mannose-binding lectin deficiency",
+    "ok": false,
+    "why": "CH50 and AP50 are normal; usually clinically mild."
+   }
+  ],
+  "flip": "Absent CH50 AND AP50 with normal C3/C4 = terminal complement deficiency; recurrent Neisseria; vaccinate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "A 34-year-old woman has had recurrent sinusitis and three pneumonias in 2 years; CT shows bronchiectasis. Investigations: IgG 2.4 g/L (6.0-16.0), IgA 0.1 g/L (0.8-4.0), IgM 0.2 g/L (0.5-2.0), albumin 41 g/L, urine protein:creatinine ratio normal, CD19+ B cells 0.25 x10^9/L (0.1-0.5), T-cell subsets normal. Post-vaccination pneumococcal antibody responses are absent. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Common variable immunodeficiency",
+    "ok": true,
+    "why": "Low IgG plus low IgA and/or IgM, failed vaccine responses, B cells present, secondary causes excluded."
+   },
+   {
+    "t": "X-linked agammaglobulinaemia",
+    "ok": false,
+    "why": "B cells are absent and onset is in infancy in boys."
+   },
+   {
+    "t": "Selective IgA deficiency",
+    "ok": false,
+    "why": "IgG and IgM would be normal."
+   },
+   {
+    "t": "Good syndrome",
+    "ok": false,
+    "why": "Associated with thymoma and B cells are typically absent."
+   },
+   {
+    "t": "Protein-losing enteropathy",
+    "ok": false,
+    "why": "Albumin would be low; this is a secondary cause."
+   }
+  ],
+  "flip": "CVID = low IgG + low IgA/IgM + poor vaccine responses, with secondary causes (protein loss, drugs, lymphoma) excluded.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 38-year-old man is newly diagnosed with HIV-1 infection. He is clinically well. CD4 count is 140 cells/microlitre (14%), HIV viral load 120 000 copies/mL. Toxoplasma IgG is negative. Antiretroviral therapy is to be started. Which additional treatment is most appropriate now?",
+  "opts": [
+   {
+    "t": "Co-trimoxazole prophylaxis",
+    "ok": true,
+    "why": "CD4 <200 cells/microlitre (or <14%) is the threshold for Pneumocystis jirovecii prophylaxis."
+   },
+   {
+    "t": "Azithromycin prophylaxis",
+    "ok": false,
+    "why": "Mycobacterium avium complex prophylaxis is considered only at very low CD4 counts (<50) if ART is delayed."
+   },
+   {
+    "t": "Fluconazole prophylaxis",
+    "ok": false,
+    "why": "Not routinely recommended as primary prophylaxis."
+   },
+   {
+    "t": "Valganciclovir prophylaxis",
+    "ok": false,
+    "why": "CMV primary prophylaxis is not routinely given."
+   },
+   {
+    "t": "No prophylaxis until CD4 count is below 100 cells/microlitre",
+    "ok": false,
+    "why": "PCP prophylaxis starts at CD4 <200."
+   }
+  ],
+  "flip": "HIV with CD4 <200 cells/microlitre: start co-trimoxazole PCP prophylaxis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypogammaglobulinaemia",
+  "stem": "A 27-year-old woman has 6 months of bloating, diarrhoea and iron-deficiency anaemia. Her mother has coeliac disease. Investigations: IgA tissue transglutaminase antibody negative; total IgA <0.07 g/L (0.8-4.0), IgG 11.2 g/L (6.0-16.0), IgM 1.1 g/L (0.5-2.0). What is the most appropriate interpretation?",
+  "opts": [
+   {
+    "t": "The negative coeliac serology is unreliable because of selective IgA deficiency",
+    "ok": true,
+    "why": "IgA-based tests are falsely negative when total IgA is absent; use IgG-based serology (IgG tTG/DGP/EMA) or biopsy."
+   },
+   {
+    "t": "Coeliac disease is excluded",
+    "ok": false,
+    "why": "IgA tTG cannot be interpreted when total IgA is undetectable."
+   },
+   {
+    "t": "The results indicate common variable immunodeficiency",
+    "ok": false,
+    "why": "IgG and IgM are normal."
+   },
+   {
+    "t": "The results indicate a protein-losing enteropathy",
+    "ok": false,
+    "why": "This would lower IgG too, not isolated IgA."
+   },
+   {
+    "t": "Immunoglobulin replacement therapy is required",
+    "ok": false,
+    "why": "Selective IgA deficiency does not need replacement; most are asymptomatic."
+   }
+  ],
+  "flip": "Selective IgA deficiency: coeliac IgA serology falsely negative; risk of anaphylaxis to blood products (anti-IgA).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "A 4-month-old boy has persistent oral candidiasis, chronic diarrhoea, failure to thrive and Pneumocystis pneumonia. Lymphocyte subsets: total lymphocytes 0.9 x10^9/L (3.4-7.6), CD3+ T cells 0.05 x10^9/L (2.5-5.5), CD19+ B cells 0.8 x10^9/L (0.3-2.0), CD16/56+ NK cells 0.02 x10^9/L (0.2-1.4). Which gene is most likely affected?",
+  "opts": [
+   {
+    "t": "IL2RG (common gamma chain)",
+    "ok": true,
+    "why": "T-B+NK- SCID in a boy is classically X-linked common gamma chain deficiency."
+   },
+   {
+    "t": "ADA (adenosine deaminase)",
+    "ok": false,
+    "why": "ADA deficiency gives T-B-NK- SCID."
+   },
+   {
+    "t": "RAG1",
+    "ok": false,
+    "why": "RAG defects give T-B-NK+ SCID."
+   },
+   {
+    "t": "BTK",
+    "ok": false,
+    "why": "XLA: absent B cells, normal T cells."
+   },
+   {
+    "t": "CD40LG",
+    "ok": false,
+    "why": "Hyper-IgM syndrome; T-cell numbers are normal."
+   }
+  ],
+  "flip": "SCID phenotypes: T-B+NK- = IL2RG/JAK3; T-B-NK+ = RAG1/2; T-B-NK- = ADA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 63-year-old man with splenic marginal zone lymphoma develops recurrent episodes of facial and tongue swelling without urticaria. He takes no ACE inhibitor and there is no family history. Investigations: C3 1.0 g/L (0.75-1.65), C4 0.04 g/L (0.14-0.54), C1 inhibitor level low, C1 inhibitor function low, C1q low. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Acquired C1 inhibitor deficiency",
+    "ok": true,
+    "why": "Low C4 and C1-INH with LOW C1q, late onset and lymphoproliferative disease = acquired angioedema."
+   },
+   {
+    "t": "Hereditary angioedema type 1",
+    "ok": false,
+    "why": "C1q is normal and onset is usually in childhood/adolescence."
+   },
+   {
+    "t": "Hereditary angioedema type 2",
+    "ok": false,
+    "why": "C1-INH level normal/raised but function low; C1q normal."
+   },
+   {
+    "t": "Systemic lupus erythematosus",
+    "ok": false,
+    "why": "Would expect low C3 as well as C4, and no isolated angioedema."
+   },
+   {
+    "t": "Idiopathic histaminergic angioedema",
+    "ok": false,
+    "why": "Complement is normal and urticaria often coexists."
+   }
+  ],
+  "flip": "Low C4 + low C1-INH: C1q normal = hereditary; C1q low = acquired (lymphoma/MGUS).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 9-year-old boy has periorbital oedema, cola-coloured urine and BP 138/88 mmHg, 2 weeks after a sore throat. Urinalysis: blood 3+, protein 1+. Investigations: C3 0.32 g/L (0.75-1.65), C4 0.28 g/L (0.14-0.54), anti-streptolysin O titre raised. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Post-streptococcal glomerulonephritis",
+    "ok": true,
+    "why": "Nephritic syndrome 1-3 weeks after streptococcal pharyngitis with low C3 and normal C4 (alternative pathway)."
+   },
+   {
+    "t": "IgA nephropathy",
+    "ok": false,
+    "why": "Haematuria within 1-2 days of infection and complement is normal."
+   },
+   {
+    "t": "Lupus nephritis",
+    "ok": false,
+    "why": "Would typically show low C3 and low C4."
+   },
+   {
+    "t": "Anti-GBM disease",
+    "ok": false,
+    "why": "Complement is normal; rare in children."
+   },
+   {
+    "t": "Henoch-Schonlein purpura nephritis",
+    "ok": false,
+    "why": "Purpura and arthralgia are expected and complement is normal."
+   }
+  ],
+  "flip": "Low C3 + normal C4 after strep throat (1-3 weeks) = PSGN; low C3 + low C4 = classical pathway (e.g. SLE).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "A 2-year-old boy has Pneumocystis jirovecii pneumonia and previously had Cryptosporidium diarrhoea. Investigations: IgG 0.9 g/L (3.5-11.0), IgA <0.07 g/L, IgM 3.8 g/L (0.4-1.6); CD19+ B cells normal; CD3+, CD4+ and CD8+ T cells normal. Which molecule is most likely defective?",
+  "opts": [
+   {
+    "t": "CD40 ligand (CD154)",
+    "ok": true,
+    "why": "X-linked hyper-IgM: failed class switching gives high/normal IgM, low IgG/IgA, with opportunistic infections."
+   },
+   {
+    "t": "Bruton tyrosine kinase",
+    "ok": false,
+    "why": "B cells would be absent and IgM low."
+   },
+   {
+    "t": "Common gamma chain",
+    "ok": false,
+    "why": "T and NK cells would be absent."
+   },
+   {
+    "t": "NADPH oxidase",
+    "ok": false,
+    "why": "Chronic granulomatous disease: immunoglobulins normal/raised, catalase-positive bacteria and fungi."
+   },
+   {
+    "t": "C1 inhibitor",
+    "ok": false,
+    "why": "Causes angioedema, not antibody deficiency."
+   }
+  ],
+  "flip": "Raised IgM + low IgG/IgA + PCP/Cryptosporidium in a boy = CD40L deficiency (X-linked hyper-IgM).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypogammaglobulinaemia",
+  "stem": "A 45-year-old man has generalised oedema and recurrent cellulitis. Investigations: albumin 16 g/L, urine protein:creatinine ratio 950 mg/mmol, total cholesterol 9.8 mmol/L, IgG 3.1 g/L (6.0-16.0), IgA 2.2 g/L (0.8-4.0), IgM 1.4 g/L (0.5-2.0), B and T cell subsets normal. What is the most likely cause of his low IgG?",
+  "opts": [
+   {
+    "t": "Urinary loss of IgG due to nephrotic syndrome",
+    "ok": true,
+    "why": "Secondary hypogammaglobulinaemia: smaller IgG is lost in urine while larger IgM is retained."
+   },
+   {
+    "t": "Common variable immunodeficiency",
+    "ok": false,
+    "why": "IgA/IgM would usually also be low and nephrotic syndrome explains the picture."
+   },
+   {
+    "t": "Selective IgG subclass deficiency",
+    "ok": false,
+    "why": "Total IgG would usually be normal."
+   },
+   {
+    "t": "X-linked agammaglobulinaemia",
+    "ok": false,
+    "why": "B cells would be absent and onset in infancy."
+   },
+   {
+    "t": "Multiple myeloma",
+    "ok": false,
+    "why": "Would expect a paraprotein with immunoparesis, not nephrotic-range proteinuria with hypercholesterolaemia."
+   }
+  ],
+  "flip": "Isolated low IgG with nephrotic syndrome = secondary urinary loss; exclude secondary causes before diagnosing CVID.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 24-year-old woman has a photosensitive rash, arthralgia and recurrent pneumococcal sinusitis. ANA is weakly positive; anti-dsDNA negative. Complement: C3 1.2 g/L (0.75-1.65), C4 0.31 g/L (0.14-0.54), CH50 undetectable, AP50 normal. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "C2 deficiency",
+    "ok": true,
+    "why": "Absent classical activity, normal alternative activity, normal C3/C4: commonest inherited classical pathway defect; lupus-like disease and encapsulated bacteria."
+   },
+   {
+    "t": "Factor I deficiency",
+    "ok": false,
+    "why": "Uncontrolled alternative pathway activation causes very low C3."
+   },
+   {
+    "t": "C7 deficiency",
+    "ok": false,
+    "why": "Both CH50 and AP50 would be absent."
+   },
+   {
+    "t": "Properdin deficiency",
+    "ok": false,
+    "why": "AP50 low with normal CH50."
+   },
+   {
+    "t": "Hereditary angioedema",
+    "ok": false,
+    "why": "C4 would be low; presents with angioedema."
+   }
+  ],
+  "flip": "Low CH50 + normal AP50 + normal C3/C4 = early classical component defect (C1q, C2; C4 would be low if C4 deficient).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 17-year-old boy has fulminant meningococcal septicaemia caused by serogroup W. His maternal uncle died of meningococcal disease. Complement: C3 and C4 normal, CH50 normal, AP50 markedly reduced. Which is the most likely defect?",
+  "opts": [
+   {
+    "t": "Properdin deficiency",
+    "ok": true,
+    "why": "X-linked; reduced alternative pathway activity with normal classical pathway; severe Neisseria infection."
+   },
+   {
+    "t": "C5 deficiency",
+    "ok": false,
+    "why": "Both CH50 and AP50 would be absent."
+   },
+   {
+    "t": "C1q deficiency",
+    "ok": false,
+    "why": "CH50 would be absent; SLE-like disease."
+   },
+   {
+    "t": "Mannose-binding lectin deficiency",
+    "ok": false,
+    "why": "CH50 and AP50 are normal."
+   },
+   {
+    "t": "C3 deficiency",
+    "ok": false,
+    "why": "C3 would be undetectable with both lytic assays absent."
+   }
+  ],
+  "flip": "Low AP50 + normal CH50 in a male with Neisseria = properdin deficiency (X-linked).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 21-year-old woman has had recurrent painless swelling of the hands and lips and episodes of severe abdominal pain since age 12. Her father is similarly affected. Investigations: C3 1.1 g/L, C4 0.05 g/L (0.14-0.54), C1 inhibitor antigenic level 0.32 g/L (0.15-0.35), C1 inhibitor functional activity 18% (>70%), C1q normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Hereditary angioedema type 2",
+    "ok": true,
+    "why": "Normal C1-INH quantity but dysfunctional protein, low C4, normal C1q, autosomal dominant."
+   },
+   {
+    "t": "Hereditary angioedema type 1",
+    "ok": false,
+    "why": "C1-INH antigenic level would be low."
+   },
+   {
+    "t": "Acquired C1 inhibitor deficiency",
+    "ok": false,
+    "why": "C1q is low and onset is later in life."
+   },
+   {
+    "t": "Hereditary angioedema with normal C1 inhibitor",
+    "ok": false,
+    "why": "C4 and C1-INH function would be normal."
+   },
+   {
+    "t": "ACE-inhibitor angioedema",
+    "ok": false,
+    "why": "Complement studies are normal."
+   }
+  ],
+  "flip": "HAE: low C4 always; type 1 low C1-INH level, type 2 normal level but low function; C1q normal in both.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "A 58-year-old woman has recurrent sinopulmonary infections and chronic diarrhoea for 2 years. Chest CT shows an anterior mediastinal mass. Investigations: IgG 1.8 g/L (6.0-16.0), IgA 0.1 g/L, IgM <0.1 g/L, CD19+ B cells undetectable, CD4+ T cells 0.31 x10^9/L (0.5-1.5), CD4:CD8 ratio inverted. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Good syndrome (thymoma with immunodeficiency)",
+    "ok": true,
+    "why": "Adult-onset hypogammaglobulinaemia with absent B cells, CD4 lymphopenia and thymoma."
+   },
+   {
+    "t": "Common variable immunodeficiency",
+    "ok": false,
+    "why": "B cells are usually present and there is no thymoma."
+   },
+   {
+    "t": "X-linked agammaglobulinaemia",
+    "ok": false,
+    "why": "Presents in infancy in males."
+   },
+   {
+    "t": "HIV infection",
+    "ok": false,
+    "why": "Causes CD4 lymphopenia but hypergammaglobulinaemia rather than absent B cells."
+   },
+   {
+    "t": "Myasthenia gravis",
+    "ok": false,
+    "why": "Associated with thymoma but does not cause hypogammaglobulinaemia."
+   }
+  ],
+  "flip": "Thymoma + hypogammaglobulinaemia + absent B cells = Good syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 29-year-old man has had fever, sore throat, rash and lymphadenopathy for 10 days. HIV antigen/antibody test is reactive. Lymphocyte subsets: CD4+ 0.42 x10^9/L (0.5-1.5), CD8+ 1.9 x10^9/L (0.2-0.9), CD4:CD8 ratio 0.22. What is the best explanation for the CD8 count?",
+  "opts": [
+   {
+    "t": "Expansion of HIV-specific cytotoxic T cells during primary infection",
+    "ok": true,
+    "why": "Acute HIV causes marked CD8 expansion with transient CD4 fall, inverting the ratio."
+   },
+   {
+    "t": "Direct HIV infection of CD8+ T cells",
+    "ok": false,
+    "why": "HIV uses CD4 (with CCR5/CXCR4), infecting CD4+ cells."
+   },
+   {
+    "t": "Laboratory error, as CD8 falls in parallel with CD4",
+    "ok": false,
+    "why": "CD8 rises in acute HIV."
+   },
+   {
+    "t": "Coexistent T-cell lymphoma",
+    "ok": false,
+    "why": "The picture is typical of seroconversion."
+   },
+   {
+    "t": "Advanced immunosuppression (AIDS)",
+    "ok": false,
+    "why": "CD4 count >0.2 x10^9/L and clinical picture is acute seroconversion."
+   }
+  ],
+  "flip": "Primary HIV: CD8 expansion + CD4 dip = inverted CD4:CD8 ratio.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypogammaglobulinaemia",
+  "stem": "A 40-year-old man with known undetectable serum IgA (normal IgG and IgM) developed hypotension, urticaria and wheeze within minutes of a previous red cell transfusion. He now needs elective surgery with possible transfusion. Anti-IgA antibodies are detected. Which blood product strategy is most appropriate?",
+  "opts": [
+   {
+    "t": "IgA-deficient donor or extensively washed red cells",
+    "ok": true,
+    "why": "Anti-IgA antibodies cause transfusion anaphylaxis; remove IgA from products."
+   },
+   {
+    "t": "Irradiated red cells",
+    "ok": false,
+    "why": "Prevents transfusion-associated GvHD, not IgA anaphylaxis."
+   },
+   {
+    "t": "CMV-negative red cells",
+    "ok": false,
+    "why": "Irrelevant to anti-IgA reactions."
+   },
+   {
+    "t": "Standard red cells with chlorphenamine premedication",
+    "ok": false,
+    "why": "Premedication does not prevent anaphylaxis from anti-IgA."
+   },
+   {
+    "t": "Fresh frozen plasma before red cells",
+    "ok": false,
+    "why": "Plasma contains IgA and would provoke a reaction."
+   }
+  ],
+  "flip": "Selective IgA deficiency with anti-IgA: give IgA-deficient or washed products.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "An 8-month-old boy has IgG 0.4 g/L (3.0-10.0), IgA and IgM undetectable, and absent CD19+ B cells with normal T-cell subsets. Genetic testing confirms a BTK mutation. What is the most appropriate long-term management?",
+  "opts": [
+   {
+    "t": "Lifelong immunoglobulin replacement therapy",
+    "ok": true,
+    "why": "XLA is treated with regular IVIG or SCIG to maintain trough IgG."
+   },
+   {
+    "t": "Haematopoietic stem cell transplantation as first-line",
+    "ok": false,
+    "why": "Reserved for SCID and selected defects, not routine XLA."
+   },
+   {
+    "t": "Live attenuated vaccines to boost immunity",
+    "ok": false,
+    "why": "Live vaccines (e.g. oral polio) are contraindicated and responses absent."
+   },
+   {
+    "t": "Long-term oral corticosteroids",
+    "ok": false,
+    "why": "Immunosuppressive and not indicated."
+   },
+   {
+    "t": "No treatment until IgG recovers",
+    "ok": false,
+    "why": "IgG will not recover in XLA, unlike transient hypogammaglobulinaemia."
+   }
+  ],
+  "flip": "XLA: lifelong IgG replacement; avoid live vaccines.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypogammaglobulinaemia",
+  "stem": "A 9-month-old girl has had three uncomplicated upper respiratory tract infections. Investigations: IgG 2.0 g/L (3.0-10.0), IgA and IgM normal for age, CD19+ B cells normal, T-cell subsets normal, protective antibody responses to tetanus and Hib vaccines present. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Transient hypogammaglobulinaemia of infancy",
+    "ok": true,
+    "why": "Mildly low IgG with normal B cells and preserved vaccine responses; resolves usually by 2-4 years."
+   },
+   {
+    "t": "X-linked agammaglobulinaemia",
+    "ok": false,
+    "why": "B cells absent, all isotypes low and vaccine responses absent; usually boys."
+   },
+   {
+    "t": "Common variable immunodeficiency",
+    "ok": false,
+    "why": "Vaccine responses would be poor; rarely diagnosed before age 4."
+   },
+   {
+    "t": "Severe combined immunodeficiency",
+    "ok": false,
+    "why": "T cells would be low with severe infections."
+   },
+   {
+    "t": "Hyper-IgM syndrome",
+    "ok": false,
+    "why": "IgM would be raised and IgA low."
+   }
+  ],
+  "flip": "Low IgG in infancy with normal B cells and good vaccine responses = transient; monitor.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypersensitivity Reactions",
+  "stem": "A 26-year-old woman with SLE has new ankle oedema. Urinalysis: blood 3+, protein 3+. Investigations: anti-dsDNA 480 IU/mL (previously 40), C3 0.41 g/L (0.75-1.65), C4 0.06 g/L (0.14-0.54). What is the best interpretation of the complement results?",
+  "opts": [
+   {
+    "t": "Classical pathway consumption by immune complexes, indicating active disease",
+    "ok": true,
+    "why": "Low C3 and C4 with rising anti-dsDNA reflect type III immune-complex activity, e.g. lupus nephritis."
+   },
+   {
+    "t": "Alternative pathway activation by C3 nephritic factor",
+    "ok": false,
+    "why": "C4 would be normal."
+   },
+   {
+    "t": "Hereditary angioedema",
+    "ok": false,
+    "why": "C3 would be normal."
+   },
+   {
+    "t": "Urinary loss of complement proteins",
+    "ok": false,
+    "why": "Complement falls reflect consumption, not loss."
+   },
+   {
+    "t": "Inherited C4 deficiency unrelated to disease activity",
+    "ok": false,
+    "why": "Falling C3 and C4 with rising dsDNA indicates activity."
+   }
+  ],
+  "flip": "SLE flare: low C3 + low C4 + rising anti-dsDNA (type III hypersensitivity).",
+  "check": false
+ }
+]

@@ -5,7 +5,7 @@ import { useCore } from '../lib/hooks'
 import { db } from '../lib/db'
 import { record } from '../lib/stats'
 import { Back, Md } from '../components/ui'
-import { CheckNote, McqPlayer } from '../components/Mcq'
+import { CheckNote, Img, McqPlayer, Tags } from '../components/Mcq'
 import { Mascot, Scene } from '../components/Mascot'
 import type { Mcq } from '../lib/types'
 
@@ -54,7 +54,7 @@ export default function McqPractice() {
   const sysMap = useMemo(() => new Map((core?.systems || []).map(s => [s.id, s])), [core])
   const wrongSet = useMemo(() => new Set(attempts.filter(a => a.score < a.of).map(a => a.ref)), [attempts])
 
-  const base = useMemo(() => (bank || []).filter(m => (m.exam?.length ? m.exam : ['FINAL']).some(e => (e === 'MRCP' ? 'MRCP1' : e) === exam) &&
+  const base = useMemo(() => (bank || []).filter(m => m.type !== 'SAQ' && (m.exam?.length ? m.exam : ['FINAL']).some(e => (e === 'MRCP' ? 'MRCP1' : e) === exam) &&
     (paper === 'all' || (m.system && sysMap.get(m.system)?.paper === paper)) &&
     (type === 'all' || m.type === type) && (src === 'all' || m.bank === src) &&
     (!du || !!m.du?.length) && (!wrong || wrongSet.has(`${tidOf(m)}#${m.id}`))), [bank, exam, paper, type, src, du, wrong, wrongSet, sysMap])
@@ -144,7 +144,11 @@ function ExamRunner({ items, onExit }: { items: BankMcq[]; onExit: () => void })
         {items.map((m, k) => (
           <div className="card" key={m.id} style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
             <div className="stat"><span className="kicker">Q{k + 1} · {m.type}</span><span className="small">{res[k].got}/{res[k].of}</span></div>
-            <Md md={m.stem} className="read q" />
+            <Tags tags={m.tags} />
+            <Tags tags={m.tags} />
+      <Md md={m.stem} className="read q" />
+      <Img src={m.img} />
+            <Img src={m.img} />
             <CheckNote on={m.check} />
             {m.type === 'SBA' ? m.opts!.map((o, j) => (
               <div key={j} className={`opt ${o.ok ? 'right' : ans[k].sba === j ? 'wrong' : ''}`}><span className="k">{'ABCDE'[j]}</span><span>{o.t}{o.why && <div className="why">{o.why}</div>}</span></div>
@@ -167,7 +171,9 @@ function ExamRunner({ items, onExit }: { items: BankMcq[]; onExit: () => void })
       <h1 className="sr-only">MCQ practice</h1>
       <div className="stat"><span className="kicker">{m.type === 'SBA' ? 'Single best answer' : 'Multiple true/false'} · {i + 1} of {items.length}</span><b style={{ color: left < 60 ? 'var(--err)' : undefined }}>{fmt(Math.max(left, 0))}</b></div>
       <div className="mcqpal">{items.map((_, k) => <button key={k} className={`${answered(k) ? 'done' : ''} ${flags[k] ? 'flag' : ''} ${k === i ? 'cur' : ''}`} onClick={() => setI(k)}>{k + 1}</button>)}</div>
+      <Tags tags={m.tags} />
       <Md md={m.stem} className="read q" />
+      <Img src={m.img} />
       <CheckNote on={m.check} />
       {m.type === 'SBA' ? m.opts!.map((o, k) => (
         <button key={k} className={`opt ${a.sba === k ? 'sel' : ''}`} onClick={() => set({ sba: k })}><span className="k">{'ABCDE'[k]}</span><span>{o.t}</span></button>

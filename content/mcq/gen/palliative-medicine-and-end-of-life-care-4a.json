@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 68-year-old man with metastatic prostate cancer takes modified-release oral morphine 60 mg twice daily with good pain control. He develops dysphagia and is to be converted to a continuous subcutaneous infusion of morphine sulfate via syringe driver. What 24-hour subcutaneous morphine dose is most appropriate?",
+  "opts": [
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "This is a quarter of the oral dose; too low."
+   },
+   {
+    "t": "40 mg",
+    "ok": false,
+    "why": "Underestimates; oral to SC morphine ratio is 2:1."
+   },
+   {
+    "t": "60 mg",
+    "ok": true,
+    "why": "Total oral morphine 120 mg/24 h divided by 2 = 60 mg SC morphine/24 h."
+   },
+   {
+    "t": "120 mg",
+    "ok": false,
+    "why": "Same as oral dose; ignores higher SC bioavailability."
+   },
+   {
+    "t": "240 mg",
+    "ok": false,
+    "why": "Doubling instead of halving; dangerous overdose."
+   }
+  ],
+  "flip": "Oral morphine to SC morphine: divide by 2.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 72-year-old woman with metastatic breast cancer takes oral morphine 90 mg per 24 hours in total. She can no longer swallow and the team wishes to use subcutaneous diamorphine over 24 hours. What dose is most appropriate?",
+  "opts": [
+   {
+    "t": "15 mg",
+    "ok": false,
+    "why": "Too low; this divides by 6."
+   },
+   {
+    "t": "30 mg",
+    "ok": true,
+    "why": "Oral morphine to SC diamorphine: divide by 3 (90/3 = 30 mg)."
+   },
+   {
+    "t": "45 mg",
+    "ok": false,
+    "why": "This is the SC morphine equivalent (divide by 2), not diamorphine."
+   },
+   {
+    "t": "60 mg",
+    "ok": false,
+    "why": "Overestimates."
+   },
+   {
+    "t": "90 mg",
+    "ok": false,
+    "why": "Ignores potency difference."
+   }
+  ],
+  "flip": "Oral morphine to SC diamorphine: divide by 3.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 65-year-old man with lung cancer takes modified-release morphine 30 mg twice daily. His pain is controlled at rest but he has episodes of breakthrough pain. What is the most appropriate breakthrough dose of immediate-release oral morphine?",
+  "opts": [
+   {
+    "t": "2.5 mg",
+    "ok": false,
+    "why": "Too low; less than 1/20 of daily dose."
+   },
+   {
+    "t": "5 mg",
+    "ok": false,
+    "why": "Below the recommended one-sixth of total daily dose."
+   },
+   {
+    "t": "10 mg",
+    "ok": true,
+    "why": "Breakthrough = 1/6 of 24-h dose: 60/6 = 10 mg."
+   },
+   {
+    "t": "20 mg",
+    "ok": false,
+    "why": "One-third of daily dose; excessive."
+   },
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "Equals a full MR dose; excessive."
+   }
+  ],
+  "flip": "Breakthrough opioid dose = one-sixth of the total 24-hour dose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 70-year-old woman takes oral codeine 60 mg four times daily for cancer pain but her pain is inadequately controlled. She is to switch to modified-release oral morphine. What total 24-hour oral morphine dose is equivalent to her current codeine intake?",
+  "opts": [
+   {
+    "t": "12 mg",
+    "ok": false,
+    "why": "Divides by 20; too low."
+   },
+   {
+    "t": "24 mg",
+    "ok": true,
+    "why": "Codeine 240 mg/day divided by 10 = 24 mg oral morphine."
+   },
+   {
+    "t": "48 mg",
+    "ok": false,
+    "why": "Divides by 5; overestimates."
+   },
+   {
+    "t": "80 mg",
+    "ok": false,
+    "why": "Divides by 3; overestimates."
+   },
+   {
+    "t": "240 mg",
+    "ok": false,
+    "why": "Treats codeine as equipotent with morphine."
+   }
+  ],
+  "flip": "Codeine (and dihydrocodeine) to oral morphine: divide by 10.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 75-year-old man on oral morphine for metastatic pancreatic cancer has eGFR 18 mL/min/1.73 m2. He is drowsy, has myoclonic jerks and pinpoint pupils. Which opioid is generally preferred in this degree of renal impairment?",
+  "opts": [
+   {
+    "t": "Codeine",
+    "ok": false,
+    "why": "Renally excreted active metabolites; avoid."
+   },
+   {
+    "t": "Diamorphine",
+    "ok": false,
+    "why": "Metabolised to morphine; accumulates in renal failure."
+   },
+   {
+    "t": "Oxycodone",
+    "ok": false,
+    "why": "Better than morphine in mild-moderate CKD, but alfentanil/fentanyl preferred in severe."
+   },
+   {
+    "t": "Alfentanil",
+    "ok": true,
+    "why": "Hepatically metabolised, no active renal metabolites; preferred in severe CKD."
+   },
+   {
+    "t": "Tramadol",
+    "ok": false,
+    "why": "Accumulates; lowers seizure threshold."
+   }
+  ],
+  "flip": "Severe renal failure: use alfentanil, buprenorphine or fentanyl rather than morphine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 66-year-old woman with metastatic renal cancer takes oral morphine 40 mg per 24 hours but has troublesome hallucinations. She is switched to oral oxycodone. What is the approximately equivalent total 24-hour oral oxycodone dose?",
+  "opts": [
+   {
+    "t": "10 mg",
+    "ok": false,
+    "why": "Divides by 4; too low."
+   },
+   {
+    "t": "20 mg",
+    "ok": true,
+    "why": "Oral morphine to oral oxycodone: divide by 2 (40/2 = 20 mg)."
+   },
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "Divides by 1.33; overestimates."
+   },
+   {
+    "t": "40 mg",
+    "ok": false,
+    "why": "Assumes equipotency."
+   },
+   {
+    "t": "80 mg",
+    "ok": false,
+    "why": "Doubles the dose; oxycodone is more potent."
+   }
+  ],
+  "flip": "Oral oxycodone is about twice as potent as oral morphine: divide by 2.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 74-year-old man with metastatic oesophageal cancer is stable on a fentanyl 25 microgram/hour transdermal patch. Approximately what total 24-hour oral morphine dose is this equivalent to?",
+  "opts": [
+   {
+    "t": "10-15 mg",
+    "ok": false,
+    "why": "Far too low."
+   },
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "Underestimates; approximately half."
+   },
+   {
+    "t": "60-90 mg",
+    "ok": true,
+    "why": "Fentanyl 25 microgram/h patch is roughly equivalent to 60-90 mg oral morphine/24 h (BNF ~ 60 mg)."
+   },
+   {
+    "t": "180 mg",
+    "ok": false,
+    "why": "Equivalent to roughly a 50-75 microgram/h patch."
+   },
+   {
+    "t": "360 mg",
+    "ok": false,
+    "why": "Gross overestimate."
+   }
+  ],
+  "flip": "Fentanyl 12 microgram/h patch ~ 30-45 mg, 25 microgram/h ~ 60-90 mg oral morphine per 24 h.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 59-year-old man with alcohol-related cirrhosis becomes confused and drowsy 3 days after starting codeine. He has asterixis. Bloods: Hb 92 g/L, urea 14.1 mmol/L, Na 131 mmol/L, K 3.1 mmol/L, CRP 9 mg/L. Rectal examination shows black tarry stool. Which is the most likely precipitant to address first?",
+  "opts": [
+   {
+    "t": "Hyponatraemia",
+    "ok": false,
+    "why": "Mild; unlikely to be the main precipitant."
+   },
+   {
+    "t": "Spontaneous bacterial peritonitis",
+    "ok": false,
+    "why": "CRP low and no ascites described."
+   },
+   {
+    "t": "Upper gastrointestinal bleeding",
+    "ok": true,
+    "why": "Melaena with raised urea (protein load) is a classic precipitant of hepatic encephalopathy."
+   },
+   {
+    "t": "Hypokalaemia",
+    "ok": false,
+    "why": "Contributes via ammonia genesis but bleeding is the dominant cause."
+   },
+   {
+    "t": "Constipation",
+    "ok": false,
+    "why": "Common precipitant but melaena and raised urea point to GI bleed."
+   }
+  ],
+  "flip": "Precipitants of hepatic encephalopathy: GI bleed, infection, constipation, sedatives, electrolyte disturbance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 63-year-old woman with cirrhosis presents with grade 2 hepatic encephalopathy. Infection and bleeding have been excluded. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Oral neomycin",
+    "ok": false,
+    "why": "Historic option; ototoxic and nephrotoxic."
+   },
+   {
+    "t": "Lactulose titrated to 2-3 soft stools per day",
+    "ok": true,
+    "why": "First-line: reduces ammonia absorption and aids excretion."
+   },
+   {
+    "t": "Intravenous flumazenil",
+    "ok": false,
+    "why": "Only if benzodiazepine involvement suspected."
+   },
+   {
+    "t": "Protein-free diet",
+    "ok": false,
+    "why": "Protein restriction is not recommended; causes malnutrition."
+   },
+   {
+    "t": "Oral metronidazole",
+    "ok": false,
+    "why": "Not first line."
+   }
+  ],
+  "flip": "Hepatic encephalopathy: lactulose first, add rifaximin for secondary prevention.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 71-year-old man with metastatic lung cancer on regular morphine develops constipation, thirst, confusion and polyuria. Bloods: adjusted calcium 3.32 mmol/L, phosphate 0.7 mmol/L, eGFR 48 mL/min/1.73 m2. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Oral phosphate replacement",
+    "ok": false,
+    "why": "Does not correct hypercalcaemia safely."
+   },
+   {
+    "t": "Intravenous 0.9% sodium chloride",
+    "ok": true,
+    "why": "IV fluid rehydration is the first step, followed by IV bisphosphonate."
+   },
+   {
+    "t": "Intravenous zoledronic acid alone",
+    "ok": false,
+    "why": "Given after rehydration, not instead of it."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Used for haematological malignancy or vitamin D-mediated causes."
+   },
+   {
+    "t": "Stop morphine and give senna",
+    "ok": false,
+    "why": "Ignores the cause: hypercalcaemia of malignancy."
+   }
+  ],
+  "flip": "Hypercalcaemia of malignancy: IV fluids first, then bisphosphonate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 64-year-old man with metastatic prostate cancer has 4 days of thoracic back pain worse on coughing and new leg weakness. Examination shows bilateral leg weakness, brisk reflexes and a sensory level at T10. What is the most appropriate immediate management while awaiting imaging?",
+  "opts": [
+   {
+    "t": "Oral ibuprofen and review in 1 week",
+    "ok": false,
+    "why": "Delays treatment of an oncological emergency."
+   },
+   {
+    "t": "Dexamethasone 16 mg orally with PPI cover",
+    "ok": true,
+    "why": "High-dose dexamethasone is started immediately in suspected MSCC; urgent whole-spine MRI within 24 h."
+   },
+   {
+    "t": "Plain X-ray of the thoracic spine",
+    "ok": false,
+    "why": "Insensitive; MRI whole spine is required."
+   },
+   {
+    "t": "Lumbar puncture",
+    "ok": false,
+    "why": "Contraindicated and unhelpful."
+   },
+   {
+    "t": "Start a fentanyl patch",
+    "ok": false,
+    "why": "Analgesia alone does not address cord compression."
+   }
+  ],
+  "flip": "Suspected MSCC: dexamethasone 16 mg now, MRI whole spine within 24 hours.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 69-year-old woman with metastatic ovarian cancer on regular oxycodone has not opened her bowels for 6 days. Abdomen is soft and non-tender; rectum is empty. Abdominal X-ray shows faecal loading without dilated loops. Which is the most appropriate first-line laxative regimen?",
+  "opts": [
+   {
+    "t": "Bulk-forming laxative (ispaghula husk)",
+    "ok": false,
+    "why": "Avoid in opioid-induced constipation; may worsen obstruction."
+   },
+   {
+    "t": "Stimulant plus softener (e.g. senna with docusate)",
+    "ok": true,
+    "why": "Opioid-induced constipation: stimulant and softener combination first line."
+   },
+   {
+    "t": "Phosphate enema alone",
+    "ok": false,
+    "why": "Rectum empty; oral treatment indicated."
+   },
+   {
+    "t": "Methylnaltrexone subcutaneously",
+    "ok": false,
+    "why": "Reserved for refractory opioid-induced constipation."
+   },
+   {
+    "t": "Loperamide",
+    "ok": false,
+    "why": "Antidiarrhoeal; worsens constipation."
+   }
+  ],
+  "flip": "Opioid-induced constipation: avoid bulk-forming; use stimulant plus softener.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 61-year-old man with motor neurone disease reports morning headaches, daytime somnolence and orthopnoea. Forced vital capacity is 48% predicted; arterial blood gas on air: pH 7.36, PaCO2 7.1 kPa, PaO2 8.6 kPa, HCO3 30 mmol/L. What is the most appropriate intervention?",
+  "opts": [
+   {
+    "t": "Long-term oxygen therapy",
+    "ok": false,
+    "why": "May worsen hypercapnia without ventilatory support."
+   },
+   {
+    "t": "Non-invasive ventilation (BiPAP)",
+    "ok": true,
+    "why": "Chronic hypercapnic respiratory failure in MND: NIV improves survival and quality of life."
+   },
+   {
+    "t": "Riluzole",
+    "ok": false,
+    "why": "Modest survival benefit; does not treat respiratory failure."
+   },
+   {
+    "t": "Oral morphine",
+    "ok": false,
+    "why": "For breathlessness at end of life, not first-line here."
+   },
+   {
+    "t": "Percutaneous gastrostomy",
+    "ok": false,
+    "why": "Addresses nutrition, not ventilation."
+   }
+  ],
+  "flip": "MND with hypercapnia/orthopnoea: offer NIV.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "A 78-year-old woman with advanced Parkinson's disease and dysphagia develops fever and cough after choking on food. Chest X-ray shows consolidation in the right lower lobe. Why is the right lower lobe most commonly affected?",
+  "opts": [
+   {
+    "t": "The right main bronchus is longer and narrower",
+    "ok": false,
+    "why": "It is shorter and wider."
+   },
+   {
+    "t": "The right main bronchus is wider, shorter and more vertical",
+    "ok": true,
+    "why": "Aspirated material preferentially enters the right lung."
+   },
+   {
+    "t": "The left lung has a lingula that protects it",
+    "ok": false,
+    "why": "Not the reason."
+   },
+   {
+    "t": "The right lung has fewer segments",
+    "ok": false,
+    "why": "It has more lobes and segments."
+   },
+   {
+    "t": "Gravity directs aspirate to the left apex",
+    "ok": false,
+    "why": "In the upright position gravity favours lower lobes, right more than left."
+   }
+  ],
+  "flip": "Aspiration: right main bronchus is wider and more vertical; right lower lobe affected when upright.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "An 80-year-old man in the last days of life with metastatic lung cancer has noisy rattling breathing distressing his family. He is unconscious and comfortable. Repositioning has been tried. Which is the most appropriate drug?",
+  "opts": [
+   {
+    "t": "Furosemide subcutaneously",
+    "ok": false,
+    "why": "Not indicated for terminal secretions."
+   },
+   {
+    "t": "Hyoscine butylbromide subcutaneously",
+    "ok": true,
+    "why": "Antimuscarinic reduces respiratory secretions; does not cross blood-brain barrier."
+   },
+   {
+    "t": "Midazolam subcutaneously",
+    "ok": false,
+    "why": "For agitation, not secretions."
+   },
+   {
+    "t": "Haloperidol subcutaneously",
+    "ok": false,
+    "why": "Antiemetic/antipsychotic."
+   },
+   {
+    "t": "Nebulised salbutamol",
+    "ok": false,
+    "why": "Not indicated."
+   }
+  ],
+  "flip": "Terminal secretions: hyoscine butylbromide or glycopyrronium.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 67-year-old woman receives diamorphine 30 mg over 24 hours via a subcutaneous syringe driver. What is the most appropriate subcutaneous breakthrough dose of diamorphine?",
+  "opts": [
+   {
+    "t": "2.5 mg",
+    "ok": false,
+    "why": "Less than one-tenth; too low."
+   },
+   {
+    "t": "5 mg",
+    "ok": true,
+    "why": "One-sixth of 30 mg = 5 mg SC diamorphine as required."
+   },
+   {
+    "t": "10 mg",
+    "ok": false,
+    "why": "One-third of daily dose; excessive."
+   },
+   {
+    "t": "15 mg",
+    "ok": false,
+    "why": "Half the daily dose; excessive."
+   },
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "Equals the full daily dose; dangerous."
+   }
+  ],
+  "flip": "SC breakthrough = 1/6 of the 24-hour syringe driver dose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 73-year-old man with a glioblastoma has early-morning headache and vomiting despite dexamethasone. CT head shows a mass with surrounding oedema and no hydrocephalus. Which antiemetic is most appropriate?",
+  "opts": [
+   {
+    "t": "Metoclopramide",
+    "ok": false,
+    "why": "Prokinetic; for gastric stasis."
+   },
+   {
+    "t": "Cyclizine",
+    "ok": true,
+    "why": "Antihistamine acting on vomiting centre; preferred for raised intracranial pressure."
+   },
+   {
+    "t": "Haloperidol",
+    "ok": false,
+    "why": "For chemical/metabolic causes (e.g. opioids, hypercalcaemia)."
+   },
+   {
+    "t": "Ondansetron",
+    "ok": false,
+    "why": "Mainly chemotherapy/radiotherapy-induced nausea."
+   },
+   {
+    "t": "Domperidone",
+    "ok": false,
+    "why": "Prokinetic; not for raised ICP."
+   }
+  ],
+  "flip": "Raised ICP nausea: cyclizine (plus dexamethasone).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "A drug is freely filtered at the glomerulus, not reabsorbed and not secreted. A patient has a GFR of 120 mL/min. Plasma concentration of the drug is 2 mg/L. What is its rate of renal excretion?",
+  "opts": [
+   {
+    "t": "60 mg/min",
+    "ok": false,
+    "why": "Confuses units."
+   },
+   {
+    "t": "0.12 mg/min",
+    "ok": false,
+    "why": "Divides incorrectly."
+   },
+   {
+    "t": "0.24 mg/min",
+    "ok": true,
+    "why": "Excretion = GFR x plasma conc = 0.12 L/min x 2 mg/L = 0.24 mg/min."
+   },
+   {
+    "t": "2.4 mg/min",
+    "ok": false,
+    "why": "Out by a factor of 10."
+   },
+   {
+    "t": "240 mg/min",
+    "ok": false,
+    "why": "Fails to convert mL to L."
+   }
+  ],
+  "flip": "For a freely filtered, non-reabsorbed, non-secreted drug, clearance = GFR.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 55-year-old man with cirrhosis presents with new confusion after a fall. He is on warfarin for AF; INR 3.8, platelets 62 x 10^9/L, ammonia raised. There are no focal signs. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Serum ammonia repeat",
+    "ok": false,
+    "why": "Ammonia level does not guide management and correlates poorly."
+   },
+   {
+    "t": "EEG",
+    "ok": false,
+    "why": "Non-specific triphasic waves; not first line."
+   },
+   {
+    "t": "Non-contrast CT head",
+    "ok": true,
+    "why": "Exclude subdural haematoma given fall, coagulopathy and thrombocytopenia before attributing to HE."
+   },
+   {
+    "t": "Lumbar puncture",
+    "ok": false,
+    "why": "Contraindicated with coagulopathy."
+   },
+   {
+    "t": "Liver biopsy",
+    "ok": false,
+    "why": "Not indicated acutely."
+   }
+  ],
+  "flip": "Confused cirrhotic with fall and coagulopathy: CT head to exclude intracranial bleed.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 70-year-old woman receives subcutaneous morphine 20 mg over 24 hours via syringe driver. She develops worsening renal function (eGFR 25 mL/min/1.73 m2) with drowsiness and is switched to subcutaneous oxycodone. What 24-hour SC oxycodone dose is approximately equivalent?",
+  "opts": [
+   {
+    "t": "5 mg",
+    "ok": false,
+    "why": "Divides by 4; too low."
+   },
+   {
+    "t": "10 mg",
+    "ok": true,
+    "why": "SC morphine to SC oxycodone: divide by 2 (20/2 = 10 mg); consider further reduction for toxicity."
+   },
+   {
+    "t": "20 mg",
+    "ok": false,
+    "why": "Assumes equipotency."
+   },
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "Overestimates."
+   },
+   {
+    "t": "40 mg",
+    "ok": false,
+    "why": "Doubling; dangerous."
+   }
+  ],
+  "flip": "Oxycodone is about twice as potent as morphine by the same route.",
+  "check": true
+ }
+]

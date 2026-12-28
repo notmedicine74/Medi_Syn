@@ -1,0 +1,543 @@
+[
+ {
+  "id": "mrcp1g-genetics-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Alport Syndrome",
+  "stem": "Regarding Alport syndrome:",
+  "items": [
+   {
+    "t": "The commonest form is X-linked, caused by COL4A5 mutations.",
+    "ok": true,
+    "why": "About 80% of cases are X-linked (COL4A5)."
+   },
+   {
+    "t": "It is caused by a defect in type I collagen.",
+    "ok": false,
+    "why": "It affects type IV collagen of basement membranes."
+   },
+   {
+    "t": "Bilateral sensorineural hearing loss is a typical feature.",
+    "ok": true,
+    "why": "High-frequency sensorineural deafness is characteristic."
+   },
+   {
+    "t": "Anterior lenticonus is a recognised ocular finding.",
+    "ok": true,
+    "why": "Anterior lenticonus is virtually pathognomonic."
+   },
+   {
+    "t": "Anti-GBM disease cannot occur after renal transplantation.",
+    "ok": false,
+    "why": "Recipients may form anti-GBM antibodies to the normal donor GBM."
+   }
+  ],
+  "flip": "Alport = type IV collagen (COL4A5, X-linked): haematuria, deafness, lenticonus; watch for post-transplant anti-GBM.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "Regarding cystic fibrosis:",
+  "items": [
+   {
+    "t": "CFTR is a chloride channel regulated by cAMP.",
+    "ok": true,
+    "why": "CFTR is a cAMP/PKA-regulated ATP-gated chloride channel."
+   },
+   {
+    "t": "F508del is a class III (gating) mutation.",
+    "ok": false,
+    "why": "F508del is mainly a class II processing/trafficking defect."
+   },
+   {
+    "t": "A sweat chloride of 60 mmol/L or more supports the diagnosis.",
+    "ok": true,
+    "why": "Sweat chloride ≥60 mmol/L is diagnostic in the right context."
+   },
+   {
+    "t": "Most affected men are infertile due to congenital bilateral absence of the vas deferens.",
+    "ok": true,
+    "why": "CBAVD causes obstructive azoospermia in about 98%."
+   },
+   {
+    "t": "Inheritance is autosomal dominant.",
+    "ok": false,
+    "why": "CF is autosomal recessive."
+   }
+  ],
+  "flip": "CF: AR, CFTR chloride channel; F508del is a class II folding defect.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Duchenne Muscular Dystrophy",
+  "stem": "Regarding Duchenne muscular dystrophy:",
+  "items": [
+   {
+    "t": "It is caused by mutations in the dystrophin gene on Xp21.",
+    "ok": true,
+    "why": "DMD gene is at Xp21."
+   },
+   {
+    "t": "Out-of-frame deletions typically cause Duchenne rather than Becker phenotype.",
+    "ok": true,
+    "why": "Reading-frame rule: frameshift gives absent dystrophin (Duchenne)."
+   },
+   {
+    "t": "Serum creatine kinase is usually normal in early childhood.",
+    "ok": false,
+    "why": "CK is markedly raised from birth."
+   },
+   {
+    "t": "Gowers' sign reflects proximal lower limb weakness.",
+    "ok": true,
+    "why": "Child uses arms to climb up legs due to hip/thigh weakness."
+   },
+   {
+    "t": "Corticosteroids have no role in management.",
+    "ok": false,
+    "why": "Glucocorticoids prolong ambulation and are standard care."
+   }
+  ],
+  "flip": "DMD: Xp21 dystrophin, out-of-frame deletion, very high CK, steroids prolong walking.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Ehlers-Danlos Syndromes",
+  "stem": "Regarding Ehlers-Danlos syndromes:",
+  "items": [
+   {
+    "t": "Vascular EDS is caused by mutations in COL3A1.",
+    "ok": true,
+    "why": "Vascular EDS results from type III collagen defects."
+   },
+   {
+    "t": "Classical EDS is most often due to COL5A1 or COL5A2 mutations.",
+    "ok": true,
+    "why": "Type V collagen underlies classical EDS."
+   },
+   {
+    "t": "Vascular EDS carries a risk of spontaneous arterial and bowel rupture.",
+    "ok": true,
+    "why": "Arterial, bowel and uterine rupture are the main dangers."
+   },
+   {
+    "t": "A causative gene has been identified for hypermobile EDS in most patients.",
+    "ok": false,
+    "why": "hEDS has no known gene; diagnosis is clinical."
+   },
+   {
+    "t": "Most EDS subtypes are X-linked recessive.",
+    "ok": false,
+    "why": "Most are autosomal dominant."
+   }
+  ],
+  "flip": "EDS: vascular = COL3A1 (rupture risk), classical = COL5A1/2, hypermobile = clinical diagnosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Diabetic Retinopathy",
+  "stem": "Regarding diabetic retinopathy:",
+  "items": [
+   {
+    "t": "Microaneurysms are the earliest clinically visible sign.",
+    "ok": true,
+    "why": "Microaneurysms appear first."
+   },
+   {
+    "t": "Neovascularisation defines proliferative retinopathy.",
+    "ok": true,
+    "why": "New vessels on the disc or elsewhere define PDR."
+   },
+   {
+    "t": "Intravitreal anti-VEGF therapy is used for centre-involving macular oedema.",
+    "ok": true,
+    "why": "Anti-VEGF agents are first-line for centre-involving DMO."
+   },
+   {
+    "t": "Rapid improvement in glycaemic control can transiently worsen retinopathy.",
+    "ok": true,
+    "why": "Early worsening is recognised with rapid HbA1c reduction."
+   },
+   {
+    "t": "Cotton wool spots represent hard lipid exudates.",
+    "ok": false,
+    "why": "Cotton wool spots are nerve fibre layer infarcts; hard exudates are lipid."
+   }
+  ],
+  "flip": "DR: microaneurysms first; new vessels = proliferative; anti-VEGF for centre-involving DMO.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Fragile X Syndrome",
+  "stem": "Regarding fragile X syndrome:",
+  "items": [
+   {
+    "t": "It is caused by a CGG trinucleotide repeat expansion in FMR1.",
+    "ok": true,
+    "why": "CGG expansion in the 5' UTR of FMR1."
+   },
+   {
+    "t": "A full mutation is defined as more than 200 repeats.",
+    "ok": true,
+    "why": ">200 repeats causes methylation and silencing."
+   },
+   {
+    "t": "Expansion to a full mutation occurs mainly through paternal transmission.",
+    "ok": false,
+    "why": "Expansion occurs on maternal transmission."
+   },
+   {
+    "t": "Macro-orchidism is a recognised feature in post-pubertal males.",
+    "ok": true,
+    "why": "Macro-orchidism, long face and large ears are typical."
+   },
+   {
+    "t": "Premutation carriers are at risk of fragile X-associated tremor/ataxia syndrome.",
+    "ok": true,
+    "why": "FXTAS affects older premutation carriers, mainly men."
+   }
+  ],
+  "flip": "Fragile X: FMR1 CGG >200, maternal expansion; premutation gives FXTAS and premature ovarian insufficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Fabry Disease",
+  "stem": "Regarding Fabry disease:",
+  "items": [
+   {
+    "t": "It results from deficiency of alpha-galactosidase A.",
+    "ok": true,
+    "why": "GLA gene defect causes globotriaosylceramide accumulation."
+   },
+   {
+    "t": "Inheritance is X-linked.",
+    "ok": true,
+    "why": "GLA is on the X chromosome; heterozygous women may be affected."
+   },
+   {
+    "t": "Heterozygous females are never symptomatic.",
+    "ok": false,
+    "why": "Females are often symptomatic owing to X-inactivation."
+   },
+   {
+    "t": "Cornea verticillata is a recognised finding.",
+    "ok": true,
+    "why": "Whorl-like corneal opacities are typical."
+   },
+   {
+    "t": "Migalastat is suitable for all GLA variants.",
+    "ok": false,
+    "why": "Migalastat works only for amenable (missense) variants."
+   }
+  ],
+  "flip": "Fabry: X-linked alpha-gal A deficiency; women can be affected; ERT or migalastat for amenable variants.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Noonan Syndrome",
+  "stem": "Regarding Noonan syndrome:",
+  "items": [
+   {
+    "t": "PTPN11 is the most commonly implicated gene.",
+    "ok": true,
+    "why": "PTPN11 accounts for about half of cases (RAS-MAPK pathway)."
+   },
+   {
+    "t": "Inheritance is usually autosomal dominant.",
+    "ok": true,
+    "why": "Most cases are AD, often de novo."
+   },
+   {
+    "t": "Pulmonary valve stenosis is the commonest cardiac lesion.",
+    "ok": true,
+    "why": "Dysplastic pulmonary valve stenosis is typical."
+   },
+   {
+    "t": "It affects only females.",
+    "ok": false,
+    "why": "Both sexes are affected, unlike Turner syndrome."
+   },
+   {
+    "t": "The karyotype is characteristically 45,X.",
+    "ok": false,
+    "why": "Karyotype is normal; 45,X is Turner syndrome."
+   }
+  ],
+  "flip": "Noonan: AD RASopathy (PTPN11), normal karyotype, both sexes, pulmonary stenosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-09",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Huntington’s Disease",
+  "stem": "A 38-year-old man has chorea, irritability and cognitive decline. His father developed similar symptoms aged 55. (a) What is the genetic mutation? (b) Explain why he presented earlier than his father. (c) Name one drug used for chorea.",
+  "answer": "- (a) CAG trinucleotide repeat expansion in HTT (huntingtin) on chromosome 4p; autosomal dominant\n- (b) Anticipation: repeats expand on transmission, especially paternal; longer repeats give earlier onset\n- (c) Tetrabenazine (VMAT2 inhibitor); alternatives include antipsychotics",
+  "points": [
+   "CAG repeat expansion in HTT",
+   "Chromosome 4, autosomal dominant",
+   "Anticipation",
+   "Paternal transmission favours expansion",
+   "Tetrabenazine"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-10",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Hereditary Spherocytosis",
+  "stem": "A 10-year-old girl has intermittent jaundice and splenomegaly. Blood film shows spherocytes; DAT is negative. (a) Give the most likely diagnosis and usual inheritance. (b) Name a confirmatory test. (c) Name one serious acute complication.",
+  "answer": "- (a) Hereditary spherocytosis, usually autosomal dominant (ankyrin, spectrin, band 3 defects)\n- (b) EMA (eosin-5-maleimide) binding test by flow cytometry\n- (c) Parvovirus B19 aplastic crisis (also haemolytic crisis, gallstones)",
+  "points": [
+   "Hereditary spherocytosis",
+   "Autosomal dominant",
+   "Membrane protein defect (spectrin/ankyrin/band 3)",
+   "EMA binding test",
+   "Parvovirus B19 aplastic crisis"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Myotonic Dystrophy",
+  "stem": "Regarding myotonic dystrophy type 1:",
+  "items": [
+   {
+    "t": "It is caused by a CTG repeat expansion in DMPK.",
+    "ok": true,
+    "why": "CTG expansion in the 3' UTR of DMPK on chromosome 19."
+   },
+   {
+    "t": "Congenital myotonic dystrophy is usually inherited from the mother.",
+    "ok": true,
+    "why": "Large expansions occur mainly on maternal transmission."
+   },
+   {
+    "t": "Weakness is predominantly proximal.",
+    "ok": false,
+    "why": "DM1 weakness is predominantly distal; proximal suggests DM2."
+   },
+   {
+    "t": "Cardiac conduction defects are a major cause of death.",
+    "ok": true,
+    "why": "Conduction block and arrhythmias cause sudden death."
+   },
+   {
+    "t": "Early cataracts are a recognised feature.",
+    "ok": true,
+    "why": "Posterior subcapsular 'Christmas tree' cataracts occur."
+   }
+  ],
+  "flip": "DM1: DMPK CTG, distal weakness, cataracts, conduction block; congenital form via mother.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Mitochondrial Disorders",
+  "stem": "Regarding mitochondrial DNA disorders:",
+  "items": [
+   {
+    "t": "Mitochondrial DNA is inherited maternally.",
+    "ok": true,
+    "why": "Mitochondria come from the oocyte."
+   },
+   {
+    "t": "An affected father transmits the disorder to all his children.",
+    "ok": false,
+    "why": "Fathers do not transmit mtDNA."
+   },
+   {
+    "t": "Heteroplasmy contributes to variable severity within a family.",
+    "ok": true,
+    "why": "Variable mutant load explains variable expression."
+   },
+   {
+    "t": "Ragged red fibres are seen on muscle biopsy.",
+    "ok": true,
+    "why": "Gomori trichrome shows ragged red fibres."
+   },
+   {
+    "t": "Leber hereditary optic neuropathy predominantly affects females.",
+    "ok": false,
+    "why": "LHON predominantly affects young males."
+   }
+  ],
+  "flip": "mtDNA: maternal, heteroplasmy, ragged red fibres; LHON mostly young men.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Marfan Syndrome",
+  "stem": "A 19-year-old tall man with arachnodactyly and upward lens dislocation is referred. (a) Name the gene and inheritance. (b) What is the main cause of mortality? (c) Give two management measures to reduce it.",
+  "answer": "- (a) FBN1 (fibrillin-1) on chromosome 15; autosomal dominant\n- (b) Aortic root dilatation leading to dissection/rupture\n- (c) Beta-blocker or ARB (losartan); serial echocardiography/MRI; prophylactic aortic root surgery at threshold diameter; avoid contact/isometric sport",
+  "points": [
+   "FBN1 fibrillin-1",
+   "Autosomal dominant",
+   "Aortic root dilatation/dissection",
+   "Beta-blocker or ARB",
+   "Surveillance imaging and elective root replacement"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Turner Syndrome",
+  "stem": "A 15-year-old girl has short stature, primary amenorrhoea and a webbed neck. (a) What is the karyotype? (b) Name two cardiovascular associations. (c) Give two treatments.",
+  "answer": "- (a) 45,X (or mosaic, e.g. 45,X/46,XX)\n- (b) Bicuspid aortic valve, coarctation of the aorta (also aortic dilatation/dissection, hypertension)\n- (c) Growth hormone for short stature; oestrogen replacement to induce puberty",
+  "points": [
+   "45,X karyotype",
+   "Bicuspid aortic valve",
+   "Coarctation of aorta",
+   "Growth hormone",
+   "Oestrogen replacement"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Haemophilia",
+  "stem": "A 3-year-old boy has recurrent knee haemarthroses. APTT is prolonged; PT and platelets are normal. (a) Give two likely diagnoses and their inheritance. (b) Name the confirmatory test. (c) Name one non-factor treatment option.",
+  "answer": "- (a) Haemophilia A (factor VIII) or haemophilia B (factor IX); X-linked recessive\n- (b) Factor VIII and IX assays\n- (c) Emicizumab (bispecific antibody mimicking factor VIIIa) for haemophilia A; desmopressin for mild haemophilia A; tranexamic acid",
+  "points": [
+   "Haemophilia A or B",
+   "X-linked recessive",
+   "Factor VIII/IX assay",
+   "Emicizumab or desmopressin/tranexamic acid"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Hereditary Kidney Disease (inc PKD)",
+  "stem": "A 40-year-old woman has hypertension, bilateral enlarged cystic kidneys and an eGFR of 55. Her mother needed dialysis. (a) Name the commonest gene and inheritance. (b) Name one extra-renal association to screen for in selected patients. (c) Name a drug that slows cyst growth.",
+  "answer": "- (a) PKD1 (chromosome 16, polycystin-1); autosomal dominant (PKD2 less common, milder)\n- (b) Intracranial berry aneurysm (screen with MRA if family history of SAH); also liver cysts, mitral valve prolapse\n- (c) Tolvaptan (vasopressin V2 receptor antagonist) in rapidly progressive disease",
+  "points": [
+   "PKD1",
+   "Autosomal dominant",
+   "Berry aneurysm/liver cysts",
+   "Tolvaptan",
+   "V2 receptor antagonist"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Sickle Cell Anaemia",
+  "stem": "A 22-year-old man with sickle cell anaemia presents with chest pain, fever, hypoxia and new pulmonary infiltrates. (a) What is the diagnosis? (b) Give the underlying molecular defect. (c) Name a drug that reduces the frequency of such episodes and its mechanism.",
+  "answer": "- (a) Acute chest syndrome\n- (b) Point mutation in beta-globin (HBB): glutamic acid to valine at position 6 (Glu6Val), forming HbS which polymerises when deoxygenated\n- (c) Hydroxycarbamide: increases fetal haemoglobin (HbF)",
+  "points": [
+   "Acute chest syndrome",
+   "HBB Glu6Val",
+   "HbS polymerisation on deoxygenation",
+   "Hydroxycarbamide",
+   "Raises HbF"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Polycythaemia Vera",
+  "stem": "A 60-year-old man has aquagenic pruritus, plethora and haemoglobin 205 g/L with haematocrit 0.60. (a) Name the mutation found in most cases. (b) Give two first-line management measures. (c) Name one long-term complication.",
+  "answer": "- (a) JAK2 V617F (exon 14) in about 95%; JAK2 exon 12 in most of the remainder\n- (b) Venesection to haematocrit <0.45; low-dose aspirin (cytoreduction e.g. hydroxycarbamide if high risk)\n- (c) Thrombosis; transformation to myelofibrosis or acute myeloid leukaemia",
+  "points": [
+   "JAK2 V617F",
+   "Venesection target Hct <0.45",
+   "Aspirin",
+   "Hydroxycarbamide if high risk",
+   "Thrombosis or myelofibrosis/AML"
+  ],
+  "check": false
+ }
+]

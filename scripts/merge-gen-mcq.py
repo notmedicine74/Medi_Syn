@@ -25,8 +25,15 @@ def subject(item, stem):
     return s.replace('-', ' ').title()
 
 def valid(m):
-    if not isinstance(m, dict) or m.get('type') != 'SBA': return False
+    if not isinstance(m, dict) or m.get('type') not in ('SBA', 'MTF', 'SAQ'): return False
     if not isinstance(m.get('stem'), str) or not m['stem'].strip(): return False
+    if 'img' in m and not isinstance(m['img'], str): return False
+    if m['type'] == 'SAQ':
+        p = m.get('points')
+        return isinstance(m.get('answer'), str) and bool(m['answer'].strip()) and (p is None or (isinstance(p, list) and all(isinstance(x, str) for x in p)))
+    if m['type'] == 'MTF':
+        it = m.get('items')
+        return isinstance(it, list) and len(it) == 5 and all(isinstance(x, dict) and isinstance(x.get('t'), str) and x['t'].strip() and isinstance(x.get('ok'), bool) for x in it)
     o = m.get('opts')
     if not isinstance(o, list) or len(o) != 5: return False
     if not all(isinstance(x, dict) and isinstance(x.get('t'), str) and x['t'].strip() for x in o): return False
@@ -53,8 +60,9 @@ for f in sorted(gen.glob('*.json')):
             dup += 1
             continue
         ids.add(i); stems.add(key)
-        item = {**m, 'id': i, 'exam': ['MRCP1'], 'system': subject(m, f.stem),
-                'opts': [{**o, 'ok': o.get('ok') is True} for o in m['opts']]}
+        item = {**m, 'id': i, 'exam': ['MRCP1'], 'system': subject(m, f.stem), 'tags': ['Initially Generated']}
+        if m['type'] == 'SBA': item['opts'] = [{**o, 'ok': o.get('ok') is True} for o in m['opts']]
+        if not item.get('img'): item.pop('img', None)
         for k in ('du', 'src', 'topic'): item.pop(k, None)
         item['check'] = bool(m.get('check'))
         if not item['check']: del item['check']

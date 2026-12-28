@@ -1,0 +1,784 @@
+[
+ {
+  "id": "mrcp1g-clinical-physiology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A 67-year-old man with a 50 pack-year smoking history has breathlessness. Spirometry: FEV1 1.1 L (38% predicted), FVC 2.9 L (82% predicted), FEV1/FVC 0.38; no significant reversibility. TLC 128% predicted, RV 190% predicted, TLCO 41% predicted. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Chronic asthma",
+    "ok": false,
+    "why": "Asthma usually shows reversibility and a normal or raised TLCO."
+   },
+   {
+    "t": "Emphysema",
+    "ok": true,
+    "why": "Obstruction with hyperinflation, gas trapping (high RV) and low TLCO from alveolar-capillary destruction."
+   },
+   {
+    "t": "Idiopathic pulmonary fibrosis",
+    "ok": false,
+    "why": "Restrictive: FEV1/FVC normal/high, TLC reduced."
+   },
+   {
+    "t": "Pulmonary haemorrhage",
+    "ok": false,
+    "why": "Alveolar blood increases TLCO."
+   },
+   {
+    "t": "Neuromuscular weakness",
+    "ok": false,
+    "why": "Restrictive with low TLC, preserved KCO."
+   }
+  ],
+  "flip": "Obstruction + high RV/TLC + low TLCO = emphysema.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 72-year-old woman with COPD is drowsy after receiving high-flow oxygen in the ambulance. ABG on 15 L/min oxygen: pH 7.24, PaCO2 9.8 kPa, PaO2 21.0 kPa, bicarbonate 31 mmol/L, base excess +5. What is the acid-base disturbance?",
+  "opts": [
+   {
+    "t": "Acute respiratory acidosis without compensation",
+    "ok": false,
+    "why": "Raised bicarbonate and BE indicate prior renal compensation."
+   },
+   {
+    "t": "Acute-on-chronic respiratory acidosis",
+    "ok": true,
+    "why": "Low pH with high PaCO2 and raised HCO3- (chronic retention) worsened acutely by oxygen-induced hypoventilation/V/Q change."
+   },
+   {
+    "t": "Metabolic alkalosis with respiratory compensation",
+    "ok": false,
+    "why": "pH is acidaemic, so primary process is acidosis."
+   },
+   {
+    "t": "Mixed respiratory and metabolic acidosis",
+    "ok": false,
+    "why": "Bicarbonate is high, not low."
+   },
+   {
+    "t": "Fully compensated respiratory acidosis",
+    "ok": false,
+    "why": "pH is abnormal, so not fully compensated."
+   }
+  ],
+  "flip": "High CO2 + high HCO3- + low pH = acute-on-chronic type 2 respiratory failure; target SpO2 88-92%.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "During right heart catheterisation in a 58-year-old woman with exertional breathlessness, these pressures are recorded: right atrium mean 6 mmHg, right ventricle 50/7 mmHg, pulmonary artery 50/22 mmHg (mean 32), pulmonary artery wedge pressure 24 mmHg. Cardiac output is normal. Which is the most likely cause?",
+  "opts": [
+   {
+    "t": "Chronic thromboembolic pulmonary hypertension",
+    "ok": false,
+    "why": "Pre-capillary: wedge would be 15 mmHg or less."
+   },
+   {
+    "t": "Idiopathic pulmonary arterial hypertension",
+    "ok": false,
+    "why": "Pre-capillary: wedge normal."
+   },
+   {
+    "t": "Left-sided heart disease (eg mitral stenosis or HFpEF)",
+    "ok": true,
+    "why": "Raised mean PA pressure with wedge >15 mmHg indicates post-capillary pulmonary hypertension."
+   },
+   {
+    "t": "Constrictive pericarditis",
+    "ok": false,
+    "why": "Would show equalised diastolic pressures and a raised RA pressure."
+   },
+   {
+    "t": "Atrial septal defect",
+    "ok": false,
+    "why": "Usually raised cardiac output/step-up in saturation and normal wedge."
+   }
+  ],
+  "flip": "PH with PAWP >15 mmHg = post-capillary (left heart) cause.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A 34-year-old woman has a severe diarrhoeal illness. Results: Na+ 138 mmol/L, K+ 2.9 mmol/L, Cl- 114 mmol/L, bicarbonate 13 mmol/L. ABG: pH 7.27, PaCO2 3.4 kPa. What is the best interpretation?",
+  "opts": [
+   {
+    "t": "Raised anion gap metabolic acidosis",
+    "ok": false,
+    "why": "Anion gap = 138 - (114 + 13) = 11, normal."
+   },
+   {
+    "t": "Normal anion gap (hyperchloraemic) metabolic acidosis",
+    "ok": true,
+    "why": "Bicarbonate loss in stool with chloride retention; normal anion gap and appropriate respiratory compensation."
+   },
+   {
+    "t": "Primary respiratory alkalosis",
+    "ok": false,
+    "why": "pH is acidaemic; low PaCO2 is compensatory."
+   },
+   {
+    "t": "Mixed metabolic acidosis and metabolic alkalosis",
+    "ok": false,
+    "why": "Anion gap and bicarbonate change do not suggest this."
+   },
+   {
+    "t": "Respiratory acidosis with renal compensation",
+    "ok": false,
+    "why": "PaCO2 is low, not high."
+   }
+  ],
+  "flip": "Diarrhoea causes a normal anion gap metabolic acidosis with hypokalaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A 45-year-old woman has progressive breathlessness. Spirometry: FEV1 1.8 L (62% predicted), FVC 2.0 L (58% predicted), FEV1/FVC 0.90. TLC 60% predicted, TLCO 40% predicted, KCO 65% predicted. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Idiopathic pulmonary fibrosis",
+    "ok": true,
+    "why": "Restrictive spirometry with low TLC and reduced TLCO and KCO from interstitial thickening."
+   },
+   {
+    "t": "Kyphoscoliosis",
+    "ok": false,
+    "why": "Extrapulmonary restriction: KCO normal or raised."
+   },
+   {
+    "t": "Myasthenia gravis",
+    "ok": false,
+    "why": "Neuromuscular restriction: KCO preserved or raised."
+   },
+   {
+    "t": "COPD",
+    "ok": false,
+    "why": "FEV1/FVC would be below 0.7."
+   },
+   {
+    "t": "Obesity",
+    "ok": false,
+    "why": "Extrapulmonary: KCO normal or high."
+   }
+  ],
+  "flip": "Restriction with low KCO = parenchymal (interstitial) disease; high KCO = extrapulmonary.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "A 70-year-old man has a 12-lead ECG while on treatment for heart failure. It shows sinus rhythm, small or flattened T waves, ST depression, prominent U waves and an apparently prolonged QT (QU) interval. Which electrolyte abnormality is most likely?",
+  "opts": [
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Causes tall tented T waves, wide QRS and loss of P waves."
+   },
+   {
+    "t": "Hypokalaemia",
+    "ok": true,
+    "why": "Flat T waves, ST depression and prominent U waves are classic."
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Shortens the QT interval."
+   },
+   {
+    "t": "Hypomagnesaemia alone",
+    "ok": false,
+    "why": "May accompany hypokalaemia but U waves point to low potassium."
+   },
+   {
+    "t": "Hyponatraemia",
+    "ok": false,
+    "why": "No characteristic ECG changes."
+   }
+  ],
+  "flip": "U waves + flat T = hypokalaemia (eg loop/thiazide diuretics).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 28-year-old woman has an anxiety attack with tingling in her fingers. ABG on air: pH 7.53, PaCO2 3.1 kPa, PaO2 13.6 kPa, bicarbonate 23 mmol/L. Why does she have perioral and digital paraesthesia?",
+  "opts": [
+   {
+    "t": "Hypokalaemia from renal potassium loss",
+    "ok": false,
+    "why": "Too acute to cause significant renal K+ loss."
+   },
+   {
+    "t": "Increased albumin binding of calcium lowering ionised calcium",
+    "ok": true,
+    "why": "Alkalaemia increases protein binding of Ca2+, reducing ionised calcium and causing neuromuscular excitability."
+   },
+   {
+    "t": "Hypoxaemia of peripheral nerves",
+    "ok": false,
+    "why": "PaO2 is normal."
+   },
+   {
+    "t": "Raised total serum calcium",
+    "ok": false,
+    "why": "Total calcium is unchanged; ionised fraction falls."
+   },
+   {
+    "t": "Hypermagnesaemia",
+    "ok": false,
+    "why": "Not caused by hyperventilation."
+   }
+  ],
+  "flip": "Acute respiratory alkalosis lowers ionised Ca2+ (total unchanged).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Coagulation Cascade",
+  "stem": "A 30-year-old man has recurrent haemarthroses. Results: platelets 250 x10^9/L, PT 12 s (11-14), APTT 62 s (25-35), fibrinogen normal. A 50:50 mix with normal plasma corrects the APTT. Bleeding time is normal. Which factor is most likely deficient?",
+  "opts": [
+   {
+    "t": "Factor VII",
+    "ok": false,
+    "why": "Prolongs PT, not APTT."
+   },
+   {
+    "t": "Factor VIII",
+    "ok": true,
+    "why": "Isolated prolonged APTT correcting with mixing and haemarthroses: haemophilia A."
+   },
+   {
+    "t": "Factor XII",
+    "ok": false,
+    "why": "Prolongs APTT but does not cause bleeding."
+   },
+   {
+    "t": "Factor XIII",
+    "ok": false,
+    "why": "Normal PT and APTT; delayed bleeding."
+   },
+   {
+    "t": "Von Willebrand factor",
+    "ok": false,
+    "why": "Usually mucosal bleeding with prolonged bleeding time; haemarthroses suggest haemophilia."
+   }
+  ],
+  "flip": "Isolated long APTT that corrects + haemarthroses = factor VIII/IX deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "A 64-year-old man has the following data: heart rate 100/min, stroke volume 50 mL, mean arterial pressure 70 mmHg, central venous pressure 10 mmHg. What is his systemic vascular resistance?",
+  "opts": [
+   {
+    "t": "480 dyn.s/cm5",
+    "ok": false,
+    "why": "Uses MAP alone incorrectly scaled."
+   },
+   {
+    "t": "960 dyn.s/cm5",
+    "ok": true,
+    "why": "CO = 5 L/min; SVR = 80 x (70-10)/5 = 960 dyn.s/cm5."
+   },
+   {
+    "t": "1120 dyn.s/cm5",
+    "ok": false,
+    "why": "Ignores CVP: 80 x 70/5."
+   },
+   {
+    "t": "12 dyn.s/cm5",
+    "ok": false,
+    "why": "This is Wood units (60/5) without conversion."
+   },
+   {
+    "t": "1440 dyn.s/cm5",
+    "ok": false,
+    "why": "Arithmetic error."
+   }
+  ],
+  "flip": "SVR = 80 x (MAP - CVP)/CO; CO = HR x SV.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 40-year-old man breathing room air (FiO2 0.21) at sea level has an ABG: PaO2 8.0 kPa, PaCO2 5.0 kPa. Assume atmospheric pressure 101 kPa, water vapour 6.3 kPa and respiratory quotient 0.8. What is the approximate alveolar-arterial (A-a) oxygen gradient?",
+  "opts": [
+   {
+    "t": "1.6 kPa",
+    "ok": false,
+    "why": "Underestimates PAO2."
+   },
+   {
+    "t": "5.6 kPa",
+    "ok": true,
+    "why": "PAO2 = 0.21 x (101-6.3) - 5.0/0.8 = 19.9 - 6.25 = 13.6; A-a = 13.6 - 8.0 = 5.6 kPa (raised)."
+   },
+   {
+    "t": "8.0 kPa",
+    "ok": false,
+    "why": "This is the PaO2."
+   },
+   {
+    "t": "11.9 kPa",
+    "ok": false,
+    "why": "Omits the PaCO2/RQ term."
+   },
+   {
+    "t": "0.5 kPa",
+    "ok": false,
+    "why": "Far too small."
+   }
+  ],
+  "flip": "A-a gradient >2 kPa (young) indicates V/Q mismatch, shunt or diffusion defect.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "The diagram shown illustrates nephron transport and diuretic sites. A 75-year-old woman with recurrent calcium kidney stones and hypertension needs a diuretic. Which site of action is most appropriate to reduce urinary calcium excretion?",
+  "img": "./packs/notes/pashtaste1/img/clinical-physiology/image6.webp",
+  "opts": [
+   {
+    "t": "Site 1 - Na-K-2Cl co-transporter in the thick ascending limb",
+    "ok": false,
+    "why": "Loop diuretics increase urinary calcium loss."
+   },
+   {
+    "t": "Site 2 - NaCl co-transporter in the distal convoluted tubule",
+    "ok": true,
+    "why": "Thiazides enhance distal calcium reabsorption, reducing hypercalciuria."
+   },
+   {
+    "t": "Site 3 - aldosterone-sensitive sodium channel/receptor in the collecting duct",
+    "ok": false,
+    "why": "Spironolactone has little effect on calcium excretion."
+   },
+   {
+    "t": "Proximal tubule Na-H antiporter (carbonic anhydrase dependent)",
+    "ok": false,
+    "why": "Acetazolamide raises urine pH and can promote calcium phosphate stones."
+   },
+   {
+    "t": "ADH-sensitive water channels of the collecting duct",
+    "ok": false,
+    "why": "Not a diuretic target that reduces calciuria."
+   }
+  ],
+  "flip": "Thiazides (DCT NaCl co-transporter) reduce urinary calcium; loops increase it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "The diagram shown depicts the pulmonary and systemic circulations. Blood draining the stomach and intestines reaches the liver via the hepatic portal vein. Which statement about hepatic blood supply is correct?",
+  "img": "./packs/notes/pashtaste1/img/clinical-physiology/image2.webp",
+  "opts": [
+   {
+    "t": "The hepatic artery supplies about three-quarters of hepatic blood flow",
+    "ok": false,
+    "why": "The portal vein provides roughly 75% of flow; the hepatic artery about 25%."
+   },
+   {
+    "t": "The portal vein provides about 75% of hepatic blood flow but the hepatic artery supplies about half the oxygen",
+    "ok": true,
+    "why": "Portal blood is partly deoxygenated, so the hepatic artery contributes about half the oxygen despite 25% of flow."
+   },
+   {
+    "t": "Hepatic venous blood drains directly into the portal vein",
+    "ok": false,
+    "why": "Hepatic veins drain into the inferior vena cava."
+   },
+   {
+    "t": "Portal venous blood is fully oxygenated",
+    "ok": false,
+    "why": "It has already passed through gut capillaries."
+   },
+   {
+    "t": "The liver receives about 5% of cardiac output",
+    "ok": false,
+    "why": "It receives about 25% of cardiac output."
+   }
+  ],
+  "flip": "Liver: ~25% of cardiac output; portal 75% flow, hepatic artery ~50% of O2.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A 22-year-old man has a stab wound to the chest. Pulse oximetry on 15 L/min via non-rebreather mask is 84%; chest X-ray shows complete white-out of the left hemithorax due to a large haemothorax with collapse of the left lung. Why does his oxygen saturation fail to improve with high-flow oxygen?",
+  "opts": [
+   {
+    "t": "Increased dead space ventilation",
+    "ok": false,
+    "why": "Dead space raises PaCO2 and responds to oxygen."
+   },
+   {
+    "t": "Right-to-left intrapulmonary shunt",
+    "ok": true,
+    "why": "Perfused but unventilated lung (V/Q = 0) does not respond to increased FiO2."
+   },
+   {
+    "t": "Diffusion impairment",
+    "ok": false,
+    "why": "Diffusion defects correct with supplemental oxygen."
+   },
+   {
+    "t": "Hypoventilation",
+    "ok": false,
+    "why": "Corrects with oxygen and causes hypercapnia."
+   },
+   {
+    "t": "Low inspired oxygen tension",
+    "ok": false,
+    "why": "FiO2 is high."
+   }
+  ],
+  "flip": "Shunt is the cause of hypoxaemia that is refractory to oxygen.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A 54-year-old woman has stridor and exertional breathlessness after prolonged intubation. Flow-volume loop shows flattening of both the inspiratory and expiratory limbs; FEV1/FVC 0.62; FEV1 (mL)/PEFR (L/min) ratio 12. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Fixed upper airway obstruction (tracheal stenosis)",
+    "ok": true,
+    "why": "Flattening of both limbs indicates fixed obstruction; high FEV1/PEF ratio supports large airway lesion."
+   },
+   {
+    "t": "Variable extrathoracic obstruction (vocal cord palsy)",
+    "ok": false,
+    "why": "Flattens the inspiratory limb only."
+   },
+   {
+    "t": "Variable intrathoracic obstruction",
+    "ok": false,
+    "why": "Flattens the expiratory limb only."
+   },
+   {
+    "t": "COPD",
+    "ok": false,
+    "why": "Shows scooped (concave) expiratory limb, normal inspiratory limb."
+   },
+   {
+    "t": "Pulmonary fibrosis",
+    "ok": false,
+    "why": "Small loop with preserved shape, high FEV1/FVC."
+   }
+  ],
+  "flip": "Both limbs flattened = fixed central airway obstruction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 35-year-old man is brought in after ingesting antifreeze. ABG: pH 7.12, PaCO2 2.6 kPa, bicarbonate 6 mmol/L. Na+ 140, Cl- 100 mmol/L. Measured osmolality 330 mOsm/kg; calculated osmolality 290 mOsm/kg. Which is the best interpretation?",
+  "opts": [
+   {
+    "t": "Normal anion gap acidosis without osmolar gap",
+    "ok": false,
+    "why": "Anion gap is 34 and osmolar gap 40."
+   },
+   {
+    "t": "Raised anion gap acidosis with raised osmolar gap",
+    "ok": true,
+    "why": "AG = 140-(100+6) = 34; osmolar gap 40 suggests a toxic alcohol (ethylene glycol)."
+   },
+   {
+    "t": "Respiratory acidosis",
+    "ok": false,
+    "why": "PaCO2 is low (compensation)."
+   },
+   {
+    "t": "Lactic acidosis from hypoperfusion alone",
+    "ok": false,
+    "why": "Would not explain a large osmolar gap."
+   },
+   {
+    "t": "Diabetic ketoacidosis with hyperosmolality",
+    "ok": false,
+    "why": "History and osmolar gap point to toxic alcohol."
+   }
+  ],
+  "flip": "Raised AG + osmolar gap = methanol/ethylene glycol; treat with fomepizole.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "A 66-year-old man has a jugular venous pressure waveform examined at the bedside. The a wave is absent and there are irregular, chaotic fluctuations; the radial pulse is irregularly irregular. Which rhythm is most likely?",
+  "opts": [
+   {
+    "t": "Complete heart block",
+    "ok": false,
+    "why": "Produces intermittent cannon a waves."
+   },
+   {
+    "t": "Atrial fibrillation",
+    "ok": true,
+    "why": "No coordinated atrial contraction, so no a wave; irregularly irregular pulse."
+   },
+   {
+    "t": "Sinus tachycardia",
+    "ok": false,
+    "why": "a wave preserved."
+   },
+   {
+    "t": "First-degree heart block",
+    "ok": false,
+    "why": "a wave preserved; pulse regular."
+   },
+   {
+    "t": "Atrial flutter with fixed 2:1 block",
+    "ok": false,
+    "why": "Pulse regular; flutter waves may be seen."
+   }
+  ],
+  "flip": "Absent a wave = atrial fibrillation; cannon a waves = AV dissociation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Pulmonary Haemorrhage",
+  "stem": "A 24-year-old man has haemoptysis and acute kidney injury. Chest X-ray shows bilateral alveolar shadowing. Spirometry is restrictive. Which pulmonary function result best supports active diffuse alveolar haemorrhage?",
+  "opts": [
+   {
+    "t": "Reduced TLCO",
+    "ok": false,
+    "why": "Fibrosis or emphysema; haemorrhage raises it."
+   },
+   {
+    "t": "Raised KCO (transfer coefficient)",
+    "ok": true,
+    "why": "Haemoglobin in alveoli binds CO, increasing measured transfer."
+   },
+   {
+    "t": "Reduced FEV1/FVC ratio",
+    "ok": false,
+    "why": "Obstruction is not a feature."
+   },
+   {
+    "t": "Raised residual volume",
+    "ok": false,
+    "why": "Gas trapping is seen in obstructive disease."
+   },
+   {
+    "t": "Normal flow-volume loop with low KCO",
+    "ok": false,
+    "why": "Low KCO argues against haemorrhage."
+   }
+  ],
+  "flip": "Raised KCO/TLCO in alveolar shadowing suggests pulmonary haemorrhage (eg anti-GBM disease).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "A 72-year-old woman has syncope on exertion. Cardiac catheterisation shows left ventricular pressure 210/14 mmHg and aortic pressure 120/70 mmHg simultaneously. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Severe aortic stenosis",
+    "ok": true,
+    "why": "Peak-to-peak LV-aortic systolic gradient of 90 mmHg indicates severe AS."
+   },
+   {
+    "t": "Mitral regurgitation",
+    "ok": false,
+    "why": "No systolic LV-aortic gradient."
+   },
+   {
+    "t": "Aortic regurgitation",
+    "ok": false,
+    "why": "Wide aortic pulse pressure, no systolic gradient."
+   },
+   {
+    "t": "Mitral stenosis",
+    "ok": false,
+    "why": "Gradient between left atrium and LV in diastole."
+   },
+   {
+    "t": "Hypertrophic cardiomyopathy at rest with no outflow obstruction",
+    "ok": false,
+    "why": "Without obstruction there is no gradient."
+   }
+  ],
+  "flip": "Systolic LV-aortic gradient = aortic (or LVOT) obstruction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Coagulation Cascade",
+  "stem": "A 70-year-old woman on warfarin has INR 8.5 with no bleeding. Which coagulation factors are depleted by warfarin, causing the prolonged prothrombin time?",
+  "opts": [
+   {
+    "t": "Factors II, VII, IX and X",
+    "ok": true,
+    "why": "Vitamin K-dependent factors (plus proteins C and S); factor VII has the shortest half-life, so PT rises first."
+   },
+   {
+    "t": "Factors V and VIII",
+    "ok": false,
+    "why": "Not vitamin K dependent."
+   },
+   {
+    "t": "Factor XIII and fibrinogen",
+    "ok": false,
+    "why": "Not affected by warfarin."
+   },
+   {
+    "t": "Antithrombin and factor Xa",
+    "ok": false,
+    "why": "Heparins potentiate antithrombin."
+   },
+   {
+    "t": "Factors XI and XII",
+    "ok": false,
+    "why": "Contact factors are not vitamin K dependent."
+   }
+  ],
+  "flip": "Warfarin: II, VII, IX, X, protein C, S; give oral vitamin K if INR >8 without bleeding.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 60-year-old man with sepsis has these results: pH 7.32, PaCO2 3.0 kPa, bicarbonate 11 mmol/L, lactate 6 mmol/L. Using Winter's formula, expected PaCO2 = (1.5 x HCO3- + 8) mmHg +/- 2, converted to kPa. What is the respiratory status?",
+  "opts": [
+   {
+    "t": "Appropriate respiratory compensation",
+    "ok": true,
+    "why": "Expected PaCO2 = 1.5x11+8 = 24.5 mmHg (about 3.3 kPa, range 3.0-3.5); measured 3.0 kPa is appropriate."
+   },
+   {
+    "t": "Coexisting respiratory acidosis",
+    "ok": false,
+    "why": "Would require PaCO2 above the expected range."
+   },
+   {
+    "t": "Coexisting primary respiratory alkalosis",
+    "ok": false,
+    "why": "PaCO2 is within the expected range."
+   },
+   {
+    "t": "Compensated metabolic alkalosis",
+    "ok": false,
+    "why": "pH and bicarbonate are low."
+   },
+   {
+    "t": "Respiratory compensation is excessive and therefore indicates salicylate toxicity",
+    "ok": false,
+    "why": "PaCO2 lies within the predicted range."
+   }
+  ],
+  "flip": "Winter's formula checks whether respiratory compensation is appropriate in metabolic acidosis.",
+  "check": true
+ }
+]

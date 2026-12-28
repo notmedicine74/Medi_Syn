@@ -18,7 +18,7 @@ export interface NoteSec { h: string; md: string; src?: string }
 export interface MarkPoint { t: string; m: number; must?: boolean }
 export interface Saq { id: string; past?: number; q: string; marks: number; points: MarkPoint[]; model?: string }
 export interface Mcq {
-  id: string; type: 'SBA' | 'MTF'; exam?: string[]; stem: string; check?: boolean
+  id: string; type: 'SBA' | 'MTF' | 'SAQ'; exam?: string[]; stem: string; check?: boolean; img?: string; tags?: string[]; answer?: string; points?: string[]
   opts?: { t: string; ok: boolean; why?: string }[]; items?: { t: string; ok: boolean; why?: string }[]; flip?: string
 }
 export interface VivaNode { id: string; lvl: number; q: string; pts: { t: string; must?: boolean }[]; if_missed?: string }

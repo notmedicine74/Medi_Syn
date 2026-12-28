@@ -1,0 +1,620 @@
+[
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Warfarin",
+  "stem": "Regarding warfarin:",
+  "items": [
+   {
+    "t": "It inhibits vitamin K epoxide reductase.",
+    "ok": true,
+    "why": "Blocks VKORC1, preventing recycling of vitamin K needed for gamma-carboxylation."
+   },
+   {
+    "t": "Factor II has the shortest half-life of the vitamin K-dependent clotting factors.",
+    "ok": false,
+    "why": "Factor VII has the shortest half-life; factor II the longest."
+   },
+   {
+    "t": "Clarithromycin is likely to increase the INR.",
+    "ok": true,
+    "why": "CYP inhibition reduces warfarin metabolism."
+   },
+   {
+    "t": "Proteins C and S are vitamin K-dependent.",
+    "ok": true,
+    "why": "Their early fall explains the initial prothrombotic state and warfarin skin necrosis."
+   },
+   {
+    "t": "Rifampicin increases the anticoagulant effect of warfarin.",
+    "ok": false,
+    "why": "Rifampicin is a CYP inducer and lowers the INR."
+   }
+  ],
+  "flip": "Warfarin blocks VKOR; CYP inhibitors raise INR, inducers lower it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Carbon Monoxide Poisoning",
+  "stem": "Regarding carbon monoxide poisoning:",
+  "items": [
+   {
+    "t": "Pulse oximetry reliably detects carboxyhaemoglobin.",
+    "ok": false,
+    "why": "Standard oximeters read COHb as oxyhaemoglobin, so SpO2 is falsely normal."
+   },
+   {
+    "t": "Carbon monoxide shifts the oxygen dissociation curve to the left.",
+    "ok": true,
+    "why": "Reduces oxygen release to tissues."
+   },
+   {
+    "t": "Headache is the most common presenting symptom.",
+    "ok": true,
+    "why": "Headache is the commonest feature."
+   },
+   {
+    "t": "High-flow 100% oxygen shortens the half-life of carboxyhaemoglobin.",
+    "ok": true,
+    "why": "Half-life falls from ~4-5 h on air to ~1 h on 100% oxygen."
+   },
+   {
+    "t": "The PaO2 on arterial blood gas is typically markedly reduced.",
+    "ok": false,
+    "why": "PaO2 reflects dissolved oxygen and is usually normal."
+   }
+  ],
+  "flip": "CO: normal PaO2 and SpO2 – measure COHb on co-oximetry.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Beta-Blocker Overdose",
+  "stem": "Regarding beta-blocker overdose:",
+  "items": [
+   {
+    "t": "Bradycardia and hypotension are typical features.",
+    "ok": true,
+    "why": "Due to beta-1 blockade."
+   },
+   {
+    "t": "Glucagon may be used because it raises intracellular cAMP independently of beta-receptors.",
+    "ok": true,
+    "why": "Glucagon receptor activates adenylate cyclase directly."
+   },
+   {
+    "t": "Atropine is first-line for symptomatic bradycardia.",
+    "ok": true,
+    "why": "Atropine is used first for bradycardia."
+   },
+   {
+    "t": "Propranolol overdose may cause seizures owing to its lipid solubility.",
+    "ok": true,
+    "why": "Lipophilic and membrane-stabilising, it crosses the blood-brain barrier."
+   },
+   {
+    "t": "Sotalol overdose characteristically shortens the QT interval.",
+    "ok": false,
+    "why": "Sotalol has class III activity and prolongs QT, risking torsades."
+   }
+  ],
+  "flip": "Beta-blocker overdose: atropine, then glucagon/high-dose insulin; sotalol prolongs QT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Benzodiazepine Overdose",
+  "stem": "Regarding benzodiazepines and their overdose:",
+  "items": [
+   {
+    "t": "Benzodiazepines increase the frequency of GABA-A chloride channel opening.",
+    "ok": true,
+    "why": "Barbiturates increase duration; benzodiazepines frequency."
+   },
+   {
+    "t": "Flumazenil is a competitive antagonist at the benzodiazepine site.",
+    "ok": true,
+    "why": "It competitively reverses benzodiazepine binding."
+   },
+   {
+    "t": "Flumazenil should be given routinely to all patients with mixed overdose.",
+    "ok": false,
+    "why": "It can precipitate seizures, especially with tricyclics or chronic benzodiazepine use."
+   },
+   {
+    "t": "Isolated benzodiazepine overdose is commonly fatal.",
+    "ok": false,
+    "why": "Isolated overdose rarely kills; risk rises with alcohol/opioids."
+   },
+   {
+    "t": "Respiratory depression is potentiated by co-ingested alcohol.",
+    "ok": true,
+    "why": "Additive CNS depression."
+   }
+  ],
+  "flip": "Flumazenil is not routine – seizure risk in mixed/TCA overdose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Tumour Lysis Syndrome",
+  "stem": "Regarding tumour lysis syndrome:",
+  "items": [
+   {
+    "t": "Hypocalcaemia is a recognised feature.",
+    "ok": true,
+    "why": "Phosphate binds calcium."
+   },
+   {
+    "t": "Hypokalaemia is characteristic.",
+    "ok": false,
+    "why": "Cell lysis causes hyperkalaemia."
+   },
+   {
+    "t": "Rasburicase converts uric acid to allantoin.",
+    "ok": true,
+    "why": "Recombinant urate oxidase."
+   },
+   {
+    "t": "Rasburicase is contraindicated in G6PD deficiency.",
+    "ok": true,
+    "why": "Hydrogen peroxide by-product causes haemolysis."
+   },
+   {
+    "t": "Allopurinol works by increasing renal excretion of uric acid.",
+    "ok": false,
+    "why": "It is a xanthine oxidase inhibitor reducing urate production."
+   }
+  ],
+  "flip": "TLS: high K, PO4, urate; low Ca. Rasburicase – avoid in G6PD deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Wernickes Encephalopathy",
+  "stem": "Regarding Wernicke's encephalopathy:",
+  "items": [
+   {
+    "t": "It is caused by thiamine (vitamin B1) deficiency.",
+    "ok": true,
+    "why": "Thiamine is a cofactor for pyruvate dehydrogenase and transketolase."
+   },
+   {
+    "t": "The full classic triad is present in most patients.",
+    "ok": false,
+    "why": "Only a minority have confusion, ophthalmoplegia and ataxia together."
+   },
+   {
+    "t": "Parenteral thiamine should be given before intravenous glucose where possible.",
+    "ok": true,
+    "why": "Glucose without thiamine may precipitate or worsen it."
+   },
+   {
+    "t": "Nystagmus is a recognised eye sign.",
+    "ok": true,
+    "why": "Nystagmus and ophthalmoplegia (often lateral rectus palsy) occur."
+   },
+   {
+    "t": "Untreated, it may progress to Korsakoff syndrome with confabulation.",
+    "ok": true,
+    "why": "Korsakoff: anterograde amnesia with confabulation."
+   }
+  ],
+  "flip": "Suspect Wernicke – give IV Pabrinex before glucose; triad often incomplete.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Anti-Emetics",
+  "stem": "Regarding anti-emetic drugs:",
+  "items": [
+   {
+    "t": "Ondansetron is a 5-HT3 receptor antagonist.",
+    "ok": true,
+    "why": "Acts on 5-HT3 receptors in the CTZ and gut."
+   },
+   {
+    "t": "Ondansetron may prolong the QT interval.",
+    "ok": true,
+    "why": "Recognised dose-related QT prolongation."
+   },
+   {
+    "t": "Metoclopramide is safe first-line in Parkinson's disease.",
+    "ok": false,
+    "why": "Dopamine antagonism worsens parkinsonism; domperidone preferred."
+   },
+   {
+    "t": "Cyclizine is an H1 antihistamine.",
+    "ok": true,
+    "why": "Antihistamine with antimuscarinic effects."
+   },
+   {
+    "t": "Aprepitant acts as an NK1 receptor antagonist.",
+    "ok": true,
+    "why": "Blocks substance P at NK1 receptors; used in chemotherapy-induced vomiting."
+   }
+  ],
+  "flip": "Avoid metoclopramide in Parkinson's; ondansetron prolongs QT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Antibiotics including Mode of Action",
+  "stem": "Regarding antibiotic mechanisms of action:",
+  "items": [
+   {
+    "t": "Vancomycin inhibits cell wall synthesis by binding D-Ala-D-Ala.",
+    "ok": true,
+    "why": "Prevents peptidoglycan cross-linking."
+   },
+   {
+    "t": "Macrolides act on the 30S ribosomal subunit.",
+    "ok": false,
+    "why": "Macrolides bind the 50S subunit."
+   },
+   {
+    "t": "Ciprofloxacin inhibits DNA gyrase.",
+    "ok": true,
+    "why": "Quinolones inhibit topoisomerase II/IV."
+   },
+   {
+    "t": "Trimethoprim inhibits dihydrofolate reductase.",
+    "ok": true,
+    "why": "Blocks bacterial folate synthesis."
+   },
+   {
+    "t": "Rifampicin inhibits DNA-dependent RNA polymerase.",
+    "ok": true,
+    "why": "Blocks bacterial transcription."
+   }
+  ],
+  "flip": "Macrolides and chloramphenicol: 50S; aminoglycosides and tetracyclines: 30S.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Approaching Acid Base Disorders",
+  "stem": "Regarding the anion gap:",
+  "items": [
+   {
+    "t": "It is calculated as (Na+ + K+) − (Cl− + HCO3−).",
+    "ok": true,
+    "why": "Standard calculation (some omit K+)."
+   },
+   {
+    "t": "Diabetic ketoacidosis causes a raised anion gap acidosis.",
+    "ok": true,
+    "why": "Unmeasured ketoacids."
+   },
+   {
+    "t": "Diarrhoea typically causes a raised anion gap acidosis.",
+    "ok": false,
+    "why": "Bicarbonate loss gives a normal anion gap (hyperchloraemic) acidosis."
+   },
+   {
+    "t": "Renal tubular acidosis causes a normal anion gap acidosis.",
+    "ok": true,
+    "why": "Hyperchloraemic acidosis."
+   },
+   {
+    "t": "Methanol poisoning causes a raised anion gap acidosis.",
+    "ok": true,
+    "why": "Formic acid accumulation."
+   }
+  ],
+  "flip": "Normal gap: GI or renal bicarbonate loss; raised gap: MUDPILES.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "C.difficile and Pseudomembranous Colitis",
+  "stem": "Regarding Clostridioides difficile infection:",
+  "items": [
+   {
+    "t": "Oral vancomycin is a first-line treatment for a first episode.",
+    "ok": true,
+    "why": "NICE recommends oral vancomycin first-line."
+   },
+   {
+    "t": "Intravenous vancomycin is effective for colitis.",
+    "ok": false,
+    "why": "IV vancomycin does not reach the colonic lumen."
+   },
+   {
+    "t": "Proton pump inhibitors are a risk factor.",
+    "ok": true,
+    "why": "Reduced gastric acid increases risk."
+   },
+   {
+    "t": "Alcohol hand gel reliably kills C. difficile spores.",
+    "ok": false,
+    "why": "Spores resist alcohol; soap and water are needed."
+   },
+   {
+    "t": "A raised white cell count is a marker of severity.",
+    "ok": true,
+    "why": "WCC >15 x10^9/L indicates severe disease."
+   }
+  ],
+  "flip": "C. diff: oral vancomycin first-line; wash hands with soap and water.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Thyrotoxicosis",
+  "stem": "Regarding antithyroid drugs:",
+  "items": [
+   {
+    "t": "Carbimazole inhibits thyroid peroxidase.",
+    "ok": true,
+    "why": "Blocks iodination and coupling."
+   },
+   {
+    "t": "Agranulocytosis is a recognised serious adverse effect of carbimazole.",
+    "ok": true,
+    "why": "Patients should report sore throat or fever."
+   },
+   {
+    "t": "Propylthiouracil is preferred in the first trimester of pregnancy.",
+    "ok": true,
+    "why": "Carbimazole is associated with embryopathy."
+   },
+   {
+    "t": "Propylthiouracil inhibits peripheral conversion of T4 to T3.",
+    "ok": true,
+    "why": "Inhibits deiodinase in addition to TPO."
+   },
+   {
+    "t": "Radioiodine is safe in pregnancy.",
+    "ok": false,
+    "why": "Contraindicated in pregnancy and breastfeeding."
+   }
+  ],
+  "flip": "PTU in first trimester; carbimazole risks agranulocytosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Adrenal Insufficiency",
+  "stem": "Regarding adrenal insufficiency and its treatment:",
+  "items": [
+   {
+    "t": "Hyperkalaemia occurs in primary adrenal insufficiency.",
+    "ok": true,
+    "why": "Aldosterone deficiency."
+   },
+   {
+    "t": "Fludrocortisone replaces mineralocorticoid activity.",
+    "ok": true,
+    "why": "Used in primary disease."
+   },
+   {
+    "t": "Glucocorticoid doses should be reduced during intercurrent febrile illness.",
+    "ok": false,
+    "why": "Sick day rules: double the dose."
+   },
+   {
+    "t": "Hyperpigmentation suggests a primary adrenal cause.",
+    "ok": true,
+    "why": "Raised ACTH/POMC stimulates melanocytes."
+   },
+   {
+    "t": "Intramuscular or intravenous hydrocortisone is the treatment of adrenal crisis.",
+    "ok": true,
+    "why": "Hydrocortisone 100 mg IV/IM plus fluids."
+   }
+  ],
+  "flip": "Addison's: sick day rules double hydrocortisone; crisis = 100 mg IV/IM.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Warfarin",
+  "stem": "A 72-year-old man on warfarin for atrial fibrillation presents with melaena and haemodynamic instability. INR is 7.8.\n1. What is the immediate reversal treatment?\n2. Name two drugs that commonly raise the INR.",
+  "answer": "- Stop warfarin\n- IV vitamin K (phytomenadione) 5–10 mg\n- Prothrombin complex concentrate (FFP if unavailable)\n- INR-raising drugs: clarithromycin/erythromycin, fluconazole, metronidazole, amiodarone, ciprofloxacin",
+  "points": [
+   "Stop warfarin",
+   "IV vitamin K",
+   "Prothrombin complex concentrate",
+   "Any two CYP inhibitors (e.g. macrolides, azoles, amiodarone, metronidazole)"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Carbon Monoxide Poisoning",
+  "stem": "A family of four present with headache and nausea in winter; symptoms improve when away from home. One has SpO2 99% on air.\n1. What is the likely diagnosis and how is it confirmed?\n2. Why is the SpO2 misleading?\n3. What is the initial treatment?",
+  "answer": "- Carbon monoxide poisoning\n- Confirm: carboxyhaemoglobin on co-oximetry (blood gas)\n- Oximeter cannot distinguish COHb from oxyhaemoglobin\n- High-flow 100% oxygen via non-rebreathe mask; consider hyperbaric oxygen in severe cases",
+  "points": [
+   "Carbon monoxide poisoning",
+   "COHb measurement on co-oximetry",
+   "Pulse oximetry falsely normal",
+   "High-flow 100% oxygen",
+   "Hyperbaric oxygen considered if severe/pregnant/neurological"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Tumour Lysis Syndrome",
+  "stem": "A 24-year-old man starts chemotherapy for Burkitt lymphoma. 48 hours later he has a rising creatinine.\n1. List the expected electrolyte abnormalities.\n2. What prophylaxis should have been given?",
+  "answer": "- Hyperkalaemia, hyperphosphataemia, hyperuricaemia, hypocalcaemia\n- Prophylaxis: IV hydration\n- Rasburicase (high risk) or allopurinol (lower risk)\n- Check G6PD before rasburicase",
+  "points": [
+   "Hyperkalaemia",
+   "Hyperphosphataemia and hypocalcaemia",
+   "Hyperuricaemia",
+   "IV fluids",
+   "Rasburicase (or allopurinol); avoid rasburicase in G6PD deficiency"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Beta-Blocker Overdose",
+  "stem": "A 45-year-old woman took 40 propranolol 40 mg tablets 2 hours ago. HR 38/min, BP 75/40 mmHg.\n1. Outline the management of her bradycardia and hypotension.\n2. Explain the mechanism by which glucagon helps.",
+  "answer": "- ABCDE, IV fluids, consider activated charcoal if within 1 hour\n- IV atropine for bradycardia\n- Glucagon IV bolus then infusion\n- High-dose insulin–euglycaemia therapy; inotropes; pacing if refractory\n- Glucagon activates adenylate cyclase via its own receptor, raising cAMP independent of beta-receptors",
+  "points": [
+   "Atropine",
+   "Glucagon",
+   "High-dose insulin euglycaemia therapy",
+   "Inotropes/cardiac pacing if refractory",
+   "Glucagon raises cAMP bypassing beta-receptor"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Wernickes Encephalopathy",
+  "stem": "A 50-year-old man with alcohol dependence is brought in confused and unsteady, with nystagmus.\n1. What is the most likely diagnosis?\n2. What is the immediate treatment and why must it precede glucose?",
+  "answer": "- Wernicke's encephalopathy (thiamine deficiency)\n- IV high-dose thiamine (Pabrinex) urgently\n- Glucose metabolism consumes thiamine; giving glucose first can precipitate/worsen it",
+  "points": [
+   "Wernicke's encephalopathy",
+   "Thiamine deficiency",
+   "IV Pabrinex",
+   "Thiamine before glucose",
+   "Risk of Korsakoff syndrome if untreated"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "C.difficile and Pseudomembranous Colitis",
+  "stem": "A 79-year-old woman on co-amoxiclav and omeprazole develops profuse diarrhoea. WCC 18 x10^9/L.\n1. What is the likely diagnosis and how is it confirmed?\n2. What is first-line treatment?\n3. Give two infection-control measures.",
+  "answer": "- C. difficile infection (severe: WCC >15)\n- Stool GDH antigen and toxin testing\n- Stop the causative antibiotic and review PPI\n- Oral vancomycin 125 mg QDS for 10 days\n- Side-room isolation; hand washing with soap and water; gloves/aprons",
+  "points": [
+   "C. difficile infection",
+   "Stool toxin testing",
+   "Stop antibiotic/PPI",
+   "Oral vancomycin",
+   "Isolation and soap-and-water hand hygiene"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Approaching Acid Base Disorders",
+  "stem": "A 30-year-old man is drowsy. ABG: pH 7.18, PaCO2 2.9 kPa, HCO3− 8 mmol/L. Na+ 140, K+ 4, Cl− 100 mmol/L.\n1. Describe the acid–base disturbance.\n2. Calculate the anion gap and give two causes.",
+  "answer": "- Metabolic acidosis with respiratory compensation\n- Anion gap = (140 + 4) − (100 + 8) = 36 mmol/L (raised)\n- Causes: DKA, lactic acidosis, methanol/ethylene glycol, salicylates, renal failure",
+  "points": [
+   "Metabolic acidosis",
+   "Respiratory compensation",
+   "Anion gap 36 (raised)",
+   "Two raised-gap causes"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Adrenal Insufficiency",
+  "stem": "A 34-year-old woman with known Addison's disease presents with vomiting, BP 80/50 mmHg, Na+ 124 and K+ 6.1 mmol/L.\n1. What is the diagnosis?\n2. Outline immediate management.\n3. What advice prevents recurrence?",
+  "answer": "- Adrenal crisis\n- Hydrocortisone 100 mg IV/IM immediately\n- IV 0.9% saline; monitor glucose and electrolytes\n- Sick day rules: double oral glucocorticoid in illness\n- Emergency IM hydrocortisone kit and steroid card/alert",
+  "points": [
+   "Adrenal crisis",
+   "Hydrocortisone 100 mg IV/IM",
+   "IV saline",
+   "Sick day rules",
+   "Emergency injection kit/steroid card"
+  ],
+  "check": false
+ }
+]

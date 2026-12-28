@@ -1,0 +1,370 @@
+[
+ {
+  "id": "mrcp1g-immunology-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Allograft Reactions (Including Histocompatibility)",
+  "stem": "Regarding renal allograft rejection:",
+  "items": [
+   {
+    "t": "Hyperacute rejection is mediated by pre-formed recipient antibodies against donor antigens.",
+    "ok": true,
+    "why": "Pre-formed anti-ABO or anti-HLA antibodies fix complement within minutes to hours."
+   },
+   {
+    "t": "Acute cellular rejection is principally mediated by T lymphocytes.",
+    "ok": true,
+    "why": "Acute cellular rejection is a T-cell-mediated response, usually in the first 6 months."
+   },
+   {
+    "t": "Chronic rejection typically responds well to high-dose corticosteroids.",
+    "ok": false,
+    "why": "Chronic rejection (graft vasculopathy/fibrosis) is largely irreversible."
+   },
+   {
+    "t": "HLA-DR mismatch has a greater impact on graft survival than HLA-C mismatch.",
+    "ok": true,
+    "why": "Matching priority is DR > B > A; HLA-C matters little in renal transplantation."
+   },
+   {
+    "t": "Hyperacute rejection is usually reversed by plasma exchange.",
+    "ok": false,
+    "why": "Hyperacute rejection is irreversible and the graft must be removed; prevention is by cross-matching."
+   }
+  ],
+  "flip": "Hyperacute = pre-formed antibody, irreversible; acute = T cells, treatable; chronic = irreversible.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Anaphylaxis",
+  "stem": "Regarding anaphylaxis:",
+  "items": [
+   {
+    "t": "The adult dose of intramuscular adrenaline is 0.5 mL of 1:1000 (500 micrograms).",
+    "ok": true,
+    "why": "Adults and children over 12 years receive 500 micrograms IM."
+   },
+   {
+    "t": "Serum mast cell tryptase peaks around 1-2 hours after symptom onset.",
+    "ok": true,
+    "why": "Tryptase peaks at 1-2 h; take samples ideally at onset, 1-2 h and after 24 h."
+   },
+   {
+    "t": "The preferred site for intramuscular adrenaline is the deltoid.",
+    "ok": false,
+    "why": "The anterolateral thigh is preferred."
+   },
+   {
+    "t": "Classical anaphylaxis is an IgE-mediated type I hypersensitivity reaction.",
+    "ok": true,
+    "why": "Allergen cross-links IgE on mast cells, causing degranulation."
+   },
+   {
+    "t": "Chlorphenamine is the first-line drug in anaphylaxis.",
+    "ok": false,
+    "why": "IM adrenaline is first line; antihistamines are not part of initial life-saving treatment."
+   }
+  ],
+  "flip": "Anaphylaxis: IM adrenaline into the thigh first; tryptase peaks at 1-2 h.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Antiphospholipid Syndrome",
+  "stem": "Regarding antiphospholipid syndrome:",
+  "items": [
+   {
+    "t": "It may cause a paradoxically prolonged APTT.",
+    "ok": true,
+    "why": "Lupus anticoagulant prolongs phospholipid-dependent clotting tests in vitro but causes thrombosis in vivo."
+   },
+   {
+    "t": "Thrombocytopenia is a recognised feature.",
+    "ok": true,
+    "why": "Mild thrombocytopenia is common in APS."
+   },
+   {
+    "t": "Laboratory criteria require positive antibodies on two occasions at least 12 weeks apart.",
+    "ok": true,
+    "why": "Persistence over 12 weeks is required by the revised Sapporo criteria."
+   },
+   {
+    "t": "A direct oral anticoagulant is preferred over warfarin after arterial thrombosis.",
+    "ok": false,
+    "why": "DOACs are associated with more events, especially arterial; warfarin is preferred."
+   },
+   {
+    "t": "Recurrent first-trimester miscarriage is managed with warfarin throughout pregnancy.",
+    "ok": false,
+    "why": "Warfarin is teratogenic; low-dose aspirin plus LMWH is used in pregnancy."
+   }
+  ],
+  "flip": "APS: prolonged APTT but clots; warfarin not DOAC; aspirin + LMWH in pregnancy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "Regarding X-linked (Bruton's) agammaglobulinaemia:",
+  "items": [
+   {
+    "t": "It is caused by mutations in the BTK gene.",
+    "ok": true,
+    "why": "Bruton tyrosine kinase is needed for B-cell maturation."
+   },
+   {
+    "t": "Circulating mature B cells are markedly reduced or absent.",
+    "ok": true,
+    "why": "B-cell development arrests at the pre-B stage."
+   },
+   {
+    "t": "Recurrent infections typically begin in the first month of life.",
+    "ok": false,
+    "why": "Maternal IgG protects for about 6 months, so infections begin after this."
+   },
+   {
+    "t": "Recurrent sinopulmonary infection with encapsulated bacteria is characteristic.",
+    "ok": true,
+    "why": "Antibody deficiency predisposes to S. pneumoniae and H. influenzae infection."
+   },
+   {
+    "t": "Affected patients should receive live attenuated vaccines.",
+    "ok": false,
+    "why": "Live vaccines, particularly oral polio, are contraindicated in severe antibody deficiency."
+   }
+  ],
+  "flip": "Bruton's: BTK, absent B cells, infections after 6 months, give IVIG and avoid live vaccines.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-05",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Anaphylaxis",
+  "stem": "A 24-year-old woman develops wheeze, facial swelling and a BP of 78/40 mmHg minutes after an IV co-amoxiclav dose.\n\n(a) What is the immediate drug management?\n(b) Which blood test helps confirm the diagnosis, and when should it be taken?\n(c) What should happen before discharge?",
+  "answer": "- (a) Stop the drug; IM adrenaline 500 micrograms (0.5 mL of 1:1000) into the anterolateral thigh, repeated after 5 minutes if no improvement; high-flow oxygen, lie flat with legs raised, IV fluid bolus\n- (b) Mast cell tryptase: as soon as possible after treatment begins, at 1-2 h, and a baseline at 24 h or later\n- (c) Observe (risk of biphasic reaction), refer to an allergy clinic, document the penicillin allergy, and give an adrenaline auto-injector with training if indicated",
+  "points": [
+   "IM adrenaline 500 micrograms, anterolateral thigh",
+   "Repeat after 5 min if no response",
+   "Mast cell tryptase timing (onset, 1-2 h, 24 h)",
+   "Observe for biphasic reaction",
+   "Allergy clinic referral and document the allergy"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Immunosuppression",
+  "stem": "Regarding drugs used to prevent transplant rejection:",
+  "items": [
+   {
+    "t": "Ciclosporin inhibits calcineurin, reducing IL-2 production.",
+    "ok": true,
+    "why": "Calcineurin inhibition blocks NFAT-driven IL-2 transcription in T cells."
+   },
+   {
+    "t": "Tacrolimus is a recognised cause of new-onset diabetes after transplantation.",
+    "ok": true,
+    "why": "Tacrolimus is more diabetogenic than ciclosporin."
+   },
+   {
+    "t": "Mycophenolate mofetil inhibits inosine monophosphate dehydrogenase.",
+    "ok": true,
+    "why": "This blocks de novo purine synthesis, on which lymphocytes depend."
+   },
+   {
+    "t": "Sirolimus acts by inhibiting calcineurin.",
+    "ok": false,
+    "why": "Sirolimus inhibits mTOR, blocking the T-cell response to IL-2."
+   },
+   {
+    "t": "Gingival hyperplasia is characteristic of tacrolimus rather than ciclosporin.",
+    "ok": false,
+    "why": "Gingival hyperplasia and hirsutism are typical of ciclosporin."
+   }
+  ],
+  "flip": "Ciclosporin/tacrolimus = calcineurin; sirolimus = mTOR; MMF = IMPDH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-07",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Antiphospholipid Syndrome",
+  "stem": "A 31-year-old woman has had three consecutive first-trimester miscarriages. Her APTT is prolonged and does not correct with mixing studies.\n\n(a) What is the likely diagnosis?\n(b) Which antibodies should be tested, and how is persistence confirmed?\n(c) How should a future pregnancy be managed?",
+  "answer": "- (a) Antiphospholipid syndrome (lupus anticoagulant)\n- (b) Lupus anticoagulant, anticardiolipin and anti-beta2-glycoprotein I antibodies; repeat at least 12 weeks apart\n- (c) Low-dose aspirin once pregnancy is confirmed, plus prophylactic LMWH; avoid warfarin (teratogenic)",
+  "points": [
+   "Antiphospholipid syndrome",
+   "Lupus anticoagulant, anticardiolipin, anti-beta2-GPI",
+   "Repeat testing 12 weeks apart",
+   "Aspirin plus LMWH in pregnancy",
+   "Avoid warfarin in pregnancy"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-08",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "A 28-year-old man has had four episodes of pneumonia in two years and recurrent sinusitis. IgG, IgA and IgM are all low, but B-cell numbers are normal.\n\n(a) What is the most likely diagnosis?\n(b) How would you confirm a failure of specific antibody production?\n(c) What is the main treatment?",
+  "answer": "- (a) Common variable immunodeficiency (CVID)\n- (b) Poor response to test immunisation (e.g. pneumococcal polysaccharide and tetanus vaccines), measuring specific antibodies before and after\n- (c) Lifelong immunoglobulin replacement (IV or subcutaneous), with prompt antibiotics for infections",
+  "points": [
+   "CVID",
+   "Low IgG plus low IgA and/or IgM",
+   "Poor vaccine response on test immunisation",
+   "Immunoglobulin replacement",
+   "Prompt antibiotics; monitor for bronchiectasis and lymphoma"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-09",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Allograft Reactions (Including Histocompatibility)",
+  "stem": "Minutes after the vascular clamps are released in a renal transplant, the kidney becomes mottled and cyanosed.\n\n(a) What type of rejection is this?\n(b) What is the mechanism?\n(c) How is it prevented?",
+  "answer": "- (a) Hyperacute rejection\n- (b) Pre-formed recipient antibodies (anti-ABO or anti-HLA class I) bind donor endothelium, activate complement, and cause thrombosis and ischaemic necrosis of the graft\n- (c) ABO compatibility and a pre-transplant cross-match (recipient serum against donor lymphocytes); the graft must be removed",
+  "points": [
+   "Hyperacute rejection",
+   "Pre-formed antibody (ABO/HLA)",
+   "Complement activation and thrombosis",
+   "ABO matching and cross-match prevent it",
+   "Irreversible; remove the graft"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-10",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Immunosuppression",
+  "stem": "A renal transplant recipient on tacrolimus has a creatinine that has risen from 110 to 160 micromol/L, 2 weeks after starting clarithromycin.\n\n(a) What is the likely explanation?\n(b) What investigation would you request first?",
+  "answer": "- (a) Clarithromycin inhibits CYP3A4, raising tacrolimus levels and causing calcineurin-inhibitor nephrotoxicity\n- (b) A trough tacrolimus level; consider biopsy if levels are normal, to exclude acute rejection",
+  "points": [
+   "CYP3A4 inhibition by clarithromycin",
+   "Raised tacrolimus level",
+   "Calcineurin-inhibitor nephrotoxicity",
+   "Measure trough tacrolimus level",
+   "Exclude acute rejection"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Anaphylaxis",
+  "stem": "Regarding the causes and course of anaphylaxis:",
+  "items": [
+   {
+    "t": "A biphasic reaction may recur hours after the first symptoms resolve, without re-exposure.",
+    "ok": true,
+    "why": "Biphasic reactions occur in a minority, usually within 12 h."
+   },
+   {
+    "t": "Beta-blockers can make anaphylaxis less responsive to adrenaline.",
+    "ok": true,
+    "why": "Glucagon may be considered in refractory cases."
+   },
+   {
+    "t": "Radiocontrast reactions are classically IgE-mediated.",
+    "ok": false,
+    "why": "Most are non-IgE (direct mast cell activation)."
+   },
+   {
+    "t": "Food is the commonest trigger of anaphylaxis in children.",
+    "ok": true,
+    "why": "Foods such as peanut and tree nuts predominate in childhood."
+   },
+   {
+    "t": "A normal tryptase excludes anaphylaxis.",
+    "ok": false,
+    "why": "Tryptase may be normal, especially in food-induced anaphylaxis."
+   }
+  ],
+  "flip": "A normal tryptase does not exclude anaphylaxis; watch for a biphasic reaction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Antiphospholipid Syndrome",
+  "stem": "Recognised features of antiphospholipid syndrome include:",
+  "items": [
+   {
+    "t": "Livedo reticularis",
+    "ok": true,
+    "why": "A classic skin feature."
+   },
+   {
+    "t": "Pre-eclampsia",
+    "ok": true,
+    "why": "Placental insufficiency and early severe pre-eclampsia are recognised."
+   },
+   {
+    "t": "Venous thrombosis only, never arterial",
+    "ok": false,
+    "why": "APS causes both venous and arterial thrombosis (e.g. stroke)."
+   },
+   {
+    "t": "Association with systemic lupus erythematosus",
+    "ok": true,
+    "why": "Secondary APS most often occurs with SLE."
+   },
+   {
+    "t": "Marked prolongation of the prothrombin time as the typical clotting abnormality",
+    "ok": false,
+    "why": "The APTT is typically prolonged, not the PT."
+   }
+  ],
+  "flip": "APS: livedo, venous and arterial clots, pregnancy loss, prolonged APTT.",
+  "check": false
+ }
+]

@@ -1,0 +1,784 @@
+[
+ {
+  "id": "mrcp1g-oncology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 68-year-old man with metastatic prostate cancer has 4 days of worsening thoracic back pain and new bilateral leg weakness. Whole-spine MRI shows a T8 vertebral body metastasis with posterior epidural extension compressing the spinal cord, with high T2 cord signal at that level. What is the most appropriate immediate drug treatment?",
+  "opts": [
+   {
+    "t": "Dexamethasone 16 mg orally/IV",
+    "ok": true,
+    "why": "High-dose dexamethasone with a PPI is given immediately in MSCC pending definitive treatment."
+   },
+   {
+    "t": "Zoledronic acid 4 mg IV",
+    "ok": false,
+    "why": "Reduces skeletal events long term but does not treat acute cord compression."
+   },
+   {
+    "t": "Degarelix subcutaneously",
+    "ok": false,
+    "why": "Hormonal therapy acts too slowly for acute compression."
+   },
+   {
+    "t": "Morphine sulfate modified-release only",
+    "ok": false,
+    "why": "Analgesia alone does not address compression."
+   },
+   {
+    "t": "Enoxaparin treatment dose",
+    "ok": false,
+    "why": "No indication; anticoagulation is not treatment for MSCC."
+   }
+  ],
+  "flip": "MSCC on MRI: dexamethasone 16 mg now, then radiotherapy/surgery within 24 h.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 62-year-old smoker has facial swelling, headache on bending and distended neck and chest wall veins. Contrast CT chest shows a large right paratracheal mass encasing and narrowing the superior vena cava with extensive mediastinal collaterals. Which is the most appropriate next step to guide definitive management?",
+  "opts": [
+   {
+    "t": "Tissue diagnosis before treatment where clinically stable",
+    "ok": true,
+    "why": "Histology (e.g. SCLC vs NSCLC vs lymphoma) determines whether chemo, radiotherapy or stenting is used."
+   },
+   {
+    "t": "Immediate thrombolysis",
+    "ok": false,
+    "why": "Only for catheter-related thrombosis."
+   },
+   {
+    "t": "Emergency radiotherapy before biopsy in all cases",
+    "ok": false,
+    "why": "May obscure histology; reserved for unstable cases without other options."
+   },
+   {
+    "t": "Intravenous furosemide alone",
+    "ok": false,
+    "why": "Symptomatic at best."
+   },
+   {
+    "t": "Surgical bypass",
+    "ok": false,
+    "why": "Rarely used."
+   }
+  ],
+  "flip": "SVCO: obtain histology if stable; steroids/stent for severe symptoms.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 59-year-old woman treated for breast cancer has back pain. An isotope bone scan shows multiple foci of increased uptake in the spine, ribs and pelvis. Which primary tumour most commonly produces purely lytic bone metastases that may be missed on bone scan?",
+  "opts": [
+   {
+    "t": "Renal cell carcinoma",
+    "ok": true,
+    "why": "RCC (and myeloma) produce lytic lesions with little osteoblastic response, so isotope scans may be falsely negative."
+   },
+   {
+    "t": "Prostate carcinoma",
+    "ok": false,
+    "why": "Typically sclerotic, avid on bone scan."
+   },
+   {
+    "t": "Breast carcinoma",
+    "ok": false,
+    "why": "Often mixed and usually visible."
+   },
+   {
+    "t": "Carcinoid",
+    "ok": false,
+    "why": "Typically sclerotic."
+   },
+   {
+    "t": "Hodgkin lymphoma",
+    "ok": false,
+    "why": "Can be sclerotic (ivory vertebra)."
+   }
+  ],
+  "flip": "Lytic, bone-scan-cold: renal and myeloma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 72-year-old man has PSA 85 µg/L. Bone scan shows widespread sclerotic metastases in the pelvis and lumbar spine. Which of the following should be co-prescribed when starting an LHRH agonist?",
+  "opts": [
+   {
+    "t": "Bicalutamide",
+    "ok": true,
+    "why": "Anti-androgen cover prevents tumour flare from the initial testosterone surge."
+   },
+   {
+    "t": "Finasteride",
+    "ok": false,
+    "why": "Not used to prevent flare."
+   },
+   {
+    "t": "Tamsulosin",
+    "ok": false,
+    "why": "Symptomatic LUTS treatment only."
+   },
+   {
+    "t": "Prednisolone",
+    "ok": false,
+    "why": "Used with abiraterone, not for flare."
+   },
+   {
+    "t": "Dutasteride",
+    "ok": false,
+    "why": "5-alpha-reductase inhibitor; no role as flare cover."
+   }
+  ],
+  "flip": "LHRH agonist start: anti-androgen flare cover.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 28-year-old man has a painless testicular lump. AFP and beta-hCG are markedly raised. CT shows enlarged retroperitoneal para-aortic lymph nodes. What is the most likely histology?",
+  "opts": [
+   {
+    "t": "Non-seminomatous germ cell tumour",
+    "ok": true,
+    "why": "Raised AFP excludes pure seminoma."
+   },
+   {
+    "t": "Seminoma",
+    "ok": false,
+    "why": "Pure seminoma does not raise AFP."
+   },
+   {
+    "t": "Leydig cell tumour",
+    "ok": false,
+    "why": "Usually hormone effects, not AFP."
+   },
+   {
+    "t": "Testicular lymphoma",
+    "ok": false,
+    "why": "Older men, no markers."
+   },
+   {
+    "t": "Epididymal cyst",
+    "ok": false,
+    "why": "Benign, separate from testis."
+   }
+  ],
+  "flip": "Raised AFP = NSGCT component.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 70-year-old woman with myeloma has acute low back pain. MRI spine shows a collapsed L2 vertebra with diffuse low T1 marrow signal and no epidural extension. Corrected calcium is 3.1 mmol/L. What is the most appropriate initial treatment of the hypercalcaemia?",
+  "opts": [
+   {
+    "t": "IV 0.9% sodium chloride rehydration",
+    "ok": true,
+    "why": "Fluids first, then IV bisphosphonate."
+   },
+   {
+    "t": "IV zoledronic acid before fluids",
+    "ok": false,
+    "why": "Bisphosphonate follows rehydration."
+   },
+   {
+    "t": "Oral furosemide",
+    "ok": false,
+    "why": "Only after rehydration if overloaded."
+   },
+   {
+    "t": "Calcitonin alone",
+    "ok": false,
+    "why": "Short-acting adjunct."
+   },
+   {
+    "t": "Oral prednisolone alone",
+    "ok": false,
+    "why": "Not first-line."
+   }
+  ],
+  "flip": "Hypercalcaemia of malignancy: IV fluids then bisphosphonate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 66-year-old former dye-industry worker has painless visible haematuria. CT urogram shows a 3 cm irregular filling defect in the bladder wall. What is the most likely histology?",
+  "opts": [
+   {
+    "t": "Transitional (urothelial) cell carcinoma",
+    "ok": true,
+    "why": "Most bladder cancers in the UK; aromatic amines are a risk."
+   },
+   {
+    "t": "Squamous cell carcinoma",
+    "ok": false,
+    "why": "Associated with schistosomiasis."
+   },
+   {
+    "t": "Adenocarcinoma",
+    "ok": false,
+    "why": "Urachal remnant; rare."
+   },
+   {
+    "t": "Small cell carcinoma",
+    "ok": false,
+    "why": "Rare."
+   },
+   {
+    "t": "Sarcoma",
+    "ok": false,
+    "why": "Rare."
+   }
+  ],
+  "flip": "Painless haematuria + aniline dyes = urothelial carcinoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 58-year-old man has haematuria, loin pain and polycythaemia. Contrast CT shows a heterogeneous enhancing 7 cm left renal mass with tumour thrombus extending into the left renal vein. Which additional sign may be present?",
+  "opts": [
+   {
+    "t": "Left-sided varicocele not resolving on lying",
+    "ok": true,
+    "why": "Left renal vein obstruction impairs left gonadal vein drainage."
+   },
+   {
+    "t": "Right-sided varicocele",
+    "ok": false,
+    "why": "Right gonadal vein drains into IVC."
+   },
+   {
+    "t": "Hypocalcaemia",
+    "ok": false,
+    "why": "Hypercalcaemia (PTHrP) occurs."
+   },
+   {
+    "t": "Microcytic polycythaemia from EPO deficiency",
+    "ok": false,
+    "why": "EPO excess causes polycythaemia."
+   },
+   {
+    "t": "Bilateral hydrocele",
+    "ok": false,
+    "why": "Not typical."
+   }
+  ],
+  "flip": "RCC into left renal vein: left varicocele.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 45-year-old woman with cervical cancer has bilateral flank pain and creatinine of 320 µmol/L. Ultrasound shows bilateral hydronephrosis. What FIGO stage does this indicate at minimum?",
+  "opts": [
+   {
+    "t": "Stage IIIB",
+    "ok": true,
+    "why": "Hydronephrosis or non-functioning kidney = at least IIIB."
+   },
+   {
+    "t": "Stage IB",
+    "ok": false,
+    "why": "Confined to cervix."
+   },
+   {
+    "t": "Stage IIA",
+    "ok": false,
+    "why": "Upper vagina, no hydronephrosis."
+   },
+   {
+    "t": "Stage IVB",
+    "ok": false,
+    "why": "Distant metastases."
+   },
+   {
+    "t": "Stage IIB",
+    "ok": false,
+    "why": "Parametrial without pelvic wall/hydronephrosis."
+   }
+  ],
+  "flip": "Cervical cancer + hydronephrosis = stage IIIB.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-oncology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 74-year-old man with lung cancer is breathless. Chest X-ray shows a large right pleural effusion with mediastinal shift to the left. After drainage, it recurs within 2 weeks. What is the most appropriate definitive management?",
+  "opts": [
+   {
+    "t": "Indwelling pleural catheter or talc pleurodesis",
+    "ok": true,
+    "why": "Recurrent malignant effusion needs IPC or pleurodesis."
+   },
+   {
+    "t": "Repeated aspiration weekly",
+    "ok": false,
+    "why": "Not definitive."
+   },
+   {
+    "t": "Oral furosemide",
+    "ok": false,
+    "why": "Not for exudates."
+   },
+   {
+    "t": "Radiotherapy to pleura",
+    "ok": false,
+    "why": "Not standard."
+   },
+   {
+    "t": "Pneumonectomy",
+    "ok": false,
+    "why": "Inappropriate."
+   }
+  ],
+  "flip": "Recurrent malignant effusion: IPC or talc pleurodesis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 64-year-old woman with breast cancer has mid-thoracic back pain worse on lying flat and coughing, with normal neurology. What is the most appropriate investigation and timeframe?",
+  "opts": [
+   {
+    "t": "Whole-spine MRI within 1 week",
+    "ok": true,
+    "why": "NICE: pain suggestive of spinal metastases without neurology needs MRI within 1 week."
+   },
+   {
+    "t": "Whole-spine MRI within 24 hours",
+    "ok": false,
+    "why": "For neurological signs of MSCC."
+   },
+   {
+    "t": "Plain X-ray spine only",
+    "ok": false,
+    "why": "Insensitive."
+   },
+   {
+    "t": "Bone scan in 6 weeks",
+    "ok": false,
+    "why": "Too slow, not first-line."
+   },
+   {
+    "t": "CT head",
+    "ok": false,
+    "why": "Irrelevant."
+   }
+  ],
+  "flip": "Spinal mets pain, no neuro: MRI within 1 week; neuro signs: within 24 h.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-oncology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 71-year-old man with lung cancer has saddle anaesthesia, urinary retention and bilateral leg weakness. MRI shows an L3 metastasis with epidural tumour compressing the cauda equina. Which feature is the strongest predictor of ambulatory outcome after treatment?",
+  "opts": [
+   {
+    "t": "Ability to walk at presentation",
+    "ok": true,
+    "why": "Pre-treatment ambulatory status best predicts outcome."
+   },
+   {
+    "t": "Primary tumour type alone",
+    "ok": false,
+    "why": "Contributes but less than ambulation."
+   },
+   {
+    "t": "Serum PSA",
+    "ok": false,
+    "why": "Irrelevant here."
+   },
+   {
+    "t": "Age",
+    "ok": false,
+    "why": "Weaker predictor."
+   },
+   {
+    "t": "Number of bone metastases on bone scan",
+    "ok": false,
+    "why": "Less predictive."
+   }
+  ],
+  "flip": "MSCC: walking at presentation predicts walking after.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 65-year-old man has PSA 9 µg/L. Multiparametric MRI shows a 1.4 cm PI-RADS 5 lesion in the left peripheral zone with no extracapsular extension. What is the next step?",
+  "opts": [
+   {
+    "t": "MRI-targeted prostate biopsy",
+    "ok": true,
+    "why": "PI-RADS 4–5 lesions require biopsy."
+   },
+   {
+    "t": "Start LHRH agonist",
+    "ok": false,
+    "why": "No tissue diagnosis."
+   },
+   {
+    "t": "Repeat PSA in 1 year",
+    "ok": false,
+    "why": "Delays diagnosis."
+   },
+   {
+    "t": "Bone scan",
+    "ok": false,
+    "why": "Staging only after histology if indicated."
+   },
+   {
+    "t": "Radical prostatectomy without biopsy",
+    "ok": false,
+    "why": "Histology first."
+   }
+  ],
+  "flip": "PI-RADS 4–5 on mpMRI: targeted biopsy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 34-year-old man undergoes inguinal orchidectomy. The bisected specimen shown has a homogeneous, cream-white, lobulated tumour replacing most of the testis, without haemorrhage or cysts. AFP is normal and staging CT is clear (stage I). Which adjuvant option is commonly offered to reduce relapse risk?",
+  "opts": [
+   {
+    "t": "Single dose carboplatin",
+    "ok": true,
+    "why": "Image: homogeneous cream lobulated mass typical of seminoma; stage I seminoma may receive single-dose carboplatin AUC7 (or surveillance)."
+   },
+   {
+    "t": "Cisplatin, bleomycin, etoposide ×6",
+    "ok": false,
+    "why": "Excessive."
+   },
+   {
+    "t": "Tamoxifen",
+    "ok": false,
+    "why": "No role."
+   },
+   {
+    "t": "Retroperitoneal node dissection",
+    "ok": false,
+    "why": "Used in NSGCT."
+   },
+   {
+    "t": "Imatinib",
+    "ok": false,
+    "why": "No role."
+   }
+  ],
+  "flip": "Stage I seminoma: surveillance or single-dose carboplatin.",
+  "check": true,
+  "img": "./packs/notes/pashtaste1/img/oncology/image8.webp"
+ },
+ {
+  "id": "mrcp1g-oncology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 69-year-old woman with SCLC has rapidly progressive facial plethora and stridor. CT shows SVC occlusion by bulky mediastinal nodes with tracheal compression. What is the best immediate intervention?",
+  "opts": [
+   {
+    "t": "Endovascular SVC stent plus dexamethasone",
+    "ok": true,
+    "why": "Stenting gives rapid relief of severe SVCO symptoms."
+   },
+   {
+    "t": "Elective chemotherapy in 2 weeks",
+    "ok": false,
+    "why": "Too slow for stridor."
+   },
+   {
+    "t": "Oral furosemide",
+    "ok": false,
+    "why": "Inadequate."
+   },
+   {
+    "t": "Thrombolysis",
+    "ok": false,
+    "why": "Not thrombotic."
+   },
+   {
+    "t": "Surgical resection",
+    "ok": false,
+    "why": "Not appropriate."
+   }
+  ],
+  "flip": "Severe SVCO with stridor: stent ± steroids, then treat SCLC with chemo.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "Which histological subtype of renal cell carcinoma is most common and associated with VHL loss?",
+  "opts": [
+   {
+    "t": "Clear cell",
+    "ok": true,
+    "why": "~75–80%, VHL inactivation."
+   },
+   {
+    "t": "Papillary",
+    "ok": false,
+    "why": "MET mutations."
+   },
+   {
+    "t": "Chromophobe",
+    "ok": false,
+    "why": "Less common."
+   },
+   {
+    "t": "Collecting duct",
+    "ok": false,
+    "why": "Rare."
+   },
+   {
+    "t": "Medullary",
+    "ok": false,
+    "why": "Sickle trait."
+   }
+  ],
+  "flip": "Clear cell RCC = VHL.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "The diagram shown illustrates T staging of bladder cancer. A patient's TURBT shows high-grade tumour invading the subepithelial connective tissue (lamina propria) but not the detrusor muscle. What is the standard adjuvant treatment?",
+  "opts": [
+   {
+    "t": "Intravesical BCG",
+    "ok": true,
+    "why": "T1 (lamina propria, not muscle) high-grade NMIBC: intravesical BCG reduces recurrence/progression."
+   },
+   {
+    "t": "Radical cystectomy immediately in all",
+    "ok": false,
+    "why": "Reserved for BCG failure/very high risk."
+   },
+   {
+    "t": "Systemic cisplatin",
+    "ok": false,
+    "why": "For muscle-invasive disease."
+   },
+   {
+    "t": "External beam radiotherapy",
+    "ok": false,
+    "why": "Not standard."
+   },
+   {
+    "t": "No further treatment",
+    "ok": false,
+    "why": "High risk of recurrence."
+   }
+  ],
+  "flip": "High-risk NMIBC: intravesical BCG.",
+  "check": false,
+  "img": "./packs/notes/pashtaste1/img/oncology/image2.webp"
+ },
+ {
+  "id": "mrcp1g-oncology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 55-year-old woman with breast cancer has a painful proximal femur. X-ray shows a 3.5 cm lytic lesion destroying more than 50% of the cortex in the subtrochanteric region. What is most appropriate?",
+  "opts": [
+   {
+    "t": "Referral for prophylactic surgical fixation",
+    "ok": true,
+    "why": "High Mirels score: impending fracture."
+   },
+   {
+    "t": "Single-fraction radiotherapy only",
+    "ok": false,
+    "why": "Does not stabilise bone."
+   },
+   {
+    "t": "Oral NSAIDs and review",
+    "ok": false,
+    "why": "Fracture risk."
+   },
+   {
+    "t": "Bisphosphonate only",
+    "ok": false,
+    "why": "Insufficient."
+   },
+   {
+    "t": "Weight-bearing physiotherapy",
+    "ok": false,
+    "why": "Risk of fracture."
+   }
+  ],
+  "flip": "Lytic lesion >50% cortex: prophylactic fixation then RT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "Which drug for metastatic castration-resistant prostate cancer inhibits CYP17 and requires concurrent prednisolone?",
+  "opts": [
+   {
+    "t": "Abiraterone",
+    "ok": true,
+    "why": "CYP17 inhibitor; prednisolone avoids mineralocorticoid excess."
+   },
+   {
+    "t": "Enzalutamide",
+    "ok": false,
+    "why": "Androgen receptor antagonist."
+   },
+   {
+    "t": "Docetaxel",
+    "ok": false,
+    "why": "Taxane, needs steroids but not CYP17."
+   },
+   {
+    "t": "Degarelix",
+    "ok": false,
+    "why": "GnRH antagonist."
+   },
+   {
+    "t": "Goserelin",
+    "ok": false,
+    "why": "LHRH agonist."
+   }
+  ],
+  "flip": "Abiraterone = CYP17 inhibitor + prednisolone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 25-year-old man with a testicular mass has raised beta-hCG and gynaecomastia. Chest X-ray shows multiple 'cannonball' lung nodules. What is the most likely tumour?",
+  "opts": [
+   {
+    "t": "Choriocarcinoma",
+    "ok": true,
+    "why": "Very high hCG, early haematogenous lung spread."
+   },
+   {
+    "t": "Seminoma",
+    "ok": false,
+    "why": "Usually lymphatic spread, modest hCG."
+   },
+   {
+    "t": "Yolk sac tumour",
+    "ok": false,
+    "why": "Raised AFP."
+   },
+   {
+    "t": "Teratoma",
+    "ok": false,
+    "why": "Usually not high hCG."
+   },
+   {
+    "t": "Sertoli cell tumour",
+    "ok": false,
+    "why": "Benign usually."
+   }
+  ],
+  "flip": "Very high hCG + lung mets = choriocarcinoma.",
+  "check": false
+ }
+]
