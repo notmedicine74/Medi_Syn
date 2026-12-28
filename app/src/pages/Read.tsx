@@ -79,7 +79,7 @@ export function QaCard({ qa, hideAll, n, seePos, lookup }: { qa: QaItem; hideAll
       {scen
         ? <>
           <p className="qa-scn">{qa.q[0]}</p>
-          <ol className="qa-subs" style={{ fontWeight: 700, margin: '6px 0 8px', paddingLeft: '1.4em' }}>{qa.q.slice(1).map((x, i) => <li key={i}>{x}</li>)}</ol>
+          <ol className="qa-subs">{qa.q.slice(1).map((x, i) => <li key={i}>{x}</li>)}</ol>
         </>
         : <>
           <h3 className="qa-q">{qa.q[0]}</h3>

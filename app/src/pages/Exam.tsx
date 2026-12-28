@@ -88,7 +88,7 @@ export default function Exam() {
       <div className="page">
         <div className="kicker">Marking {cur + 1} of {items.length} · {it.t.name}</div>
         <div className="card"><div className="q" style={{ fontSize: 16.5 }}>{it.q.text}</div></div>
-        <div className="card read" style={{ background: 'var(--cream)', whiteSpace: 'pre-wrap' }}>{answers[cur] || <i>No answer written.</i>}</div>
+        <div className="card read" style={{ background: 'var(--cream)', whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{answers[cur] || <i>No answer written.</i>}</div>
         {saq ? <div className="card"><div className="sechead">Marking points</div>{saq.points.map((p, k) => { const v = pm[k] ?? 0; return (
           <div className="point" key={k}><button className={`mark ${v === 1 ? 'full' : v === 0.5 ? 'half' : ''}`} onClick={() => { const x = [...pm]; x[k] = v === 0 ? 0.5 : v === 0.5 ? 1 : 0; setPm(x) }}>{v === 1 ? '✓' : v === 0.5 ? '½' : ''}</button><span className="pt">{p.t}</span><span className="mk">{v * p.m}/{p.m}</span></div>) })}</div>
           : <div className="card"><div className="read small" style={{ marginBottom: 8 }}>No marking scheme for this question yet. Mark yourself against your book.</div><div className="stat"><span>Your mark</span><b>{selfMark} / 10</b></div><input type="range" min={0} max={10} step={0.5} value={selfMark} onChange={e => setSelfMark(+e.target.value)} style={{ width: '100%', accentColor: 'var(--rose)' }} /></div>}

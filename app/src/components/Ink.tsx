@@ -71,7 +71,7 @@ export function InkLayer({ page, children }: { page: string; children: ReactNode
         {strokes.filter(s => s.tool === 'pen').map(s => <path key={s.id} d={pathOf(s.pts, w, s.size, false)} fill={s.color} />)}
         {live && <path d={pathOf(live, w, tool === 'hl' ? 18 : 3.2, tool === 'hl')} fill={tool === 'hl' ? hl : pen} opacity={tool === 'hl' ? 0.55 : 1} />}
       </svg>
-      <div style={{ position: 'fixed', right: 14, bottom: 'calc(var(--navh) + 14px + env(safe-area-inset-bottom))', zIndex: 40, display: 'flex', gap: 6, alignItems: 'center', background: 'var(--white)', border: '1px solid var(--line)', borderRadius: 16, padding: 6, boxShadow: '0 4px 16px var(--shadow)' }}>
+      <div style={{ position: 'fixed', right: 'var(--gutter)', bottom: 'calc(var(--navh) + 14px + env(safe-area-inset-bottom))', zIndex: 40, display: 'flex', gap: 6, alignItems: 'center', background: 'var(--white)', border: '1px solid var(--line)', borderRadius: 16, padding: 6, boxShadow: '0 4px 16px var(--shadow)' }}>
         {drawing && <>
           <ToolBtn on={tool === 'pen'} label="Pen" onClick={() => setTool('pen')}><path d="M4 20h4L19 9l-4-4L4 16z" /></ToolBtn>
           <ToolBtn on={tool === 'hl'} label="Highlighter" onClick={() => setTool('hl')}><path d="M9 15l-3 5h6l1-2" /><path d="M9 15l7-11 4 3-7 11z" /></ToolBtn>
@@ -79,7 +79,7 @@ export function InkLayer({ page, children }: { page: string; children: ReactNode
           <ToolBtn on={false} label="Undo" onClick={undo}><path d="M9 14L4 9l5-5" /><path d="M4 9h10a6 6 0 0 1 0 12h-3" /></ToolBtn>
           {(tool === 'hl' ? HL_COLORS : PEN_COLORS).map(c => (
             <button key={c} aria-label={`Colour ${c}`} onClick={() => (tool === 'hl' ? setHl(c) : setPen(c))}
-              style={{ width: 22, height: 22, borderRadius: 11, border: 0, background: c, outline: (tool === 'hl' ? hl : pen) === c ? '2px solid var(--ink)' : 'none', outlineOffset: 2 }} />))}
+              style={{ width: 22, height: 22, borderRadius: 11, border: 0, background: c, boxShadow: (tool === 'hl' ? hl : pen) === c ? '0 0 0 2px var(--white), 0 0 0 4px var(--ink)' : 'none' }} aria-pressed={(tool === 'hl' ? hl : pen) === c} />))}
         </>}
         <button aria-label={drawing ? 'Stop drawing' : 'Draw on this page'} onClick={() => setTool(drawing ? 'off' : 'pen')}
           style={{ width: 44, height: 44, borderRadius: 12, border: 0, background: drawing ? 'var(--plum)' : 'var(--rose)', color: 'var(--on)', display: 'grid', placeItems: 'center' }}>

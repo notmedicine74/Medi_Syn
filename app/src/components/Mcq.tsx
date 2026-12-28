@@ -32,7 +32,7 @@ export function McqPlayer({ items, topicId }: { items: (Mcq & { topic?: string |
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-      <div className="stat"><span className="kicker">{m.type === 'SBA' ? 'Single best answer' : 'Multiple true/false'} · {i + 1} of {items.length}</span><span className="small muted">{score.got}/{score.of}</span></div>
+      <div className="stat"><span className="kicker">{m.type === 'SBA' ? 'Single best answer' : 'Multiple true/false'} · {i + 1} of {items.length}</span><span className="small muted" aria-live="polite">{score.got}/{score.of}</span></div>
       <Md md={m.stem} className="read q" />
       <div className="chips" aria-label="Confidence before answering">
         {(['sure', 'think', 'guess'] as Conf[]).map(c => <button key={c} disabled={shown} className={`chip ${conf === c ? 'on' : ''}`} onClick={() => setConf(c)}>{c === 'sure' ? 'Sure' : c === 'think' ? 'Think so' : 'Guess'}</button>)}
@@ -52,14 +52,15 @@ export function McqPlayer({ items, topicId }: { items: (Mcq & { topic?: string |
               {[true, false].map(v => <button key={String(v)} disabled={shown} className={`chip ${tf[k] === v ? 'on' : ''}`} onClick={() => { const n = [...tf]; n[k] = v; setTf(n) }}>{v ? 'T' : 'F'}</button>)}
             </span>
           </div>
-          {shown && <div className="why"><b>{it.ok ? 'True' : 'False'}.</b> {it.why}</div>}
+          {shown && <div className="why"><b>{tf[k] === it.ok ? 'Correct' : 'Wrong'}: {it.ok ? 'True' : 'False'}.</b> {it.why}</div>}
         </div>
       ))}
+      {shown && m.type === 'SBA' && pick != null && <p role="status" aria-live="polite" style={{ margin: 0 }}><b>{m.opts![pick].ok ? 'Correct' : `Wrong. Answer: ${'ABCDE'[m.opts!.findIndex(o => o.ok)]}`}</b></p>}
       {shown && m.flip && <div className="callout read"><b>Flip fact:</b> {m.flip}</div>}
       <div className="btns">
         {!shown ? <button className="btn" disabled={!ready} onClick={submit}>{conf ? 'Check answer' : 'Pick your confidence first'}</button>
           : !done ? <button className="btn" onClick={next}>Next question</button>
-            : <div className="card" style={{ flex: 1, textAlign: 'center' }}><b>{score.got} / {score.of}</b> on this set</div>}
+            : <div className="card" aria-live="polite" style={{ flex: 1, textAlign: 'center' }}><b>{score.got} / {score.of}</b> on this set</div>}
       </div>
     </div>
   )

@@ -63,7 +63,7 @@ export default function More() {
 
       <h2 className="sec">Theme</h2>
       <div className="themeseg" role="group" aria-label="Theme">
-        {([['rose', 'Rose', '#B54B69'], ['gold', 'Matte gold', '#D9A520']] as const).map(([k, l, c]) => (
+        {([['rose', 'Rose', '#B54B69'], ['gold', 'Matte gold', '#D4A82E']] as const).map(([k, l, c]) => (
           <button key={k} className={theme === k ? 'on' : ''} aria-pressed={theme === k} onClick={() => { setTheme(k); setT(k) }}><i style={{ background: c }} />{l}</button>))}
       </div>
 

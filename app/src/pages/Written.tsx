@@ -61,7 +61,7 @@ export default function Written() {
         <textarea className="answer" placeholder="Write your answer as you would in the exam, then reveal the marking points." value={answer} onChange={e => setAnswer(e.target.value)} aria-label="Your answer" />
         <button className="btn" onClick={() => setRevealed(true)}>Reveal {saq ? 'marking points' : 'answer guide'}</button>
       </> : <>
-        {answer && <div><div className="kicker" style={{ marginBottom: 6 }}>Your answer</div><div className="card read" style={{ background: 'var(--cream)', whiteSpace: 'pre-wrap' }}>{answer}</div></div>}
+        {answer && <div><div className="kicker" style={{ marginBottom: 6 }}>Your answer</div><div className="card read" style={{ background: 'var(--cream)', whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{answer}</div></div>}
         {saq ? <div className="card">
           <div className="stat" style={{ marginBottom: 4 }}><span className="sechead" style={{ margin: 0 }}>Marking points</span><span className="small muted">tap: missed → half → full</span></div>
           {saq.points.map((p, k) => { const v = marks[k] ?? 0; return (
