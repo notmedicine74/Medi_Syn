@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-haematology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "A 29-year-old woman with stage IIA classical Hodgkin's lymphoma is having ABVD chemotherapy. Her Hb is 68 g/L with symptomatic fatigue, and a red cell transfusion is planned. She is CMV seronegative. What special requirement applies to her blood components?",
+  "opts": [
+   {
+    "t": "No special requirement beyond standard leucodepleted blood",
+    "ok": false,
+    "why": "Hodgkin's lymphoma is a specific indication for irradiated blood."
+   },
+   {
+    "t": "CMV-seronegative red cells only",
+    "ok": false,
+    "why": "Standard leucodepleted components are considered CMV-safe outside pregnancy and neonates; the key need here is irradiation."
+   },
+   {
+    "t": "Washed red cells",
+    "ok": false,
+    "why": "Washing is for recurrent severe allergic reactions or IgA deficiency with anti-IgA antibodies."
+   },
+   {
+    "t": "HLA-matched red cells",
+    "ok": false,
+    "why": "HLA matching is used for platelet refractoriness, not routine red cell transfusion."
+   },
+   {
+    "t": "Irradiated red cells",
+    "ok": true,
+    "why": "Patients with Hodgkin's lymphoma (at any stage, lifelong) need irradiated components to prevent transfusion-associated graft-versus-host disease."
+   }
+  ],
+  "flip": "Irradiated blood (prevents TA-GvHD): Hodgkin's lymphoma, purine analogues (fludarabine, cladribine), alemtuzumab, allo/auto-HSCT, blood from relatives, intrauterine transfusion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thrombophilia",
+  "stem": "A 36-year-old woman is started on warfarin for a proximal DVT, without a heparin bridge. On day 4 she develops painful, well-demarcated purple patches on her thighs and abdomen that progress to blistering and black eschar. Platelets are 245 x10^9/L. INR is 2.4. What underlying abnormality is most likely?",
+  "opts": [
+   {
+    "t": "Factor V Leiden",
+    "ok": false,
+    "why": "The commonest inherited thrombophilia but not specifically linked to warfarin skin necrosis."
+   },
+   {
+    "t": "Prothrombin G20210A mutation",
+    "ok": false,
+    "why": "Raises prothrombin levels but does not cause early warfarin skin necrosis."
+   },
+   {
+    "t": "Antithrombin deficiency",
+    "ok": false,
+    "why": "Causes heparin resistance rather than warfarin skin necrosis."
+   },
+   {
+    "t": "Heparin-induced thrombocytopenia",
+    "ok": false,
+    "why": "No heparin was given and the platelet count is normal."
+   },
+   {
+    "t": "Protein C deficiency",
+    "ok": true,
+    "why": "Warfarin-induced skin necrosis: warfarin lowers protein C (short half-life) before factors II, IX and X, causing a transient prothrombotic state, especially in protein C deficiency."
+   }
+  ],
+  "flip": "Warfarin skin necrosis = protein C deficiency; prevent with heparin cover when starting warfarin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thalassaemias",
+  "stem": "A 17-year-old with beta-thalassaemia major has had transfusions every 3-4 weeks since infancy. Pre-transfusion Hb is 95 g/L. Serum ferritin is 3200 µg/L, and cardiac MRI T2* shows myocardial iron loading. Renal and liver function are normal. What is the most appropriate treatment to reduce his iron burden?",
+  "opts": [
+   {
+    "t": "Regular venesection",
+    "ok": false,
+    "why": "Venesection would worsen his transfusion-dependent anaemia; it is for haemochromatosis."
+   },
+   {
+    "t": "Oral hydroxycarbamide",
+    "ok": false,
+    "why": "Raises HbF and is used mainly in sickle cell disease; it does not remove iron."
+   },
+   {
+    "t": "Subcutaneous desferrioxamine infusions",
+    "ok": true,
+    "why": "Transfusional iron overload in thalassaemia major is treated with iron chelation, for example desferrioxamine (or oral deferasirox/deferiprone)."
+   },
+   {
+    "t": "Splenectomy",
+    "ok": false,
+    "why": "May reduce transfusion need but does not remove stored iron."
+   },
+   {
+    "t": "Oral folic acid",
+    "ok": false,
+    "why": "Supports erythropoiesis but has no effect on iron overload."
+   }
+  ],
+  "flip": "Thalassaemia major: regular transfusion plus iron chelation (desferrioxamine SC, deferasirox oral); cardiac iron overload is the leading cause of death.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Vitamin B12 Deficiency",
+  "stem": "A 64-year-old vegan woman has 4 months of tingling feet and unsteadiness, worse in the dark. Examination shows loss of vibration sense and joint position sense in the feet, positive Romberg's test, absent ankle jerks and bilateral extensor plantars. Hb 104 g/L, MCV 109 fL. Which spinal cord tracts are principally affected?",
+  "opts": [
+   {
+    "t": "Anterior corticospinal and spinothalamic tracts only",
+    "ok": false,
+    "why": "An anterior cord pattern spares the dorsal columns, which are clearly involved here."
+   },
+   {
+    "t": "Dorsal columns and lateral corticospinal tracts",
+    "ok": true,
+    "why": "Subacute combined degeneration from B12 deficiency affects the dorsal columns (vibration, proprioception) and lateral corticospinal tracts (upper motor neuron signs), often with peripheral neuropathy (absent ankle jerks)."
+   },
+   {
+    "t": "Spinothalamic tracts and anterior horn cells",
+    "ok": false,
+    "why": "This pattern fits syringomyelia (dissociated sensory loss, wasting), not B12 deficiency."
+   },
+   {
+    "t": "Dorsal columns only",
+    "ok": false,
+    "why": "Pure dorsal column loss (eg tabes dorsalis) would not cause extensor plantars."
+   },
+   {
+    "t": "Anterior horn cells and lateral corticospinal tracts",
+    "ok": false,
+    "why": "This is motor neuron disease, with no sensory loss."
+   }
+  ],
+  "flip": "Subacute combined degeneration (B12): dorsal columns plus lateral corticospinal tracts; absent ankle jerks with extensor plantars; give B12 before folate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Hairy Cell Leukaemia",
+  "stem": "A 55-year-old man presents with fatigue and recurrent chest infections. He has massive splenomegaly. Hb 96 g/L, WCC 2.1 x10^9/L, neutrophils 0.6 x10^9/L, monocytes 0.0 x10^9/L, platelets 74 x10^9/L. Bone marrow aspirate gives a dry tap. Flow cytometry shows B cells positive for CD11c, CD25, CD103 and annexin A1, and BRAF V600E is detected. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Hydroxycarbamide",
+    "ok": false,
+    "why": "Used for myeloproliferative neoplasms; not effective therapy for HCL."
+   },
+   {
+    "t": "Imatinib",
+    "ok": false,
+    "why": "A BCR-ABL tyrosine kinase inhibitor for CML and Ph+ ALL."
+   },
+   {
+    "t": "R-CHOP",
+    "ok": false,
+    "why": "Standard for diffuse large B-cell lymphoma, not first-line for HCL."
+   },
+   {
+    "t": "Cladribine",
+    "ok": true,
+    "why": "Purine analogues (cladribine preferred, or pentostatin), usually as a single course, give long remissions in hairy cell leukaemia."
+   },
+   {
+    "t": "All-trans retinoic acid",
+    "ok": false,
+    "why": "Used for acute promyelocytic leukaemia."
+   }
+  ],
+  "flip": "Hairy cell leukaemia: pancytopenia, monocytopenia, splenomegaly, dry tap, CD11c/CD25/CD103, BRAF V600E; first line cladribine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Hodgkin's Lymphoma",
+  "stem": "A 32-year-old man finished 6 cycles of ABVD for Hodgkin's lymphoma 2 months ago. He now has progressive exertional breathlessness and a dry cough. There are fine bibasal inspiratory crackles. Spirometry shows a restrictive pattern and TLCO is 48% predicted. High-resolution CT shows subpleural reticulation at both bases. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Bleomycin",
+    "ok": true,
+    "why": "Bleomycin (in ABVD) causes dose-related pneumonitis and pulmonary fibrosis; the risk rises with high oxygen concentrations, age and renal impairment."
+   },
+   {
+    "t": "Dacarbazine",
+    "ok": false,
+    "why": "Mainly nausea, vomiting and myelosuppression."
+   },
+   {
+    "t": "Doxorubicin",
+    "ok": false,
+    "why": "Its key toxicity is dose-related cardiomyopathy."
+   },
+   {
+    "t": "Prednisolone",
+    "ok": false,
+    "why": "Not part of ABVD and not a cause of pulmonary fibrosis."
+   },
+   {
+    "t": "Vinblastine",
+    "ok": false,
+    "why": "Mainly causes myelosuppression and neuropathy."
+   }
+  ],
+  "flip": "ABVD toxicities: bleomycin causes lung fibrosis; doxorubicin causes cardiomyopathy; vinblastine causes neuropathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Methaemoglobinaemia",
+  "stem": "A 41-year-old man with newly diagnosed dermatitis herpetiformis is started on a new oral drug. Ten days later he has headache and breathlessness and looks grey-blue. SpO2 by pulse oximetry is 86% on 15 L/min oxygen, while arterial PaO2 is 38 kPa. Co-oximetry shows methaemoglobin 18%. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Methotrexate",
+    "ok": false,
+    "why": "Causes myelosuppression, not methaemoglobinaemia."
+   },
+   {
+    "t": "Sulfasalazine",
+    "ok": false,
+    "why": "Sulfonamides (sulfapyridine, sometimes sulfasalazine) are second-line options in dermatitis herpetiformis, but dapsone is first line and the classic oxidant cause of methaemoglobinaemia."
+   },
+   {
+    "t": "Prednisolone",
+    "ok": false,
+    "why": "Does not oxidise haemoglobin."
+   },
+   {
+    "t": "Dapsone",
+    "ok": true,
+    "why": "Dapsone, used for dermatitis herpetiformis, is a classic oxidant cause of methaemoglobinaemia (and haemolysis in G6PD deficiency)."
+   },
+   {
+    "t": "Hydroxychloroquine",
+    "ok": false,
+    "why": "Not a recognised cause of methaemoglobinaemia and not used for dermatitis herpetiformis."
+   }
+  ],
+  "flip": "Methaemoglobinaemia: low SpO2 despite high PaO2 (a saturation gap); causes include dapsone, nitrates, local anaesthetics (prilocaine, benzocaine), primaquine; treat with IV methylthioninium chloride.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Essential Thrombocytosis",
+  "stem": "A 58-year-old woman has a platelet count of 820 x10^9/L on three occasions over 4 months. Hb and WCC are normal, ferritin and CRP are normal, and there is no splenomegaly. BCR-ABL1 is negative. Bone marrow shows increased large, mature megakaryocytes without fibrosis. Which molecular abnormality is most likely to be found?",
+  "opts": [
+   {
+    "t": "t(15;17) PML-RARA",
+    "ok": false,
+    "why": "Defines acute promyelocytic leukaemia."
+   },
+   {
+    "t": "JAK2 V617F mutation",
+    "ok": true,
+    "why": "Driver mutations are present in about 90% of ET: JAK2 V617F (most common, about 55-60%), then CALR, then MPL."
+   },
+   {
+    "t": "BRAF V600E",
+    "ok": false,
+    "why": "Typical of hairy cell leukaemia, not myeloproliferative neoplasms."
+   },
+   {
+    "t": "MPL W515 mutation",
+    "ok": false,
+    "why": "Found in only a small minority (about 3-5%) of ET."
+   },
+   {
+    "t": "CALR exon 9 mutation",
+    "ok": false,
+    "why": "The second most common ET driver (about 20-25%), less common than JAK2."
+   }
+  ],
+  "flip": "Essential thrombocythaemia: JAK2 V617F (most common) more often than CALR, then MPL; exclude reactive causes and BCR-ABL1 (CML).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Acute Myeloid Leukaemia",
+  "stem": "A 66-year-old man with newly diagnosed AML (non-APL) is due to start induction chemotherapy. WCC 142 x10^9/L, urate 0.62 mmol/L (0.20-0.43), potassium 4.9 mmol/L, phosphate 1.6 mmol/L, creatinine 118 µmol/L (60-110). He is well hydrated with IV fluids. Which drug is most appropriate to prevent tumour lysis syndrome?",
+  "opts": [
+   {
+    "t": "Allopurinol",
+    "ok": false,
+    "why": "Suitable for low or intermediate risk; it only stops new urate forming and does not clear existing urate."
+   },
+   {
+    "t": "Sodium bicarbonate infusion for urinary alkalinisation",
+    "ok": false,
+    "why": "No longer recommended; it promotes calcium phosphate and xanthine precipitation."
+   },
+   {
+    "t": "Rasburicase",
+    "ok": true,
+    "why": "With high-risk tumour lysis features (very high WCC, already raised urate, renal impairment), rasburicase is preferred; it rapidly breaks down existing urate to allantoin."
+   },
+   {
+    "t": "Febuxostat",
+    "ok": false,
+    "why": "Another xanthine oxidase inhibitor with the same limitation as allopurinol in high-risk TLS."
+   },
+   {
+    "t": "Furosemide",
+    "ok": false,
+    "why": "Not used for TLS prophylaxis in a euvolaemic patient; hydration is the priority."
+   }
+  ],
+  "flip": "High-risk tumour lysis: IV hydration plus rasburicase (avoid in G6PD deficiency); allopurinol for lower risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Splenectomy and Hyposplenism",
+  "stem": "A 35-year-old man had a splenectomy 4 months ago after a road traffic collision. A routine full blood count shows platelets of 520 x10^9/L, and a blood film is examined. Which finding on the film is most characteristic of his asplenic state?",
+  "opts": [
+   {
+    "t": "Howell-Jolly bodies",
+    "ok": true,
+    "why": "Nuclear remnants normally removed by the spleen persist after splenectomy; target cells, Pappenheimer bodies and acanthocytes may also be seen."
+   },
+   {
+    "t": "Auer rods",
+    "ok": false,
+    "why": "Seen in myeloblasts in AML."
+   },
+   {
+    "t": "Rouleaux formation",
+    "ok": false,
+    "why": "Suggests raised plasma proteins, eg myeloma or inflammation."
+   },
+   {
+    "t": "Schistocytes",
+    "ok": false,
+    "why": "Red cell fragments indicate microangiopathic haemolysis."
+   },
+   {
+    "t": "Smudge cells",
+    "ok": false,
+    "why": "Characteristic of chronic lymphocytic leukaemia."
+   }
+  ],
+  "flip": "Hyposplenism film: Howell-Jolly bodies, Pappenheimer bodies, target cells, acanthocytes; transient thrombocytosis after splenectomy.",
+  "check": false
+ }
+]

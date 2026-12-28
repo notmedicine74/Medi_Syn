@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-dermatology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Rosacea",
+  "stem": "A 46-year-old woman has persistent facial redness across the cheeks and nose, worse with alcohol and hot drinks. There are no papules, pustules or telangiectasia, and avoiding triggers and using sunscreen have not helped. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Topical brimonidine gel",
+    "ok": true,
+    "why": "Correct: alpha-2 agonist vasoconstrictor for persistent erythema of rosacea."
+   },
+   {
+    "t": "Topical hydrocortisone",
+    "ok": false,
+    "why": "Topical steroids worsen rosacea."
+   },
+   {
+    "t": "Oral isotretinoin",
+    "ok": false,
+    "why": "Specialist option for severe refractory papulopustular/phymatous disease."
+   },
+   {
+    "t": "Oral lymecycline",
+    "ok": false,
+    "why": "Used for papulopustular rosacea, not erythema alone."
+   },
+   {
+    "t": "Topical benzoyl peroxide",
+    "ok": false,
+    "why": "Acne treatment; irritant in rosacea."
+   }
+  ],
+  "flip": "Rosacea: erythema - brimonidine; papulopustular - topical ivermectin/metronidazole/azelaic acid, oral tetracycline if moderate-severe; avoid steroids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Pityriasis rosea",
+  "stem": "A 19-year-old man developed a single 3 cm oval salmon-pink scaly patch on his trunk, followed 10 days later by multiple smaller oval patches aligned along skin creases in a 'Christmas tree' pattern. He is well and mildly itchy. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Reassurance; expect resolution within about 12 weeks, with emollient for itch",
+    "ok": true,
+    "why": "Correct: pityriasis rosea is self-limiting."
+   },
+   {
+    "t": "Oral aciclovir",
+    "ok": false,
+    "why": "Not routinely recommended."
+   },
+   {
+    "t": "Topical terbinafine",
+    "ok": false,
+    "why": "Treats tinea corporis, a differential for the herald patch."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Not indicated."
+   },
+   {
+    "t": "Narrowband UVB as first-line",
+    "ok": false,
+    "why": "Not first-line for a self-limiting condition."
+   }
+  ],
+  "flip": "Pityriasis rosea: herald patch then fir-tree rash; self-limiting 6-12 weeks; check syphilis serology if atypical.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Molluscum Contagiosum",
+  "stem": "A 5-year-old girl has 15 small, firm, pearly, dome-shaped papules with central umbilication on her trunk and axillae. She has mild atopic eczema and is otherwise well. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Reassure that lesions resolve spontaneously, usually within 18 months",
+    "ok": true,
+    "why": "Correct: self-limiting poxvirus infection; treatment not routinely needed."
+   },
+   {
+    "t": "Cryotherapy to all lesions",
+    "ok": false,
+    "why": "Painful and not recommended routinely in children."
+   },
+   {
+    "t": "Oral aciclovir",
+    "ok": false,
+    "why": "Not effective against poxvirus."
+   },
+   {
+    "t": "Topical potent corticosteroid to the lesions",
+    "ok": false,
+    "why": "Not a treatment for molluscum."
+   },
+   {
+    "t": "Refer urgently to dermatology",
+    "ok": false,
+    "why": "Only if immunocompromised, eyelid/ocular involvement or diagnostic doubt."
+   }
+  ],
+  "flip": "Molluscum: poxvirus, umbilicated papules; reassure; extensive lesions in adults - consider HIV.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Vitiligo",
+  "stem": "A 28-year-old woman has symmetrical, well-demarcated depigmented macules on her hands and around her mouth which enhance under Wood's lamp. Which associated condition should be screened for most routinely?",
+  "opts": [
+   {
+    "t": "Autoimmune thyroid disease",
+    "ok": true,
+    "why": "Correct: the most common autoimmune association of vitiligo."
+   },
+   {
+    "t": "Coeliac disease",
+    "ok": false,
+    "why": "Less common association."
+   },
+   {
+    "t": "Systemic lupus erythematosus",
+    "ok": false,
+    "why": "Not the commonest association."
+   },
+   {
+    "t": "Hepatitis C infection",
+    "ok": false,
+    "why": "Associated with lichen planus and PCT."
+   },
+   {
+    "t": "Sarcoidosis",
+    "ok": false,
+    "why": "Not a specific association."
+   }
+  ],
+  "flip": "Vitiligo: autoimmune melanocyte loss; check TFTs; associations: thyroid, T1DM, pernicious anaemia, Addison's, alopecia areata.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Lentigo Maligna",
+  "stem": "An 81-year-old retired farmer has a slowly enlarging, irregular, flat, variegated brown-black macule on his cheek, present for 8 years and now 3 cm across. There is no palpable nodule. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Lentigo maligna (melanoma in situ)",
+    "ok": true,
+    "why": "Correct: slow-growing flat irregular pigmented lesion on chronically sun-damaged face of elderly."
+   },
+   {
+    "t": "Seborrhoeic keratosis",
+    "ok": false,
+    "why": "Raised, warty, 'stuck-on' lesion."
+   },
+   {
+    "t": "Solar lentigo",
+    "ok": false,
+    "why": "Small, uniform pigmentation; not irregular variegated."
+   },
+   {
+    "t": "Nodular melanoma",
+    "ok": false,
+    "why": "Rapidly growing raised nodule."
+   },
+   {
+    "t": "Pigmented basal cell carcinoma",
+    "ok": false,
+    "why": "Usually pearly with telangiectasia and rolled edge."
+   }
+  ],
+  "flip": "Lentigo maligna = melanoma in situ; invasive form = lentigo maligna melanoma; treat by excision.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Cutaneous T Cell Lymphoma",
+  "stem": "A 64-year-old man has generalised erythroderma with intense itch and lymphadenopathy. Peripheral blood film shows many atypical lymphocytes with cerebriform nuclei. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Sezary syndrome",
+    "ok": true,
+    "why": "Correct: leukaemic CTCL - erythroderma, lymphadenopathy, circulating Sezary cells."
+   },
+   {
+    "t": "Mycosis fungoides, patch stage",
+    "ok": false,
+    "why": "Patches/plaques without significant circulating Sezary cells."
+   },
+   {
+    "t": "Chronic lymphocytic leukaemia",
+    "ok": false,
+    "why": "Smudge cells; B-cell, not cerebriform."
+   },
+   {
+    "t": "Adult T-cell leukaemia/lymphoma",
+    "ok": false,
+    "why": "HTLV-1; 'flower cells', hypercalcaemia."
+   },
+   {
+    "t": "Erythrodermic psoriasis",
+    "ok": false,
+    "why": "No circulating atypical lymphocytes."
+   }
+  ],
+  "flip": "CTCL: mycosis fungoides (CD4+ cerebriform cells in skin); Sezary = erythroderma + nodes + Sezary cells in blood.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Leprosy",
+  "stem": "A 34-year-old man from India has a single well-defined hypopigmented patch on his forearm with loss of sensation to light touch and pinprick. There are no other lesions and no peripheral nerve enlargement. Slit-skin smears are negative. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Rifampicin, dapsone and clofazimine for 6 months",
+    "ok": true,
+    "why": "Correct: WHO (2018) paucibacillary leprosy (1-5 lesions, smear negative) - 3-drug MDT for 6 months (12 months if multibacillary)."
+   },
+   {
+    "t": "Isoniazid, rifampicin, pyrazinamide and ethambutol",
+    "ok": false,
+    "why": "Tuberculosis regimen."
+   },
+   {
+    "t": "Oral prednisolone alone",
+    "ok": false,
+    "why": "Used for reactions, not infection."
+   },
+   {
+    "t": "Topical clotrimazole",
+    "ok": false,
+    "why": "For superficial fungal infection."
+   },
+   {
+    "t": "Benzathine benzylpenicillin",
+    "ok": false,
+    "why": "Treats syphilis."
+   }
+  ],
+  "flip": "Leprosy (M. leprae): anaesthetic hypopigmented patch; WHO MDT rifampicin + dapsone + clofazimine for all - PB 6 months, MB (>5 lesions, nerve involvement or smear +ve) 12 months. Older regimen omitted clofazimine in PB.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Henoch–Schönlein Purpura",
+  "stem": "A 7-year-old boy has palpable purpura over his buttocks and legs, abdominal pain and knee arthralgia 2 weeks after an upper respiratory tract infection. Platelets and coagulation are normal. What is the most important follow-up?",
+  "opts": [
+   {
+    "t": "Serial urinalysis and blood pressure monitoring",
+    "ok": true,
+    "why": "Correct: detects IgA vasculitis nephritis, the main determinant of long-term prognosis."
+   },
+   {
+    "t": "Repeat platelet count weekly",
+    "ok": false,
+    "why": "Platelets are normal; not thrombocytopenic purpura."
+   },
+   {
+    "t": "Echocardiography",
+    "ok": false,
+    "why": "For Kawasaki disease."
+   },
+   {
+    "t": "Serial ASOT titres",
+    "ok": false,
+    "why": "Not required."
+   },
+   {
+    "t": "Bone marrow aspirate",
+    "ok": false,
+    "why": "Not indicated with normal counts."
+   }
+  ],
+  "flip": "HSP (IgA vasculitis): palpable purpura with normal platelets; monitor urine and BP for nephritis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Syphilis",
+  "stem": "A 26-year-old man has a non-itchy copper-coloured maculopapular rash on his trunk, palms and soles, with oral snail-track ulcers. A painless genital ulcer healed 6 weeks ago. Treponemal and non-treponemal serology are positive. He has no penicillin allergy. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Single dose of IM benzathine benzylpenicillin 2.4 MU",
+    "ok": true,
+    "why": "Correct: BASHH treatment for early (primary/secondary) syphilis."
+   },
+   {
+    "t": "Oral aciclovir",
+    "ok": false,
+    "why": "Herpes simplex treatment."
+   },
+   {
+    "t": "Single dose of oral azithromycin as first-line",
+    "ok": false,
+    "why": "Resistance; not first-line."
+   },
+   {
+    "t": "IM ceftriaxone 1 g single dose",
+    "ok": false,
+    "why": "Treats gonorrhoea."
+   },
+   {
+    "t": "Three weekly doses of IM benzathine benzylpenicillin",
+    "ok": false,
+    "why": "For late latent/tertiary (non-neuro) syphilis."
+   }
+  ],
+  "flip": "Early syphilis: benzathine penicillin 2.4 MU IM once; late: weekly x3; warn about Jarisch-Herxheimer reaction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Skin and Systemic Disease",
+  "stem": "A 32-year-old woman with type 1 diabetes has shiny, yellow-brown, atrophic plaques with telangiectasia and a violaceous edge on both shins. They are painless. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Necrobiosis lipoidica",
+    "ok": true,
+    "why": "Correct: classic shin plaques associated with diabetes."
+   },
+   {
+    "t": "Pretibial myxoedema",
+    "ok": false,
+    "why": "Thyroid (Graves) disease; non-pitting peau d'orange plaques."
+   },
+   {
+    "t": "Erythema nodosum",
+    "ok": false,
+    "why": "Tender, red, non-ulcerating nodules."
+   },
+   {
+    "t": "Diabetic dermopathy",
+    "ok": false,
+    "why": "Small brown atrophic macules, no yellow plaques."
+   },
+   {
+    "t": "Pyoderma gangrenosum",
+    "ok": false,
+    "why": "Painful ulcer with undermined violaceous edge."
+   }
+  ],
+  "flip": "Necrobiosis lipoidica: yellow atrophic shin plaques, diabetes; may ulcerate; topical/intralesional steroids.",
+  "check": false
+ }
+]

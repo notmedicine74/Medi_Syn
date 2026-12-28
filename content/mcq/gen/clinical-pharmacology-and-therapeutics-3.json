@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Dyskinesia And Dystonia",
+  "stem": "A 19-year-old man is brought to the emergency department 36 hours after being started on haloperidol for an acute psychotic episode. His neck is twisted to the right, his eyes are fixed in upward gaze and he is distressed. He is alert and orientated, temperature 36.9 C, CK 180 U/L (reference <200). What is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "Oral tetrabenazine",
+    "ok": false,
+    "why": "Used for tardive dyskinesia/chorea, not acute dystonia."
+   },
+   {
+    "t": "IV procyclidine",
+    "ok": true,
+    "why": "Correct: acute dystonia is treated with an anticholinergic such as procyclidine (IV/IM for rapid effect)."
+   },
+   {
+    "t": "IV lorazepam alone",
+    "ok": false,
+    "why": "May reduce distress but is not the specific first-line treatment."
+   },
+   {
+    "t": "IV dantrolene",
+    "ok": false,
+    "why": "Used for neuroleptic malignant syndrome; he is afebrile with normal CK."
+   },
+   {
+    "t": "Oral propranolol",
+    "ok": false,
+    "why": "Treats akathisia, not acute dystonia."
+   }
+  ],
+  "flip": "Acute dystonia occurs within hours to days of starting antipsychotics/antiemetics: treat with IV/IM procyclidine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Gout",
+  "stem": "A 58-year-old man with a renal transplant takes azathioprine and prednisolone. After recurrent gout attacks his GP starts allopurinol at the usual dose. Three weeks later he has fever and mouth ulcers; neutrophils are 0.3 x 10^9/L. What is the mechanism of this interaction?",
+  "opts": [
+   {
+    "t": "Induction of CYP3A4",
+    "ok": false,
+    "why": "Neither drug interaction is mediated by CYP3A4 induction."
+   },
+   {
+    "t": "Displacement of azathioprine from albumin",
+    "ok": false,
+    "why": "Protein-binding displacement is not the mechanism."
+   },
+   {
+    "t": "Inhibition of thiopurine methyltransferase",
+    "ok": false,
+    "why": "Allopurinol does not inhibit TPMT; low TPMT is a genetic risk factor."
+   },
+   {
+    "t": "Reduced renal tubular secretion of prednisolone",
+    "ok": false,
+    "why": "Prednisolone does not cause neutropenia by this route."
+   },
+   {
+    "t": "Inhibition of xanthine oxidase reducing metabolism of 6-mercaptopurine",
+    "ok": true,
+    "why": "Correct: xanthine oxidase inactivates 6-MP (azathioprine metabolite); allopurinol blocks this, causing marrow toxicity."
+   }
+  ],
+  "flip": "Allopurinol (and febuxostat) + azathioprine/mercaptopurine: xanthine oxidase inhibition causes severe myelosuppression; avoid or cut thiopurine dose to ~25%.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Mode of Action of Rheumatological Drugs",
+  "stem": "A 46-year-old woman with rheumatoid arthritis is started on weekly oral methotrexate. She is advised to take folic acid on a different day of the week. Which enzyme is principally inhibited by methotrexate?",
+  "opts": [
+   {
+    "t": "Calcineurin",
+    "ok": false,
+    "why": "This is the target of ciclosporin and tacrolimus."
+   },
+   {
+    "t": "Inosine monophosphate dehydrogenase",
+    "ok": false,
+    "why": "This is the target of mycophenolate."
+   },
+   {
+    "t": "Dihydrofolate reductase",
+    "ok": true,
+    "why": "Correct: methotrexate inhibits dihydrofolate reductase, reducing tetrahydrofolate and purine/thymidine synthesis."
+   },
+   {
+    "t": "Dihydroorotate dehydrogenase",
+    "ok": false,
+    "why": "This is the target of leflunomide."
+   },
+   {
+    "t": "Cyclo-oxygenase 2",
+    "ok": false,
+    "why": "This is the target of NSAIDs/coxibs."
+   }
+  ],
+  "flip": "Methotrexate = dihydrofolate reductase inhibitor; leflunomide = DHODH; mycophenolate = IMPDH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Mode of Action of Drugs in Cardiology",
+  "stem": "A 67-year-old man with heart failure with reduced ejection fraction (LVEF 30%) remains symptomatic on optimal therapy. He is in sinus rhythm with a resting heart rate of 82/min. A drug is added that slows the heart rate without affecting contractility or blood pressure. What is its mechanism of action?",
+  "opts": [
+   {
+    "t": "Blockade of beta-1 adrenoceptors",
+    "ok": false,
+    "why": "Beta-blockers are negatively inotropic and lower blood pressure."
+   },
+   {
+    "t": "Inhibition of Na+/K+ ATPase",
+    "ok": false,
+    "why": "This is digoxin, which is positively inotropic."
+   },
+   {
+    "t": "Inhibition of the funny (If) current in the sinoatrial node",
+    "ok": true,
+    "why": "Correct: ivabradine blocks the If current in SA node pacemaker cells; requires sinus rhythm."
+   },
+   {
+    "t": "Blockade of potassium channels prolonging repolarisation",
+    "ok": false,
+    "why": "This describes class III drugs such as amiodarone."
+   },
+   {
+    "t": "Blockade of L-type calcium channels",
+    "ok": false,
+    "why": "Rate-limiting calcium channel blockers are negatively inotropic and avoided in HFrEF."
+   }
+  ],
+  "flip": "Ivabradine: If channel inhibitor in SA node; only works in sinus rhythm; HFrEF with HR >=75/min.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Immunosuppressive Drugs",
+  "stem": "A 52-year-old woman with a kidney transplant is maintained on ciclosporin. Which best describes the mechanism by which ciclosporin produces immunosuppression?",
+  "opts": [
+   {
+    "t": "Binds FKBP-12 and inhibits mTOR",
+    "ok": false,
+    "why": "This is sirolimus."
+   },
+   {
+    "t": "Inhibits purine synthesis in lymphocytes via IMPDH",
+    "ok": false,
+    "why": "This is mycophenolate."
+   },
+   {
+    "t": "Depletes CD52-positive lymphocytes",
+    "ok": false,
+    "why": "This is alemtuzumab."
+   },
+   {
+    "t": "Blocks the IL-2 receptor alpha chain (CD25)",
+    "ok": false,
+    "why": "This is basiliximab."
+   },
+   {
+    "t": "Binds cyclophilin and inhibits calcineurin, reducing IL-2 transcription in T cells",
+    "ok": true,
+    "why": "Correct: calcineurin inhibition prevents NFAT dephosphorylation and IL-2 production."
+   }
+  ],
+  "flip": "Ciclosporin (cyclophilin) and tacrolimus (FKBP-12) inhibit calcineurin; side effects include nephrotoxicity, hypertension, gum hypertrophy (ciclosporin), hirsutism.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Anti-Emetics",
+  "stem": "A 74-year-old man with Parkinson's disease on co-careldopa develops nausea after starting a course of palliative radiotherapy. Which anti-emetic is most appropriate?",
+  "opts": [
+   {
+    "t": "Prochlorperazine",
+    "ok": false,
+    "why": "Phenothiazine D2 antagonist; worsens parkinsonism."
+   },
+   {
+    "t": "Levomepromazine",
+    "ok": false,
+    "why": "Phenothiazine with D2 blockade; can worsen parkinsonism."
+   },
+   {
+    "t": "Haloperidol",
+    "ok": false,
+    "why": "Central D2 antagonist; worsens parkinsonism."
+   },
+   {
+    "t": "Domperidone",
+    "ok": true,
+    "why": "Correct: peripheral D2 antagonist that does not cross the blood-brain barrier, so does not worsen parkinsonism."
+   },
+   {
+    "t": "Metoclopramide",
+    "ok": false,
+    "why": "Central D2 antagonist; worsens parkinsonism and should be avoided."
+   }
+  ],
+  "flip": "In Parkinson's disease avoid metoclopramide, haloperidol and phenothiazines; domperidone (or ondansetron/cyclizine) is preferred.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Hyperprolactinaemia and Prolactinoma",
+  "stem": "A 28-year-old woman with schizophrenia reports 4 months of amenorrhoea and galactorrhoea. Pregnancy test is negative and prolactin is 2,400 mU/L (reference <500). MRI pituitary is normal. Which of the following drugs is she most likely to be taking?",
+  "opts": [
+   {
+    "t": "Quetiapine",
+    "ok": false,
+    "why": "Prolactin-sparing at usual doses."
+   },
+   {
+    "t": "Clozapine",
+    "ok": false,
+    "why": "Little effect on prolactin."
+   },
+   {
+    "t": "Bromocriptine",
+    "ok": false,
+    "why": "Dopamine agonist that lowers prolactin."
+   },
+   {
+    "t": "Aripiprazole",
+    "ok": false,
+    "why": "D2 partial agonist; tends to lower prolactin."
+   },
+   {
+    "t": "Risperidone",
+    "ok": true,
+    "why": "Correct: risperidone is the antipsychotic most associated with hyperprolactinaemia."
+   }
+  ],
+  "flip": "Risperidone, amisulpride and typical antipsychotics raise prolactin; aripiprazole, clozapine and quetiapine are prolactin-sparing.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Mode of Action of Endocrinological Drugs",
+  "stem": "A 55-year-old man with type 2 diabetes on metformin was recently started on dapagliflozin. He presents with vomiting and abdominal pain after 3 days of poor oral intake. Glucose 10.8 mmol/L, pH 7.18, HCO3- 9 mmol/L, blood ketones 5.2 mmol/L. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Lactic acidosis due to metformin",
+    "ok": false,
+    "why": "Ketones are markedly raised, pointing to ketoacidosis."
+   },
+   {
+    "t": "Alcoholic ketoacidosis",
+    "ok": false,
+    "why": "No alcohol history; SGLT2 inhibitor is the key clue."
+   },
+   {
+    "t": "Euglycaemic diabetic ketoacidosis",
+    "ok": true,
+    "why": "Correct: SGLT2 inhibitors can cause DKA with only modestly raised glucose, especially with reduced intake or illness."
+   },
+   {
+    "t": "Starvation ketosis",
+    "ok": false,
+    "why": "Starvation ketosis does not cause pH 7.18 with bicarbonate 9 mmol/L."
+   },
+   {
+    "t": "Hyperosmolar hyperglycaemic state",
+    "ok": false,
+    "why": "Glucose is not markedly raised and there is significant ketoacidosis."
+   }
+  ],
+  "flip": "SGLT2 inhibitors (-gliflozins) block glucose reabsorption in the proximal tubule; risk of euglycaemic DKA, genital infection and Fournier's gangrene; stop during acute illness.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Photosensitivity",
+  "stem": "A 71-year-old man develops a slate-grey discolouration of his face and hands, worse in sun-exposed areas. He also reports blurred haloes around lights. Which drug is the most likely cause?",
+  "opts": [
+   {
+    "t": "Doxycycline",
+    "ok": false,
+    "why": "Phototoxic but does not cause slate-grey pigmentation with corneal deposits."
+   },
+   {
+    "t": "Amiodarone",
+    "ok": true,
+    "why": "Correct: causes phototoxicity, slate-grey skin pigmentation and corneal microdeposits."
+   },
+   {
+    "t": "Digoxin",
+    "ok": false,
+    "why": "Causes yellow-green vision (xanthopsia) but not skin pigmentation."
+   },
+   {
+    "t": "Bendroflumethiazide",
+    "ok": false,
+    "why": "Photosensitivity but not slate-grey pigmentation."
+   },
+   {
+    "t": "Ciprofloxacin",
+    "ok": false,
+    "why": "Phototoxic but not associated with slate-grey pigmentation."
+   }
+  ],
+  "flip": "Amiodarone: blue-grey skin, corneal microdeposits, thyroid dysfunction, pulmonary fibrosis, hepatotoxicity, peripheral neuropathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "C.difficile and Pseudomembranous Colitis",
+  "stem": "A 78-year-old woman develops 6 episodes of watery diarrhoea per day, 5 days after a course of co-amoxiclav. Temperature 37.6 C, WCC 13 x 10^9/L, creatinine normal. Stool is positive for C. difficile toxin. This is her first episode. According to NICE, what is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "IV vancomycin",
+    "ok": false,
+    "why": "IV vancomycin is not excreted into the gut lumen and is ineffective."
+   },
+   {
+    "t": "Loperamide",
+    "ok": false,
+    "why": "Antimotility agents should be avoided in C. difficile infection."
+   },
+   {
+    "t": "Oral fidaxomicin for 10 days",
+    "ok": false,
+    "why": "NICE (NG199) reserves fidaxomicin for when vancomycin is ineffective or for recurrence within 12 weeks."
+   },
+   {
+    "t": "Oral metronidazole for 10 days",
+    "ok": false,
+    "why": "No longer first line in NICE guidance."
+   },
+   {
+    "t": "Oral vancomycin for 10 days",
+    "ok": true,
+    "why": "Correct: NICE (NG199) recommends oral vancomycin first line for a first episode of C. difficile infection."
+   }
+  ],
+  "flip": "C. difficile first episode: stop causative antibiotic, oral vancomycin 10 days; fidaxomicin second line/recurrence; life-threatening: oral vancomycin + IV metronidazole.",
+  "check": false
+ }
+]

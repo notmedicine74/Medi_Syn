@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Chronic Kidney Disease",
+  "stem": "A 64-year-old man with CKD stage 4 (eGFR 22 mL/min/1.73m2) secondary to diabetic nephropathy has a phosphate of 2.1 mmol/L (0.8-1.5) despite 3 months of dietary phosphate restriction. Adjusted calcium is 2.28 mmol/L (2.2-2.6) and PTH is moderately raised. He is not on dialysis. What is the most appropriate first-line phosphate binder?",
+  "opts": [
+   {
+    "t": "Aluminium hydroxide",
+    "ok": false,
+    "why": "Avoided long term because of aluminium toxicity (encephalopathy, bone disease)."
+   },
+   {
+    "t": "Calcium acetate",
+    "ok": true,
+    "why": "NICE recommends calcium acetate as the first-line phosphate binder in CKD 4-5 when dietary restriction fails."
+   },
+   {
+    "t": "Cinacalcet",
+    "ok": false,
+    "why": "A calcimimetic for secondary/tertiary hyperparathyroidism, not a phosphate binder."
+   },
+   {
+    "t": "Lanthanum carbonate",
+    "ok": false,
+    "why": "Second-line, used if calcium-based binders are unsuitable or not tolerated."
+   },
+   {
+    "t": "Alfacalcidol",
+    "ok": false,
+    "why": "Activated vitamin D increases gut phosphate absorption and would worsen hyperphosphataemia."
+   }
+  ],
+  "flip": "CKD hyperphosphataemia: diet first, then calcium acetate first-line; sevelamer/lanthanum if calcium binders unsuitable.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Chronic Kidney Disease",
+  "stem": "A 58-year-old woman with CKD stage 4 attends the renal clinic. She is tired and breathless on exertion. Hb 91 g/L, MCV 84 fL, ferritin 48 µg/L, transferrin saturation 12%. B12 and folate are normal and there is no evidence of blood loss. The team is considering an erythropoiesis-stimulating agent (ESA). What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Correct iron deficiency before starting an ESA",
+    "ok": true,
+    "why": "Absolute or functional iron deficiency must be treated first; ESAs are ineffective without adequate iron stores."
+   },
+   {
+    "t": "Red cell transfusion to Hb >120 g/L",
+    "ok": false,
+    "why": "Transfusion is avoided where possible (sensitisation risks transplant) and high Hb targets increase cardiovascular risk."
+   },
+   {
+    "t": "Oral folic acid",
+    "ok": false,
+    "why": "Folate is normal."
+   },
+   {
+    "t": "Start an ESA now and recheck iron in 3 months",
+    "ok": false,
+    "why": "ESA response is blunted in iron deficiency; iron should be corrected first."
+   },
+   {
+    "t": "Bone marrow biopsy",
+    "ok": false,
+    "why": "Normocytic anaemia with iron deficiency in CKD 4 does not need marrow examination."
+   }
+  ],
+  "flip": "Anaemia of CKD: correct iron deficiency (ferritin/TSAT) before starting an ESA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Laboratory Markers of Liver, Pancreas and Gut Dysfunction",
+  "stem": "A 52-year-old man has routine bloods before elective surgery. He reports drinking about 60 units of alcohol per week. Bloods: AST 168 U/L (<40), ALT 64 U/L (<45), GGT 410 U/L (<55), ALP 118 U/L (30-130), bilirubin 18 µmol/L, MCV 104 fL. Hepatitis serology is negative. What is the most likely cause of his liver blood test abnormalities?",
+  "opts": [
+   {
+    "t": "Acute viral hepatitis",
+    "ok": false,
+    "why": "Transaminases would be in the thousands with ALT predominant; serology is negative."
+   },
+   {
+    "t": "Primary biliary cholangitis",
+    "ok": false,
+    "why": "Gives a cholestatic pattern with raised ALP."
+   },
+   {
+    "t": "Non-alcoholic fatty liver disease",
+    "ok": false,
+    "why": "Usually ALT > AST (ratio <1) until advanced fibrosis."
+   },
+   {
+    "t": "Alcohol-related liver disease",
+    "ok": true,
+    "why": "An AST:ALT ratio >2 with markedly raised GGT and macrocytosis is characteristic of alcohol-related liver injury."
+   },
+   {
+    "t": "Haemochromatosis",
+    "ok": false,
+    "why": "Would not explain the AST:ALT >2 with high GGT and macrocytosis in a heavy drinker."
+   }
+  ],
+  "flip": "AST:ALT >2 + raised GGT + macrocytosis suggests alcohol-related liver disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Laboratory Markers of Liver, Pancreas and Gut Dysfunction",
+  "stem": "A 74-year-old man has bloods for fatigue. ALP is 420 U/L (30-130); GGT, ALT, AST and bilirubin are normal. Adjusted calcium and phosphate are normal. Which is the most likely source of the raised ALP?",
+  "opts": [
+   {
+    "t": "Hepatic metastases",
+    "ok": false,
+    "why": "Liver infiltration typically raises GGT alongside ALP."
+   },
+   {
+    "t": "Biliary obstruction",
+    "ok": false,
+    "why": "Cholestasis raises both ALP and GGT."
+   },
+   {
+    "t": "Bone",
+    "ok": true,
+    "why": "A raised ALP with normal GGT indicates a non-hepatic (usually bone) source, eg Paget's disease or metastases."
+   },
+   {
+    "t": "Small intestine",
+    "ok": false,
+    "why": "Intestinal ALP is a minor fraction and does not cause this degree of rise."
+   },
+   {
+    "t": "Placenta",
+    "ok": false,
+    "why": "Placental ALP rises in pregnancy, not relevant here."
+   }
+  ],
+  "flip": "Raised ALP + normal GGT = bone origin; raised ALP + raised GGT = hepatobiliary origin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Genetic Counselling Including Patterns of Inheritance",
+  "stem": "A 24-year-old man's brother has cystic fibrosis. Both parents are healthy. He himself is clinically unaffected and has not had genetic testing. What is the probability that he is a carrier of a CFTR mutation?",
+  "opts": [
+   {
+    "t": "3/4",
+    "ok": false,
+    "why": "This is the probability of not being affected, not of being a carrier."
+   },
+   {
+    "t": "2/3",
+    "ok": true,
+    "why": "Children of two carriers are 1/4 affected, 1/2 carriers, 1/4 non-carriers; excluding the affected outcome, an unaffected sibling has a 2/3 chance of being a carrier."
+   },
+   {
+    "t": "1/4",
+    "ok": false,
+    "why": "This is the risk of being affected for each child of two carriers."
+   },
+   {
+    "t": "1/25",
+    "ok": false,
+    "why": "Approximate carrier frequency in the general UK population."
+   },
+   {
+    "t": "1/2",
+    "ok": false,
+    "why": "This is the carrier risk for any child of two carriers before excluding the affected outcome."
+   }
+  ],
+  "flip": "Unaffected sibling of an autosomal recessive patient has a 2/3 carrier risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Renal Tubular Acidosis",
+  "stem": "A 67-year-old man with type 2 diabetes and nephropathy (eGFR 42 mL/min/1.73m2) has bloods: Na 138 mmol/L, K 6.1 mmol/L, Cl 112 mmol/L, bicarbonate 17 mmol/L, glucose 8.4 mmol/L. Anion gap is normal. Plasma renin and aldosterone are both low. He is not taking ACE inhibitors or potassium-sparing diuretics. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Primary adrenal insufficiency",
+    "ok": false,
+    "why": "Renin would be high, not low."
+   },
+   {
+    "t": "Type 4 renal tubular acidosis",
+    "ok": true,
+    "why": "Hyporeninaemic hypoaldosteronism, typical of diabetic nephropathy, gives normal anion gap acidosis with hyperkalaemia."
+   },
+   {
+    "t": "Type 1 (distal) renal tubular acidosis",
+    "ok": false,
+    "why": "Causes hypokalaemia, high urine pH and nephrocalcinosis."
+   },
+   {
+    "t": "Type 2 (proximal) renal tubular acidosis",
+    "ok": false,
+    "why": "Causes hypokalaemia from bicarbonate wasting, often with Fanconi features."
+   },
+   {
+    "t": "Diabetic ketoacidosis",
+    "ok": false,
+    "why": "Causes a raised anion gap acidosis; glucose is only mildly raised."
+   }
+  ],
+  "flip": "Normal anion gap acidosis + hyperkalaemia in diabetic nephropathy = type 4 RTA (hyporeninaemic hypoaldosteronism).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "A 72-year-old woman started carbamazepine for trigeminal neuralgia 4 weeks ago and now has mild confusion. She is clinically euvolaemic. Bloods: Na 121 mmol/L, plasma osmolality 254 mOsm/kg, urine osmolality 480 mOsm/kg, urine sodium 52 mmol/L. TSH and 9am cortisol are normal. She takes no diuretics. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Hypovolaemic hyponatraemia from GI losses",
+    "ok": false,
+    "why": "Patient is euvolaemic and urine Na would be low (<30 mmol/L)."
+   },
+   {
+    "t": "Syndrome of inappropriate ADH secretion",
+    "ok": true,
+    "why": "Euvolaemic hypotonic hyponatraemia with inappropriately concentrated urine (>100 mOsm/kg) and urine Na >30 mmol/L, with normal thyroid and adrenal function; carbamazepine is a classic cause."
+   },
+   {
+    "t": "Pseudohyponatraemia",
+    "ok": false,
+    "why": "Plasma osmolality would be normal; here it is low."
+   },
+   {
+    "t": "Cerebral salt wasting",
+    "ok": false,
+    "why": "Associated with intracranial pathology and hypovolaemia."
+   },
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Urine would be maximally dilute (osmolality <100 mOsm/kg)."
+   }
+  ],
+  "flip": "SIADH: euvolaemic, low plasma osmolality, urine osmolality >100, urine Na >30, normal TSH and cortisol.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Drug interactions: statins",
+  "stem": "A 61-year-old man on simvastatin 40 mg daily for secondary prevention is prescribed clarithromycin for a chest infection. Five days later he presents with diffuse muscle pain, weakness and dark urine. CK is 18,500 U/L. What is the mechanism of this interaction?",
+  "opts": [
+   {
+    "t": "Direct myotoxicity of clarithromycin",
+    "ok": false,
+    "why": "Clarithromycin is not intrinsically myotoxic."
+   },
+   {
+    "t": "Induction of CYP3A4 by clarithromycin",
+    "ok": false,
+    "why": "Induction would lower statin levels and reduce toxicity."
+   },
+   {
+    "t": "Inhibition of CYP3A4 by clarithromycin, raising simvastatin levels",
+    "ok": true,
+    "why": "Simvastatin is metabolised by CYP3A4; macrolide inhibition increases exposure and the risk of myopathy/rhabdomyolysis. Simvastatin should be withheld during clarithromycin courses."
+   },
+   {
+    "t": "Displacement of simvastatin from plasma proteins",
+    "ok": false,
+    "why": "Protein-binding displacement is rarely clinically significant and is not the mechanism here."
+   },
+   {
+    "t": "Reduced renal excretion of simvastatin",
+    "ok": false,
+    "why": "Simvastatin is cleared hepatically, not renally."
+   }
+  ],
+  "flip": "Simvastatin + CYP3A4 inhibitors (macrolides, azoles, some calcium channel blockers) = myopathy/rhabdomyolysis risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Osteoporosis and Osteoporotic Fractures",
+  "stem": "A 68-year-old woman has a DEXA scan after a low-trauma wrist fracture. The lowest T-score at the femoral neck is -2.7 and the Z-score is -1.4. How should this result be classified?",
+  "opts": [
+   {
+    "t": "Osteomalacia",
+    "ok": false,
+    "why": "Osteomalacia is a defect of mineralisation diagnosed biochemically/radiologically (low phosphate/calcium, raised ALP, Looser zones), not by T-score."
+   },
+   {
+    "t": "Cannot be classified because the Z-score is used in postmenopausal women",
+    "ok": false,
+    "why": "T-scores, not Z-scores, are used to classify postmenopausal women; Z-scores are used in children and young adults."
+   },
+   {
+    "t": "Osteopenia",
+    "ok": false,
+    "why": "Osteopenia is a T-score between -1 and -2.5."
+   },
+   {
+    "t": "Normal bone density",
+    "ok": false,
+    "why": "Normal is a T-score above -1."
+   },
+   {
+    "t": "Osteoporosis",
+    "ok": true,
+    "why": "WHO definition: T-score at or below -2.5 SD below the young adult mean."
+   }
+  ],
+  "flip": "T-score ≤ -2.5 = osteoporosis; -1 to -2.5 = osteopenia; T-scores apply to postmenopausal women and older men.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Fluid Balance and Fluid Replacement Therapy",
+  "stem": "A 30-year-old woman weighing 60 kg is nil by mouth after abdominal surgery. She is haemodynamically stable, not hypovolaemic and has normal electrolytes and renal function. According to NICE guidance for routine adult IV maintenance, what is her approximate daily requirement for potassium?",
+  "opts": [
+   {
+    "t": "About 180 mmol/day",
+    "ok": false,
+    "why": "Far exceeds routine requirements and risks hyperkalaemia."
+   },
+   {
+    "t": "About 20 mmol/day",
+    "ok": false,
+    "why": "Too little; would risk hypokalaemia over several days."
+   },
+   {
+    "t": "None; potassium should not be given in the first 48 hours",
+    "ok": false,
+    "why": "Routine maintenance includes potassium if renal function is normal."
+   },
+   {
+    "t": "About 60 mmol/day",
+    "ok": true,
+    "why": "NICE: approximately 1 mmol/kg/day each of sodium, potassium and chloride, with 25-30 mL/kg/day water and 50-100 g/day glucose."
+   },
+   {
+    "t": "About 120 mmol/day",
+    "ok": false,
+    "why": "Double the routine requirement."
+   }
+  ],
+  "flip": "Adult IV maintenance (NICE): 25-30 mL/kg/day water, ~1 mmol/kg/day Na, K and Cl, 50-100 g/day glucose.",
+  "check": false
+ }
+]

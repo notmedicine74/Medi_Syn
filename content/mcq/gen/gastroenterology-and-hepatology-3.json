@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "MALToma",
+  "stem": "A 61-year-old man has dyspepsia and mild weight loss. Gastroscopy shows a thickened antral mucosa; biopsies show a low-grade marginal zone B-cell lymphoma confined to the stomach, with Helicobacter pylori organisms. Staging CT shows no nodal or distant disease. What is the most appropriate initial treatment?",
+  "opts": [
+   {
+    "t": "R-CHOP chemotherapy",
+    "ok": false,
+    "why": "Reserved for high-grade transformation or disease not responding to eradication."
+   },
+   {
+    "t": "Watch and wait with repeat gastroscopy in 12 months",
+    "ok": false,
+    "why": "Treating the antigenic stimulus is curative in most; observation alone is inappropriate."
+   },
+   {
+    "t": "Partial gastrectomy",
+    "ok": false,
+    "why": "Surgery is no longer first-line for localised MALT lymphoma."
+   },
+   {
+    "t": "Helicobacter pylori eradication therapy",
+    "ok": true,
+    "why": "Localised low-grade gastric MALT lymphoma is driven by H. pylori antigen; eradication induces remission in most cases."
+   },
+   {
+    "t": "Involved-field radiotherapy",
+    "ok": false,
+    "why": "Used for H. pylori-negative or eradication-refractory disease."
+   }
+  ],
+  "flip": "Low-grade gastric MALT lymphoma: first-line is H. pylori eradication; t(11;18) predicts poor response.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Iron Deficiency Anaemia",
+  "stem": "A 64-year-old man is found to have Hb 108 g/L (130-170), MCV 72 fL and ferritin 6 µg/L (30-400) on routine bloods. He has no gastrointestinal symptoms, takes no medication and eats a normal diet. Coeliac serology is negative. What is the most appropriate investigation?",
+  "opts": [
+   {
+    "t": "Oral iron trial and repeat FBC in 3 months without investigation",
+    "ok": false,
+    "why": "Unexplained IDA in an older man warrants urgent GI investigation."
+   },
+   {
+    "t": "Bidirectional endoscopy (gastroscopy and colonoscopy)",
+    "ok": true,
+    "why": "BSG guidance: confirmed IDA in men and post-menopausal women needs upper and lower GI investigation, as dual pathology occurs."
+   },
+   {
+    "t": "Capsule endoscopy",
+    "ok": false,
+    "why": "Reserved for persistent IDA after negative bidirectional endoscopy."
+   },
+   {
+    "t": "Gastroscopy alone",
+    "ok": false,
+    "why": "Missing the colon risks overlooking colorectal cancer."
+   },
+   {
+    "t": "Colonoscopy alone",
+    "ok": false,
+    "why": "Upper GI causes (cancer, ulcer) would be missed."
+   }
+  ],
+  "flip": "Unexplained IDA in men and post-menopausal women: coeliac serology plus bidirectional endoscopy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Cryoglobulinaemia",
+  "stem": "A 52-year-old woman has 3 months of palpable purpura on her legs, arthralgia and fatigue. Urinalysis shows blood 2+ and protein 2+. Creatinine is 138 µmol/L. Rheumatoid factor is strongly positive, C4 is very low and C3 is mildly low. ALT is 84 U/L. Which investigation is most likely to reveal the underlying cause?",
+  "opts": [
+   {
+    "t": "HIV antibody",
+    "ok": false,
+    "why": "HIV is associated with cryoglobulins but HCV is by far the commonest cause of symptomatic mixed cryoglobulinaemia."
+   },
+   {
+    "t": "Serum anti-GBM antibodies",
+    "ok": false,
+    "why": "Anti-GBM disease gives rapid GN without purpura or low complement."
+   },
+   {
+    "t": "ANCA",
+    "ok": false,
+    "why": "ANCA vasculitis does not typically cause marked hypocomplementaemia."
+   },
+   {
+    "t": "Hepatitis C antibody and RNA",
+    "ok": true,
+    "why": "Mixed (type II) cryoglobulinaemia with purpura, arthralgia, GN, RF positivity and low C4 is most often due to hepatitis C."
+   },
+   {
+    "t": "Anti-double-stranded DNA antibodies",
+    "ok": false,
+    "why": "SLE lowers complement but RF positivity and raised ALT point to HCV-related cryoglobulinaemia."
+   }
+  ],
+  "flip": "Mixed cryoglobulinaemia (purpura, arthralgia, GN, RF+, low C4): test for hepatitis C.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Liver Abscess",
+  "stem": "A 34-year-old man presents with 10 days of fever and right upper quadrant pain, 6 weeks after returning from a long stay in rural India. He had a brief diarrhoeal illness while there. Ultrasound shows a single 6 cm abscess in the right lobe of the liver. Entamoeba histolytica serology is positive. He is haemodynamically stable. What is the most appropriate initial treatment?",
+  "opts": [
+   {
+    "t": "Ciprofloxacin",
+    "ok": false,
+    "why": "Not active against E. histolytica."
+   },
+   {
+    "t": "Albendazole",
+    "ok": false,
+    "why": "Used for hydatid (Echinococcus) cysts, not amoebic abscess."
+   },
+   {
+    "t": "Open surgical drainage",
+    "ok": false,
+    "why": "Surgery is reserved for rupture or failed less invasive treatment."
+   },
+   {
+    "t": "Urgent percutaneous drainage before any antimicrobial",
+    "ok": false,
+    "why": "Drainage is reserved for large, left-lobe, impending-rupture or non-responding abscesses."
+   },
+   {
+    "t": "Metronidazole, followed by a luminal amoebicide",
+    "ok": true,
+    "why": "Amoebic abscesses usually respond to metronidazole; a luminal agent (e.g. diloxanide or paromomycin) then clears gut cysts."
+   }
+  ],
+  "flip": "Amoebic liver abscess: metronidazole then a luminal amoebicide; most do not need drainage.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Gastroenteritis",
+  "stem": "A 27-year-old man develops progressive symmetrical leg weakness and tingling of his feet over 5 days. Knee and ankle reflexes are absent. Three weeks earlier he had abdominal cramps and bloody diarrhoea after a barbecue at which he ate undercooked chicken. Which organism most likely caused the preceding illness?",
+  "opts": [
+   {
+    "t": "Escherichia coli O157",
+    "ok": false,
+    "why": "Associated with haemolytic uraemic syndrome, not GBS."
+   },
+   {
+    "t": "Campylobacter jejuni",
+    "ok": true,
+    "why": "The commonest bacterial gastroenteritis in the UK, linked to poultry; molecular mimicry with gangliosides triggers Guillain-Barré syndrome."
+   },
+   {
+    "t": "Shigella sonnei",
+    "ok": false,
+    "why": "Causes dysentery; post-infective reactive arthritis rather than GBS."
+   },
+   {
+    "t": "Clostridioides difficile",
+    "ok": false,
+    "why": "Associated with antibiotic exposure, not a neuropathy."
+   },
+   {
+    "t": "Salmonella enteritidis",
+    "ok": false,
+    "why": "Poultry/egg-associated but not the classic GBS trigger."
+   }
+  ],
+  "flip": "Campylobacter (undercooked poultry) is the commonest infective trigger of Guillain-Barre syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Pancreatic Cancer",
+  "stem": "A 71-year-old man has 3 weeks of painless jaundice, pale stools, dark urine and 5 kg weight loss. A non-tender gallbladder is palpable. Bilirubin 182 µmol/L, ALP 640 U/L, ALT 98 U/L. Ultrasound shows a dilated common bile duct and intrahepatic ducts without gallstones. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Serum CA19-9 alone",
+    "ok": false,
+    "why": "Not diagnostic; raised in benign biliary obstruction."
+   },
+   {
+    "t": "ERCP with biliary stent insertion",
+    "ok": false,
+    "why": "Pre-operative drainage should follow imaging and be avoided where early resection is possible."
+   },
+   {
+    "t": "Pancreatic-protocol contrast-enhanced CT",
+    "ok": true,
+    "why": "NICE: for obstructive jaundice with suspected pancreatic cancer, pancreatic-protocol CT diagnoses and stages before any biliary drainage."
+   },
+   {
+    "t": "Endoscopic ultrasound as first test",
+    "ok": false,
+    "why": "Used when CT is indeterminate or tissue is needed."
+   },
+   {
+    "t": "HIDA scan",
+    "ok": false,
+    "why": "Assesses gallbladder function/cholecystitis, not obstructing masses."
+   }
+  ],
+  "flip": "Painless jaundice + palpable gallbladder (Courvoisier) suggests pancreatic head cancer: pancreatic-protocol CT first.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Oesophageal Tumours",
+  "stem": "A 66-year-old man has 2 months of progressive dysphagia to solids. He smokes 30 cigarettes a day and drinks 60 units of alcohol a week. He has no history of reflux. Gastroscopy shows an ulcerated stricture in the mid oesophagus. Which histological type is most likely?",
+  "opts": [
+   {
+    "t": "Squamous cell carcinoma",
+    "ok": true,
+    "why": "Smoking and alcohol are the major risk factors for SCC, which typically arises in the upper/middle oesophagus."
+   },
+   {
+    "t": "Small cell carcinoma",
+    "ok": false,
+    "why": "Very rare primary oesophageal tumour."
+   },
+   {
+    "t": "Gastrointestinal stromal tumour",
+    "ok": false,
+    "why": "Submucosal mesenchymal tumour, rare in the oesophagus."
+   },
+   {
+    "t": "Adenocarcinoma",
+    "ok": false,
+    "why": "Associated with GORD, Barrett's and obesity; usually lower third/GOJ."
+   },
+   {
+    "t": "Leiomyoma",
+    "ok": false,
+    "why": "Benign smooth muscle tumour; smooth submucosal lesion, not ulcerated stricture."
+   }
+  ],
+  "flip": "Oesophageal SCC: upper/mid third, smoking and alcohol; adenocarcinoma: lower third, Barrett's.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Diverticular Disease",
+  "stem": "A 58-year-old woman with known diverticulosis has 2 days of left iliac fossa pain. Temperature 37.6°C, HR 84/min, BP 132/80 mmHg. She is tender in the left iliac fossa without guarding, and is eating and drinking. CRP is 46 mg/L, WCC 11.2 x10^9/L. She has no immunosuppression or significant comorbidity. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Admission for intravenous antibiotics",
+    "ok": false,
+    "why": "No features of complicated or severe disease."
+   },
+   {
+    "t": "Urgent colonoscopy",
+    "ok": false,
+    "why": "Contraindicated acutely due to perforation risk."
+   },
+   {
+    "t": "Paracetamol, no antibiotics, and advice to seek review if symptoms worsen",
+    "ok": true,
+    "why": "NICE NG147: in systemically well, immunocompetent patients with acute diverticulitis, consider a no-antibiotic strategy with simple analgesia and safety-netting."
+   },
+   {
+    "t": "Oral co-amoxiclav for 5 days",
+    "ok": false,
+    "why": "Offered if systemically unwell, immunosuppressed or significant comorbidity."
+   },
+   {
+    "t": "Oral codeine and a low-fibre diet",
+    "ok": false,
+    "why": "NICE advises avoiding NSAIDs and opioids where possible (perforation risk)."
+   }
+  ],
+  "flip": "Uncomplicated diverticulitis, systemically well: paracetamol and no antibiotics (NICE NG147).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Mallory–Weiss Tear",
+  "stem": "A 23-year-old man presents after vomiting bright red blood. He had been drinking heavily and vomited repeatedly for several hours before blood appeared. HR 88/min, BP 124/78 mmHg. There is no chest pain and no subcutaneous emphysema. Hb 146 g/L, urea 5.1 mmol/L. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Mallory-Weiss tear",
+    "ok": true,
+    "why": "Haematemesis after forceful retching from a mucosal tear at the gastro-oesophageal junction; usually self-limiting."
+   },
+   {
+    "t": "Oesophageal varices",
+    "ok": false,
+    "why": "Requires portal hypertension; young man without stigmata of chronic liver disease."
+   },
+   {
+    "t": "Dieulafoy lesion",
+    "ok": false,
+    "why": "Usually massive bleeding from an aberrant submucosal artery, unrelated to retching."
+   },
+   {
+    "t": "Boerhaave syndrome",
+    "ok": false,
+    "why": "Full-thickness rupture with severe chest pain, shock and surgical emphysema."
+   },
+   {
+    "t": "Duodenal ulcer",
+    "ok": false,
+    "why": "Can cause haematemesis, but bleeding is not precipitated by repeated retching and there is no dyspepsia or NSAID history."
+   }
+  ],
+  "flip": "Mallory-Weiss: haematemesis after retching; mucosal tear at GOJ; most stop spontaneously.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Functional Bowel Disease",
+  "stem": "A 29-year-old woman has had 8 months of intermittent lower abdominal pain relieved by defecation, bloating and alternating stool form. There is no weight loss, rectal bleeding or family history of bowel or ovarian cancer. Examination is normal. FBC and CRP are normal. Which additional test should be performed before a diagnosis of irritable bowel syndrome is made?",
+  "opts": [
+   {
+    "t": "Serum CA125",
+    "ok": false,
+    "why": "Indicated in women with persistent bloating aged 50 or over, or with ovarian cancer concerns."
+   },
+   {
+    "t": "Stool culture",
+    "ok": false,
+    "why": "Not routinely required for chronic symptoms."
+   },
+   {
+    "t": "Abdominal ultrasound",
+    "ok": false,
+    "why": "Not part of the recommended IBS diagnostic work-up."
+   },
+   {
+    "t": "Colonoscopy",
+    "ok": false,
+    "why": "Not required in the absence of red flags."
+   },
+   {
+    "t": "Coeliac serology (tissue transglutaminase IgA with total IgA)",
+    "ok": true,
+    "why": "NICE IBS guidance: FBC, ESR/CRP and coeliac antibody testing are required to exclude other causes."
+   }
+  ],
+  "flip": "Before diagnosing IBS: FBC, ESR/CRP, coeliac serology (plus calprotectin if IBD considered).",
+  "check": false
+ }
+]

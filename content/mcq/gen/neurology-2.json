@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-neurology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Subdural Haematoma",
+  "stem": "A 78-year-old man with a long history of heavy alcohol use is brought in by his daughter with 3 weeks of increasing confusion, unsteadiness and headache. He fell at home about a month ago but did not hit his head hard. He takes no anticoagulants. GCS is 14 and there is a mild left pronator drift. Non-contrast CT head shows a crescent-shaped, hypodense collection over the right cerebral convexity that crosses suture lines. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Subdural empyema",
+    "ok": false,
+    "why": "Would be accompanied by fever and sepsis, usually after sinusitis or otitis, with rim enhancement on contrast."
+   },
+   {
+    "t": "Chronic subdural haematoma",
+    "ok": true,
+    "why": "Elderly, atrophic brain (alcohol), trivial trauma, weeks of progressive confusion; crescentic hypodense collection crossing sutures is classic."
+   },
+   {
+    "t": "Intracerebral haemorrhage from cerebral amyloid angiopathy",
+    "ok": false,
+    "why": "Amyloid bleeds are intraparenchymal lobar haematomas, not extra-axial crescents."
+   },
+   {
+    "t": "Acute extradural haematoma",
+    "ok": false,
+    "why": "Extradural is lentiform (biconvex), hyperdense, limited by sutures, and usually follows significant trauma with a lucid interval of hours."
+   },
+   {
+    "t": "Subarachnoid haemorrhage",
+    "ok": false,
+    "why": "Presents with thunderclap headache; blood lies in sulci and basal cisterns, not as a convexity crescent."
+   }
+  ],
+  "flip": "Chronic SDH: crescentic, crosses sutures, hypodense when chronic; elderly/alcohol/anticoagulation and bridging vein tears after trivial trauma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Friedreich's Ataxia",
+  "stem": "A 16-year-old girl has a 3-year history of progressive clumsiness and frequent falls. Examination shows dysarthria, bilateral pes cavus, kyphoscoliosis, absent ankle and knee reflexes with extensor plantar responses, and loss of vibration and joint position sense in the feet. Her parents are unaffected, but her older brother has similar symptoms. Which complication is the most common cause of death in this condition?",
+  "opts": [
+   {
+    "t": "Diabetic ketoacidosis",
+    "ok": false,
+    "why": "Diabetes mellitus is a recognised association but is rarely the cause of death."
+   },
+   {
+    "t": "Respiratory failure from diaphragmatic weakness",
+    "ok": false,
+    "why": "Typical of Duchenne or MND rather than Friedreich's ataxia."
+   },
+   {
+    "t": "Aspiration pneumonia from bulbar failure",
+    "ok": false,
+    "why": "Can occur late but cardiac disease is the commonest cause of death."
+   },
+   {
+    "t": "Malignant transformation of a cerebellar tumour",
+    "ok": false,
+    "why": "Friedreich's ataxia is a degenerative disorder, not a tumour predisposition syndrome."
+   },
+   {
+    "t": "Hypertrophic cardiomyopathy",
+    "ok": true,
+    "why": "Friedreich's ataxia (autosomal recessive GAA repeat in frataxin) causes hypertrophic cardiomyopathy, the leading cause of death."
+   }
+  ],
+  "flip": "Friedreich's ataxia: AR GAA expansion (frataxin, chr 9); ataxia + absent reflexes + extensor plantars + pes cavus; death usually from hypertrophic cardiomyopathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Periodic Paralysis",
+  "stem": "A 27-year-old man of Chinese origin wakes at 3 a.m. unable to move his arms or legs, after eating a large rice and noodle meal late the previous evening. He has lost 5 kg in 2 months and reports palpitations and heat intolerance. He is alert with normal speech, has flaccid weakness of all four limbs with reduced reflexes, and a fine tremor. Serum potassium is 2.1 mmol/L (3.5-5.3). Which investigation is most likely to identify the underlying cause?",
+  "opts": [
+   {
+    "t": "Plasma renin and aldosterone",
+    "ok": false,
+    "why": "Hyperaldosteronism causes chronic hypokalaemia with hypertension, not episodic paralysis with thyrotoxic features."
+   },
+   {
+    "t": "Genetic testing for CACNA1S mutations",
+    "ok": false,
+    "why": "Familial hypokalaemic PP is possible, but weight loss, palpitations and tremor point to thyrotoxicosis."
+   },
+   {
+    "t": "Thyroid function tests",
+    "ok": true,
+    "why": "Thyrotoxic periodic paralysis: hypokalaemic attacks triggered by carbohydrate load or rest after exercise, most common in Asian men; treat the hyperthyroidism."
+   },
+   {
+    "t": "Nerve conduction studies",
+    "ok": false,
+    "why": "May be abnormal during an attack but do not identify the cause; this is not Guillain-Barre syndrome."
+   },
+   {
+    "t": "Anti-acetylcholine receptor antibodies",
+    "ok": false,
+    "why": "Myasthenia gives fatigable weakness with ocular/bulbar involvement and normal potassium."
+   }
+  ],
+  "flip": "Thyrotoxic periodic paralysis: Asian men, attacks after carbohydrate meals/rest, low K+; check TFTs, give K+ cautiously and a non-selective beta-blocker.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Transient Global Amnesia",
+  "stem": "A 62-year-old woman is brought in by her husband after she suddenly became confused an hour after swimming in a cold sea. She repeatedly asks 'Where are we? What day is it?' despite being told. She knows her own name and recognises her husband, can perform familiar tasks and speak fluently, and has no limb weakness. Neurological examination is otherwise normal. Six hours later she is back to normal but cannot recall the episode. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Transient ischaemic attack",
+    "ok": false,
+    "why": "TIA causes focal deficits (weakness, dysphasia, visual loss), not isolated amnesia with repetitive questioning."
+   },
+   {
+    "t": "Complex partial seizure of temporal lobe origin",
+    "ok": false,
+    "why": "Transient epileptic amnesia attacks are brief (usually <1 h), recurrent and often on waking."
+   },
+   {
+    "t": "Transient global amnesia",
+    "ok": true,
+    "why": "Abrupt anterograde amnesia with repetitive questioning, preserved identity and no other deficit, resolving within 24 h; triggers include cold water, exertion and emotion."
+   },
+   {
+    "t": "Wernicke encephalopathy",
+    "ok": false,
+    "why": "Causes confusion with ophthalmoplegia and ataxia and does not resolve spontaneously within hours."
+   },
+   {
+    "t": "Dissociative (psychogenic) amnesia",
+    "ok": false,
+    "why": "Psychogenic amnesia typically involves loss of personal identity, which is preserved here."
+   }
+  ],
+  "flip": "TGA: sudden anterograde amnesia + repetitive questions, identity preserved, no focal signs, resolves <24 h; benign, low recurrence.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Non-epileptic Attack Disorder",
+  "stem": "A 24-year-old woman is referred with recurrent 'seizures'. Videos taken by her partner show episodes lasting 5-10 minutes with side-to-side head movement and asynchronous thrashing of all limbs, waxing and waning in intensity. She has a history of anxiety. Which additional feature would most strongly support non-epileptic attack disorder rather than epilepsy?",
+  "opts": [
+   {
+    "t": "Lateral tongue biting",
+    "ok": false,
+    "why": "Lateral tongue biting favours epileptic seizures."
+   },
+   {
+    "t": "Attacks arising from sleep, confirmed on EEG",
+    "ok": false,
+    "why": "True sleep onset favours epilepsy."
+   },
+   {
+    "t": "Post-ictal confusion lasting 30 minutes",
+    "ok": false,
+    "why": "Prolonged post-ictal confusion is typical of epileptic seizures."
+   },
+   {
+    "t": "Raised serum prolactin 20 minutes after an attack",
+    "ok": false,
+    "why": "A rise in prolactin supports a generalised tonic-clonic seizure; it is normal in NEAD."
+   },
+   {
+    "t": "Eyes held tightly closed during the attack with resistance to passive opening",
+    "ok": true,
+    "why": "Eye closure with resistance is a strong pointer to NEAD; in generalised epileptic seizures the eyes are usually open."
+   }
+  ],
+  "flip": "NEAD clues: long, fluctuating attacks, side-to-side head movement, pelvic thrusting, eyes closed, recall of event, normal prolactin; video-EEG is the gold standard.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cavernous Sinus Syndrome",
+  "stem": "A 45-year-old man presents with 5 days of fever, headache and a swollen, red right eye after squeezing a boil on his nose. There is proptosis and chemosis of the right eye with ophthalmoplegia. Septic cavernous sinus thrombosis is suspected. Which of the following findings would NOT be explained by involvement of structures within the cavernous sinus?",
+  "opts": [
+   {
+    "t": "Inability to abduct the right eye",
+    "ok": false,
+    "why": "CN VI runs within the sinus beside the internal carotid artery and is often affected first."
+   },
+   {
+    "t": "Right ptosis with a dilated pupil",
+    "ok": false,
+    "why": "CN III runs in the lateral wall of the cavernous sinus."
+   },
+   {
+    "t": "Loss of sensation over the right cheek",
+    "ok": false,
+    "why": "V2 runs in the lateral wall of the cavernous sinus."
+   },
+   {
+    "t": "Weakness of jaw closure on the right",
+    "ok": true,
+    "why": "V3 (mandibular) passes through foramen ovale and does not run in the cavernous sinus, so masticatory weakness is not expected."
+   },
+   {
+    "t": "Loss of sensation over the right forehead",
+    "ok": false,
+    "why": "V1 runs in the lateral wall of the cavernous sinus."
+   }
+  ],
+  "flip": "Cavernous sinus contains CN III, IV, V1, V2 (lateral wall) and VI + ICA (within); V3 and the optic nerve are not in it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Brachial Plexus Regional Anatomy",
+  "stem": "A 22-year-old man fell from a ladder 6 weeks ago and grabbed a beam with his right hand to break his fall, forcibly abducting his arm above his head. He now has wasting of all the small muscles of the right hand with clawing of the fingers, sensory loss along the medial forearm, and a right-sided ptosis with miosis. Which injury is most likely?",
+  "opts": [
+   {
+    "t": "Radial nerve injury in the spiral groove",
+    "ok": false,
+    "why": "Causes wrist drop, not intrinsic hand wasting or Horner syndrome."
+   },
+   {
+    "t": "Ulnar nerve injury at the elbow",
+    "ok": false,
+    "why": "Would spare thenar muscles and would not cause Horner syndrome."
+   },
+   {
+    "t": "Median nerve injury at the wrist",
+    "ok": false,
+    "why": "Affects thenar muscles and lateral fingers only, without Horner syndrome."
+   },
+   {
+    "t": "Upper brachial plexus (C5-C6) injury (Erb palsy)",
+    "ok": false,
+    "why": "Erb palsy gives 'waiter's tip' posture from shoulder abductor/external rotator and elbow flexor weakness, sparing the hand."
+   },
+   {
+    "t": "Lower brachial plexus (C8-T1) root injury (Klumpke palsy)",
+    "ok": true,
+    "why": "Forced arm abduction avulses C8-T1: intrinsic hand wasting with claw hand, medial forearm sensory loss, and Horner syndrome from T1 sympathetic involvement."
+   }
+  ],
+  "flip": "Klumpke (C8-T1, arm hyperabduction): claw hand + intrinsic wasting + medial forearm numbness +/- Horner; Erb (C5-6): waiter's tip.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Nystagmus",
+  "stem": "A 38-year-old woman has a 1-year history of oscillopsia, occipital headache precipitated by coughing, and unsteadiness. Examination shows a vertical nystagmus with the fast phase beating downwards, most prominent on lateral and downward gaze. Where is the lesion most likely to be?",
+  "opts": [
+   {
+    "t": "Peripheral vestibular apparatus",
+    "ok": false,
+    "why": "Peripheral nystagmus is horizontal-torsional and suppressed by fixation, never purely vertical."
+   },
+   {
+    "t": "Cerebellar vermis alone",
+    "ok": false,
+    "why": "Vermis lesions cause truncal ataxia; downbeat nystagmus classically indicates a foramen magnum lesion."
+   },
+   {
+    "t": "Craniocervical junction (foramen magnum), e.g. Chiari malformation",
+    "ok": true,
+    "why": "Downbeat nystagmus localises to the cervicomedullary junction/flocculus; Chiari malformation also explains cough-induced occipital headache."
+   },
+   {
+    "t": "Dorsal midbrain",
+    "ok": false,
+    "why": "Dorsal midbrain (Parinaud) lesions cause upgaze palsy and convergence-retraction nystagmus."
+   },
+   {
+    "t": "Medial longitudinal fasciculus in the pons",
+    "ok": false,
+    "why": "MLF lesions cause internuclear ophthalmoplegia with nystagmus of the abducting eye."
+   }
+  ],
+  "flip": "Downbeat nystagmus = foramen magnum lesion (Arnold-Chiari), also lithium, Wernicke; upbeat = medulla/midbrain.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Myelopathy",
+  "stem": "A 59-year-old woman with autoimmune hypothyroidism has 3 months of tingling in her feet and unsteadiness that is worse in the dark. Examination shows absent ankle jerks, brisk knee jerks, bilateral extensor plantar responses, and loss of vibration and joint position sense in both legs, with a positive Romberg test. Haemoglobin is 94 g/L (115-165) with MCV 112 fL (80-100). What is the most appropriate initial treatment?",
+  "opts": [
+   {
+    "t": "Oral folic acid",
+    "ok": false,
+    "why": "Folic acid alone may worsen the neurological damage of B12 deficiency."
+   },
+   {
+    "t": "Intramuscular hydroxocobalamin",
+    "ok": true,
+    "why": "Subacute combined degeneration of the cord from B12 deficiency (pernicious anaemia) needs prompt IM hydroxocobalamin, given before any folate."
+   },
+   {
+    "t": "Intravenous methylprednisolone",
+    "ok": false,
+    "why": "This is for MS relapse; the picture here is a nutritional myelopathy."
+   },
+   {
+    "t": "Oral cyanocobalamin tablets",
+    "ok": false,
+    "why": "With neurological involvement and likely pernicious anaemia (malabsorption), parenteral replacement is needed."
+   },
+   {
+    "t": "Urgent cervical decompression",
+    "ok": false,
+    "why": "Cervical spondylotic myelopathy does not cause macrocytic anaemia or absent ankle jerks with extensor plantars."
+   }
+  ],
+  "flip": "SACD: dorsal columns + corticospinal tracts (+ peripheral neuropathy) -> absent ankle jerks with extensor plantars; give IM hydroxocobalamin before folate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Spinal Cord Lesions",
+  "stem": "A 30-year-old man is stabbed in the back on the left side at the level of the T8 vertebra. Which pattern of neurological findings below the level of the lesion is most likely?",
+  "opts": [
+   {
+    "t": "Bilateral loss of pain and temperature with preserved proprioception and power",
+    "ok": false,
+    "why": "This is the pattern of a central cord/syringomyelia or anterior lesion without motor loss, not hemisection."
+   },
+   {
+    "t": "Isolated bilateral loss of vibration and proprioception",
+    "ok": false,
+    "why": "This is a dorsal column lesion such as tabes dorsalis."
+   },
+   {
+    "t": "Bilateral leg weakness with loss of pain and temperature, preserved proprioception",
+    "ok": false,
+    "why": "This is anterior spinal artery syndrome."
+   },
+   {
+    "t": "Right leg weakness and loss of proprioception; left-sided loss of pain and temperature",
+    "ok": false,
+    "why": "This reverses the sides of a left hemisection."
+   },
+   {
+    "t": "Left leg weakness and loss of proprioception; right-sided loss of pain and temperature",
+    "ok": true,
+    "why": "Brown-Sequard: corticospinal and dorsal columns cross high (ipsilateral loss); spinothalamic fibres cross within 1-2 segments (contralateral loss)."
+   }
+  ],
+  "flip": "Brown-Sequard: ipsilateral weakness + dorsal column loss, contralateral pain/temperature loss below the lesion.",
+  "check": false
+ }
+]

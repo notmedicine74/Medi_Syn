@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-haematology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thrombophilia",
+  "stem": "A 26-year-old woman is admitted with an extensive iliofemoral DVT. Her mother and brother have had unprovoked venous thromboembolism. She is started on intravenous unfractionated heparin, but despite repeated dose increases the APTT ratio remains below the target range. Platelets are 260 x10^9/L. Which inherited abnormality is most likely?",
+  "opts": [
+   {
+    "t": "Prothrombin G20210A mutation",
+    "ok": false,
+    "why": "Raises prothrombin levels; heparin response is preserved."
+   },
+   {
+    "t": "Antithrombin deficiency",
+    "ok": true,
+    "why": "Heparin acts by potentiating antithrombin, so deficiency causes heparin resistance; it is the most thrombogenic inherited deficiency."
+   },
+   {
+    "t": "Factor V Leiden",
+    "ok": false,
+    "why": "Causes APC resistance but does not impair heparin response."
+   },
+   {
+    "t": "Protein C deficiency",
+    "ok": false,
+    "why": "Associated with warfarin-induced skin necrosis, not heparin resistance."
+   },
+   {
+    "t": "Protein S deficiency",
+    "ok": false,
+    "why": "Does not affect the antithrombin-dependent action of heparin."
+   }
+  ],
+  "flip": "Heparin resistance (APTT fails to prolong) suggests antithrombin deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Anaemia of Chronic Kidney Disease",
+  "stem": "A 59-year-old man with CKD stage 4 is started on an erythropoiesis-stimulating agent after correction of iron deficiency with intravenous iron. According to NICE guidance, what haemoglobin range should treatment aim to maintain?",
+  "opts": [
+   {
+    "t": "120-140 g/L",
+    "ok": false,
+    "why": "Higher targets are associated with excess cardiovascular events and stroke."
+   },
+   {
+    "t": "130-150 g/L",
+    "ok": false,
+    "why": "Normalising Hb with ESA is harmful."
+   },
+   {
+    "t": "100-120 g/L",
+    "ok": true,
+    "why": "NICE: aim for Hb 100-120 g/L in adults; higher targets increase stroke, hypertension and thrombosis risk."
+   },
+   {
+    "t": "80-100 g/L",
+    "ok": false,
+    "why": "Below the recommended aspirational range."
+   },
+   {
+    "t": "90-110 g/L",
+    "ok": false,
+    "why": "Lower limit below the NICE target."
+   }
+  ],
+  "flip": "ESA therapy in CKD: target Hb 100-120 g/L; replete iron first.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Vitamin B12 Deficiency",
+  "stem": "A 21-year-old student has 2 months of numbness of the feet and unsteadiness in the dark. He admits to inhaling large quantities of nitrous oxide from cream chargers most weekends. Vibration and joint position sense are reduced in both feet and Romberg's test is positive. Which mechanism best explains his neurological deficit?",
+  "opts": [
+   {
+    "t": "Reduced ileal absorption of B12",
+    "ok": false,
+    "why": "Nitrous oxide does not affect absorption; it inactivates B12 already present."
+   },
+   {
+    "t": "Thiamine deficiency causing axonal neuropathy",
+    "ok": false,
+    "why": "Thiamine deficiency is linked to alcohol misuse, not nitrous oxide."
+   },
+   {
+    "t": "Oxidation of the cobalt in vitamin B12, inactivating methionine synthase",
+    "ok": true,
+    "why": "Nitrous oxide irreversibly oxidises cobalamin, causing functional B12 deficiency and subacute combined degeneration even when serum B12 is normal."
+   },
+   {
+    "t": "Antibodies to intrinsic factor",
+    "ok": false,
+    "why": "Pernicious anaemia is autoimmune, unrelated to nitrous oxide."
+   },
+   {
+    "t": "Direct inhibition of dihydrofolate reductase",
+    "ok": false,
+    "why": "Mechanism of methotrexate and trimethoprim."
+   }
+  ],
+  "flip": "Recreational nitrous oxide inactivates B12 (cobalt oxidation): subacute combined degeneration with possibly normal B12.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Lung Cancer",
+  "stem": "A 68-year-old man who smokes has confusion. He is clinically euvolaemic. Sodium 118 mmol/L, potassium 4.1 mmol/L, serum osmolality 250 mOsm/kg, urine osmolality 520 mOsm/kg, urine sodium 54 mmol/L. TSH and 9am cortisol are normal. Chest radiograph shows a right hilar mass with mediastinal widening. Which tumour type is most likely?",
+  "opts": [
+   {
+    "t": "Large cell carcinoma",
+    "ok": false,
+    "why": "Occasionally produces beta-hCG; not classically SIADH."
+   },
+   {
+    "t": "Adenocarcinoma of the lung",
+    "ok": false,
+    "why": "Associated with HPOA and non-smokers, rarely SIADH."
+   },
+   {
+    "t": "Bronchial carcinoid tumour",
+    "ok": false,
+    "why": "May cause carcinoid or ectopic ACTH syndromes rather than SIADH."
+   },
+   {
+    "t": "Squamous cell lung carcinoma",
+    "ok": false,
+    "why": "Classically secretes PTHrP causing hypercalcaemia."
+   },
+   {
+    "t": "Small cell lung carcinoma",
+    "ok": true,
+    "why": "SCLC (neuroendocrine) commonly secretes ADH ectopically, causing SIADH."
+   }
+  ],
+  "flip": "Euvolaemic hyponatraemia with concentrated urine in a smoker with a central mass: SIADH from small cell lung cancer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Lung Cancer",
+  "stem": "A 63-year-old woman who smokes has 3 months of difficulty climbing stairs and a dry mouth. Proximal leg weakness transiently improves after sustained contraction. Reflexes are reduced but become brisker after repeated tapping. Ptosis is absent. CT shows a central lung mass. Antibodies against which target are most likely?",
+  "opts": [
+   {
+    "t": "Postsynaptic acetylcholine receptors",
+    "ok": false,
+    "why": "Myasthenia gravis: fatigable weakness that worsens with use, with ocular involvement."
+   },
+   {
+    "t": "Presynaptic P/Q-type voltage-gated calcium channels",
+    "ok": true,
+    "why": "Lambert-Eaton myasthenic syndrome, usually paraneoplastic with SCLC, reduces presynaptic acetylcholine release."
+   },
+   {
+    "t": "Voltage-gated potassium channel complex",
+    "ok": false,
+    "why": "Associated with limbic encephalitis and neuromyotonia."
+   },
+   {
+    "t": "Hu (ANNA-1) neuronal nuclear antigen",
+    "ok": false,
+    "why": "Associated with SCLC sensory neuronopathy/encephalomyelitis, not LEMS features."
+   },
+   {
+    "t": "Muscle-specific kinase (MuSK)",
+    "ok": false,
+    "why": "Seronegative-AChR myasthenia with bulbar features."
+   }
+  ],
+  "flip": "LEMS: anti-VGCC antibodies, proximal weakness improving with exercise, autonomic features; SCLC.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Aplastic Anaemia",
+  "stem": "A 7-year-old boy has bruising and fatigue. He is below the 3rd centile for height, has several café-au-lait macules and a hypoplastic right thumb. Hb 78 g/L, WCC 2.1 x10^9/L, neutrophils 0.6 x10^9/L, platelets 24 x10^9/L, MCV 106 fL. Bone marrow trephine is hypocellular with no abnormal cells. Which investigation will confirm the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Haemoglobin electrophoresis",
+    "ok": false,
+    "why": "Screens for haemoglobinopathies, not marrow failure."
+   },
+   {
+    "t": "Chromosomal breakage test with diepoxybutane or mitomycin C",
+    "ok": true,
+    "why": "Fanconi anaemia, the commonest congenital cause of aplastic anaemia, shows increased chromosomal breakage with DNA cross-linking agents."
+   },
+   {
+    "t": "Telomere length measurement",
+    "ok": false,
+    "why": "Used for dyskeratosis congenita (nail dystrophy, leukoplakia, reticulate pigmentation)."
+   },
+   {
+    "t": "Flow cytometry for CD55 and CD59",
+    "ok": false,
+    "why": "Detects PNH clones."
+   },
+   {
+    "t": "Parvovirus B19 PCR",
+    "ok": false,
+    "why": "Causes pure red cell aplasia, not pancytopenia with skeletal anomalies."
+   }
+  ],
+  "flip": "Fanconi anaemia: short stature, radial/thumb anomalies, cafe-au-lait, pancytopenia; diagnose by chromosomal breakage testing.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Heparin",
+  "stem": "A 34-year-old woman at 30 weeks' gestation weighing 112 kg is receiving treatment-dose enoxaparin for a pulmonary embolism. Her creatinine has risen to 190 µmol/L. Which test is most appropriate to monitor her anticoagulation?",
+  "opts": [
+   {
+    "t": "Platelet count",
+    "ok": false,
+    "why": "Screens for HIT but does not measure anticoagulant effect."
+   },
+   {
+    "t": "Anti-factor Xa level",
+    "ok": true,
+    "why": "LMWH mainly inhibits factor Xa; anti-Xa monitoring is used in renal impairment, pregnancy and extremes of body weight."
+   },
+   {
+    "t": "Thrombin time",
+    "ok": false,
+    "why": "Not used to monitor LMWH dosing."
+   },
+   {
+    "t": "INR",
+    "ok": false,
+    "why": "Monitors warfarin."
+   },
+   {
+    "t": "APTT ratio",
+    "ok": false,
+    "why": "Used to monitor unfractionated heparin; insensitive to LMWH."
+   }
+  ],
+  "flip": "LMWH is monitored with anti-Xa levels (renal impairment, pregnancy, extreme weight); UFH with APTT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thalassaemias",
+  "stem": "A 24-year-old woman of South-East Asian origin has mild jaundice and splenomegaly. Hb 92 g/L, MCV 61 fL, reticulocytes 5%. Ferritin is normal. Brilliant cresyl blue staining shows numerous 'golf ball' inclusions in red cells. Haemoglobin electrophoresis shows a fast-moving band. How many functional alpha-globin genes does she most likely have?",
+  "opts": [
+   {
+    "t": "None",
+    "ok": false,
+    "why": "Loss of all four genes causes Hb Barts hydrops fetalis, incompatible with life without in-utero transfusion."
+   },
+   {
+    "t": "One",
+    "ok": true,
+    "why": "HbH disease (--/-α) results from deletion of three of four alpha genes; excess beta chains form beta-4 tetramers (HbH) seen as golf ball inclusions."
+   },
+   {
+    "t": "Two",
+    "ok": false,
+    "why": "Alpha-thalassaemia trait: mild microcytosis without haemolysis or splenomegaly."
+   },
+   {
+    "t": "Four",
+    "ok": false,
+    "why": "Normal alpha-globin genotype."
+   },
+   {
+    "t": "Three",
+    "ok": false,
+    "why": "Silent carrier with a normal blood count."
+   }
+  ],
+  "flip": "HbH disease = three alpha genes deleted (one functional): golf ball inclusions, moderate haemolytic anaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "A 36-year-old woman has a massive postpartum haemorrhage. She has received 6 units of red cells and 4 units of FFP. She continues to bleed. Platelets 82 x10^9/L, PT 14 s (11-13.5), APTT 34 s (26-38), fibrinogen 0.9 g/L (1.5-4.0). Which blood component is most appropriate now?",
+  "opts": [
+   {
+    "t": "Cryoprecipitate",
+    "ok": true,
+    "why": "Concentrated source of fibrinogen (plus factor VIII, vWF, XIII); given in ongoing bleeding when fibrinogen is below about 1.5 g/L (below 2 g/L in obstetric haemorrhage)."
+   },
+   {
+    "t": "Vitamin K",
+    "ok": false,
+    "why": "Does not correct acute fibrinogen deficiency."
+   },
+   {
+    "t": "Prothrombin complex concentrate",
+    "ok": false,
+    "why": "Used for warfarin reversal; contains no fibrinogen."
+   },
+   {
+    "t": "Platelet transfusion",
+    "ok": false,
+    "why": "Platelets are above the transfusion threshold in ongoing major obstetric haemorrhage (about 75 x10^9/L)."
+   },
+   {
+    "t": "Further FFP",
+    "ok": false,
+    "why": "FFP contains fibrinogen at too low a concentration to correct marked hypofibrinogenaemia efficiently."
+   }
+  ],
+  "flip": "Low fibrinogen with bleeding: give cryoprecipitate (fibrinogen, VIII, vWF, XIII).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Renal Transplantation",
+  "stem": "A 44-year-old man had a renal transplant 2 years ago. He reports swollen gums and increased facial and body hair. His blood pressure is 152/94 mmHg and creatinine has risen slightly. Which immunosuppressant is most likely responsible?",
+  "opts": [
+   {
+    "t": "Tacrolimus",
+    "ok": false,
+    "why": "Also nephrotoxic but causes alopecia and new-onset diabetes rather than hirsutism and gum hypertrophy."
+   },
+   {
+    "t": "Mycophenolate mofetil",
+    "ok": false,
+    "why": "Mainly GI upset and myelosuppression."
+   },
+   {
+    "t": "Ciclosporin",
+    "ok": true,
+    "why": "Calcineurin inhibitor causing gingival hyperplasia, hirsutism, hypertension and nephrotoxicity."
+   },
+   {
+    "t": "Azathioprine",
+    "ok": false,
+    "why": "Myelosuppression and hepatotoxicity; TPMT-related toxicity."
+   },
+   {
+    "t": "Sirolimus",
+    "ok": false,
+    "why": "Causes hyperlipidaemia, poor wound healing and pneumonitis."
+   }
+  ],
+  "flip": "Ciclosporin: gingival hyperplasia, hirsutism, hypertension, nephrotoxicity.",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-rheumatology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 38-year-old woman has 10 weeks of symmetrical pain and swelling of the MCP and PIP joints of both hands with 90 minutes of early-morning stiffness. CRP is 24 mg/L (<5). Rheumatoid factor is negative. Which antibody test, if positive, would be most specific for rheumatoid arthritis?",
+  "opts": [
+   {
+    "t": "Antinuclear antibody",
+    "ok": false,
+    "why": "Sensitive for SLE but non-specific; positive in many conditions and healthy people."
+   },
+   {
+    "t": "Anti-cyclic citrullinated peptide (anti-CCP) antibody",
+    "ok": true,
+    "why": "Correct: anti-CCP is ~95% specific for RA, can precede symptoms and predicts erosive disease; NICE advises testing if RF negative."
+   },
+   {
+    "t": "Anti-double-stranded DNA antibody",
+    "ok": false,
+    "why": "Highly specific for SLE, not RA."
+   },
+   {
+    "t": "Anti-histone antibody",
+    "ok": false,
+    "why": "Associated with drug-induced lupus."
+   },
+   {
+    "t": "Anti-Jo-1 antibody",
+    "ok": false,
+    "why": "Associated with antisynthetase syndrome/polymyositis with interstitial lung disease."
+   }
+  ],
+  "flip": "Anti-CCP: most specific antibody for RA (~95%) and predicts erosive disease; test if RF is negative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 45-year-old woman has newly diagnosed active rheumatoid arthritis (DAS28 5.4). She has no significant comorbidities, is not planning pregnancy and her chest X-ray, FBC, LFTs and renal function are normal. What is the most appropriate first-line disease-modifying treatment, according to NICE guidance?",
+  "opts": [
+   {
+    "t": "Hydroxychloroquine monotherapy",
+    "ok": false,
+    "why": "NICE reserves hydroxychloroquine for mild or palindromic disease."
+   },
+   {
+    "t": "Adalimumab",
+    "ok": false,
+    "why": "Biologics are used only after inadequate response to (usually combination) conventional DMARDs."
+   },
+   {
+    "t": "Oral methotrexate monotherapy, with short-term bridging glucocorticoid if needed",
+    "ok": true,
+    "why": "Correct: NICE NG100 advises first-line conventional DMARD monotherapy (oral methotrexate, leflunomide or sulfasalazine) ideally within 3 months of onset of persistent symptoms, with short-term bridging steroids."
+   },
+   {
+    "t": "Long-term oral prednisolone 10 mg daily",
+    "ok": false,
+    "why": "Steroids are for short-term bridging/flares only, not long-term monotherapy."
+   },
+   {
+    "t": "Tofacitinib",
+    "ok": false,
+    "why": "JAK inhibitors are reserved for disease not controlled by conventional DMARDs."
+   }
+  ],
+  "flip": "NICE RA: start conventional DMARD monotherapy (methotrexate first choice) promptly; escalate by treat-to-target.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 67-year-old man with rheumatoid arthritis on weekly oral methotrexate 20 mg is prescribed a 7-day course of an antibiotic by an out-of-hours GP for a urinary tract infection. Ten days later he presents with mouth ulcers and bruising. Hb 92 g/L, WCC 1.4 x10^9/L, platelets 38 x10^9/L. Which antibiotic was most likely prescribed?",
+  "opts": [
+   {
+    "t": "Nitrofurantoin",
+    "ok": false,
+    "why": "Not a folate antagonist; no significant interaction with methotrexate marrow toxicity."
+   },
+   {
+    "t": "Cefalexin",
+    "ok": false,
+    "why": "No clinically important antifolate interaction."
+   },
+   {
+    "t": "Trimethoprim",
+    "ok": true,
+    "why": "Correct: trimethoprim is a dihydrofolate reductase inhibitor; combined with methotrexate it causes severe pancytopenia (treat with folinic acid rescue)."
+   },
+   {
+    "t": "Amoxicillin",
+    "ok": false,
+    "why": "Penicillins can modestly reduce methotrexate clearance, but trimethoprim is the classic cause of methotrexate marrow suppression."
+   },
+   {
+    "t": "Pivmecillinam",
+    "ok": false,
+    "why": "Not associated with antifolate marrow toxicity."
+   }
+  ],
+  "flip": "Methotrexate + trimethoprim (or co-trimoxazole) = additive antifolate effect, pancytopenia; give folinic acid.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Gout",
+  "stem": "A 58-year-old man has had three attacks of acute gout of the first MTP joint in the last year. Allopurinol is started once the latest flare has settled, with colchicine prophylaxis. His eGFR is 78 mL/min/1.73m2 and he has no tophi. To what serum urate target should the allopurinol dose be titrated, according to NICE guidance?",
+  "opts": [
+   {
+    "t": "Below 480 micromol/L",
+    "ok": false,
+    "why": "Too high: urate crystallises above ~400 micromol/L."
+   },
+   {
+    "t": "Below 420 micromol/L",
+    "ok": false,
+    "why": "Close to the urate saturation threshold (~400 micromol/L) and the upper reference limit; not the NICE target."
+   },
+   {
+    "t": "Below 360 micromol/L",
+    "ok": true,
+    "why": "Correct: NICE NG219 recommends a treat-to-target urate below 360 micromol/L (below 300 if tophi, chronic gouty arthritis or ongoing flares)."
+   },
+   {
+    "t": "Below 200 micromol/L",
+    "ok": false,
+    "why": "Lower than recommended for routine treat-to-target; not the standard threshold."
+   },
+   {
+    "t": "Within the laboratory reference range",
+    "ok": false,
+    "why": "Reference ranges are population-based; gout requires a fixed target below saturation."
+   }
+  ],
+  "flip": "Gout treat-to-target: serum urate <360 micromol/L (<300 if tophi/frequent flares); titrate ULT monthly.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Gout",
+  "stem": "A 52-year-old man with a renal transplant maintained on azathioprine, tacrolimus and prednisolone develops recurrent gout. His GP plans to start urate-lowering therapy with allopurinol. What is the most important risk of this combination?",
+  "opts": [
+   {
+    "t": "Tacrolimus nephrotoxicity due to CYP3A4 inhibition by allopurinol",
+    "ok": false,
+    "why": "Allopurinol does not significantly inhibit CYP3A4."
+   },
+   {
+    "t": "Severe myelosuppression from accumulation of azathioprine metabolites",
+    "ok": true,
+    "why": "Correct: xanthine oxidase metabolises 6-mercaptopurine; allopurinol (and febuxostat) inhibit it, causing toxic accumulation and marrow suppression. Avoid or reduce azathioprine dose substantially."
+   },
+   {
+    "t": "Adrenal suppression from increased prednisolone levels",
+    "ok": false,
+    "why": "No such interaction."
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Not a recognised effect of this combination."
+   },
+   {
+    "t": "Acute interstitial nephritis from tacrolimus",
+    "ok": false,
+    "why": "Not related to allopurinol co-prescription."
+   }
+  ],
+  "flip": "Allopurinol/febuxostat inhibit xanthine oxidase: azathioprine/6-MP toxicity (marrow suppression).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Systemic Lupus Erythematosus",
+  "stem": "A 29-year-old woman with SLE has lupus nephritis treated with mycophenolate and hydroxychloroquine. Her clinic wants a blood test that best tracks disease activity and anticipates a renal flare. Which combination is most useful?",
+  "opts": [
+   {
+    "t": "ANA titre and ESR",
+    "ok": false,
+    "why": "ANA titre does not correlate with disease activity."
+   },
+   {
+    "t": "Anti-dsDNA titre and serum complement (C3/C4)",
+    "ok": true,
+    "why": "Correct: rising anti-dsDNA and falling C3/C4 indicate active disease and often herald nephritis flares."
+   },
+   {
+    "t": "Anti-Sm antibody and CRP",
+    "ok": false,
+    "why": "Anti-Sm is highly specific for diagnosis but does not track activity; CRP is often normal in SLE flares."
+   },
+   {
+    "t": "Anti-Ro and anti-La antibodies",
+    "ok": false,
+    "why": "Relevant to Sjogren's overlap and neonatal lupus, not activity monitoring."
+   },
+   {
+    "t": "Antiphospholipid antibodies",
+    "ok": false,
+    "why": "Indicate thrombotic risk, not lupus activity."
+   }
+  ],
+  "flip": "SLE activity: anti-dsDNA rises and C3/C4 fall; CRP usually normal unless serositis/infection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Systemic Lupus Erythematosus",
+  "stem": "A 31-year-old woman with SLE who is 18 weeks pregnant attends antenatal clinic. Which autoantibody most strongly predicts congenital complete heart block in her baby?",
+  "opts": [
+   {
+    "t": "Anti-dsDNA",
+    "ok": false,
+    "why": "Associated with lupus nephritis, not neonatal heart block."
+   },
+   {
+    "t": "Anti-Ro (SSA)",
+    "ok": true,
+    "why": "Correct: maternal anti-Ro (and anti-La) cross the placenta and can damage the fetal conducting system; fetal heart rate surveillance is advised from ~16 weeks."
+   },
+   {
+    "t": "Anti-Sm",
+    "ok": false,
+    "why": "Specific for SLE but not linked to congenital heart block."
+   },
+   {
+    "t": "Lupus anticoagulant",
+    "ok": false,
+    "why": "Associated with miscarriage, pre-eclampsia and thrombosis."
+   },
+   {
+    "t": "Anti-U1 RNP",
+    "ok": false,
+    "why": "Associated with mixed connective tissue disease."
+   }
+  ],
+  "flip": "Maternal anti-Ro/La: neonatal lupus and congenital complete heart block.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Systemic Lupus Erythematosus",
+  "stem": "A 64-year-old man taking hydralazine and isosorbide dinitrate for heart failure develops arthralgia, a pleural effusion and fever. ANA is positive; anti-dsDNA is negative and complement is normal. Renal function and urinalysis are normal. Which antibody is most likely to be positive?",
+  "opts": [
+   {
+    "t": "Anti-centromere",
+    "ok": false,
+    "why": "Limited cutaneous systemic sclerosis."
+   },
+   {
+    "t": "Anti-Scl-70 (topoisomerase I)",
+    "ok": false,
+    "why": "Diffuse systemic sclerosis."
+   },
+   {
+    "t": "Anti-histone",
+    "ok": true,
+    "why": "Correct: drug-induced lupus (hydralazine, procainamide, isoniazid, minocycline) is anti-histone positive, usually dsDNA negative, with rare renal/CNS involvement; resolves on stopping the drug."
+   },
+   {
+    "t": "Anti-Smith",
+    "ok": false,
+    "why": "Specific for idiopathic SLE."
+   },
+   {
+    "t": "c-ANCA",
+    "ok": false,
+    "why": "Granulomatosis with polyangiitis."
+   }
+  ],
+  "flip": "Drug-induced lupus: anti-histone positive, dsDNA negative, complement normal, kidneys spared.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Vasculitis",
+  "stem": "A 56-year-old man has 2 months of nasal crusting and epistaxis, haemoptysis and malaise. Chest X-ray shows multiple cavitating nodules. Urinalysis: blood 3+, protein 2+ with red cell casts. Creatinine 210 micromol/L. Which antibody target is most likely to be positive?",
+  "opts": [
+   {
+    "t": "Myeloperoxidase (p-ANCA)",
+    "ok": false,
+    "why": "Typical of microscopic polyangiitis and EGPA rather than GPA with upper airway granulomas."
+   },
+   {
+    "t": "Proteinase 3 (c-ANCA)",
+    "ok": true,
+    "why": "Correct: granulomatosis with polyangiitis (upper airway, cavitating lung nodules, glomerulonephritis) is associated with PR3-ANCA/c-ANCA in most cases."
+   },
+   {
+    "t": "Glomerular basement membrane type IV collagen",
+    "ok": false,
+    "why": "Anti-GBM disease causes pulmonary haemorrhage and GN but not ENT disease or cavitating nodules."
+   },
+   {
+    "t": "Double-stranded DNA",
+    "ok": false,
+    "why": "SLE."
+   },
+   {
+    "t": "Cyclic citrullinated peptide",
+    "ok": false,
+    "why": "Rheumatoid arthritis."
+   }
+  ],
+  "flip": "GPA: ENT + lung (cavitating nodules) + kidney (GN); PR3/c-ANCA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Giant Cell Arteritis",
+  "stem": "A 74-year-old woman has a 2-week history of new right temporal headache, scalp tenderness when brushing her hair and pain in the jaw when chewing. She has no visual symptoms. ESR 78 mm/h, CRP 62 mg/L. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Arrange temporal artery biopsy and start steroids only if it is positive",
+    "ok": false,
+    "why": "Steroids must not be delayed; biopsy remains positive for at least 1-2 weeks after starting treatment."
+   },
+   {
+    "t": "Prednisolone 15 mg daily",
+    "ok": false,
+    "why": "This is the PMR dose and is inadequate for GCA."
+   },
+   {
+    "t": "Prednisolone 40-60 mg daily started now, with urgent fast-track GCA assessment",
+    "ok": true,
+    "why": "Correct: BSR 2020 - suspected GCA without visual loss: start prednisolone 40-60 mg immediately, then urgent fast-track specialist assessment with temporal artery ultrasound or biopsy."
+   },
+   {
+    "t": "IV methylprednisolone 500 mg-1 g daily for 3 days",
+    "ok": false,
+    "why": "Considered for established or evolving visual loss (or amaurosis fugax); not needed here."
+   },
+   {
+    "t": "Aspirin 300 mg alone and review in 1 week",
+    "ok": false,
+    "why": "Aspirin is not a substitute for glucocorticoids."
+   }
+  ],
+  "flip": "Suspected GCA: prednisolone 40-60 mg immediately (consider IV methylprednisolone if visual loss) before ultrasound/biopsy.",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Case-Control Studies",
+  "stem": "A prospective cohort study follows 1000 smokers and 2000 non-smokers for 10 years. Abdominal aortic aneurysm develops in 30 smokers and 20 non-smokers. What is the relative risk of aneurysm in smokers compared with non-smokers?",
+  "opts": [
+   {
+    "t": "1.5",
+    "ok": false,
+    "why": "This is the ratio of raw event counts (30/20), ignoring group sizes"
+   },
+   {
+    "t": "2.0",
+    "ok": false,
+    "why": "Incorrect calculation"
+   },
+   {
+    "t": "3.0",
+    "ok": true,
+    "why": "Risk in smokers 30/1000 = 0.03; non-smokers 20/2000 = 0.01; RR = 0.03/0.01 = 3"
+   },
+   {
+    "t": "0.33",
+    "ok": false,
+    "why": "This is the inverse (non-smokers vs smokers)"
+   },
+   {
+    "t": "0.02",
+    "ok": false,
+    "why": "This is the absolute risk difference (0.03 - 0.01)"
+   }
+  ],
+  "flip": "Relative risk = incidence in exposed / incidence in unexposed; cohort studies give RR, case-control studies give odds ratios.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A health board wants to know what proportion of adults in its region currently have chronic kidney disease stage 3 or worse, using a single survey with blood tests taken at one point in time. Which study design is this?",
+  "opts": [
+   {
+    "t": "Cohort study",
+    "ok": false,
+    "why": "Cohort studies follow participants over time to measure incidence"
+   },
+   {
+    "t": "Case-control study",
+    "ok": false,
+    "why": "Case-control studies select by outcome and look back at exposures"
+   },
+   {
+    "t": "Cross-sectional study",
+    "ok": true,
+    "why": "A cross-sectional survey measures exposure and outcome at one time point and estimates prevalence"
+   },
+   {
+    "t": "Ecological study",
+    "ok": false,
+    "why": "Ecological studies use group-level, not individual, data"
+   },
+   {
+    "t": "Randomised controlled trial",
+    "ok": false,
+    "why": "No intervention is being allocated"
+   }
+  ],
+  "flip": "Cross-sectional study = snapshot; measures prevalence; cannot establish temporal sequence or causation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A randomised trial reports that a new antiplatelet drug reduces stroke compared with placebo (p = 0.04). A later, much larger trial shows no effect whatsoever. Assuming both trials were well conducted, which error most likely occurred in the first trial?",
+  "opts": [
+   {
+    "t": "Type I error",
+    "ok": true,
+    "why": "Falsely rejecting a true null hypothesis: concluding a treatment works when it does not"
+   },
+   {
+    "t": "Type II error",
+    "ok": false,
+    "why": "Type II error is failing to detect a real difference (false negative)"
+   },
+   {
+    "t": "Recall bias",
+    "ok": false,
+    "why": "Recall bias affects retrospective self-reported exposure, e.g. case-control studies"
+   },
+   {
+    "t": "Lack of statistical power",
+    "ok": false,
+    "why": "Low power causes type II (false negative) errors, not false positives"
+   },
+   {
+    "t": "Confounding by indication",
+    "ok": false,
+    "why": "Randomisation largely removes confounding"
+   }
+  ],
+  "flip": "Type I error (alpha) = false positive, probability set by the significance level (usually 0.05); type II error (beta) = false negative; power = 1 - beta.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A study compares the mean rise in haemoglobin (g/L) in three independent groups of patients given oral iron, IV iron or placebo. The data are normally distributed with similar variances. Which statistical test is most appropriate to compare the three group means?",
+  "opts": [
+   {
+    "t": "Unpaired t-test",
+    "ok": false,
+    "why": "Only compares two groups; multiple t-tests inflate type I error"
+   },
+   {
+    "t": "One-way analysis of variance (ANOVA)",
+    "ok": true,
+    "why": "ANOVA compares means of three or more independent, normally distributed groups"
+   },
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "Used for categorical data (proportions), not means"
+   },
+   {
+    "t": "Kruskal-Wallis test",
+    "ok": false,
+    "why": "The non-parametric equivalent, used when data are not normally distributed"
+   },
+   {
+    "t": "Paired t-test",
+    "ok": false,
+    "why": "For paired measurements in the same subjects"
+   }
+  ],
+  "flip": "Parametric comparisons: 2 groups t-test, 3+ groups ANOVA; non-parametric equivalents Mann-Whitney U and Kruskal-Wallis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "Fifteen patients with rheumatoid arthritis record a pain score (0-10) before and after 6 weeks of a new drug. The differences between paired scores are markedly skewed. Which is the most appropriate test to assess change in pain score?",
+  "opts": [
+   {
+    "t": "Paired t-test",
+    "ok": false,
+    "why": "Requires approximately normally distributed differences"
+   },
+   {
+    "t": "Mann-Whitney U test",
+    "ok": false,
+    "why": "For two independent (unpaired) groups"
+   },
+   {
+    "t": "Wilcoxon signed-rank test",
+    "ok": true,
+    "why": "Non-parametric test for paired/matched data that are not normally distributed"
+   },
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "For categorical counts in independent groups"
+   },
+   {
+    "t": "Pearson correlation coefficient",
+    "ok": false,
+    "why": "Measures linear association, not change between paired measurements"
+   }
+  ],
+  "flip": "Paired non-parametric = Wilcoxon signed-rank; unpaired non-parametric = Mann-Whitney U; paired parametric = paired t-test.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "In a large healthy adult population, serum sodium is normally distributed with a mean of 140 mmol/L and a standard deviation of 2 mmol/L. Approximately what proportion of healthy adults will have a serum sodium above 144 mmol/L?",
+  "opts": [
+   {
+    "t": "0.5%",
+    "ok": false,
+    "why": "Too small; this corresponds to roughly 2.6 SD above the mean"
+   },
+   {
+    "t": "2.5%",
+    "ok": true,
+    "why": "144 is ~2 SD above the mean; ~95% lie within 2 SD, so ~2.5% lie above"
+   },
+   {
+    "t": "5%",
+    "ok": false,
+    "why": "5% lie outside +/-2 SD in total (both tails)"
+   },
+   {
+    "t": "16%",
+    "ok": false,
+    "why": "About 16% lie above +1 SD (142 mmol/L)"
+   },
+   {
+    "t": "32%",
+    "ok": false,
+    "why": "About 32% lie outside +/-1 SD in total"
+   }
+  ],
+  "flip": "Normal distribution: ~68% within 1 SD, ~95% within 1.96 SD, ~99.7% within 3 SD; reference ranges are usually mean +/- 2 SD.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "Two laboratories measure the same quality-control sample repeatedly. Laboratory A reports a mean troponin of 50 ng/L with SD 5 ng/L; laboratory B reports a mean of 200 ng/L with SD 10 ng/L using a different assay. Which measure is most appropriate for comparing the relative precision of the two assays?",
+  "opts": [
+   {
+    "t": "Standard deviation",
+    "ok": false,
+    "why": "SD is in absolute units and is not comparable when means differ greatly"
+   },
+   {
+    "t": "Standard error of the mean",
+    "ok": false,
+    "why": "SEM describes precision of the estimated mean, depending on sample size"
+   },
+   {
+    "t": "Coefficient of variation",
+    "ok": true,
+    "why": "CV = SD/mean, a unit-free measure allowing comparison of variability (A 10%, B 5%)"
+   },
+   {
+    "t": "Range",
+    "ok": false,
+    "why": "Range is sensitive to outliers and not standardised"
+   },
+   {
+    "t": "Variance",
+    "ok": false,
+    "why": "Variance is in squared units and also depends on the scale"
+   }
+  ],
+  "flip": "Coefficient of variation = SD/mean (often as %); used to compare variability or assay precision across different scales.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Regression",
+  "stem": "In a study of adults, linear regression of systolic blood pressure (mmHg) on age (years) gives the equation: systolic BP = 96 + 0.6 x age. What is the predicted systolic blood pressure for a 60-year-old?",
+  "opts": [
+   {
+    "t": "96 mmHg",
+    "ok": false,
+    "why": "This is the intercept, the predicted value at age 0"
+   },
+   {
+    "t": "120 mmHg",
+    "ok": false,
+    "why": "Incorrect calculation"
+   },
+   {
+    "t": "132 mmHg",
+    "ok": true,
+    "why": "96 + (0.6 x 60) = 96 + 36 = 132 mmHg"
+   },
+   {
+    "t": "156 mmHg",
+    "ok": false,
+    "why": "Adds age to the intercept without multiplying by the slope"
+   },
+   {
+    "t": "0.6 mmHg",
+    "ok": false,
+    "why": "This is the slope: the change in BP per one-year increase in age"
+   }
+  ],
+  "flip": "Linear regression y = a + bx: a = intercept, b = slope (change in y per unit change in x); used to predict one variable from another.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Meta-analysis and Systematic Review",
+  "stem": "A guideline committee is grading the evidence for a new treatment for heart failure. Which type of evidence provides the highest level in the conventional hierarchy for questions about the effectiveness of an intervention?",
+  "opts": [
+   {
+    "t": "A single large randomised controlled trial",
+    "ok": false,
+    "why": "High-level, but ranked below a systematic review of RCTs"
+   },
+   {
+    "t": "A systematic review and meta-analysis of randomised controlled trials",
+    "ok": true,
+    "why": "Systematic reviews/meta-analyses of RCTs sit at the top of the evidence hierarchy"
+   },
+   {
+    "t": "A large prospective cohort study",
+    "ok": false,
+    "why": "Observational; susceptible to confounding"
+   },
+   {
+    "t": "A case-control study",
+    "ok": false,
+    "why": "Lower in the hierarchy; prone to recall and selection bias"
+   },
+   {
+    "t": "Expert opinion from a consensus panel",
+    "ok": false,
+    "why": "The lowest level of evidence"
+   }
+  ],
+  "flip": "Evidence hierarchy: meta-analysis/systematic review of RCTs > RCT > cohort > case-control > case series/reports > expert opinion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Case-Control Studies",
+  "stem": "Researchers want to examine the incidence of several different cancers, cardiovascular disease and cataracts among workers exposed to a rare industrial solvent at a single factory. Which study design is most appropriate?",
+  "opts": [
+   {
+    "t": "Case-control study",
+    "ok": false,
+    "why": "Best for rare outcomes with one outcome studied; poor for a rare exposure"
+   },
+   {
+    "t": "Cohort study",
+    "ok": true,
+    "why": "Cohort studies suit rare exposures and allow multiple outcomes and incidence to be measured"
+   },
+   {
+    "t": "Cross-sectional study",
+    "ok": false,
+    "why": "Measures prevalence at one time point and cannot measure incidence"
+   },
+   {
+    "t": "Ecological study",
+    "ok": false,
+    "why": "Uses population-level data and is prone to ecological fallacy"
+   },
+   {
+    "t": "Case series",
+    "ok": false,
+    "why": "Descriptive only, with no comparison group"
+   }
+  ],
+  "flip": "Rare exposure, multiple outcomes -> cohort study; rare disease, multiple exposures -> case-control study.",
+  "check": false
+ }
+]

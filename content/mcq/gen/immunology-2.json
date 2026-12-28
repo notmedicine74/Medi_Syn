@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-immunology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Microscopic Polyangiitis",
+  "stem": "A 69-year-old woman has 6 weeks of fatigue, weight loss, arthralgia and a purpuric rash on her legs, and now has haemoptysis. Creatinine is 410 µmol/L (45-90) and urine shows blood 3+ with red cell casts. Chest X-ray shows bilateral alveolar infiltrates. She has no nasal or sinus symptoms. MPO-ANCA is strongly positive; anti-GBM antibodies are negative. Renal biopsy shows pauci-immune necrotising crescentic glomerulonephritis without granulomas. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Granulomatosis with polyangiitis",
+    "ok": false,
+    "why": "Usually PR3-ANCA with granulomatous ENT and lung disease (cavitating nodules)."
+   },
+   {
+    "t": "Microscopic polyangiitis",
+    "ok": true,
+    "why": "MPA: MPO-ANCA small-vessel vasculitis with pauci-immune crescentic GN and pulmonary capillaritis, but no granulomas and little ENT involvement."
+   },
+   {
+    "t": "Anti-GBM disease",
+    "ok": false,
+    "why": "Pulmonary-renal syndrome but anti-GBM negative and biopsy would show linear IgG, not pauci-immune."
+   },
+   {
+    "t": "Eosinophilic granulomatosis with polyangiitis",
+    "ok": false,
+    "why": "Requires asthma and eosinophilia."
+   },
+   {
+    "t": "Lupus nephritis",
+    "ok": false,
+    "why": "Would show immune-complex ('full house') deposition, not pauci-immune GN."
+   }
+  ],
+  "flip": "MPA = MPO-ANCA, pauci-immune necrotising GN +/- alveolar haemorrhage, NO granulomas; GPA = PR3-ANCA with granulomas/ENT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Granulomatosis with Polyangiitis",
+  "stem": "A 52-year-old man with newly diagnosed PR3-ANCA granulomatosis with polyangiitis and rapidly progressive glomerulonephritis starts remission induction with high-dose prednisolone and IV rituximab. In addition to bone protection, which prophylactic drug should be co-prescribed?",
+  "opts": [
+   {
+    "t": "Co-trimoxazole",
+    "ok": true,
+    "why": "Intensive immunosuppression for AAV carries a high risk of Pneumocystis jirovecii pneumonia; co-trimoxazole prophylaxis is standard (it may also reduce GPA relapse)."
+   },
+   {
+    "t": "Isoniazid for all patients",
+    "ok": false,
+    "why": "Only if latent TB is identified on screening."
+   },
+   {
+    "t": "Oral fluconazole",
+    "ok": false,
+    "why": "Not routine prophylaxis in ANCA vasculitis induction."
+   },
+   {
+    "t": "Aciclovir for all patients",
+    "ok": false,
+    "why": "Not routinely required for this regimen."
+   },
+   {
+    "t": "Long-term phenoxymethylpenicillin",
+    "ok": false,
+    "why": "Used for asplenia, not for PCP risk."
+   }
+  ],
+  "flip": "ANCA vasculitis induction (steroid + rituximab/cyclophosphamide): give co-trimoxazole PCP prophylaxis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Chlamydia",
+  "stem": "A 22-year-old woman attends a sexual health clinic after a partner was diagnosed with chlamydia. She has mild dysuria and postcoital bleeding. She is not pregnant and has no allergies. A vulvovaginal NAAT swab is positive for Chlamydia trachomatis. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Azithromycin 1 g single dose",
+    "ok": false,
+    "why": "No longer first line in UK guidance (lower cure rate, especially rectal infection); alternative regimens use a longer azithromycin course."
+   },
+   {
+    "t": "Doxycycline 100 mg twice daily for 7 days",
+    "ok": true,
+    "why": "Current UK first-line treatment for uncomplicated chlamydia; azithromycin or erythromycin are alternatives (e.g. pregnancy); treat and notify partners."
+   },
+   {
+    "t": "Ceftriaxone 1 g IM single dose",
+    "ok": false,
+    "why": "Treatment for gonorrhoea, not chlamydia."
+   },
+   {
+    "t": "Metronidazole 400 mg twice daily for 7 days",
+    "ok": false,
+    "why": "For trichomonas or bacterial vaginosis."
+   },
+   {
+    "t": "Amoxicillin 500 mg three times daily for 7 days",
+    "ok": false,
+    "why": "Not first line; occasionally used in pregnancy only."
+   }
+  ],
+  "flip": "Chlamydia: doxycycline 100 mg BD 7 days first line; abstain until partners treated (and 7 days after azithromycin).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Encephalitis",
+  "stem": "A 58-year-old man is brought in with 2 days of fever, headache, word-finding difficulty and odd behaviour, and has a focal seizure in the department. GCS is 13. CT head is normal and a lumbar puncture shows CSF lymphocytes 85/µL, raised protein and normal glucose ratio; CSF PCR is pending. What is the most appropriate treatment to start now?",
+  "opts": [
+   {
+    "t": "Wait for CSF HSV PCR before starting antiviral therapy",
+    "ok": false,
+    "why": "Delay increases mortality and morbidity in HSV encephalitis."
+   },
+   {
+    "t": "IV aciclovir",
+    "ok": true,
+    "why": "Start IV aciclovir immediately for presumed viral (HSV-1) encephalitis, before PCR confirmation; HSV-1 is the commonest cause in the UK."
+   },
+   {
+    "t": "Oral valaciclovir",
+    "ok": false,
+    "why": "Oral therapy does not give adequate CNS levels for initial treatment."
+   },
+   {
+    "t": "IV ganciclovir",
+    "ok": false,
+    "why": "For CMV encephalitis in immunocompromised patients."
+   },
+   {
+    "t": "High-dose IV methylprednisolone alone",
+    "ok": false,
+    "why": "Considered for autoimmune encephalitis, not first-line in suspected HSV encephalitis."
+   }
+  ],
+  "flip": "Suspected encephalitis: IV aciclovir immediately, before PCR; HSV-1 commonest; temporal lobe changes on MRI/EEG.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 28-year-old man presents with fever, sore throat, a maculopapular rash and generalised lymphadenopathy 18 days after condomless anal sex with a new male partner. A laboratory HIV antibody-only test is negative. Which test is most appropriate to establish whether he has acute HIV infection?",
+  "opts": [
+   {
+    "t": "Repeat the antibody-only test in 3 months and reassure",
+    "ok": false,
+    "why": "Misses the chance to diagnose and treat acute infection, when transmission risk is highest."
+   },
+   {
+    "t": "CD4 count",
+    "ok": false,
+    "why": "May be transiently low in many viral illnesses; not diagnostic."
+   },
+   {
+    "t": "HIV RNA (viral load) and p24 antigen",
+    "ok": true,
+    "why": "In the window period antibodies may be absent; HIV RNA and p24 antigen become detectable earlier and confirm acute seroconversion."
+   },
+   {
+    "t": "Monospot test only",
+    "ok": false,
+    "why": "May help exclude EBV but cannot exclude HIV."
+   },
+   {
+    "t": "HIV genotypic resistance test",
+    "ok": false,
+    "why": "Performed after diagnosis to guide therapy."
+   }
+  ],
+  "flip": "HIV window period: antibody may be negative for weeks; test p24 antigen and HIV RNA (4th-generation assays combine antibody + p24).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 41-year-old woman is newly diagnosed with HIV after presenting with oral candidiasis. Her CD4 count is 140 cells/µL and viral load is 210,000 copies/mL. Antiretroviral therapy is planned. Which additional medication is most important to start for primary prophylaxis?",
+  "opts": [
+   {
+    "t": "Co-trimoxazole",
+    "ok": true,
+    "why": "CD4 <200 cells/µL (or oral candidiasis) is the threshold for Pneumocystis jirovecii prophylaxis; co-trimoxazole also protects against toxoplasmosis."
+   },
+   {
+    "t": "Azithromycin",
+    "ok": false,
+    "why": "MAC prophylaxis is considered only at much lower CD4 counts (<50) and not routinely if ART is started."
+   },
+   {
+    "t": "Fluconazole",
+    "ok": false,
+    "why": "Treats the candidiasis episode but primary fungal prophylaxis is not routine."
+   },
+   {
+    "t": "Valganciclovir",
+    "ok": false,
+    "why": "CMV prophylaxis is not routinely recommended."
+   },
+   {
+    "t": "Isoniazid regardless of TB screening",
+    "ok": false,
+    "why": "Isoniazid preventive therapy depends on latent TB testing."
+   }
+  ],
+  "flip": "HIV: CD4 <200 -> co-trimoxazole PCP prophylaxis (also covers Toxoplasma).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypogammaglobulinaemia",
+  "stem": "A 61-year-old woman with rheumatoid arthritis has had three lower respiratory tract infections and recurrent sinusitis in the 12 months since her last course of treatment for refractory disease. IgG is 3.1 g/L (6-16), IgA 0.6 g/L (0.8-4), IgM 0.2 g/L (0.5-2). Lymphocyte subsets show absent CD19+ B cells with normal T cells. Serum protein electrophoresis shows no paraprotein and urine protein is negative. Which drug is the most likely cause?",
+  "opts": [
+   {
+    "t": "Hydroxychloroquine",
+    "ok": false,
+    "why": "Not associated with antibody deficiency."
+   },
+   {
+    "t": "Methotrexate",
+    "ok": false,
+    "why": "Causes marrow suppression and pneumonitis, but not B-cell depletion with hypogammaglobulinaemia."
+   },
+   {
+    "t": "Rituximab",
+    "ok": true,
+    "why": "Anti-CD20 therapy depletes B cells (absent CD19+ cells) and can cause prolonged secondary hypogammaglobulinaemia with recurrent sinopulmonary infection; IVIG may be needed."
+   },
+   {
+    "t": "Low-dose prednisolone 5 mg daily",
+    "ok": false,
+    "why": "High-dose steroids can lower IgG modestly but do not remove circulating B cells."
+   },
+   {
+    "t": "Adalimumab",
+    "ok": false,
+    "why": "Anti-TNF increases TB and other infections but does not deplete B cells."
+   }
+  ],
+  "flip": "Secondary hypogammaglobulinaemia: rituximab, CLL, myeloma, nephrotic syndrome, protein-losing enteropathy; exclude before diagnosing CVID.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "A 33-year-old woman with Graves' disease treated with radioiodine 3 years ago, now on levothyroxine, gives birth at term. On day 3 the baby is irritable with tachycardia of 200 bpm, poor weight gain and a goitre; neonatal free T4 is raised. Which immunoglobulin class is responsible for the baby's condition?",
+  "opts": [
+   {
+    "t": "IgA",
+    "ok": false,
+    "why": "Mucosal antibody; does not cross the placenta (though passes in breast milk)."
+   },
+   {
+    "t": "IgD",
+    "ok": false,
+    "why": "Mainly a B-cell surface receptor; not transferred."
+   },
+   {
+    "t": "IgE",
+    "ok": false,
+    "why": "Mediates type I hypersensitivity; does not cross the placenta."
+   },
+   {
+    "t": "IgG",
+    "ok": true,
+    "why": "IgG is the only immunoglobulin actively transported across the placenta (FcRn); maternal TSH-receptor-stimulating IgG persists after ablation and causes neonatal thyrotoxicosis."
+   },
+   {
+    "t": "IgM",
+    "ok": false,
+    "why": "Pentameric and too large to cross the placenta; fetal IgM implies congenital infection."
+   }
+  ],
+  "flip": "IgG is the only antibody to cross the placenta: neonatal Graves, neonatal myasthenia, neonatal lupus (anti-Ro), haemolytic disease of newborn.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 23-year-old woman has had recurrent episodes since adolescence of non-pitting, non-itchy swelling of her lips, hands and once her larynx, each lasting 2-4 days, plus episodes of severe colicky abdominal pain. There is no urticaria and antihistamines have not helped. Her father has similar episodes. She takes no medications. Which single blood test is the most appropriate screening test?",
+  "opts": [
+   {
+    "t": "Serum tryptase",
+    "ok": false,
+    "why": "Marker of mast cell degranulation in anaphylaxis; HAE is bradykinin-mediated."
+   },
+   {
+    "t": "Serum C4",
+    "ok": true,
+    "why": "In hereditary angioedema (C1-inhibitor deficiency) C4 is persistently low from unchecked classical pathway activation; then confirm with C1-inhibitor level and function."
+   },
+   {
+    "t": "Total IgE",
+    "ok": false,
+    "why": "Relevant to atopy, not bradykinin-mediated angioedema."
+   },
+   {
+    "t": "Serum C3",
+    "ok": false,
+    "why": "Usually normal in hereditary angioedema."
+   },
+   {
+    "t": "ANCA",
+    "ok": false,
+    "why": "Vasculitis screen; not relevant."
+   }
+  ],
+  "flip": "Hereditary angioedema: autosomal dominant C1-INH deficiency, no urticaria, bradykinin-mediated; low C4 screens; adrenaline/antihistamines ineffective.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypersensitivity Reactions",
+  "stem": "Which of the following conditions is primarily mediated by a type II (antibody against cell-surface or matrix antigen) hypersensitivity mechanism?",
+  "opts": [
+   {
+    "t": "Allergic rhinitis",
+    "ok": false,
+    "why": "Type I: IgE-mediated mast cell degranulation."
+   },
+   {
+    "t": "Systemic lupus erythematosus nephritis",
+    "ok": false,
+    "why": "Type III: immune-complex deposition."
+   },
+   {
+    "t": "Myasthenia gravis",
+    "ok": true,
+    "why": "Type II: IgG against the acetylcholine receptor at the neuromuscular junction (also Goodpasture, AIHA, Graves, pemphigus)."
+   },
+   {
+    "t": "Allergic contact dermatitis to nickel",
+    "ok": false,
+    "why": "Type IV: delayed T cell-mediated."
+   },
+   {
+    "t": "Extrinsic allergic alveolitis",
+    "ok": false,
+    "why": "Predominantly type III (immune complex) with a type IV component."
+   }
+  ],
+  "flip": "Type II = antibody to fixed antigen (MG, Goodpasture, Graves, AIHA, pemphigus); III = immune complex (SLE, serum sickness); IV = T cell.",
+  "check": false
+ }
+]

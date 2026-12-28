@@ -1,0 +1,353 @@
+[
+ {
+  "id": "mrcp1g-oncology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 30-year-old man completed three cycles of bleomycin, etoposide and cisplatin (BEP) for a metastatic non-seminomatous germ cell tumour 2 months ago. He now reports high-pitched tinnitus and difficulty following conversations. Creatinine has risen from 72 to 118 µmol/L and magnesium is low. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Ondansetron",
+    "ok": false,
+    "why": "Antiemetic; constipation and QT prolongation."
+   },
+   {
+    "t": "Etoposide",
+    "ok": false,
+    "why": "Topoisomerase II inhibitor; myelosuppression and alopecia, not ototoxicity."
+   },
+   {
+    "t": "Dexamethasone",
+    "ok": false,
+    "why": "Steroid side effects; not ototoxic or nephrotoxic."
+   },
+   {
+    "t": "Cisplatin",
+    "ok": true,
+    "why": "Platinum agent causing dose-related ototoxicity, nephrotoxicity, hypomagnesaemia and peripheral neuropathy."
+   },
+   {
+    "t": "Bleomycin",
+    "ok": false,
+    "why": "Main toxicity is pulmonary fibrosis and skin pigmentation."
+   }
+  ],
+  "flip": "Cisplatin: ototoxicity, nephrotoxicity, hypomagnesaemia, neuropathy; bleomycin: lung fibrosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 34-year-old man has a radical inguinal orchidectomy for a 3 cm testicular mass. Histology shows a pure classical seminoma with no lymphovascular invasion. Post-operative AFP and beta-hCG are normal and CT shows no nodal or distant disease (stage I). He wishes to reduce his risk of relapse. What is the most appropriate adjuvant option?",
+  "opts": [
+   {
+    "t": "A single dose of carboplatin",
+    "ok": true,
+    "why": "For stage I seminoma, one cycle of carboplatin reduces relapse risk (surveillance is the alternative)."
+   },
+   {
+    "t": "Bicalutamide",
+    "ok": false,
+    "why": "Anti-androgen for prostate cancer; no role in germ cell tumours."
+   },
+   {
+    "t": "Retroperitoneal lymph node dissection",
+    "ok": false,
+    "why": "Used for residual masses in non-seminomatous tumours, not stage I seminoma."
+   },
+   {
+    "t": "Three cycles of BEP",
+    "ok": false,
+    "why": "Reserved for metastatic disease; excessive toxicity for stage I seminoma."
+   },
+   {
+    "t": "Contralateral orchidectomy",
+    "ok": false,
+    "why": "Not indicated; the other testis is normal."
+   }
+  ],
+  "flip": "Stage I seminoma after orchidectomy: surveillance or single-dose adjuvant carboplatin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 74-year-old man with locally advanced prostate cancer declines LHRH analogue therapy because he wishes to preserve sexual function, and is started on bicalutamide 150 mg daily monotherapy. Which adverse effect is he most likely to experience?",
+  "opts": [
+   {
+    "t": "Haemorrhagic cystitis",
+    "ok": false,
+    "why": "Caused by cyclophosphamide/ifosfamide (acrolein)."
+   },
+   {
+    "t": "Gynaecomastia and breast tenderness",
+    "ok": true,
+    "why": "Non-steroidal anti-androgens block androgen receptors, raising testosterone which is aromatised to oestradiol; gynaecomastia affects most patients (prophylactic tamoxifen or breast radiotherapy can help)."
+   },
+   {
+    "t": "Severe hypertension",
+    "ok": false,
+    "why": "Associated with abiraterone (mineralocorticoid excess), not bicalutamide."
+   },
+   {
+    "t": "Tumour flare with bone pain",
+    "ok": false,
+    "why": "A feature of starting LHRH agonists, which anti-androgens are used to prevent."
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Not a recognised effect of bicalutamide."
+   }
+  ],
+  "flip": "Bicalutamide monotherapy: gynaecomastia/breast pain is the commonest adverse effect; libido relatively preserved.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 36-year-old woman attends for routine cervical screening in England. Her sample is negative for high-risk HPV. Her previous screening results have all been normal. According to the current NHS Cervical Screening Programme, when should she next be invited?",
+  "opts": [
+   {
+    "t": "In 3 years",
+    "ok": false,
+    "why": "The former interval for ages 25-49 before the 2025 change."
+   },
+   {
+    "t": "In 12 months",
+    "ok": false,
+    "why": "Early recall is for HPV-positive, cytology-negative results."
+   },
+   {
+    "t": "She can be discharged from screening",
+    "ok": false,
+    "why": "Routine screening continues to age 64."
+   },
+   {
+    "t": "In 10 years",
+    "ok": false,
+    "why": "Not a routine screening interval in the UK."
+   },
+   {
+    "t": "In 5 years",
+    "ok": true,
+    "why": "Since July 2025, HPV-negative people aged 25-64 in England are recalled 5-yearly (previously 3-yearly at 25-49)."
+   }
+  ],
+  "flip": "England (from July 2025): HPV-negative screening result at 25-64 means 5-yearly recall.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 64-year-old woman with breast cancer and bone metastases has received intravenous zoledronic acid every 4 weeks for 2 years. Six weeks after a dental extraction she has a painful, non-healing area of exposed yellow-white bone in the socket of her lower jaw. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Dry socket (alveolar osteitis)",
+    "ok": false,
+    "why": "Occurs within days of extraction and resolves within 2 weeks."
+   },
+   {
+    "t": "Metastatic deposit in the mandible",
+    "ok": false,
+    "why": "Would usually present as a mass or lytic lesion rather than exposed necrotic bone after extraction."
+   },
+   {
+    "t": "Medication-related osteonecrosis of the jaw",
+    "ok": true,
+    "why": "A recognised complication of bisphosphonates and denosumab, especially IV high-dose therapy followed by dental extraction."
+   },
+   {
+    "t": "Osteoradionecrosis",
+    "ok": false,
+    "why": "Requires prior radiotherapy to the jaw."
+   },
+   {
+    "t": "Actinomycosis",
+    "ok": false,
+    "why": "Causes a swelling with discharging sinuses and sulphur granules."
+   }
+  ],
+  "flip": "IV bisphosphonates/denosumab + dental extraction: osteonecrosis of the jaw; dental review before starting.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 71-year-old man completed radical external beam radiotherapy for localised prostate cancer 14 months ago. He now has intermittent rectal bleeding, urgency and mucus discharge. Colonoscopy shows telangiectasia and friable mucosa confined to the anterior rectal wall. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Ischaemic colitis",
+    "ok": false,
+    "why": "Usually affects watershed areas such as the splenic flexure."
+   },
+   {
+    "t": "Ulcerative colitis",
+    "ok": false,
+    "why": "Would be continuous from the rectum and circumferential, not anterior-wall only after radiotherapy."
+   },
+   {
+    "t": "Rectal adenocarcinoma",
+    "ok": false,
+    "why": "Would show a mass rather than telangiectasia."
+   },
+   {
+    "t": "Chronic radiation proctitis",
+    "ok": true,
+    "why": "Late radiotherapy toxicity, typically months to years after treatment, causing telangiectasia and bleeding in the anterior rectum."
+   },
+   {
+    "t": "Clostridioides difficile colitis",
+    "ok": false,
+    "why": "Causes pseudomembranes and diarrhoea, not anterior telangiectasia."
+   }
+  ],
+  "flip": "Late complication of prostate radiotherapy: radiation proctitis (and cystitis), plus secondary rectal/bladder cancer risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 48-year-old man had one episode of painless visible haematuria last week. He smokes. Urine dipstick and culture show no infection and he has no loin pain. He has not had urological surgery or trauma. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Urine cytology and discharge if negative",
+    "ok": false,
+    "why": "Cytology is insensitive and does not replace cystoscopy."
+   },
+   {
+    "t": "Repeat urine dipstick in 3 months",
+    "ok": false,
+    "why": "Visible haematuria in this age group cannot be watched."
+   },
+   {
+    "t": "Treat empirically with trimethoprim",
+    "ok": false,
+    "why": "There is no evidence of infection."
+   },
+   {
+    "t": "Routine urology referral",
+    "ok": false,
+    "why": "Urgent suspected cancer referral criteria are met."
+   },
+   {
+    "t": "Refer on a suspected cancer pathway to urology",
+    "ok": true,
+    "why": "NICE NG12: aged 45 or over with unexplained visible haematuria without UTI warrants urgent suspected cancer referral."
+   }
+  ],
+  "flip": "NICE NG12: unexplained visible haematuria at 45 or over (no UTI) = urgent suspected bladder cancer referral.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 76-year-old man with metastatic lung cancer has breathlessness on minimal exertion. He is not anxious. SpO2 on air is 96% at rest and 95% on walking. His family ask whether home oxygen would help. Morphine has already been started. What is the most appropriate advice?",
+  "opts": [
+   {
+    "t": "Oxygen is not recommended because he is not hypoxaemic",
+    "ok": true,
+    "why": "Palliative oxygen offers no benefit over air in non-hypoxaemic patients; use fans, positioning and opioids."
+   },
+   {
+    "t": "Start high-flow oxygen via non-rebreathe mask",
+    "ok": false,
+    "why": "Inappropriate in a non-hypoxaemic palliative patient."
+   },
+   {
+    "t": "Start long-term oxygen therapy for 15 hours a day",
+    "ok": false,
+    "why": "LTOT criteria relate to chronic hypoxaemia, which he does not have."
+   },
+   {
+    "t": "Arrange oxygen only at night",
+    "ok": false,
+    "why": "No evidence of nocturnal hypoxaemia or benefit."
+   },
+   {
+    "t": "Provide ambulatory oxygen for exertion",
+    "ok": false,
+    "why": "He does not desaturate on exertion."
+   }
+  ],
+  "flip": "Palliative breathlessness: oxygen only if hypoxaemic; otherwise fan, breathing techniques and opioids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 63-year-old man has a 5 cm right renal mass found incidentally on CT. It is well circumscribed and homogeneous with a central stellate scar. Biopsy shows large eosinophilic cells packed with mitochondria. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Angiomyolipoma",
+    "ok": false,
+    "why": "Contains macroscopic fat; associated with tuberous sclerosis."
+   },
+   {
+    "t": "Clear cell renal cell carcinoma",
+    "ok": false,
+    "why": "Shows lipid- and glycogen-rich clear cells; heterogeneous, vascular."
+   },
+   {
+    "t": "Wilms tumour",
+    "ok": false,
+    "why": "Occurs mainly in children aged 1-3 years."
+   },
+   {
+    "t": "Transitional cell carcinoma of the renal pelvis",
+    "ok": false,
+    "why": "Arises in the collecting system and presents with haematuria/filling defect."
+   },
+   {
+    "t": "Oncocytoma",
+    "ok": true,
+    "why": "Benign renal tumour of mitochondria-rich eosinophilic cells, often with a central scar."
+   }
+  ],
+  "flip": "Renal oncocytoma: benign, eosinophilic mitochondria-rich cells, central stellate scar.",
+  "check": false
+ }
+]

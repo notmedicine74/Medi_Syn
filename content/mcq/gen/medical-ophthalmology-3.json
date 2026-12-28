@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Horner Syndrome",
+  "stem": "A 52-year-old woman's husband noticed her left upper eyelid drooping. The left pupil is 2 mm smaller than the right in dim light, with dilatation lag; both react to light. To confirm the diagnosis pharmacologically, apraclonidine 0.5% drops are instilled in both eyes. What result would confirm a left Horner syndrome?",
+  "opts": [
+   {
+    "t": "Reversal of anisocoria, with the left pupil dilating",
+    "ok": true,
+    "why": "Correct: apraclonidine is an alpha-2 agonist with weak alpha-1 activity; denervation supersensitivity of the Horner pupil's dilator causes it to dilate."
+   },
+   {
+    "t": "Constriction of both pupils equally",
+    "ok": false,
+    "why": "Expected response of normal pupils is minimal change, not reversal."
+   },
+   {
+    "t": "Failure of the left pupil to dilate with no change in the right",
+    "ok": false,
+    "why": "Describes the cocaine test result in Horner syndrome, not apraclonidine."
+   },
+   {
+    "t": "Constriction of the left pupil only",
+    "ok": false,
+    "why": "Pattern of dilute pilocarpine in a tonic (Adie) pupil."
+   },
+   {
+    "t": "Dilatation of the right pupil only",
+    "ok": false,
+    "why": "Normal pupil has no supersensitivity and barely responds."
+   }
+  ],
+  "flip": "Apraclonidine (alpha-2 agonist, weak alpha-1) dilates the Horner pupil via denervation supersensitivity: anisocoria reverses.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 71-year-old woman is given oral acetazolamide while awaiting surgery for glaucoma. Two weeks later she reports tingling in her fingers, lethargy and loss of appetite. Which biochemical abnormality is most likely?",
+  "opts": [
+   {
+    "t": "Hyperchloraemic metabolic acidosis with hypokalaemia",
+    "ok": true,
+    "why": "Correct: carbonic anhydrase inhibition causes bicarbonate loss in urine, normal anion gap acidosis and hypokalaemia."
+   },
+   {
+    "t": "Metabolic alkalosis with hypokalaemia",
+    "ok": false,
+    "why": "Seen with loop/thiazide diuretics, not carbonic anhydrase inhibitors."
+   },
+   {
+    "t": "Hyperkalaemia with raised anion gap acidosis",
+    "ok": false,
+    "why": "Acetazolamide causes hypokalaemia and a normal anion gap acidosis."
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Not a typical effect of acetazolamide."
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Acetazolamide predisposes to calcium phosphate stones, not hypercalcaemia."
+   }
+  ],
+  "flip": "Acetazolamide: carbonic anhydrase inhibitor; paraesthesia, normal anion gap metabolic acidosis, hypokalaemia, renal stones; avoid in sulfonamide allergy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Age-related Macular Degeneration",
+  "stem": "A 74-year-old man who smokes 20 cigarettes a day has bilateral soft drusen and pigmentary change at both maculae with visual acuity of 6/9. There is no subretinal fluid on optical coherence tomography. He wishes to take nutritional supplements. Which component should be avoided because of his smoking history?",
+  "opts": [
+   {
+    "t": "Beta-carotene",
+    "ok": true,
+    "why": "Correct: beta-carotene increases lung cancer risk in smokers; AREDS2 replaces it with lutein/zeaxanthin."
+   },
+   {
+    "t": "Lutein",
+    "ok": false,
+    "why": "Safe and part of the AREDS2 formulation."
+   },
+   {
+    "t": "Zinc",
+    "ok": false,
+    "why": "Part of the AREDS formulation; not specifically harmful to smokers."
+   },
+   {
+    "t": "Vitamin C",
+    "ok": false,
+    "why": "Part of the AREDS formulation."
+   },
+   {
+    "t": "Vitamin E",
+    "ok": false,
+    "why": "Part of the AREDS formulation."
+   }
+  ],
+  "flip": "Dry AMD: stop smoking; AREDS2 supplements (lutein/zeaxanthin, not beta-carotene in smokers) slow progression; wet AMD = anti-VEGF.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Optic Neuritis",
+  "stem": "A 29-year-old woman has recovered from a first episode of right optic neuritis. She asks about her risk of developing multiple sclerosis. Which finding is the strongest predictor of future multiple sclerosis?",
+  "opts": [
+   {
+    "t": "Asymptomatic white matter lesions on MRI brain",
+    "ok": true,
+    "why": "Correct: one or more typical white matter lesions greatly increases risk (ONTT ~70% vs ~25% at 15 years)."
+   },
+   {
+    "t": "Severe visual loss at presentation",
+    "ok": false,
+    "why": "Severity of visual loss does not predict MS."
+   },
+   {
+    "t": "Treatment with intravenous methylprednisolone",
+    "ok": false,
+    "why": "Steroids speed recovery but do not change MS risk long term."
+   },
+   {
+    "t": "Optic disc swelling at presentation",
+    "ok": false,
+    "why": "Disc swelling, if anything, was associated with lower MS risk."
+   },
+   {
+    "t": "Female sex",
+    "ok": false,
+    "why": "A weak risk factor compared with MRI lesions."
+   }
+  ],
+  "flip": "After optic neuritis, MRI brain white matter lesions are the best predictor of MS; steroids hasten recovery only.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Sudden Loss of Vision",
+  "stem": "A 48-year-old man with long-standing type 1 diabetes and untreated proliferative retinopathy wakes with sudden painless loss of vision in his left eye, preceded by a shower of dark floaters. The left red reflex is markedly reduced and the fundus cannot be seen. Pupil reactions are normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Vitreous haemorrhage",
+    "ok": true,
+    "why": "Correct: bleeding from fragile new vessels obscures the red reflex and fundal view."
+   },
+   {
+    "t": "Central retinal artery occlusion",
+    "ok": false,
+    "why": "Fundus visible with pale retina and cherry-red spot; RAPD present."
+   },
+   {
+    "t": "Acute angle-closure glaucoma",
+    "ok": false,
+    "why": "Painful red eye with hazy cornea and fixed mid-dilated pupil."
+   },
+   {
+    "t": "Anterior ischaemic optic neuropathy",
+    "ok": false,
+    "why": "Fundus visible with swollen disc and RAPD."
+   },
+   {
+    "t": "Diabetic maculopathy",
+    "ok": false,
+    "why": "Gradual central visual loss with visible exudates."
+   }
+  ],
+  "flip": "Proliferative diabetic retinopathy + sudden floaters and loss of red reflex = vitreous haemorrhage.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 56-year-old woman has taken hydroxychloroquine for rheumatoid arthritis for 9 years. Retinal screening shows a ring of parafoveal retinal pigment epithelial changes sparing the fovea in both eyes. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Hydroxychloroquine retinopathy",
+    "ok": true,
+    "why": "Correct: bull's-eye maculopathy; risk rises after 5 years or with dose >5 mg/kg/day; screening annually after 5 years."
+   },
+   {
+    "t": "Dry age-related macular degeneration",
+    "ok": false,
+    "why": "Drusen and geographic atrophy, not symmetrical bull's-eye pattern at 56."
+   },
+   {
+    "t": "Rheumatoid scleritis",
+    "ok": false,
+    "why": "Painful red eye, not maculopathy."
+   },
+   {
+    "t": "Keratoconjunctivitis sicca",
+    "ok": false,
+    "why": "Commonest ocular feature of RA but affects the ocular surface."
+   },
+   {
+    "t": "Retinitis pigmentosa",
+    "ok": false,
+    "why": "Peripheral bone-spicule pigmentation with night blindness from youth."
+   }
+  ],
+  "flip": "Hydroxychloroquine: bull's-eye maculopathy; RCOphth annual screening after 5 years (sooner with risk factors).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Cranial Nerve Palsy",
+  "stem": "A 31-year-old woman has 3 weeks of headache worse on lying down and horizontal double vision worse when looking into the distance. The left eye fails to abduct. Fundoscopy shows bilateral papilloedema. Which statement best explains the eye movement disorder?",
+  "opts": [
+   {
+    "t": "Abducens nerve palsy as a false localising sign of raised intracranial pressure",
+    "ok": true,
+    "why": "Correct: the long intracranial course of CN VI makes it vulnerable to stretch from raised ICP."
+   },
+   {
+    "t": "Left trochlear nerve palsy",
+    "ok": false,
+    "why": "Causes vertical diplopia worse on looking down and in."
+   },
+   {
+    "t": "Left internuclear ophthalmoplegia",
+    "ok": false,
+    "why": "Causes failure of adduction, not abduction."
+   },
+   {
+    "t": "Left oculomotor nerve palsy",
+    "ok": false,
+    "why": "Eye is down and out with ptosis."
+   },
+   {
+    "t": "Compressive lesion of the left lateral rectus",
+    "ok": false,
+    "why": "Papilloedema indicates raised ICP as the cause."
+   }
+  ],
+  "flip": "CN VI palsy is a classic false localising sign of raised ICP (long intracranial course).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinitis Pigmentosa",
+  "stem": "A 19-year-old man with congenital sensorineural hearing loss has developed night blindness and constricted visual fields. Fundoscopy shows bone-spicule pigmentation in the mid-periphery and attenuated arterioles. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Usher syndrome",
+    "ok": true,
+    "why": "Correct: commonest syndromic RP; autosomal recessive RP with congenital sensorineural deafness."
+   },
+   {
+    "t": "Refsum disease",
+    "ok": false,
+    "why": "RP with ichthyosis, neuropathy, ataxia and raised phytanic acid; deafness later-onset."
+   },
+   {
+    "t": "Kearns-Sayre syndrome",
+    "ok": false,
+    "why": "Pigmentary retinopathy with ophthalmoplegia, ptosis and heart block."
+   },
+   {
+    "t": "Bardet-Biedl syndrome",
+    "ok": false,
+    "why": "RP with obesity, polydactyly, hypogonadism and renal disease."
+   },
+   {
+    "t": "Alport syndrome",
+    "ok": false,
+    "why": "Deafness with anterior lenticonus and nephritis, not RP."
+   }
+  ],
+  "flip": "RP + congenital deafness = Usher syndrome; RP + ichthyosis/ataxia = Refsum; + ophthalmoplegia/heart block = Kearns-Sayre.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Sudden Loss of Vision",
+  "stem": "A 68-year-old man had an episode of painless loss of vision in his right eye 'like a curtain coming down', which resolved completely after 5 minutes yesterday. He has hypertension and smokes. He has no headache, scalp tenderness or jaw claudication, and ESR is 12 mm/h. Eye examination is now normal. Which investigation is most important to arrange urgently?",
+  "opts": [
+   {
+    "t": "Carotid duplex ultrasound",
+    "ok": true,
+    "why": "Correct: amaurosis fugax is a TIA; ipsilateral carotid stenosis must be sought urgently for endarterectomy."
+   },
+   {
+    "t": "Fluorescein angiography",
+    "ok": false,
+    "why": "Not needed with a normal fundus after transient loss."
+   },
+   {
+    "t": "Visual field testing",
+    "ok": false,
+    "why": "Will be normal and does not identify the cause."
+   },
+   {
+    "t": "Optical coherence tomography",
+    "ok": false,
+    "why": "Images retina, not the embolic source."
+   },
+   {
+    "t": "Temporal artery biopsy",
+    "ok": false,
+    "why": "No features of giant cell arteritis and a normal ESR; an embolic carotid source is far more likely."
+   }
+  ],
+  "flip": "Amaurosis fugax = retinal TIA: aspirin, urgent TIA clinic and carotid imaging; exclude GCA if features present.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 58-year-old man is found at an optician's check to have raised intraocular pressure, cupped optic discs and an open drainage angle. Which feature is a recognised risk factor for this condition?",
+  "opts": [
+   {
+    "t": "Myopia",
+    "ok": true,
+    "why": "Correct: myopia is a risk factor for primary open-angle glaucoma."
+   },
+   {
+    "t": "Hypermetropia",
+    "ok": false,
+    "why": "Risk factor for angle-closure glaucoma (shallow anterior chamber)."
+   },
+   {
+    "t": "East Asian ethnicity",
+    "ok": false,
+    "why": "Associated with angle-closure glaucoma; POAG risk is highest in Black African/Caribbean people."
+   },
+   {
+    "t": "Shallow anterior chamber",
+    "ok": false,
+    "why": "Predisposes to angle closure."
+   },
+   {
+    "t": "Thin lens",
+    "ok": false,
+    "why": "Thick/large lens with age predisposes to angle closure, not POAG."
+   }
+  ],
+  "flip": "POAG risks: age, raised IOP, family history, Black ethnicity, myopia, diabetes; hypermetropia/Asian/female favour angle closure.",
+  "check": false
+ }
+]

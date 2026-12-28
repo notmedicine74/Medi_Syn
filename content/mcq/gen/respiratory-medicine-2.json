@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-respiratory-medicine-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Acute Respiratory Distress Syndrome",
+  "stem": "A 54-year-old man is intubated in the ICU 2 days after the onset of severe acute pancreatitis. Chest X-ray shows new bilateral diffuse alveolar opacities; echocardiography shows normal left ventricular function. On FiO2 0.6 with PEEP 8 cmH2O, PaO2 is 12 kPa (PaO2/FiO2 ratio approximately 150 mmHg). His predicted body weight is 70 kg. Which ventilator strategy is most likely to reduce his mortality?",
+  "opts": [
+   {
+    "t": "Tidal volume 12 mL/kg actual body weight to normalise PaCO2",
+    "ok": false,
+    "why": "Large tidal volumes cause volutrauma and increase mortality in ARDS."
+   },
+   {
+    "t": "Tidal volume about 6 mL/kg predicted body weight with plateau pressure limited to 30 cmH2O or less",
+    "ok": true,
+    "why": "Lung-protective ventilation (low tidal volume, low inspiratory pressure) is the intervention with the strongest mortality benefit in ARDS; permissive hypercapnia is accepted."
+   },
+   {
+    "t": "Routine high-frequency oscillatory ventilation",
+    "ok": false,
+    "why": "Guidelines recommend against routine HFOV in moderate-severe ARDS (no benefit, possible harm)."
+   },
+   {
+    "t": "Zero PEEP to minimise barotrauma",
+    "ok": false,
+    "why": "PEEP prevents alveolar collapse; moderate-to-higher PEEP is suggested, not zero."
+   },
+   {
+    "t": "Tidal volume 10 mL/kg predicted body weight with FiO2 1.0",
+    "ok": false,
+    "why": "Still injurious tidal volume; prolonged FiO2 1.0 risks oxygen toxicity."
+   }
+  ],
+  "flip": "ARDS: ventilate with tidal volume ~6 mL/kg predicted (not actual) body weight and plateau pressure <=30 cmH2O.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Acute Respiratory Distress Syndrome",
+  "stem": "A 39-year-old woman with severe influenza pneumonia has been ventilated for 24 hours with tidal volumes of 6 mL/kg predicted body weight and PEEP 12 cmH2O. Chest X-ray shows bilateral opacities not explained by cardiac failure. On FiO2 0.9, PaO2 is 9.5 kPa (PaO2/FiO2 ratio approximately 80 mmHg). Which additional intervention is most strongly recommended?",
+  "opts": [
+   {
+    "t": "Prone positioning for more than 12 hours per day",
+    "ok": true,
+    "why": "In moderate-to-severe ARDS (P/F <150 mmHg, i.e. <20 kPa) prolonged prone positioning (>12 h/day) re-expands dependent lung, improves V/Q matching and reduces mortality (FICM/ICS guideline)."
+   },
+   {
+    "t": "Routine high-frequency oscillatory ventilation",
+    "ok": false,
+    "why": "Strong recommendation against routine HFOV."
+   },
+   {
+    "t": "Inhaled nitric oxide as definitive therapy",
+    "ok": false,
+    "why": "Transiently improves oxygenation but no mortality benefit; at most a rescue measure."
+   },
+   {
+    "t": "Increase tidal volume to 10 mL/kg to recruit alveoli",
+    "ok": false,
+    "why": "Abandons lung-protective ventilation and increases mortality."
+   },
+   {
+    "t": "Large-volume crystalloid resuscitation to a positive fluid balance",
+    "ok": false,
+    "why": "A conservative fluid strategy is preferred once shock has resolved; positive balance worsens oedema."
+   }
+  ],
+  "flip": "Moderate-severe ARDS (P/F <150 mmHg): prone >12 h/day; HFOV not recommended; ECMO only for selected severe cases.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Bronchiolitis Obliterans",
+  "stem": "A 31-year-old man had an allogeneic haematopoietic stem cell transplant for acute myeloid leukaemia 14 months ago, complicated by chronic graft-versus-host disease of the skin and mouth. He has 3 months of progressive exertional breathlessness and a dry cough with a clear chest on auscultation. Spirometry: FEV1 52% predicted, FEV1/FVC 0.55, no bronchodilator reversibility. Chest X-ray is normal. Which investigation finding would most support the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Mosaic attenuation with air trapping on expiratory HRCT",
+    "ok": true,
+    "why": "Bronchiolitis obliterans syndrome after HSCT/lung transplant gives fixed airflow obstruction with mosaic attenuation and expiratory air trapping on HRCT."
+   },
+   {
+    "t": "Basal subpleural honeycombing on HRCT",
+    "ok": false,
+    "why": "Usual interstitial pneumonia pattern; causes restriction, not fixed obstruction."
+   },
+   {
+    "t": "Upper-lobe eggshell calcification of hilar nodes",
+    "ok": false,
+    "why": "Characteristic of silicosis."
+   },
+   {
+    "t": "Raised transfer coefficient (KCO)",
+    "ok": false,
+    "why": "KCO is raised in extrapulmonary restriction or pulmonary haemorrhage, not small-airways obliteration."
+   },
+   {
+    "t": "Bilateral hilar lymphadenopathy",
+    "ok": false,
+    "why": "Suggests sarcoidosis or lymphoma, not obliterative bronchiolitis."
+   }
+  ],
+  "flip": "Bronchiolitis obliterans (post-HSCT/lung transplant, chronic GVHD): irreversible obstruction, normal CXR, mosaic attenuation + air trapping on expiratory HRCT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Coal Workers’ Pneumoconiosis",
+  "stem": "A 63-year-old retired coal miner with seropositive rheumatoid arthritis is found to have multiple well-defined rounded nodules, 0.5-5 cm in diameter, scattered through both lung fields on chest X-ray. Some show central cavitation. He has no weight loss or haemoptysis and sputum is negative for acid-fast bacilli. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Caplan syndrome",
+    "ok": true,
+    "why": "Rheumatoid arthritis plus coal dust (or silica/asbestos) exposure produces multiple large peripheral rheumatoid pneumoconiotic nodules that may cavitate."
+   },
+   {
+    "t": "Progressive massive fibrosis",
+    "ok": false,
+    "why": "PMF gives large conglomerate upper-zone masses, not multiple scattered nodules linked to RA."
+   },
+   {
+    "t": "Granulomatosis with polyangiitis",
+    "ok": false,
+    "why": "Cavitating nodules but usually with ENT disease, haematuria and PR3-ANCA."
+   },
+   {
+    "t": "Simple coal workers' pneumoconiosis",
+    "ok": false,
+    "why": "Small (<1 cm) upper-zone nodules without cavitation."
+   },
+   {
+    "t": "Pulmonary metastases",
+    "ok": false,
+    "why": "Possible differential, but the RA + coal exposure combination points to Caplan syndrome."
+   }
+  ],
+  "flip": "Caplan syndrome = rheumatoid arthritis + pneumoconiosis (coal, silica, asbestos) -> multiple peripheral 0.5-5 cm nodules, may cavitate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Diaphragmatic Palsy",
+  "stem": "A 58-year-old man has been breathless on exertion and when lying flat since undergoing coronary artery bypass grafting 2 months ago. Chest X-ray shows an elevated left hemidiaphragm. Spirometry shows a mild restrictive defect. Which investigation is most appropriate to confirm unilateral diaphragmatic paralysis?",
+  "opts": [
+   {
+    "t": "Fluoroscopic (or ultrasound) sniff test",
+    "ok": true,
+    "why": "A paralysed hemidiaphragm moves paradoxically upward on sniffing; fluoroscopic or ultrasound sniff test confirms the diagnosis."
+   },
+   {
+    "t": "CT pulmonary angiogram",
+    "ok": false,
+    "why": "Investigates pulmonary embolism, not diaphragmatic movement."
+   },
+   {
+    "t": "Overnight oximetry",
+    "ok": false,
+    "why": "Screens for sleep-disordered breathing; does not show diaphragm movement."
+   },
+   {
+    "t": "Bronchoscopy",
+    "ok": false,
+    "why": "Assesses airways, not diaphragm function."
+   },
+   {
+    "t": "Serum acetylcholine receptor antibodies",
+    "ok": false,
+    "why": "For myasthenia gravis, which causes bilateral fatigable weakness rather than isolated unilateral post-surgical palsy."
+   }
+  ],
+  "flip": "Unilateral diaphragm palsy (e.g. phrenic nerve injury after cardiac surgery): elevated hemidiaphragm; sniff test shows paradoxical upward movement.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Hyperventilation",
+  "stem": "A 24-year-old woman presents with a 30-minute episode of breathlessness, light-headedness, tingling around her mouth and carpopedal spasm after a stressful argument. Chest is clear, SpO2 100% on air, ECG shows sinus tachycardia. Wells score for PE is 0. Which arterial blood gas pattern and mechanism best explain her tingling and spasm?",
+  "opts": [
+   {
+    "t": "pH 7.52, PaCO2 3.1 kPa: respiratory alkalosis reducing ionised calcium",
+    "ok": true,
+    "why": "Hypocapnia causes respiratory alkalosis, which increases albumin binding of calcium, lowering ionised calcium and causing paraesthesia and tetany."
+   },
+   {
+    "t": "pH 7.30, PaCO2 3.0 kPa: metabolic acidosis with hypocalcaemia from low PTH",
+    "ok": false,
+    "why": "Metabolic acidosis increases ionised calcium; PTH is not involved."
+   },
+   {
+    "t": "pH 7.48, PaCO2 6.5 kPa: metabolic alkalosis from vomiting",
+    "ok": false,
+    "why": "Compensatory raised PaCO2 does not fit acute hyperventilation."
+   },
+   {
+    "t": "pH 7.28, PaCO2 7.5 kPa: respiratory acidosis with hypokalaemia",
+    "ok": false,
+    "why": "Hypoventilation pattern; opposite of what occurs here."
+   },
+   {
+    "t": "pH 7.40, PaCO2 5.2 kPa: normal gas; symptoms due to hypomagnesaemia",
+    "ok": false,
+    "why": "Acute hyperventilation lowers PaCO2; the gas will not be normal."
+   }
+  ],
+  "flip": "Hyperventilation -> low PaCO2 -> respiratory alkalosis -> fall in ionised Ca2+ -> perioral paraesthesia, carpopedal spasm.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Upper Respiratory Tract Infections",
+  "stem": "A 45-year-old man presents with a 12-hour history of severe sore throat, painful swallowing, a muffled voice and drooling. He is sitting forward and has soft inspiratory stridor. Temperature 38.9°C, HR 112 bpm, SpO2 95% on air. What is the most appropriate immediate action?",
+  "opts": [
+   {
+    "t": "Examine the oropharynx with a tongue depressor to look for tonsillar exudate",
+    "ok": false,
+    "why": "Instrumenting the throat can precipitate complete airway obstruction in suspected epiglottitis."
+   },
+   {
+    "t": "Arrange a lateral soft-tissue neck X-ray before any other step",
+    "ok": false,
+    "why": "Imaging must not delay airway management or move an unstable patient away from airway expertise."
+   },
+   {
+    "t": "Keep him upright and call senior anaesthetic and ENT help urgently for airway assessment",
+    "ok": true,
+    "why": "Suspected acute epiglottitis: do not examine the throat; keep the patient calm and upright and secure the airway with senior anaesthetic/ENT support before IV antibiotics (e.g. ceftriaxone)."
+   },
+   {
+    "t": "Give oral phenoxymethylpenicillin and review in 48 hours",
+    "ok": false,
+    "why": "Treatment for streptococcal pharyngitis; dangerous in airway compromise."
+   },
+   {
+    "t": "Lie him flat and give nebulised salbutamol",
+    "ok": false,
+    "why": "Lying flat worsens obstruction; stridor is upper airway, not bronchospasm."
+   }
+  ],
+  "flip": "Suspected epiglottitis (drooling, muffled voice, stridor, sitting forward): do not examine the throat; get senior airway help first.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Respiratory Failure",
+  "stem": "A 36-year-old man is admitted with 5 days of ascending symmetrical limb weakness and areflexia after a diarrhoeal illness. He is starting to feel breathless and his voice is weak. SpO2 is 97% on air. Which bedside measurement is most useful to monitor for impending respiratory failure?",
+  "opts": [
+   {
+    "t": "Peak expiratory flow rate",
+    "ok": false,
+    "why": "Effort-dependent measure for airway obstruction; poor guide to neuromuscular respiratory weakness."
+   },
+   {
+    "t": "Oxygen saturation by pulse oximetry",
+    "ok": false,
+    "why": "A late sign; saturation may stay normal until decompensation."
+   },
+   {
+    "t": "Forced vital capacity measured serially",
+    "ok": true,
+    "why": "In Guillain-Barre syndrome serial FVC tracks respiratory muscle weakness; a falling FVC (e.g. <20 mL/kg) prompts ICU review and ventilation before type 2 failure develops."
+   },
+   {
+    "t": "Respiratory rate alone",
+    "ok": false,
+    "why": "Non-specific and changes late."
+   },
+   {
+    "t": "Fractional exhaled nitric oxide",
+    "ok": false,
+    "why": "Marker of eosinophilic airway inflammation, irrelevant here."
+   }
+  ],
+  "flip": "Neuromuscular respiratory failure (GBS, myasthenic crisis): monitor serial FVC; SpO2 falls late.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Interstitial Lung Disease",
+  "stem": "A 74-year-old man has 6 months of progressive breathlessness and a dry cough. He has paroxysmal atrial fibrillation, hypertension and heart failure with preserved ejection fraction. He also reports feeling cold and has gained weight. Examination reveals fine bibasal crackles and blue-grey skin discolouration on the face. HRCT shows reticulation with high-attenuation areas in the lung parenchyma and liver. Which of his medications is most likely responsible?",
+  "opts": [
+   {
+    "t": "Bisoprolol",
+    "ok": false,
+    "why": "Beta-blockers may worsen bronchospasm but do not cause fibrotic ILD."
+   },
+   {
+    "t": "Apixaban",
+    "ok": false,
+    "why": "Not associated with pulmonary fibrosis."
+   },
+   {
+    "t": "Amiodarone",
+    "ok": true,
+    "why": "Amiodarone (iodine-rich, so high-attenuation deposits on CT in lung and liver) causes pneumonitis/fibrosis, hypothyroidism and blue-grey skin pigmentation."
+   },
+   {
+    "t": "Ramipril",
+    "ok": false,
+    "why": "Causes dry cough via bradykinin, not parenchymal fibrosis."
+   },
+   {
+    "t": "Digoxin",
+    "ok": false,
+    "why": "Causes arrhythmias, nausea and visual disturbance, not ILD."
+   }
+  ],
+  "flip": "Drug-induced ILD: amiodarone, methotrexate, nitrofurantoin, bleomycin; amiodarone also causes thyroid disease and blue-grey skin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chest Injury",
+  "stem": "A 46-year-old motorcyclist is brought to the emergency department after a high-speed collision. A segment of his right chest wall moves inward on inspiration. He has fractures of ribs 4-7, each in two places. RR 32/min, SpO2 86% on 15 L/min oxygen. Trachea is central with breath sounds present bilaterally. What is the main cause of his hypoxaemia?",
+  "opts": [
+   {
+    "t": "Tension pneumothorax",
+    "ok": false,
+    "why": "Breath sounds are present bilaterally with a central trachea; no evidence of tension."
+   },
+   {
+    "t": "Paradoxical movement causing air to move pendulum-fashion between lungs",
+    "ok": false,
+    "why": "The old 'pendelluft' theory is no longer thought to be the main mechanism."
+   },
+   {
+    "t": "Underlying pulmonary contusion",
+    "ok": true,
+    "why": "In flail chest the significant hypoxia is mainly due to the underlying lung contusion (V/Q mismatch and shunt); pain-limited ventilation also contributes."
+   },
+   {
+    "t": "Fat embolism from rib fractures",
+    "ok": false,
+    "why": "Typically follows long-bone fractures after 24-72 h."
+   },
+   {
+    "t": "Cardiac tamponade",
+    "ok": false,
+    "why": "Causes shock with raised JVP and muffled heart sounds rather than primary hypoxaemia."
+   }
+  ],
+  "flip": "Flail chest: >=2 adjacent ribs fractured in >=2 places; hypoxia mainly from underlying pulmonary contusion; key treatment is analgesia + oxygen +/- ventilation.",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-clinical-physiology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A research team needs the most accurate laboratory measurement of glomerular filtration rate in healthy volunteers. Which substance has the properties of being freely filtered at the glomerulus with no tubular secretion or reabsorption, making its clearance equal to GFR?",
+  "opts": [
+   {
+    "t": "Creatinine",
+    "ok": false,
+    "why": "Creatinine is also secreted by the proximal tubule, so its clearance overestimates GFR"
+   },
+   {
+    "t": "Inulin",
+    "ok": true,
+    "why": "Inulin is freely filtered and neither secreted nor reabsorbed, so its clearance equals GFR"
+   },
+   {
+    "t": "Urea",
+    "ok": false,
+    "why": "Urea is partly reabsorbed in the tubules, so its clearance underestimates GFR"
+   },
+   {
+    "t": "Para-aminohippuric acid",
+    "ok": false,
+    "why": "PAH is filtered and secreted; its clearance estimates renal plasma flow"
+   },
+   {
+    "t": "Cystatin C",
+    "ok": false,
+    "why": "Cystatin C is a serum marker used to estimate GFR, not measured by urinary clearance"
+   }
+  ],
+  "flip": "Inulin clearance (and 51Cr-EDTA or iohexol) measure GFR accurately; creatinine clearance overestimates GFR due to tubular secretion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "An 84-year-old woman weighing 45 kg has a serum creatinine of 88 umol/L (45-90). She is due to start a renally excreted drug. Which statement best describes her renal function?",
+  "opts": [
+   {
+    "t": "Her GFR is likely normal because creatinine is within the reference range",
+    "ok": false,
+    "why": "Low muscle mass in elderly, small patients keeps creatinine 'normal' despite reduced GFR"
+   },
+   {
+    "t": "Her GFR is likely substantially reduced despite a normal creatinine",
+    "ok": true,
+    "why": "GFR declines ~0.5-1 mL/min/year after 40, and low muscle mass masks this in creatinine"
+   },
+   {
+    "t": "Her GFR is likely increased because of reduced muscle mass",
+    "ok": false,
+    "why": "Muscle mass affects creatinine production, not GFR itself"
+   },
+   {
+    "t": "Creatinine clearance would underestimate her true GFR",
+    "ok": false,
+    "why": "Creatinine clearance overestimates GFR because of tubular secretion"
+   },
+   {
+    "t": "GFR is unaffected by age in the absence of renal disease",
+    "ok": false,
+    "why": "GFR falls with age; at 80 it is roughly half that of a young adult"
+   }
+  ],
+  "flip": "By age 80 mean GFR is about 50% of a young adult's; creatinine is insensitive in elderly and malnourished patients.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Renin–angiotensin–aldosterone system",
+  "stem": "A 72-year-old man with peripheral vascular disease and hypertension starts ramipril. Two weeks later his creatinine has risen from 105 to 210 umol/L. Renal ultrasound shows a 7.5 cm left kidney and a 9 cm right kidney, and MR angiography confirms bilateral renal artery stenosis. What is the main mechanism of the fall in GFR?",
+  "opts": [
+   {
+    "t": "Afferent arteriolar constriction",
+    "ok": false,
+    "why": "ACE inhibitors do not constrict the afferent arteriole; NSAIDs reduce afferent dilatation via prostaglandin inhibition"
+   },
+   {
+    "t": "Loss of angiotensin II-mediated efferent arteriolar constriction",
+    "ok": true,
+    "why": "In renal artery stenosis, GFR depends on angiotensin II constricting the efferent arteriole; ACEi removes this"
+   },
+   {
+    "t": "Acute interstitial nephritis",
+    "ok": false,
+    "why": "A drug hypersensitivity reaction is not the typical mechanism here"
+   },
+   {
+    "t": "Increased tubular secretion of creatinine being blocked",
+    "ok": false,
+    "why": "That mechanism applies to trimethoprim and cimetidine, without true GFR change"
+   },
+   {
+    "t": "Hyperkalaemia-induced tubular injury",
+    "ok": false,
+    "why": "Hyperkalaemia is a consequence, not the cause, of reduced GFR"
+   }
+  ],
+  "flip": "Bilateral (or single functioning kidney) renal artery stenosis: GFR depends on angiotensin II efferent tone, so ACEi/ARB precipitate AKI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "In a healthy adult on a normal diet, which part of the nephron reabsorbs the largest proportion of filtered sodium?",
+  "opts": [
+   {
+    "t": "Proximal convoluted tubule",
+    "ok": true,
+    "why": "The proximal tubule reabsorbs the majority of filtered sodium (with water), driven by basolateral Na+/K+ ATPase"
+   },
+   {
+    "t": "Thick ascending limb of the loop of Henle",
+    "ok": false,
+    "why": "Reabsorbs a substantial but smaller fraction via NKCC2"
+   },
+   {
+    "t": "Distal convoluted tubule",
+    "ok": false,
+    "why": "Reabsorbs about 5% via the thiazide-sensitive Na+/Cl- co-transporter"
+   },
+   {
+    "t": "Cortical collecting duct",
+    "ok": false,
+    "why": "Aldosterone-sensitive ENaC channels reabsorb only ~2%"
+   },
+   {
+    "t": "Thin descending limb of the loop of Henle",
+    "ok": false,
+    "why": "This segment is permeable to water but reabsorbs little sodium"
+   }
+  ],
+  "flip": "Sodium reabsorption: PCT majority, thick ascending limb (loop diuretic site), DCT ~5% (thiazides), collecting duct ~2% (aldosterone/ENaC).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "Antidiuretic hormone increases water reabsorption in the collecting duct. By which mechanism does it act?",
+  "opts": [
+   {
+    "t": "Binding V1 receptors on the luminal membrane to open sodium channels",
+    "ok": false,
+    "why": "V1 receptors mediate vasoconstriction; the renal receptor is V2 on the basolateral membrane"
+   },
+   {
+    "t": "Binding basolateral V2 receptors, causing insertion of aquaporin-2 channels into the luminal membrane",
+    "ok": true,
+    "why": "V2 receptor activation (cAMP) drives aquaporin-2 insertion into the apical membrane"
+   },
+   {
+    "t": "Inhibiting the Na+/K+/2Cl- co-transporter in the collecting duct",
+    "ok": false,
+    "why": "NKCC2 is in the thick ascending limb and is not inhibited by ADH"
+   },
+   {
+    "t": "Binding a cytoplasmic receptor to increase gene transcription of ENaC",
+    "ok": false,
+    "why": "This describes aldosterone"
+   },
+   {
+    "t": "Increasing glomerular filtration rate via afferent dilatation",
+    "ok": false,
+    "why": "ADH acts on tubular water permeability, not GFR"
+   }
+  ],
+  "flip": "ADH: basolateral V2 receptor -> cAMP -> aquaporin-2 insertion into the luminal membrane; lithium blocks this response (nephrogenic DI).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Coagulation Cascade",
+  "stem": "A 55-year-old man in hospital has bleeding from a cannula site. Results: platelets 230 x 10^9/L (150-400), PT 13 s (10-14), APTT 72 s (25-35), thrombin time 45 s (12-17), fibrinogen 3.1 g/L (1.5-4.0). Which is the most likely cause?",
+  "opts": [
+   {
+    "t": "Haemophilia A",
+    "ok": false,
+    "why": "Factor VIII deficiency prolongs APTT but not thrombin time"
+   },
+   {
+    "t": "Unfractionated heparin contamination or therapy",
+    "ok": true,
+    "why": "Heparin prolongs APTT and markedly prolongs thrombin time with normal fibrinogen and PT"
+   },
+   {
+    "t": "Warfarin therapy",
+    "ok": false,
+    "why": "Warfarin primarily prolongs the PT/INR"
+   },
+   {
+    "t": "Vitamin K deficiency",
+    "ok": false,
+    "why": "Prolongs PT predominantly; thrombin time is normal"
+   },
+   {
+    "t": "Disseminated intravascular coagulation",
+    "ok": false,
+    "why": "DIC would cause low platelets, low fibrinogen and prolonged PT"
+   }
+  ],
+  "flip": "Thrombin time tests the final common pathway; prolonged by low fibrinogen, heparin and high fibrin degradation products.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Coagulation Cascade",
+  "stem": "A 29-year-old woman develops a deep vein thrombosis while taking the combined oral contraceptive pill. Her mother had a pulmonary embolism. Thrombophilia testing reveals the commonest inherited thrombophilia in Europeans. What is the underlying mechanism?",
+  "opts": [
+   {
+    "t": "Deficiency of antithrombin",
+    "ok": false,
+    "why": "Antithrombin deficiency is rarer and causes heparin resistance"
+   },
+   {
+    "t": "Resistance of factor V to inactivation by activated protein C",
+    "ok": true,
+    "why": "Factor V Leiden (R506Q) makes factor Va resistant to cleavage by activated protein C"
+   },
+   {
+    "t": "Increased prothrombin levels due to a gene mutation",
+    "ok": false,
+    "why": "Prothrombin G20210A is the second commonest inherited thrombophilia"
+   },
+   {
+    "t": "Deficiency of protein S",
+    "ok": false,
+    "why": "Protein S deficiency is less common"
+   },
+   {
+    "t": "Antibodies against phospholipid-binding proteins",
+    "ok": false,
+    "why": "Antiphospholipid syndrome is acquired, not inherited"
+   }
+  ],
+  "flip": "Factor V Leiden: commonest inherited thrombophilia (~5% of Europeans heterozygous); activated protein C resistance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "During strenuous exercise, oxygen unloading to the working quadriceps muscle increases. Which local change is primarily responsible for the rightward shift of the oxyhaemoglobin dissociation curve in this tissue?",
+  "opts": [
+   {
+    "t": "Fall in local temperature",
+    "ok": false,
+    "why": "Exercising muscle warms; reduced temperature shifts the curve left"
+   },
+   {
+    "t": "Increase in local PCO2 and hydrogen ion concentration",
+    "ok": true,
+    "why": "The Bohr effect: raised CO2 and H+ reduce Hb affinity for O2, shifting the curve right"
+   },
+   {
+    "t": "Increase in fetal haemoglobin",
+    "ok": false,
+    "why": "HbF shifts the curve left and does not change acutely"
+   },
+   {
+    "t": "Rise in carboxyhaemoglobin",
+    "ok": false,
+    "why": "COHb shifts the curve left"
+   },
+   {
+    "t": "Fall in 2,3-DPG",
+    "ok": false,
+    "why": "Reduced 2,3-DPG shifts the curve left"
+   }
+  ],
+  "flip": "Right shift (offloading): raised CO2, H+, temperature, 2,3-DPG. Left shift: the opposite, plus HbF and carboxyhaemoglobin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A healthy 25-year-old man stands upright at rest. Compared with the lung bases, which statement best describes the lung apices?",
+  "opts": [
+   {
+    "t": "Higher ventilation-perfusion ratio",
+    "ok": true,
+    "why": "Perfusion falls more steeply than ventilation from base to apex, so V/Q is highest at the apex"
+   },
+   {
+    "t": "Higher blood flow per unit volume",
+    "ok": false,
+    "why": "Gravity makes perfusion greatest at the bases"
+   },
+   {
+    "t": "Lower alveolar PO2",
+    "ok": false,
+    "why": "High V/Q at the apex produces a higher alveolar PO2"
+   },
+   {
+    "t": "Higher alveolar PCO2",
+    "ok": false,
+    "why": "Alveolar PCO2 is lower at the apex"
+   },
+   {
+    "t": "Greater ventilation per unit volume",
+    "ok": false,
+    "why": "Basal alveoli are on a steeper part of the compliance curve and ventilate more"
+   }
+  ],
+  "flip": "Upright lung: ventilation and perfusion both greatest at bases, but V/Q highest at apex (~3) and lowest at base (~0.6); apical high V/Q favours TB.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 64-year-old man has emphysema. His total carbon monoxide transfer factor (TLCO) is reduced. What is the transfer coefficient (KCO) and how is it derived?",
+  "opts": [
+   {
+    "t": "TLCO multiplied by alveolar volume",
+    "ok": false,
+    "why": "KCO is TLCO divided by, not multiplied by, VA"
+   },
+   {
+    "t": "TLCO divided by alveolar volume, and it is typically reduced in emphysema",
+    "ok": true,
+    "why": "KCO = TLCO/VA; emphysema destroys the alveolar-capillary membrane so KCO falls"
+   },
+   {
+    "t": "TLCO divided by alveolar volume, and it is typically raised in emphysema",
+    "ok": false,
+    "why": "A raised KCO occurs in pulmonary haemorrhage, polycythaemia or extrapulmonary restriction"
+   },
+   {
+    "t": "FEV1 divided by FVC",
+    "ok": false,
+    "why": "That is the spirometric ratio for airflow obstruction"
+   },
+   {
+    "t": "Alveolar volume divided by total lung capacity",
+    "ok": false,
+    "why": "This is not the transfer coefficient"
+   }
+  ],
+  "flip": "KCO = TLCO/VA. Low in emphysema, ILD, pulmonary vascular disease; high in alveolar haemorrhage, polycythaemia, extrapulmonary restriction (e.g. obesity, pneumonectomy).",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Tumour Lysis Syndrome",
+  "stem": "A 58-year-old man with newly diagnosed Burkitt lymphoma is due to start intensive chemotherapy tomorrow. WCC 85 x 10^9/L, urate 0.62 mmol/L (0.2-0.43), creatinine 118 umol/L (60-110), K+ 4.9 mmol/L. He is judged to be at high risk of tumour lysis syndrome. In addition to IV hydration, what is the most appropriate prophylaxis?",
+  "opts": [
+   {
+    "t": "Allopurinol",
+    "ok": false,
+    "why": "Used for low-intermediate risk; prevents new urate formation but does not clear existing urate"
+   },
+   {
+    "t": "Rasburicase",
+    "ok": true,
+    "why": "Recombinant urate oxidase converts uric acid to soluble allantoin; first choice in high-risk TLS (check G6PD first)"
+   },
+   {
+    "t": "Febuxostat",
+    "ok": false,
+    "why": "Xanthine oxidase inhibitor; does not reduce existing urate quickly enough for high risk"
+   },
+   {
+    "t": "IV sodium bicarbonate",
+    "ok": false,
+    "why": "Urinary alkalinisation is no longer recommended (BSH guidance) as it promotes calcium phosphate and xanthine precipitation"
+   },
+   {
+    "t": "Calcium gluconate",
+    "ok": false,
+    "why": "Only for symptomatic hypocalcaemia; may worsen calcium phosphate deposition"
+   }
+  ],
+  "flip": "High-risk TLS: rasburicase (contraindicated in G6PD deficiency); low-intermediate risk: allopurinol.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "G6PD Deficiency",
+  "stem": "A 25-year-old man of Mediterranean origin is treated for Plasmodium vivax malaria. After completing chloroquine he starts a second drug to eradicate liver hypnozoites. Three days later he develops dark urine, jaundice and Hb 82 g/L. The blood film shows bite cells and Heinz bodies. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Chloroquine",
+    "ok": false,
+    "why": "Not the hypnozoite agent; low haemolytic risk"
+   },
+   {
+    "t": "Primaquine",
+    "ok": true,
+    "why": "8-aminoquinoline used for radical cure of P. vivax; classic oxidant trigger of haemolysis in G6PD deficiency"
+   },
+   {
+    "t": "Artemether-lumefantrine",
+    "ok": false,
+    "why": "Blood schizonticide for falciparum; not a typical G6PD trigger"
+   },
+   {
+    "t": "Doxycycline",
+    "ok": false,
+    "why": "Not an oxidant haemolytic drug"
+   },
+   {
+    "t": "Mefloquine",
+    "ok": false,
+    "why": "Neuropsychiatric side effects; not a recognised G6PD trigger"
+   }
+  ],
+  "flip": "Check G6PD before primaquine, dapsone, rasburicase, nitrofurantoin; Heinz bodies and bite cells on film.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Lead Poisoning",
+  "stem": "A 40-year-old man who renovates old houses presents with colicky abdominal pain, constipation, fatigue and weakness of wrist extension. Hb 98 g/L, MCV 74 fL. Which blood film finding is most characteristic of the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Target cells",
+    "ok": false,
+    "why": "Seen in liver disease, haemoglobinopathies, hyposplenism"
+   },
+   {
+    "t": "Howell-Jolly bodies",
+    "ok": false,
+    "why": "Indicate hyposplenism"
+   },
+   {
+    "t": "Basophilic stippling",
+    "ok": true,
+    "why": "Lead inhibits pyrimidine 5'-nucleotidase and ALA dehydratase; basophilic stippling with microcytic anaemia"
+   },
+   {
+    "t": "Schistocytes",
+    "ok": false,
+    "why": "Microangiopathic haemolysis"
+   },
+   {
+    "t": "Pencil cells",
+    "ok": false,
+    "why": "Iron deficiency"
+   }
+  ],
+  "flip": "Lead poisoning: abdominal pain, motor neuropathy (wrist drop), microcytic anaemia, basophilic stippling; chelate with DMSA/EDTA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Wernickes Encephalopathy",
+  "stem": "A 49-year-old man with alcohol dependence is brought in confused and unsteady. He has horizontal nystagmus, bilateral lateral rectus weakness and a wide-based gait. Capillary glucose is 3.1 mmol/L. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Oral thiamine 100 mg three times daily",
+    "ok": false,
+    "why": "Oral absorption is poor and inadequate for established Wernicke's"
+   },
+   {
+    "t": "IV 10% glucose alone, then reassess",
+    "ok": false,
+    "why": "Glucose without thiamine can precipitate or worsen Wernicke's"
+   },
+   {
+    "t": "IV high-potency B vitamins (Pabrinex) given before or with glucose",
+    "ok": true,
+    "why": "Parenteral thiamine is urgent; give before/with glucose; hypoglycaemia must still be treated promptly"
+   },
+   {
+    "t": "IV chlordiazepoxide",
+    "ok": false,
+    "why": "Benzodiazepines treat withdrawal, not Wernicke's; chlordiazepoxide is given orally"
+   },
+   {
+    "t": "CT head before any treatment",
+    "ok": false,
+    "why": "Treatment must not be delayed for imaging"
+   }
+  ],
+  "flip": "Suspected Wernicke's: parenteral Pabrinex immediately, before or with glucose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Anticoagulant Overdose",
+  "stem": "An 81-year-old woman taking dabigatran for atrial fibrillation falls and has a large subdural haematoma requiring urgent neurosurgery. What is the most appropriate agent to reverse her anticoagulation?",
+  "opts": [
+   {
+    "t": "Vitamin K",
+    "ok": false,
+    "why": "Reverses warfarin; no effect on direct thrombin inhibitors"
+   },
+   {
+    "t": "Protamine sulfate",
+    "ok": false,
+    "why": "Reverses heparin"
+   },
+   {
+    "t": "Andexanet alfa",
+    "ok": false,
+    "why": "Reverses factor Xa inhibitors (apixaban, rivaroxaban)"
+   },
+   {
+    "t": "Idarucizumab",
+    "ok": true,
+    "why": "Humanised antibody fragment that binds dabigatran; specific reversal agent"
+   },
+   {
+    "t": "Fresh frozen plasma",
+    "ok": false,
+    "why": "Ineffective for DOAC reversal"
+   }
+  ],
+  "flip": "Dabigatran -> idarucizumab; apixaban/rivaroxaban -> andexanet alfa (or PCC); warfarin -> PCC + IV vitamin K.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Drug-Induced Peripheral Neuropathy",
+  "stem": "A 34-year-old man with HIV starts quadruple therapy for pulmonary tuberculosis. Which additional drug should be co-prescribed to reduce the risk of peripheral neuropathy?",
+  "opts": [
+   {
+    "t": "Folic acid",
+    "ok": false,
+    "why": "Used with methotrexate/trimethoprim-related folate antagonism"
+   },
+   {
+    "t": "Thiamine",
+    "ok": false,
+    "why": "Prevents Wernicke's, not isoniazid neuropathy"
+   },
+   {
+    "t": "Pyridoxine",
+    "ok": true,
+    "why": "Isoniazid causes functional vitamin B6 deficiency; pyridoxine prophylaxis in at-risk patients (HIV, diabetes, alcohol, malnutrition)"
+   },
+   {
+    "t": "Cyanocobalamin",
+    "ok": false,
+    "why": "Treats B12 deficiency"
+   },
+   {
+    "t": "Vitamin D",
+    "ok": false,
+    "why": "Not relevant to isoniazid neuropathy"
+   }
+  ],
+  "flip": "Isoniazid -> peripheral neuropathy; prevent with pyridoxine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Rhabdomyolysis",
+  "stem": "A 67-year-old man taking simvastatin 40 mg daily is prescribed a course of clarithromycin for a chest infection. Five days later he has diffuse muscle pain, dark urine and CK 42,000 U/L. What is the mechanism of this interaction?",
+  "opts": [
+   {
+    "t": "Clarithromycin induces CYP2C9",
+    "ok": false,
+    "why": "Clarithromycin is an inhibitor, and simvastatin is a CYP3A4 substrate"
+   },
+   {
+    "t": "Clarithromycin inhibits CYP3A4, increasing simvastatin levels",
+    "ok": true,
+    "why": "Macrolide inhibition of CYP3A4 raises simvastatin exposure, causing myopathy/rhabdomyolysis"
+   },
+   {
+    "t": "Clarithromycin displaces simvastatin from albumin",
+    "ok": false,
+    "why": "Protein-binding displacement is rarely clinically important"
+   },
+   {
+    "t": "Clarithromycin reduces renal excretion of simvastatin",
+    "ok": false,
+    "why": "Simvastatin is hepatically metabolised"
+   },
+   {
+    "t": "Direct myotoxicity of clarithromycin",
+    "ok": false,
+    "why": "Not the mechanism"
+   }
+  ],
+  "flip": "Withhold simvastatin/atorvastatin during clarithromycin/erythromycin (CYP3A4 inhibitors).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Side Effects of Diuretics",
+  "stem": "A 72-year-old woman has been taking bendroflumethiazide for hypertension for several years. Which biochemical abnormality is a recognised consequence of this drug?",
+  "opts": [
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Thiazides cause hypokalaemia"
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": true,
+    "why": "Thiazides increase distal tubular calcium reabsorption"
+   },
+   {
+    "t": "Hypouricaemia",
+    "ok": false,
+    "why": "Thiazides cause hyperuricaemia and can precipitate gout"
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Hyponatraemia is typical"
+   },
+   {
+    "t": "Metabolic acidosis",
+    "ok": false,
+    "why": "Hypokalaemic metabolic alkalosis occurs"
+   }
+  ],
+  "flip": "Thiazides: low Na, low K, low Mg, high Ca, high urate, high glucose, alkalosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Contraceptives",
+  "stem": "A 23-year-old woman with epilepsy well controlled on carbamazepine requests long-term reversible contraception. Which method is most appropriate?",
+  "opts": [
+   {
+    "t": "Combined oral contraceptive pill",
+    "ok": false,
+    "why": "Efficacy reduced by enzyme-inducing carbamazepine"
+   },
+   {
+    "t": "Progestogen-only pill (desogestrel)",
+    "ok": false,
+    "why": "Efficacy reduced by enzyme induction"
+   },
+   {
+    "t": "Etonogestrel implant",
+    "ok": false,
+    "why": "Efficacy reduced by enzyme inducers"
+   },
+   {
+    "t": "Copper intrauterine device",
+    "ok": true,
+    "why": "Not affected by hepatic enzyme induction (LNG-IUS and DMPA are alternatives)"
+   },
+   {
+    "t": "Combined transdermal patch",
+    "ok": false,
+    "why": "Efficacy reduced by enzyme induction"
+   }
+  ],
+  "flip": "With enzyme inducers, use Cu-IUD, LNG-IUS or DMPA; avoid pills, patch, ring and implant.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Prescribing Safely (Breastfeeding and Pregnancy)",
+  "stem": "A 31-year-old woman with essential hypertension well controlled on ramipril is planning a pregnancy. What is the most appropriate change to her antihypertensive treatment?",
+  "opts": [
+   {
+    "t": "Continue ramipril throughout pregnancy",
+    "ok": false,
+    "why": "ACE inhibitors are fetotoxic (renal dysgenesis, oligohydramnios) in the 2nd/3rd trimesters"
+   },
+   {
+    "t": "Switch to losartan",
+    "ok": false,
+    "why": "ARBs carry the same fetal risks"
+   },
+   {
+    "t": "Switch to labetalol",
+    "ok": true,
+    "why": "First-line antihypertensive in pregnancy (NICE); nifedipine or methyldopa are alternatives"
+   },
+   {
+    "t": "Switch to bendroflumethiazide",
+    "ok": false,
+    "why": "Thiazides are avoided in pregnancy"
+   },
+   {
+    "t": "Stop all treatment until 20 weeks",
+    "ok": false,
+    "why": "Hypertension should remain controlled"
+   }
+  ],
+  "flip": "ACEi/ARBs are stopped before/at diagnosis of pregnancy; labetalol is first line.",
+  "check": false
+ }
+]

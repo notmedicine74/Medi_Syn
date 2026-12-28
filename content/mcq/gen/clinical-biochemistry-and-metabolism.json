@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Acute Intermittent Porphyria",
+  "stem": "A 26-year-old woman has severe colicky abdominal pain, vomiting, constipation and anxiety 2 weeks after starting a combined oral contraceptive. She has had two similar admissions with normal CT abdomen. HR 118 bpm, BP 162/98 mmHg. Abdomen is soft with no peritonism. Sodium 124 mmol/L. Her skin is normal. Which is the most appropriate investigation to confirm the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Urinary porphobilinogen",
+    "ok": true,
+    "why": "Raised urinary PBG during an attack confirms an acute porphyria such as AIP (porphobilinogen deaminase deficiency)."
+   },
+   {
+    "t": "Plasma porphyrin fluorescence scan",
+    "ok": false,
+    "why": "Most useful in cutaneous porphyrias; AIP has no skin involvement."
+   },
+   {
+    "t": "Faecal protoporphyrin",
+    "ok": false,
+    "why": "Raised in variegate porphyria and erythropoietic protoporphyria, not used first for AIP."
+   },
+   {
+    "t": "Serum amylase",
+    "ok": false,
+    "why": "Would screen for pancreatitis but would not explain the recurrent neurovisceral attacks."
+   },
+   {
+    "t": "24-hour urinary 5-HIAA",
+    "ok": false,
+    "why": "Screens for carcinoid syndrome, which presents with flushing and diarrhoea."
+   }
+  ],
+  "flip": "AIP: young woman, abdominal pain + neuropsychiatric features + hyponatraemia, drug or hormone trigger; raised urinary PBG; no skin signs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Acute Intermittent Porphyria",
+  "stem": "A 30-year-old woman with known acute intermittent porphyria is admitted with a severe attack: abdominal pain needing opioids, vomiting, sodium 121 mmol/L and new proximal leg weakness. Her oral contraceptive has been stopped. What is the most appropriate specific treatment?",
+  "opts": [
+   {
+    "t": "IV haem arginate (human haemin)",
+    "ok": true,
+    "why": "Haemin represses ALA synthase and reduces production of toxic precursors; first-line in severe attacks, especially with neuropathy or hyponatraemia."
+   },
+   {
+    "t": "Regular venesection",
+    "ok": false,
+    "why": "Treatment for porphyria cutanea tarda, not acute porphyria."
+   },
+   {
+    "t": "Low-dose hydroxychloroquine",
+    "ok": false,
+    "why": "Used in porphyria cutanea tarda."
+   },
+   {
+    "t": "IV phenytoin for prophylaxis against seizures",
+    "ok": false,
+    "why": "Phenytoin induces ALA synthase and can worsen an acute attack."
+   },
+   {
+    "t": "Fluid restriction alone",
+    "ok": false,
+    "why": "Does not treat the attack; carbohydrate loading and haemin are needed."
+   }
+  ],
+  "flip": "Severe AIP attack: stop triggers, give carbohydrate, safe analgesia and IV haemin; avoid enzyme-inducing drugs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+  "stem": "A 38-year-old man is found to have an adjusted calcium of 2.74 mmol/L (2.20-2.60) on routine bloods. He has no symptoms and no history of renal stones. PTH 5.8 pmol/L (1.6-6.9), phosphate 0.9 mmol/L, 25-OH vitamin D 72 nmol/L. His mother and sister have also been told their calcium is 'a bit high'. Which investigation is most useful to establish the diagnosis?",
+  "opts": [
+   {
+    "t": "Urinary calcium:creatinine clearance ratio",
+    "ok": true,
+    "why": "A very low ratio (<0.01) points to familial hypocalciuric hypercalcaemia, which needs no treatment."
+   },
+   {
+    "t": "Sestamibi parathyroid scan",
+    "ok": false,
+    "why": "Localises an adenoma only once primary hyperparathyroidism is confirmed."
+   },
+   {
+    "t": "Serum ACE",
+    "ok": false,
+    "why": "For sarcoidosis, in which PTH would be suppressed."
+   },
+   {
+    "t": "Serum protein electrophoresis",
+    "ok": false,
+    "why": "For myeloma, in which PTH would be suppressed."
+   },
+   {
+    "t": "DXA scan",
+    "ok": false,
+    "why": "Assesses end-organ effects of hyperparathyroidism; does not separate FHH from primary hyperparathyroidism."
+   }
+  ],
+  "flip": "Mild hypercalcaemia with normal/high PTH and a family history: check urinary calcium:creatinine clearance ratio for FHH (CaSR mutation, AD).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+  "stem": "A 68-year-old woman with metastatic breast cancer is admitted with confusion, polyuria and constipation. Adjusted calcium 3.62 mmol/L, urea 14.2 mmol/L, creatinine 128 µmol/L (baseline 74). She is clinically dehydrated. What is the most appropriate first step in management?",
+  "opts": [
+   {
+    "t": "IV 0.9% sodium chloride rehydration",
+    "ok": true,
+    "why": "Volume repletion comes first in severe hypercalcaemia; IV bisphosphonate follows once she is rehydrated."
+   },
+   {
+    "t": "IV zoledronic acid immediately, before fluids",
+    "ok": false,
+    "why": "Bisphosphonates take 2-4 days to act and are given after rehydration, with care in AKI."
+   },
+   {
+    "t": "IV furosemide",
+    "ok": false,
+    "why": "Loop diuretics worsen dehydration and are not first line."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Useful for vitamin D-mediated hypercalcaemia (sarcoid, lymphoma), not first line here."
+   },
+   {
+    "t": "Subcutaneous calcitonin alone",
+    "ok": false,
+    "why": "Short-lived effect with tachyphylaxis; at most an adjunct."
+   }
+  ],
+  "flip": "Severe hypercalcaemia: IV 0.9% saline first, then IV bisphosphonate; treat the cause.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Congenital Adrenal Hyperplasia",
+  "stem": "A 10-day-old baby with ambiguous genitalia (clitoromegaly and fused labioscrotal folds) is admitted with vomiting, poor feeding and lethargy. Karyotype is 46,XX. Sodium 124 mmol/L, potassium 6.9 mmol/L, glucose 2.8 mmol/L. Which investigation result is most likely to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Raised serum 17-hydroxyprogesterone",
+    "ok": true,
+    "why": "21-hydroxylase deficiency blocks conversion of 17-OH progesterone, which builds up; the salt-losing form causes adrenal crisis in the second week."
+   },
+   {
+    "t": "Raised 11-deoxycorticosterone with hypertension",
+    "ok": false,
+    "why": "Typical of 11-beta-hydroxylase deficiency, which causes hypertension and hypokalaemia, not salt wasting."
+   },
+   {
+    "t": "Low serum testosterone",
+    "ok": false,
+    "why": "Androgens are raised in 21-hydroxylase deficiency, causing virilisation."
+   },
+   {
+    "t": "Low plasma renin activity",
+    "ok": false,
+    "why": "Aldosterone deficiency raises renin."
+   },
+   {
+    "t": "Low plasma ACTH",
+    "ok": false,
+    "why": "Cortisol deficiency removes negative feedback, so ACTH is high and drives adrenal hyperplasia."
+   }
+  ],
+  "flip": "CAH 21-hydroxylase deficiency (AR, 90%): virilised female + salt-wasting crisis; raised 17-OH progesterone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Cushing Syndrome",
+  "stem": "A 36-year-old woman has gained 14 kg over a year with central obesity, purple abdominal striae, easy bruising and proximal weakness. BP 158/96 mmHg, HbA1c 52 mmol/mol. She takes no steroid medication, including inhaled or topical. What is the most appropriate first-line investigation?",
+  "opts": [
+   {
+    "t": "Overnight 1 mg dexamethasone suppression test",
+    "ok": true,
+    "why": "Failure to suppress morning cortisol after 1 mg dexamethasone is a first-line screen for endogenous Cushing syndrome."
+   },
+   {
+    "t": "Random 9 am serum cortisol",
+    "ok": false,
+    "why": "Cortisol varies diurnally and with stress; a single value cannot diagnose Cushing syndrome."
+   },
+   {
+    "t": "Plasma ACTH",
+    "ok": false,
+    "why": "Used after biochemical confirmation to decide ACTH-dependent versus independent causes."
+   },
+   {
+    "t": "MRI pituitary",
+    "ok": false,
+    "why": "Imaging comes after biochemical confirmation and ACTH localisation; incidentalomas are common."
+   },
+   {
+    "t": "Short Synacthen test",
+    "ok": false,
+    "why": "Tests for adrenal insufficiency, not glucocorticoid excess."
+   }
+  ],
+  "flip": "Suspected Cushing: exclude exogenous steroids, then overnight dexamethasone suppression test (or 24-h UFC / late-night salivary cortisol), then ACTH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hyperparathyroidism",
+  "stem": "A 52-year-old man had a renal transplant 18 months ago after 9 years on haemodialysis. Graft function is good (creatinine 108 µmol/L). He now has bone pain and polyuria. Adjusted calcium 2.86 mmol/L (2.20-2.60), phosphate 0.7 mmol/L (0.8-1.5), PTH 46 pmol/L (1.6-6.9), 25-OH vitamin D 64 nmol/L. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Tertiary hyperparathyroidism",
+    "ok": true,
+    "why": "Long-standing secondary hyperparathyroidism leads to autonomous gland hyperplasia, so PTH and calcium remain high after the renal disease is corrected."
+   },
+   {
+    "t": "Secondary hyperparathyroidism",
+    "ok": false,
+    "why": "Calcium is low or normal, and phosphate high in CKD; here calcium is raised."
+   },
+   {
+    "t": "Familial hypocalciuric hypercalcaemia",
+    "ok": false,
+    "why": "Gives mild hypercalcaemia with normal or mildly raised PTH and is unrelated to CKD."
+   },
+   {
+    "t": "Vitamin D toxicity",
+    "ok": false,
+    "why": "Would suppress PTH; vitamin D level is normal."
+   },
+   {
+    "t": "Humoral hypercalcaemia of malignancy",
+    "ok": false,
+    "why": "PTHrP-mediated hypercalcaemia suppresses native PTH."
+   }
+  ],
+  "flip": "Tertiary hyperparathyroidism: after long CKD (often post-transplant), high calcium + very high PTH; treat with cinacalcet or parathyroidectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hypertriglyceridaemia",
+  "stem": "A 47-year-old man with type 2 diabetes (HbA1c 54 mmol/mol) on atorvastatin 20 mg is reviewed. He drinks 6 units of alcohol a week. Fasting lipids: total cholesterol 5.6 mmol/L, LDL cholesterol 1.9 mmol/L, HDL 0.8 mmol/L, triglycerides 6.8 mmol/L. TSH, LFTs and renal function are normal. Which drug is most likely to reduce his triglycerides further?",
+  "opts": [
+   {
+    "t": "Fenofibrate",
+    "ok": true,
+    "why": "Fibrates (PPAR-alpha agonists) lower triglycerides more than statins and can be added when triglycerides stay high after LDL is controlled."
+   },
+   {
+    "t": "Ezetimibe",
+    "ok": false,
+    "why": "Mainly lowers LDL by blocking intestinal cholesterol absorption; little triglyceride effect."
+   },
+   {
+    "t": "Colesevelam",
+    "ok": false,
+    "why": "Bile acid sequestrants can raise triglycerides."
+   },
+   {
+    "t": "Alirocumab",
+    "ok": false,
+    "why": "PCSK9 inhibitors lower LDL; his LDL is already low."
+   },
+   {
+    "t": "Bempedoic acid",
+    "ok": false,
+    "why": "An ATP citrate lyase inhibitor that lowers LDL, not triglycerides."
+   }
+  ],
+  "flip": "Statins are less effective than fibrates at lowering triglycerides; triglycerides >20 mmol/L carry a high risk of pancreatitis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Multiple Myeloma",
+  "stem": "A 71-year-old man has 3 months of low back pain and fatigue. Hb 94 g/L, adjusted calcium 2.92 mmol/L, creatinine 168 µmol/L, total protein 96 g/L, albumin 32 g/L. Blood film shows rouleaux. Which initial laboratory investigations are most appropriate to establish the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Serum protein electrophoresis with serum free light chain assay",
+    "ok": true,
+    "why": "Detects and quantifies the monoclonal paraprotein and light chains of multiple myeloma; bone marrow examination follows."
+   },
+   {
+    "t": "Serum PSA",
+    "ok": false,
+    "why": "Prostate metastases cause sclerotic lesions and raised ALP, and do not explain the high globulin and rouleaux."
+   },
+   {
+    "t": "Serum ACE",
+    "ok": false,
+    "why": "Sarcoidosis does not cause raised globulin with rouleaux in this pattern."
+   },
+   {
+    "t": "Isotope bone scan",
+    "ok": false,
+    "why": "Myeloma lesions are lytic with little osteoblastic activity, so bone scans are often falsely negative."
+   },
+   {
+    "t": "Serum alkaline phosphatase",
+    "ok": false,
+    "why": "Usually normal in myeloma and does not establish the diagnosis."
+   }
+  ],
+  "flip": "Myeloma (CRAB): high globulin gap + rouleaux; SPEP + serum free light chains, then marrow and whole-body MRI or low-dose CT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Osteomalacia and Rickets",
+  "stem": "A 44-year-old woman who wears full-body covering outdoors has a waddling gait, diffuse bone pain and difficulty climbing stairs. X-ray of the pelvis shows bilateral pubic ramus pseudofractures (Looser zones). Renal function is normal. Which pattern of results is most likely?",
+  "opts": [
+   {
+    "t": "Calcium low, phosphate low, ALP raised, PTH raised",
+    "ok": true,
+    "why": "Vitamin D deficiency lowers calcium absorption, causing secondary hyperparathyroidism, phosphaturia and raised ALP from osteoblast activity."
+   },
+   {
+    "t": "Calcium high, phosphate low, ALP raised, PTH raised",
+    "ok": false,
+    "why": "Typical of primary hyperparathyroidism."
+   },
+   {
+    "t": "Calcium normal, phosphate normal, ALP raised, PTH normal",
+    "ok": false,
+    "why": "Typical of Paget disease of bone."
+   },
+   {
+    "t": "Calcium normal, phosphate normal, ALP normal, PTH normal",
+    "ok": false,
+    "why": "Typical of osteoporosis."
+   },
+   {
+    "t": "Calcium low, phosphate high, ALP normal, PTH low",
+    "ok": false,
+    "why": "Typical of hypoparathyroidism."
+   }
+  ],
+  "flip": "Osteomalacia: low/normal Ca, low phosphate, high ALP, high PTH, low 25-OH vitamin D; Looser zones and proximal myopathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Paget's Disease",
+  "stem": "A 69-year-old man has a 6-month history of aching pain in his right tibia, which feels warm and is bowed. ALP 612 U/L (30-130), adjusted calcium 2.38 mmol/L, phosphate 1.1 mmol/L, ALT and GGT normal, 25-OH vitamin D 70 nmol/L. X-ray shows cortical thickening with mixed lytic and sclerotic areas. Simple analgesia has not helped. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "IV zoledronic acid",
+    "ok": true,
+    "why": "Bisphosphonates suppress the excess osteoclastic turnover and are first line for bone pain in Paget disease; a single zoledronate infusion gives long remission."
+   },
+   {
+    "t": "Denosumab",
+    "ok": false,
+    "why": "Not established first-line treatment for Paget disease."
+   },
+   {
+    "t": "Teriparatide",
+    "ok": false,
+    "why": "Contraindicated in Paget disease because of osteosarcoma risk."
+   },
+   {
+    "t": "High-dose colecalciferol alone",
+    "ok": false,
+    "why": "Vitamin D is normal; repletion only ensures safe bisphosphonate use."
+   },
+   {
+    "t": "Raloxifene",
+    "ok": false,
+    "why": "A SERM for postmenopausal osteoporosis, not Paget disease."
+   }
+  ],
+  "flip": "Paget disease: isolated raised ALP with normal Ca/phosphate; treat bone pain with a bisphosphonate (zoledronate); avoid teriparatide.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Osteoporosis and Osteoporotic Fractures",
+  "stem": "A 67-year-old woman has a distal radius fracture after a fall from standing. DXA shows a femoral neck T-score of -2.8. Calcium, renal function and 25-OH vitamin D are normal. Alendronic acid 70 mg weekly is prescribed. Which instruction is most important to reduce the main adverse effect of this drug?",
+  "opts": [
+   {
+    "t": "Swallow whole with a full glass of water on an empty stomach, stay upright, and wait at least 30 minutes before food or other drugs",
+    "ok": true,
+    "why": "Reduces the risk of oesophagitis and ulceration and allows absorption, which is very poor with food."
+   },
+   {
+    "t": "Take with milk to protect the stomach",
+    "ok": false,
+    "why": "Calcium binds alendronate and blocks absorption."
+   },
+   {
+    "t": "Take at bedtime with calcium tablets",
+    "ok": false,
+    "why": "Lying down raises the risk of oesophagitis, and calcium blocks absorption."
+   },
+   {
+    "t": "Have monthly serum calcium monitoring",
+    "ok": false,
+    "why": "Not routinely required."
+   },
+   {
+    "t": "Avoid all sun exposure",
+    "ok": false,
+    "why": "Alendronate is not photosensitising; vitamin D sufficiency is desirable."
+   }
+  ],
+  "flip": "Oral bisphosphonates: empty stomach, full glass of water, stay upright, no food for 30 minutes; main risks are oesophagitis, osteonecrosis of the jaw and atypical femoral fracture.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Porphyria Cutanea Tarda",
+  "stem": "A 54-year-old man who drinks 40 units of alcohol a week has fragile skin and blisters on the backs of his hands that heal with scarring and milia. He also has increased facial hair over the cheeks. Ferritin is 820 µg/L; he is homozygous for HFE C282Y. Urine porphyrins are markedly raised. What is the most appropriate treatment in addition to stopping alcohol?",
+  "opts": [
+   {
+    "t": "Regular venesection",
+    "ok": true,
+    "why": "Iron depletion restores uroporphyrinogen decarboxylase activity; preferred when ferritin is high or HFE haemochromatosis is present."
+   },
+   {
+    "t": "IV haem arginate",
+    "ok": false,
+    "why": "Used for acute neurovisceral porphyria attacks, not PCT."
+   },
+   {
+    "t": "High-dose hydroxychloroquine",
+    "ok": false,
+    "why": "Only low-dose hydroxychloroquine is used, and it is less suitable when iron overload is present."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Blistering in PCT is not immune-mediated."
+   },
+   {
+    "t": "Oral beta-carotene",
+    "ok": false,
+    "why": "Used in erythropoietic protoporphyria."
+   }
+  ],
+  "flip": "PCT (UROD deficiency): photosensitive blistering of hands, hypertrichosis, alcohol/HCV/iron; treat with venesection or low-dose hydroxychloroquine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Refeeding Syndrome",
+  "stem": "A 23-year-old woman with anorexia nervosa (BMI 13.2 kg/m2) and almost no intake for 2 weeks is admitted and started on nasogastric feeding. On day 3 she becomes confused and weak, with new ventricular ectopics on the monitor. Which biochemical abnormality is most characteristic of the likely complication?",
+  "opts": [
+   {
+    "t": "Hypophosphataemia",
+    "ok": true,
+    "why": "Refeeding drives insulin-mediated intracellular shift of phosphate, the hallmark of refeeding syndrome."
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Sodium and water retention occur in refeeding; hypernatraemia is not characteristic."
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Potassium shifts into cells, causing hypokalaemia."
+   },
+   {
+    "t": "Hypermagnesaemia",
+    "ok": false,
+    "why": "Magnesium also moves intracellularly, causing hypomagnesaemia."
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Not a feature of refeeding syndrome."
+   }
+  ],
+  "flip": "Refeeding syndrome: low phosphate (hallmark), potassium and magnesium; feed slowly and give thiamine before and during feeding.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Renal Tubular Acidosis",
+  "stem": "A 39-year-old woman with dry eyes and mouth is investigated for recurrent renal stones. Bloods: sodium 139 mmol/L, potassium 2.9 mmol/L, chloride 115 mmol/L, bicarbonate 13 mmol/L. Early-morning urine pH is 6.6. X-ray shows nephrocalcinosis. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Type 1 (distal) renal tubular acidosis",
+    "ok": true,
+    "why": "Failure of distal H+ secretion gives a hypokalaemic normal anion gap acidosis with urine pH unable to fall below 5.5, plus nephrocalcinosis; Sjogren syndrome is a classic cause."
+   },
+   {
+    "t": "Type 2 (proximal) renal tubular acidosis",
+    "ok": false,
+    "why": "Urine can acidify once serum bicarbonate falls, and stones are uncommon."
+   },
+   {
+    "t": "Type 4 renal tubular acidosis",
+    "ok": false,
+    "why": "Associated with hyperkalaemia from low aldosterone or aldosterone resistance."
+   },
+   {
+    "t": "Diabetic ketoacidosis",
+    "ok": false,
+    "why": "Causes a raised anion gap acidosis."
+   },
+   {
+    "t": "Primary hyperaldosteronism",
+    "ok": false,
+    "why": "Causes hypokalaemia with metabolic alkalosis, not acidosis."
+   }
+  ],
+  "flip": "Type 1 RTA: hypokalaemic normal anion gap acidosis, urine pH >5.5, nephrocalcinosis/stones; causes include Sjogren and SLE.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "A 64-year-old woman with alcohol use disorder is admitted with nausea and unsteadiness. Sodium is 108 mmol/L and she is not fitting. She receives several boluses of hypertonic saline and drinks freely; 24 hours later sodium is 124 mmol/L. Three days later she develops dysarthria, dysphagia and spastic quadriparesis. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Osmotic demyelination syndrome",
+    "ok": true,
+    "why": "Over-rapid correction of chronic hyponatraemia (16 mmol/L in 24 h) causes pontine and extrapontine demyelination."
+   },
+   {
+    "t": "Wernicke encephalopathy",
+    "ok": false,
+    "why": "Causes confusion, ophthalmoplegia and ataxia, not spastic quadriparesis with bulbar palsy."
+   },
+   {
+    "t": "Cerebral oedema from hyponatraemia",
+    "ok": false,
+    "why": "Occurs with the low sodium itself, not days after correction."
+   },
+   {
+    "t": "Posterior circulation ischaemic stroke",
+    "ok": false,
+    "why": "Less likely given the classic delayed onset after rapid sodium correction."
+   },
+   {
+    "t": "Guillain-Barre syndrome",
+    "ok": false,
+    "why": "Causes flaccid areflexic weakness, not spasticity."
+   }
+  ],
+  "flip": "Chronic hyponatraemia should be corrected slowly; over-rapid correction causes osmotic demyelination 2-6 days later.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Genetic Counselling Including Patterns of Inheritance",
+  "stem": "A 29-year-old woman's brother has haemophilia A. Genetic testing shows she is a heterozygous carrier. Her partner is unaffected. She asks about the risk to a future son. What is the probability that any son of hers will have haemophilia A?",
+  "opts": [
+   {
+    "t": "1 in 2",
+    "ok": true,
+    "why": "X-linked recessive: each son has a 50% chance of inheriting the affected X from a carrier mother."
+   },
+   {
+    "t": "1 in 4",
+    "ok": false,
+    "why": "This is the risk for any child (of either sex) being an affected boy, not for each son."
+   },
+   {
+    "t": "1 in 1",
+    "ok": false,
+    "why": "Sons inherit one of two maternal X chromosomes, so not all are affected."
+   },
+   {
+    "t": "1 in 8",
+    "ok": false,
+    "why": "Does not correspond to X-linked transmission from a known carrier."
+   },
+   {
+    "t": "0",
+    "ok": false,
+    "why": "Would apply only if the father, not a carrier mother, carried the variant."
+   }
+  ],
+  "flip": "X-linked recessive carrier mother: 50% of sons affected, 50% of daughters carriers; affected father: all daughters carriers, no affected sons.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Jaundice",
+  "stem": "A 20-year-old university student notices yellow eyes during a viral illness after several days of eating very little. Examination is otherwise normal. Bilirubin 58 µmol/L (<21), mostly unconjugated; ALT, ALP and GGT normal; Hb 146 g/L, reticulocytes and LDH normal; urine is negative for bilirubin. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Gilbert syndrome",
+    "ok": true,
+    "why": "Reduced UGT1A1 activity causes mild unconjugated hyperbilirubinaemia brought on by fasting or illness, with normal LFTs and no haemolysis."
+   },
+   {
+    "t": "Dubin-Johnson syndrome",
+    "ok": false,
+    "why": "Causes conjugated hyperbilirubinaemia with bilirubin in the urine."
+   },
+   {
+    "t": "Hereditary spherocytosis",
+    "ok": false,
+    "why": "Haemolysis would raise reticulocytes and LDH and may cause anaemia."
+   },
+   {
+    "t": "Acute hepatitis A",
+    "ok": false,
+    "why": "Causes a marked rise in ALT."
+   },
+   {
+    "t": "Crigler-Najjar syndrome type 1",
+    "ok": false,
+    "why": "Presents in neonates with severe unconjugated jaundice and kernicterus risk."
+   }
+  ],
+  "flip": "Gilbert syndrome: isolated unconjugated hyperbilirubinaemia with fasting/illness, normal LFTs, no haemolysis; benign, reassure.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Primary Biliary Cholangitis",
+  "stem": "A 52-year-old woman has 6 months of fatigue and generalised itch. She has xanthelasma. ALP 486 U/L (30-130), GGT 312 U/L, ALT 48 U/L, bilirubin 14 µmol/L. Ultrasound shows normal bile ducts without dilatation. Anti-mitochondrial antibody (M2) is positive at high titre. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Ursodeoxycholic acid",
+    "ok": true,
+    "why": "First-line therapy for PBC; improves biochemistry and slows progression."
+   },
+   {
+    "t": "Prednisolone and azathioprine",
+    "ok": false,
+    "why": "First line for autoimmune hepatitis, which has a hepatitic picture and anti-smooth muscle antibodies."
+   },
+   {
+    "t": "Elafibranor alone as first line",
+    "ok": false,
+    "why": "A PPAR agonist used second line, added (or used alone if UDCA is not tolerated) when response to ursodeoxycholic acid is inadequate."
+   },
+   {
+    "t": "Endoscopic retrograde cholangiopancreatography with stenting",
+    "ok": false,
+    "why": "For extrahepatic obstruction; the ducts are not dilated."
+   },
+   {
+    "t": "Penicillamine",
+    "ok": false,
+    "why": "Used for Wilson disease; not effective in PBC."
+   }
+  ],
+  "flip": "PBC: middle-aged woman, itch + fatigue, cholestatic LFTs, AMA-M2 positive; ursodeoxycholic acid first line, second-line add-on (e.g. elafibranor/seladelpar) if inadequate response; cholestyramine for itch.",
+  "check": true
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Small Bowel Physiology",
+  "stem": "A 34-year-old man had 80 cm of terminal ileum resected for Crohn disease. Two years later he has chronic watery diarrhoea and a macrocytic anaemia. Which pair of substances is most dependent on the resected segment for absorption?",
+  "opts": [
+   {
+    "t": "Vitamin B12 (bound to intrinsic factor) and bile salts",
+    "ok": true,
+    "why": "Both are absorbed mainly in the terminal ileum; loss causes B12 deficiency and bile acid diarrhoea."
+   },
+   {
+    "t": "Iron and calcium",
+    "ok": false,
+    "why": "Mainly absorbed in the duodenum and proximal jejunum."
+   },
+   {
+    "t": "Folate and glucose",
+    "ok": false,
+    "why": "Absorbed mainly in the proximal small intestine (jejunum)."
+   },
+   {
+    "t": "Amino acids and water-soluble vitamins other than B12",
+    "ok": false,
+    "why": "Mainly absorbed in the duodenum and jejunum."
+   },
+   {
+    "t": "Magnesium and zinc",
+    "ok": false,
+    "why": "Absorbed throughout the small bowel, not mainly the terminal ileum."
+   }
+  ],
+  "flip": "Terminal ileum absorbs B12-intrinsic factor complex and bile salts; resection causes B12 deficiency, bile acid diarrhoea and gallstones.",
+  "check": false
+ }
+]

@@ -1,0 +1,782 @@
+[
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-01",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Achalasia",
+"stem": "A 36-year-old woman has 18 months of progressive difficulty swallowing both solids and liquids, regurgitation of undigested food at night and 5 kg weight loss. Upper GI endoscopy shows a dilated oesophagus containing food residue, with no mucosal lesion; the gastro-oesophageal junction is passed with gentle pressure. A barium swallow shows a dilated oesophagus tapering smoothly at the gastro-oesophageal junction. Which investigation will confirm the diagnosis?",
+"opts": [
+{
+"t": "24-hour ambulatory oesophageal pH monitoring",
+"ok": false,
+"why": "Assesses acid reflux; does not characterise peristalsis or sphincter relaxation."
+},
+{
+"t": "CT of the thorax and abdomen",
+"ok": false,
+"why": "Useful if pseudoachalasia (malignancy) is suspected, but does not confirm achalasia."
+},
+{
+"t": "High-resolution oesophageal manometry",
+"ok": true,
+"why": "Manometry is the gold standard: absent distal peristalsis with incomplete relaxation of the lower oesophageal sphincter."
+},
+{
+"t": "Endoscopic ultrasound of the gastro-oesophageal junction",
+"ok": false,
+"why": "Used to look for submucosal infiltrating tumour, not to diagnose a motility disorder."
+},
+{
+"t": "Videofluoroscopic swallow study",
+"ok": false,
+"why": "Assesses oropharyngeal phase of swallowing, not oesophageal motility."
+}
+],
+"flip": "Achalasia: bird's-beak on barium; manometry (aperistalsis + failed LOS relaxation) confirms; endoscopy first to exclude pseudoachalasia.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-02",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Peritonitis and SBP",
+"stem": "A 58-year-old man with alcohol-related cirrhosis and tense ascites is admitted with mild abdominal discomfort, temperature 37.9 C and new confusion. Diagnostic paracentesis: ascitic neutrophil count 480 cells/mm3, Gram stain negative, cultures pending. Creatinine is 96 µmol/L. What is the most appropriate immediate management?",
+"opts": [
+{
+"t": "Oral ciprofloxacin",
+"ok": false,
+"why": "Used as secondary prophylaxis after SBP, not as treatment of an active episode with encephalopathy."
+},
+{
+"t": "Intravenous cefotaxime",
+"ok": true,
+"why": "Ascitic neutrophils >250/mm3 diagnose SBP; start empirical IV third-generation cephalosporin without waiting for culture."
+},
+{
+"t": "Wait for ascitic culture results before starting antibiotics",
+"ok": false,
+"why": "Culture is often negative; delay increases mortality."
+},
+{
+"t": "Large-volume paracentesis with albumin replacement alone",
+"ok": false,
+"why": "Treats tense ascites but not the infection."
+},
+{
+"t": "Oral rifaximin",
+"ok": false,
+"why": "Used for prevention of hepatic encephalopathy, not as SBP treatment."
+}
+],
+"flip": "SBP = ascitic neutrophils >250/mm3; treat with IV 3rd-generation cephalosporin (e.g. cefotaxime); give IV albumin to reduce hepatorenal syndrome.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-03",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Ascites",
+"stem": "A 67-year-old woman has 2 months of abdominal distension and weight loss. There are no stigmata of chronic liver disease. Serum albumin is 32 g/L. Diagnostic paracentesis: ascitic albumin 26 g/L, neutrophils 90 cells/mm3. Which is the most likely cause of her ascites?",
+"opts": [
+{
+"t": "Budd-Chiari syndrome",
+"ok": false,
+"why": "Causes portal hypertension and a high gradient (11 g/L or more)."
+},
+{
+"t": "Congestive cardiac failure",
+"ok": false,
+"why": "Raised hepatic venous pressure gives a high gradient."
+},
+{
+"t": "Peritoneal carcinomatosis",
+"ok": true,
+"why": "SAAG = 32 - 26 = 6 g/L (<11 g/L): non-portal hypertensive ascites, e.g. peritoneal malignancy, TB, nephrotic syndrome, pancreatic ascites."
+},
+{
+"t": "Portal vein thrombosis",
+"ok": false,
+"why": "Pre-hepatic portal hypertension gives a high gradient."
+},
+{
+"t": "Compensated cirrhosis",
+"ok": false,
+"why": "Cirrhotic ascites has a high gradient."
+}
+],
+"flip": "SAAG (serum minus ascitic albumin) >=11 g/L = portal hypertension; <11 g/L = peritoneal malignancy, TB, nephrotic syndrome, pancreatitis.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-04",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Autoimmune Hepatitis",
+"stem": "A 24-year-old woman with Hashimoto thyroiditis presents with fatigue and arthralgia. ALT 640 U/L (5-40), ALP 150 U/L (30-130), bilirubin 34 µmol/L, IgG 28 g/L (6-16). Viral hepatitis screen negative; anti-smooth muscle antibody positive 1:320; antimitochondrial antibody negative. Liver biopsy shows interface hepatitis with plasma cells. What is the most appropriate initial treatment?",
+"opts": [
+{
+"t": "Ursodeoxycholic acid",
+"ok": false,
+"why": "Treatment for primary biliary cholangitis (AMA positive, cholestatic)."
+},
+{
+"t": "Penicillamine",
+"ok": false,
+"why": "Copper chelation for Wilson disease."
+},
+{
+"t": "Prednisolone, with azathioprine added as a steroid-sparing agent",
+"ok": true,
+"why": "Type 1 autoimmune hepatitis (ASMA/ANA, raised IgG, interface hepatitis) responds to corticosteroids plus azathioprine."
+},
+{
+"t": "Venesection",
+"ok": false,
+"why": "Treatment for hereditary haemochromatosis."
+},
+{
+"t": "Pegylated interferon-alfa",
+"ok": false,
+"why": "Formerly used in viral hepatitis; can precipitate autoimmune hepatitis."
+}
+],
+"flip": "AIH type 1: ANA/ASMA; type 2: anti-LKM1 (children). Raised IgG, interface hepatitis; treat prednisolone + azathioprine.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-05",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Coeliac Disease",
+"stem": "A 29-year-old man has bloating, loose stools and iron deficiency anaemia. He eats a normal gluten-containing diet. IgA tissue transglutaminase antibody is negative, and total serum IgA is undetectable. What is the most appropriate next serological test?",
+"opts": [
+{
+"t": "Repeat IgA tissue transglutaminase in 6 weeks",
+"ok": false,
+"why": "Will remain falsely negative because he cannot make IgA."
+},
+{
+"t": "IgA endomysial antibody",
+"ok": false,
+"why": "Also IgA-based, so falsely negative in IgA deficiency."
+},
+{
+"t": "HLA-DQ2/DQ8 typing",
+"ok": false,
+"why": "High negative predictive value but cannot confirm coeliac disease."
+},
+{
+"t": "IgG tissue transglutaminase antibody",
+"ok": true,
+"why": "In IgA deficiency use IgG-based serology (IgG tTG, IgG DGP or IgG EMA), then duodenal biopsy if positive."
+},
+{
+"t": "Lactose hydrogen breath test",
+"ok": false,
+"why": "Tests lactose intolerance, not coeliac disease."
+}
+],
+"flip": "Always check total IgA with tTG: selective IgA deficiency is commoner in coeliac disease and causes false-negative IgA serology.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-06",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Hereditary Haemochromatosis",
+"stem": "A 51-year-old man has fatigue, erectile dysfunction and pain in the second and third metacarpophalangeal joints. HbA1c 58 mmol/mol. Ferritin 1650 µg/L (30-400), transferrin saturation 82%, ALT 72 U/L. He is homozygous for HFE C282Y. Fibroscan shows no cirrhosis. What is the most appropriate treatment?",
+"opts": [
+{
+"t": "Subcutaneous desferrioxamine",
+"ok": false,
+"why": "Chelation is reserved for those who cannot tolerate venesection (anaemia, heart disease, poor access)."
+},
+{
+"t": "Oral deferasirox",
+"ok": false,
+"why": "Chelation is second line; venesection is cheaper and more effective."
+},
+{
+"t": "Regular venesection",
+"ok": true,
+"why": "Venesection is the mainstay, aiming to deplete iron stores (ferritin about 50 µg/L) then maintenance."
+},
+{
+"t": "Low-iron diet alone",
+"ok": false,
+"why": "Dietary measures alone cannot remove the iron load."
+},
+{
+"t": "Proton pump inhibitor therapy",
+"ok": false,
+"why": "May slightly reduce absorption but is not primary treatment."
+}
+],
+"flip": "HFE C282Y haemochromatosis: high TSAT + ferritin; venesection is mainstay; normal life expectancy if treated before cirrhosis/diabetes.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-07",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Hepatic Encephalopathy",
+"stem": "A 62-year-old man with Child-Pugh C cirrhosis has had a third admission in 6 months with overt hepatic encephalopathy, despite taking lactulose titrated to two to three soft stools daily. No precipitant other than poor adherence was previously found, and adherence is now confirmed. What is the most appropriate additional drug to reduce recurrence?",
+"opts": [
+{
+"t": "Oral neomycin",
+"ok": false,
+"why": "Older option limited by nephrotoxicity and ototoxicity."
+},
+{
+"t": "Oral rifaximin",
+"ok": true,
+"why": "Rifaximin added to lactulose reduces recurrent overt hepatic encephalopathy and admissions."
+},
+{
+"t": "Long-term oral metronidazole",
+"ok": false,
+"why": "Peripheral neuropathy limits long-term use."
+},
+{
+"t": "Strict dietary protein restriction",
+"ok": false,
+"why": "Worsens sarcopenia and malnutrition; normal protein intake is advised."
+},
+{
+"t": "Flumazenil",
+"ok": false,
+"why": "May transiently improve benzodiazepine-related cases but is not prophylaxis."
+}
+],
+"flip": "Hepatic encephalopathy: treat precipitant + lactulose; add rifaximin for secondary prevention.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-08",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Portal Hypertension",
+"stem": "A 49-year-old man with known alcohol-related cirrhosis presents with large-volume haematemesis. Pulse 118/min, BP 92/58 mmHg. Hb 78 g/L. IV access is secured and transfusion is started; endoscopy is arranged. In addition to prophylactic antibiotics, which drug should be given now?",
+"opts": [
+{
+"t": "Intravenous omeprazole",
+"ok": false,
+"why": "Acid suppression before endoscopy is not recommended and does not treat variceal haemorrhage."
+},
+{
+"t": "Intravenous terlipressin",
+"ok": true,
+"why": "Suspected variceal bleed: give terlipressin (splanchnic vasoconstrictor) plus antibiotics at presentation, then band ligation."
+},
+{
+"t": "Intravenous tranexamic acid",
+"ok": false,
+"why": "Showed no mortality benefit in GI bleeding and increased thrombotic events."
+},
+{
+"t": "Oral propranolol",
+"ok": false,
+"why": "Used for primary/secondary prophylaxis, not in the shocked acute bleed."
+},
+{
+"t": "Intravenous vitamin K",
+"ok": false,
+"why": "INR in cirrhosis reflects synthetic failure; vitamin K does not control variceal bleeding."
+}
+],
+"flip": "Acute variceal bleed: resuscitate, terlipressin + antibiotics, then endoscopic band ligation (oesophageal) within 24 h; TIPS if uncontrolled.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-09",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Gastrointestinal Bleeding",
+"stem": "A 32-year-old man presents after vomiting a small amount of fresh blood following an evening of heavy drinking. He has no melaena, syncope, liver disease or cardiac failure. Pulse 84/min, BP 128/76 mmHg. Hb 148 g/L, urea 4.8 mmol/L. What is the most appropriate management?",
+"opts": [
+{
+"t": "Admit for urgent endoscopy within 4 hours",
+"ok": false,
+"why": "Urgent endoscopy is for unstable patients; he is very low risk."
+},
+{
+"t": "Start intravenous terlipressin",
+"ok": false,
+"why": "No features of variceal bleeding or liver disease."
+},
+{
+"t": "Admit for endoscopy within 24 hours",
+"ok": false,
+"why": "Not required with a Glasgow-Blatchford score of 0."
+},
+{
+"t": "Discharge with consideration of outpatient follow-up",
+"ok": true,
+"why": "Glasgow-Blatchford score 0 identifies very low risk; early discharge is recommended."
+},
+{
+"t": "Transfuse two units of red cells",
+"ok": false,
+"why": "Haemoglobin is normal."
+}
+],
+"flip": "Glasgow-Blatchford (pre-endoscopy) score 0 = safe for early discharge; Rockall is calculated after endoscopy.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-10",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Whipple's Disease",
+"stem": "A 56-year-old male farmer has 1 year of migratory large-joint arthralgia, followed by diarrhoea, steatorrhoea, 9 kg weight loss and intermittent fevers. He has generalised lymphadenopathy and skin hyperpigmentation. Duodenal biopsy shows villous blunting with foamy macrophages containing PAS-positive, Ziehl-Neelsen-negative granules. What is the most likely diagnosis?",
+"opts": [
+{
+"t": "Coeliac disease",
+"ok": false,
+"why": "Shows intraepithelial lymphocytosis and crypt hyperplasia, not PAS-positive macrophages."
+},
+{
+"t": "Intestinal tuberculosis",
+"ok": false,
+"why": "Caseating granulomas with ZN-positive bacilli."
+},
+{
+"t": "Mycobacterium avium complex infection",
+"ok": false,
+"why": "Also PAS-positive macrophages but ZN-positive, usually in advanced HIV."
+},
+{
+"t": "Whipple's disease",
+"ok": true,
+"why": "Tropheryma whipplei: arthralgia, malabsorption, lymphadenopathy, PAS-positive ZN-negative macrophages; treated with prolonged antibiotics."
+},
+{
+"t": "Small intestinal lymphoma",
+"ok": false,
+"why": "Would show monoclonal lymphoid infiltrate rather than PAS-positive macrophages."
+}
+],
+"flip": "Whipple's: middle-aged men, arthralgia + malabsorption + lymphadenopathy + CNS; PAS-positive macrophages; long-term antibiotics (e.g. ceftriaxone then co-trimoxazole).",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-11",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Zollinger-Ellison syndrome",
+"stem": "A 41-year-old man has recurrent epigastric pain and chronic watery diarrhoea. Endoscopy shows multiple ulcers in the second and third parts of the duodenum with prominent gastric folds. H. pylori testing is negative and he takes no NSAIDs. Serum adjusted calcium is 2.84 mmol/L (2.20-2.60) with a raised PTH. Which investigation is most appropriate to confirm the underlying cause of the ulcers?",
+"opts": [
+{
+"t": "13C-urea breath test",
+"ok": false,
+"why": "Tests for H. pylori, already negative."
+},
+{
+"t": "Fasting serum gastrin after stopping the proton pump inhibitor where safe",
+"ok": true,
+"why": "Gastrinoma (Zollinger-Ellison, here with MEN1 hyperparathyroidism) is confirmed by markedly raised fasting gastrin, ideally off PPI, with a secretin test if equivocal."
+},
+{
+"t": "24-hour urinary 5-HIAA",
+"ok": false,
+"why": "Screens for carcinoid syndrome."
+},
+{
+"t": "Serum calcitonin",
+"ok": false,
+"why": "Marker for medullary thyroid carcinoma (MEN2)."
+},
+{
+"t": "Serum vasoactive intestinal peptide",
+"ok": false,
+"why": "VIPoma causes watery diarrhoea but not multiple distal duodenal ulcers."
+}
+],
+"flip": "Multiple/distal duodenal ulcers + diarrhoea = think gastrinoma; fasting gastrin; 20-30% are part of MEN1.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-12",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Peutz-Jeghers Syndrome",
+"stem": "A 17-year-old girl is admitted with colicky abdominal pain due to a small-bowel intussusception. She has dark brown macules on her lips and buccal mucosa. At laparotomy, multiple hamartomatous polyps are found in the jejunum. Her father had similar lip pigmentation. A mutation in which gene is most likely?",
+"opts": [
+{
+"t": "APC",
+"ok": false,
+"why": "Familial adenomatous polyposis: hundreds of colonic adenomas."
+},
+{
+"t": "MUTYH",
+"ok": false,
+"why": "Autosomal recessive adenomatous polyposis."
+},
+{
+"t": "STK11",
+"ok": true,
+"why": "Peutz-Jeghers: autosomal dominant STK11 (LKB1) mutation on chromosome 19, mucocutaneous pigmentation and GI hamartomas."
+},
+{
+"t": "MLH1",
+"ok": false,
+"why": "Lynch syndrome (mismatch repair), without polyposis or pigmentation."
+},
+{
+"t": "SMAD4",
+"ok": false,
+"why": "Juvenile polyposis (hamartomas) without mucocutaneous pigmentation."
+}
+],
+"flip": "Peutz-Jeghers: STK11, AD, perioral pigmentation, small-bowel hamartomas causing intussusception; raised risk of GI, breast, pancreatic cancers.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-13",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Primary Sclerosing Cholangitis",
+"stem": "A 34-year-old man with a 10-year history of ulcerative colitis has pruritus and fatigue. ALP 520 U/L (30-130), GGT 410 U/L, ALT 68 U/L, bilirubin 18 µmol/L. Antimitochondrial antibody negative, p-ANCA positive. Abdominal ultrasound shows no gallstones or biliary dilatation. What is the most appropriate next investigation?",
+"opts": [
+{
+"t": "Endoscopic retrograde cholangiopancreatography",
+"ok": false,
+"why": "Invasive with risk of pancreatitis and cholangitis; reserved for therapy or brushings."
+},
+{
+"t": "Magnetic resonance cholangiopancreatography",
+"ok": true,
+"why": "MRCP is the first-line diagnostic test for PSC, showing multifocal stricturing and beading of bile ducts."
+},
+{
+"t": "Liver biopsy",
+"ok": false,
+"why": "Only for suspected small-duct PSC or overlap with a normal MRCP."
+},
+{
+"t": "Serum CA19-9",
+"ok": false,
+"why": "Used when cholangiocarcinoma is suspected, not to diagnose PSC."
+},
+{
+"t": "Repeat antimitochondrial antibody in 3 months",
+"ok": false,
+"why": "AMA is the marker of PBC; repeating it does not help."
+}
+],
+"flip": "PSC: young man with UC, cholestatic LFTs, p-ANCA; MRCP shows beaded ducts; risk of cholangiocarcinoma and colorectal cancer.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-14",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Gilbert Syndrome",
+"stem": "A 21-year-old student notices yellow eyes during a viral illness after fasting for 2 days. Bilirubin 52 µmol/L (3-17), with 90% unconjugated. ALT, ALP, albumin, full blood count, reticulocytes, LDH and haptoglobin are normal. What is the underlying mechanism?",
+"opts": [
+{
+"t": "Increased red cell breakdown",
+"ok": false,
+"why": "Haemolysis markers (reticulocytes, LDH, haptoglobin) are normal."
+},
+{
+"t": "Complete absence of hepatic UDP-glucuronosyltransferase",
+"ok": false,
+"why": "Crigler-Najjar type 1: severe neonatal jaundice and kernicterus."
+},
+{
+"t": "Reduced activity of hepatic UDP-glucuronosyltransferase (UGT1A1)",
+"ok": true,
+"why": "Gilbert syndrome: reduced conjugation, mild unconjugated hyperbilirubinaemia provoked by fasting, illness or exertion."
+},
+{
+"t": "Defective canalicular excretion of conjugated bilirubin",
+"ok": false,
+"why": "Dubin-Johnson syndrome causes conjugated hyperbilirubinaemia."
+},
+{
+"t": "Intrahepatic cholestasis",
+"ok": false,
+"why": "Would give conjugated bilirubin and raised ALP."
+}
+],
+"flip": "Gilbert: benign, reduced UGT1A1 activity, unconjugated bilirubin rises with fasting/illness; reassure.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-15",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Viral Hepatitis",
+"stem": "A 45-year-old healthcare worker has pre-employment screening. Results: HBsAg negative, anti-HBs positive (180 mIU/mL), total anti-HBc positive, IgM anti-HBc negative. LFTs are normal. What is the correct interpretation?",
+"opts": [
+{
+"t": "Immunity from hepatitis B vaccination only",
+"ok": false,
+"why": "Vaccination produces anti-HBs without anti-HBc."
+},
+{
+"t": "Chronic hepatitis B infection",
+"ok": false,
+"why": "Requires persistent HBsAg for more than 6 months."
+},
+{
+"t": "Acute hepatitis B infection",
+"ok": false,
+"why": "Would show HBsAg and/or IgM anti-HBc."
+},
+{
+"t": "Resolved past hepatitis B infection with natural immunity",
+"ok": true,
+"why": "IgG anti-HBc persists for life after infection; anti-HBs with no HBsAg indicates clearance."
+},
+{
+"t": "Window period of acute infection",
+"ok": false,
+"why": "The window period has IgM anti-HBc with neither HBsAg nor anti-HBs."
+}
+],
+"flip": "Anti-HBc = ever infected; anti-HBs alone = vaccinated; HBsAg >6 months = chronic; IgM anti-HBc = recent (<6 months).",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-16",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Alcoholic Liver Disease and Alcoholism",
+"stem": "A 44-year-old woman drinking 120 units of alcohol per week presents with 2 weeks of jaundice, fever 37.8 C and tender hepatomegaly. Bilirubin 285 µmol/L, AST 190 U/L, ALT 70 U/L, prothrombin time 7 seconds above control. Maddrey discriminant function is 49. Blood, urine and ascitic cultures are negative, and there is no GI bleeding. What is the most appropriate specific treatment?",
+"opts": [
+{
+"t": "Oral prednisolone",
+"ok": true,
+"why": "Severe alcohol-related hepatitis (Maddrey 32 or more) without sepsis or bleeding: corticosteroids give short-term survival benefit."
+},
+{
+"t": "Oral pentoxifylline",
+"ok": false,
+"why": "No survival benefit shown in the STOPAH trial."
+},
+{
+"t": "Ursodeoxycholic acid",
+"ok": false,
+"why": "No role in alcoholic hepatitis."
+},
+{
+"t": "Urgent liver transplantation",
+"ok": false,
+"why": "Not standard first-line treatment for acute alcoholic hepatitis in the UK."
+},
+{
+"t": "Intravenous acetylcysteine alone",
+"ok": false,
+"why": "Treatment for paracetamol toxicity; not established as sole therapy here."
+}
+],
+"flip": "Severe alcoholic hepatitis (Maddrey >=32): prednisolone 40 mg after excluding infection/GI bleed; assess response with Lille score at day 7.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-17",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Pernicious Anaemia",
+"stem": "A 63-year-old woman with vitiligo has fatigue and paraesthesia in her feet. Hb 92 g/L, MCV 118 fL, serum vitamin B12 90 ng/L (180-900), folate normal. She eats a mixed diet and has had no GI surgery. Which test is most specific for confirming the likely cause?",
+"opts": [
+{
+"t": "Gastric parietal cell antibodies",
+"ok": false,
+"why": "Sensitive (about 90%) but not specific; common in elderly and other autoimmune disease."
+},
+{
+"t": "Intrinsic factor antibodies",
+"ok": true,
+"why": "Anti-intrinsic factor antibodies are highly specific for pernicious anaemia."
+},
+{
+"t": "Serum methylmalonic acid",
+"ok": false,
+"why": "Confirms tissue B12 deficiency but not its cause."
+},
+{
+"t": "Serum homocysteine",
+"ok": false,
+"why": "Raised in both B12 and folate deficiency; non-specific."
+},
+{
+"t": "Tissue transglutaminase antibody",
+"ok": false,
+"why": "Screens for coeliac disease, which more commonly causes iron/folate deficiency."
+}
+],
+"flip": "Pernicious anaemia: IF antibodies specific, parietal cell antibodies sensitive; treat with IM hydroxocobalamin; increased risk of gastric cancer.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-18",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Pharyngeal Pouch",
+"stem": "A 76-year-old man has dysphagia, halitosis, regurgitation of undigested food several hours after meals and a gurgling swelling on the left side of the neck. A barium swallow shows a posterior pharyngeal diverticulum. Through which anatomical site has this herniated?",
+"opts": [
+{
+"t": "Between the superior and middle pharyngeal constrictors",
+"ok": false,
+"why": "Not the site of Zenker's diverticulum."
+},
+{
+"t": "Between the thyropharyngeus and cricopharyngeus parts of the inferior constrictor",
+"ok": true,
+"why": "Killian's dehiscence is the weak area between the two parts of the inferior constrictor, through which a pharyngeal pouch herniates."
+},
+{
+"t": "Through the thyrohyoid membrane",
+"ok": false,
+"why": "Site of a laryngocele and the internal laryngeal nerve entry."
+},
+{
+"t": "Through the lower oesophageal sphincter",
+"ok": false,
+"why": "Epiphrenic diverticula occur just above the LOS."
+},
+{
+"t": "Between the cricopharyngeus and the oesophageal longitudinal muscle (Laimer's triangle)",
+"ok": false,
+"why": "Laimer's area lies below cricopharyngeus; diverticula here (and Killian-Jamieson diverticula, below cricopharyngeus laterally) are rare."
+}
+],
+"flip": "Pharyngeal (Zenker's) pouch herniates through Killian's dehiscence; avoid blind NG tube/endoscopy; treat with endoscopic stapling or excision.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-19",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Non-alcoholic Fatty Liver Disease",
+"stem": "A 52-year-old man with type 2 diabetes and BMI 33 kg/m2 has an ultrasound showing hepatic steatosis. He drinks 6 units of alcohol per week. ALT 58 U/L, viral and autoimmune screens negative, no stigmata of chronic liver disease. According to UK guidance, what is the most appropriate test to assess for advanced fibrosis?",
+"opts": [
+{
+"t": "Percutaneous liver biopsy",
+"ok": false,
+"why": "Invasive; reserved when non-invasive tests are indeterminate or another diagnosis is suspected."
+},
+{
+"t": "Enhanced liver fibrosis (ELF) blood test",
+"ok": true,
+"why": "NICE recommends the ELF test to assess fibrosis in NAFLD (score of 10.51 or more suggests advanced fibrosis)."
+},
+{
+"t": "Serum alpha-fetoprotein",
+"ok": false,
+"why": "HCC surveillance marker in cirrhosis, not a fibrosis test."
+},
+{
+"t": "Contrast-enhanced CT abdomen",
+"ok": false,
+"why": "Poor at staging fibrosis."
+},
+{
+"t": "Repeat ultrasound in 3 years",
+"ok": false,
+"why": "Ultrasound detects steatosis but not fibrosis stage."
+}
+],
+"flip": "NAFLD: assess fibrosis non-invasively (ELF test / FIB-4, transient elastography); fibrosis stage drives prognosis.",
+"check": false
+},
+{
+"id": "mrcp1g-gastroenterology-and-hepatology-20",
+"type": "SBA",
+"exam": [
+"MRCP1"
+],
+"subject": "gastroenterology-and-hepatology",
+"topic": "Alpha-1 Antitrypsin Deficiency",
+"stem": "A 38-year-old never-smoker has progressive breathlessness. CT chest shows panacinar emphysema predominantly in the lower lobes. ALT is mildly raised and ultrasound shows a coarse liver. Serum alpha-1 antitrypsin is markedly reduced. Which genotype is most likely?",
+"opts": [
+{
+"t": "PiMM",
+"ok": false,
+"why": "Normal genotype with normal levels."
+},
+{
+"t": "PiMS",
+"ok": false,
+"why": "Near-normal levels, minimal clinical risk."
+},
+{
+"t": "PiMZ",
+"ok": false,
+"why": "Heterozygote with moderately reduced levels; usually milder disease."
+},
+{
+"t": "PiSZ",
+"ok": false,
+"why": "Moderate deficiency; risk mainly in smokers."
+},
+{
+"t": "PiZZ",
+"ok": true,
+"why": "Homozygous Z (SERPINA1, codominant) gives the lowest levels and the most severe lung and liver disease."
+}
+],
+"flip": "A1AT deficiency: codominant SERPINA1; PiZZ most severe; basal panacinar emphysema + cirrhosis (polymerised protein retained in hepatocytes, PAS-positive globules).",
+"check": false
+}
+]

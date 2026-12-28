@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "An 82-year-old man is admitted with a left middle cerebral artery stroke and dysphagia. On day 3, after being fed while sitting upright in a chair against advice, he develops fever, cough and hypoxia. Which area of the lungs is most likely to show new consolidation on chest X-ray?",
+  "opts": [
+   {
+    "t": "Left lower lobe alone",
+    "ok": false,
+    "why": "Possible but less likely than the right side because of bronchial anatomy."
+   },
+   {
+    "t": "Posterior segment of the right upper lobe",
+    "ok": false,
+    "why": "Posterior upper lobe and apical lower lobe segments are affected when aspiration occurs supine."
+   },
+   {
+    "t": "Both lung apices",
+    "ok": false,
+    "why": "Apical disease suggests TB, not aspiration in an upright patient."
+   },
+   {
+    "t": "Right middle and lower lobes",
+    "ok": true,
+    "why": "Aspiration while upright favours the dependent right lung bases because the right main bronchus is wider, shorter and more vertical."
+   },
+   {
+    "t": "Left upper lobe including the lingula",
+    "ok": false,
+    "why": "The left main bronchus is more horizontal, so the left upper zone is rarely the site."
+   }
+  ],
+  "flip": "Aspiration: upright -> right middle/lower lobes; supine -> posterior segment of upper lobe and apical segment of lower lobe; right lung more often affected.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "A 54-year-old man with alcohol dependence was found unconscious on the floor of his flat 3 weeks ago. He now has fever, night sweats, weight loss and a cough productive of foul-smelling, purulent sputum. He has poor dentition. Chest X-ray shows a thick-walled cavity with an air-fluid level in the posterior segment of the right upper lobe. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Lung abscess following aspiration",
+    "ok": true,
+    "why": "Aspiration while supine and unconscious, oropharyngeal (often anaerobic) organisms, putrid sputum and a cavity with an air-fluid level = lung abscess."
+   },
+   {
+    "t": "Post-primary pulmonary tuberculosis",
+    "ok": false,
+    "why": "TB can cavitate in upper lobes but sputum is not foul-smelling and air-fluid levels are unusual."
+   },
+   {
+    "t": "Cavitating squamous cell carcinoma",
+    "ok": false,
+    "why": "Possible in a smoker, but the aspiration history and putrid sputum point to abscess; bronchoscopy if it fails to resolve."
+   },
+   {
+    "t": "Granulomatosis with polyangiitis",
+    "ok": false,
+    "why": "Causes multiple cavitating nodules with upper airway and renal disease."
+   },
+   {
+    "t": "Empyema",
+    "ok": false,
+    "why": "Empyema lies in the pleural space, with a lentiform shape and no cavity within lung parenchyma."
+   }
+  ],
+  "flip": "Unconscious/alcohol + poor dentition -> aspiration -> lung abscess (foul sputum, cavity with air-fluid level); treat with prolonged antibiotics covering anaerobes.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 58-year-old woman with alcohol-related cirrhosis is brought in by her son, who says she has become apathetic and is behaving inappropriately. She knows her name but thinks it is a different month. She is awake and conversant, but cannot count backwards from 20 in steps of 3. There is a flapping tremor. Using the West Haven (Conn) criteria, what grade of hepatic encephalopathy is this?",
+  "opts": [
+   {
+    "t": "Grade 2",
+    "ok": true,
+    "why": "Lethargy/apathy, minimal disorientation to time, personality change, inappropriate behaviour and impaired subtraction = grade 2."
+   },
+   {
+    "t": "Grade 1",
+    "ok": false,
+    "why": "Grade 1 is trivial lack of awareness, euphoria/anxiety, short attention and impaired addition, without disorientation."
+   },
+   {
+    "t": "Grade 3",
+    "ok": false,
+    "why": "Grade 3 is somnolence to semi-stupor with gross disorientation, responsive to voice."
+   },
+   {
+    "t": "Grade 4",
+    "ok": false,
+    "why": "Grade 4 is coma."
+   },
+   {
+    "t": "Grade 0",
+    "ok": false,
+    "why": "Grade 0 means no detectable abnormality."
+   }
+  ],
+  "flip": "West Haven: 1 = attention/addition; 2 = lethargy, disorientation to time, subtraction; 3 = somnolent, gross disorientation; 4 = coma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 61-year-old man with known cirrhosis and ascites presents with 2 days of drowsiness and confusion. He is apyrexial, has had no melaena, takes no sedatives, and has opened his bowels daily. Abdominal examination shows moderate, non-tender ascites. Bloods show a white cell count of 9.8 x10^9/L and CRP of 18 mg/L. What is the most appropriate initial investigation to identify a precipitant?",
+  "opts": [
+   {
+    "t": "Liver biopsy",
+    "ok": false,
+    "why": "Cirrhosis is already known; biopsy has no role in acute HE."
+   },
+   {
+    "t": "EEG",
+    "ok": false,
+    "why": "EEG may show triphasic waves but is non-specific and does not find a precipitant."
+   },
+   {
+    "t": "Serum ammonia",
+    "ok": false,
+    "why": "A raised ammonia supports HE but does not identify a precipitant and correlates poorly with severity."
+   },
+   {
+    "t": "Upper GI endoscopy",
+    "ok": false,
+    "why": "Without melaena, haematemesis or a drop in haemoglobin, GI bleeding is less likely and endoscopy is not first-line."
+   },
+   {
+    "t": "Diagnostic ascitic tap for neutrophil count and culture",
+    "ok": true,
+    "why": "Spontaneous bacterial peritonitis is often silent (no fever or tenderness) and is a common precipitant; ascitic neutrophils >250/mm3 are diagnostic."
+   }
+  ],
+  "flip": "In decompensated cirrhosis with ascites, always do a diagnostic paracentesis: SBP is a common, often silent precipitant of encephalopathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 64-year-old man with cirrhosis has had two admissions with overt hepatic encephalopathy in 4 months despite taking lactulose titrated to two to three soft stools daily, with good adherence. Which drug should be added to reduce the risk of further episodes?",
+  "opts": [
+   {
+    "t": "Metronidazole long term",
+    "ok": false,
+    "why": "Long-term use is limited by peripheral neuropathy."
+   },
+   {
+    "t": "Neomycin",
+    "ok": false,
+    "why": "Now rarely used because of ototoxicity and nephrotoxicity."
+   },
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "Non-selective beta-blockers prevent variceal bleeding, not encephalopathy."
+   },
+   {
+    "t": "Lorazepam at night",
+    "ok": false,
+    "why": "Benzodiazepines precipitate and worsen hepatic encephalopathy."
+   },
+   {
+    "t": "Rifaximin",
+    "ok": true,
+    "why": "Rifaximin, a poorly absorbed antibiotic, reduces gut bacterial ammonia production and is added to lactulose for secondary prevention of recurrent overt HE."
+   }
+  ],
+  "flip": "HE: lactulose first-line (secondary prevention); add rifaximin for recurrence; treat precipitants (infection, GI bleed, constipation, sedatives, electrolytes).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 79-year-old woman with heart failure and advanced frailty, who takes no opioids, was started on ispaghula husk for constipation 2 weeks ago. Her stools are now soft but she still finds them difficult to pass and has a sense of incomplete emptying. Rectal examination shows soft stool and no impaction. Which is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Start loperamide",
+    "ok": false,
+    "why": "Loperamide is an antidiarrhoeal and would worsen constipation."
+   },
+   {
+    "t": "Switch to macrogol (polyethylene glycol)",
+    "ok": false,
+    "why": "An osmotic laxative is the step if stools remain hard; these stools are already soft."
+   },
+   {
+    "t": "Increase the dose of ispaghula husk",
+    "ok": false,
+    "why": "More bulk does not help evacuation and needs fluid intake, which may be restricted in heart failure."
+   },
+   {
+    "t": "Add a stimulant laxative such as senna",
+    "ok": true,
+    "why": "When stools are soft but hard to pass or emptying feels incomplete, add a stimulant laxative."
+   },
+   {
+    "t": "Start methylnaltrexone",
+    "ok": false,
+    "why": "Peripheral opioid antagonists are only for opioid-induced constipation."
+   }
+  ],
+  "flip": "Laxative ladder: bulk-forming first; stools hard -> osmotic (macrogol); stools soft but hard to pass -> add stimulant; opioid-induced -> avoid bulk-forming, use osmotic + stimulant.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 63-year-old woman with metastatic breast cancer to the spine and pelvis has good background pain control with modified-release morphine and regular paracetamol. She now reports frequent, painful muscle spasms in her thighs and lower back. Neurological examination is unchanged and MRI shows no cord compression. Which adjuvant is most appropriate for the muscle spasm?",
+  "opts": [
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "Tricyclic antidepressants are adjuvants for neuropathic pain."
+   },
+   {
+    "t": "Doubling the modified-release morphine dose",
+    "ok": false,
+    "why": "Background pain is controlled; spasm responds better to a muscle relaxant than to escalating opioid."
+   },
+   {
+    "t": "Dexamethasone",
+    "ok": false,
+    "why": "Used for raised intracranial pressure, nerve compression and liver capsule pain."
+   },
+   {
+    "t": "Diazepam",
+    "ok": true,
+    "why": "Muscle relaxants such as low-dose diazepam (or baclofen) are the recommended adjuvant for painful muscle spasm."
+   },
+   {
+    "t": "Hyoscine butylbromide",
+    "ok": false,
+    "why": "An antispasmodic for smooth-muscle intestinal colic, not skeletal muscle spasm."
+   }
+  ],
+  "flip": "Cancer pain adjuvants: neuropathic -> TCA/gabapentinoid; colic -> hyoscine butylbromide; muscle spasm -> diazepam/baclofen; raised ICP -> dexamethasone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 70-year-old man with metastatic lung cancer has been taking increasing doses of oral morphine for chest wall pain for 2 weeks. His pain score has fallen from 8/10 to 6/10. He has no confusion or drowsiness. Which feature is the clearest indication for referral to specialist palliative care?",
+  "opts": [
+   {
+    "t": "He needs a laxative alongside his morphine",
+    "ok": false,
+    "why": "A laxative should be co-prescribed routinely with strong opioids; it is not a reason for referral."
+   },
+   {
+    "t": "His pain remains at 50% or more of its starting level after 2 weeks of treatment",
+    "ok": true,
+    "why": "Persistent pain >=50% of baseline after 2 weeks of treatment is a recognised trigger for specialist palliative care advice."
+   },
+   {
+    "t": "He has nausea in the first few days of morphine treatment",
+    "ok": false,
+    "why": "Early nausea is common and usually settles; an antiemetic is prescribed."
+   },
+   {
+    "t": "He is taking more than one breakthrough dose per day",
+    "ok": false,
+    "why": "Occasional breakthrough use is expected; the first step is to review and titrate the regular dose."
+   },
+   {
+    "t": "He prefers to take his analgesia orally",
+    "ok": false,
+    "why": "The oral route is preferred wherever possible."
+   }
+  ],
+  "flip": "Refer to specialist palliative care if pain is still >=50% of baseline after 2 weeks, side effects are uncontrolled, cord compression/spinal metastases are suspected, or an unfamiliar opioid/route is needed.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "An 89-year-old woman weighing 42 kg is admitted with a urinary tract infection. Her serum creatinine is 88 µmol/L (45-90) and the laboratory reports it as normal. The pharmacist advises reducing the dose of a renally excreted drug. What is the best explanation?",
+  "opts": [
+   {
+    "t": "Her low muscle mass means a normal creatinine masks a significantly reduced GFR",
+    "ok": true,
+    "why": "Creatinine depends on muscle mass; in small, elderly patients a 'normal' creatinine can coexist with a low creatinine clearance, so dose by estimated clearance."
+   },
+   {
+    "t": "Creatinine is falsely raised by the urinary tract infection",
+    "ok": false,
+    "why": "UTI does not falsely raise creatinine; the issue is that her creatinine underestimates renal impairment."
+   },
+   {
+    "t": "Low body weight increases renal blood flow per kilogram",
+    "ok": false,
+    "why": "Renal blood flow falls with age."
+   },
+   {
+    "t": "Ageing increases tubular secretion of most drugs",
+    "ok": false,
+    "why": "Ageing reduces glomerular filtration and tubular function."
+   },
+   {
+    "t": "Elderly patients reabsorb more drug in the loop of Henle",
+    "ok": false,
+    "why": "This is not a recognised mechanism; reduced GFR is the main factor."
+   }
+  ],
+  "flip": "Ageing lowers GFR even with a normal serum creatinine (low muscle mass); dose renally cleared drugs by creatinine clearance (Cockcroft-Gault), especially in frail, low-weight patients.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 67-year-old woman with bulbar-onset motor neurone disease is distressed by constant drooling of saliva, which soaks her clothes and embarrasses her. She is managing a modified-texture diet safely. Which is the most appropriate first-line drug treatment?",
+  "opts": [
+   {
+    "t": "Glycopyrronium bromide",
+    "ok": true,
+    "why": "NICE NG42: a trial of an antimuscarinic is first-line for sialorrhoea in MND; glycopyrronium is the only antimuscarinic here and is preferred with cognitive impairment (fewer CNS effects). Botulinum toxin A via a specialist service is a first- or second-line alternative."
+   },
+   {
+    "t": "Pilocarpine",
+    "ok": false,
+    "why": "A muscarinic agonist that increases salivation; used for dry mouth."
+   },
+   {
+    "t": "Riluzole",
+    "ok": false,
+    "why": "Modestly prolongs survival but does not treat sialorrhoea."
+   },
+   {
+    "t": "Metoclopramide",
+    "ok": false,
+    "why": "A prokinetic antiemetic that does not reduce saliva."
+   },
+   {
+    "t": "Baclofen",
+    "ok": false,
+    "why": "Treats spasticity and cramps, not drooling."
+   }
+  ],
+  "flip": "MND sialorrhoea (NICE NG42): trial of antimuscarinic first-line (glycopyrronium preferred if cognitive impairment); botulinum toxin A to salivary glands via specialist as first- or second-line; baclofen for spasticity.",
+  "check": false
+ }
+]

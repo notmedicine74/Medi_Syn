@@ -6,6 +6,9 @@ import { Md, toast } from './ui'
 
 type Conf = 'sure' | 'think' | 'guess'
 
+export const CheckNote = ({ on }: { on?: boolean }) => on ? <p className="muted small" style={{ margin: 0 }}>Answer not fully verified — check with your notes</p> : null
+export const AiNote = ({ on }: { on: boolean }) => on ? <p className="muted small">AI-written practice questions based on your PashTaste 1 notes. Not from past papers.</p> : null
+
 export function McqPlayer({ items, topicId }: { items: (Mcq & { topic?: string | null })[]; topicId?: string }) {
   const [i, setI] = useState(0)
   const [conf, setConf] = useState<Conf | null>(null)
@@ -34,6 +37,7 @@ export function McqPlayer({ items, topicId }: { items: (Mcq & { topic?: string |
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
       <div className="stat"><span className="kicker">{m.type === 'SBA' ? 'Single best answer' : 'Multiple true/false'} · {i + 1} of {items.length}</span><span className="small muted" aria-live="polite">{score.got}/{score.of}</span></div>
       <Md md={m.stem} className="read q" />
+      <CheckNote on={m.check} />
       <div className="chips" aria-label="Confidence before answering">
         {(['sure', 'think', 'guess'] as Conf[]).map(c => <button key={c} disabled={shown} className={`chip ${conf === c ? 'on' : ''}`} onClick={() => setConf(c)}>{c === 'sure' ? 'Sure' : c === 'think' ? 'Think so' : 'Guess'}</button>)}
       </div>

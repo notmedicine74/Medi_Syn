@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-geriatric-medicine-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Amyloidosis",
+  "stem": "A 74-year-old man has progressive breathlessness, bilateral carpal tunnel syndrome and nephrotic-range proteinuria. Echocardiography shows concentric left ventricular thickening with a 'speckled' myocardium, yet the ECG shows small QRS complexes. A fat pad biopsy is taken. Which finding would confirm the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Non-caseating granulomas",
+    "ok": false,
+    "why": "Sarcoidosis"
+   },
+   {
+    "t": "Congo red staining with apple-green birefringence under polarised light",
+    "ok": true,
+    "why": "Diagnostic of amyloid deposition"
+   },
+   {
+    "t": "Periodic acid-Schiff positive macrophages",
+    "ok": false,
+    "why": "Whipple's disease"
+   },
+   {
+    "t": "Iron deposition on Perls' stain",
+    "ok": false,
+    "why": "Haemochromatosis"
+   },
+   {
+    "t": "Leukocytoclastic vasculitis",
+    "ok": false,
+    "why": "Small-vessel vasculitis"
+   }
+  ],
+  "flip": "Amyloid: Congo red, apple-green birefringence under polarised light; low-voltage ECG with thick LV suggests cardiac amyloid.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Myeloproliferative Disorders",
+  "stem": "A 68-year-old man presents with headaches, pruritus after bathing and a plethoric face. He has splenomegaly. Hb 205 g/L, haematocrit 0.62, WCC 13 x 10^9/L, platelets 520 x 10^9/L. SpO2 98% on air. Which test is most likely to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "BCR-ABL1 fusion gene",
+    "ok": false,
+    "why": "Chronic myeloid leukaemia"
+   },
+   {
+    "t": "JAK2 V617F mutation",
+    "ok": true,
+    "why": "Present in ~95% of polycythaemia vera"
+   },
+   {
+    "t": "Serum erythropoietin elevation",
+    "ok": false,
+    "why": "EPO is typically low in PV; raised in secondary polycythaemia"
+   },
+   {
+    "t": "CALR mutation",
+    "ok": false,
+    "why": "Found in JAK2-negative essential thrombocythaemia and myelofibrosis"
+   },
+   {
+    "t": "Bone marrow ring sideroblasts",
+    "ok": false,
+    "why": "Myelodysplastic syndrome/sideroblastic anaemia"
+   }
+  ],
+  "flip": "Polycythaemia vera: aquagenic pruritus, plethora, splenomegaly; JAK2 V617F positive, low EPO; treat with venesection and aspirin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Oculomotor Nerve (cranial nerve III) Palsy",
+  "stem": "A 71-year-old woman presents with a sudden severe headache and drooping of her left eyelid. Her left eye is deviated 'down and out' and the left pupil is dilated and unreactive to light. What is the most important next investigation?",
+  "opts": [
+   {
+    "t": "HbA1c",
+    "ok": false,
+    "why": "Diabetic microvascular palsy typically spares the pupil"
+   },
+   {
+    "t": "Acetylcholine receptor antibodies",
+    "ok": false,
+    "why": "Myasthenia never affects the pupil"
+   },
+   {
+    "t": "CT or MR angiography of the cerebral vessels",
+    "ok": true,
+    "why": "Painful pupil-involving III palsy suggests compression by a posterior communicating artery aneurysm"
+   },
+   {
+    "t": "Temporal artery biopsy",
+    "ok": false,
+    "why": "GCA rarely causes pupil-involving III palsy"
+   },
+   {
+    "t": "Orbital ultrasound",
+    "ok": false,
+    "why": "Does not image an intracranial aneurysm"
+   }
+  ],
+  "flip": "Pupil-involving third nerve palsy = compression (PComm aneurysm) until proven otherwise; pupil-sparing suggests microvascular (diabetes/hypertension).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Visual Field Defects",
+  "stem": "A 77-year-old man has a stroke affecting the right temporal lobe. Which visual field defect is most likely?",
+  "opts": [
+   {
+    "t": "Left inferior homonymous quadrantanopia",
+    "ok": false,
+    "why": "Right parietal lobe (superior optic radiation) lesion"
+   },
+   {
+    "t": "Left superior homonymous quadrantanopia",
+    "ok": true,
+    "why": "Temporal lobe lesions affect Meyer's loop (inferior optic radiation) causing contralateral superior quadrantanopia"
+   },
+   {
+    "t": "Bitemporal hemianopia",
+    "ok": false,
+    "why": "Optic chiasm lesion, e.g. pituitary tumour"
+   },
+   {
+    "t": "Right superior homonymous quadrantanopia",
+    "ok": false,
+    "why": "Wrong side: field defects are contralateral"
+   },
+   {
+    "t": "Left homonymous hemianopia with macular sparing",
+    "ok": false,
+    "why": "Occipital lobe/posterior cerebral artery lesion"
+   }
+  ],
+  "flip": "Temporal lobe -> contralateral superior quadrantanopia ('pie in the sky'); parietal -> inferior ('pie on the floor').",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Acute Limb Ischaemia",
+  "stem": "An 83-year-old woman with atrial fibrillation who stopped her anticoagulant 2 weeks ago develops sudden severe pain in her right leg. The leg is pale, cold and pulseless below the femoral artery. She has never had claudication, and pulses in the left leg are normal. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Thrombosis in situ on an atherosclerotic plaque",
+    "ok": false,
+    "why": "Usually preceded by claudication with reduced contralateral pulses and collateral development"
+   },
+   {
+    "t": "Arterial embolism",
+    "ok": true,
+    "why": "Sudden onset, AF as an embolic source, no prior claudication and normal contralateral pulses"
+   },
+   {
+    "t": "Deep vein thrombosis",
+    "ok": false,
+    "why": "Causes a swollen warm limb with preserved pulses"
+   },
+   {
+    "t": "Aortic dissection",
+    "ok": false,
+    "why": "Possible but usually with chest/back pain"
+   },
+   {
+    "t": "Popliteal artery aneurysm thrombosis",
+    "ok": false,
+    "why": "Would typically have a palpable aneurysm and is a less likely cause here"
+   }
+  ],
+  "flip": "Embolic limb ischaemia: abrupt onset, embolic source (AF), normal contralateral pulses, no claudication history.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Depression",
+  "stem": "An 82-year-old woman was started on citalopram 4 weeks ago for depression. She also takes amlodipine. She presents with confusion and unsteadiness. She is clinically euvolaemic. Na+ 119 mmol/L, serum osmolality 250 mOsm/kg, urine osmolality 480 mOsm/kg, urine Na+ 45 mmol/L. What is the most likely mechanism of her hyponatraemia?",
+  "opts": [
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Urine would be maximally dilute (low osmolality)"
+   },
+   {
+    "t": "Adrenal insufficiency",
+    "ok": false,
+    "why": "Possible but no features; drug precipitant much more likely"
+   },
+   {
+    "t": "SIADH induced by the SSRI",
+    "ok": true,
+    "why": "SSRIs cause SIADH, particularly in older people; euvolaemic hyponatraemia with inappropriately concentrated urine and high urine sodium"
+   },
+   {
+    "t": "Hypovolaemic sodium loss from vomiting",
+    "ok": false,
+    "why": "Clinically euvolaemic and urine Na high"
+   },
+   {
+    "t": "Cerebral salt wasting",
+    "ok": false,
+    "why": "Associated with intracranial pathology and hypovolaemia"
+   }
+  ],
+  "flip": "SSRIs cause SIADH/hyponatraemia, especially in the elderly and with diuretics; check sodium after starting.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Disseminated Intravascular Coagulation",
+  "stem": "A 76-year-old man with E. coli bacteraemia develops oozing from cannula sites. Which set of blood results is most consistent with disseminated intravascular coagulation?",
+  "opts": [
+   {
+    "t": "Platelets low, PT prolonged, fibrinogen low, D-dimer raised",
+    "ok": true,
+    "why": "Consumption of platelets and clotting factors with fibrinolysis"
+   },
+   {
+    "t": "Platelets low, PT normal, fibrinogen normal, D-dimer normal",
+    "ok": false,
+    "why": "Isolated thrombocytopenia (e.g. ITP)"
+   },
+   {
+    "t": "Platelets normal, PT prolonged, fibrinogen normal, D-dimer normal",
+    "ok": false,
+    "why": "Warfarin, vitamin K deficiency or liver disease"
+   },
+   {
+    "t": "Platelets normal, APTT prolonged, PT normal, fibrinogen normal",
+    "ok": false,
+    "why": "Heparin, haemophilia or lupus anticoagulant"
+   },
+   {
+    "t": "Platelets high, PT normal, fibrinogen high, D-dimer raised",
+    "ok": false,
+    "why": "Acute phase response"
+   }
+  ],
+  "flip": "DIC: low platelets, prolonged PT/APTT, low fibrinogen, raised D-dimer, schistocytes; treat the cause.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Tuberculosis",
+  "stem": "A 70-year-old man has been on treatment for pulmonary tuberculosis for 6 weeks. He reports blurred vision and difficulty distinguishing red from green. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Rifampicin",
+    "ok": false,
+    "why": "Orange secretions, hepatitis, enzyme induction"
+   },
+   {
+    "t": "Isoniazid",
+    "ok": false,
+    "why": "Peripheral neuropathy, hepatitis"
+   },
+   {
+    "t": "Pyrazinamide",
+    "ok": false,
+    "why": "Hepatotoxicity, hyperuricaemia/gout"
+   },
+   {
+    "t": "Ethambutol",
+    "ok": true,
+    "why": "Causes optic neuritis with reduced acuity and red-green colour blindness; check vision before starting"
+   },
+   {
+    "t": "Pyridoxine",
+    "ok": false,
+    "why": "Given to prevent isoniazid neuropathy"
+   }
+  ],
+  "flip": "Ethambutol -> optic neuritis (red-green colour vision lost first); check acuity at baseline.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Subarachnoid Haemorrhage",
+  "stem": "A 66-year-old woman presents with a sudden 'worst ever' occipital headache that began 14 hours ago. Neurological examination is normal. Non-contrast CT head performed on arrival is normal. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "MRI brain with gadolinium",
+    "ok": false,
+    "why": "Not the standard next step to exclude SAH"
+   },
+   {
+    "t": "Lumbar puncture for xanthochromia",
+    "ok": true,
+    "why": "CT sensitivity falls after 6 hours; LP at least 12 hours after onset looking for xanthochromia (bilirubin)"
+   },
+   {
+    "t": "Repeat CT head in 24 hours",
+    "ok": false,
+    "why": "Sensitivity declines further with time"
+   },
+   {
+    "t": "EEG",
+    "ok": false,
+    "why": "Not useful"
+   },
+   {
+    "t": "Discharge with analgesia",
+    "ok": false,
+    "why": "SAH has not been excluded"
+   }
+  ],
+  "flip": "Suspected SAH: CT first; if negative and >6 h, LP >=12 h after onset for xanthochromia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Delirium",
+  "stem": "An 86-year-old man with moderate Alzheimer's disease is admitted with a urinary tract infection. Which of his regular medications is most likely to be contributing to his new confusion?",
+  "opts": [
+   {
+    "t": "Amlodipine",
+    "ok": false,
+    "why": "Low anticholinergic burden"
+   },
+   {
+    "t": "Oxybutynin",
+    "ok": true,
+    "why": "Antimuscarinic drug that crosses the blood-brain barrier; high anticholinergic burden precipitates delirium in older people"
+   },
+   {
+    "t": "Paracetamol",
+    "ok": false,
+    "why": "Not deliriogenic at normal doses"
+   },
+   {
+    "t": "Levothyroxine",
+    "ok": false,
+    "why": "Not deliriogenic when euthyroid"
+   },
+   {
+    "t": "Atorvastatin",
+    "ok": false,
+    "why": "Not a recognised cause of delirium"
+   }
+  ],
+  "flip": "Review anticholinergic burden (oxybutynin, amitriptyline, chlorphenamine) in delirium; prefer mirabegron in older people with OAB.",
+  "check": false
+ }
+]

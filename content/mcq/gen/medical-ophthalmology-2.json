@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Strabismus",
+  "stem": "A 4-year-old boy is noticed by his nursery teacher to have a right eye that turns inwards. Orthoptic assessment confirms a right convergent squint with hypermetropia, and best-corrected visual acuity is 6/24 in the right eye and 6/6 in the left despite 3 months of wearing prescribed glasses. There is no ocular pathology on dilated examination. What is the most appropriate next step to improve vision in the right eye?",
+  "opts": [
+   {
+    "t": "Immediate squint surgery on the right medial rectus",
+    "ok": false,
+    "why": "Surgery may align the eyes cosmetically but does not treat amblyopia; amblyopia therapy comes first."
+   },
+   {
+    "t": "Patching (occlusion) of the left eye for part of each day",
+    "ok": true,
+    "why": "Amblyopia persisting after refractive correction is treated by occluding the good (dominant) eye to force use of the amblyopic eye during the plastic period."
+   },
+   {
+    "t": "Patching of the right eye",
+    "ok": false,
+    "why": "Occluding the amblyopic eye would worsen the amblyopia."
+   },
+   {
+    "t": "Botulinum toxin injection into the left lateral rectus",
+    "ok": false,
+    "why": "This is the wrong muscle and eye and does not treat amblyopia."
+   },
+   {
+    "t": "Review in 2 years when the visual system has matured",
+    "ok": false,
+    "why": "Delay risks permanent amblyopia; treatment is most effective in early childhood."
+   }
+  ],
+  "flip": "Amblyopia: correct refractive error first, then occlude the dominant (good) eye (or atropine penalisation); treat early, before ~7-8 years.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Cranial Nerve Palsy",
+  "stem": "A 46-year-old man has had vertical double vision since a head injury in a cycling accident 2 weeks ago. The diplopia is worst when reading and walking downstairs. He holds his head tilted towards his left shoulder. On examination the right eye is slightly higher than the left in primary gaze, and the vertical separation increases on looking down and to the left. Which nerve is most likely to be damaged?",
+  "opts": [
+   {
+    "t": "Left abducens nerve",
+    "ok": false,
+    "why": "VI palsy produces horizontal, not vertical, diplopia."
+   },
+   {
+    "t": "Right trochlear nerve",
+    "ok": true,
+    "why": "Superior oblique weakness: vertical diplopia worst on depression in adduction (reading, stairs), affected eye hypertropic, head tilted away from the lesion; head trauma is the commonest cause."
+   },
+   {
+    "t": "Right oculomotor nerve",
+    "ok": false,
+    "why": "III palsy causes ptosis, a 'down and out' eye and often a dilated pupil."
+   },
+   {
+    "t": "Right abducens nerve",
+    "ok": false,
+    "why": "VI palsy causes horizontal diplopia worse on looking to the affected side."
+   },
+   {
+    "t": "Left trochlear nerve",
+    "ok": false,
+    "why": "A left IV palsy gives left hypertropia, worse looking down and right, with a head tilt to the right."
+   }
+  ],
+  "flip": "IV palsy: vertical diplopia on stairs/reading, ipsilateral hypertropia, head tilt to the opposite side; trauma is the commonest cause.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Horner Syndrome",
+  "stem": "A 61-year-old man who has smoked 40 pack-years has had 3 months of right shoulder pain radiating down the inner arm. His wife has noticed that his right eyelid droops. Examination shows right ptosis and miosis, with reduced sweating over the right side of the face only, and wasting of the small muscles of the right hand. Which investigation is most likely to reveal the cause?",
+  "opts": [
+   {
+    "t": "CT angiography of the carotid arteries",
+    "ok": false,
+    "why": "Carotid dissection causes a postganglionic Horner without anhidrosis and with neck pain/headache, not hand wasting."
+   },
+   {
+    "t": "MRI of the cavernous sinus",
+    "ok": false,
+    "why": "Cavernous sinus lesions give a postganglionic Horner plus ocular motor palsies, with no anhidrosis."
+   },
+   {
+    "t": "MRI of the brain with diffusion-weighted imaging",
+    "ok": false,
+    "why": "Central (first-order) lesions such as lateral medullary infarct cause anhidrosis of face, arm and trunk with other brainstem signs."
+   },
+   {
+    "t": "Nerve conduction studies of the right ulnar nerve",
+    "ok": false,
+    "why": "Ulnar neuropathy would not cause ptosis, miosis or anhidrosis."
+   },
+   {
+    "t": "CT of the chest including the lung apices",
+    "ok": true,
+    "why": "Preganglionic (facial anhidrosis) Horner with T1 root involvement in a smoker suggests a Pancoast tumour at the lung apex."
+   }
+  ],
+  "flip": "Horner localisation by anhidrosis: face+arm+trunk = central; face only = preganglionic (Pancoast, neck surgery); none = postganglionic (carotid dissection, cavernous sinus, cluster headache).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Lens Dislocation (Ectopia Lentis)",
+  "stem": "A 19-year-old man with mild learning difficulties is referred with blurred vision and bilateral lens subluxation on slit-lamp examination. He is tall with long limbs, has a pectus excavatum and fair hair, and had an unprovoked deep vein thrombosis a year ago. Echocardiography shows no aortic root dilatation. Which investigation is most likely to confirm the underlying diagnosis?",
+  "opts": [
+   {
+    "t": "Serum angiotensin-converting enzyme",
+    "ok": false,
+    "why": "Used in sarcoidosis, not a cause of ectopia lentis."
+   },
+   {
+    "t": "FBN1 gene sequencing",
+    "ok": false,
+    "why": "Marfan syndrome does not cause learning difficulty or thrombosis, and the aortic root is normal."
+   },
+   {
+    "t": "Urinary copper excretion",
+    "ok": false,
+    "why": "This is for Wilson disease, which gives Kayser-Fleischer rings, not lens dislocation."
+   },
+   {
+    "t": "Thrombophilia screen for factor V Leiden",
+    "ok": false,
+    "why": "Would not explain the skeletal features, learning difficulty and lens subluxation."
+   },
+   {
+    "t": "Plasma total homocysteine",
+    "ok": true,
+    "why": "Marfanoid habitus with learning difficulty and thrombosis suggests homocystinuria (cystathionine beta-synthase deficiency); plasma homocysteine is markedly raised."
+   }
+  ],
+  "flip": "Homocystinuria: marfanoid + learning difficulty + thrombosis + (usually inferonasal) lens dislocation; check plasma homocysteine; treat with pyridoxine, B12/folate, diet.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 72-year-old man had a right ischaemic central retinal vein occlusion 3 months ago, for which he did not attend follow-up. He now presents with a painful red right eye and very poor vision. Intraocular pressure is 52 mmHg on the right (10-21) and 15 mmHg on the left. Slit-lamp examination shows fine irregular new vessels on the surface of the iris and in the drainage angle, which is open on gonioscopy. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Anterior uveitis with secondary ocular hypertension",
+    "ok": false,
+    "why": "Uveitis shows cells and flare and keratic precipitates rather than iris neovascularisation."
+   },
+   {
+    "t": "Neovascular glaucoma",
+    "ok": true,
+    "why": "Retinal ischaemia (ischaemic CRVO, diabetic retinopathy) drives VEGF-mediated iris and angle new vessels that block outflow, typically ~3 months after CRVO ('100-day glaucoma')."
+   },
+   {
+    "t": "Primary open-angle glaucoma",
+    "ok": false,
+    "why": "POAG is painless and chronic, with no iris new vessels."
+   },
+   {
+    "t": "Acute primary angle-closure glaucoma",
+    "ok": false,
+    "why": "Primary angle closure occurs in hypermetropes with shallow angles and no rubeosis."
+   },
+   {
+    "t": "Steroid-induced glaucoma",
+    "ok": false,
+    "why": "There is no history of corticosteroid use, and rubeosis is not a feature."
+   }
+  ],
+  "flip": "Neovascular glaucoma: rubeosis iridis after ischaemic CRVO or proliferative diabetic retinopathy; treat with anti-VEGF, panretinal photocoagulation and IOP lowering.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Corneal Ulcers and Keratitis",
+  "stem": "A 52-year-old farmer was scratched in the left eye by a plant stem 10 days ago. Over the past week the eye has become increasingly painful and red with reduced vision. Slit-lamp examination shows a greyish-white corneal infiltrate with feathery margins, several small satellite lesions and a layered hypopyon. Which is the most likely causative organism?",
+  "opts": [
+   {
+    "t": "Pseudomonas aeruginosa",
+    "ok": false,
+    "why": "Pseudomonas typically causes rapidly progressive keratitis in contact lens wearers, without satellite lesions."
+   },
+   {
+    "t": "Herpes simplex virus type 1",
+    "ok": false,
+    "why": "HSV gives a dendritic epithelial ulcer, often after a cold sore."
+   },
+   {
+    "t": "Acanthamoeba species",
+    "ok": false,
+    "why": "Acanthamoeba is linked to contact lenses and tap or swimming water, with severe pain and a ring infiltrate."
+   },
+   {
+    "t": "Fusarium species",
+    "ok": true,
+    "why": "Fungal keratitis follows trauma with vegetable matter: slower onset, feathery-edged infiltrate, satellite lesions and hypopyon."
+   },
+   {
+    "t": "Chlamydia trachomatis",
+    "ok": false,
+    "why": "Causes follicular conjunctivitis and trachoma scarring, not an acute suppurative ulcer."
+   }
+  ],
+  "flip": "Fungal keratitis (Fusarium, Aspergillus, Candida): plant trauma, feathery infiltrate, satellite lesions, hypopyon; avoid steroids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Episcleritis and Scleritis",
+  "stem": "A 34-year-old woman notices a red patch on the white of her right eye on waking. The eye feels mildly gritty but not painful, vision is normal, and she has no photophobia. There is a localised sectoral area of redness on the temporal side. The vessels move when pressed with a cotton bud, and the redness disappears 10 minutes after instilling 10% phenylephrine drops. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Topical aciclovir",
+    "ok": false,
+    "why": "There is no dendritic ulcer to suggest herpes simplex keratitis."
+   },
+   {
+    "t": "Reassurance with lubricating eye drops and oral NSAID if needed",
+    "ok": true,
+    "why": "Blanching with phenylephrine and mobile vessels indicate episcleritis, which is benign and self-limiting."
+   },
+   {
+    "t": "Topical chloramphenicol",
+    "ok": false,
+    "why": "There is no discharge suggesting bacterial conjunctivitis."
+   },
+   {
+    "t": "Topical prednisolone and cyclopentolate",
+    "ok": false,
+    "why": "This is treatment for anterior uveitis, which causes pain, photophobia and limbal injection."
+   },
+   {
+    "t": "Same-day ophthalmology referral for systemic immunosuppression",
+    "ok": false,
+    "why": "This is required for scleritis, which is painful and does not blanch with phenylephrine."
+   }
+  ],
+  "flip": "Episclera vs sclera: episcleritis is painless or mildly gritty, vessels mobile and blanch with phenylephrine; scleritis is severely painful, non-blanching, needs urgent referral.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 68-year-old woman with primary open-angle glaucoma is started on dorzolamide eye drops in addition to latanoprost. By which mechanism does dorzolamide lower intraocular pressure?",
+  "opts": [
+   {
+    "t": "Stimulates presynaptic alpha-2 adrenoceptors",
+    "ok": false,
+    "why": "This is the mechanism of brimonidine and apraclonidine."
+   },
+   {
+    "t": "Inhibits carbonic anhydrase in the ciliary epithelium, reducing aqueous humour production",
+    "ok": true,
+    "why": "Dorzolamide and brinzolamide (topical) and acetazolamide (systemic) reduce bicarbonate-dependent aqueous secretion."
+   },
+   {
+    "t": "Increases uveoscleral outflow of aqueous humour",
+    "ok": false,
+    "why": "This is the mechanism of prostaglandin analogues such as latanoprost."
+   },
+   {
+    "t": "Contracts the ciliary muscle to open the trabecular meshwork",
+    "ok": false,
+    "why": "This is the mechanism of pilocarpine, a muscarinic agonist."
+   },
+   {
+    "t": "Blocks beta-adrenoceptors on the ciliary body",
+    "ok": false,
+    "why": "This is how timolol reduces aqueous production."
+   }
+  ],
+  "flip": "IOP drugs: prostaglandin analogues increase uveoscleral outflow; beta-blockers, carbonic anhydrase inhibitors and alpha-2 agonists reduce production; pilocarpine increases trabecular outflow.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinal Detachment",
+  "stem": "A 67-year-old woman has had flashing lights in the temporal field of her left eye and a new large floater 'like a cobweb' for 1 day. She has no shadow or curtain in her vision. Visual acuity is 6/6 in both eyes and confrontation visual fields are full. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Ophthalmology assessment with dilated fundoscopy within 24 hours",
+    "ok": true,
+    "why": "Acute posterior vitreous detachment is common with age, but around 1 in 10 has a retinal tear; urgent dilated examination is needed to exclude one."
+   },
+   {
+    "t": "Urgent CT head for occipital lobe ischaemia",
+    "ok": false,
+    "why": "Floaters with photopsia point to the vitreoretinal interface, not the visual cortex."
+   },
+   {
+    "t": "Routine optometry review within 4 weeks",
+    "ok": false,
+    "why": "Too slow: an untreated tear can progress to rhegmatogenous detachment."
+   },
+   {
+    "t": "Reassure that this is age-related vitreous change, with no further assessment",
+    "ok": false,
+    "why": "PVD cannot be distinguished from a retinal tear without dilated examination."
+   },
+   {
+    "t": "Start aspirin and refer to the TIA clinic",
+    "ok": false,
+    "why": "Amaurosis fugax is transient monocular loss of vision, not flashes and floaters."
+   }
+  ],
+  "flip": "New flashes and floaters = posterior vitreous detachment until proven otherwise; needs dilated fundoscopy within 24 h to exclude a retinal tear; curtain = same-day.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Iritis",
+  "stem": "A 38-year-old woman with recurrent anterior uveitis has used topical prednisolone acetate 1% four times daily for 6 weeks. At review the inflammation is settling, but intraocular pressure is 34 mmHg in the treated eye (10-21) and 16 mmHg in the other eye. The drainage angle is open. What is the main mechanism of the raised pressure?",
+  "opts": [
+   {
+    "t": "Pupillary block causing angle closure",
+    "ok": false,
+    "why": "The angle is open; pupillary block would give closed-angle glaucoma."
+   },
+   {
+    "t": "Lens-induced (phacomorphic) angle closure",
+    "ok": false,
+    "why": "This needs an intumescent cataract and a narrow angle."
+   },
+   {
+    "t": "Neovascularisation of the drainage angle",
+    "ok": false,
+    "why": "Neovascular glaucoma follows retinal ischaemia, not topical steroid use."
+   },
+   {
+    "t": "Corticosteroid-induced increase in resistance to aqueous outflow through the trabecular meshwork",
+    "ok": true,
+    "why": "Steroid response: corticosteroids alter trabecular meshwork cells and extracellular matrix, reducing outflow; IOP must be monitored during treatment."
+   },
+   {
+    "t": "Increased aqueous production by the ciliary body",
+    "ok": false,
+    "why": "Steroids raise IOP by impairing outflow, not by increasing secretion."
+   }
+  ],
+  "flip": "Topical (and systemic) steroids can cause raised IOP via reduced trabecular outflow, plus posterior subcapsular cataract; monitor IOP during uveitis treatment.",
+  "check": false
+ }
+]

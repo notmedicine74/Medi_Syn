@@ -2,5 +2,9 @@
   "finalprof-qa": {
     "title": "Final Prof Q&A",
     "section": "final"
+  },
+  "mrcp1-gen": {
+    "title": "MRCP Part 1 practice (AI-written)",
+    "section": "mrcp1"
   }
 }

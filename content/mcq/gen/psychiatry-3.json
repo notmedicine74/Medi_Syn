@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-psychiatry-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Obsessive Compulsive Disorder",
+  "stem": "A 31-year-old man has had intrusive thoughts about contamination and spends 4 hours a day hand-washing for 2 years. He has severe functional impairment (Y-BOCS 30). He is willing to try both psychological and drug treatment. What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Clomipramine alone",
+    "ok": false,
+    "why": "Clomipramine is an alternative if SSRIs are ineffective or not tolerated, not first line."
+   },
+   {
+    "t": "Diazepam",
+    "ok": false,
+    "why": "Benzodiazepines have no role in OCD treatment."
+   },
+   {
+    "t": "Risperidone alone",
+    "ok": false,
+    "why": "Antipsychotics are only augmentation for treatment-resistant OCD."
+   },
+   {
+    "t": "An SSRI combined with CBT including exposure and response prevention",
+    "ok": true,
+    "why": "Correct: NICE recommends SSRI plus CBT (ERP) for severe functional impairment."
+   },
+   {
+    "t": "Guided self-help alone",
+    "ok": false,
+    "why": "Low-intensity therapy is for mild impairment only."
+   }
+  ],
+  "flip": "OCD: mild = low-intensity CBT/ERP; moderate = SSRI or more intensive CBT (ERP); severe = SSRI + CBT (ERP).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Generalised Anxiety Disorder",
+  "stem": "A 42-year-old woman has generalised anxiety disorder. Her symptoms have persisted despite guided self-help and a course of high-intensity CBT, and she would now like medication. She has no other medical history. According to NICE, which drug is most appropriate first line?",
+  "opts": [
+   {
+    "t": "Sertraline",
+    "ok": true,
+    "why": "Correct: NICE recommends sertraline as the first-line drug for GAD (cost-effective SSRI)."
+   },
+   {
+    "t": "Pregabalin",
+    "ok": false,
+    "why": "Considered if SSRIs and SNRIs are not tolerated."
+   },
+   {
+    "t": "Quetiapine",
+    "ok": false,
+    "why": "Antipsychotics should not be offered for GAD in primary care."
+   },
+   {
+    "t": "Diazepam",
+    "ok": false,
+    "why": "Benzodiazepines should not be offered except short-term during crises."
+   },
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "Not recommended as a treatment for GAD."
+   }
+  ],
+  "flip": "GAD stepped care: education/monitoring -> low-intensity intervention -> CBT/applied relaxation or drug (sertraline first, then another SSRI/SNRI, then pregabalin).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Attention Deficit Hyperactivity Disorder",
+  "stem": "A 9-year-old boy with ADHD is started on methylphenidate. Which monitoring is most important to perform regularly during treatment?",
+  "opts": [
+   {
+    "t": "Height, weight, pulse and blood pressure",
+    "ok": true,
+    "why": "Correct: stimulants can suppress appetite and growth and raise heart rate and blood pressure."
+   },
+   {
+    "t": "Full blood count and liver function tests",
+    "ok": false,
+    "why": "Routine blood monitoring is not required for methylphenidate."
+   },
+   {
+    "t": "Electroencephalogram",
+    "ok": false,
+    "why": "Not required for stimulant monitoring."
+   },
+   {
+    "t": "Thyroid function tests",
+    "ok": false,
+    "why": "Not routinely required."
+   },
+   {
+    "t": "Serum drug levels",
+    "ok": false,
+    "why": "Therapeutic drug monitoring is not used."
+   }
+  ],
+  "flip": "Stimulants for ADHD: baseline and regular height, weight (plotted on centile chart), pulse and BP; ECG only if cardiac history or risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Alcohol Misuse and Dependence",
+  "stem": "A 50-year-old man was admitted for elective surgery 3 days ago. He is now agitated, sweating and tremulous, picking at the air and believes insects are on the walls. Temperature 38.1 C, HR 124/min, BP 162/98 mmHg. He drinks 1 bottle of vodka daily. What is the most appropriate first-line drug treatment?",
+  "opts": [
+   {
+    "t": "IV haloperidol alone",
+    "ok": false,
+    "why": "Antipsychotics may be adjunctive but lower the seizure threshold and are not first line."
+   },
+   {
+    "t": "Disulfiram",
+    "ok": false,
+    "why": "Aversive agent; dangerous in active withdrawal."
+   },
+   {
+    "t": "Oral lorazepam (or chlordiazepoxide) in titrated doses",
+    "ok": true,
+    "why": "Correct: delirium tremens is treated with benzodiazepines; NICE suggests oral lorazepam first line, parenteral if refused or symptoms persist."
+   },
+   {
+    "t": "Naltrexone",
+    "ok": false,
+    "why": "Relapse prevention, not withdrawal treatment."
+   },
+   {
+    "t": "Acamprosate",
+    "ok": false,
+    "why": "Used to maintain abstinence, not to treat withdrawal."
+   }
+  ],
+  "flip": "Delirium tremens peaks at 48-72 h after the last drink: benzodiazepines first line, plus parenteral thiamine (Pabrinex).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Schizophrenia",
+  "stem": "A 24-year-old man with schizophrenia has had persistent hallucinations despite adequate trials of olanzapine and then risperidone, each at therapeutic dose for 8 weeks with good adherence. What is the most appropriate next drug?",
+  "opts": [
+   {
+    "t": "Lithium",
+    "ok": false,
+    "why": "Not a treatment for schizophrenia monotherapy."
+   },
+   {
+    "t": "Sodium valproate",
+    "ok": false,
+    "why": "Not recommended for treatment-resistant schizophrenia."
+   },
+   {
+    "t": "Aripiprazole",
+    "ok": false,
+    "why": "A third standard antipsychotic is not the recommended next step."
+   },
+   {
+    "t": "Clozapine",
+    "ok": true,
+    "why": "Correct: NICE recommends clozapine after failure of at least two antipsychotics (one non-clozapine second-generation)."
+   },
+   {
+    "t": "Haloperidol depot",
+    "ok": false,
+    "why": "Depots help adherence problems; adherence was good here."
+   }
+  ],
+  "flip": "Treatment-resistant schizophrenia = failure of 2 antipsychotics: clozapine (FBC monitoring for agranulocytosis; also myocarditis, constipation, hypersalivation, seizures).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Schizophrenia",
+  "stem": "A 33-year-old woman started clozapine 3 weeks ago. She presents with chest pain, breathlessness and fever. HR 128/min. Troponin is raised and CRP 85 mg/L. ECG shows sinus tachycardia with widespread T-wave changes. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Clozapine-induced myocarditis",
+    "ok": true,
+    "why": "Correct: myocarditis typically occurs in the first 2 months of clozapine; stop clozapine and seek cardiology input."
+   },
+   {
+    "t": "Agranulocytosis with sepsis",
+    "ok": false,
+    "why": "Does not explain raised troponin and ECG changes as well; check FBC though."
+   },
+   {
+    "t": "Neuroleptic malignant syndrome",
+    "ok": false,
+    "why": "Would feature rigidity, raised CK and altered consciousness."
+   },
+   {
+    "t": "Pulmonary embolism",
+    "ok": false,
+    "why": "Less likely; the timing after clozapine and raised troponin with CRP suggest myocarditis."
+   },
+   {
+    "t": "Serotonin syndrome",
+    "ok": false,
+    "why": "Clozapine is not serotonergic in this way and there is no clonus."
+   }
+  ],
+  "flip": "Clozapine myocarditis: usually within first 8 weeks; tachycardia, fever, chest pain, raised troponin/CRP: stop clozapine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Bipolar Disorder",
+  "stem": "A 29-year-old woman with bipolar disorder well controlled on lithium is planning a pregnancy. Which fetal abnormality is classically associated with first-trimester lithium exposure?",
+  "opts": [
+   {
+    "t": "Nasal hypoplasia and stippled epiphyses",
+    "ok": false,
+    "why": "Associated with warfarin embryopathy."
+   },
+   {
+    "t": "Neural tube defects",
+    "ok": false,
+    "why": "Associated with valproate and carbamazepine."
+   },
+   {
+    "t": "Phocomelia",
+    "ok": false,
+    "why": "Associated with thalidomide."
+   },
+   {
+    "t": "Ebstein's anomaly",
+    "ok": true,
+    "why": "Correct: lithium is associated with Ebstein's anomaly (apical displacement of the tricuspid valve)."
+   },
+   {
+    "t": "Cleft lip and palate",
+    "ok": false,
+    "why": "More associated with phenytoin and other antiepileptics."
+   }
+  ],
+  "flip": "Lithium in pregnancy: Ebstein's anomaly (absolute risk small); valproate: neural tube defects and neurodevelopmental harm.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Bipolar Disorder",
+  "stem": "A 35-year-old man reports 5 days of elevated mood, reduced need for sleep and increased talkativeness. He continues to work, with only mild impairment, and has no hallucinations or delusions. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Schizoaffective disorder",
+    "ok": false,
+    "why": "Requires psychotic symptoms with mood symptoms."
+   },
+   {
+    "t": "Generalised anxiety disorder",
+    "ok": false,
+    "why": "Does not cause elevated mood or reduced need for sleep."
+   },
+   {
+    "t": "Hypomania",
+    "ok": true,
+    "why": "Correct: elevated mood lasting at least 4 days without psychosis or marked functional impairment."
+   },
+   {
+    "t": "Cyclothymia",
+    "ok": false,
+    "why": "Chronic (>=2 years) fluctuating mild mood symptoms."
+   },
+   {
+    "t": "Mania",
+    "ok": false,
+    "why": "Mania lasts at least 7 days with marked impairment and may include psychosis."
+   }
+  ],
+  "flip": "Hypomania: >=4 days, no psychosis, less impairment; mania: >=7 days, severe impairment +/- psychosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychiatric Prescribing",
+  "stem": "A 68-year-old man with depression is started on sertraline. He also takes naproxen for osteoarthritis. What is the most appropriate additional action?",
+  "opts": [
+   {
+    "t": "Add aspirin for cardioprotection",
+    "ok": false,
+    "why": "Would further increase bleeding risk."
+   },
+   {
+    "t": "Add warfarin to reduce clot risk",
+    "ok": false,
+    "why": "Inappropriate and would increase bleeding risk."
+   },
+   {
+    "t": "Check serum sertraline levels",
+    "ok": false,
+    "why": "Not clinically used."
+   },
+   {
+    "t": "Co-prescribe a proton pump inhibitor",
+    "ok": true,
+    "why": "Correct: SSRIs plus NSAIDs markedly increase GI bleeding risk; NICE advises gastroprotection or avoiding the NSAID."
+   },
+   {
+    "t": "Switch sertraline to fluoxetine",
+    "ok": false,
+    "why": "Fluoxetine carries the same bleeding risk."
+   }
+  ],
+  "flip": "SSRI + NSAID (or anticoagulant/antiplatelet) increases GI bleeding: avoid or add PPI; SSRIs also cause hyponatraemia in older adults.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Tourette Syndrome",
+  "stem": "A 12-year-old boy has had multiple motor tics and a vocal tic for 18 months, causing distress at school. Psychoeducation has been given. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Habit reversal training (comprehensive behavioural intervention for tics)",
+    "ok": true,
+    "why": "Correct: behavioural therapy (HRT/CBIT or ERP) is first line for troublesome tics."
+   },
+   {
+    "t": "Deep brain stimulation",
+    "ok": false,
+    "why": "Reserved for severe refractory adult cases."
+   },
+   {
+    "t": "Haloperidol",
+    "ok": false,
+    "why": "Effective but reserved for severe cases due to adverse effects."
+   },
+   {
+    "t": "Methylphenidate",
+    "ok": false,
+    "why": "Treats comorbid ADHD, not tics."
+   },
+   {
+    "t": "Sodium valproate",
+    "ok": false,
+    "why": "Not a recommended treatment for tics."
+   }
+  ],
+  "flip": "Tourette's: motor + vocal tics >1 year, onset <18 y; associated with ADHD and OCD; first line is behavioural therapy (HRT/CBIT); drugs (aripiprazole, clonidine, risperidone) if severe.",
+  "check": false
+ }
+]

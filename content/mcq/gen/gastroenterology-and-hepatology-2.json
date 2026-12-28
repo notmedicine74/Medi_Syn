@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Barrett's Oesophagus",
+  "stem": "A 63-year-old man with long-standing reflux has a 5 cm segment of Barrett's oesophagus. Surveillance biopsies show high-grade dysplasia, confirmed by two independent GI pathologists. Repeat high-definition endoscopy shows flat mucosa with no visible nodule or ulcer. CT shows no lymphadenopathy. He takes omeprazole 20 mg twice daily. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Elective oesophagectomy",
+    "ok": false,
+    "why": "Oesophagectomy has far higher morbidity and is reserved for invasive disease or failed endoscopic therapy."
+   },
+   {
+    "t": "Laparoscopic Nissen fundoplication",
+    "ok": false,
+    "why": "Anti-reflux surgery does not cause regression of dysplasia."
+   },
+   {
+    "t": "Increase omeprazole to 40 mg twice daily and re-scope in 6 months",
+    "ok": false,
+    "why": "PPI controls reflux but does not treat established high-grade dysplasia."
+   },
+   {
+    "t": "Endoscopic radiofrequency ablation",
+    "ok": true,
+    "why": "Confirmed flat high-grade dysplasia is treated endoscopically (ablation, with EMR for any visible lesion) after MDT review, plus ongoing acid suppression."
+   },
+   {
+    "t": "Repeat endoscopy with biopsies in 3 years",
+    "ok": false,
+    "why": "That is the surveillance interval for non-dysplastic Barrett's, not confirmed high-grade dysplasia."
+   }
+  ],
+  "flip": "Confirmed high-grade dysplasia in Barrett's: MDT, endoscopic resection of visible lesions plus radiofrequency ablation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Bowel Ischaemia",
+  "stem": "A 78-year-old woman with atrial fibrillation, not anticoagulated, presents with sudden severe central abdominal pain for 6 hours. She is distressed, but her abdomen is soft with only mild tenderness. Pulse 118/min irregular, BP 104/66 mmHg. WCC 19 x10^9/L, venous lactate 5.8 mmol/L (<2.0), bicarbonate 16 mmol/L. Abdominal radiograph is unremarkable. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Serum amylase and observation",
+    "ok": false,
+    "why": "Amylase may be mildly raised but is non-specific; delay increases bowel infarction and mortality."
+   },
+   {
+    "t": "Abdominal ultrasound",
+    "ok": false,
+    "why": "Ultrasound is limited by bowel gas and cannot reliably assess mesenteric vessel occlusion."
+   },
+   {
+    "t": "Erect chest radiograph",
+    "ok": false,
+    "why": "Detects free air from perforation but does not diagnose mesenteric ischaemia."
+   },
+   {
+    "t": "Colonoscopy",
+    "ok": false,
+    "why": "Colonoscopy is for suspected colonic (ischaemic colitis) disease and risks perforation; it does not image the superior mesenteric artery."
+   },
+   {
+    "t": "CT mesenteric angiography",
+    "ok": true,
+    "why": "Pain out of proportion to signs with AF and raised lactate suggests acute mesenteric ischaemia; CT angiography confirms it and separates embolic, thrombotic, non-occlusive and venous causes."
+   }
+  ],
+  "flip": "Acute mesenteric ischaemia: pain out of proportion to signs, AF, high lactate; CT angiography is the key investigation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Chronic Pancreatitis",
+  "stem": "A 49-year-old man with a 20-year history of heavy alcohol use has had recurrent epigastric pain radiating to the back. He now reports pale, bulky, offensive stools that are hard to flush, and has lost 6 kg. Abdominal CT shows pancreatic calcification and a dilated pancreatic duct. HbA1c is 52 mmol/mol. Which test best assesses the cause of his stool change?",
+  "opts": [
+   {
+    "t": "Faecal elastase",
+    "ok": true,
+    "why": "Low faecal elastase confirms pancreatic exocrine insufficiency causing steatorrhoea in chronic pancreatitis."
+   },
+   {
+    "t": "Serum lipase",
+    "ok": false,
+    "why": "Lipase is often normal in chronic pancreatitis and does not measure exocrine reserve."
+   },
+   {
+    "t": "Faecal calprotectin",
+    "ok": false,
+    "why": "Calprotectin indicates intestinal inflammation (eg IBD), not pancreatic insufficiency."
+   },
+   {
+    "t": "Lactulose hydrogen breath test",
+    "ok": false,
+    "why": "Breath testing is used for bacterial overgrowth and lactose intolerance."
+   },
+   {
+    "t": "Tissue transglutaminase IgA",
+    "ok": false,
+    "why": "Coeliac serology tests for mucosal malabsorption, which is much less likely given the CT findings."
+   }
+  ],
+  "flip": "Steatorrhoea in chronic pancreatitis = exocrine insufficiency: confirm with faecal elastase, treat with pancreatic enzyme replacement.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Crohn's Disease",
+  "stem": "A 26-year-old woman with ileocaecal Crohn's disease has had two flares needing oral prednisolone in the last 9 months. Her gastroenterologist plans azathioprine to maintain remission. FBC, renal and liver function are normal. Which test must be checked before azathioprine is started?",
+  "opts": [
+   {
+    "t": "Thiopurine methyltransferase (TPMT) activity",
+    "ok": true,
+    "why": "Low or absent TPMT activity leads to accumulation of thioguanine nucleotides and severe myelosuppression; check it before starting thiopurines."
+   },
+   {
+    "t": "HLA-B*5701",
+    "ok": false,
+    "why": "HLA-B*5701 predicts abacavir hypersensitivity."
+   },
+   {
+    "t": "Glucose-6-phosphate dehydrogenase activity",
+    "ok": false,
+    "why": "G6PD deficiency matters for oxidant drugs such as dapsone, primaquine and rasburicase, not azathioprine."
+   },
+   {
+    "t": "Serum xanthine oxidase level",
+    "ok": false,
+    "why": "Xanthine oxidase interaction (with allopurinol) matters, but serum levels are not measured before treatment."
+   },
+   {
+    "t": "Dihydropyrimidine dehydrogenase (DPD) activity",
+    "ok": false,
+    "why": "DPD deficiency predicts fluorouracil and capecitabine toxicity."
+   }
+  ],
+  "flip": "Check TPMT activity before azathioprine or mercaptopurine; low TPMT means a risk of severe bone marrow suppression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Familial Adenomatous Polyposis",
+  "stem": "A 19-year-old man has colonoscopy because of rectal bleeding and is found to have several hundred adenomatous polyps throughout the colon. His mother died of colorectal cancer aged 41. Fundoscopy shows congenital hypertrophy of the retinal pigment epithelium. A germline mutation affecting which pathway is most likely responsible?",
+  "opts": [
+   {
+    "t": "SMAD4 loss causing juvenile polyposis",
+    "ok": false,
+    "why": "Juvenile polyposis causes hamartomatous, not adenomatous, polyps."
+   },
+   {
+    "t": "Loss of APC, causing unregulated Wnt/beta-catenin signalling",
+    "ok": true,
+    "why": "FAP is autosomal dominant APC (5q21) tumour suppressor loss; beta-catenin is not degraded, driving proliferation."
+   },
+   {
+    "t": "Biallelic MUTYH mutation impairing base-excision repair",
+    "ok": false,
+    "why": "MAP gives attenuated polyposis with autosomal recessive inheritance; the dominant family history and hundreds of polyps fit APC."
+   },
+   {
+    "t": "STK11 loss causing hamartomatous polyps",
+    "ok": false,
+    "why": "STK11 mutation causes Peutz-Jeghers syndrome, with hamartomas and mucocutaneous pigmentation."
+   },
+   {
+    "t": "Mismatch repair gene (MLH1/MSH2) loss causing microsatellite instability",
+    "ok": false,
+    "why": "This is Lynch syndrome (HNPCC), which causes few polyps, not hundreds."
+   }
+  ],
+  "flip": "FAP: autosomal dominant APC mutation (chromosome 5q21), Wnt pathway; hundreds of adenomas, CHRPE; prophylactic colectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Small Intestinal Bacterial Overgrowth (SIBO)",
+  "stem": "A 58-year-old man with type 1 diabetes and autonomic neuropathy reports 6 months of bloating, flatulence and watery diarrhoea. He has lost 4 kg. Hb 118 g/L, MCV 104 fL, serum B12 120 ng/L (180-900), serum folate 22 µg/L (3-17). Coeliac serology and faecal calprotectin are normal. What is the most appropriate investigation?",
+  "opts": [
+   {
+    "t": "Anti-intrinsic factor antibodies",
+    "ok": false,
+    "why": "Pernicious anaemia does not explain bloating, diarrhoea and a raised folate."
+   },
+   {
+    "t": "Schilling test",
+    "ok": false,
+    "why": "Obsolete, and it would not identify bacterial overgrowth directly without a repeat after antibiotics."
+   },
+   {
+    "t": "Glucose or lactulose hydrogen breath test",
+    "ok": true,
+    "why": "Dysmotility predisposes to SIBO; bacteria consume B12 and synthesise folate (low B12, high folate); breath testing is the usual test."
+   },
+   {
+    "t": "75SeHCAT scan",
+    "ok": false,
+    "why": "SeHCAT tests for bile acid malabsorption, which does not cause high folate with low B12."
+   },
+   {
+    "t": "Colonoscopy with random biopsies",
+    "ok": false,
+    "why": "For microscopic colitis; it would not explain the B12/folate pattern."
+   }
+  ],
+  "flip": "SIBO: diarrhoea and bloating with low B12 and high folate in dysmotility (diabetes, scleroderma) or blind loops; hydrogen breath test; treat with antibiotics such as rifaximin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Pregnancy-related Liver Disease",
+  "stem": "A 31-year-old woman at 33 weeks' gestation presents with 2 weeks of intense itching, worst on her palms and soles and at night. There is no rash apart from excoriations. BP 118/72 mmHg, urinalysis negative. ALT 98 U/L (<40), bilirubin 18 µmol/L, peak serum bile acids 42 µmol/L (<10), platelets 236 x10^9/L. Liver ultrasound and viral and autoimmune liver screens are normal. She has no other pregnancy risk factors. What is the most appropriate plan for timing of birth?",
+  "opts": [
+   {
+    "t": "Immediate delivery by caesarean section",
+    "ok": false,
+    "why": "Bile acids of 42 µmol/L with no other risk factors do not warrant immediate preterm delivery at 33 weeks."
+   },
+   {
+    "t": "Planned birth at 35-36 weeks",
+    "ok": false,
+    "why": "This is considered when peak bile acids are 100 µmol/L or more, where stillbirth risk is clearly increased."
+   },
+   {
+    "t": "Planned birth at 38-39 weeks",
+    "ok": true,
+    "why": "Intrahepatic cholestasis of pregnancy with peak bile acids 40-99 µmol/L: RCOG (GTG 43, 2022) advises planned birth at 38-39 weeks."
+   },
+   {
+    "t": "Await spontaneous labour, up to 42 weeks",
+    "ok": false,
+    "why": "Ongoing ICP needs planned birth; even with peak bile acids 19-39 µmol/L birth is planned by about 40 weeks."
+   },
+   {
+    "t": "Weekly CTG, delivering only if the CTG becomes abnormal",
+    "ok": false,
+    "why": "CTG monitoring does not predict or prevent ICP-associated stillbirth; timing is based on peak bile acid level."
+   }
+  ],
+  "flip": "Intrahepatic cholestasis of pregnancy: itchy palms/soles, raised bile acids, 3rd trimester; birth timed by peak bile acids (100+: 35-36 wk; 40-99: 38-39 wk); ursodeoxycholic acid is no longer routinely recommended (RCOG 2022).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Hepatobiliary Tumours",
+  "stem": "A 59-year-old man has compensated cirrhosis from chronic hepatitis C, which has been cured with antiviral therapy (sustained virological response). He feels well. Child-Pugh score is A5. What is the most appropriate ongoing hepatocellular carcinoma surveillance?",
+  "opts": [
+   {
+    "t": "Annual CT of abdomen",
+    "ok": false,
+    "why": "CT is not the standard surveillance test and gives repeated radiation."
+   },
+   {
+    "t": "Liver ultrasound (with or without AFP) every 6 months",
+    "ok": true,
+    "why": "Cirrhosis carries ongoing HCC risk even after HCV cure; surveillance is 6-monthly ultrasound with or without AFP."
+   },
+   {
+    "t": "Liver biopsy every 2 years",
+    "ok": false,
+    "why": "Biopsy is invasive and has no role in HCC surveillance."
+   },
+   {
+    "t": "No surveillance, as the virus has been cleared",
+    "ok": false,
+    "why": "HCC risk persists in established cirrhosis after SVR."
+   },
+   {
+    "t": "Serum AFP alone every 12 months",
+    "ok": false,
+    "why": "AFP alone is insensitive and yearly is too infrequent."
+   }
+  ],
+  "flip": "HCC surveillance in cirrhosis: 6-monthly ultrasound with or without AFP, continued even after HCV cure.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Giardiasis",
+  "stem": "A 34-year-old man returns from 3 weeks trekking in Nepal, where he drank stream water. For 10 days he has had bloating, sulphurous belching, and loose, greasy, foul-smelling stools without blood. He is afebrile. FBC and CRP are normal. Stool microscopy shows pear-shaped flagellated trophozoites. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Metronidazole followed by diloxanide furoate",
+    "ok": false,
+    "why": "This regimen is for invasive amoebiasis, to clear luminal cysts of Entamoeba histolytica."
+   },
+   {
+    "t": "Oral mebendazole",
+    "ok": false,
+    "why": "Used for helminths such as threadworm, not protozoa."
+   },
+   {
+    "t": "Oral ciprofloxacin",
+    "ok": false,
+    "why": "Used for some bacterial traveller's diarrhoea; not active against Giardia."
+   },
+   {
+    "t": "Single oral dose of tinidazole",
+    "ok": true,
+    "why": "This is giardiasis; a single dose of tinidazole (or a short course of metronidazole) is the treatment of choice."
+   },
+   {
+    "t": "Oral vancomycin",
+    "ok": false,
+    "why": "Used for Clostridioides difficile infection."
+   }
+  ],
+  "flip": "Giardia lamblia: non-bloody, greasy diarrhoea, bloating, sulphurous belching after untreated water; tinidazole single dose or metronidazole.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Gallstones and Gallbladder Disease",
+  "stem": "A 45-year-old woman has an abdominal ultrasound for an unrelated reason. It shows several small gallbladder stones. The gallbladder wall is normal, the common bile duct is 4 mm, and LFTs are normal. She has never had abdominal pain, jaundice or pancreatitis. She has no other medical problems. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "ERCP with sphincterotomy",
+    "ok": false,
+    "why": "Invasive with a risk of pancreatitis; only for confirmed duct stones."
+   },
+   {
+    "t": "Elective laparoscopic cholecystectomy",
+    "ok": false,
+    "why": "Not indicated for asymptomatic stones in a normal gallbladder and biliary tree; the yearly risk of symptoms is low."
+   },
+   {
+    "t": "Reassure; no treatment is needed",
+    "ok": true,
+    "why": "Asymptomatic gallbladder stones with a normal gallbladder and biliary tree need no treatment; advise her to return if symptoms develop."
+   },
+   {
+    "t": "Ursodeoxycholic acid",
+    "ok": false,
+    "why": "Rarely effective and not indicated for asymptomatic stones."
+   },
+   {
+    "t": "MRCP",
+    "ok": false,
+    "why": "No features suggest common bile duct stones (normal duct size and LFTs)."
+   }
+  ],
+  "flip": "Asymptomatic gallbladder stones with a normal gallbladder and biliary tree: no treatment.",
+  "check": false
+ }
+]

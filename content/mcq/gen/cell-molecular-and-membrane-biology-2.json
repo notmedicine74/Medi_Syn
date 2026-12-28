@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Cell Cycle",
+  "stem": "A 6-year-old boy with acute lymphoblastic leukaemia receives vincristine during induction. He develops constipation, jaw pain and loss of ankle reflexes. By which mechanism does vincristine exert its cytotoxic effect?",
+  "opts": [
+   {
+    "t": "Stabilisation of microtubules, preventing their depolymerisation",
+    "ok": false,
+    "why": "This is the mechanism of taxanes (paclitaxel, docetaxel), which also arrest cells in M phase."
+   },
+   {
+    "t": "Binding to tubulin and inhibition of microtubule polymerisation, arresting cells in metaphase",
+    "ok": true,
+    "why": "Correct: vinca alkaloids prevent microtubule assembly so the mitotic spindle cannot form (M-phase arrest); neurotoxicity follows disruption of axonal microtubules."
+   },
+   {
+    "t": "Inhibition of topoisomerase II",
+    "ok": false,
+    "why": "Mechanism of etoposide and anthracyclines."
+   },
+   {
+    "t": "Inhibition of dihydrofolate reductase",
+    "ok": false,
+    "why": "Mechanism of methotrexate (S-phase specific)."
+   },
+   {
+    "t": "Cross-linking of DNA strands",
+    "ok": false,
+    "why": "Mechanism of alkylating agents and platinum compounds."
+   }
+  ],
+  "flip": "Vinca alkaloids block microtubule assembly; taxanes stabilise microtubules and prevent disassembly. Both act in M phase.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "A 24-year-old woman with asthma uses inhaled salbutamol, which relaxes bronchial smooth muscle. Which intracellular signalling sequence mediates this effect?",
+  "opts": [
+   {
+    "t": "Gq protein, phospholipase C activation, increased IP3 and intracellular calcium",
+    "ok": false,
+    "why": "Gq/IP3 signalling (e.g. alpha-1, M3 receptors) causes smooth muscle contraction."
+   },
+   {
+    "t": "Gs protein, adenylyl cyclase activation, increased cAMP and protein kinase A activation",
+    "ok": true,
+    "why": "Correct: beta-2 adrenoceptors are Gs-coupled GPCRs; raised cAMP activates PKA, which lowers intracellular calcium and causes bronchodilation."
+   },
+   {
+    "t": "Gi protein, adenylyl cyclase inhibition, reduced cAMP",
+    "ok": false,
+    "why": "Gi signalling (e.g. alpha-2, M2, opioid receptors) has the opposite effect."
+   },
+   {
+    "t": "Receptor tyrosine kinase autophosphorylation",
+    "ok": false,
+    "why": "Mechanism of insulin and growth factor receptors."
+   },
+   {
+    "t": "Opening of an intrinsic ligand-gated cation channel",
+    "ok": false,
+    "why": "Mechanism of nicotinic and GABA-A receptors, not beta-adrenoceptors."
+   }
+  ],
+  "flip": "Beta-1/beta-2 = Gs (raise cAMP); alpha-1/M1/M3 = Gq (IP3/Ca); alpha-2/M2 = Gi (lower cAMP).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "During rapid sequence induction, a patient is given suxamethonium, which acts at the nicotinic acetylcholine receptor of the neuromuscular junction. Which best describes this receptor type?",
+  "opts": [
+   {
+    "t": "A G-protein-coupled receptor with seven transmembrane domains",
+    "ok": false,
+    "why": "Describes muscarinic, not nicotinic, receptors."
+   },
+   {
+    "t": "A receptor tyrosine kinase",
+    "ok": false,
+    "why": "Describes insulin/growth factor receptors; responses take minutes."
+   },
+   {
+    "t": "An intracellular nuclear receptor acting as a transcription factor",
+    "ok": false,
+    "why": "Describes steroid and thyroid hormone receptors; responses take hours."
+   },
+   {
+    "t": "A ligand-gated ion channel that opens within milliseconds to allow cation influx",
+    "ok": true,
+    "why": "Correct: nicotinic receptors are ionotropic pentameric channels; binding causes rapid Na+ influx and depolarisation."
+   },
+   {
+    "t": "A voltage-gated sodium channel",
+    "ok": false,
+    "why": "Opened by membrane depolarisation, not by acetylcholine binding."
+   }
+  ],
+  "flip": "Ionotropic receptors (nicotinic ACh, GABA-A, 5-HT3) respond in milliseconds; GPCRs in seconds; nuclear receptors in hours.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "A laboratory uses polymerase chain reaction (PCR) to detect a pathogen's DNA in a sample. In the first step of each cycle, the reaction is heated to about 95 C. What is the purpose of this step?",
+  "opts": [
+   {
+    "t": "To allow primers to bind to complementary sequences",
+    "ok": false,
+    "why": "This is annealing, at a lower temperature (about 50-65 C)."
+   },
+   {
+    "t": "To break the hydrogen bonds between complementary bases and separate the strands",
+    "ok": true,
+    "why": "Correct: denaturation separates the two antiparallel strands by breaking hydrogen bonds; the covalent phosphodiester backbone is unaffected."
+   },
+   {
+    "t": "To break the phosphodiester bonds of the sugar-phosphate backbone",
+    "ok": false,
+    "why": "Covalent backbone bonds remain intact at this temperature."
+   },
+   {
+    "t": "To allow DNA polymerase to extend the primers",
+    "ok": false,
+    "why": "This is extension at about 72 C using a heat-stable polymerase."
+   },
+   {
+    "t": "To convert RNA into complementary DNA",
+    "ok": false,
+    "why": "This is reverse transcription, used in RT-PCR."
+   }
+  ],
+  "flip": "PCR: denature (~95 C, break H-bonds) - anneal primers (~55 C) - extend (72 C); DNA doubles each cycle.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "Sequencing of a gene in a child with a recessive disorder shows a single base substitution that changes a codon for glutamine (CAG) to UAG in the mRNA. What type of mutation is this?",
+  "opts": [
+   {
+    "t": "Silent mutation",
+    "ok": false,
+    "why": "A silent mutation changes the codon but not the amino acid, owing to redundancy of the genetic code."
+   },
+   {
+    "t": "Missense mutation",
+    "ok": false,
+    "why": "A missense mutation substitutes a different amino acid."
+   },
+   {
+    "t": "Nonsense mutation",
+    "ok": true,
+    "why": "Correct: UAG is a stop codon, so translation terminates prematurely, producing a truncated protein (often degraded by nonsense-mediated decay)."
+   },
+   {
+    "t": "Frameshift mutation",
+    "ok": false,
+    "why": "Results from insertion/deletion of bases not divisible by three, not a single substitution."
+   },
+   {
+    "t": "Splice-site mutation",
+    "ok": false,
+    "why": "Affects intron-exon boundaries, not a coding triplet."
+   }
+  ],
+  "flip": "Stop codons: UAA, UAG, UGA; a substitution creating one is a nonsense mutation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Tumour Markers",
+  "stem": "A 58-year-old woman has 6 weeks of persistent abdominal bloating, early satiety and increased urinary frequency. Abdominal examination is unremarkable. What is the most appropriate initial investigation, in line with NICE guidance on suspected ovarian cancer?",
+  "opts": [
+   {
+    "t": "Serum CEA",
+    "ok": false,
+    "why": "Used mainly to monitor colorectal cancer."
+   },
+   {
+    "t": "Serum CA 19-9",
+    "ok": false,
+    "why": "Associated with pancreatic and biliary cancers."
+   },
+   {
+    "t": "Serum CA-125",
+    "ok": true,
+    "why": "Correct: NICE advises measuring CA-125 in women (especially 50 and over) with persistent bloating, early satiety, pelvic/abdominal pain or urinary symptoms; if 35 IU/mL or more, arrange pelvic and abdominal ultrasound."
+   },
+   {
+    "t": "Serum alpha-fetoprotein",
+    "ok": false,
+    "why": "Used for hepatocellular carcinoma and germ cell tumours."
+   },
+   {
+    "t": "CT chest, abdomen and pelvis",
+    "ok": false,
+    "why": "Not the first test in primary care; follows abnormal CA-125/ultrasound."
+   }
+  ],
+  "flip": "Suspected ovarian cancer: CA-125 first; if 35 IU/mL or more, ultrasound abdomen/pelvis; calculate RMI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "A 46-year-old man with a BMI of 34 kg/m2 and type 2 diabetes starts orlistat alongside a calorie-reduced diet. He develops oily rectal leakage and flatulence after high-fat meals. What is the mechanism of action of orlistat?",
+  "opts": [
+   {
+    "t": "Agonism at GLP-1 receptors, delaying gastric emptying",
+    "ok": false,
+    "why": "Mechanism of liraglutide and semaglutide."
+   },
+   {
+    "t": "Inhibition of gastric and pancreatic lipases, reducing dietary fat absorption",
+    "ok": true,
+    "why": "Correct: orlistat reduces absorption of about 30% of dietary fat; unabsorbed fat causes steatorrhoea, and fat-soluble vitamin absorption may fall."
+   },
+   {
+    "t": "Inhibition of SGLT2 in the proximal tubule",
+    "ok": false,
+    "why": "Mechanism of gliflozins."
+   },
+   {
+    "t": "Central serotonin and noradrenaline reuptake inhibition",
+    "ok": false,
+    "why": "Mechanism of withdrawn sibutramine."
+   },
+   {
+    "t": "Inhibition of intestinal alpha-glucosidase",
+    "ok": false,
+    "why": "Mechanism of acarbose, which causes flatulence from carbohydrate fermentation."
+   }
+  ],
+  "flip": "Orlistat = lipase inhibitor; GI side effects worsen with high-fat meals; may reduce fat-soluble vitamin absorption.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Alzheimer's Disease",
+  "stem": "A 49-year-old man with Down syndrome develops progressive memory loss and loss of daily living skills over 18 months. Which mechanism best explains his early-onset dementia?",
+  "opts": [
+   {
+    "t": "Inheritance of a presenilin 1 mutation",
+    "ok": false,
+    "why": "Causes autosomal dominant familial Alzheimer's, not related to trisomy 21."
+   },
+   {
+    "t": "Extra copy of the amyloid precursor protein (APP) gene on chromosome 21",
+    "ok": true,
+    "why": "Correct: trisomy 21 increases APP dosage and beta-amyloid production; most adults with Down syndrome have Alzheimer pathology by their 40s."
+   },
+   {
+    "t": "Homozygosity for the apolipoprotein E epsilon-2 allele",
+    "ok": false,
+    "why": "APOE e2 is protective; e4 increases risk (APOE is on chromosome 19)."
+   },
+   {
+    "t": "Expansion of a CAG trinucleotide repeat",
+    "ok": false,
+    "why": "Mechanism of Huntington's disease."
+   },
+   {
+    "t": "Prion protein misfolding",
+    "ok": false,
+    "why": "Causes Creutzfeldt-Jakob disease, with much faster progression."
+   }
+  ],
+  "flip": "Down syndrome: APP gene on chr 21 causes early Alzheimer's; APOE e4 is the main susceptibility allele for sporadic AD.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Local Invasion and Metastatic Disease",
+  "stem": "A 69-year-old man has back pain, Hb 94 g/L, adjusted calcium 2.92 mmol/L, creatinine 168 micromol/L and an IgG paraprotein. Plain films show multiple punched-out lesions in the skull and spine, but an isotope bone scan is reported as normal. What is the best explanation for the normal bone scan?",
+  "opts": [
+   {
+    "t": "The lesions are too small to detect on any imaging",
+    "ok": false,
+    "why": "Lesions are visible on plain films."
+   },
+   {
+    "t": "Bone scans rely on osteoblastic activity, which is suppressed in myeloma's purely lytic lesions",
+    "ok": true,
+    "why": "Correct: technetium bone scans show reactive bone formation, not tumour; purely lytic lesions such as myeloma may be missed. Use skeletal survey, whole-body MRI or low-dose CT."
+   },
+   {
+    "t": "Hypercalcaemia prevents radioisotope uptake",
+    "ok": false,
+    "why": "Not the explanation."
+   },
+   {
+    "t": "Renal impairment speeds isotope clearance",
+    "ok": false,
+    "why": "Renal impairment actually reduces clearance."
+   },
+   {
+    "t": "The lesions are sclerotic metastases from prostate cancer",
+    "ok": false,
+    "why": "Sclerotic lesions are typically hot on bone scan, and the picture is of myeloma."
+   }
+  ],
+  "flip": "Isotope bone scan is often normal in myeloma (lytic, no osteoblastic reaction); prostate metastases are sclerotic and hot.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "A 30-year-old man has chronic productive cough with bronchiectasis, recurrent sinusitis and infertility. Chest X-ray shows dextrocardia. Semen analysis shows normal sperm count with immotile sperm. Which structural defect is most likely?",
+  "opts": [
+   {
+    "t": "Defective CFTR chloride channel",
+    "ok": false,
+    "why": "Cystic fibrosis causes bronchiectasis and male infertility via absent vas deferens (azoospermia), not immotile sperm or situs inversus."
+   },
+   {
+    "t": "Absent or defective dynein arms in microtubule axonemes of cilia and flagella",
+    "ok": true,
+    "why": "Correct: primary ciliary dyskinesia (Kartagener syndrome when situs inversus is present) results from dynein defects in the 9+2 axoneme, impairing mucociliary clearance and sperm motility."
+   },
+   {
+    "t": "Deficiency of alpha-1 antitrypsin",
+    "ok": false,
+    "why": "Causes emphysema (basal, panacinar) and liver disease."
+   },
+   {
+    "t": "Abnormal actin filaments in neutrophils",
+    "ok": false,
+    "why": "Not the cause of this syndrome."
+   },
+   {
+    "t": "Defective lysosomal trafficking (LYST gene)",
+    "ok": false,
+    "why": "Chediak-Higashi syndrome: recurrent infections, partial albinism, giant granules."
+   }
+  ],
+  "flip": "Kartagener: dynein arm defect, so immotile cilia/sperm, bronchiectasis, sinusitis, situs inversus.",
+  "check": false
+ }
+]

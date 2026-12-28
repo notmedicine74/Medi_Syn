@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-genetics-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Marfan Syndrome",
+  "stem": "A 17-year-old boy, 1.93 m tall with arachnodactyly and a high-arched palate, complains of fluctuating blurred vision. Slit-lamp examination shows bilateral lens subluxation. His IQ is normal and plasma homocysteine is normal. In which direction is the lens most likely to be displaced?",
+  "opts": [
+   {
+    "t": "Inferonasally",
+    "ok": false,
+    "why": "Typical of homocystinuria (downward displacement)."
+   },
+   {
+    "t": "Superotemporally (upwards)",
+    "ok": true,
+    "why": "Ectopia lentis in Marfan syndrome is classically upward/superotemporal, due to defective fibrillin-1 in the zonules."
+   },
+   {
+    "t": "Directly posteriorly into the vitreous",
+    "ok": false,
+    "why": "Complete posterior dislocation is not the characteristic Marfan pattern."
+   },
+   {
+    "t": "Anteriorly into the anterior chamber",
+    "ok": false,
+    "why": "Anterior dislocation is uncommon and seen more in homocystinuria and Weill-Marchesani."
+   },
+   {
+    "t": "Inferotemporally",
+    "ok": false,
+    "why": "Downward displacement suggests homocystinuria rather than Marfan."
+   }
+  ],
+  "flip": "Lens dislocation: Marfan = up and out (superotemporal); homocystinuria = down and in (inferonasal).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Parathyroid Gland Physiology",
+  "stem": "A 14-year-old girl has hypocalcaemia (adjusted calcium 1.86 mmol/L), hyperphosphataemia and a raised PTH of 22 pmol/L (1.6-6.9) with normal renal function and vitamin D. She is short with round facies and shortened fourth metacarpals. Infusion of PTH fails to increase urinary cAMP. Which signalling component is most likely defective?",
+  "opts": [
+   {
+    "t": "Gs alpha subunit coupling the PTH receptor to adenylyl cyclase",
+    "ok": true,
+    "why": "Pseudohypoparathyroidism type 1a: GNAS mutation, end-organ resistance to PTH, no cAMP rise."
+   },
+   {
+    "t": "Receptor tyrosine kinase autophosphorylation",
+    "ok": false,
+    "why": "Used by insulin and growth factors, not PTH."
+   },
+   {
+    "t": "JAK-STAT pathway",
+    "ok": false,
+    "why": "Used by cytokine receptors, GH and erythropoietin."
+   },
+   {
+    "t": "Intracellular nuclear hormone receptor",
+    "ok": false,
+    "why": "Used by steroids, thyroid hormone and vitamin D, not PTH."
+   },
+   {
+    "t": "Calcium-sensing receptor on the chief cell",
+    "ok": false,
+    "why": "Its inactivation causes familial hypocalciuric hypercalcaemia, not PTH resistance."
+   }
+  ],
+  "flip": "PTH acts via a Gs-coupled receptor raising cAMP; pseudohypoparathyroidism = PTH resistance (high PTH, low Ca, high phosphate).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Diabetic Retinopathy",
+  "stem": "A 52-year-old man with type 2 diabetes attends retinal screening. Which fundoscopic finding would classify his retinopathy as proliferative?",
+  "opts": [
+   {
+    "t": "Multiple blot haemorrhages in all four quadrants",
+    "ok": false,
+    "why": "A feature of pre-proliferative (severe non-proliferative) disease."
+   },
+   {
+    "t": "Cotton wool spots",
+    "ok": false,
+    "why": "Retinal nerve fibre infarcts; non-proliferative/pre-proliferative feature."
+   },
+   {
+    "t": "Venous beading",
+    "ok": false,
+    "why": "Marker of severe non-proliferative disease, not proliferative."
+   },
+   {
+    "t": "New vessels at the optic disc",
+    "ok": true,
+    "why": "Proliferative DR is defined by retinal neovascularisation at the disc or elsewhere."
+   },
+   {
+    "t": "Hard exudates within one disc diameter of the fovea",
+    "ok": false,
+    "why": "Indicates maculopathy, not proliferative retinopathy."
+   }
+  ],
+  "flip": "Proliferative DR = neovascularisation (disc or elsewhere); risks vitreous haemorrhage, tractional detachment and rubeotic glaucoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Optic Neuropathy",
+  "stem": "A 63-year-old man with hypertension, type 2 diabetes and obstructive sleep apnoea notices painless loss of the lower half of vision in his left eye on waking. He has no headache, jaw claudication or scalp tenderness. Visual acuity is 6/18 with an inferior altitudinal field defect and a swollen, hyperaemic left disc. ESR 12 mm/h, CRP 3 mg/L. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Arteritic anterior ischaemic optic neuropathy",
+    "ok": false,
+    "why": "Due to GCA: systemic symptoms and raised ESR/CRP expected; pallid disc swelling."
+   },
+   {
+    "t": "Non-arteritic anterior ischaemic optic neuropathy",
+    "ok": true,
+    "why": "Sudden painless monocular altitudinal loss on waking, swollen disc, vascular risk factors and normal inflammatory markers."
+   },
+   {
+    "t": "Optic neuritis",
+    "ok": false,
+    "why": "Younger patients, painful eye movements, central scotoma."
+   },
+   {
+    "t": "Central retinal artery occlusion",
+    "ok": false,
+    "why": "Profound loss with pale retina and cherry-red spot; disc not swollen."
+   },
+   {
+    "t": "Leber hereditary optic neuropathy",
+    "ok": false,
+    "why": "Young men, subacute sequential central visual loss; mitochondrial."
+   }
+  ],
+  "flip": "NA-AION: painless altitudinal loss on waking, vascular risk factors, normal ESR/CRP; always exclude GCA (arteritic AION).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Fabry Disease",
+  "stem": "A 27-year-old man has acroparaesthesia, angiokeratomas over the lower trunk, cornea verticillata and proteinuria of 1.2 g/day. Leucocyte alpha-galactosidase A activity is markedly reduced. Which is the specific disease-modifying treatment?",
+  "opts": [
+   {
+    "t": "Imiglucerase",
+    "ok": false,
+    "why": "Enzyme replacement for Gaucher disease (glucocerebrosidase)."
+   },
+   {
+    "t": "Agalsidase beta",
+    "ok": true,
+    "why": "Recombinant alpha-galactosidase A enzyme replacement for Fabry disease."
+   },
+   {
+    "t": "Alglucosidase alfa",
+    "ok": false,
+    "why": "Enzyme replacement for Pompe disease (acid maltase)."
+   },
+   {
+    "t": "Laronidase",
+    "ok": false,
+    "why": "Enzyme replacement for mucopolysaccharidosis type I (Hurler)."
+   },
+   {
+    "t": "Cysteamine",
+    "ok": false,
+    "why": "Treatment for nephropathic cystinosis."
+   }
+  ],
+  "flip": "Fabry: X-linked alpha-galactosidase A deficiency with Gb3 accumulation; treat with agalsidase ERT plus ACE inhibitor for proteinuria.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Mitochondrial Disorders",
+  "stem": "A 30-year-old man has MELAS confirmed by the m.3243A>G mitochondrial DNA variant. His partner is unaffected and has no family history. He asks about the risk to their future children of inheriting his variant. What is the most accurate answer?",
+  "opts": [
+   {
+    "t": "50% for each child",
+    "ok": false,
+    "why": "Autosomal dominant risk; mtDNA is not transmitted in this way."
+   },
+   {
+    "t": "25% for each child",
+    "ok": false,
+    "why": "Autosomal recessive risk requiring two carrier parents."
+   },
+   {
+    "t": "All daughters will be carriers, no sons affected",
+    "ok": false,
+    "why": "X-linked pattern; not applicable to mtDNA."
+   },
+   {
+    "t": "Essentially negligible, because mitochondrial DNA is inherited from the mother",
+    "ok": true,
+    "why": "Paternal mtDNA is not passed to the zygote, so an affected father does not transmit mtDNA variants."
+   },
+   {
+    "t": "100% of children, with variable severity due to heteroplasmy",
+    "ok": false,
+    "why": "This applies to transmission from an affected mother (variable heteroplasmy), not a father."
+   }
+  ],
+  "flip": "mtDNA disorders are maternally transmitted: affected men do not pass them on; affected women pass them to all children with variable heteroplasmy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Alport Syndrome",
+  "stem": "A 15-year-old boy has persistent microscopic haematuria, proteinuria and bilateral high-frequency sensorineural hearing loss. His maternal uncle needed dialysis at 30. Which ocular finding is most characteristic of the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Anterior lenticonus",
+    "ok": true,
+    "why": "Conical protrusion of the anterior lens surface, characteristic of Alport syndrome (type IV collagen defect)."
+   },
+   {
+    "t": "Kayser-Fleischer rings",
+    "ok": false,
+    "why": "Copper deposition in Descemet's membrane in Wilson disease."
+   },
+   {
+    "t": "Cornea verticillata",
+    "ok": false,
+    "why": "Whorl-like corneal opacities of Fabry disease."
+   },
+   {
+    "t": "Blue sclerae",
+    "ok": false,
+    "why": "Osteogenesis imperfecta."
+   },
+   {
+    "t": "Superotemporal lens subluxation",
+    "ok": false,
+    "why": "Marfan syndrome."
+   }
+  ],
+  "flip": "Alport (usually X-linked COL4A5): haematuria, sensorineural deafness, anterior lenticonus and dot-and-fleck retinopathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "A 3-week-old boy has a raised immunoreactive trypsinogen on newborn blood spot screening, and DNA analysis identifies one CFTR variant. He is thriving. What is the most appropriate next investigation to confirm or exclude cystic fibrosis?",
+  "opts": [
+   {
+    "t": "Faecal elastase",
+    "ok": false,
+    "why": "Assesses pancreatic exocrine function; does not diagnose CF."
+   },
+   {
+    "t": "High-resolution CT chest",
+    "ok": false,
+    "why": "Not a diagnostic test for CF in an infant."
+   },
+   {
+    "t": "Sweat chloride test",
+    "ok": true,
+    "why": "Confirmatory test after a positive screen; sweat chloride >=60 mmol/L is diagnostic."
+   },
+   {
+    "t": "Nasal potential difference measurement",
+    "ok": false,
+    "why": "Specialist test reserved for equivocal cases."
+   },
+   {
+    "t": "Repeat immunoreactive trypsinogen at 6 months",
+    "ok": false,
+    "why": "Delays diagnosis; IRT falls with age and is unreliable later."
+   }
+  ],
+  "flip": "CF diagnosis: positive newborn IRT screen then sweat test; chloride >=60 mmol/L diagnostic, 30-59 intermediate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Haemophilia",
+  "stem": "A 4-year-old boy presents with a swollen, painful right knee after a minor fall and a history of prolonged bleeding after a tongue laceration. Platelets 280 x10^9/L, PT 12 s (11-14), APTT 64 s (25-35), correcting with 50:50 mixing. Factor VIII activity and von Willebrand factor antigen and activity are normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Haemophilia A",
+    "ok": false,
+    "why": "Factor VIII would be low."
+   },
+   {
+    "t": "Von Willebrand disease",
+    "ok": false,
+    "why": "VWF antigen/activity would be reduced; mucosal rather than joint bleeding typical."
+   },
+   {
+    "t": "Factor XII deficiency",
+    "ok": false,
+    "why": "Prolongs APTT but causes no bleeding tendency."
+   },
+   {
+    "t": "Haemophilia B",
+    "ok": true,
+    "why": "X-linked factor IX deficiency: haemarthrosis, prolonged APTT correcting on mixing, normal PT and normal factor VIII."
+   },
+   {
+    "t": "Vitamin K deficiency",
+    "ok": false,
+    "why": "Prolongs PT first (factor VII has the shortest half-life)."
+   }
+  ],
+  "flip": "Isolated prolonged APTT + haemarthrosis in a boy with normal FVIII = haemophilia B (factor IX, Christmas disease).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Duchenne Muscular Dystrophy",
+  "stem": "A 6-year-old ambulant boy has Duchenne muscular dystrophy caused by an out-of-frame deletion of exons 45-50 of the dystrophin gene. Which treatment is recommended to slow the decline in muscle strength and motor function?",
+  "opts": [
+   {
+    "t": "Ataluren",
+    "ok": false,
+    "why": "Only for nonsense (stop-codon) mutations; not a deletion."
+   },
+   {
+    "t": "Oral corticosteroid (prednisolone or deflazacort)",
+    "ok": true,
+    "why": "Steroids slow decline in strength and prolong ambulation; start before substantial decline and monitor side effects."
+   },
+   {
+    "t": "Intravenous immunoglobulin",
+    "ok": false,
+    "why": "Used for inflammatory myopathies/neuropathies, not dystrophinopathies."
+   },
+   {
+    "t": "Azathioprine",
+    "ok": false,
+    "why": "Immunosuppressant without benefit in DMD."
+   },
+   {
+    "t": "Pyridostigmine",
+    "ok": false,
+    "why": "Treatment for myasthenia gravis."
+   }
+  ],
+  "flip": "DMD: corticosteroids are standard disease-modifying therapy; ataluren only for nonsense mutations.",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Lipid management: statins",
+  "stem": "A 58-year-old man with no cardiovascular disease has a QRISK3 10-year risk of 14%. Lifestyle changes have been discussed and he wishes to take a statin. eGFR is 80 mL/min/1.73m2. What is the most appropriate statin regimen?",
+  "opts": [
+   {
+    "t": "Atorvastatin 20 mg daily",
+    "ok": true,
+    "why": "Correct: NICE NG238 - primary prevention with atorvastatin 20 mg."
+   },
+   {
+    "t": "Atorvastatin 80 mg daily",
+    "ok": false,
+    "why": "Dose for secondary prevention."
+   },
+   {
+    "t": "Simvastatin 40 mg daily",
+    "ok": false,
+    "why": "Medium-intensity; NICE recommends atorvastatin 20 mg for primary prevention."
+   },
+   {
+    "t": "Rosuvastatin 40 mg daily",
+    "ok": false,
+    "why": "Excessive starting dose."
+   },
+   {
+    "t": "Pravastatin 10 mg daily",
+    "ok": false,
+    "why": "Low intensity; inadequate."
+   }
+  ],
+  "flip": "Primary prevention: atorvastatin 20 mg; secondary prevention: atorvastatin 80 mg; aim >40% fall in non-HDL.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hypertriglyceridaemia",
+  "stem": "A 45-year-old man with well-controlled type 2 diabetes who drinks 4 units of alcohol a week has a fasting triglyceride of 23 mmol/L on repeat testing. He is asymptomatic. What is the most important reason for urgent specialist referral?",
+  "opts": [
+   {
+    "t": "Risk of acute pancreatitis",
+    "ok": true,
+    "why": "Correct: triglycerides >20 mmol/L (not due to alcohol or poor glycaemic control) need urgent referral because of pancreatitis risk."
+   },
+   {
+    "t": "Risk of acute myocardial infarction within days",
+    "ok": false,
+    "why": "Cardiovascular risk is long term, not the reason for urgency."
+   },
+   {
+    "t": "Risk of acute kidney injury",
+    "ok": false,
+    "why": "Not the key risk."
+   },
+   {
+    "t": "Risk of acute gout",
+    "ok": false,
+    "why": "Not the main concern."
+   },
+   {
+    "t": "Risk of central retinal vein occlusion",
+    "ok": false,
+    "why": "Lipaemia retinalis may occur but is not the reason."
+   }
+  ],
+  "flip": "TG >20 mmol/L (no secondary cause): urgent lipid clinic referral - pancreatitis risk; TG 10-20 repeat fasting.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Familial hypercholesterolaemia",
+  "stem": "A 32-year-old man has Achilles tendon xanthomata and total cholesterol 10.4 mmol/L with LDL 8.1 mmol/L and normal triglycerides. His father had an MI aged 41. Mutation of which gene is the most likely cause?",
+  "opts": [
+   {
+    "t": "LDL receptor (LDLR)",
+    "ok": true,
+    "why": "Correct: most common cause of familial hypercholesterolaemia (autosomal dominant)."
+   },
+   {
+    "t": "Lipoprotein lipase",
+    "ok": false,
+    "why": "Causes familial chylomicronaemia (very high triglycerides)."
+   },
+   {
+    "t": "Apolipoprotein E (E2/E2)",
+    "ok": false,
+    "why": "Remnant (type III) dyslipidaemia with palmar xanthomata."
+   },
+   {
+    "t": "ABCA1",
+    "ok": false,
+    "why": "Tangier disease (very low HDL)."
+   },
+   {
+    "t": "Microsomal triglyceride transfer protein",
+    "ok": false,
+    "why": "Abetalipoproteinaemia."
+   }
+  ],
+  "flip": "FH: autosomal dominant, LDLR (also APOB, PCSK9); tendon xanthomata; Simon Broome/DLCN criteria.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Cushing Syndrome",
+  "stem": "A 39-year-old woman has confirmed ACTH-dependent Cushing syndrome. Cortisol suppresses by >50% on high-dose dexamethasone suppression testing. What is the most likely source of excess ACTH?",
+  "opts": [
+   {
+    "t": "Pituitary corticotroph adenoma",
+    "ok": true,
+    "why": "Correct: Cushing disease usually suppresses with high-dose dexamethasone."
+   },
+   {
+    "t": "Small cell lung carcinoma",
+    "ok": false,
+    "why": "Ectopic ACTH typically does not suppress."
+   },
+   {
+    "t": "Adrenal adenoma",
+    "ok": false,
+    "why": "ACTH-independent; ACTH would be suppressed."
+   },
+   {
+    "t": "Bronchial carcinoid",
+    "ok": false,
+    "why": "Ectopic source; usually non-suppressible."
+   },
+   {
+    "t": "Exogenous glucocorticoid use",
+    "ok": false,
+    "why": "ACTH would be suppressed."
+   }
+  ],
+  "flip": "High-dose dex suppression: suppresses in pituitary disease, not ectopic ACTH or adrenal tumour; IPSS if equivocal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Paget's Disease",
+  "stem": "A 76-year-old man with long-standing Paget's disease of the right femur develops rapidly increasing, constant night pain and a tender swelling over the femur over 6 weeks. ALP has risen sharply from his usual baseline. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Osteosarcoma",
+    "ok": true,
+    "why": "Correct: rare but classic sarcomatous transformation of Pagetic bone."
+   },
+   {
+    "t": "Osteomalacia",
+    "ok": false,
+    "why": "Would cause diffuse bone pain with low calcium/phosphate."
+   },
+   {
+    "t": "Hypercalcaemia of immobility",
+    "ok": false,
+    "why": "Not a cause of a focal tender mass."
+   },
+   {
+    "t": "Osteoarthritis of the hip",
+    "ok": false,
+    "why": "Not a femoral shaft swelling with rising ALP."
+   },
+   {
+    "t": "Septic arthritis",
+    "ok": false,
+    "why": "Joint-based acute illness."
+   }
+  ],
+  "flip": "Paget's: new severe pain/swelling or rising ALP - think osteosarcoma (<1%).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Refeeding Syndrome",
+  "stem": "A 52-year-old man with a benign oesophageal stricture is admitted with BMI 14.5 kg/m2 and minimal oral intake for 12 days. Potassium, phosphate and magnesium are low-normal. What is the most appropriate initial nutritional plan?",
+  "opts": [
+   {
+    "t": "Start feeding at no more than 10 kcal/kg/day, increasing slowly, with thiamine and electrolyte monitoring",
+    "ok": true,
+    "why": "Correct: NICE CG32 high risk (BMI <16) - start at max 10 kcal/kg/day, thiamine before feeding, monitor and replace K/PO4/Mg."
+   },
+   {
+    "t": "Start feeding at 35 kcal/kg/day",
+    "ok": false,
+    "why": "Too rapid; high refeeding risk."
+   },
+   {
+    "t": "Withhold all nutrition until electrolytes are normal",
+    "ok": false,
+    "why": "Delays feeding; electrolytes are corrected alongside feeding."
+   },
+   {
+    "t": "Start total parenteral nutrition at full requirements",
+    "ok": false,
+    "why": "Route does not remove risk; full rate is unsafe."
+   },
+   {
+    "t": "Give 50% glucose IV to prevent hypoglycaemia",
+    "ok": false,
+    "why": "Glucose load precipitates refeeding syndrome."
+   }
+  ],
+  "flip": "High refeeding risk: max 10 kcal/kg/day (5 if extreme, e.g. BMI <14 or negligible intake >15 days), thiamine before feeding, replace K/PO4/Mg. (Anorexia nervosa: follow MEED guidance.)",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Genetic Counselling Including Patterns of Inheritance",
+  "stem": "A 30-year-old woman has a confirmed mitochondrial DNA mutation causing MELAS. Her husband is unaffected. What is the risk of transmitting the mutation to their children?",
+  "opts": [
+   {
+    "t": "All children may inherit it, with variable severity due to heteroplasmy",
+    "ok": true,
+    "why": "Correct: mitochondrial DNA is maternally inherited; severity varies with heteroplasmy."
+   },
+   {
+    "t": "50% of children regardless of sex",
+    "ok": false,
+    "why": "Autosomal dominant pattern."
+   },
+   {
+    "t": "50% of sons only",
+    "ok": false,
+    "why": "X-linked recessive pattern."
+   },
+   {
+    "t": "25% of children",
+    "ok": false,
+    "why": "Autosomal recessive pattern."
+   },
+   {
+    "t": "No risk, as mitochondrial disease is never inherited",
+    "ok": false,
+    "why": "Incorrect."
+   }
+  ],
+  "flip": "Mitochondrial inheritance: from mother to all offspring; affected males never transmit; heteroplasmy causes variability.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Congenital Adrenal Hyperplasia",
+  "stem": "A 23-year-old woman has hirsutism, acne and oligomenorrhoea since puberty. Testosterone is mildly raised and early-morning follicular-phase 17-hydroxyprogesterone is markedly raised, rising further after Synacthen. Deficiency of which enzyme is most likely?",
+  "opts": [
+   {
+    "t": "21-hydroxylase",
+    "ok": true,
+    "why": "Correct: non-classic CAH, most commonly 21-hydroxylase deficiency."
+   },
+   {
+    "t": "11-beta-hydroxylase",
+    "ok": false,
+    "why": "Causes CAH with hypertension; much less common."
+   },
+   {
+    "t": "17-alpha-hydroxylase",
+    "ok": false,
+    "why": "Causes hypertension and sexual infantilism."
+   },
+   {
+    "t": "5-alpha-reductase",
+    "ok": false,
+    "why": "Disorder of sex development in 46,XY."
+   },
+   {
+    "t": "Aromatase",
+    "ok": false,
+    "why": "Causes virilisation but with low oestrogen; 17-OHP not raised."
+   }
+  ],
+  "flip": "Non-classic CAH mimics PCOS; raised 17-OHP (stimulated by Synacthen) = 21-hydroxylase deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hyperparathyroidism",
+  "stem": "A 62-year-old woman is found to have primary hyperparathyroidism: adjusted calcium 2.71 mmol/L, PTH 9.8 pmol/L (1.6-6.9). She is asymptomatic, eGFR 78. DXA shows a lumbar spine T-score of -2.8. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Refer for parathyroidectomy",
+    "ok": true,
+    "why": "Correct: NICE NG132 - surgery for end-organ effects including osteoporosis, even if calcium <2.85."
+   },
+   {
+    "t": "Cinacalcet",
+    "ok": false,
+    "why": "For those unsuitable for or declining surgery."
+   },
+   {
+    "t": "Observation with annual calcium only",
+    "ok": false,
+    "why": "End-organ disease is present."
+   },
+   {
+    "t": "Oral bisphosphonate alone, no referral",
+    "ok": false,
+    "why": "Surgery is the definitive treatment and should be offered."
+   },
+   {
+    "t": "Thiazide diuretic",
+    "ok": false,
+    "why": "Raises calcium; inappropriate."
+   }
+  ],
+  "flip": "Primary HPT - offer surgery if symptomatic, end-organ disease (stones, osteoporosis, fragility fracture) or Ca >=2.85.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Multiple Myeloma",
+  "stem": "A 68-year-old man has back pain, anaemia and creatinine 410 µmol/L. Serum free light chains show a markedly raised kappa light chain with abnormal ratio. Which is the most common mechanism of his renal impairment?",
+  "opts": [
+   {
+    "t": "Cast nephropathy (myeloma kidney)",
+    "ok": true,
+    "why": "Correct: light chains combine with Tamm-Horsfall protein to form obstructing casts."
+   },
+   {
+    "t": "Immune-complex glomerulonephritis",
+    "ok": false,
+    "why": "Not the typical mechanism."
+   },
+   {
+    "t": "Renal vein thrombosis",
+    "ok": false,
+    "why": "Associated with membranous nephropathy."
+   },
+   {
+    "t": "Retroperitoneal fibrosis",
+    "ok": false,
+    "why": "Not associated."
+   },
+   {
+    "t": "Minimal change disease",
+    "ok": false,
+    "why": "Not the usual mechanism."
+   }
+  ],
+  "flip": "Myeloma kidney: light-chain cast nephropathy; also hypercalcaemia, AL amyloid, NSAIDs, dehydration.",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-respiratory-medicine-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pneumothorax",
+  "stem": "A 68-year-old man with severe COPD presents with sudden worsening breathlessness. SpO2 is 86% on air and respiratory rate 28/min. Chest X-ray shows a right pneumothorax with a 2.5 cm rim of air at the level of the hilum. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Discharge with outpatient chest X-ray review in 2-4 weeks",
+    "ok": false,
+    "why": "Conservative outpatient care is not appropriate for a symptomatic secondary pneumothorax in COPD."
+   },
+   {
+    "t": "Needle aspiration and discharge if successful",
+    "ok": false,
+    "why": "Aspiration is less likely to succeed in secondary pneumothorax and this patient is hypoxic and breathless; he needs admission and drainage."
+   },
+   {
+    "t": "Insertion of a small-bore intercostal chest drain and admission",
+    "ok": true,
+    "why": "Correct: a symptomatic secondary pneumothorax (underlying lung disease) with a large rim of air needs admission and intercostal drainage."
+   },
+   {
+    "t": "Immediate video-assisted thoracoscopic pleurodesis",
+    "ok": false,
+    "why": "Definitive surgery is for persistent air leak or recurrence, not first-line acute treatment."
+   },
+   {
+    "t": "High-flow oxygen at 15 L/min and observation",
+    "ok": false,
+    "why": "High-flow oxygen risks hypercapnia in COPD and does not treat a large symptomatic secondary pneumothorax."
+   }
+  ],
+  "flip": "Secondary pneumothorax (underlying lung disease) that is large or symptomatic: admit and insert an intercostal drain.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pleural Effusion",
+  "stem": "A 61-year-old man with long-standing seropositive rheumatoid arthritis has a moderate left pleural effusion. Pleural fluid: protein 48 g/L (serum 68 g/L), LDH 1100 U/L (serum upper limit 250 U/L), glucose 0.8 mmol/L, pH 7.18. Gram stain and culture are negative and cytology shows no malignant cells. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Tuberculous pleuritis",
+    "ok": false,
+    "why": "TB causes a lymphocytic exudate with moderately low glucose, but glucose this low with known seropositive RA points to rheumatoid pleurisy."
+   },
+   {
+    "t": "Rheumatoid pleural effusion",
+    "ok": true,
+    "why": "Correct: rheumatoid effusions are exudates with very low glucose (often <1.6 mmol/L), low pH and high LDH."
+   },
+   {
+    "t": "Heart failure",
+    "ok": false,
+    "why": "Heart failure gives a transudate (low protein/LDH ratios, normal glucose)."
+   },
+   {
+    "t": "Pulmonary embolism",
+    "ok": false,
+    "why": "PE effusions are small, often bloodstained, and do not cause profoundly low glucose."
+   },
+   {
+    "t": "Hypoalbuminaemia",
+    "ok": false,
+    "why": "Hypoalbuminaemia gives a transudate."
+   }
+  ],
+  "flip": "Very low pleural glucose with sterile exudate in seropositive RA = rheumatoid effusion (also consider empyema, TB, malignancy).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Respiratory Failure",
+  "stem": "A 24-year-old man is found unresponsive after a heroin overdose. Breathing air, arterial blood gas: pH 7.21, PaO2 7.4 kPa, PaCO2 9.8 kPa, HCO3- 27 mmol/L. Chest X-ray is clear. Assume a respiratory quotient of 0.8 and atmospheric PiO2 of 21 kPa. What is the main mechanism of his hypoxaemia?",
+  "opts": [
+   {
+    "t": "Ventilation-perfusion mismatch",
+    "ok": false,
+    "why": "V/Q mismatch raises the A-a gradient; here the gradient is normal."
+   },
+   {
+    "t": "Right-to-left shunt",
+    "ok": false,
+    "why": "Shunt raises the A-a gradient and responds poorly to oxygen; not suggested by a clear film and normal gradient."
+   },
+   {
+    "t": "Diffusion impairment",
+    "ok": false,
+    "why": "Diffusion defects (e.g. fibrosis) widen the A-a gradient, mainly on exertion."
+   },
+   {
+    "t": "Alveolar hypoventilation",
+    "ok": true,
+    "why": "Correct: PAO2 = 21 - 9.8/0.8 = about 8.75 kPa, so the A-a gradient is about 1.4 kPa (normal); hypoxaemia is explained by hypoventilation from opioid respiratory depression."
+   },
+   {
+    "t": "Reduced inspired oxygen tension",
+    "ok": false,
+    "why": "He is breathing room air at sea level; inspired oxygen is normal."
+   }
+  ],
+  "flip": "Type 2 respiratory failure with a normal A-a gradient = pure hypoventilation (opioids, neuromuscular disease, chest wall).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Bronchiectasis",
+  "stem": "A 27-year-old man has had a daily productive cough since childhood, chronic rhinosinusitis and recurrent otitis media. He and his partner have been unable to conceive; semen analysis shows normal sperm count with immotile sperm. Chest X-ray shows the cardiac apex on the right and bibasal bronchiectasis. Sweat chloride is normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Cystic fibrosis",
+    "ok": false,
+    "why": "CF causes male infertility through congenital absence of the vas deferens (azoospermia), not immotile sperm, and sweat chloride is usually raised; situs inversus is not a feature."
+   },
+   {
+    "t": "Primary ciliary dyskinesia",
+    "ok": true,
+    "why": "Correct: dyskinetic cilia cause bronchiectasis, sinusitis, otitis and immotile sperm; about half have situs inversus (Kartagener syndrome)."
+   },
+   {
+    "t": "Young syndrome",
+    "ok": false,
+    "why": "Young syndrome gives sinusitis, bronchiectasis and obstructive azoospermia, but no situs inversus or immotile sperm."
+   },
+   {
+    "t": "Common variable immunodeficiency",
+    "ok": false,
+    "why": "CVID causes recurrent sinopulmonary infection and bronchiectasis but not situs inversus or immotile sperm."
+   },
+   {
+    "t": "Allergic bronchopulmonary aspergillosis",
+    "ok": false,
+    "why": "ABPA causes proximal bronchiectasis in asthma/CF, not situs inversus or infertility."
+   }
+  ],
+  "flip": "Bronchiectasis + sinusitis + dextrocardia/situs inversus + immotile sperm = primary ciliary dyskinesia (Kartagener syndrome).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Acute Respiratory Distress Syndrome",
+  "stem": "A 47-year-old woman develops bilateral pulmonary infiltrates 2 days after the onset of severe acute pancreatitis. Echocardiography shows normal left ventricular function. She is ventilated with PEEP 8 cmH2O and FiO2 0.60; PaO2 is 15 kPa (113 mmHg). How is her ARDS classified by the Berlin definition?",
+  "opts": [
+   {
+    "t": "Not ARDS, because the PaO2 is above 8 kPa",
+    "ok": false,
+    "why": "ARDS is graded on the PaO2/FiO2 ratio, not the absolute PaO2."
+   },
+   {
+    "t": "Mild ARDS",
+    "ok": false,
+    "why": "Mild ARDS is a PaO2/FiO2 of 201-300 mmHg (26.7-40 kPa)."
+   },
+   {
+    "t": "Moderate ARDS",
+    "ok": true,
+    "why": "Correct: PaO2/FiO2 = 113/0.6 = about 188 mmHg (25 kPa), which is in the moderate band (101-200 mmHg) with PEEP of at least 5 cmH2O."
+   },
+   {
+    "t": "Severe ARDS",
+    "ok": false,
+    "why": "Severe ARDS is a PaO2/FiO2 of 100 mmHg (13.3 kPa) or less."
+   },
+   {
+    "t": "Cardiogenic pulmonary oedema",
+    "ok": false,
+    "why": "Normal LV function makes hydrostatic oedema an unlikely explanation."
+   }
+  ],
+  "flip": "Berlin ARDS: onset within 1 week, bilateral opacities, not cardiac; PaO2/FiO2 (on PEEP of at least 5) 201-300 mild, 101-200 moderate, 100 or less severe (mmHg).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Upper Respiratory Tract Infections",
+  "stem": "A 30-year-old woman has a 2-day history of sore throat and fever of 38.6 C. She has no cough or coryza. Examination shows purulent tonsillar exudate and tender anterior cervical lymph nodes. She has no drug allergies. FeverPAIN score is 5. What is the most appropriate antibiotic?",
+  "opts": [
+   {
+    "t": "Amoxicillin",
+    "ok": false,
+    "why": "Amoxicillin causes a widespread rash if the illness is actually glandular fever, so it is avoided for sore throat."
+   },
+   {
+    "t": "Phenoxymethylpenicillin",
+    "ok": true,
+    "why": "Correct: for streptococcal-type sore throat needing antibiotics (FeverPAIN 4-5 or Centor 3-4), NICE recommends phenoxymethylpenicillin first line."
+   },
+   {
+    "t": "Clarithromycin",
+    "ok": false,
+    "why": "Clarithromycin is the alternative only for penicillin allergy."
+   },
+   {
+    "t": "Co-amoxiclav",
+    "ok": false,
+    "why": "Broad-spectrum co-amoxiclav is not indicated and has the same EBV rash risk."
+   },
+   {
+    "t": "Ciprofloxacin",
+    "ok": false,
+    "why": "Quinolones have poor streptococcal cover and are not used for pharyngitis."
+   }
+  ],
+  "flip": "Sore throat with FeverPAIN 4-5 or Centor 3-4: phenoxymethylpenicillin (clarithromycin if penicillin allergic); avoid amoxicillin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Interstitial Lung Disease",
+  "stem": "A 76-year-old woman has a 4-month history of dry cough and breathlessness on exertion. She has taken a low daily dose of an antibiotic for 3 years to prevent recurrent urinary tract infections. There are fine bibasal inspiratory crackles. High-resolution CT shows bibasal reticulation and ground-glass change. Spirometry is restrictive with reduced transfer factor. Which drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Trimethoprim",
+    "ok": false,
+    "why": "Trimethoprim is used for UTI prophylaxis but is not a recognised cause of pulmonary fibrosis."
+   },
+   {
+    "t": "Nitrofurantoin",
+    "ok": true,
+    "why": "Correct: long-term nitrofurantoin causes chronic pneumonitis/pulmonary fibrosis; stopping it is the key step."
+   },
+   {
+    "t": "Cefalexin",
+    "ok": false,
+    "why": "Cefalexin is not associated with interstitial lung disease."
+   },
+   {
+    "t": "Methenamine hippurate",
+    "ok": false,
+    "why": "Methenamine (a non-antibiotic UTI prophylaxis) is not associated with ILD."
+   },
+   {
+    "t": "Amoxicillin",
+    "ok": false,
+    "why": "Amoxicillin is not associated with pulmonary fibrosis."
+   }
+  ],
+  "flip": "Drug-induced pulmonary fibrosis: nitrofurantoin, amiodarone, methotrexate, bleomycin, busulfan.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chest Injury",
+  "stem": "A 33-year-old man is stabbed in the right chest. He is tachycardic and the right hemithorax is dull to percussion. Immediately after a right intercostal chest drain is inserted, 1700 mL of blood drains. He is given blood products. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Clamp the chest drain to tamponade the bleeding",
+    "ok": false,
+    "why": "Clamping does not stop the bleeding and can hide ongoing haemorrhage."
+   },
+   {
+    "t": "Insert a second chest drain",
+    "ok": false,
+    "why": "Another drain does nothing for major bleeding from the chest."
+   },
+   {
+    "t": "Urgent thoracotomy",
+    "ok": true,
+    "why": "Correct: massive haemothorax (more than 1500 mL straight away, or more than 200 mL/h for 2-4 hours) needs surgical thoracotomy."
+   },
+   {
+    "t": "CT pulmonary angiography",
+    "ok": false,
+    "why": "CTPA is for suspected PE; he needs surgery, not more imaging."
+   },
+   {
+    "t": "Pericardiocentesis",
+    "ok": false,
+    "why": "Pericardiocentesis treats tamponade, not haemothorax."
+   }
+  ],
+  "flip": "Massive haemothorax: more than 1.5 L at drain insertion or more than 200 mL/h for 2-4 h, then thoracotomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 15-year-old boy with asthma started montelukast as add-on therapy 6 weeks ago. His mother reports he has become irritable, has nightmares and recently voiced suicidal thoughts. What is the mechanism of action of the drug most likely responsible?",
+  "opts": [
+   {
+    "t": "Beta2-adrenoceptor agonism",
+    "ok": false,
+    "why": "This is how salbutamol/formoterol work; their adverse effects are tremor, tachycardia and hypokalaemia."
+   },
+   {
+    "t": "Cysteinyl leukotriene receptor 1 antagonism",
+    "ok": true,
+    "why": "Correct: montelukast blocks CysLT1 receptors; the MHRA warns of neuropsychiatric reactions including sleep disturbance, nightmares, agitation and suicidal thoughts."
+   },
+   {
+    "t": "Muscarinic M3 receptor antagonism",
+    "ok": false,
+    "why": "This is how tiotropium works; it causes dry mouth, not neuropsychiatric effects."
+   },
+   {
+    "t": "Phosphodiesterase inhibition",
+    "ok": false,
+    "why": "This is how theophylline works; it causes seizures and arrhythmias in toxicity."
+   },
+   {
+    "t": "Anti-IL-5 monoclonal antibody",
+    "ok": false,
+    "why": "Mepolizumab is for severe eosinophilic asthma and is not associated with this picture."
+   }
+  ],
+  "flip": "Montelukast (CysLT1 antagonist): MHRA warning for neuropsychiatric reactions (nightmares, agitation, depression, suicidal thinking).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chronic Obstructive Pulmonary Disease",
+  "stem": "A 38-year-old man who has never smoked has 2 years of progressive exertional breathlessness. Spirometry: FEV1/FVC 0.52 with no significant bronchodilator reversibility. CT chest shows panlobular emphysema mainly in the lower lobes. Liver function tests show a mildly raised ALT. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Sweat chloride test",
+    "ok": false,
+    "why": "CF causes bronchiectasis, not basal panlobular emphysema."
+   },
+   {
+    "t": "Serum alpha-1 antitrypsin level and phenotype",
+    "ok": true,
+    "why": "Correct: early-onset basal panlobular emphysema in a non-smoker with liver involvement suggests alpha-1 antitrypsin deficiency (PiZZ)."
+   },
+   {
+    "t": "Serum ACE",
+    "ok": false,
+    "why": "ACE is used in sarcoidosis, which causes mainly upper-zone fibrosis/nodal disease, not emphysema."
+   },
+   {
+    "t": "Total IgE and Aspergillus-specific IgE",
+    "ok": false,
+    "why": "These test for ABPA, which causes proximal bronchiectasis in asthma."
+   },
+   {
+    "t": "Serum immunoglobulins",
+    "ok": false,
+    "why": "Antibody deficiency causes bronchiectasis rather than panlobular emphysema."
+   }
+  ],
+  "flip": "COPD in a young non-smoker with basal panlobular emphysema (with or without liver disease): check alpha-1 antitrypsin level and phenotype.",
+  "check": false
+ }
+]

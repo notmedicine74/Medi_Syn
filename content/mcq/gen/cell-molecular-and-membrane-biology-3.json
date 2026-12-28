@@ -1,0 +1,353 @@
+[
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Gastric Cancer",
+  "stem": "A 71-year-old man has 3 months of epigastric discomfort, early satiety and 8 kg weight loss. Examination reveals a hard, non-tender 2 cm lymph node in the left supraclavicular fossa and an epigastric mass. Hb 96 g/L, MCV 71 fL. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Gastric adenocarcinoma",
+    "ok": true,
+    "why": "Virchow's node (Troisier's sign) with epigastric mass, weight loss and iron deficiency indicates upper GI malignancy."
+   },
+   {
+    "t": "Hodgkin lymphoma",
+    "ok": false,
+    "why": "Usually younger, with rubbery nodes, B symptoms and no epigastric mass with iron deficiency."
+   },
+   {
+    "t": "Tuberculous lymphadenitis",
+    "ok": false,
+    "why": "Matted, often fluctuant cervical nodes with constitutional symptoms; no epigastric mass."
+   },
+   {
+    "t": "Sarcoidosis",
+    "ok": false,
+    "why": "Bilateral hilar lymphadenopathy, typically younger; not hard supraclavicular node with GI symptoms."
+   },
+   {
+    "t": "Papillary thyroid carcinoma",
+    "ok": false,
+    "why": "Spreads to cervical nodes; would not explain dyspepsia, epigastric mass and iron deficiency."
+   }
+  ],
+  "flip": "Hard left supraclavicular node (Virchow's node, Troisier's sign) = metastatic upper GI, classically gastric, cancer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Gastric Cancer",
+  "stem": "Which infection is the strongest acquired risk factor for non-cardia gastric adenocarcinoma?",
+  "opts": [
+   {
+    "t": "Epstein-Barr virus",
+    "ok": false,
+    "why": "Found in a minority of gastric cancers but a much smaller population-attributable risk."
+   },
+   {
+    "t": "Human papillomavirus",
+    "ok": false,
+    "why": "Cervical, anogenital and oropharyngeal cancers."
+   },
+   {
+    "t": "Helicobacter pylori",
+    "ok": true,
+    "why": "Causes chronic gastritis, atrophy and intestinal metaplasia; WHO group 1 carcinogen for gastric cancer and MALT lymphoma."
+   },
+   {
+    "t": "Hepatitis B virus",
+    "ok": false,
+    "why": "Hepatocellular carcinoma."
+   },
+   {
+    "t": "Human herpesvirus 8",
+    "ok": false,
+    "why": "Kaposi sarcoma and primary effusion lymphoma."
+   }
+  ],
+  "flip": "H. pylori: chronic gastritis -> atrophy -> intestinal metaplasia -> dysplasia -> gastric adenocarcinoma; also gastric MALT lymphoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Gastric Cancer",
+  "stem": "A 62-year-old woman presents to her GP with 6 weeks of new upper abdominal pain and dyspepsia and 5 kg unintentional weight loss. She has no dysphagia and examination is unremarkable. According to NICE suspected cancer guidance, what is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Trial of full-dose proton pump inhibitor for 8 weeks",
+    "ok": false,
+    "why": "Inappropriate with red-flag weight loss at this age; delays diagnosis."
+   },
+   {
+    "t": "Helicobacter pylori stool antigen test and treat",
+    "ok": false,
+    "why": "Test-and-treat is for uncomplicated dyspepsia without alarm features."
+   },
+   {
+    "t": "Non-urgent CT abdomen",
+    "ok": false,
+    "why": "Does not provide tissue diagnosis; endoscopy is first line."
+   },
+   {
+    "t": "Barium swallow",
+    "ok": false,
+    "why": "Inferior to endoscopy and does not allow biopsy."
+   },
+   {
+    "t": "Urgent direct-access upper GI endoscopy within 2 weeks",
+    "ok": true,
+    "why": "NICE NG12: age >=55 with weight loss plus upper abdominal pain, reflux or dyspepsia warrants urgent OGD."
+   }
+  ],
+  "flip": "NICE NG12: urgent OGD for dysphagia at any age, or age >=55 with weight loss plus upper abdominal pain/reflux/dyspepsia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Tumour Markers",
+  "stem": "A 67-year-old man has 3 weeks of painless jaundice, pale stools, dark urine and weight loss. A non-tender gallbladder is palpable. CT shows a 3 cm mass in the head of the pancreas with a dilated common bile duct. Which serum tumour marker is most likely to be raised?",
+  "opts": [
+   {
+    "t": "CA-125",
+    "ok": false,
+    "why": "Ovarian cancer."
+   },
+   {
+    "t": "CA-19-9",
+    "ok": true,
+    "why": "Pancreatic adenocarcinoma (also biliary); can be falsely raised by biliary obstruction itself."
+   },
+   {
+    "t": "Alpha-fetoprotein",
+    "ok": false,
+    "why": "Hepatocellular carcinoma and yolk sac tumours."
+   },
+   {
+    "t": "CA-15-3",
+    "ok": false,
+    "why": "Breast cancer, especially metastatic."
+   },
+   {
+    "t": "Calcitonin",
+    "ok": false,
+    "why": "Medullary thyroid carcinoma."
+   }
+  ],
+  "flip": "CA-19-9 = pancreatic cancer marker; Courvoisier's law: painless jaundice + palpable gallbladder suggests malignancy, not stones.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Tumour Markers",
+  "stem": "A 2-year-old boy presents with an abdominal mass crossing the midline, periorbital bruising and raised urinary catecholamine metabolites (HVA and VMA). Which additional serum tumour marker is typically raised in this tumour?",
+  "opts": [
+   {
+    "t": "Neuron-specific enolase",
+    "ok": true,
+    "why": "Raised in neuroblastoma and small-cell lung cancer (neuroendocrine tumours)."
+   },
+   {
+    "t": "Prostate-specific antigen",
+    "ok": false,
+    "why": "Prostate tissue only."
+   },
+   {
+    "t": "Carcinoembryonic antigen",
+    "ok": false,
+    "why": "Colorectal and gastric adenocarcinoma."
+   },
+   {
+    "t": "Beta-hCG",
+    "ok": false,
+    "why": "Germ cell tumours and choriocarcinoma."
+   },
+   {
+    "t": "CA-125",
+    "ok": false,
+    "why": "Ovarian epithelial cancer."
+   }
+  ],
+  "flip": "NSE: neuroblastoma and small-cell lung cancer; neuroblastoma also has raised urinary VMA/HVA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Local Invasion and Metastatic Disease",
+  "stem": "A 74-year-old man has 2 months of low back pain. Alkaline phosphatase is 410 U/L (30-130), adjusted calcium 2.38 mmol/L. Radiographs show multiple dense, osteosclerotic lesions throughout the lumbar spine and pelvis. Which primary tumour is most likely?",
+  "opts": [
+   {
+    "t": "Renal cell carcinoma",
+    "ok": false,
+    "why": "Bone metastases are typically purely lytic and expansile."
+   },
+   {
+    "t": "Thyroid carcinoma",
+    "ok": false,
+    "why": "Bone metastases are typically lytic."
+   },
+   {
+    "t": "Prostate adenocarcinoma",
+    "ok": true,
+    "why": "Classically produces osteosclerotic (osteoblastic) bone metastases with raised ALP."
+   },
+   {
+    "t": "Multiple myeloma",
+    "ok": false,
+    "why": "Punched-out purely lytic lesions with normal ALP."
+   },
+   {
+    "t": "Squamous cell lung carcinoma",
+    "ok": false,
+    "why": "Bone metastases are predominantly lytic, often with hypercalcaemia."
+   }
+  ],
+  "flip": "Sclerotic bone metastases: prostate (also breast can be mixed, carcinoid); lytic: renal, thyroid, lung, myeloma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "During DNA replication, the two strands of the double helix must be separated at the replication fork before a new strand can be synthesised. Which enzyme is responsible for this separation?",
+  "opts": [
+   {
+    "t": "DNA primase",
+    "ok": false,
+    "why": "Synthesises short RNA primers for DNA polymerase."
+   },
+   {
+    "t": "DNA ligase",
+    "ok": false,
+    "why": "Joins Okazaki fragments by sealing phosphodiester bonds."
+   },
+   {
+    "t": "DNA helicase",
+    "ok": true,
+    "why": "Unwinds the double helix by breaking hydrogen bonds between base pairs at the replication fork."
+   },
+   {
+    "t": "Telomerase",
+    "ok": false,
+    "why": "Reverse transcriptase that extends chromosome ends."
+   },
+   {
+    "t": "DNA polymerase III",
+    "ok": false,
+    "why": "Main replicative polymerase extending new strands 5' to 3' (in prokaryotes)."
+   }
+  ],
+  "flip": "Helicase unwinds; topoisomerase relieves supercoiling; primase lays RNA primer; polymerase extends 5'->3'; ligase seals.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "Adipocytes secrete a hormone that acts on the arcuate nucleus of the hypothalamus to suppress appetite and increase energy expenditure. Circulating levels are high in most people with obesity, reflecting central resistance to its action. Which hormone is this?",
+  "opts": [
+   {
+    "t": "Ghrelin",
+    "ok": false,
+    "why": "Secreted by the stomach; stimulates hunger and falls after meals."
+   },
+   {
+    "t": "Leptin",
+    "ok": true,
+    "why": "Adipocyte-derived satiety hormone; levels rise with fat mass, and common obesity is a leptin-resistant state."
+   },
+   {
+    "t": "Adiponectin",
+    "ok": false,
+    "why": "Adipokine that improves insulin sensitivity; levels are reduced in obesity."
+   },
+   {
+    "t": "Neuropeptide Y",
+    "ok": false,
+    "why": "Orexigenic hypothalamic neuropeptide, not secreted by adipocytes."
+   },
+   {
+    "t": "Glucagon-like peptide-1",
+    "ok": false,
+    "why": "Secreted by intestinal L cells; promotes satiety and insulin secretion."
+   }
+  ],
+  "flip": "Leptin (from fat) suppresses appetite; obesity = high leptin with resistance; congenital leptin deficiency is a rare treatable monogenic obesity.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "A 39-year-old woman has gained 18 kg over 12 months with a BMI of 36 kg/m2. She has new hypertension, proximal muscle weakness, easy bruising, purple abdominal striae and a fasting glucose of 7.4 mmol/L. She takes no medication. What is the most appropriate initial investigation?",
+  "opts": [
+   {
+    "t": "Overnight 1 mg dexamethasone suppression test",
+    "ok": true,
+    "why": "First-line screen for Cushing's syndrome (alternatives: late-night salivary cortisol, 24-h urinary free cortisol)."
+   },
+   {
+    "t": "Random morning serum cortisol",
+    "ok": false,
+    "why": "Poor discriminator because of diurnal variation and stress."
+   },
+   {
+    "t": "Plasma ACTH level",
+    "ok": false,
+    "why": "Used after biochemical confirmation of Cushing's to localise the cause."
+   },
+   {
+    "t": "MRI pituitary",
+    "ok": false,
+    "why": "Imaging only after biochemical confirmation and ACTH-dependence established."
+   },
+   {
+    "t": "Short Synacthen test",
+    "ok": false,
+    "why": "Tests for adrenal insufficiency, not cortisol excess."
+   }
+  ],
+  "flip": "Suspected Cushing's in obesity: confirm hypercortisolism first (overnight DST, salivary or urinary cortisol), then ACTH, then imaging.",
+  "check": false
+ }
+]

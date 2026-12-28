@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-neurology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Facioscapulohumeral Muscular Dystrophy",
+  "stem": "A 24-year-old man has difficulty whistling and drinking through a straw, and cannot lift his arms above his head. Examination shows bilateral facial weakness, winging of both scapulae and asymmetric weakness of biceps and triceps with sparing of deltoid. His father has similar problems. Creatine kinase is 420 U/L (25-200). What is the most likely genetic basis?",
+  "opts": [
+   {
+    "t": "Contraction of the D4Z4 repeat array on chromosome 4q35",
+    "ok": true,
+    "why": "Correct: FSHD1 is autosomal dominant, due to D4Z4 contraction at 4q35 causing DUX4 expression."
+   },
+   {
+    "t": "CTG repeat expansion in DMPK on chromosome 19",
+    "ok": false,
+    "why": "Myotonic dystrophy type 1: distal weakness, myotonia, cataracts, frontal balding."
+   },
+   {
+    "t": "Deletion in the dystrophin gene on Xp21",
+    "ok": false,
+    "why": "Duchenne/Becker: X-linked, proximal weakness, very high CK, father-to-son transmission impossible."
+   },
+   {
+    "t": "GAA repeat expansion in frataxin",
+    "ok": false,
+    "why": "Friedreich's ataxia: autosomal recessive ataxia, not facial/scapular myopathy."
+   },
+   {
+    "t": "Survival motor neuron 1 (SMN1) deletion",
+    "ok": false,
+    "why": "Spinal muscular atrophy: anterior horn cell disease, autosomal recessive."
+   }
+  ],
+  "flip": "FSHD: autosomal dominant, D4Z4 contraction 4q35; facial weakness + scapular winging, often asymmetric.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Poliomyelitis",
+  "stem": "A 63-year-old man who had paralytic poliomyelitis affecting his left leg aged 4 years, with good recovery, reports 2 years of new fatigue, muscle pain and slowly progressive weakness of the left leg. There are no sensory symptoms. The left leg is wasted with reduced reflexes; sensation is normal. Creatine kinase is normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Post-polio syndrome",
+    "ok": true,
+    "why": "Correct: new weakness/fatigue decades after polio in previously affected muscles, from failure of enlarged reinnervated motor units."
+   },
+   {
+    "t": "Reactivation of poliovirus infection",
+    "ok": false,
+    "why": "Post-polio syndrome is not due to viral reactivation or persistence."
+   },
+   {
+    "t": "Amyotrophic lateral sclerosis",
+    "ok": false,
+    "why": "ALS gives mixed UMN and LMN signs and progresses relentlessly across regions."
+   },
+   {
+    "t": "Chronic inflammatory demyelinating polyneuropathy",
+    "ok": false,
+    "why": "CIDP causes sensory as well as motor features and symmetrical involvement."
+   },
+   {
+    "t": "Lumbar canal stenosis",
+    "ok": false,
+    "why": "Would give exertional leg pain and sensory symptoms relieved by flexion."
+   }
+  ],
+  "flip": "Post-polio syndrome: new fatigue and weakness 15+ years after polio; not viral reactivation; supportive management.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "CNS Tumours",
+  "stem": "A 61-year-old man has 6 weeks of personality change, headache and left-sided weakness. Contrast MRI shows a large irregular ring-enhancing lesion with central necrosis and surrounding oedema in the right frontal lobe, extending across the corpus callosum. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Glioblastoma",
+    "ok": true,
+    "why": "Correct: most common primary malignant brain tumour in adults; ring enhancement, necrosis, 'butterfly' spread across corpus callosum."
+   },
+   {
+    "t": "Meningioma",
+    "ok": false,
+    "why": "Extra-axial, dural-based, homogeneously enhancing with dural tail."
+   },
+   {
+    "t": "Pilocytic astrocytoma",
+    "ok": false,
+    "why": "Childhood tumour, usually cerebellar cystic lesion with mural nodule."
+   },
+   {
+    "t": "Oligodendroglioma",
+    "ok": false,
+    "why": "Usually calcified frontal lesion with little enhancement; 1p/19q co-deletion."
+   },
+   {
+    "t": "Pituitary macroadenoma",
+    "ok": false,
+    "why": "Sellar lesion presenting with bitemporal hemianopia/endocrine features."
+   }
+  ],
+  "flip": "Glioblastoma: IDH-wildtype, ring-enhancing necrotic mass, crosses corpus callosum; surgery + radiotherapy + temozolomide.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Headache-Primary and Secondary",
+  "stem": "A 38-year-old woman with migraine reports that her headaches have become daily over 4 months. She takes paracetamol on most days and sumatriptan on about 15 days a month. Neurological examination and fundoscopy are normal. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Advise stopping the paracetamol and sumatriptan abruptly for at least 1 month",
+    "ok": true,
+    "why": "Correct: medication overuse headache (triptan >=10 days/month); NICE advises abrupt withdrawal of overused simple analgesics/triptans."
+   },
+   {
+    "t": "Gradually taper sumatriptan over 6 months",
+    "ok": false,
+    "why": "Gradual withdrawal is reserved for opioids; triptans and simple analgesics are stopped abruptly."
+   },
+   {
+    "t": "Switch sumatriptan to codeine",
+    "ok": false,
+    "why": "Opioids worsen medication overuse headache."
+   },
+   {
+    "t": "Arrange urgent MRI of the brain",
+    "ok": false,
+    "why": "Normal examination and a typical history do not need imaging."
+   },
+   {
+    "t": "Increase sumatriptan to twice daily",
+    "ok": false,
+    "why": "More acute medication perpetuates the problem."
+   }
+  ],
+  "flip": "Medication overuse headache: triptans/opioids/combination >=10 days/month or simple analgesics >=15; stop abruptly (opioids taper).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cerebellum Neuroanatomy",
+  "stem": "A 55-year-old man has 1 day of unsteadiness. Examination shows past-pointing and intention tremor in the right arm, dysdiadochokinesis of the right hand and a tendency to fall to the right. Power and sensation are normal. Where is the lesion most likely to be?",
+  "opts": [
+   {
+    "t": "Right cerebellar hemisphere",
+    "ok": true,
+    "why": "Correct: cerebellar hemisphere lesions cause ipsilateral limb ataxia."
+   },
+   {
+    "t": "Left cerebellar hemisphere",
+    "ok": false,
+    "why": "Cerebellar signs are ipsilateral, so a left lesion gives left-sided signs."
+   },
+   {
+    "t": "Cerebellar vermis",
+    "ok": false,
+    "why": "Vermis lesions cause truncal/gait ataxia with relatively normal limb coordination."
+   },
+   {
+    "t": "Left internal capsule",
+    "ok": false,
+    "why": "Would cause contralateral weakness, not isolated ataxia."
+   },
+   {
+    "t": "Right dorsal column",
+    "ok": false,
+    "why": "Gives sensory ataxia with positive Romberg and loss of proprioception."
+   }
+  ],
+  "flip": "Cerebellar hemisphere lesion = ipsilateral limb signs (DANISH); vermis = truncal ataxia (e.g. alcohol).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Unconsciousness and Coma",
+  "stem": "A 47-year-old man is found collapsed. He opens his eyes only to a painful stimulus, makes incomprehensible groaning sounds and pulls his arm away from a trapezius squeeze but does not localise it. What is his Glasgow Coma Scale score?",
+  "opts": [
+   {
+    "t": "8",
+    "ok": true,
+    "why": "Correct: E2 + V2 + M4 (withdrawal) = 8."
+   },
+   {
+    "t": "7",
+    "ok": false,
+    "why": "Would require abnormal flexion (M3) or less."
+   },
+   {
+    "t": "9",
+    "ok": false,
+    "why": "Would require localising (M5) or better verbal/eye responses."
+   },
+   {
+    "t": "6",
+    "ok": false,
+    "why": "Underestimates: E2 V2 M4."
+   },
+   {
+    "t": "10",
+    "ok": false,
+    "why": "Overestimates his responses."
+   }
+  ],
+  "flip": "GCS: E4 V5 M6; withdrawal = M4, localising = M5; GCS <=8 usually needs airway protection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Epilepsy and Seizures",
+  "stem": "A 34-year-old woman with epilepsy has a generalised tonic-clonic seizure that has lasted 15 minutes. She has received buccal midazolam from paramedics and intravenous lorazepam 4 mg 5 minutes ago, but is still seizing. Airway, oxygen and glucose have been addressed. What is the most appropriate next drug?",
+  "opts": [
+   {
+    "t": "Intravenous levetiracetam",
+    "ok": true,
+    "why": "Correct: NICE NG217 second-line treatment after two benzodiazepine doses is IV levetiracetam, phenytoin or sodium valproate; levetiracetam is the only such option listed."
+   },
+   {
+    "t": "A third dose of intravenous lorazepam",
+    "ok": false,
+    "why": "No more than two doses of benzodiazepine should be given."
+   },
+   {
+    "t": "Thiopental with rapid sequence intubation",
+    "ok": false,
+    "why": "Third-line if seizures persist after a second-line drug."
+   },
+   {
+    "t": "Oral carbamazepine",
+    "ok": false,
+    "why": "Not used in status epilepticus and may worsen some generalised epilepsies."
+   },
+   {
+    "t": "Intravenous magnesium sulfate",
+    "ok": false,
+    "why": "For eclampsia, not general status epilepticus."
+   }
+  ],
+  "flip": "Status epilepticus: benzodiazepine x2 (max), then levetiracetam (or phenytoin/valproate), then anaesthesia/ICU.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Dizziness and Vertigo",
+  "stem": "A 44-year-old woman developed constant severe vertigo with nausea and vomiting 1 day after a viral illness. Hearing is normal. There is horizontal nystagmus beating to the right, the head impulse test shows a corrective saccade when the head is turned to the left, and skew deviation is absent. She can walk with support. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Left vestibular neuritis",
+    "ok": true,
+    "why": "Correct: acute vestibular syndrome, no hearing loss, abnormal head impulse on the left (affected side), fast phase away from the lesion."
+   },
+   {
+    "t": "Labyrinthitis",
+    "ok": false,
+    "why": "Labyrinthitis also causes hearing loss/tinnitus."
+   },
+   {
+    "t": "Benign paroxysmal positional vertigo",
+    "ok": false,
+    "why": "Brief positional episodes lasting seconds, not constant vertigo."
+   },
+   {
+    "t": "Posterior circulation stroke",
+    "ok": false,
+    "why": "Head impulse test is usually normal in central vertigo (HINTS)."
+   },
+   {
+    "t": "Meniere's disease",
+    "ok": false,
+    "why": "Recurrent attacks lasting hours with fluctuating hearing loss, tinnitus and aural fullness."
+   }
+  ],
+  "flip": "HINTS: abnormal head impulse, unidirectional nystagmus, no skew = peripheral (vestibular neuritis); normal head impulse suggests stroke.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Neuroanatomy",
+  "stem": "A 66-year-old man has sudden vertigo, vomiting and hoarseness. Examination shows a left Horner syndrome, loss of pain and temperature sensation over the left face and right side of the body, left limb ataxia and reduced left palatal elevation. Limb power is normal. Occlusion of which artery is most likely?",
+  "opts": [
+   {
+    "t": "Left posterior inferior cerebellar artery",
+    "ok": true,
+    "why": "Correct: lateral medullary (Wallenberg) syndrome; ipsilateral face, contralateral body pain/temperature loss."
+   },
+   {
+    "t": "Left anterior inferior cerebellar artery",
+    "ok": false,
+    "why": "Lateral pontine syndrome: includes ipsilateral facial palsy and deafness."
+   },
+   {
+    "t": "Right posterior inferior cerebellar artery",
+    "ok": false,
+    "why": "Signs would be ipsilateral on the right face."
+   },
+   {
+    "t": "Anterior spinal artery",
+    "ok": false,
+    "why": "Medial medullary syndrome: contralateral hemiparesis, ipsilateral tongue weakness."
+   },
+   {
+    "t": "Left middle cerebral artery",
+    "ok": false,
+    "why": "Cortical signs with contralateral weakness and aphasia."
+   }
+  ],
+  "flip": "Lateral medullary syndrome (PICA/vertebral): ipsilateral face + contralateral body spinothalamic loss, Horner, ataxia, bulbar palsy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Acoustic Neuroma",
+  "stem": "A 22-year-old woman has bilateral progressive hearing loss. MRI shows bilateral vestibular schwannomas and a parasagittal meningioma. She has juvenile posterior subcapsular cataracts. On which chromosome is the causative gene located?",
+  "opts": [
+   {
+    "t": "Chromosome 22",
+    "ok": true,
+    "why": "Correct: NF2 (merlin) on 22q12; bilateral vestibular schwannomas are diagnostic."
+   },
+   {
+    "t": "Chromosome 17",
+    "ok": false,
+    "why": "NF1 (neurofibromin): cafe-au-lait macules, neurofibromas, Lisch nodules."
+   },
+   {
+    "t": "Chromosome 3",
+    "ok": false,
+    "why": "Von Hippel-Lindau: haemangioblastomas, renal cell carcinoma."
+   },
+   {
+    "t": "Chromosome 9",
+    "ok": false,
+    "why": "Tuberous sclerosis TSC1 (hamartin)."
+   },
+   {
+    "t": "Chromosome 16",
+    "ok": false,
+    "why": "Tuberous sclerosis TSC2/ADPKD1; not schwannomas."
+   }
+  ],
+  "flip": "Bilateral vestibular schwannomas = NF2 (chromosome 22, merlin); NF1 is chromosome 17.",
+  "check": false
+ }
+]

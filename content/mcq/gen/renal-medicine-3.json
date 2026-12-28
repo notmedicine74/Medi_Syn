@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-renal-medicine-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "A 74-year-old woman is found on the floor at home after lying there for an estimated 36 hours. Creatinine 312 umol/L (baseline 70), potassium 6.1 mmol/L, corrected calcium 1.95 mmol/L. Urine dipstick is strongly positive for blood, but urine microscopy shows no red cells. What is the most likely cause of her AKI?",
+  "opts": [
+   {
+    "t": "Rhabdomyolysis",
+    "ok": true,
+    "why": "Correct: myoglobinuria gives a positive dipstick for blood with no red cells; also hyperkalaemia and hypocalcaemia after a long lie. Check CK."
+   },
+   {
+    "t": "Rapidly progressive glomerulonephritis",
+    "ok": false,
+    "why": "GN gives dysmorphic red cells and red cell casts on microscopy."
+   },
+   {
+    "t": "Renal infarction",
+    "ok": false,
+    "why": "Infarction usually gives loin pain and haematuria with red cells, and a raised LDH."
+   },
+   {
+    "t": "Acute interstitial nephritis",
+    "ok": false,
+    "why": "AIN gives white cells/white cell casts, not dipstick blood without red cells."
+   },
+   {
+    "t": "Bladder carcinoma",
+    "ok": false,
+    "why": "This causes haematuria with red cells on microscopy and does not explain the AKI after a long lie."
+   }
+  ],
+  "flip": "Dipstick blood positive but no red cells on microscopy = myoglobin (rhabdomyolysis) or haemoglobin; check CK.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Nephrotic Syndrome",
+  "stem": "A 45-year-old man has nephrotic syndrome with serum albumin 18 g/L and urine protein:creatinine ratio 950 mg/mmol. His fasting total cholesterol is 11.2 mmol/L. What is the main mechanism of his hyperlipidaemia?",
+  "opts": [
+   {
+    "t": "Urinary loss of high-density lipoprotein",
+    "ok": false,
+    "why": "HDL is usually normal or only slightly reduced; urinary lipoprotein loss is not the driver. The main mechanism is increased hepatic synthesis (with reduced clearance)."
+   },
+   {
+    "t": "Increased hepatic lipoprotein synthesis in response to low plasma oncotic pressure",
+    "ok": true,
+    "why": "Correct: hypoalbuminaemia/low oncotic pressure drives increased hepatic synthesis of apoB-containing lipoproteins (with reduced catabolism)."
+   },
+   {
+    "t": "Associated primary hypothyroidism",
+    "ok": false,
+    "why": "There is nothing to suggest hypothyroidism; urinary loss of thyroxine-binding globulin alters thyroid tests but does not explain nephrotic hyperlipidaemia."
+   },
+   {
+    "t": "Corticosteroid treatment",
+    "ok": false,
+    "why": "Steroids can worsen lipids, but hyperlipidaemia is part of the untreated syndrome."
+   },
+   {
+    "t": "Insulin resistance from hyperglycaemia",
+    "ok": false,
+    "why": "This is not the mechanism in nephrotic syndrome."
+   }
+  ],
+  "flip": "Nephrotic hyperlipidaemia: low oncotic pressure drives increased hepatic lipoprotein synthesis, plus reduced clearance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "IgA Nephropathy",
+  "stem": "A 32-year-old man with biopsy-proven IgA nephropathy has blood pressure 142/90 mmHg, eGFR 72 mL/min/1.73m2 and proteinuria of 1.2 g/day. He takes no medication. What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "High-dose oral prednisolone",
+    "ok": false,
+    "why": "Steroids are considered only for high-risk disease that persists despite optimised supportive care, because of their toxicity."
+   },
+   {
+    "t": "ACE inhibitor titrated to the maximum tolerated dose",
+    "ok": true,
+    "why": "Correct: optimised supportive care with RAS blockade (ACEi/ARB) to control BP and reduce proteinuria is first line."
+   },
+   {
+    "t": "Tonsillectomy",
+    "ok": false,
+    "why": "Tonsillectomy is not recommended in UK/European practice."
+   },
+   {
+    "t": "Cyclophosphamide",
+    "ok": false,
+    "why": "Reserved for rapidly progressive crescentic IgA nephropathy."
+   },
+   {
+    "t": "No treatment; monitor annually",
+    "ok": false,
+    "why": "Proteinuria above 0.5 g/day with hypertension needs treatment."
+   }
+  ],
+  "flip": "IgA nephropathy with proteinuria or hypertension: maximal ACEi/ARB first (SGLT2 inhibitor as an add-on); immunosuppression only for persistent high-risk disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Membranous Nephropathy",
+  "stem": "A 69-year-old man who smokes 30 cigarettes a day presents with nephrotic syndrome. Renal biopsy shows membranous nephropathy. Serum anti-PLA2R antibodies are negative. He has lost 6 kg in weight over 3 months. Which investigation is most important next?",
+  "opts": [
+   {
+    "t": "Repeat renal biopsy",
+    "ok": false,
+    "why": "The histology is already diagnostic."
+   },
+   {
+    "t": "CT chest, abdomen and pelvis",
+    "ok": true,
+    "why": "Correct: PLA2R-negative membranous nephropathy in an older smoker with weight loss suggests secondary disease, especially solid tumours (lung, GI, prostate)."
+   },
+   {
+    "t": "Anti-GBM antibodies",
+    "ok": false,
+    "why": "Anti-GBM disease presents as RPGN, not membranous nephrotic syndrome."
+   },
+   {
+    "t": "Serum ANCA",
+    "ok": false,
+    "why": "ANCA vasculitis causes pauci-immune crescentic GN."
+   },
+   {
+    "t": "Renal artery Doppler",
+    "ok": false,
+    "why": "This is not relevant to nephrotic syndrome."
+   }
+  ],
+  "flip": "Membranous nephropathy: anti-PLA2R positive = primary; PLA2R negative especially in older patients = look for cancer, SLE, hepatitis B, drugs (NSAIDs, penicillamine, gold).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Renal Artery Stenosis",
+  "stem": "A 28-year-old woman has blood pressure 172/104 mmHg despite two agents. Creatinine is normal and potassium 3.3 mmol/L. There is an epigastric bruit. CT angiography shows a 'string of beads' appearance of the mid-to-distal right renal artery. What is the most appropriate definitive management?",
+  "opts": [
+   {
+    "t": "Lifelong ACE inhibitor alone",
+    "ok": false,
+    "why": "Medical therapy alone does not address a lesion that is often curable in fibromuscular dysplasia."
+   },
+   {
+    "t": "Percutaneous transluminal renal angioplasty without stenting",
+    "ok": true,
+    "why": "Correct: fibromuscular dysplasia responds well to balloon angioplasty, which often cures the hypertension; stents are not routinely needed."
+   },
+   {
+    "t": "Renal artery stenting with statin therapy",
+    "ok": false,
+    "why": "Stenting is not routinely used; atherosclerotic RAS (ASTRAL/CORAL) is the setting for statin-based medical management."
+   },
+   {
+    "t": "Right nephrectomy",
+    "ok": false,
+    "why": "Nephrectomy is a last resort."
+   },
+   {
+    "t": "Adrenalectomy",
+    "ok": false,
+    "why": "There is no adrenal lesion; the low potassium is from secondary hyperaldosteronism."
+   }
+  ],
+  "flip": "Fibromuscular dysplasia (young woman, 'string of beads', mid-distal renal artery): balloon angioplasty, often curative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Drug Nephrotoxicity",
+  "stem": "A 52-year-old man with bipolar disorder has taken lithium for 15 years. He reports passing large volumes of urine and drinking 6 L/day. Serum sodium 147 mmol/L, glucose and calcium normal. In a water deprivation test, urine osmolality stays at 210 mOsm/kg and does not rise after desmopressin. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Cranial diabetes insipidus",
+    "ok": false,
+    "why": "In cranial DI, urine osmolality rises considerably after desmopressin."
+   },
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Urine concentrates with water deprivation and serum sodium tends to be low-normal."
+   },
+   {
+    "t": "Nephrogenic diabetes insipidus",
+    "ok": true,
+    "why": "Correct: lithium enters collecting duct cells via ENaC and impairs the ADH/aquaporin-2 response, so there is no response to desmopressin."
+   },
+   {
+    "t": "SIADH",
+    "ok": false,
+    "why": "SIADH causes hyponatraemia with concentrated urine."
+   },
+   {
+    "t": "Lithium-induced hypercalcaemia",
+    "ok": false,
+    "why": "Calcium is normal; hypercalcaemia can cause nephrogenic DI but is excluded here."
+   }
+  ],
+  "flip": "Lithium causes nephrogenic DI: no rise in urine osmolality after desmopressin; amiloride can help.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Tubular Physiology",
+  "stem": "A 34-year-old woman with Sjogren syndrome has recurrent renal stones. Bloods: Na 139, K 2.9, Cl 114 mmol/L, bicarbonate 15 mmol/L (normal anion gap). Early morning urine pH is 6.6 despite the acidosis. X-ray shows nephrocalcinosis. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Type 1 (distal) renal tubular acidosis",
+    "ok": true,
+    "why": "Correct: failure of distal H+ secretion means urine pH cannot fall below 5.5; hypokalaemia, nephrocalcinosis and stones; associated with Sjogren syndrome."
+   },
+   {
+    "t": "Type 2 (proximal) renal tubular acidosis",
+    "ok": false,
+    "why": "Proximal RTA can acidify urine once bicarbonate falls (urine pH below 5.5) and rarely causes stones."
+   },
+   {
+    "t": "Type 4 renal tubular acidosis",
+    "ok": false,
+    "why": "Type 4 (hypoaldosteronism) causes hyperkalaemia."
+   },
+   {
+    "t": "Diarrhoea-related acidosis",
+    "ok": false,
+    "why": "GI bicarbonate loss gives appropriately acidic urine (negative urine anion gap)."
+   },
+   {
+    "t": "Gitelman syndrome",
+    "ok": false,
+    "why": "Gitelman syndrome causes hypokalaemic metabolic alkalosis."
+   }
+  ],
+  "flip": "Distal (type 1) RTA: normal anion gap acidosis, low K, urine pH above 5.5, nephrocalcinosis/stones; causes include Sjogren and SLE.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Renal Replacement Therapy",
+  "stem": "A 41-year-old man had a renal transplant 9 months ago and takes tacrolimus, mycophenolate and prednisolone. He was EBV-seronegative before transplantation and received a graft from an EBV-seropositive donor. He now has fever, weight loss and generalised lymphadenopathy. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Acute cellular rejection",
+    "ok": false,
+    "why": "Rejection causes a rising creatinine and graft tenderness, not generalised lymphadenopathy."
+   },
+   {
+    "t": "Post-transplant lymphoproliferative disorder",
+    "ok": true,
+    "why": "Correct: PTLD is EBV-driven B-cell proliferation; the highest risk is an EBV-negative recipient of an EBV-positive organ, usually in the first year; the first step is to reduce immunosuppression."
+   },
+   {
+    "t": "CMV disease",
+    "ok": false,
+    "why": "CMV causes fever, leucopenia, hepatitis, colitis or pneumonitis rather than bulky lymphadenopathy."
+   },
+   {
+    "t": "Tacrolimus toxicity",
+    "ok": false,
+    "why": "This causes nephrotoxicity, tremor and hyperglycaemia."
+   },
+   {
+    "t": "BK virus nephropathy",
+    "ok": false,
+    "why": "BK causes graft dysfunction with decoy cells, not lymphadenopathy."
+   }
+  ],
+  "flip": "PTLD: EBV-driven, greatest risk in an EBV-negative recipient of an EBV-positive graft; treat by reducing immunosuppression, with or without rituximab.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Urinary Tract Infection – Pyelonephritis",
+  "stem": "A 27-year-old woman who is 14 weeks pregnant has routine antenatal urine culture showing more than 10^5 CFU/mL of E. coli sensitive to nitrofurantoin, amoxicillin and cefalexin. She has no symptoms. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "No treatment as she is asymptomatic",
+    "ok": false,
+    "why": "Asymptomatic bacteriuria in pregnancy is treated because it raises the risk of pyelonephritis and preterm delivery."
+   },
+   {
+    "t": "Treat with an appropriate antibiotic (e.g. nitrofurantoin for 7 days) and send a test-of-cure culture",
+    "ok": true,
+    "why": "Correct: NICE NG109 recommends an immediate antibiotic for asymptomatic bacteriuria in pregnancy, chosen from nitrofurantoin, amoxicillin or cefalexin by culture sensitivities, for 7 days; a repeat culture after treatment (test of cure) is standard UK practice (CKS)."
+   },
+   {
+    "t": "Trimethoprim for 3 days",
+    "ok": false,
+    "why": "Trimethoprim is not one of NICE's choices in pregnancy (folate antagonist, teratogenic risk in the first trimester), its sensitivity is not reported here, and 3 days is too short; pregnancy needs 7 days."
+   },
+   {
+    "t": "Ciprofloxacin for 7 days",
+    "ok": false,
+    "why": "Quinolones are avoided in pregnancy."
+   },
+   {
+    "t": "Admit for IV gentamicin",
+    "ok": false,
+    "why": "She is well; IV therapy is for pyelonephritis/sepsis."
+   }
+  ],
+  "flip": "Asymptomatic bacteriuria in pregnancy: always treat for 7 days (nitrofurantoin, amoxicillin or cefalexin, guided by culture) and send a test-of-cure culture; avoid trimethoprim in pregnancy (especially 1st trimester) and nitrofurantoin at term.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Glomerulonephritis (Nephrotic and Nephritic syndrome)",
+  "stem": "A 26-year-old woman with SLE has new oedema and hypertension. Creatinine 148 umol/L, urine protein:creatinine ratio 320 mg/mmol, active urinary sediment with red cell casts, low C3 and C4, and high anti-dsDNA titre. Renal biopsy shows diffuse proliferative lupus nephritis (ISN/RPS class IV). What is the most appropriate induction therapy?",
+  "opts": [
+   {
+    "t": "Hydroxychloroquine alone",
+    "ok": false,
+    "why": "Hydroxychloroquine is given as background therapy to all patients but is not enough induction for class IV disease."
+   },
+   {
+    "t": "ACE inhibitor alone",
+    "ok": false,
+    "why": "This is supportive care only."
+   },
+   {
+    "t": "Glucocorticoids plus mycophenolate mofetil",
+    "ok": true,
+    "why": "Correct: class III/IV lupus nephritis induction uses steroids plus MMF (or low-dose IV cyclophosphamide), with hydroxychloroquine."
+   },
+   {
+    "t": "Plasma exchange",
+    "ok": false,
+    "why": "No proven benefit in lupus nephritis, apart from TMA overlap."
+   },
+   {
+    "t": "Tacrolimus monotherapy",
+    "ok": false,
+    "why": "Calcineurin inhibitors are used in combination regimens, not as monotherapy for induction."
+   }
+  ],
+  "flip": "Class III/IV lupus nephritis: induction with steroids plus mycophenolate or IV cyclophosphamide, and hydroxychloroquine for all.",
+  "check": false
+ }
+]

@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-cardiology-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac Tamponade",
+  "stem": "A 58-year-old man with metastatic lung adenocarcinoma presents with increasing breathlessness over 3 days. BP 82/54 mmHg, pulse 124 bpm, JVP raised at 9 cm. Heart sounds are quiet. Systolic BP falls by 18 mmHg on inspiration. ECG shows sinus tachycardia with low-voltage QRS complexes and electrical alternans. Bedside echocardiography shows a large circumferential pericardial effusion with right ventricular diastolic collapse. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "IV furosemide 80 mg",
+    "ok": false,
+    "why": "Diuresis reduces preload and worsens tamponade physiology."
+   },
+   {
+    "t": "Echocardiography-guided pericardiocentesis",
+    "ok": true,
+    "why": "Haemodynamically compromising tamponade requires urgent drainage of the effusion."
+   },
+   {
+    "t": "IV glyceryl trinitrate infusion",
+    "ok": false,
+    "why": "Venodilators drop preload and can precipitate cardiac arrest in tamponade."
+   },
+   {
+    "t": "Oral colchicine and ibuprofen",
+    "ok": false,
+    "why": "Anti-inflammatory therapy treats pericarditis but not haemodynamic compromise."
+   },
+   {
+    "t": "Referral for surgical pericardial window within 72 hours",
+    "ok": false,
+    "why": "A window may prevent recurrence later, but the shocked patient needs immediate drainage."
+   }
+  ],
+  "flip": "Tamponade = Beck's triad (hypotension, raised JVP, muffled heart sounds) + pulsus paradoxus; treat with urgent pericardiocentesis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pericardial Effusion",
+  "stem": "A 46-year-old man who completed treatment for pulmonary tuberculosis 2 years ago presents with progressive ankle swelling, abdominal distension and fatigue. JVP is raised at 8 cm and rises further on inspiration. There is an early diastolic sound shortly after S2 and hepatomegaly with ascites. Lateral chest X-ray shows a rim of calcification around the cardiac silhouette. Echocardiography shows normal left ventricular wall thickness and systolic function. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Cardiac tamponade",
+    "ok": false,
+    "why": "Tamponade causes hypotension, pulsus paradoxus and absent y descent; Kussmaul's sign and pericardial calcification are not typical."
+   },
+   {
+    "t": "Restrictive cardiomyopathy",
+    "ok": false,
+    "why": "Similar haemodynamics, but the myocardium is abnormal (often thickened/infiltrated) and there is no pericardial calcification."
+   },
+   {
+    "t": "Constrictive pericarditis",
+    "ok": true,
+    "why": "Post-TB pericardial calcification, Kussmaul's sign and a pericardial knock with preserved LV function indicate constriction."
+   },
+   {
+    "t": "Dilated cardiomyopathy",
+    "ok": false,
+    "why": "Would show a dilated, poorly contracting LV."
+   },
+   {
+    "t": "Tricuspid regurgitation",
+    "ok": false,
+    "why": "Causes giant v waves and a pansystolic murmur, not a pericardial knock or calcification."
+   }
+  ],
+  "flip": "Constrictive pericarditis: Kussmaul's sign, pericardial knock, pericardial calcification (classically post-TB).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Aortic Dissection",
+  "stem": "A 64-year-old man with poorly controlled hypertension presents with sudden-onset tearing central chest pain radiating to the back. BP is 178/96 mmHg in the right arm and 142/80 mmHg in the left arm. There is an early diastolic murmur at the left sternal edge. ECG shows no ST changes. CT aortography shows an intimal flap extending from the aortic root to the aortic arch. After analgesia and IV labetalol to control heart rate and BP, what is the most appropriate definitive management?",
+  "opts": [
+   {
+    "t": "Emergency surgical repair of the ascending aorta",
+    "ok": true,
+    "why": "Stanford type A dissection involves the ascending aorta and requires emergency surgery."
+   },
+   {
+    "t": "Thoracic endovascular aortic repair (TEVAR) of the descending aorta",
+    "ok": false,
+    "why": "TEVAR is used for complicated Stanford type B dissection, not type A."
+   },
+   {
+    "t": "Medical management alone with BP target systolic 100-120 mmHg",
+    "ok": false,
+    "why": "Appropriate for uncomplicated type B; type A has high early mortality without surgery."
+   },
+   {
+    "t": "Primary percutaneous coronary intervention",
+    "ok": false,
+    "why": "There is no evidence of STEMI and antithrombotics would be hazardous."
+   },
+   {
+    "t": "Thrombolysis with alteplase",
+    "ok": false,
+    "why": "Contraindicated in aortic dissection."
+   }
+  ],
+  "flip": "Stanford A (ascending aorta involved) = emergency surgery; Stanford B (descending only) = medical +/- endovascular.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Acute Coronary Syndrome and Myocardial Infarction",
+  "stem": "A 71-year-old woman is admitted with an anterior STEMI treated with primary PCI. On day 5 she becomes acutely breathless and hypotensive (BP 84/50 mmHg). A new harsh pansystolic murmur is heard at the left sternal edge with a palpable thrill. Right heart catheterisation shows an oxygen saturation of 64% in the right atrium and 82% in the pulmonary artery. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Papillary muscle rupture",
+    "ok": false,
+    "why": "Causes acute MR with pulmonary oedema but no step-up in oxygen saturation within the right heart."
+   },
+   {
+    "t": "Free wall rupture",
+    "ok": false,
+    "why": "Presents with tamponade/electromechanical dissociation rather than a new murmur."
+   },
+   {
+    "t": "Left ventricular aneurysm",
+    "ok": false,
+    "why": "A late complication with persistent ST elevation; does not cause an oxygen step-up."
+   },
+   {
+    "t": "Dressler syndrome",
+    "ok": false,
+    "why": "An immune pericarditis occurring weeks later, without shunt."
+   },
+   {
+    "t": "Post-infarction ventricular septal rupture",
+    "ok": true,
+    "why": "A step-up in oxygen saturation in the right ventricle/PA confirms a left-to-right shunt through the ruptured septum."
+   }
+  ],
+  "flip": "Post-MI VSD: new pansystolic murmur + thrill + O2 step-up in right heart, typically days 3-7 (often anterior MI).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Acute Coronary Syndrome and Myocardial Infarction",
+  "stem": "A 62-year-old man presents 3 weeks after an inferior myocardial infarction with fever, malaise and sharp central chest pain that is worse lying flat. Temperature 38.0 C. A pericardial friction rub is heard and there is dullness at the left lung base. Hb 112 g/L (130-180), ESR 78 mm/h (<20), troponin is not rising compared with discharge. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Re-infarction",
+    "ok": false,
+    "why": "Troponin is not rising and the features are inflammatory."
+   },
+   {
+    "t": "Dressler syndrome",
+    "ok": true,
+    "why": "Autoimmune pericarditis weeks after MI with fever, raised ESR, anaemia and pleural effusion."
+   },
+   {
+    "t": "Infective endocarditis",
+    "ok": false,
+    "why": "No murmur or bacteraemic source; the friction rub and timing fit post-MI pericarditis."
+   },
+   {
+    "t": "Pulmonary embolism",
+    "ok": false,
+    "why": "Would not explain a pericardial rub or markedly raised ESR with fever in this pattern."
+   },
+   {
+    "t": "Left ventricular thrombus",
+    "ok": false,
+    "why": "Causes systemic embolism, not pericarditis with pleural effusion."
+   }
+  ],
+  "flip": "Dressler syndrome: weeks post-MI, fever + pericarditis + pleural effusion + raised ESR; treat with high-dose aspirin (preferred over other NSAIDs post-MI) +/- colchicine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Infective Endocarditis",
+  "stem": "A 69-year-old man presents with 6 weeks of fevers, night sweats and weight loss. He has a new early diastolic murmur. Three sets of blood cultures grow Streptococcus gallolyticus (formerly S. bovis). Transoesophageal echocardiography shows a vegetation on the aortic valve. In addition to IV antibiotics, which investigation is most important to arrange?",
+  "opts": [
+   {
+    "t": "Dental orthopantomogram",
+    "ok": false,
+    "why": "Dental sources are linked to viridans streptococci rather than S. gallolyticus."
+   },
+   {
+    "t": "Colonoscopy",
+    "ok": true,
+    "why": "S. gallolyticus (S. bovis) bacteraemia/endocarditis is strongly associated with colorectal neoplasia."
+   },
+   {
+    "t": "HIV test only",
+    "ok": false,
+    "why": "Reasonable in many patients but does not address the specific organism association."
+   },
+   {
+    "t": "Urine culture",
+    "ok": false,
+    "why": "Enterococcal rather than S. bovis endocarditis is associated with urinary tract sources."
+   },
+   {
+    "t": "CT pulmonary angiogram",
+    "ok": false,
+    "why": "Right-sided emboli occur with tricuspid endocarditis, typically S. aureus in IV drug users."
+   }
+  ],
+  "flip": "Streptococcus bovis/gallolyticus endocarditis -> colonoscopy to look for colorectal cancer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Long QT Syndrome",
+  "stem": "A 54-year-old woman on clarithromycin and citalopram collapses on the ward. Monitoring shows a broad complex tachycardia with QRS complexes twisting around the baseline; it self-terminates after 20 seconds. Post-event ECG shows sinus rhythm with QTc 560 ms. Potassium 3.9 mmol/L (3.5-5.3), magnesium 0.78 mmol/L (0.7-1.0). What is the most appropriate immediate drug treatment?",
+  "opts": [
+   {
+    "t": "IV amiodarone",
+    "ok": false,
+    "why": "Prolongs the QT interval and may worsen torsades de pointes."
+   },
+   {
+    "t": "IV adenosine",
+    "ok": false,
+    "why": "Has no role in ventricular tachyarrhythmias such as torsades."
+   },
+   {
+    "t": "IV magnesium sulphate",
+    "ok": true,
+    "why": "First-line for torsades de pointes even when serum magnesium is normal; also stop QT-prolonging drugs."
+   },
+   {
+    "t": "IV sotalol",
+    "ok": false,
+    "why": "Class III action prolongs QT and can provoke torsades."
+   },
+   {
+    "t": "IV flecainide",
+    "ok": false,
+    "why": "Class Ic agent; not used for torsades and pro-arrhythmic."
+   }
+  ],
+  "flip": "Torsades de pointes: IV magnesium sulphate, withdraw QT-prolonging drugs, correct K+; isoprenaline/overdrive pacing if recurrent.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Long QT Syndrome",
+  "stem": "A 7-year-old boy with congenital bilateral sensorineural deafness has two episodes of syncope while swimming. His parents are first cousins and are both well with normal hearing. His resting ECG shows a QTc of 540 ms. Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Romano-Ward syndrome",
+    "ok": false,
+    "why": "Autosomal dominant long QT without deafness."
+   },
+   {
+    "t": "Brugada syndrome",
+    "ok": false,
+    "why": "Causes coved ST elevation in V1-V3, not prolonged QT with deafness."
+   },
+   {
+    "t": "Jervell and Lange-Nielsen syndrome",
+    "ok": true,
+    "why": "Autosomal recessive long QT with congenital sensorineural deafness; consanguinity supports recessive inheritance."
+   },
+   {
+    "t": "Andersen-Tawil syndrome",
+    "ok": false,
+    "why": "Long QT with periodic paralysis and dysmorphic features, not deafness."
+   },
+   {
+    "t": "Wolff-Parkinson-White syndrome",
+    "ok": false,
+    "why": "Short PR and delta wave, not long QT."
+   }
+  ],
+  "flip": "Long QT + congenital deafness = Jervell and Lange-Nielsen (AR); long QT without deafness = Romano-Ward (AD).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Digoxin Overdose",
+  "stem": "An 81-year-old woman taking digoxin for atrial fibrillation presents with nausea, vomiting and yellow-tinged vision after a recent course of clarithromycin. eGFR 28 mL/min/1.73 m2. Pulse 38 bpm with intermittent runs of ventricular bigeminy; BP 86/52 mmHg. Potassium 6.1 mmol/L (3.5-5.3). Serum digoxin 4.2 microgram/L. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Digoxin-specific antibody (Fab) fragments",
+    "ok": true,
+    "why": "Treatment of choice for digoxin toxicity with life-threatening arrhythmia, haemodynamic compromise or hyperkalaemia."
+   },
+   {
+    "t": "IV calcium gluconate",
+    "ok": false,
+    "why": "Traditionally avoided in digoxin toxicity and does not reverse the cause."
+   },
+   {
+    "t": "Haemodialysis",
+    "ok": false,
+    "why": "Digoxin has a large volume of distribution and is poorly removed by dialysis."
+   },
+   {
+    "t": "Temporary transvenous pacing as definitive therapy",
+    "ok": false,
+    "why": "Pacing does not treat the toxicity and the irritable myocardium is prone to VF."
+   },
+   {
+    "t": "Oral activated charcoal alone",
+    "ok": false,
+    "why": "Insufficient for established toxicity with arrhythmia and haemodynamic instability."
+   }
+  ],
+  "flip": "Severe digoxin toxicity (arrhythmia, hyperkalaemia, haemodynamic compromise): digoxin-specific Fab fragments.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Septal Defect",
+  "stem": "A 34-year-old woman is referred with palpitations and exertional breathlessness. There is a soft ejection systolic murmur in the pulmonary area and the second heart sound is widely split with no variation on respiration. ECG shows incomplete right bundle branch block with right axis deviation. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Ventricular septal defect",
+    "ok": false,
+    "why": "Pansystolic murmur at the left sternal edge; S2 splitting varies normally."
+   },
+   {
+    "t": "Patent ductus arteriosus",
+    "ok": false,
+    "why": "Continuous machinery murmur below the left clavicle."
+   },
+   {
+    "t": "Ostium primum atrial septal defect",
+    "ok": false,
+    "why": "Usually associated with left axis deviation and AV valve abnormalities."
+   },
+   {
+    "t": "Ostium secundum atrial septal defect",
+    "ok": true,
+    "why": "Fixed split S2, pulmonary flow murmur, incomplete RBBB and right axis deviation."
+   },
+   {
+    "t": "Pulmonary stenosis",
+    "ok": false,
+    "why": "S2 split widens on inspiration (not fixed) and an ejection click may be present."
+   }
+  ],
+  "flip": "Fixed split S2 = ASD; secundum -> RAD, primum -> LAD.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Coarctation of the Aorta",
+  "stem": "A 19-year-old woman with short stature and primary amenorrhoea is found to have BP 168/94 mmHg in the right arm. The femoral pulses are weak and delayed compared with the radial pulses. There is an ejection systolic murmur heard over the back between the scapulae. Chest X-ray shows notching of the inferior borders of the posterior ribs. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Renal artery stenosis",
+    "ok": false,
+    "why": "Causes hypertension but not radio-femoral delay or rib notching."
+   },
+   {
+    "t": "Coarctation of the aorta",
+    "ok": true,
+    "why": "Radio-femoral delay, interscapular murmur and rib notching from collateral intercostals; associated with Turner syndrome."
+   },
+   {
+    "t": "Takayasu arteritis",
+    "ok": false,
+    "why": "Causes absent upper limb pulses in young women but not rib notching with Turner features."
+   },
+   {
+    "t": "Phaeochromocytoma",
+    "ok": false,
+    "why": "Paroxysmal hypertension without pulse delay or rib notching."
+   },
+   {
+    "t": "Patent ductus arteriosus",
+    "ok": false,
+    "why": "Causes a continuous murmur and wide pulse pressure."
+   }
+  ],
+  "flip": "Coarctation: radio-femoral delay, rib notching (3 sign on CXR), associated with Turner syndrome and bicuspid aortic valve.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Hypertension",
+  "stem": "A 49-year-old man has a clinic blood pressure of 152/94 mmHg, confirmed on a second reading in the same visit at 150/92 mmHg. He has no symptoms, no known cardiovascular disease and normal renal function. What is the most appropriate next step to confirm the diagnosis of hypertension?",
+  "opts": [
+   {
+    "t": "Start amlodipine 5 mg daily",
+    "ok": false,
+    "why": "Treatment should not begin until the diagnosis is confirmed (BP is below 180/120 and there is no emergency)."
+   },
+   {
+    "t": "Repeat clinic BP in 12 months",
+    "ok": false,
+    "why": "Delays diagnosis; out-of-office confirmation is recommended now."
+   },
+   {
+    "t": "Ambulatory blood pressure monitoring",
+    "ok": true,
+    "why": "NICE recommends ABPM (or HBPM if not tolerated) to confirm hypertension when clinic BP is 140/90 or higher."
+   },
+   {
+    "t": "Echocardiography",
+    "ok": false,
+    "why": "Used for target organ assessment in selected cases, not to confirm the diagnosis."
+   },
+   {
+    "t": "24-hour urinary metanephrines",
+    "ok": false,
+    "why": "Only if features suggest phaeochromocytoma."
+   }
+  ],
+  "flip": "Clinic BP >=140/90 -> confirm with ABPM (daytime average >=135/85); HBPM if ABPM not tolerated.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Fibrillation",
+  "stem": "A 72-year-old woman with hypertension is found to have persistent atrial fibrillation. Her rate is controlled on bisoprolol. She has no history of bleeding, stroke or heart failure. eGFR 68 mL/min/1.73 m2. What is the most appropriate management of her stroke risk?",
+  "opts": [
+   {
+    "t": "No antithrombotic therapy",
+    "ok": false,
+    "why": "CHA2DS2-VASc is 3 (age 65-74, female, hypertension); anticoagulation is indicated."
+   },
+   {
+    "t": "Aspirin 75 mg daily",
+    "ok": false,
+    "why": "Aspirin monotherapy is not recommended for stroke prevention in AF."
+   },
+   {
+    "t": "Aspirin plus clopidogrel",
+    "ok": false,
+    "why": "Dual antiplatelet therapy is inferior to anticoagulation and still causes bleeding."
+   },
+   {
+    "t": "A direct oral anticoagulant such as apixaban",
+    "ok": true,
+    "why": "CHA2DS2-VASc >=2 in women (>=1 in men) warrants anticoagulation; DOACs are first-line."
+   },
+   {
+    "t": "Left atrial appendage occlusion",
+    "ok": false,
+    "why": "Reserved for those with contraindications to anticoagulation."
+   }
+  ],
+  "flip": "AF stroke prevention: calculate CHA2DS2-VASc; offer DOAC if score >=2 (consider if 1 in men).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Flutter",
+  "stem": "A 66-year-old man presents with palpitations. ECG shows a regular narrow complex tachycardia at 150 bpm. Vagal manoeuvres are unsuccessful. During IV adenosine the ventricular rate transiently slows, revealing regular sawtooth atrial waves at about 300 per minute in leads II, III and aVF, before the tachycardia resumes. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Atrioventricular nodal re-entrant tachycardia",
+    "ok": false,
+    "why": "AVNRT would usually terminate with adenosine because the AV node is part of the circuit."
+   },
+   {
+    "t": "Atrial fibrillation",
+    "ok": false,
+    "why": "Irregularly irregular without organised sawtooth waves."
+   },
+   {
+    "t": "Typical (cavotricuspid isthmus) atrial flutter",
+    "ok": true,
+    "why": "Ventricular rate 150 (2:1 block) with sawtooth flutter waves unmasked by adenosine."
+   },
+   {
+    "t": "Sinus tachycardia",
+    "ok": false,
+    "why": "P waves are normal in morphology, not sawtooth at 300/min."
+   },
+   {
+    "t": "Atrioventricular re-entrant tachycardia",
+    "ok": false,
+    "why": "The re-entry circuit uses the AV node and an accessory pathway, so adenosine usually terminates it."
+   }
+  ],
+  "flip": "Regular narrow complex tachycardia at ~150 bpm: think flutter with 2:1 block; adenosine unmasks flutter waves; cure by CTI ablation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiomyopathy",
+  "stem": "A 22-year-old footballer collapses during a match and recovers spontaneously. His father died suddenly aged 40. There is a harsh ejection systolic murmur at the left sternal edge that becomes louder during the Valsalva manoeuvre and softer on squatting. ECG shows left ventricular hypertrophy with deep T-wave inversion across the lateral leads. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Aortic stenosis due to bicuspid valve",
+    "ok": false,
+    "why": "Murmur softens with Valsalva because of reduced flow."
+   },
+   {
+    "t": "Hypertrophic obstructive cardiomyopathy",
+    "ok": true,
+    "why": "Dynamic LVOT obstruction: murmur increases with Valsalva (reduced preload) and decreases with squatting; autosomal dominant."
+   },
+   {
+    "t": "Athlete's heart",
+    "ok": false,
+    "why": "Physiological hypertrophy does not produce a dynamic outflow murmur or a family history of sudden death."
+   },
+   {
+    "t": "Arrhythmogenic right ventricular cardiomyopathy",
+    "ok": false,
+    "why": "Typically epsilon waves and T inversion in V1-V3, no outflow murmur."
+   },
+   {
+    "t": "Mitral valve prolapse",
+    "ok": false,
+    "why": "Mid-systolic click with late systolic murmur at the apex."
+   }
+  ],
+  "flip": "HOCM murmur louder with Valsalva/standing, quieter with squatting/handgrip; leading cause of sudden cardiac death in young athletes.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Myxoma",
+  "stem": "A 45-year-old woman has 4 months of fatigue, weight loss and low-grade fevers. She has had two episodes of exertional dizziness. On auscultation there is a low-pitched early diastolic sound and a mid-diastolic murmur at the apex that change with posture. ESR 64 mm/h (<20), Hb 108 g/L (115-165). Which is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Left atrial myxoma",
+    "ok": true,
+    "why": "Constitutional symptoms, raised ESR and a positional 'tumour plop' with mitral obstruction; 75% arise in the left atrium."
+   },
+   {
+    "t": "Rheumatic mitral stenosis",
+    "ok": false,
+    "why": "Opening snap and mid-diastolic murmur do not vary with posture and constitutional features are absent."
+   },
+   {
+    "t": "Infective endocarditis",
+    "ok": false,
+    "why": "Possible, but positional obstructive signs and the tumour plop point to myxoma."
+   },
+   {
+    "t": "Constrictive pericarditis",
+    "ok": false,
+    "why": "Pericardial knock occurs, but without positional mitral obstruction."
+   },
+   {
+    "t": "Austin Flint murmur from aortic regurgitation",
+    "ok": false,
+    "why": "Requires aortic regurgitation with an early diastolic murmur at the left sternal edge."
+   }
+  ],
+  "flip": "Atrial myxoma: commonest primary cardiac tumour, left atrium, tumour plop, systemic features, emboli; treat by surgical excision.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Rheumatic Fever",
+  "stem": "A 12-year-old girl presents 3 weeks after a sore throat with fever. Antistreptolysin O titre is raised. Which of the following findings is a major criterion in the revised Jones criteria for acute rheumatic fever?",
+  "opts": [
+   {
+    "t": "Arthralgia",
+    "ok": false,
+    "why": "A minor criterion (polyarthritis is the major criterion)."
+   },
+   {
+    "t": "Prolonged PR interval on ECG",
+    "ok": false,
+    "why": "A minor criterion."
+   },
+   {
+    "t": "Raised ESR",
+    "ok": false,
+    "why": "A minor criterion."
+   },
+   {
+    "t": "Sydenham chorea",
+    "ok": true,
+    "why": "A major criterion, along with carditis, arthritis, erythema marginatum and subcutaneous nodules."
+   },
+   {
+    "t": "Fever of 38.5 C",
+    "ok": false,
+    "why": "A minor criterion."
+   }
+  ],
+  "flip": "Jones major: carditis, arthritis, chorea, erythema marginatum, subcutaneous nodules; plus evidence of recent streptococcal infection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pericarditis",
+  "stem": "A 28-year-old man presents with 2 days of sharp central chest pain that is relieved by sitting forward, following a coryzal illness. A pericardial rub is heard. ECG shows concave ST elevation in most leads with PR depression. Troponin is normal and echocardiography shows no effusion. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Prednisolone 40 mg daily",
+    "ok": false,
+    "why": "Steroids increase recurrence risk and are reserved for refractory cases or specific causes."
+   },
+   {
+    "t": "Aspirin 300 mg, ticagrelor 180 mg and urgent angiography",
+    "ok": false,
+    "why": "ACS treatment is not indicated with widespread saddle ST elevation and normal troponin."
+   },
+   {
+    "t": "An NSAID (e.g. ibuprofen) with colchicine",
+    "ok": true,
+    "why": "First-line for acute idiopathic/viral pericarditis; colchicine reduces recurrence."
+   },
+   {
+    "t": "IV benzylpenicillin",
+    "ok": false,
+    "why": "Bacterial pericarditis is rare and the picture is viral."
+   },
+   {
+    "t": "Low molecular weight heparin",
+    "ok": false,
+    "why": "Anticoagulation risks haemopericardium."
+   }
+  ],
+  "flip": "Acute pericarditis: widespread saddle ST elevation + PR depression; treat with NSAID + colchicine, avoid strenuous exercise.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Bradyarrhythmia",
+  "stem": "A 76-year-old man presents with two episodes of presyncope. ECG shows sinus rhythm at 72 bpm with a constant PR interval of 180 ms, and occasional P waves are not followed by a QRS complex. QRS duration is 140 ms with left bundle branch block morphology. There is no reversible cause. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Observation and repeat ECG in 6 months",
+    "ok": false,
+    "why": "Mobitz II carries a high risk of progression to complete heart block."
+   },
+   {
+    "t": "Permanent pacemaker implantation",
+    "ok": true,
+    "why": "Second-degree Mobitz type II block (constant PR with dropped beats) is an indication for permanent pacing."
+   },
+   {
+    "t": "Oral theophylline",
+    "ok": false,
+    "why": "Not appropriate for infranodal conduction disease."
+   },
+   {
+    "t": "Start bisoprolol",
+    "ok": false,
+    "why": "AV nodal blockers worsen conduction disease."
+   },
+   {
+    "t": "Implantable loop recorder",
+    "ok": false,
+    "why": "The diagnosis is already established on the ECG."
+   }
+  ],
+  "flip": "Mobitz II (constant PR, sudden dropped QRS) and complete heart block need permanent pacing; Wenckebach usually does not.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Acute Coronary Syndrome and Myocardial Infarction",
+  "stem": "A 59-year-old man is discharged after an NSTEMI treated with PCI on aspirin and ticagrelor. Two weeks later he reports new episodes of breathlessness at rest lasting minutes. Examination, oxygen saturation (98% on air), chest X-ray, ECG, Hb and NT-proBNP are normal. What is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Stent thrombosis",
+    "ok": false,
+    "why": "Would present with chest pain and ECG changes or troponin rise."
+   },
+   {
+    "t": "Aspirin-induced bronchospasm",
+    "ok": false,
+    "why": "Possible but uncommon, and would cause wheeze."
+   },
+   {
+    "t": "Ticagrelor-related dyspnoea",
+    "ok": true,
+    "why": "Ticagrelor has an adenosine-like effect causing dyspnoea (and sometimes bradycardia), usually benign."
+   },
+   {
+    "t": "Heart failure",
+    "ok": false,
+    "why": "Normal NT-proBNP and chest X-ray make this unlikely."
+   },
+   {
+    "t": "Pulmonary embolism",
+    "ok": false,
+    "why": "Brief self-limiting episodes with a normal examination, normal oxygenation and clear temporal link to starting ticagrelor favour a drug effect."
+   }
+  ],
+  "flip": "Ticagrelor: reversible P2Y12 antagonist, twice daily; adenosine-like dyspnoea and bradycardia are characteristic side effects.",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-genetics-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Sickle Cell Anaemia",
+  "stem": "A 21-year-old man of Nigerian descent has homozygous sickle cell disease. At the molecular level, which change in haemoglobin is responsible for his condition?",
+  "opts": [
+   {
+    "t": "Substitution of valine by glutamic acid at position 6 of the beta-globin chain",
+    "ok": false,
+    "why": "This reverses the direction: the normal residue is glutamic acid, replaced by valine."
+   },
+   {
+    "t": "Substitution of glutamic acid by valine at position 6 of the beta-globin chain",
+    "ok": true,
+    "why": "Correct: a point mutation (GAG to GTG) in HBB on chromosome 11 replaces hydrophilic glutamate with hydrophobic valine, so deoxygenated HbS polymerises."
+   },
+   {
+    "t": "Substitution of glutamic acid by lysine at position 6 of the beta-globin chain",
+    "ok": false,
+    "why": "This produces HbC."
+   },
+   {
+    "t": "Deletion of all four alpha-globin genes",
+    "ok": false,
+    "why": "Causes Hb Barts hydrops fetalis (alpha-thalassaemia major)."
+   },
+   {
+    "t": "Reduced synthesis of structurally normal beta-globin chains",
+    "ok": false,
+    "why": "Describes beta-thalassaemia, a quantitative defect."
+   }
+  ],
+  "flip": "HbS: Glu6Val in beta-globin (HBB, chr 11), autosomal recessive; HbC is Glu6Lys.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Hereditary Spherocytosis",
+  "stem": "A 9-year-old boy has intermittent jaundice and splenomegaly. Hb 101 g/L, MCHC raised, reticulocytes 9%, unconjugated bilirubin 48 micromol/L. The blood film shows spherocytes. His mother had a splenectomy as a teenager. Which test best distinguishes this condition from autoimmune haemolytic anaemia?",
+  "opts": [
+   {
+    "t": "Haemoglobin electrophoresis",
+    "ok": false,
+    "why": "Detects haemoglobinopathies, not membrane defects or immune haemolysis."
+   },
+   {
+    "t": "Direct antiglobulin (Coombs) test",
+    "ok": true,
+    "why": "Correct: DAT is negative in hereditary spherocytosis and usually positive in warm autoimmune haemolysis, both of which show spherocytes."
+   },
+   {
+    "t": "Serum haptoglobin",
+    "ok": false,
+    "why": "Low in both forms of haemolysis."
+   },
+   {
+    "t": "Lactate dehydrogenase",
+    "ok": false,
+    "why": "Raised in both forms of haemolysis."
+   },
+   {
+    "t": "G6PD enzyme assay",
+    "ok": false,
+    "why": "Tests for G6PD deficiency (bite/blister cells, Heinz bodies), not spherocytosis."
+   }
+  ],
+  "flip": "Spherocytes + DAT negative + family history = hereditary spherocytosis (usually AD, ankyrin/spectrin).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Turner Syndrome",
+  "stem": "A 14-year-old girl with 45,X Turner syndrome is referred for cardiovascular assessment. Which structural cardiac abnormality is most commonly found in this condition?",
+  "opts": [
+   {
+    "t": "Pulmonary valve stenosis",
+    "ok": false,
+    "why": "Characteristic of Noonan syndrome."
+   },
+   {
+    "t": "Supravalvular aortic stenosis",
+    "ok": false,
+    "why": "Characteristic of Williams syndrome."
+   },
+   {
+    "t": "Bicuspid aortic valve",
+    "ok": true,
+    "why": "Correct: bicuspid aortic valve is the commonest cardiac lesion in Turner syndrome; coarctation is the next most common, with risk of aortic dilatation and dissection."
+   },
+   {
+    "t": "Atrioventricular septal defect",
+    "ok": false,
+    "why": "Characteristic of Down syndrome."
+   },
+   {
+    "t": "Tetralogy of Fallot",
+    "ok": false,
+    "why": "Associated with 22q11 deletion rather than Turner syndrome."
+   }
+  ],
+  "flip": "Turner: bicuspid aortic valve (commonest) and coarctation; Noonan: pulmonary stenosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Myotonic Dystrophy",
+  "stem": "A 42-year-old man with type 1 myotonic dystrophy has bilateral ptosis, distal weakness and cataract surgery last year. He is asymptomatic from a cardiac point of view. Which surveillance investigation is most important to reduce his risk of sudden death?",
+  "opts": [
+   {
+    "t": "Annual 12-lead ECG (with Holter if indicated) for conduction disease",
+    "ok": true,
+    "why": "Correct: progressive cardiac conduction defects and arrhythmias cause sudden death in DM1; regular ECG surveillance may lead to pacemaker/ICD insertion."
+   },
+   {
+    "t": "Annual serum creatine kinase",
+    "ok": false,
+    "why": "CK is only mildly raised and does not predict cardiac risk."
+   },
+   {
+    "t": "Annual fasting glucose",
+    "ok": false,
+    "why": "Insulin resistance occurs but does not cause sudden death."
+   },
+   {
+    "t": "Annual spirometry",
+    "ok": false,
+    "why": "Respiratory involvement matters, but conduction disease is the main cause of sudden death."
+   },
+   {
+    "t": "Five-yearly echocardiography only",
+    "ok": false,
+    "why": "Cardiomyopathy is less common; echo alone misses conduction disease."
+   }
+  ],
+  "flip": "Myotonic dystrophy (CTG repeat, DMPK, chr 19): cardiac conduction block is a key cause of sudden death; regular ECG.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Huntington's Disease",
+  "stem": "A 49-year-old woman with genetically confirmed Huntington's disease has troublesome chorea interfering with eating and walking. She has no current depression. Which drug is most appropriate to reduce her chorea?",
+  "opts": [
+   {
+    "t": "Levodopa",
+    "ok": false,
+    "why": "Would worsen chorea by increasing dopaminergic activity."
+   },
+   {
+    "t": "Tetrabenazine",
+    "ok": true,
+    "why": "Correct: a VMAT2 inhibitor that depletes presynaptic dopamine; first-line for HD chorea (caution: can cause depression and suicidality)."
+   },
+   {
+    "t": "Donepezil",
+    "ok": false,
+    "why": "Cholinesterase inhibitor for Alzheimer's; no effect on chorea."
+   },
+   {
+    "t": "Pramipexole",
+    "ok": false,
+    "why": "Dopamine agonist; would worsen chorea."
+   },
+   {
+    "t": "Baclofen",
+    "ok": false,
+    "why": "Used for spasticity, not chorea."
+   }
+  ],
+  "flip": "HD chorea: tetrabenazine (VMAT2 inhibitor) or antipsychotics; monitor mood.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Haemophilia",
+  "stem": "A 26-year-old man with mild haemophilia A (factor VIII 18%) needs a dental extraction. He has had a good response to a test dose previously. Which treatment is most appropriate to cover the procedure, together with tranexamic acid?",
+  "opts": [
+   {
+    "t": "Recombinant factor IX",
+    "ok": false,
+    "why": "Used for haemophilia B, not A."
+   },
+   {
+    "t": "Fresh frozen plasma",
+    "ok": false,
+    "why": "Not recommended; inadequate and carries infection/volume risks."
+   },
+   {
+    "t": "Desmopressin (DDAVP)",
+    "ok": true,
+    "why": "Correct: in mild haemophilia A, desmopressin releases stored factor VIII and von Willebrand factor from endothelium, avoiding factor concentrate."
+   },
+   {
+    "t": "Vitamin K",
+    "ok": false,
+    "why": "Haemophilia is not a vitamin K-dependent deficiency."
+   },
+   {
+    "t": "Platelet transfusion",
+    "ok": false,
+    "why": "Platelet function is normal in haemophilia."
+   }
+  ],
+  "flip": "Mild haemophilia A/type 1 vWD: desmopressin + tranexamic acid; severe or haemophilia B: factor concentrate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Polycythaemia Vera",
+  "stem": "A 52-year-old man has polycythaemia vera with a JAK2 V617F mutation, haematocrit 0.56 and no previous thrombosis. He is started on low-dose aspirin. What is the target haematocrit for venesection?",
+  "opts": [
+   {
+    "t": "Less than 0.60",
+    "ok": false,
+    "why": "Too high; thrombotic risk remains elevated."
+   },
+   {
+    "t": "Less than 0.55",
+    "ok": false,
+    "why": "Too high; the CYTO-PV trial showed lower thrombosis rates at a lower target."
+   },
+   {
+    "t": "Less than 0.50",
+    "ok": false,
+    "why": "Not the recommended target."
+   },
+   {
+    "t": "Less than 0.45",
+    "ok": true,
+    "why": "Correct: venesection to keep haematocrit below 0.45 reduces cardiovascular death and thrombosis."
+   },
+   {
+    "t": "Less than 0.35",
+    "ok": false,
+    "why": "Unnecessarily low; would cause symptomatic anaemia."
+   }
+  ],
+  "flip": "PV: aspirin + venesection to haematocrit <0.45; cytoreduction (hydroxycarbamide) if high risk (age >60 or prior thrombosis).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "A 15-year-old girl with cystic fibrosis carries a G551D CFTR variant on one allele. The CFTR protein reaches the cell surface normally but the channel fails to open. Which drug directly targets this defect?",
+  "opts": [
+   {
+    "t": "Lumacaftor alone",
+    "ok": false,
+    "why": "A corrector that improves folding/trafficking (class II, e.g. F508del), not gating."
+   },
+   {
+    "t": "Ivacaftor",
+    "ok": true,
+    "why": "Correct: a CFTR potentiator that increases channel open probability; licensed for gating (class III) variants such as G551D."
+   },
+   {
+    "t": "Dornase alfa",
+    "ok": false,
+    "why": "Reduces sputum viscosity by cleaving DNA; does not affect CFTR."
+   },
+   {
+    "t": "Hypertonic saline",
+    "ok": false,
+    "why": "Hydrates airway surface liquid; symptomatic only."
+   },
+   {
+    "t": "Ataluren",
+    "ok": false,
+    "why": "Promotes read-through of premature stop codons (class I); not for gating defects."
+   }
+  ],
+  "flip": "CFTR potentiator ivacaftor = gating (G551D); correctors (lumacaftor/tezacaftor/elexacaftor) = misfolding (F508del).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Alport Syndrome",
+  "stem": "A 24-year-old man with X-linked Alport syndrome receives a deceased-donor kidney transplant. Six months later he develops rapidly rising creatinine and haematuria, and the biopsy shows crescentic glomerulonephritis with linear IgG deposition. What is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Recurrence of Alport syndrome in the graft",
+    "ok": false,
+    "why": "Alport is a genetic defect of the native GBM and does not recur in a normal donor kidney."
+   },
+   {
+    "t": "De novo anti-GBM disease against type IV collagen alpha-5 chain in the graft",
+    "ok": true,
+    "why": "Correct: the patient has never been exposed to the normal alpha-3/4/5 collagen network, so he can form antibodies against the donor GBM (post-transplant anti-GBM nephritis)."
+   },
+   {
+    "t": "Calcineurin inhibitor toxicity",
+    "ok": false,
+    "why": "Causes arteriolar hyalinosis and tubular changes, not crescents with linear IgG."
+   },
+   {
+    "t": "BK virus nephropathy",
+    "ok": false,
+    "why": "Causes tubulointerstitial nephritis with viral inclusions."
+   },
+   {
+    "t": "IgA nephropathy",
+    "ok": false,
+    "why": "Shows mesangial IgA deposits, not linear IgG."
+   }
+  ],
+  "flip": "Alport (COL4A5, X-linked): post-transplant anti-GBM disease is a rare but classic complication.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Duchenne Muscular Dystrophy",
+  "stem": "A 4-year-old boy has a waddling gait, calf pseudohypertrophy and uses his hands to climb up his legs when rising from the floor. Creatine kinase is 18,500 U/L (<200). What is the most appropriate next investigation to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Muscle biopsy with dystrophin immunostaining as first line",
+    "ok": false,
+    "why": "Now reserved for cases where genetic testing is negative or inconclusive."
+   },
+   {
+    "t": "Genetic testing of the dystrophin gene (deletion/duplication analysis, e.g. MLPA)",
+    "ok": true,
+    "why": "Correct: about 70% of DMD cases are exon deletions/duplications detected by MLPA; sequencing follows if negative. It avoids biopsy and guides exon-skipping therapy."
+   },
+   {
+    "t": "Electromyography",
+    "ok": false,
+    "why": "Shows myopathic changes but is not diagnostic."
+   },
+   {
+    "t": "MRI of the thigh muscles",
+    "ok": false,
+    "why": "Supportive only."
+   },
+   {
+    "t": "Acetylcholine receptor antibodies",
+    "ok": false,
+    "why": "Test for myasthenia gravis."
+   }
+  ],
+  "flip": "Suspected DMD with very high CK: first-line genetic testing (MLPA for DMD deletions/duplications).",
+  "check": false
+ }
+]

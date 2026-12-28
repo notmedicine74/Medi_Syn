@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-cardiology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Aortic Stenosis",
+  "stem": "A 78-year-old man has exertional chest tightness and one episode of syncope while climbing stairs. There is a slow-rising pulse and an ejection systolic murmur at the right second intercostal space. Which examination finding most strongly indicates that the stenosis is severe?",
+  "opts": [
+   {
+    "t": "Radiation of the murmur to the carotids",
+    "ok": false,
+    "why": "Radiation occurs in mild and severe disease alike"
+   },
+   {
+    "t": "Soft or absent second heart sound",
+    "ok": true,
+    "why": "A soft/absent A2 reflects a rigid, immobile valve and indicates severe AS"
+   },
+   {
+    "t": "Loud ejection click",
+    "ok": false,
+    "why": "An ejection click suggests a mobile (often bicuspid) valve, not severity"
+   },
+   {
+    "t": "Loud murmur intensity",
+    "ok": false,
+    "why": "Murmur loudness may fall as the LV fails, so it is unreliable"
+   },
+   {
+    "t": "Wide pulse pressure",
+    "ok": false,
+    "why": "Wide pulse pressure suggests aortic regurgitation; severe AS gives a narrow pulse pressure"
+   }
+  ],
+  "flip": "Features of severe AS: narrow pulse pressure, slow-rising pulse, soft/absent S2, S4, late-peaking murmur, LV failure.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Aortic Regurgitation",
+  "stem": "A 40-year-old man is reviewed for breathlessness. He has a collapsing pulse, visible pulsation of the carotids and an early diastolic murmur at the left sternal edge, loudest sitting forward in expiration. A mid-diastolic rumble is heard at the apex; there is no opening snap. What is the most likely explanation for the apical murmur?",
+  "opts": [
+   {
+    "t": "Coexisting rheumatic mitral stenosis",
+    "ok": false,
+    "why": "Possible but the classic explanation with severe AR and no opening snap is the Austin Flint murmur"
+   },
+   {
+    "t": "Austin Flint murmur from the regurgitant jet impinging on the anterior mitral leaflet",
+    "ok": true,
+    "why": "Severe AR jet restricts anterior mitral leaflet opening, producing a functional mid-diastolic apical murmur"
+   },
+   {
+    "t": "Graham Steell murmur",
+    "ok": false,
+    "why": "Graham Steell is pulmonary regurgitation due to pulmonary hypertension, heard at the left upper sternal edge"
+   },
+   {
+    "t": "Carey Coombs murmur",
+    "ok": false,
+    "why": "Carey Coombs is a mid-diastolic murmur of acute rheumatic carditis (valvulitis)"
+   },
+   {
+    "t": "Tricuspid stenosis",
+    "ok": false,
+    "why": "Tricuspid murmurs are heard at the lower left sternal edge and increase with inspiration"
+   }
+  ],
+  "flip": "Austin Flint = mid-diastolic apical murmur in severe AR; Graham Steell = PR in pulmonary hypertension; Carey Coombs = rheumatic fever.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Supraventricular Tachycardia",
+  "stem": "A 28-year-old woman presents with a regular narrow-complex tachycardia at 190 bpm. BP 118/72 mmHg; she is alert. A modified Valsalva manoeuvre fails. She has severe asthma requiring recent oral prednisolone. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Adenosine 6 mg IV rapid bolus",
+    "ok": false,
+    "why": "Adenosine is avoided in asthma because of bronchospasm risk"
+   },
+   {
+    "t": "Verapamil IV",
+    "ok": true,
+    "why": "Verapamil is the alternative to adenosine for stable SVT when adenosine is contraindicated, e.g. asthma"
+   },
+   {
+    "t": "Bisoprolol orally",
+    "ok": false,
+    "why": "Beta-blockers are relatively contraindicated in severe asthma and are not first-line termination therapy"
+   },
+   {
+    "t": "Synchronised DC cardioversion",
+    "ok": false,
+    "why": "Reserved for haemodynamically unstable patients"
+   },
+   {
+    "t": "Amiodarone IV",
+    "ok": false,
+    "why": "Not first-line for stable re-entrant SVT"
+   }
+  ],
+  "flip": "SVT: vagal manoeuvres, then adenosine 6-12-18 mg; use verapamil if asthma; DC cardioversion if adverse features.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac Failure",
+  "stem": "A 67-year-old man with heart failure with reduced ejection fraction (LVEF 30%) is in NYHA class II on ramipril 10 mg and bisoprolol 10 mg. Potassium 4.6 mmol/L (3.5-5.3), eGFR 62 mL/min/1.73m2. According to NICE, which of the following should be added?",
+  "opts": [
+   {
+    "t": "Digoxin",
+    "ok": false,
+    "why": "Digoxin is used for worsening symptoms or AF despite optimal therapy; it does not improve mortality"
+   },
+   {
+    "t": "Ivabradine",
+    "ok": false,
+    "why": "Requires sinus rhythm with HR >=75 bpm despite beta-blockade; not the next step here"
+   },
+   {
+    "t": "A mineralocorticoid receptor antagonist such as spironolactone",
+    "ok": true,
+    "why": "NICE NG106 (2025): offer an ACEi, beta-blocker, MRA and SGLT2 inhibitor to everyone with HFrEF (monitor K+ and renal function)"
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false,
+    "why": "Has no prognostic benefit in HFrEF"
+   },
+   {
+    "t": "Hydralazine with isosorbide dinitrate",
+    "ok": false,
+    "why": "Used when ACEi/ARB not tolerated or in specialist settings, especially Afro-Caribbean patients"
+   }
+  ],
+  "flip": "HFrEF (NICE 2025): offer all four - ACEi, beta-blocker, MRA and SGLT2 inhibitor (dapagliflozin/empagliflozin); switch ACEi to sacubitril-valsartan if still symptomatic on maximum tolerated doses.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pacemakers",
+  "stem": "A 74-year-old woman with a dual-chamber pacemaker for complete heart block develops palpitations. ECG shows a regular broad-complex tachycardia at the device's upper tracking rate. The device interrogation shows a retrograde P wave being sensed after each paced ventricular beat. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Pacemaker-mediated (endless loop) tachycardia",
+    "ok": true,
+    "why": "Retrograde VA conduction is sensed by the atrial lead and triggers ventricular pacing in a repeating loop"
+   },
+   {
+    "t": "Pacemaker syndrome",
+    "ok": false,
+    "why": "Pacemaker syndrome is symptoms from loss of AV synchrony, typically with VVI pacing"
+   },
+   {
+    "t": "Lead displacement",
+    "ok": false,
+    "why": "Displacement causes failure to capture or sense, not a regular tracked tachycardia"
+   },
+   {
+    "t": "Ventricular tachycardia",
+    "ok": false,
+    "why": "The rate locked to the upper tracking limit with retrograde P waves suggests device-mediated tachycardia"
+   },
+   {
+    "t": "Twiddler syndrome",
+    "ok": false,
+    "why": "Twiddler syndrome is lead dislodgement from patient manipulation of the generator"
+   }
+  ],
+  "flip": "Endless loop tachycardia in dual-chamber pacing: terminated by applying a magnet (asynchronous mode) or reprogramming PVARP.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Tetralogy of Fallot",
+  "stem": "A 3-year-old boy with known cyanotic congenital heart disease becomes intensely cyanosed and irritable after crying, then squats. Which component of his condition is the main determinant of the severity of his cyanosis?",
+  "opts": [
+   {
+    "t": "Size of the ventricular septal defect",
+    "ok": false,
+    "why": "The VSD is usually large; it is not the main determinant of cyanosis"
+   },
+   {
+    "t": "Degree of right ventricular outflow tract obstruction",
+    "ok": true,
+    "why": "The severity of RVOT (pulmonary) stenosis determines right-to-left shunting and cyanosis"
+   },
+   {
+    "t": "Degree of aortic override",
+    "ok": false,
+    "why": "Overriding aorta contributes but is not the main determinant"
+   },
+   {
+    "t": "Right ventricular hypertrophy",
+    "ok": false,
+    "why": "RVH is a consequence of the outflow obstruction"
+   },
+   {
+    "t": "Presence of a right-sided aortic arch",
+    "ok": false,
+    "why": "A right-sided arch occurs in ~25% but does not determine cyanosis"
+   }
+  ],
+  "flip": "Tetralogy of Fallot: VSD, overriding aorta, RVOT obstruction, RVH; RVOT obstruction severity determines cyanosis; squatting raises SVR.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Hypertension in Pregnancy",
+  "stem": "A 31-year-old woman at 30 weeks' gestation in her first pregnancy has BP 152/100 mmHg on repeated readings and 2+ proteinuria (urine protein:creatinine ratio 48 mg/mmol). She has no asthma. Platelets, liver enzymes and creatinine are normal. Which is the most appropriate first-line antihypertensive?",
+  "opts": [
+   {
+    "t": "Ramipril",
+    "ok": false,
+    "why": "ACE inhibitors are contraindicated in pregnancy (fetal renal toxicity)"
+   },
+   {
+    "t": "Labetalol",
+    "ok": true,
+    "why": "NICE: labetalol is first-line for hypertension/pre-eclampsia in pregnancy unless asthmatic"
+   },
+   {
+    "t": "Bendroflumethiazide",
+    "ok": false,
+    "why": "Thiazides are not recommended in pregnancy"
+   },
+   {
+    "t": "Losartan",
+    "ok": false,
+    "why": "ARBs are contraindicated in pregnancy"
+   },
+   {
+    "t": "Methyldopa",
+    "ok": false,
+    "why": "Methyldopa is an alternative after labetalol and nifedipine, not first-line"
+   }
+  ],
+  "flip": "Pre-eclampsia: labetalol first line, nifedipine if asthma, methyldopa third; target BP 135/85 mmHg; avoid ACEi/ARB/thiazides.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pulmonary Embolism",
+  "stem": "A 52-year-old woman with a 4-day history of a swollen left calf collapses in the emergency department. BP 76/44 mmHg persistently, HR 128 bpm, SpO2 86% on air. Bedside echocardiography shows a dilated, hypokinetic right ventricle. She has no contraindications to thrombolysis. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Systemic thrombolysis",
+    "ok": true,
+    "why": "Massive (high-risk) PE with persistent hypotension and no contraindication warrants systemic thrombolysis"
+   },
+   {
+    "t": "Start apixaban and transfer to a medical ward",
+    "ok": false,
+    "why": "DOACs are for haemodynamically stable PE"
+   },
+   {
+    "t": "Inferior vena cava filter insertion",
+    "ok": false,
+    "why": "Used only where anticoagulation is contraindicated"
+   },
+   {
+    "t": "CT pulmonary angiography before any treatment",
+    "ok": false,
+    "why": "In an unstable patient, bedside echo showing RV dysfunction is sufficient to justify reperfusion"
+   },
+   {
+    "t": "Low molecular weight heparin alone",
+    "ok": false,
+    "why": "Inadequate for haemodynamically unstable massive PE"
+   }
+  ],
+  "flip": "Massive PE with haemodynamic compromise: thrombolysis first line (surgical/catheter embolectomy if contraindicated, e.g. major surgery within 3 weeks, or failed).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Hyperlipidaemia",
+  "stem": "A 58-year-old man with no cardiovascular history has a QRISK3 score of 14%. After lifestyle advice he wishes to take a statin. Which regimen does NICE recommend for primary prevention?",
+  "opts": [
+   {
+    "t": "Simvastatin 40 mg",
+    "ok": false,
+    "why": "Not the NICE-recommended primary prevention statin"
+   },
+   {
+    "t": "Atorvastatin 80 mg",
+    "ok": false,
+    "why": "Atorvastatin 80 mg is for secondary prevention"
+   },
+   {
+    "t": "Atorvastatin 20 mg",
+    "ok": true,
+    "why": "NICE: atorvastatin 20 mg for primary prevention if QRISK3 >=10%"
+   },
+   {
+    "t": "Rosuvastatin 5 mg",
+    "ok": false,
+    "why": "Not the standard NICE first-line primary prevention regimen"
+   },
+   {
+    "t": "Ezetimibe 10 mg",
+    "ok": false,
+    "why": "Ezetimibe is an add-on or used when statins are not tolerated"
+   }
+  ],
+  "flip": "Statins: primary prevention atorvastatin 20 mg (QRISK3 >=10%); secondary prevention atorvastatin 80 mg; aim >40% non-HDL reduction at 3 months.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Ventricular Tachycardia – Polymorphic",
+  "stem": "A 34-year-old man of South-East Asian origin is investigated after a family member died suddenly in sleep. His resting ECG shows coved ST elevation >2 mm in V1-V2 followed by negative T waves. Which is the most appropriate definitive management if he has had an episode of arrhythmic syncope?",
+  "opts": [
+   {
+    "t": "Implantable cardioverter-defibrillator",
+    "ok": true,
+    "why": "Brugada syndrome with arrhythmic syncope or aborted SCD warrants an ICD"
+   },
+   {
+    "t": "Flecainide",
+    "ok": false,
+    "why": "Sodium channel blockers worsen Brugada and are used to unmask it"
+   },
+   {
+    "t": "Bisoprolol",
+    "ok": false,
+    "why": "Beta-blockers do not prevent arrhythmic death in Brugada"
+   },
+   {
+    "t": "Radiofrequency ablation of an accessory pathway",
+    "ok": false,
+    "why": "That is treatment for WPW"
+   },
+   {
+    "t": "Permanent dual-chamber pacemaker",
+    "ok": false,
+    "why": "Pacing does not prevent ventricular fibrillation"
+   }
+  ],
+  "flip": "Brugada: SCN5A, autosomal dominant, coved ST elevation V1-V3 (type 1), unmasked by flecainide/ajmaline; ICD if high risk.",
+  "check": false
+ }
+]

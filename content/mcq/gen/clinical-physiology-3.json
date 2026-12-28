@@ -1,0 +1,392 @@
+[
+  {
+    "id": "mrcp1g-clinical-physiology-3-01",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Heart and Circulation",
+    "stem": "A 50-year-old man is given flecainide for paroxysmal atrial fibrillation and his QRS duration widens slightly. Flecainide blocks the ion current responsible for the rapid upstroke (phase 0) of the ventricular myocyte action potential. Which current is this?",
+    "opts": [
+      {
+        "t": "Fast inward sodium current",
+        "ok": true,
+        "why": "Phase 0 in ventricular (non-pacemaker) myocytes is due to rapid Na+ influx via voltage-gated sodium channels; class I drugs block it and widen QRS."
+      },
+      {
+        "t": "L-type calcium inward current",
+        "ok": false,
+        "why": "Responsible for the phase 2 plateau in myocytes and phase 0 in nodal cells."
+      },
+      {
+        "t": "Delayed rectifier potassium outward current",
+        "ok": false,
+        "why": "Drives phase 3 repolarisation."
+      },
+      {
+        "t": "Funny current (If)",
+        "ok": false,
+        "why": "Mixed Na+/K+ current driving phase 4 depolarisation in pacemaker cells."
+      },
+      {
+        "t": "Inward rectifier potassium current",
+        "ok": false,
+        "why": "Maintains the resting membrane potential (phase 4) in myocytes."
+      }
+    ],
+    "flip": "Ventricular myocyte: phase 0 Na+ in, phase 2 Ca2+ plateau, phase 3 K+ out; nodal phase 0 is Ca2+.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-02",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Heart and Circulation",
+    "stem": "A 72-year-old man is started on ivabradine for symptomatic heart failure with sinus rhythm at 82/min. Which part of the sinoatrial node action potential does ivabradine primarily affect?",
+    "opts": [
+      {
+        "t": "Phase 4 spontaneous diastolic depolarisation via the If (funny) current",
+        "ok": true,
+        "why": "Ivabradine blocks HCN channels carrying If, slowing phase 4 depolarisation and heart rate."
+      },
+      {
+        "t": "Phase 0 upstroke via fast sodium channels",
+        "ok": false,
+        "why": "SA node phase 0 is calcium-mediated, and ivabradine does not block sodium channels."
+      },
+      {
+        "t": "Phase 0 upstroke via L-type calcium channels",
+        "ok": false,
+        "why": "This is the target of non-dihydropyridine calcium channel blockers."
+      },
+      {
+        "t": "Phase 3 repolarisation via potassium channels",
+        "ok": false,
+        "why": "Targeted by class III drugs such as sotalol and amiodarone."
+      },
+      {
+        "t": "Phase 2 plateau",
+        "ok": false,
+        "why": "Nodal cells lack a distinct plateau phase."
+      }
+    ],
+    "flip": "Ivabradine blocks If in the SA node, slowing phase 4; only works in sinus rhythm.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-03",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Heart and Circulation",
+    "stem": "A 70-year-old woman has an irregularly irregular pulse; ECG confirms atrial fibrillation. On examination of the jugular venous pulse, which wave is expected to be absent?",
+    "opts": [
+      {
+        "t": "a wave",
+        "ok": true,
+        "why": "The a wave reflects atrial contraction, which is lost in atrial fibrillation."
+      },
+      {
+        "t": "c wave",
+        "ok": false,
+        "why": "The c wave reflects tricuspid bulging into the atrium during isovolumetric ventricular contraction."
+      },
+      {
+        "t": "v wave",
+        "ok": false,
+        "why": "The v wave reflects atrial filling against a closed tricuspid valve and persists in AF."
+      },
+      {
+        "t": "h wave",
+        "ok": false,
+        "why": "The h wave is a late-diastolic plateau of passive filling (diastasis), seen with slow ventricular rates; it does not depend on atrial contraction."
+      },
+      {
+        "t": "y descent",
+        "ok": false,
+        "why": "The y descent reflects atrial emptying after tricuspid opening and persists."
+      }
+    ],
+    "flip": "JVP: absent a wave (and attenuated x descent) in AF; cannon a waves in complete heart block; giant v waves in tricuspid regurgitation.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-04",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Coagulation Cascade",
+    "stem": "A 64-year-old man with a pulmonary embolism is started on unfractionated heparin. By which mechanism does unfractionated heparin produce its anticoagulant effect?",
+    "opts": [
+      {
+        "t": "It binds antithrombin and greatly accelerates inactivation of thrombin and factor Xa",
+        "ok": true,
+        "why": "Heparin potentiates antithrombin; unfractionated heparin inhibits both IIa and Xa, monitored with APTT."
+      },
+      {
+        "t": "It directly binds the active site of thrombin",
+        "ok": false,
+        "why": "This describes direct thrombin inhibitors such as dabigatran or argatroban."
+      },
+      {
+        "t": "It inhibits vitamin K epoxide reductase",
+        "ok": false,
+        "why": "This is the mechanism of warfarin."
+      },
+      {
+        "t": "It directly inhibits factor Xa without a cofactor",
+        "ok": false,
+        "why": "This describes rivaroxaban, apixaban and edoxaban."
+      },
+      {
+        "t": "It activates plasminogen to plasmin",
+        "ok": false,
+        "why": "This is the action of fibrinolytics such as alteplase."
+      }
+    ],
+    "flip": "Heparin works via antithrombin (UFH: IIa and Xa, APTT; LMWH: mainly Xa, anti-Xa levels; reverse with protamine).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-05",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Coagulation Cascade",
+    "stem": "A 58-year-old woman starts warfarin for atrial fibrillation. Her INR rises within 48 hours, before the full antithrombotic effect develops. Which clotting factor's short half-life explains the early rise in INR?",
+    "opts": [
+      {
+        "t": "Factor VII",
+        "ok": true,
+        "why": "Factor VII has the shortest half-life (about 6 h) of the vitamin K dependent factors, so the PT/INR prolongs first."
+      },
+      {
+        "t": "Factor II (prothrombin)",
+        "ok": false,
+        "why": "Prothrombin has the longest half-life (about 60-72 h); its fall gives the true antithrombotic effect."
+      },
+      {
+        "t": "Factor IX",
+        "ok": false,
+        "why": "Factor IX is vitamin K dependent but has a longer half-life and affects APTT more."
+      },
+      {
+        "t": "Factor X",
+        "ok": false,
+        "why": "Factor X has a half-life of about 40 h."
+      },
+      {
+        "t": "Factor VIII",
+        "ok": false,
+        "why": "Factor VIII is not vitamin K dependent."
+      }
+    ],
+    "flip": "Vitamin K dependent: II, VII, IX, X, protein C and S; factor VII falls first (INR), protein C fall explains early prothrombotic state.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-06",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Familial Hypercholesterolaemia",
+    "stem": "A 45-year-old man with heterozygous familial hypercholesterolaemia has an LDL cholesterol of 4.6 mmol/L despite maximal atorvastatin and ezetimibe. He is started on a fortnightly subcutaneous monoclonal antibody, evolocumab. What is its mechanism of action?",
+    "opts": [
+      {
+        "t": "It inhibits PCSK9, reducing degradation of hepatic LDL receptors",
+        "ok": true,
+        "why": "PCSK9 targets LDL receptors for lysosomal degradation; blocking it increases LDL receptor recycling and LDL clearance."
+      },
+      {
+        "t": "It inhibits HMG-CoA reductase",
+        "ok": false,
+        "why": "This is the action of statins."
+      },
+      {
+        "t": "It blocks intestinal cholesterol absorption via NPC1L1",
+        "ok": false,
+        "why": "This is ezetimibe."
+      },
+      {
+        "t": "It inhibits ATP citrate lyase",
+        "ok": false,
+        "why": "This is bempedoic acid."
+      },
+      {
+        "t": "It activates PPAR-alpha",
+        "ok": false,
+        "why": "This is the mechanism of fibrates."
+      }
+    ],
+    "flip": "PCSK9 inhibitors (evolocumab, alirocumab) increase LDL receptor numbers; inclisiran is an siRNA reducing PCSK9 synthesis.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-07",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Renin–angiotensin–aldosterone system",
+    "stem": "A 55-year-old man develops a persistent dry cough 3 weeks after starting ramipril. His chest examination and X-ray are normal. What is the most likely mechanism of the cough?",
+    "opts": [
+      {
+        "t": "Accumulation of bradykinin due to reduced breakdown by ACE",
+        "ok": true,
+        "why": "ACE (kininase II) degrades bradykinin; inhibition increases bradykinin and substance P in the airways."
+      },
+      {
+        "t": "Reduced angiotensin II causing bronchoconstriction",
+        "ok": false,
+        "why": "Angiotensin II is not a significant bronchodilator."
+      },
+      {
+        "t": "Hyperkalaemia-induced airway irritation",
+        "ok": false,
+        "why": "Hyperkalaemia is a side effect but does not cause cough."
+      },
+      {
+        "t": "Increased aldosterone secretion",
+        "ok": false,
+        "why": "ACE inhibitors reduce aldosterone."
+      },
+      {
+        "t": "Drug-induced pulmonary fibrosis",
+        "ok": false,
+        "why": "Not a recognised effect of ACE inhibitors; the X-ray is normal."
+      }
+    ],
+    "flip": "ACE inhibitor cough/angioedema = bradykinin; switch to an angiotensin receptor blocker.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-08",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Kidneys Physiology (Including Ultrafiltration)",
+    "stem": "A 60-year-old woman becomes dehydrated after vomiting. Her renin concentration rises. Which stimulus at the macula densa directly promotes renin release from the juxtaglomerular cells?",
+    "opts": [
+      {
+        "t": "Reduced sodium chloride delivery to the distal tubule",
+        "ok": true,
+        "why": "Macula densa cells sense low NaCl in the early distal tubule and signal the juxtaglomerular cells to release renin."
+      },
+      {
+        "t": "Increased sodium chloride delivery to the distal tubule",
+        "ok": false,
+        "why": "High NaCl delivery suppresses renin and triggers afferent constriction (tubuloglomerular feedback)."
+      },
+      {
+        "t": "Raised afferent arteriolar stretch",
+        "ok": false,
+        "why": "Increased stretch suppresses renin; reduced perfusion pressure stimulates it."
+      },
+      {
+        "t": "Raised plasma potassium",
+        "ok": false,
+        "why": "Hyperkalaemia directly stimulates aldosterone, not renin."
+      },
+      {
+        "t": "Increased atrial natriuretic peptide",
+        "ok": false,
+        "why": "ANP inhibits renin release."
+      }
+    ],
+    "flip": "Renin release: low NaCl at macula densa, low afferent pressure, sympathetic beta-1 stimulation.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-09",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Respiratory Physiology",
+    "stem": "A 66-year-old man with severe COPD and chronic hypoxaemia develops right ventricular hypertrophy and peripheral oedema. Which physiological response is chiefly responsible for his pulmonary hypertension?",
+    "opts": [
+      {
+        "t": "Hypoxic pulmonary vasoconstriction",
+        "ok": true,
+        "why": "Alveolar hypoxia constricts pulmonary arterioles to divert blood to ventilated areas; chronically it causes pulmonary hypertension and cor pulmonale."
+      },
+      {
+        "t": "Hypercapnic pulmonary vasodilation",
+        "ok": false,
+        "why": "Pulmonary vessels constrict, not dilate, with hypoxia and acidosis."
+      },
+      {
+        "t": "Reduced erythropoietin secretion",
+        "ok": false,
+        "why": "Hypoxia increases erythropoietin; polycythaemia worsens viscosity but is not the main mechanism."
+      },
+      {
+        "t": "Left ventricular systolic failure",
+        "ok": false,
+        "why": "Cor pulmonale is right-sided heart failure due to lung disease."
+      },
+      {
+        "t": "Increased surfactant production",
+        "ok": false,
+        "why": "Surfactant does not affect pulmonary vascular tone."
+      }
+    ],
+    "flip": "Hypoxic pulmonary vasoconstriction is unique to the lung; chronic hypoxia -> pulmonary hypertension -> cor pulmonale; long-term oxygen helps.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-physiology-3-10",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-physiology",
+    "topic": "Gas Exchange",
+    "stem": "A 24-year-old woman is found drowsy after an opioid overdose. Breathing air, arterial blood gas shows pH 7.26, PaCO2 9.0 kPa, PaO2 7.8 kPa. Her calculated alveolar-arterial oxygen gradient is normal. What is the most likely mechanism of her hypoxaemia?",
+    "opts": [
+      {
+        "t": "Alveolar hypoventilation",
+        "ok": true,
+        "why": "Raised alveolar CO2 lowers alveolar O2 (alveolar gas equation); a normal A-a gradient means the lungs are exchanging normally."
+      },
+      {
+        "t": "Ventilation-perfusion mismatch",
+        "ok": false,
+        "why": "V/Q mismatch widens the A-a gradient."
+      },
+      {
+        "t": "Right-to-left shunt",
+        "ok": false,
+        "why": "Shunt widens the A-a gradient and responds poorly to oxygen."
+      },
+      {
+        "t": "Diffusion impairment",
+        "ok": false,
+        "why": "Diffusion limitation widens the A-a gradient, especially on exercise."
+      },
+      {
+        "t": "Reduced inspired oxygen fraction",
+        "ok": false,
+        "why": "She is breathing room air at normal altitude."
+      }
+    ],
+    "flip": "Hypoxaemia with normal A-a gradient = hypoventilation (or low FiO2); raised A-a gradient = V/Q mismatch, shunt or diffusion defect.",
+    "check": false
+  }
+]

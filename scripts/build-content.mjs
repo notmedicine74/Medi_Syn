@@ -155,7 +155,7 @@ for (const f of fs.existsSync(mDir) ? fs.readdirSync(mDir) : []) {
   if (!f.endsWith('.json') || f === 'banks.json') continue;
   for (const m of JSON.parse(fs.readFileSync(path.join(mDir, f), 'utf8'))) {
     const topic = cw.qaTopic[m.src] || null;
-    bank.push({ ...m, bank: f.replace(/\.json$/, ''), section: sectionOf(f.replace(/\.json$/, '')), topic, system: topic ? sidOf[topic] : (cw.qaSystem[m.src] || null) });
+    bank.push({ ...m, bank: f.replace(/\.json$/, ''), section: sectionOf(f.replace(/\.json$/, '')), topic, system: m.system || (topic ? sidOf[topic] : (cw.qaSystem[m.src] || null)) });
   }
 }
 for (const [id, t] of Object.entries(authored)) for (const m of t.mcq || []) bank.push({ ...m, id: `${id}:${m.id}`, bank: 'medisyn', section: 'final', topic: id, system: sidOf[id] || null });

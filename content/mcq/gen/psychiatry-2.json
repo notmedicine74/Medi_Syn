@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-psychiatry-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Generalised Anxiety Disorder",
+  "stem": "A 41-year-old accountant describes 9 months of near-constant worry about her finances, her children's safety and her job performance, which she cannot control. She has muscle tension, poor sleep, irritability and difficulty concentrating, but no discrete attacks of panic. Thyroid function and FBC are normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Panic disorder",
+    "ok": false,
+    "why": "Requires recurrent unexpected discrete panic attacks"
+   },
+   {
+    "t": "Generalised anxiety disorder",
+    "ok": true,
+    "why": "Excessive, uncontrollable worry about multiple everyday issues for at least 6 months with autonomic/tension symptoms"
+   },
+   {
+    "t": "Obsessive compulsive disorder",
+    "ok": false,
+    "why": "Requires intrusive obsessions and/or compulsions"
+   },
+   {
+    "t": "Adjustment disorder",
+    "ok": false,
+    "why": "Linked to an identifiable stressor and time-limited"
+   },
+   {
+    "t": "Hypochondriasis",
+    "ok": false,
+    "why": "Worry is focused on having a serious illness"
+   }
+  ],
+  "flip": "GAD: free-floating worry about many topics for >=6 months with somatic anxiety; CBT/psychological therapy first line, SSRI if drug needed.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Phobic Disorders",
+  "stem": "A 35-year-old man has avoided buses, supermarkets and crowded shopping centres for a year because he fears he would be unable to escape or get help if he became anxious. He now rarely leaves home alone. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Social phobia",
+    "ok": false,
+    "why": "Fear centres on scrutiny, humiliation or embarrassment"
+   },
+   {
+    "t": "Claustrophobia",
+    "ok": false,
+    "why": "Specific phobia of enclosed spaces only"
+   },
+   {
+    "t": "Agoraphobia",
+    "ok": true,
+    "why": "Anxiety about places or situations where escape may be difficult, e.g. crowds and public transport, leading to avoidance"
+   },
+   {
+    "t": "Generalised anxiety disorder",
+    "ok": false,
+    "why": "Not situation-bound"
+   },
+   {
+    "t": "Avoidant personality disorder",
+    "ok": false,
+    "why": "Pervasive lifelong feelings of inadequacy and fear of rejection"
+   }
+  ],
+  "flip": "Agoraphobia = fear of situations where escape is difficult (crowds, transport); social phobia = fear of embarrassment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Phobic Disorders",
+  "stem": "A 28-year-old woman has an intense fear of spiders that has stopped her from visiting friends' houses or going into her garden. She recognises the fear is excessive. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Long-term diazepam",
+    "ok": false,
+    "why": "Benzodiazepines are only short-term adjuncts and risk dependence"
+   },
+   {
+    "t": "Propranolol before exposure",
+    "ok": false,
+    "why": "May help performance anxiety but does not treat specific phobia"
+   },
+   {
+    "t": "Graded exposure therapy",
+    "ok": true,
+    "why": "Behavioural therapy with graded exposure/systematic desensitisation is first line for specific phobias"
+   },
+   {
+    "t": "Psychodynamic psychotherapy",
+    "ok": false,
+    "why": "Not first line for simple phobias"
+   },
+   {
+    "t": "Sertraline",
+    "ok": false,
+    "why": "Drugs have a limited role in specific phobia"
+   }
+  ],
+  "flip": "Specific (simple) phobia: behavioural therapy with graded exposure / systematic desensitisation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Somatoform Disorders",
+  "stem": "A 46-year-old man has attended his GP 14 times in a year convinced he has bowel cancer. Colonoscopy, CT and blood tests are normal, and repeated reassurance helps only for a day or two. He has no other physical symptoms and no weight loss. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Somatisation disorder",
+    "ok": false,
+    "why": "Focus is on multiple physical symptoms in different systems rather than fear of a specific disease"
+   },
+   {
+    "t": "Hypochondriasis (illness anxiety disorder)",
+    "ok": true,
+    "why": "Persistent preoccupation with having a serious disease despite negative investigations and reassurance"
+   },
+   {
+    "t": "Factitious disorder",
+    "ok": false,
+    "why": "Symptoms are deliberately produced"
+   },
+   {
+    "t": "Delusional disorder",
+    "ok": false,
+    "why": "Belief would be unshakeable with no transient response to reassurance"
+   },
+   {
+    "t": "Malingering",
+    "ok": false,
+    "why": "Deliberate symptom production for external gain"
+   }
+  ],
+  "flip": "Hypochondriasis = fear of a disease; somatisation = multiple unexplained symptoms. Limit reassurance seeking; CBT +/- SSRI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Somatoform Disorders",
+  "stem": "A 38-year-old woman has a 4-year history of multiple shifting symptoms including abdominal pain, bloating, back pain, dysuria, dizziness and dyspareunia. Extensive investigations by several specialties have all been normal. She asks for further tests to find the cause of her symptoms rather than worrying about a specific disease. The symptoms are not intentionally produced. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Hypochondriasis",
+    "ok": false,
+    "why": "Preoccupation with a specific serious disease rather than the symptoms themselves"
+   },
+   {
+    "t": "Conversion disorder",
+    "ok": false,
+    "why": "Usually a neurological deficit (motor/sensory) following a stressor"
+   },
+   {
+    "t": "Somatisation disorder",
+    "ok": true,
+    "why": "Multiple, recurrent, changing physical symptoms across several systems for at least 2 years with negative investigations"
+   },
+   {
+    "t": "Factitious disorder",
+    "ok": false,
+    "why": "Symptoms are deliberately feigned or induced"
+   },
+   {
+    "t": "Generalised anxiety disorder",
+    "ok": false,
+    "why": "Primary feature is excessive worry"
+   }
+  ],
+  "flip": "Somatisation disorder: many unexplained symptoms in multiple systems for >=2 years, patient wants tests for the symptoms.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Narcolepsy",
+  "stem": "A 21-year-old woman has excessive daytime sleepiness, episodes of sudden bilateral leg weakness triggered by laughter, and hypnagogic hallucinations. Which investigation finding would most strongly support the diagnosis?",
+  "opts": [
+   {
+    "t": "Mean sleep latency of 15 minutes on MSLT",
+    "ok": false,
+    "why": "Narcolepsy shows a short mean sleep latency (<=8 min) with >=2 SOREMPs"
+   },
+   {
+    "t": "Low CSF hypocretin-1",
+    "ok": true,
+    "why": "Loss of hypothalamic hypocretin (orexin) neurons; low CSF hypocretin-1 in narcolepsy with cataplexy"
+   },
+   {
+    "t": "Elevated serum ferritin",
+    "ok": false,
+    "why": "Low ferritin relates to restless legs syndrome"
+   },
+   {
+    "t": "Periodic limb movements on polysomnography",
+    "ok": false,
+    "why": "Seen in periodic limb movement disorder/RLS"
+   },
+   {
+    "t": "Apnoea-hypopnoea index of 32/h",
+    "ok": false,
+    "why": "Indicates obstructive sleep apnoea"
+   }
+  ],
+  "flip": "Narcolepsy type 1 (with cataplexy): low CSF hypocretin-1; MSLT shows short sleep latency with SOREMPs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 52-year-old man with no psychiatric history was started on prednisolone 60 mg daily 10 days ago for an exacerbation of an inflammatory disorder. He now believes his neighbours are poisoning his food and hears voices commenting on him. He is orientated with a normal conscious level. What is the most likely cause of his presentation?",
+  "opts": [
+   {
+    "t": "Late-onset schizophrenia",
+    "ok": false,
+    "why": "Unlikely given abrupt onset after a known precipitant"
+   },
+   {
+    "t": "Delirium",
+    "ok": false,
+    "why": "Orientation and consciousness are preserved"
+   },
+   {
+    "t": "Corticosteroid-induced psychosis",
+    "ok": true,
+    "why": "High-dose corticosteroids are a recognised prescribed cause of secondary psychosis"
+   },
+   {
+    "t": "Psychotic depression",
+    "ok": false,
+    "why": "No depressive symptoms described"
+   },
+   {
+    "t": "Delusional disorder",
+    "ok": false,
+    "why": "Hallucinations are prominent and onset follows drug exposure"
+   }
+  ],
+  "flip": "Secondary causes of psychosis include corticosteroids, anticholinergics, alcohol, cannabis, cocaine, thyroid disease and Cushing's.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 19-year-old man is diagnosed with first-episode psychosis and starts an oral antipsychotic. He lives with his parents. According to NICE, which additional intervention should be offered to reduce the risk of relapse?",
+  "opts": [
+   {
+    "t": "Electroconvulsive therapy",
+    "ok": false,
+    "why": "Not routine in first-episode psychosis"
+   },
+   {
+    "t": "Psychodynamic psychotherapy",
+    "ok": false,
+    "why": "Not recommended for psychosis"
+   },
+   {
+    "t": "Cognitive behavioural therapy for psychosis and family intervention",
+    "ok": true,
+    "why": "NICE recommends individual CBTp and family intervention alongside antipsychotic medication"
+   },
+   {
+    "t": "Routine prophylactic benzodiazepines",
+    "ok": false,
+    "why": "Not recommended"
+   },
+   {
+    "t": "Counselling and supportive therapy only",
+    "ok": false,
+    "why": "Not recommended as specific interventions in preference to CBT/family intervention"
+   }
+  ],
+  "flip": "First-episode psychosis: early intervention, antipsychotic plus CBTp and family intervention.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Personality Disorders",
+  "stem": "A 44-year-old man has a lifelong pattern of suspicion and mistrust. He bears grudges, interprets innocent remarks as hostile and repeatedly accuses his wife of infidelity without evidence. There are no hallucinations and his beliefs are not of delusional intensity. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Schizoid personality disorder",
+    "ok": false,
+    "why": "Emotional coldness and preference for solitary activities without suspiciousness"
+   },
+   {
+    "t": "Paranoid personality disorder",
+    "ok": true,
+    "why": "Pervasive distrust and suspicion, grudges, unjustified suspicion of partner's fidelity"
+   },
+   {
+    "t": "Borderline personality disorder",
+    "ok": false,
+    "why": "Emotional instability, impulsivity, fear of abandonment"
+   },
+   {
+    "t": "Schizophrenia",
+    "ok": false,
+    "why": "Requires psychotic symptoms such as hallucinations or delusions"
+   },
+   {
+    "t": "Antisocial personality disorder",
+    "ok": false,
+    "why": "Disregard for others' rights and lack of remorse"
+   }
+  ],
+  "flip": "Paranoid PD (cluster A): suspicious, sensitive to rebuff, grudge-bearing, pathological jealousy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Anorexia Nervosa",
+  "stem": "A 19-year-old woman with severe anorexia nervosa (BMI 13.1 kg/m2) is admitted and nasogastric feeding is started. On day 3 she develops weakness, confusion and peripheral oedema. Which electrolyte abnormality is most characteristic of the likely complication?",
+  "opts": [
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Not the hallmark of refeeding syndrome"
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Not typical"
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Potassium falls as it moves intracellularly"
+   },
+   {
+    "t": "Hypophosphataemia",
+    "ok": true,
+    "why": "Insulin surge on refeeding drives phosphate into cells; hallmark of refeeding syndrome"
+   },
+   {
+    "t": "Hypermagnesaemia",
+    "ok": false,
+    "why": "Magnesium falls"
+   }
+  ],
+  "flip": "Refeeding syndrome: low phosphate (hallmark), low K, low Mg, thiamine deficiency; start feeding cautiously and replace electrolytes.",
+  "check": false
+ }
+]

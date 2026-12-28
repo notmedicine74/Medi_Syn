@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-dermatology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Atopic Dermatitis and Eczema",
+  "stem": "A 6-year-old boy with long-standing atopic eczema develops a rapidly worsening painful rash over his face and neck over 2 days. Examination shows clusters of monomorphic punched-out erosions with haemorrhagic crusts on a background of eczema. He has a temperature of 38.4°C and is lethargic. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Oral flucloxacillin alone",
+    "ok": false,
+    "why": "Treats secondary staphylococcal infection but not the underlying herpes simplex virus."
+   },
+   {
+    "t": "Increase to a potent topical corticosteroid",
+    "ok": false,
+    "why": "Topical steroids do not treat HSV and may worsen spread."
+   },
+   {
+    "t": "Urgent same-day referral and systemic aciclovir",
+    "ok": true,
+    "why": "Eczema herpeticum (HSV) is a dermatological emergency; start antiviral treatment urgently and refer, especially with systemic features or facial/periocular involvement."
+   },
+   {
+    "t": "Topical fusidic acid",
+    "ok": false,
+    "why": "Inadequate for a viral infection with systemic features."
+   },
+   {
+    "t": "Emollients and review in 1 week",
+    "ok": false,
+    "why": "Delay risks disseminated HSV and herpetic keratitis."
+   }
+  ],
+  "flip": "Punched-out erosions on eczema + fever = eczema herpeticum: urgent aciclovir and same-day referral.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Behçet Syndrome",
+  "stem": "A 29-year-old man of Turkish origin has recurrent painful oral ulcers several times a year, recurrent scrotal ulcers that heal with scarring, and episodes of a red painful eye with blurred vision. A sterile pustule forms 48 hours after a venepuncture site. Which HLA allele is most strongly associated with his condition?",
+  "opts": [
+   {
+    "t": "HLA-B51",
+    "ok": true,
+    "why": "Behçet's disease (oral and genital ulcers, uveitis, positive pathergy) is associated with HLA-B51, especially along the Silk Road."
+   },
+   {
+    "t": "HLA-DR3",
+    "ok": false,
+    "why": "Associated with coeliac disease, type 1 diabetes and dermatitis herpetiformis (with DQ2)."
+   },
+   {
+    "t": "HLA-B27",
+    "ok": false,
+    "why": "Associated with spondyloarthropathies and anterior uveitis, but not oral/genital ulcers with pathergy."
+   },
+   {
+    "t": "HLA-Cw6",
+    "ok": false,
+    "why": "Associated with psoriasis."
+   },
+   {
+    "t": "HLA-DR4",
+    "ok": false,
+    "why": "Associated with rheumatoid arthritis and type 1 diabetes."
+   }
+  ],
+  "flip": "Behçet's: recurrent oral + genital ulcers, uveitis, pathergy; associated with HLA-B51.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Contact Dermatitis",
+  "stem": "A 34-year-old hairdresser has an itchy, vesicular, lichenified eczema on the backs of her hands and between her fingers that improves on holiday. She also reacted to a henna tattoo last year. Which investigation is most appropriate to identify the cause?",
+  "opts": [
+   {
+    "t": "Skin prick testing",
+    "ok": false,
+    "why": "Detects type I IgE-mediated allergy, not delayed contact allergy."
+   },
+   {
+    "t": "Total serum IgE",
+    "ok": false,
+    "why": "Non-specific and does not identify contact allergens."
+   },
+   {
+    "t": "Skin scrapings for mycology",
+    "ok": false,
+    "why": "Useful for tinea, which would not improve on holiday or follow hair dye exposure."
+   },
+   {
+    "t": "Skin biopsy",
+    "ok": false,
+    "why": "Shows spongiotic dermatitis but cannot identify the allergen."
+   },
+   {
+    "t": "Patch testing",
+    "ok": true,
+    "why": "Allergic contact dermatitis is a type IV (delayed) hypersensitivity, identified by patch testing (read at 48 and 96 hours); paraphenylenediamine in hair dye is a classic allergen."
+   }
+  ],
+  "flip": "Allergic contact dermatitis is type IV hypersensitivity: investigate with patch testing, not prick testing.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Kaposi Sarcoma",
+  "stem": "A 36-year-old man with newly diagnosed HIV (CD4 count 90 cells/µL) has several painless purple-brown plaques on his legs and hard palate. Biopsy shows spindle cells forming slit-like vascular spaces. Which organism is implicated in the pathogenesis of these lesions?",
+  "opts": [
+   {
+    "t": "Epstein-Barr virus",
+    "ok": false,
+    "why": "Linked to oral hairy leukoplakia and lymphomas, not Kaposi sarcoma."
+   },
+   {
+    "t": "Cytomegalovirus",
+    "ok": false,
+    "why": "Causes retinitis and colitis in advanced HIV, not Kaposi sarcoma."
+   },
+   {
+    "t": "Human papillomavirus 16",
+    "ok": false,
+    "why": "Linked to anogenital and oropharyngeal squamous carcinomas."
+   },
+   {
+    "t": "Human herpesvirus 8",
+    "ok": true,
+    "why": "Kaposi sarcoma is caused by HHV-8 (KSHV) in the setting of immunosuppression."
+   },
+   {
+    "t": "Bartonella henselae",
+    "ok": false,
+    "why": "Causes bacillary angiomatosis, a differential diagnosis with neutrophils and bacilli on biopsy."
+   }
+  ],
+  "flip": "Kaposi sarcoma: HHV-8 driven vascular tumour; first-line in HIV is antiretroviral therapy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Lyme Disease",
+  "stem": "A 45-year-old woman presents 10 days after a walking holiday in the New Forest. She has a 12 cm expanding red rash with central clearing on her thigh, mild headache and fatigue. She is not pregnant and has no neurological or cardiac signs. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Intravenous ceftriaxone",
+    "ok": false,
+    "why": "Reserved for neurological or severe disseminated disease."
+   },
+   {
+    "t": "Send Lyme serology and treat only if positive",
+    "ok": false,
+    "why": "Serology is often negative early; erythema migrans should be treated clinically."
+   },
+   {
+    "t": "Oral doxycycline for 21 days without waiting for serology",
+    "ok": true,
+    "why": "Erythema migrans is diagnostic of Lyme disease; NICE advises treating on clinical grounds with doxycycline 21 days."
+   },
+   {
+    "t": "Topical corticosteroid and review",
+    "ok": false,
+    "why": "Untreated Lyme can disseminate to joints, nerves and heart."
+   },
+   {
+    "t": "Oral flucloxacillin for 7 days",
+    "ok": false,
+    "why": "Treats cellulitis, not Borrelia infection."
+   }
+  ],
+  "flip": "Erythema migrans = clinical diagnosis of Lyme disease: treat with doxycycline (21 days) without serology.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Pseudoxanthoma Elasticum",
+  "stem": "A 32-year-old woman notices yellowish papules coalescing into 'plucked chicken skin' plaques on the sides of her neck and antecubital fossae. She recently had sudden distortion of central vision in one eye. Which ocular finding is most likely on fundoscopy?",
+  "opts": [
+   {
+    "t": "Angioid streaks",
+    "ok": true,
+    "why": "Pseudoxanthoma elasticum (ABCC6 mutation, calcified elastic fibres) causes angioid streaks in Bruch's membrane, which can lead to choroidal neovascularisation and visual loss."
+   },
+   {
+    "t": "Cherry-red spot",
+    "ok": false,
+    "why": "Seen in central retinal artery occlusion and some lysosomal storage disorders."
+   },
+   {
+    "t": "Retinal haemangioblastoma",
+    "ok": false,
+    "why": "Seen in von Hippel-Lindau disease."
+   },
+   {
+    "t": "Kayser-Fleischer rings",
+    "ok": false,
+    "why": "Corneal copper deposition in Wilson's disease."
+   },
+   {
+    "t": "Lisch nodules",
+    "ok": false,
+    "why": "Iris hamartomas seen in NF1, not on fundoscopy of the retina."
+   }
+  ],
+  "flip": "Pseudoxanthoma elasticum: 'plucked chicken' skin at flexures + angioid streaks + GI bleeding/premature vascular disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Pityriasis Versicolor",
+  "stem": "A 23-year-old man returns from a summer in Spain with multiple finely scaling, hypopigmented macules over his upper trunk that became more obvious after tanning. Scrapings show short hyphae and spores ('spaghetti and meatballs'). What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Oral flucloxacillin",
+    "ok": false,
+    "why": "Antibacterial, not antifungal."
+   },
+   {
+    "t": "Narrowband UVB phototherapy",
+    "ok": false,
+    "why": "Used for vitiligo or psoriasis, not a yeast infection."
+   },
+   {
+    "t": "Topical hydrocortisone 1%",
+    "ok": false,
+    "why": "Steroids do not treat fungal infection."
+   },
+   {
+    "t": "Oral terbinafine",
+    "ok": false,
+    "why": "Ineffective for Malassezia (yeast) when given orally."
+   },
+   {
+    "t": "Ketoconazole 2% shampoo applied to affected areas",
+    "ok": true,
+    "why": "Pityriasis versicolor (Malassezia) is treated first-line with topical antifungal, eg ketoconazole shampoo; pigment takes months to recover."
+   }
+  ],
+  "flip": "Pityriasis versicolor = Malassezia: topical ketoconazole first-line; oral terbinafine does not work.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Lichen Sclerosus",
+  "stem": "A 62-year-old woman has a 2-year history of vulval itch. Examination shows white, atrophic, crinkled plaques in a figure-of-eight around the vulva and perianal area with loss of the labia minora. She is started on a potent topical corticosteroid. Which long-term complication is she most at risk of?",
+  "opts": [
+   {
+    "t": "Vulval squamous cell carcinoma",
+    "ok": true,
+    "why": "Lichen sclerosus carries a small increased risk of vulval SCC; persistent ulcers or nodules need biopsy, and patients need long-term follow-up."
+   },
+   {
+    "t": "Malignant melanoma",
+    "ok": false,
+    "why": "Not associated with lichen sclerosus."
+   },
+   {
+    "t": "Extramammary Paget's disease",
+    "ok": false,
+    "why": "A separate intraepithelial adenocarcinoma, not a complication of lichen sclerosus."
+   },
+   {
+    "t": "Vulval basal cell carcinoma",
+    "ok": false,
+    "why": "Not the recognised malignant association."
+   },
+   {
+    "t": "Endometrial carcinoma",
+    "ok": false,
+    "why": "Unrelated to vulval lichen sclerosus."
+   }
+  ],
+  "flip": "Lichen sclerosus: treat with clobetasol propionate; small lifelong risk of vulval SCC.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Drug-Induced Rashes",
+  "stem": "A 48-year-old man started allopurinol 4 weeks ago. He now has fever, facial oedema and a widespread morbilliform rash. There is cervical lymphadenopathy. Bloods: eosinophils 2.8 x10^9/L (0.04-0.4), ALT 340 U/L (<45), creatinine 160 µmol/L (baseline 85). There is no mucosal involvement or skin detachment. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Erythema multiforme",
+    "ok": false,
+    "why": "Target lesions, usually triggered by HSV, without eosinophilia or hepatitis."
+   },
+   {
+    "t": "Acute generalised exanthematous pustulosis",
+    "ok": false,
+    "why": "Presents within days with numerous sterile pustules and neutrophilia."
+   },
+   {
+    "t": "Simple morbilliform drug eruption",
+    "ok": false,
+    "why": "Lacks fever, facial oedema, eosinophilia and organ dysfunction."
+   },
+   {
+    "t": "Stevens-Johnson syndrome",
+    "ok": false,
+    "why": "Typically features mucosal erosions and epidermal detachment; eosinophilia and organ involvement are less prominent."
+   },
+   {
+    "t": "Drug reaction with eosinophilia and systemic symptoms (DRESS)",
+    "ok": true,
+    "why": "DRESS occurs 2-8 weeks after starting a drug (eg allopurinol, carbamazepine) with fever, facial oedema, rash, eosinophilia, lymphadenopathy and organ involvement."
+   }
+  ],
+  "flip": "DRESS: rash + fever + facial oedema + eosinophilia + organ involvement 2-8 weeks after a drug; stop the drug.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Squamous Cell Carcinoma",
+  "stem": "A 59-year-old man had a renal transplant 12 years ago and takes tacrolimus and mycophenolate. He attends the dermatology surveillance clinic with several keratotic lesions on his scalp and hands. Which skin cancer is the most common in organ transplant recipients?",
+  "opts": [
+   {
+    "t": "Malignant melanoma",
+    "ok": false,
+    "why": "Risk is increased but it is much less common than SCC."
+   },
+   {
+    "t": "Cutaneous squamous cell carcinoma",
+    "ok": true,
+    "why": "Immunosuppression increases cutaneous SCC risk many-fold, reversing the usual BCC:SCC ratio; SCC is the commonest skin cancer in transplant recipients."
+   },
+   {
+    "t": "Merkel cell carcinoma",
+    "ok": false,
+    "why": "Increased in immunosuppression but rare."
+   },
+   {
+    "t": "Kaposi sarcoma",
+    "ok": false,
+    "why": "Increased in transplant recipients but far less common than SCC in UK populations."
+   },
+   {
+    "t": "Basal cell carcinoma",
+    "ok": false,
+    "why": "Commonest skin cancer in the general population, but risk increases much less than SCC after transplantation."
+   }
+  ],
+  "flip": "Organ transplant recipients: cutaneous SCC is the most common skin cancer (BCC:SCC ratio reversed).",
+  "check": false
+ }
+]

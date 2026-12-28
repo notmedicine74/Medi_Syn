@@ -1,0 +1,353 @@
+[
+ {
+  "id": "mrcp1g-immunology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Anaphylaxis",
+  "stem": "A 64-year-old Black man started ramipril 3 months ago. He develops marked swelling of the lips and tongue over 2 hours, with no urticaria, itch or wheeze. A similar milder episode occurred 3 weeks ago. Which mediator is mainly responsible?",
+  "opts": [
+   {
+    "t": "Histamine",
+    "ok": false,
+    "why": "Histamine-mediated angioedema usually comes with urticaria and itch, and responds to antihistamines and adrenaline."
+   },
+   {
+    "t": "Bradykinin",
+    "ok": true,
+    "why": "Correct: ACE breaks down bradykinin, so ACE inhibitors cause bradykinin accumulation and angioedema without urticaria; it is more common in Black patients and can occur months or years after starting."
+   },
+   {
+    "t": "Leukotriene C4",
+    "ok": false,
+    "why": "Leukotrienes take part in NSAID-exacerbated respiratory disease, not ACEi angioedema."
+   },
+   {
+    "t": "Tryptase",
+    "ok": false,
+    "why": "Tryptase is a mast cell marker; it is normal in bradykinin angioedema."
+   },
+   {
+    "t": "Complement C5a",
+    "ok": false,
+    "why": "C5a is an anaphylatoxin but is not the mediator here."
+   }
+  ],
+  "flip": "Angioedema without urticaria on an ACE inhibitor = bradykinin-mediated; stop the ACEi (antihistamines and steroids work poorly).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 3-year-old boy has had a Staphylococcus aureus liver abscess, Serratia lymphadenitis and invasive Aspergillus pneumonia. Neutrophil count is normal and immunoglobulins are normal. Which investigation is most likely to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Lymphocyte subsets by flow cytometry",
+    "ok": false,
+    "why": "Used for T/B/NK defects such as SCID, which present with viral and opportunistic infections and lymphopenia."
+   },
+   {
+    "t": "Dihydrorhodamine (DHR) flow cytometry test",
+    "ok": true,
+    "why": "Correct: chronic granulomatous disease (NADPH oxidase defect, often X-linked) gives catalase-positive bacterial and fungal infections; DHR (or NBT) shows absent respiratory burst."
+   },
+   {
+    "t": "CD18 expression on neutrophils",
+    "ok": false,
+    "why": "Leucocyte adhesion deficiency causes neutrophilia, delayed cord separation and infections without pus."
+   },
+   {
+    "t": "CH50 assay",
+    "ok": false,
+    "why": "Complement deficiency causes Neisserial or encapsulated bacterial infection."
+   },
+   {
+    "t": "Specific antibody responses to vaccines",
+    "ok": false,
+    "why": "Antibody defects cause sinopulmonary infection with encapsulated bacteria."
+   }
+  ],
+  "flip": "Chronic granulomatous disease: catalase-positive organisms (S. aureus, Serratia, Burkholderia, Aspergillus); DHR test abnormal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "A newborn boy has hypocalcaemic seizures on day 3. He has a cleft palate and tetralogy of Fallot, and chest X-ray shows no thymic shadow. Lymphocyte subsets show low CD3+ T cells. Which investigation will confirm the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Sweat chloride test",
+    "ok": false,
+    "why": "Sweat chloride is for cystic fibrosis."
+   },
+   {
+    "t": "Microarray (or FISH) for 22q11.2 deletion",
+    "ok": true,
+    "why": "Correct: DiGeorge syndrome is caused by abnormal development of the 3rd/4th pharyngeal pouches (thymic aplasia, parathyroid hypoplasia, conotruncal heart defects)."
+   },
+   {
+    "t": "WAS gene sequencing",
+    "ok": false,
+    "why": "Wiskott-Aldrich causes eczema, thrombocytopenia with small platelets, and infections."
+   },
+   {
+    "t": "Adenosine deaminase level",
+    "ok": false,
+    "why": "ADA deficiency causes SCID without hypocalcaemia or cardiac defects."
+   },
+   {
+    "t": "Karyotype for trisomy 21",
+    "ok": false,
+    "why": "Down syndrome causes AVSD rather than this triad with absent thymus."
+   }
+  ],
+  "flip": "DiGeorge (22q11.2 deletion): CATCH-22 (cardiac, abnormal face, thymic hypoplasia, cleft palate, hypocalcaemia); T-cell deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Allograft Reactions (Including Histocompatibility)",
+  "stem": "A 58-year-old man with Hodgkin lymphoma is being treated with chemotherapy that includes bendamustine. He needs a red cell transfusion for symptomatic anaemia. Which modification of the blood product is required to prevent the most serious immune complication?",
+  "opts": [
+   {
+    "t": "Washed red cells",
+    "ok": false,
+    "why": "Washing removes plasma proteins (used in IgA deficiency or recurrent severe allergic reactions), but it does not prevent TA-GvHD."
+   },
+   {
+    "t": "Irradiated red cells",
+    "ok": true,
+    "why": "Correct: irradiation stops donor T lymphocytes from proliferating, preventing transfusion-associated GvHD; required in Hodgkin lymphoma and with purine analogues or bendamustine."
+   },
+   {
+    "t": "CMV-negative red cells",
+    "ok": false,
+    "why": "Leucodepletion already reduces CMV risk; CMV-negative components are kept for elective transfusion in pregnancy and for neonates/intrauterine transfusion, and do not prevent GvHD."
+   },
+   {
+    "t": "HLA-matched red cells",
+    "ok": false,
+    "why": "HLA matching is used for platelet refractoriness, not to prevent TA-GvHD."
+   },
+   {
+    "t": "Extra leucodepletion",
+    "ok": false,
+    "why": "Standard UK leucodepletion does not reliably prevent TA-GvHD."
+   }
+  ],
+  "flip": "Irradiated blood products prevent transfusion-associated GvHD: Hodgkin lymphoma, purine analogues (fludarabine), bendamustine, HSCT, congenital T-cell immunodeficiency, intrauterine transfusion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Lambert-Eaton Myasthenic Syndrome",
+  "stem": "A 66-year-old man with small-cell lung cancer has proximal leg weakness, dry mouth and absent reflexes that briefly return after sustained contraction. Antibodies to voltage-gated calcium channels are positive. Despite starting chemotherapy, his weakness limits mobility. Which drug is the most appropriate symptomatic treatment?",
+  "opts": [
+   {
+    "t": "Pyridostigmine",
+    "ok": false,
+    "why": "Acetylcholinesterase inhibition gives only modest benefit in LEMS and is not first-line."
+   },
+   {
+    "t": "Amifampridine (3,4-diaminopyridine)",
+    "ok": true,
+    "why": "Correct: it blocks presynaptic potassium channels, prolonging depolarisation and calcium influx so more acetylcholine is released; first-line symptomatic therapy."
+   },
+   {
+    "t": "Riluzole",
+    "ok": false,
+    "why": "Riluzole is used in motor neurone disease."
+   },
+   {
+    "t": "Edrophonium",
+    "ok": false,
+    "why": "A short-acting test agent, now obsolete; not a treatment."
+   },
+   {
+    "t": "Gabapentin",
+    "ok": false,
+    "why": "Gabapentin binds the alpha2-delta subunit of VGCCs and could worsen weakness."
+   }
+  ],
+  "flip": "LEMS: anti-VGCC (P/Q type), associated with SCLC; treat the tumour; amifampridine for symptoms; IVIG for severe disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Sjögren Syndrome",
+  "stem": "A 31-year-old woman with primary Sjogren syndrome is 18 weeks pregnant. She is anti-Ro (SSA) positive. What is the most important fetal complication to monitor for?",
+  "opts": [
+   {
+    "t": "Neural tube defect",
+    "ok": false,
+    "why": "Not linked to anti-Ro; related to folate and antiepileptic drugs."
+   },
+   {
+    "t": "Congenital complete heart block",
+    "ok": true,
+    "why": "Correct: transplacental anti-Ro/La antibodies damage the fetal conduction system; serial fetal echocardiography (PR interval) is done at about 16-26 weeks; hydroxychloroquine reduces the risk."
+   },
+   {
+    "t": "Fetal macrosomia",
+    "ok": false,
+    "why": "Linked to maternal diabetes."
+   },
+   {
+    "t": "Hydrops from parvovirus",
+    "ok": false,
+    "why": "Infection-related and not linked to anti-Ro."
+   },
+   {
+    "t": "Congenital adrenal hyperplasia",
+    "ok": false,
+    "why": "A genetic disorder unrelated to maternal antibodies."
+   }
+  ],
+  "flip": "Maternal anti-Ro/La: congenital heart block (about 2%) and neonatal lupus rash; monitor with fetal echo from 16 weeks.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Encephalitis",
+  "stem": "A 23-year-old woman develops anxiety, psychosis and insomnia, followed by seizures, orofacial dyskinesias and autonomic instability over 3 weeks. CSF shows mild lymphocytosis and HSV PCR is negative. Antibodies to the NMDA receptor are detected in CSF. Which investigation is most important next?",
+  "opts": [
+   {
+    "t": "Testicular ultrasound",
+    "ok": false,
+    "why": "Seminoma is linked to anti-Ma2 encephalitis in men."
+   },
+   {
+    "t": "Pelvic MRI or transvaginal ultrasound",
+    "ok": true,
+    "why": "Correct: anti-NMDA receptor encephalitis in young women is often linked to ovarian teratoma; removing it plus immunotherapy improves outcome."
+   },
+   {
+    "t": "CT chest for small-cell lung cancer",
+    "ok": false,
+    "why": "SCLC is linked to anti-Hu and anti-GABA-B encephalitis, mostly in older smokers."
+   },
+   {
+    "t": "Thyroid peroxidase antibodies",
+    "ok": false,
+    "why": "Hashimoto (steroid-responsive) encephalopathy is a diagnosis of exclusion; not the priority once NMDAR antibodies are found."
+   },
+   {
+    "t": "Repeat HSV PCR in 1 week",
+    "ok": false,
+    "why": "Repeat PCR is for strong suspicion with a negative early test; here an autoimmune cause is confirmed."
+   }
+  ],
+  "flip": "Anti-NMDA receptor encephalitis: psychiatric onset, then seizures, dyskinesia, autonomic instability; screen for ovarian teratoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "B-cell Antibody Deficiency",
+  "stem": "A 35-year-old woman develops hypotension, bronchospasm and urticaria within minutes of starting her first red cell transfusion after a postpartum haemorrhage. Previous investigations for recurrent sinusitis showed undetectable serum IgA with normal IgG and IgM. What is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "ABO-incompatible acute haemolytic reaction",
+    "ok": false,
+    "why": "This causes fever, loin pain, haemoglobinuria and DIC rather than urticaria and bronchospasm."
+   },
+   {
+    "t": "Anti-IgA antibodies reacting with IgA in donor plasma",
+    "ok": true,
+    "why": "Correct: patients with selective IgA deficiency may have anti-IgA antibodies and get anaphylaxis; future transfusions should use washed or IgA-deficient components."
+   },
+   {
+    "t": "Transfusion-related acute lung injury",
+    "ok": false,
+    "why": "TRALI causes hypoxia and bilateral infiltrates within 6 hours, without urticaria."
+   },
+   {
+    "t": "Bacterial contamination of the unit",
+    "ok": false,
+    "why": "This causes fever, rigors and septic shock."
+   },
+   {
+    "t": "Transfusion-associated circulatory overload",
+    "ok": false,
+    "why": "TACO causes pulmonary oedema with hypertension."
+   }
+  ],
+  "flip": "Selective IgA deficiency (the commonest primary immunodeficiency): risk of anaphylaxis to blood products from anti-IgA; use washed or IgA-deficient products.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "A 42-year-old man with severe Crohn disease is to start infliximab. He was born in India and moved to the UK 10 years ago. Which screening test is most important before the first dose?",
+  "opts": [
+   {
+    "t": "Serum ACE",
+    "ok": false,
+    "why": "Not a screening test before biologics."
+   },
+   {
+    "t": "Interferon-gamma release assay (with chest X-ray)",
+    "ok": true,
+    "why": "Correct: TNF-alpha is essential for maintaining granulomas, so anti-TNF therapy can reactivate latent TB; screen with IGRA and CXR and treat latent infection before starting."
+   },
+   {
+    "t": "Anti-dsDNA antibodies",
+    "ok": false,
+    "why": "Anti-TNF can induce a lupus-like syndrome, but checking antibodies beforehand is not the key test."
+   },
+   {
+    "t": "Thiopurine methyltransferase activity",
+    "ok": false,
+    "why": "Needed before azathioprine, not infliximab."
+   },
+   {
+    "t": "Serum IgE",
+    "ok": false,
+    "why": "Not relevant."
+   }
+  ],
+  "flip": "Before anti-TNF therapy: screen for latent TB (IGRA and CXR), plus hepatitis B/C and HIV; TNF maintains granulomas.",
+  "check": false
+ }
+]

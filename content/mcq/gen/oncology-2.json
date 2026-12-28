@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-oncology-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 67-year-old man has a TURBT for painless visible haematuria. Histology shows a high-grade (G3) pT1 urothelial carcinoma, and detrusor muscle in the specimen is not invaded. A second TURBT at 4 weeks shows no residual muscle-invasive disease. CT shows no nodal or distant disease. He is fit and wishes to keep his bladder. What is the most appropriate adjuvant treatment?",
+  "opts": [
+   {
+    "t": "Single post-operative intravesical mitomycin C instillation only",
+    "ok": false,
+    "why": "Enough for low-risk disease but inadequate for high-grade T1."
+   },
+   {
+    "t": "Intravesical BCG induction followed by maintenance",
+    "ok": true,
+    "why": "High-risk non-muscle-invasive bladder cancer: re-TURBT, then intravesical BCG (an immune adjuvant), or radical cystectomy if the patient chooses or BCG fails."
+   },
+   {
+    "t": "External beam radiotherapy to the bladder",
+    "ok": false,
+    "why": "Radical radiotherapy is a bladder-preserving option for muscle-invasive disease, not standard for high-risk NMIBC."
+   },
+   {
+    "t": "Cystoscopic surveillance alone",
+    "ok": false,
+    "why": "High-grade T1 disease has a high risk of recurrence and progression without adjuvant treatment."
+   },
+   {
+    "t": "Systemic cisplatin-based chemotherapy",
+    "ok": false,
+    "why": "Used (neoadjuvant) for muscle-invasive or metastatic disease."
+   }
+  ],
+  "flip": "High-risk NMIBC (T1/G3/CIS): re-TURBT within 6 weeks, then intravesical BCG; cystectomy if BCG fails.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 64-year-old man presents with painless visible haematuria. He has never smoked and drinks little alcohol. For 30 years he worked in a factory making textile dyes. He has never travelled outside Europe. Cystoscopy shows a papillary bladder tumour. Exposure to which agent most likely contributed?",
+  "opts": [
+   {
+    "t": "Aromatic amines (eg 2-naphthylamine, benzidine)",
+    "ok": true,
+    "why": "Occupational aromatic amines (dye and rubber industries) are classic causes of urothelial (transitional cell) carcinoma; smoking is the commonest risk factor overall."
+   },
+   {
+    "t": "Asbestos",
+    "ok": false,
+    "why": "Linked to mesothelioma and lung cancer."
+   },
+   {
+    "t": "Schistosoma haematobium",
+    "ok": false,
+    "why": "Causes squamous cell bladder cancer in endemic areas; he has not travelled there."
+   },
+   {
+    "t": "Vinyl chloride",
+    "ok": false,
+    "why": "Linked to hepatic angiosarcoma."
+   },
+   {
+    "t": "Aflatoxin",
+    "ok": false,
+    "why": "Linked to hepatocellular carcinoma."
+   }
+  ],
+  "flip": "Urothelial bladder cancer risk factors: smoking (main), aromatic amines (dye/rubber workers), cyclophosphamide; schistosomiasis causes squamous cell carcinoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 61-year-old man presents with left loin pain and visible haematuria. He has facial plethora. Hb 192 g/L (130-180), haematocrit 0.57, WCC and platelets normal. CT shows a 7 cm enhancing mass in the left kidney. JAK2 V617F is negative. What is the most likely mechanism of his raised haemoglobin?",
+  "opts": [
+   {
+    "t": "Plasma volume contraction from haematuria",
+    "ok": false,
+    "why": "Blood loss lowers, not raises, red cell mass."
+   },
+   {
+    "t": "Ectopic erythropoietin secretion by the tumour",
+    "ok": true,
+    "why": "Renal cell carcinoma may secrete erythropoietin, causing secondary polycythaemia (a paraneoplastic syndrome)."
+   },
+   {
+    "t": "Tumour secretion of PTH-related peptide",
+    "ok": false,
+    "why": "PTHrP causes hypercalcaemia, another RCC paraneoplastic feature, not polycythaemia."
+   },
+   {
+    "t": "Chronic hypoxia from pulmonary metastases",
+    "ok": false,
+    "why": "Rarely causes this degree of erythrocytosis; ectopic EPO is the recognised mechanism."
+   },
+   {
+    "t": "Autonomous clonal erythroid proliferation",
+    "ok": false,
+    "why": "This is polycythaemia vera, which is unlikely given negative JAK2 and normal WCC and platelets."
+   }
+  ],
+  "flip": "RCC paraneoplastic features: polycythaemia (EPO), hypercalcaemia (PTHrP), hypertension (renin), Stauffer syndrome; classic triad of haematuria, loin pain and mass.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 58-year-old woman with metastatic clear cell renal cell carcinoma is started on sunitinib. A month later she develops hypertension, painful erythema of her palms and soles, and fatigue. TSH is raised. What is the principal mechanism of action of this drug?",
+  "opts": [
+   {
+    "t": "Inhibition of the BCR-ABL fusion kinase",
+    "ok": false,
+    "why": "This is imatinib, used in CML."
+   },
+   {
+    "t": "Monoclonal antibody against HER2",
+    "ok": false,
+    "why": "This is trastuzumab, used in breast and gastric cancer."
+   },
+   {
+    "t": "Inhibition of mTOR",
+    "ok": false,
+    "why": "This is the action of everolimus and temsirolimus."
+   },
+   {
+    "t": "Blockade of the PD-1 immune checkpoint",
+    "ok": false,
+    "why": "This is the action of nivolumab and pembrolizumab."
+   },
+   {
+    "t": "Inhibition of multiple receptor tyrosine kinases, including VEGF receptors",
+    "ok": true,
+    "why": "Sunitinib is a multi-targeted TKI (VEGFR, PDGFR) that inhibits tumour angiogenesis; side effects include hypertension, hand-foot syndrome and hypothyroidism."
+   }
+  ],
+  "flip": "Sunitinib: oral multi-target TKI (VEGFR/PDGFR) for metastatic RCC; causes hypertension, hand-foot syndrome, hypothyroidism.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 70-year-old man who smokes has painless visible haematuria. Flexible cystoscopy is normal. CT urography shows a 2 cm irregular filling defect in the right renal pelvis. Ureteroscopic biopsy confirms high-grade urothelial carcinoma. Staging CT shows no metastases. His renal function is normal and the left kidney is normal. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Right partial nephrectomy",
+    "ok": false,
+    "why": "Used for small renal cell carcinomas; it leaves the at-risk ureteric urothelium behind."
+   },
+   {
+    "t": "Sunitinib",
+    "ok": false,
+    "why": "Used for metastatic renal cell carcinoma, not localised urothelial cancer."
+   },
+   {
+    "t": "Right radical nephroureterectomy with excision of a bladder cuff",
+    "ok": true,
+    "why": "Non-metastatic upper tract urothelial carcinoma is treated by nephroureterectomy; lifelong cystoscopic follow-up is needed because of the high risk of later bladder tumours."
+   },
+   {
+    "t": "Ureteroscopic laser ablation as first choice",
+    "ok": false,
+    "why": "Kidney-sparing approaches are for low-risk tumours or a solitary kidney or renal impairment, not high-grade disease with a normal contralateral kidney."
+   },
+   {
+    "t": "Intravesical BCG",
+    "ok": false,
+    "why": "Treats bladder NMIBC, not renal pelvis tumours."
+   }
+  ],
+  "flip": "Upper tract urothelial carcinoma: nephroureterectomy is the gold standard; follow up with cystoscopy because of bladder recurrence.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 32-year-old woman is referred to colposcopy after her screening sample was high-risk HPV positive with high-grade dyskaryosis. Colposcopy shows an acetowhite area within a fully visible transformation zone, and a punch biopsy confirms CIN3. There is no evidence of invasion. She is not pregnant. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "HPV vaccination alone",
+    "ok": false,
+    "why": "The vaccine is prophylactic and does not treat existing CIN."
+   },
+   {
+    "t": "Radical hysterectomy",
+    "ok": false,
+    "why": "For early invasive cervical cancer, not pre-invasive CIN."
+   },
+   {
+    "t": "Large loop excision of the transformation zone (LLETZ)",
+    "ok": true,
+    "why": "CIN3 is full-thickness dysplasia and needs excisional treatment, usually LLETZ, followed by test of cure HPV testing."
+   },
+   {
+    "t": "Repeat cervical screening in 12 months",
+    "ok": false,
+    "why": "Surveillance is suitable for low-grade change (CIN1), not CIN3."
+   },
+   {
+    "t": "Chemoradiotherapy",
+    "ok": false,
+    "why": "For locally advanced invasive cervical cancer."
+   }
+  ],
+  "flip": "CIN2/3: excisional treatment (LLETZ) and test of cure; CIN1 can usually be monitored.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 30-year-old man presents with a painless, hard swelling of his right testis. Ultrasound shows a hypoechoic intratesticular mass. Which feature in his history most increases his risk of this condition?",
+  "opts": [
+   {
+    "t": "Mumps orchitis at age 14",
+    "ok": false,
+    "why": "Causes testicular atrophy and subfertility, but at most a weak cancer association."
+   },
+   {
+    "t": "Left-sided varicocele",
+    "ok": false,
+    "why": "Associated with subfertility, not germ cell tumours."
+   },
+   {
+    "t": "Vasectomy at age 28",
+    "ok": false,
+    "why": "Not associated with an increased risk of testicular cancer."
+   },
+   {
+    "t": "Recurrent epididymo-orchitis",
+    "ok": false,
+    "why": "An infective condition, not a recognised risk factor for germ cell tumours."
+   },
+   {
+    "t": "Orchidopexy for an undescended right testis at age 2",
+    "ok": true,
+    "why": "Cryptorchidism is the strongest risk factor for testicular germ cell tumours (about 10-fold), and the risk persists even after orchidopexy."
+   }
+  ],
+  "flip": "Testicular germ cell tumour risk factors: cryptorchidism (persists after orchidopexy), previous contralateral tumour, family history, Klinefelter syndrome, infertility.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 72-year-old man with hormone-relapsed metastatic prostate cancer has severe, localised pain in his right hip that wakes him at night despite regular modified-release morphine and paracetamol. Radiographs show a sclerotic metastasis in the right iliac bone with no fracture and no cortical destruction. There are no neurological symptoms. What is the most appropriate treatment for this pain?",
+  "opts": [
+   {
+    "t": "Single-fraction palliative external beam radiotherapy to the lesion",
+    "ok": true,
+    "why": "Localised metastatic bone pain responds well to palliative radiotherapy, typically one 8 Gy fraction."
+   },
+   {
+    "t": "Switch morphine to oxycodone",
+    "ok": false,
+    "why": "Opioid switching does not address the cause, and radiotherapy is more effective for localised bone pain."
+   },
+   {
+    "t": "Bilateral orchidectomy",
+    "ok": false,
+    "why": "His disease is already hormone-relapsed, so further androgen deprivation will not help."
+   },
+   {
+    "t": "Prophylactic intramedullary nailing of the femur",
+    "ok": false,
+    "why": "For long-bone lesions at high risk of fracture; this iliac lesion has no cortical destruction."
+   },
+   {
+    "t": "Urgent MRI of the whole spine",
+    "ok": false,
+    "why": "For suspected metastatic spinal cord compression; he has no back pain or neurological features."
+   }
+  ],
+  "flip": "Localised bone metastasis pain: single-fraction (8 Gy) palliative radiotherapy; bisphosphonates also help; MRI whole spine if cord compression is suspected.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 66-year-old man has a transperineal prostate biopsy after an abnormal multiparametric MRI. Histology shows adenocarcinoma, with the most common (primary) pattern Gleason 4 and the second most common pattern Gleason 3. How should the Gleason score be reported?",
+  "opts": [
+   {
+    "t": "4 x 3 = 12",
+    "ok": false,
+    "why": "Gleason grades are added, not multiplied; the maximum score is 10."
+   },
+   {
+    "t": "4",
+    "ok": false,
+    "why": "The score combines two patterns; a single grade is not reported."
+   },
+   {
+    "t": "3 + 4 = 7",
+    "ok": false,
+    "why": "The primary (most prevalent) pattern is written first; here that is pattern 4."
+   },
+   {
+    "t": "4 + 3 = 7",
+    "ok": true,
+    "why": "Gleason score = primary (most common) pattern + secondary pattern; 4+3=7 (ISUP grade group 3) has a worse prognosis than 3+4=7."
+   },
+   {
+    "t": "4 + 4 = 8",
+    "ok": false,
+    "why": "A pattern is doubled only when a single pattern is present; here there is a secondary pattern 3, so the score is 4+3."
+   }
+  ],
+  "flip": "Gleason score = most common + second most common pattern (each 1-5); 4+3 is worse than 3+4; at least 8 is high risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 74-year-old woman with metastatic lung cancer is at home under the palliative care team. She has episodes of breathlessness on minimal exertion. SpO2 is 95% on room air, and there is no pleural effusion, infection or anaemia to treat. Opioids are being considered, but she would first like to try something without drugs. Which measure is most appropriate?",
+  "opts": [
+   {
+    "t": "Oral prednisolone 30 mg daily",
+    "ok": false,
+    "why": "Steroids are for specific causes such as lymphangitis or airway obstruction, and they are drugs."
+   },
+   {
+    "t": "Nebulised salbutamol four times daily",
+    "ok": false,
+    "why": "There is no bronchospasm to treat, and it is a drug."
+   },
+   {
+    "t": "Strict bed rest",
+    "ok": false,
+    "why": "Encourages deconditioning; pacing and positioning are advised instead."
+   },
+   {
+    "t": "A handheld fan directing cool air at the face",
+    "ok": true,
+    "why": "Airflow across the face (a fan or open window) reduces the sensation of breathlessness and is a first-line non-drug measure."
+   },
+   {
+    "t": "Long-term oxygen therapy at 2 L/min",
+    "ok": false,
+    "why": "Oxygen gives no extra benefit for breathlessness in non-hypoxaemic patients."
+   }
+  ],
+  "flip": "Palliative breathlessness: fan or cool room, positioning, breathing techniques; oral morphine is the first-line drug; oxygen only if hypoxaemic.",
+  "check": false
+ }
+]

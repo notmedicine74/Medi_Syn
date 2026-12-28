@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A new blood test for pancreatic cancer is evaluated in 1000 patients with weight loss. Of 100 patients with confirmed cancer, 80 test positive. Of 900 patients without cancer, 810 test negative. What is the positive predictive value of the test?",
+  "opts": [
+   {
+    "t": "80%",
+    "ok": false,
+    "why": "This is the sensitivity (80/100)."
+   },
+   {
+    "t": "90%",
+    "ok": false,
+    "why": "This is the specificity (810/900)."
+   },
+   {
+    "t": "47%",
+    "ok": true,
+    "why": "PPV = TP/(TP+FP) = 80/(80+90) = 47%."
+   },
+   {
+    "t": "98%",
+    "ok": false,
+    "why": "This is the negative predictive value (810/830)."
+   },
+   {
+    "t": "53%",
+    "ok": false,
+    "why": "This is the proportion of positive results that are false positives (90/170)."
+   }
+  ],
+  "flip": "PPV = TP/(TP+FP); NPV = TN/(TN+FN); sensitivity = TP/(TP+FN); specificity = TN/(TN+FP).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A diagnostic test with sensitivity 95% and specificity 90% for a condition is validated in a hospital clinic where prevalence is 30%. It is then introduced as a screening test in the general population, where prevalence is 1%. What change in test performance is expected in the general population?",
+  "opts": [
+   {
+    "t": "Sensitivity will fall",
+    "ok": false,
+    "why": "Sensitivity is an intrinsic test property, independent of prevalence."
+   },
+   {
+    "t": "Specificity will rise",
+    "ok": false,
+    "why": "Specificity is independent of prevalence."
+   },
+   {
+    "t": "Positive predictive value will fall",
+    "ok": true,
+    "why": "At lower prevalence, false positives make up a larger share of positive results, so PPV falls."
+   },
+   {
+    "t": "Negative predictive value will fall",
+    "ok": false,
+    "why": "NPV rises when prevalence falls."
+   },
+   {
+    "t": "Both sensitivity and specificity will fall",
+    "ok": false,
+    "why": "Neither depends on prevalence."
+   }
+  ],
+  "flip": "Predictive values depend on prevalence: lower prevalence -> lower PPV and higher NPV; sensitivity/specificity unchanged.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "In a randomised trial of a new anticoagulant after hip replacement, venous thromboembolism occurred in 20% of the control group and 15% of the treatment group over 3 months. How many patients need to be treated to prevent one episode of venous thromboembolism?",
+  "opts": [
+   {
+    "t": "5",
+    "ok": false,
+    "why": "This would require an absolute risk reduction of 20%."
+   },
+   {
+    "t": "4",
+    "ok": false,
+    "why": "The reciprocal of the relative risk reduction (25%), which is incorrect."
+   },
+   {
+    "t": "15",
+    "ok": false,
+    "why": "Confuses NNT with the treatment event rate."
+   },
+   {
+    "t": "20",
+    "ok": true,
+    "why": "ARR = 20% - 15% = 5%; NNT = 1/0.05 = 20."
+   },
+   {
+    "t": "75",
+    "ok": false,
+    "why": "Not derived from the absolute risk reduction."
+   }
+  ],
+  "flip": "NNT = 1/absolute risk reduction (round up).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "In the same trial, venous thromboembolism occurred in 20% of controls and 15% of treated patients. What is the relative risk reduction with the new anticoagulant?",
+  "opts": [
+   {
+    "t": "5%",
+    "ok": false,
+    "why": "This is the absolute risk reduction."
+   },
+   {
+    "t": "25%",
+    "ok": true,
+    "why": "RRR = ARR/control event rate = 5/20 = 25%."
+   },
+   {
+    "t": "75%",
+    "ok": false,
+    "why": "This is the relative risk (15/20 = 0.75), expressed as a percentage."
+   },
+   {
+    "t": "33%",
+    "ok": false,
+    "why": "Divides ARR by the treatment event rate."
+   },
+   {
+    "t": "20%",
+    "ok": false,
+    "why": "This is the control event rate, not the relative risk reduction."
+   }
+  ],
+  "flip": "RRR = (CER - EER)/CER = 1 - relative risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Case-Control Studies",
+  "stem": "A case-control study investigates the association between proton pump inhibitor use and Clostridioides difficile infection. Of 100 cases, 40 had taken a PPI; of 100 controls, 20 had taken a PPI. What is the odds ratio for C. difficile infection with PPI use?",
+  "opts": [
+   {
+    "t": "2.0",
+    "ok": false,
+    "why": "This is the ratio of proportions exposed (40%/20%), not the odds ratio."
+   },
+   {
+    "t": "0.375",
+    "ok": false,
+    "why": "This is the inverse of the odds ratio."
+   },
+   {
+    "t": "2.67",
+    "ok": true,
+    "why": "OR = (40 x 80)/(60 x 20) = 3200/1200 = 2.67."
+   },
+   {
+    "t": "1.5",
+    "ok": false,
+    "why": "Not derived correctly from the 2x2 table."
+   },
+   {
+    "t": "4.0",
+    "ok": false,
+    "why": "Not derived correctly from the 2x2 table."
+   }
+  ],
+  "flip": "Odds ratio = ad/bc from the 2x2 table; the measure of association in case-control studies.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Case-Control Studies",
+  "stem": "Researchers wish to identify risk factors for a rare form of sarcoma that affects about 1 in 200 000 people per year. They have limited funding and want results within 2 years. Which study design is most appropriate?",
+  "opts": [
+   {
+    "t": "Prospective cohort study",
+    "ok": false,
+    "why": "Would require following an enormous population for many years to accrue enough cases."
+   },
+   {
+    "t": "Randomised controlled trial",
+    "ok": false,
+    "why": "Exposures to putative risk factors cannot ethically be randomised, and the disease is too rare."
+   },
+   {
+    "t": "Case-control study",
+    "ok": true,
+    "why": "Efficient for rare diseases: start with cases and compare past exposures with matched controls."
+   },
+   {
+    "t": "Cross-sectional survey",
+    "ok": false,
+    "why": "Measures prevalence at one time point and would capture very few cases."
+   },
+   {
+    "t": "Ecological study",
+    "ok": false,
+    "why": "Uses population-level data and is prone to the ecological fallacy."
+   }
+  ],
+  "flip": "Rare disease -> case-control study; rare exposure -> cohort study.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Case-Control Studies",
+  "stem": "In a case-control study of congenital heart defects, mothers of affected infants and mothers of healthy infants are interviewed about medication use in early pregnancy. Mothers of affected infants report significantly more use of over-the-counter medicines. Which source of bias is most likely to explain part of this association?",
+  "opts": [
+   {
+    "t": "Recall bias",
+    "ok": true,
+    "why": "Mothers of affected children search their memories more thoroughly, causing differential exposure reporting."
+   },
+   {
+    "t": "Lead-time bias",
+    "ok": false,
+    "why": "Relates to apparent survival gains from earlier diagnosis in screening."
+   },
+   {
+    "t": "Attrition bias",
+    "ok": false,
+    "why": "Relates to loss to follow-up in prospective studies."
+   },
+   {
+    "t": "Publication bias",
+    "ok": false,
+    "why": "Relates to selective publication of positive studies."
+   },
+   {
+    "t": "Healthy worker effect",
+    "ok": false,
+    "why": "A selection bias in occupational cohort studies."
+   }
+  ],
+  "flip": "Recall bias (an information bias) is the classic problem of retrospective case-control studies.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A randomised trial of 40 patients compares a new antihypertensive with placebo and finds no statistically significant difference in systolic blood pressure (p = 0.24). A later large trial of 4000 patients shows a clinically important and significant reduction. Which error did the first trial most likely make?",
+  "opts": [
+   {
+    "t": "Type I error",
+    "ok": false,
+    "why": "That is falsely rejecting a true null hypothesis (a false positive)."
+   },
+   {
+    "t": "Type II error",
+    "ok": true,
+    "why": "Failing to reject the null hypothesis when a true difference exists (false negative), typically due to low power."
+   },
+   {
+    "t": "Selection bias",
+    "ok": false,
+    "why": "Randomisation should minimise this; the issue is sample size."
+   },
+   {
+    "t": "Confounding",
+    "ok": false,
+    "why": "Randomisation balances confounders; the problem is lack of power."
+   },
+   {
+    "t": "Regression to the mean",
+    "ok": false,
+    "why": "Would affect both groups equally in a randomised trial."
+   }
+  ],
+  "flip": "Type I = false positive (alpha); type II = false negative (beta); power = 1 - beta.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A trial is being designed to detect a reduction in HbA1c with a new drug. The statistician advises that the planned study has a power of only 60%. Which change would most directly increase the power of the study?",
+  "opts": [
+   {
+    "t": "Increasing the sample size",
+    "ok": true,
+    "why": "A larger sample reduces the standard error and increases the probability of detecting a true effect."
+   },
+   {
+    "t": "Reducing the significance level from 0.05 to 0.01",
+    "ok": false,
+    "why": "A stricter alpha reduces power."
+   },
+   {
+    "t": "Aiming to detect a smaller difference between groups",
+    "ok": false,
+    "why": "Smaller target effect sizes reduce power for a given sample size."
+   },
+   {
+    "t": "Including a more heterogeneous population",
+    "ok": false,
+    "why": "Greater variance reduces power."
+   },
+   {
+    "t": "Using a two-tailed rather than one-tailed test",
+    "ok": false,
+    "why": "Two-tailed tests have slightly less power for the same alpha."
+   }
+  ],
+  "flip": "Power increases with larger sample size, larger effect size, lower variability and higher alpha.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A study compares length of hospital stay (days) between patients admitted under two different care pathways. The two groups are independent and length of stay is strongly positively skewed. Which statistical test is most appropriate to compare the groups?",
+  "opts": [
+   {
+    "t": "Unpaired Student's t-test",
+    "ok": false,
+    "why": "Assumes normally distributed data."
+   },
+   {
+    "t": "Paired t-test",
+    "ok": false,
+    "why": "For paired observations, and assumes normality of differences."
+   },
+   {
+    "t": "Wilcoxon signed-rank test",
+    "ok": false,
+    "why": "Non-parametric test for paired data."
+   },
+   {
+    "t": "Mann-Whitney U test",
+    "ok": true,
+    "why": "Non-parametric test comparing two independent groups of skewed or ordinal data."
+   },
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "For categorical data, not continuous data."
+   }
+  ],
+  "flip": "Two independent groups: normal -> unpaired t-test; non-normal -> Mann-Whitney U. Paired: paired t-test / Wilcoxon signed-rank.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "Twenty patients with hypertension have their systolic blood pressure measured before and after 8 weeks of a dietary intervention. The differences in blood pressure are normally distributed. Which test is most appropriate to assess whether blood pressure changed?",
+  "opts": [
+   {
+    "t": "Unpaired t-test",
+    "ok": false,
+    "why": "The same patients are measured twice; the data are paired."
+   },
+   {
+    "t": "Paired t-test",
+    "ok": true,
+    "why": "Compares the means of paired normally distributed measurements in the same individuals."
+   },
+   {
+    "t": "Mann-Whitney U test",
+    "ok": false,
+    "why": "For independent, non-normal data."
+   },
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "For categorical data."
+   },
+   {
+    "t": "One-way ANOVA",
+    "ok": false,
+    "why": "Compares means across three or more independent groups."
+   }
+  ],
+  "flip": "Before-and-after measurements in the same subjects are paired: paired t-test if normal, Wilcoxon signed-rank if not.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Categorical Data",
+  "stem": "A small pilot study compares the proportion of patients achieving remission with two treatments in a 2x2 table. Several cells have expected frequencies below 5. Which test is most appropriate to compare the proportions?",
+  "opts": [
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "Unreliable when expected cell counts are small (<5)."
+   },
+   {
+    "t": "Fisher's exact test",
+    "ok": true,
+    "why": "Calculates exact probabilities and is appropriate for small samples in 2x2 tables."
+   },
+   {
+    "t": "Student's t-test",
+    "ok": false,
+    "why": "Compares means of continuous data."
+   },
+   {
+    "t": "Pearson's correlation",
+    "ok": false,
+    "why": "Measures linear association between two continuous variables."
+   },
+   {
+    "t": "Kruskal-Wallis test",
+    "ok": false,
+    "why": "Non-parametric comparison of three or more groups."
+   }
+  ],
+  "flip": "Categorical data: chi-squared; small expected frequencies (<5) -> Fisher's exact test.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Correlation Coefficient",
+  "stem": "Researchers wish to examine the association between a patient-reported pain score (ordinal, 0-10) and the number of days off work in the previous month, which is highly skewed. Which statistical method is most appropriate?",
+  "opts": [
+   {
+    "t": "Pearson's correlation coefficient",
+    "ok": false,
+    "why": "Assumes both variables are continuous and normally distributed with a linear relationship."
+   },
+   {
+    "t": "Spearman's rank correlation coefficient",
+    "ok": true,
+    "why": "Non-parametric; suitable for ordinal or skewed data and assesses monotonic relationships."
+   },
+   {
+    "t": "Linear regression",
+    "ok": false,
+    "why": "Predicts one variable from another and assumes normally distributed residuals."
+   },
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "For associations between categorical variables."
+   },
+   {
+    "t": "Paired t-test",
+    "ok": false,
+    "why": "Compares means in paired data, not association."
+   }
+  ],
+  "flip": "Pearson = parametric, linear; Spearman = non-parametric (ordinal/skewed), monotonic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Confidence Interval",
+  "stem": "In a sample of 100 adults with hypertension, the mean systolic blood pressure is 150 mmHg with a standard deviation of 20 mmHg. What is the approximate 95% confidence interval for the population mean?",
+  "opts": [
+   {
+    "t": "110 to 190 mmHg",
+    "ok": false,
+    "why": "Mean +/- 2 SD describes the spread of individual values (reference range), not the CI for the mean."
+   },
+   {
+    "t": "130 to 170 mmHg",
+    "ok": false,
+    "why": "Mean +/- 1 SD."
+   },
+   {
+    "t": "146 to 154 mmHg",
+    "ok": true,
+    "why": "SE = SD/sqrt(n) = 20/10 = 2; 95% CI = 150 +/- 1.96 x 2 = approx 146 to 154 mmHg."
+   },
+   {
+    "t": "148 to 152 mmHg",
+    "ok": false,
+    "why": "Mean +/- 1 SE (approximately a 68% CI)."
+   },
+   {
+    "t": "149.6 to 150.4 mmHg",
+    "ok": false,
+    "why": "Uses SD/n rather than SD/sqrt(n)."
+   }
+  ],
+  "flip": "95% CI = mean +/- 1.96 x SE, where SE = SD/sqrt(n).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Meta-analysis and Systematic Review",
+  "stem": "A meta-analysis of trials of a nutritional supplement for heart failure plots each study's effect size against its sample size. Large trials cluster around no effect, whereas small trials showing benefit are present but small trials showing harm or no effect are absent. What does this most likely indicate?",
+  "opts": [
+   {
+    "t": "Heterogeneity between trial populations",
+    "ok": false,
+    "why": "Heterogeneity causes scatter but not a systematic absence of small negative studies."
+   },
+   {
+    "t": "Publication bias",
+    "ok": true,
+    "why": "An asymmetrical funnel plot with missing small negative studies suggests selective publication."
+   },
+   {
+    "t": "Confounding by indication",
+    "ok": false,
+    "why": "A problem of observational studies, not of the funnel plot pattern."
+   },
+   {
+    "t": "Type I error in the large trials",
+    "ok": false,
+    "why": "The large trials are the most precise estimates."
+   },
+   {
+    "t": "Lead-time bias",
+    "ok": false,
+    "why": "Relates to screening programmes."
+   }
+  ],
+  "flip": "Funnel plot asymmetry suggests publication bias; a symmetrical inverted funnel suggests none.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A population survey measures fasting serum triglyceride concentrations in 2000 adults. The distribution has a long tail towards high values (positively skewed). Which relationship between the summary statistics is expected?",
+  "opts": [
+   {
+    "t": "Mean = median = mode",
+    "ok": false,
+    "why": "Describes a normal (symmetrical) distribution."
+   },
+   {
+    "t": "Mode > median > mean",
+    "ok": false,
+    "why": "Describes negative skew."
+   },
+   {
+    "t": "Mean > median > mode",
+    "ok": true,
+    "why": "In positive skew, the long right tail pulls the mean above the median, which lies above the mode."
+   },
+   {
+    "t": "Median > mean > mode",
+    "ok": false,
+    "why": "Does not describe a standard skewed distribution."
+   },
+   {
+    "t": "Mean < mode < median",
+    "ok": false,
+    "why": "Does not describe a standard skewed distribution."
+   }
+  ],
+  "flip": "Positive skew: mean > median > mode; negative skew: mean < median < mode; for skewed data report median and IQR.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A health authority is considering a national screening programme for a cancer. According to the Wilson and Jungner criteria, which feature of the condition is required for screening to be appropriate?",
+  "opts": [
+   {
+    "t": "It must be the leading cause of death in the population",
+    "ok": false,
+    "why": "It must be an important health problem, not necessarily the leading cause of death."
+   },
+   {
+    "t": "It must have a recognisable latent or early symptomatic stage",
+    "ok": true,
+    "why": "Detection at a latent stage, when treatment is more effective, is a core criterion."
+   },
+   {
+    "t": "The screening test must have 100% sensitivity",
+    "ok": false,
+    "why": "The test should be suitable and acceptable; perfect sensitivity is not required."
+   },
+   {
+    "t": "It must be curable in all cases",
+    "ok": false,
+    "why": "An accepted treatment is required, not cure in every case."
+   },
+   {
+    "t": "It must be inherited",
+    "ok": false,
+    "why": "Inheritance is not a criterion."
+   }
+  ],
+  "flip": "Wilson-Jungner: important problem, known natural history, latent stage, acceptable test, effective treatment, cost-effective, continuous process.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A new drug for idiopathic pulmonary fibrosis prolongs survival but does not cure the disease or prevent new cases. Assuming no other changes, what effect will its widespread introduction have on the epidemiology of the disease?",
+  "opts": [
+   {
+    "t": "Incidence falls; prevalence falls",
+    "ok": false,
+    "why": "The drug does not prevent new cases."
+   },
+   {
+    "t": "Incidence unchanged; prevalence rises",
+    "ok": true,
+    "why": "Prevalence = incidence x average duration; longer survival increases duration and hence prevalence."
+   },
+   {
+    "t": "Incidence rises; prevalence unchanged",
+    "ok": false,
+    "why": "Incidence depends on new cases, which are unaffected."
+   },
+   {
+    "t": "Incidence unchanged; prevalence falls",
+    "ok": false,
+    "why": "Prevalence would fall only if duration shortened (cure or earlier death)."
+   },
+   {
+    "t": "Both unchanged",
+    "ok": false,
+    "why": "Prolonged disease duration increases prevalence."
+   }
+  ],
+  "flip": "Prevalence = incidence x average duration of disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Correlation Coefficient",
+  "stem": "A study of 500 adults finds a Pearson correlation coefficient of r = -0.82 between weekly minutes of physical activity and resting heart rate. Which is the most appropriate interpretation?",
+  "opts": [
+   {
+    "t": "Physical activity causes a reduction in resting heart rate",
+    "ok": false,
+    "why": "Correlation does not establish causation."
+   },
+   {
+    "t": "There is a strong negative linear association between the variables",
+    "ok": true,
+    "why": "r close to -1 indicates a strong inverse linear relationship."
+   },
+   {
+    "t": "There is a weak association because the value is negative",
+    "ok": false,
+    "why": "The sign indicates direction, not strength."
+   },
+   {
+    "t": "82% of the variation in heart rate is explained by activity",
+    "ok": false,
+    "why": "Variance explained is r squared (approx 67%), not r."
+   },
+   {
+    "t": "Resting heart rate falls by 0.82 bpm per minute of activity",
+    "ok": false,
+    "why": "That would be a regression slope, not a correlation coefficient."
+   }
+  ],
+  "flip": "r ranges -1 to +1: sign = direction, magnitude = strength; correlation is not causation; r squared = proportion of variance explained.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "An observational study finds that people who drink more than five cups of coffee a day have a higher incidence of lung cancer. Further analysis shows that heavy coffee drinkers are much more likely to smoke, and the association disappears after adjustment for smoking. What best explains the original association?",
+  "opts": [
+   {
+    "t": "Confounding",
+    "ok": true,
+    "why": "Smoking is associated with both coffee drinking and lung cancer, and is not on the causal pathway."
+   },
+   {
+    "t": "Reverse causation",
+    "ok": false,
+    "why": "Lung cancer does not cause coffee drinking."
+   },
+   {
+    "t": "Recall bias",
+    "ok": false,
+    "why": "Would not disappear after adjustment for smoking."
+   },
+   {
+    "t": "Effect modification",
+    "ok": false,
+    "why": "Effect modification means the association differs across strata, not that it disappears overall after adjustment."
+   },
+   {
+    "t": "Type II error",
+    "ok": false,
+    "why": "A false negative; here a spurious positive association was found."
+   }
+  ],
+  "flip": "A confounder is associated with both exposure and outcome and is not on the causal pathway; control by randomisation, restriction, matching, stratification or multivariable adjustment.",
+  "check": false
+ }
+]

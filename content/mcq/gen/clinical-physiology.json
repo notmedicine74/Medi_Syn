@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-clinical-physiology-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Coagulation Cascade",
+  "stem": "An 8-year-old boy presents with a painful swollen right knee after minor trauma; he has had previous prolonged bleeding after a dental extraction. His maternal uncle had a similar problem. Platelets 280 x 10^9/L (150-400), PT 12 s (10-14), APTT 68 s (25-35), fibrinogen 3.1 g/L (1.5-4.0), von Willebrand factor antigen normal. Deficiency of which factor is most likely?",
+  "opts": [
+   {
+    "t": "Factor VII",
+    "ok": false,
+    "why": "Isolated factor VII deficiency prolongs the PT, not the APTT."
+   },
+   {
+    "t": "Factor VIII",
+    "ok": true,
+    "why": "X-linked haemophilia A: haemarthrosis, isolated prolonged APTT, normal PT and vWF."
+   },
+   {
+    "t": "Factor XII",
+    "ok": false,
+    "why": "Prolongs APTT but does not cause bleeding."
+   },
+   {
+    "t": "Factor XIII",
+    "ok": false,
+    "why": "Causes bleeding with normal PT and APTT (cross-linking defect)."
+   },
+   {
+    "t": "Fibrinogen",
+    "ok": false,
+    "why": "Fibrinogen level is normal; deficiency prolongs PT, APTT and thrombin time."
+   }
+  ],
+  "flip": "Isolated prolonged APTT + haemarthrosis in a boy with X-linked family history = haemophilia A (factor VIII).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Coagulation Cascade",
+  "stem": "A 64-year-old man on the intensive care unit has routine bloods drawn from his arterial line. Results: platelets 210 x 10^9/L (150-400), PT 13 s (10-14), APTT 110 s (25-35), thrombin time >120 s (12-16), fibrinogen 3.4 g/L (1.5-4.0). He has no bleeding. What is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Disseminated intravascular coagulation",
+    "ok": false,
+    "why": "Would cause thrombocytopenia, low fibrinogen and prolonged PT."
+   },
+   {
+    "t": "Vitamin K deficiency",
+    "ok": false,
+    "why": "Prolongs PT predominantly; thrombin time is normal."
+   },
+   {
+    "t": "Haemophilia A",
+    "ok": false,
+    "why": "Prolongs APTT but thrombin time is normal."
+   },
+   {
+    "t": "Heparin contamination of the sample",
+    "ok": true,
+    "why": "Heparin (e.g. from line flush) markedly prolongs APTT and thrombin time with normal fibrinogen and PT."
+   },
+   {
+    "t": "Warfarin therapy",
+    "ok": false,
+    "why": "Prolongs PT/INR mainly; thrombin time is normal."
+   }
+  ],
+  "flip": "Thrombin time tests the final common pathway: prolonged by low fibrinogen, heparin and high FDPs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 34-year-old man is brought from a house fire with headache and confusion. SpO2 on pulse oximetry is 98%. Arterial carboxyhaemoglobin is 28%. Which of the following best describes the effect of carboxyhaemoglobin on the oxyhaemoglobin dissociation curve?",
+  "opts": [
+   {
+    "t": "Shift to the right, increasing oxygen unloading to tissues",
+    "ok": false,
+    "why": "Right shift is caused by acidosis, hypercapnia, raised 2,3-DPG and fever."
+   },
+   {
+    "t": "Shift to the left, impairing oxygen unloading to tissues",
+    "ok": true,
+    "why": "Carboxyhaemoglobin increases the O2 affinity of remaining haem sites, shifting the curve left and reducing tissue delivery."
+   },
+   {
+    "t": "No shift; reduced oxygen-carrying capacity only",
+    "ok": false,
+    "why": "Capacity falls, but there is also a left shift."
+   },
+   {
+    "t": "Shift to the right with reduced cooperativity",
+    "ok": false,
+    "why": "CO does not cause a right shift."
+   },
+   {
+    "t": "Flattening of the curve to a hyperbola identical to myoglobin",
+    "ok": false,
+    "why": "The curve becomes more left-shifted and hyperbolic-like but is not identical to myoglobin."
+   }
+  ],
+  "flip": "Left shift (higher O2 affinity): alkalosis, low PCO2, low 2,3-DPG, low temperature, HbF, carboxyhaemoglobin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 26-year-old woman travels to a mountain resort at 3500 m. After 4 days her exercise tolerance has improved. Which change within her red cells most directly improves oxygen unloading at the tissues?",
+  "opts": [
+   {
+    "t": "Increased fetal haemoglobin synthesis",
+    "ok": false,
+    "why": "HbF is not reactivated by altitude and would shift the curve left."
+   },
+   {
+    "t": "Respiratory alkalosis",
+    "ok": false,
+    "why": "Hyperventilation-induced alkalosis shifts the curve left, opposing unloading."
+   },
+   {
+    "t": "Increased 2,3-diphosphoglycerate",
+    "ok": true,
+    "why": "Hypoxia raises red cell 2,3-DPG, shifting the curve right and favouring O2 release."
+   },
+   {
+    "t": "Increased methaemoglobin",
+    "ok": false,
+    "why": "Methaemoglobin reduces O2 carriage and shifts the curve left."
+   },
+   {
+    "t": "Reduced carbonic anhydrase activity",
+    "ok": false,
+    "why": "Not an adaptation to altitude."
+   }
+  ],
+  "flip": "2,3-DPG rises with hypoxia (altitude, anaemia) and shifts the O2 dissociation curve right.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 70-year-old man on the intensive care unit has a cardiac output of 6 L/min, haemoglobin 100 g/L and arterial oxygen saturation 95%. Each gram of haemoglobin binds 1.34 mL of oxygen when fully saturated. Ignoring dissolved oxygen, what is his approximate systemic oxygen delivery?",
+  "opts": [
+   {
+    "t": "About 130 mL/min",
+    "ok": false,
+    "why": "This is roughly the arterial O2 content per litre, not delivery."
+   },
+   {
+    "t": "About 380 mL/min",
+    "ok": false,
+    "why": "Half the correct value."
+   },
+   {
+    "t": "About 760 mL/min",
+    "ok": true,
+    "why": "DO2 = CO x CaO2 = 6 L/min x (100 g/L x 0.95 x 1.34 mL/g = 127 mL/L) = approx 764 mL/min."
+   },
+   {
+    "t": "About 1270 mL/min",
+    "ok": false,
+    "why": "Uses a cardiac output of 10 L/min."
+   },
+   {
+    "t": "About 7600 mL/min",
+    "ok": false,
+    "why": "Out by a factor of ten."
+   }
+  ],
+  "flip": "O2 delivery = cardiac output x [(Hb x SaO2 x 1.34) + (PaO2 x 0.003)]; normal approx 1000 mL/min.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "As blood passes through systemic capillaries and haemoglobin gives up oxygen, its capacity to carry carbon dioxide increases, largely because deoxyhaemoglobin forms more carbamino compounds and buffers more H+. Which term describes this?",
+  "opts": [
+   {
+    "t": "Bohr effect",
+    "ok": false,
+    "why": "Describes CO2/H+ reducing Hb's affinity for O2 (right shift), the reciprocal phenomenon."
+   },
+   {
+    "t": "Haldane effect",
+    "ok": true,
+    "why": "Deoxygenated Hb carries more CO2; oxygenation of Hb in the lungs promotes CO2 release."
+   },
+   {
+    "t": "Chloride shift (Hamburger phenomenon)",
+    "ok": false,
+    "why": "Describes HCO3- leaving red cells in exchange for Cl-, not O2-dependent CO2 capacity."
+   },
+   {
+    "t": "Cooperativity",
+    "ok": false,
+    "why": "Explains the sigmoid shape of the O2 dissociation curve."
+   },
+   {
+    "t": "Fick principle",
+    "ok": false,
+    "why": "Relates O2 consumption to cardiac output and arteriovenous difference."
+   }
+  ],
+  "flip": "Haldane effect: deoxyHb carries more CO2; Bohr effect: CO2/H+ reduce Hb's O2 affinity.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "In systemic capillaries, CO2 diffuses into red cells and is converted to carbonic acid by carbonic anhydrase; the bicarbonate formed diffuses out into plasma. Which ion moves into the red cell to maintain electrical neutrality?",
+  "opts": [
+   {
+    "t": "Sodium",
+    "ok": false,
+    "why": "Not exchanged for bicarbonate across the red cell band 3 transporter."
+   },
+   {
+    "t": "Potassium",
+    "ok": false,
+    "why": "Moves via the Na+/K+ ATPase, not in exchange for bicarbonate."
+   },
+   {
+    "t": "Hydrogen",
+    "ok": false,
+    "why": "H+ generated is buffered by haemoglobin inside the cell."
+   },
+   {
+    "t": "Chloride",
+    "ok": true,
+    "why": "The chloride shift: Cl- enters the red cell in exchange for HCO3- via band 3."
+   },
+   {
+    "t": "Phosphate",
+    "ok": false,
+    "why": "Not involved in the bicarbonate exchange."
+   }
+  ],
+  "flip": "Most CO2 is carried as bicarbonate; HCO3- leaves red cells in exchange for Cl- (chloride shift).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A 30-year-old woman breathes through a long tube that increases her inspired CO2, and her minute ventilation rises markedly within minutes. Her arterial PO2 remains normal. The central chemoreceptors mediating most of this response are located in the medulla. What do they directly respond to?",
+  "opts": [
+   {
+    "t": "Decreased arterial PO2",
+    "ok": false,
+    "why": "Hypoxaemia is sensed by peripheral chemoreceptors in the carotid and aortic bodies."
+   },
+   {
+    "t": "Increased H+ concentration in the cerebrospinal fluid",
+    "ok": true,
+    "why": "CO2 crosses the blood-brain barrier and generates H+ in CSF, which stimulates central chemoreceptors."
+   },
+   {
+    "t": "Increased arterial bicarbonate",
+    "ok": false,
+    "why": "Bicarbonate crosses the blood-brain barrier poorly and is not the direct stimulus."
+   },
+   {
+    "t": "Stretch of the bronchial smooth muscle",
+    "ok": false,
+    "why": "Pulmonary stretch receptors mediate the Hering-Breuer reflex."
+   },
+   {
+    "t": "Increased plasma potassium",
+    "ok": false,
+    "why": "Has only a minor peripheral effect during exercise."
+   }
+  ],
+  "flip": "Central chemoreceptors respond to CSF H+ (driven by PaCO2); peripheral (carotid/aortic bodies) respond to hypoxaemia, hypercapnia and pH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A 52-year-old man with right lower lobe pneumonia has a PaO2 of 9.4 kPa on air. The degree of hypoxaemia is less than would be predicted from the volume of consolidated lung. Which mechanism most likely limits the hypoxaemia?",
+  "opts": [
+   {
+    "t": "Hypoxic pulmonary vasoconstriction",
+    "ok": true,
+    "why": "Arterioles in poorly ventilated alveoli constrict, diverting blood to ventilated regions and improving V/Q matching."
+   },
+   {
+    "t": "Increased anatomical dead space",
+    "ok": false,
+    "why": "Would worsen gas exchange efficiency."
+   },
+   {
+    "t": "Right shift of the oxyhaemoglobin dissociation curve",
+    "ok": false,
+    "why": "Aids tissue unloading but does not improve arterial oxygenation."
+   },
+   {
+    "t": "Increased surfactant secretion",
+    "ok": false,
+    "why": "Does not redirect perfusion away from consolidated lung."
+   },
+   {
+    "t": "Bronchial artery dilatation",
+    "ok": false,
+    "why": "Bronchial circulation supplies airway tissue and contributes to shunt rather than gas exchange."
+   }
+  ],
+  "flip": "Hypoxic pulmonary vasoconstriction is unique to the lung and preserves V/Q matching.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "A baby born at 28 weeks' gestation develops grunting, intercostal recession and increasing oxygen requirements within hours of birth. Chest X-ray shows bilateral ground-glass appearance with air bronchograms. Deficient secretion from which cell type is the primary cause?",
+  "opts": [
+   {
+    "t": "Type I alveolar epithelial cells",
+    "ok": false,
+    "why": "Thin gas-exchanging cells that do not produce surfactant."
+   },
+   {
+    "t": "Type II alveolar epithelial cells",
+    "ok": true,
+    "why": "Produce surfactant, which lowers surface tension; deficiency causes neonatal respiratory distress syndrome."
+   },
+   {
+    "t": "Alveolar macrophages",
+    "ok": false,
+    "why": "Clear debris; not the source of surfactant."
+   },
+   {
+    "t": "Club (Clara) cells",
+    "ok": false,
+    "why": "Secrete some surfactant-like proteins in bronchioles but are not the main source."
+   },
+   {
+    "t": "Goblet cells",
+    "ok": false,
+    "why": "Secrete mucus in conducting airways."
+   }
+  ],
+  "flip": "Surfactant from type II pneumocytes increases compliance and alveolar stability; deficiency = neonatal RDS.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Gas Exchange",
+  "stem": "A 58-year-old woman has an acute massive pulmonary embolism occluding the right main pulmonary artery, with ventilation of the right lung preserved. Which best describes the ventilation-perfusion status of the right lung?",
+  "opts": [
+   {
+    "t": "V/Q ratio of zero, acting as a shunt",
+    "ok": false,
+    "why": "A shunt is perfused but not ventilated."
+   },
+   {
+    "t": "V/Q ratio close to 1, normal matching",
+    "ok": false,
+    "why": "Perfusion is absent."
+   },
+   {
+    "t": "V/Q ratio tending to infinity, adding to physiological dead space",
+    "ok": true,
+    "why": "Ventilated but unperfused lung behaves as alveolar dead space."
+   },
+   {
+    "t": "Reduced V/Q ratio with increased venous admixture",
+    "ok": false,
+    "why": "Describes perfused, poorly ventilated alveoli."
+   },
+   {
+    "t": "Increased anatomical dead space only",
+    "ok": false,
+    "why": "Anatomical dead space is the conducting airways (approx 150 mL) and is unchanged."
+   }
+  ],
+  "flip": "Ventilated but not perfused = high V/Q (dead space); perfused but not ventilated = low V/Q (shunt).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A 48-year-old man with bipolar disorder on long-term lithium has polyuria of 6 L/day and thirst. Serum sodium 146 mmol/L (135-145), plasma osmolality 302 mOsm/kg, urine osmolality 160 mOsm/kg, rising only to 190 mOsm/kg after desmopressin. By which mechanism does lithium cause this?",
+  "opts": [
+   {
+    "t": "Inhibition of ADH release from the posterior pituitary",
+    "ok": false,
+    "why": "That is cranial DI, which would respond to desmopressin."
+   },
+   {
+    "t": "Inhibition of the Na+/K+/2Cl- cotransporter in the loop of Henle",
+    "ok": false,
+    "why": "The mechanism of loop diuretics."
+   },
+   {
+    "t": "Entry into collecting duct cells via epithelial sodium channels, impairing the ADH response",
+    "ok": true,
+    "why": "Lithium accumulates in principal cells via ENaC and impairs aquaporin-2 insertion, causing nephrogenic DI."
+   },
+   {
+    "t": "Proximal tubular damage causing Fanconi syndrome",
+    "ok": false,
+    "why": "Causes glycosuria, aminoaciduria and phosphaturia, not isolated concentrating defect."
+   },
+   {
+    "t": "Stimulation of thirst centres causing primary polydipsia",
+    "ok": false,
+    "why": "Would give low-normal sodium and a response to water deprivation."
+   }
+  ],
+  "flip": "Lithium -> nephrogenic DI: enters collecting duct cells via ENaC and blocks ADH-mediated aquaporin insertion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A 66-year-old man with stable CKD (creatinine 140 umol/L) is started on trimethoprim for a urinary tract infection. One week later creatinine is 165 umol/L. Potassium is 5.2 mmol/L and urine output is normal. What is the most likely explanation for the creatinine rise?",
+  "opts": [
+   {
+    "t": "Acute interstitial nephritis",
+    "ok": false,
+    "why": "Possible but less likely with a small rise and no other features."
+   },
+   {
+    "t": "Reduced tubular secretion of creatinine",
+    "ok": true,
+    "why": "Trimethoprim competes for proximal tubular creatinine secretion, raising serum creatinine without a true fall in GFR."
+   },
+   {
+    "t": "Acute tubular necrosis",
+    "ok": false,
+    "why": "Unlikely without an ischaemic or toxic insult and with normal urine output."
+   },
+   {
+    "t": "Increased muscle creatinine production",
+    "ok": false,
+    "why": "Trimethoprim does not affect creatinine generation."
+   },
+   {
+    "t": "Pre-renal acute kidney injury from volume depletion",
+    "ok": false,
+    "why": "No evidence of volume depletion."
+   }
+  ],
+  "flip": "Trimethoprim and cimetidine block tubular creatinine secretion, raising creatinine without reducing GFR.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A 62-year-old man with severe congestive cardiac failure has persistent peripheral oedema despite furosemide 80 mg twice daily. Metolazone is added and he has a brisk diuresis. At which site does metolazone mainly act?",
+  "opts": [
+   {
+    "t": "Proximal convoluted tubule carbonic anhydrase",
+    "ok": false,
+    "why": "The site of acetazolamide."
+   },
+   {
+    "t": "Thick ascending limb Na+/K+/2Cl- cotransporter",
+    "ok": false,
+    "why": "The site of furosemide."
+   },
+   {
+    "t": "Distal convoluted tubule Na+/Cl- cotransporter",
+    "ok": true,
+    "why": "Thiazide-like diuretics such as metolazone block NCC; combined with loop diuretics they cause sequential nephron blockade."
+   },
+   {
+    "t": "Collecting duct epithelial sodium channel",
+    "ok": false,
+    "why": "The site of amiloride."
+   },
+   {
+    "t": "Collecting duct mineralocorticoid receptor",
+    "ok": false,
+    "why": "The site of spironolactone."
+   }
+  ],
+  "flip": "Loop diuretic + thiazide (e.g. metolazone) = sequential nephron blockade causing massive diuresis; monitor K+ and Na+.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A 24-year-old man has glycosuria with a normal plasma glucose (5.1 mmol/L), generalised aminoaciduria, phosphaturia and a normal anion gap metabolic acidosis (bicarbonate 16 mmol/L). Dysfunction of which part of the nephron best explains these findings?",
+  "opts": [
+   {
+    "t": "Glomerulus",
+    "ok": false,
+    "why": "Glomerular disease causes proteinuria and haematuria rather than multiple reabsorptive defects."
+   },
+   {
+    "t": "Proximal convoluted tubule",
+    "ok": true,
+    "why": "Reabsorbs all filtered glucose and amino acids, most phosphate and about 90% of bicarbonate: Fanconi syndrome."
+   },
+   {
+    "t": "Thick ascending limb of the loop of Henle",
+    "ok": false,
+    "why": "Defects cause Bartter-like hypokalaemic alkalosis."
+   },
+   {
+    "t": "Distal convoluted tubule",
+    "ok": false,
+    "why": "Defects cause Gitelman-like hypokalaemia and hypomagnesaemia."
+   },
+   {
+    "t": "Collecting duct",
+    "ok": false,
+    "why": "Defects cause distal (type 1) RTA or nephrogenic DI."
+   }
+  ],
+  "flip": "Fanconi syndrome = generalised proximal tubular dysfunction (glycosuria, aminoaciduria, phosphaturia, type 2 RTA).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Kidneys Physiology (Including Ultrafiltration)",
+  "stem": "A 31-year-old woman at 30 weeks' gestation has routine bloods. Creatinine is 92 umol/L; it was 70 umol/L before pregnancy. She is normotensive and urinalysis is normal. What is the most appropriate interpretation?",
+  "opts": [
+   {
+    "t": "Normal finding because GFR falls in late pregnancy",
+    "ok": false,
+    "why": "GFR rises, not falls, in pregnancy."
+   },
+   {
+    "t": "Normal finding because creatinine is within the non-pregnant reference range",
+    "ok": false,
+    "why": "Non-pregnant ranges do not apply; GFR rises by about 50%, so creatinine should fall."
+   },
+   {
+    "t": "Abnormal: creatinine would normally fall in pregnancy, so this suggests renal impairment",
+    "ok": true,
+    "why": "GFR rises approximately 50% in pregnancy, so a rising creatinine warrants investigation."
+   },
+   {
+    "t": "Abnormal only if proteinuria is present",
+    "ok": false,
+    "why": "Creatinine rise is significant on its own."
+   },
+   {
+    "t": "Explained by increased muscle mass in pregnancy",
+    "ok": false,
+    "why": "Not a recognised cause."
+   }
+  ],
+  "flip": "GFR rises ~50% in pregnancy (plasma volume expansion), so serum creatinine normally falls.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "A 68-year-old woman with hypovolaemia after gastrointestinal bleeding receives a 500 mL crystalloid bolus. Her left ventricular end-diastolic volume rises and stroke volume increases from 50 mL to 65 mL without any change in contractility or afterload. Which principle explains the increase in stroke volume?",
+  "opts": [
+   {
+    "t": "Laplace's law",
+    "ok": false,
+    "why": "Relates wall tension to pressure and radius."
+   },
+   {
+    "t": "Frank-Starling law of the heart",
+    "ok": true,
+    "why": "Greater end-diastolic fibre length (preload) increases the force of contraction and stroke volume."
+   },
+   {
+    "t": "Bainbridge reflex",
+    "ok": false,
+    "why": "Atrial stretch increases heart rate, not stroke volume directly."
+   },
+   {
+    "t": "Anrep effect",
+    "ok": false,
+    "why": "An increase in contractility after a rise in afterload."
+   },
+   {
+    "t": "Bowditch (treppe) effect",
+    "ok": false,
+    "why": "Increased contractility with increased heart rate."
+   }
+  ],
+  "flip": "Starling's law: energy of contraction depends on initial fibre length; higher EDV = higher SV (up to a point).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Heart and Circulation",
+  "stem": "A 59-year-old man has an inferior STEMI. Angiography shows occlusion of the dominant artery that gives rise to the posterior interventricular (posterior descending) artery. In approximately 80% of people, from which vessel does the posterior interventricular artery arise?",
+  "opts": [
+   {
+    "t": "Left anterior descending artery",
+    "ok": false,
+    "why": "Runs in the anterior interventricular groove."
+   },
+   {
+    "t": "Left circumflex artery",
+    "ok": false,
+    "why": "Contributes to the posterior interventricular artery in most of the remaining ~20% (left-dominant or co-dominant circulations)."
+   },
+   {
+    "t": "Right coronary artery",
+    "ok": true,
+    "why": "In right-dominant circulations (about 80%), the RCA gives rise to the posterior interventricular artery."
+   },
+   {
+    "t": "Left main stem",
+    "ok": false,
+    "why": "Divides into LAD and circumflex."
+   },
+   {
+    "t": "Diagonal branch",
+    "ok": false,
+    "why": "A branch of the LAD supplying the anterolateral wall."
+   }
+  ],
+  "flip": "Coronary dominance is defined by the origin of the posterior descending artery: RCA in ~80%.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Familial Hypercholesterolaemia",
+  "stem": "A 36-year-old man has a total cholesterol of 9.4 mmol/L and LDL cholesterol of 7.1 mmol/L on two occasions. He has thickened Achilles tendons with nodules. His father had a myocardial infarction at age 45. TSH, liver and renal function and HbA1c are normal. What is the most appropriate initial lipid-lowering strategy?",
+  "opts": [
+   {
+    "t": "Lifestyle advice and recalculate QRISK3 in 12 months",
+    "ok": false,
+    "why": "QRISK should not be used in FH; patients are already high risk."
+   },
+   {
+    "t": "High-intensity statin titrated to achieve at least a 50% reduction in LDL cholesterol",
+    "ok": true,
+    "why": "Statins are first-line in FH; target at least 50% LDL-C reduction, with specialist referral."
+   },
+   {
+    "t": "Fenofibrate",
+    "ok": false,
+    "why": "Fibrates are primarily for hypertriglyceridaemia."
+   },
+   {
+    "t": "Omega-3 fatty acids",
+    "ok": false,
+    "why": "Not effective for LDL reduction in FH."
+   },
+   {
+    "t": "Low-dose simvastatin 10 mg",
+    "ok": false,
+    "why": "Insufficient intensity for FH."
+   }
+  ],
+  "flip": "FH: autosomal dominant LDL-receptor defect; tendon xanthomata + TC >7.5 mmol/L = Simon Broome definite FH; high-intensity statin, aim >=50% LDL-C reduction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-physiology-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-physiology",
+  "topic": "Respiratory Physiology",
+  "stem": "Which part of the airway tree contributes the greatest overall resistance to airflow in a healthy adult?",
+  "opts": [
+   {
+    "t": "Terminal bronchioles",
+    "ok": false,
+    "why": "Individually narrow, but their enormous number in parallel gives a large total cross-sectional area and low resistance."
+   },
+   {
+    "t": "Respiratory bronchioles",
+    "ok": false,
+    "why": "Very large total cross-sectional area and low resistance."
+   },
+   {
+    "t": "Medium-sized bronchi",
+    "ok": true,
+    "why": "Turbulent flow and limited total cross-sectional area make medium-sized bronchi the main site of resistance."
+   },
+   {
+    "t": "Alveolar ducts",
+    "ok": false,
+    "why": "Gas movement here is largely by diffusion."
+   },
+   {
+    "t": "Nasopharynx during mouth breathing",
+    "ok": false,
+    "why": "Bypassed during mouth breathing."
+   }
+  ],
+  "flip": "Greatest airway resistance is in medium-sized bronchi, not small airways (parallel arrangement lowers total resistance).",
+  "check": false
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypopituitarism and Growth Hormone Deficiency in Adults",
+  "stem": "A 38-year-old man had transsphenoidal surgery for a non-functioning pituitary macroadenoma 2 years ago. He reports fatigue, reduced exercise capacity and increased central adiposity. He is on stable hydrocortisone, levothyroxine and testosterone replacement. Serum IGF-1 is low-normal for age. He has no history of epilepsy or ischaemic heart disease and his resting ECG is normal. Which is the gold-standard investigation to confirm adult growth hormone deficiency?",
+  "opts": [
+   {
+    "t": "Serum IGF-1 alone",
+    "ok": false,
+    "why": "IGF-1 may be normal in adult GH deficiency, so it cannot exclude or confirm it."
+   },
+   {
+    "t": "Insulin tolerance test",
+    "ok": true,
+    "why": "Insulin-induced hypoglycaemia (glucose <2.2 mmol/L) is the gold-standard stimulus; an inadequate GH (and cortisol) peak confirms deficiency."
+   },
+   {
+    "t": "Oral glucose tolerance test with GH measurement",
+    "ok": false,
+    "why": "GH suppression on OGTT is used to diagnose GH excess (acromegaly), not deficiency."
+   },
+   {
+    "t": "Random serum GH",
+    "ok": false,
+    "why": "GH is pulsatile, so a single random level cannot confirm deficiency."
+   },
+   {
+    "t": "Short Synacthen test",
+    "ok": false,
+    "why": "Assesses adrenal reserve, not GH secretion."
+   }
+  ],
+  "flip": "Insulin tolerance test is the gold standard for adult GH deficiency; avoid it in epilepsy and ischaemic heart disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Von Hippel–Lindau Disease",
+  "stem": "A 27-year-old woman is investigated after an episode of unsteadiness. MRI shows a cystic cerebellar lesion with an enhancing mural nodule, consistent with haemangioblastoma. Fundoscopy shows a retinal angioma. Abdominal CT shows multiple bilateral renal cysts and a 2 cm solid enhancing renal mass. Her father died of renal cancer aged 45. On which chromosome is the gene responsible for her condition located?",
+  "opts": [
+   {
+    "t": "Chromosome 3",
+    "ok": true,
+    "why": "Von Hippel–Lindau disease is autosomal dominant, due to a mutation in the VHL tumour suppressor gene on 3p25-26."
+   },
+   {
+    "t": "Chromosome 11",
+    "ok": false,
+    "why": "MEN1 (11q13) causes parathyroid, pancreatic and pituitary tumours."
+   },
+   {
+    "t": "Chromosome 10",
+    "ok": false,
+    "why": "RET on chromosome 10 causes MEN2 (medullary thyroid cancer, phaeochromocytoma)."
+   },
+   {
+    "t": "Chromosome 22",
+    "ok": false,
+    "why": "NF2 (22q) causes bilateral vestibular schwannomas and meningiomas."
+   },
+   {
+    "t": "Chromosome 17",
+    "ok": false,
+    "why": "NF1 (17q) causes neurofibromas and café-au-lait macules, not haemangioblastomas."
+   }
+  ],
+  "flip": "VHL (chromosome 3p): CNS/retinal haemangioblastomas, clear-cell renal carcinoma, phaeochromocytoma, renal/pancreatic cysts.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Delayed Puberty or Short Stature",
+  "stem": "A 17-year-old boy is referred because he has not entered puberty. He has a normal height for his family, and he says he has never been able to smell. Examination shows prepubertal testicular volumes of 2 mL bilaterally and no pubic hair. Bloods: testosterone 1.1 nmol/L (8.6-29), LH 0.4 IU/L (1.7-8.6), FSH 0.6 IU/L (1.5-12.4), prolactin and TSH normal. MRI pituitary is normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Androgen insensitivity syndrome",
+    "ok": false,
+    "why": "Testosterone and LH would be high, not low."
+   },
+   {
+    "t": "Kallmann syndrome",
+    "ok": true,
+    "why": "Hypogonadotrophic hypogonadism with anosmia, due to failed migration of GnRH neurons with olfactory neurons."
+   },
+   {
+    "t": "Prolactinoma",
+    "ok": false,
+    "why": "Prolactin and MRI are normal."
+   },
+   {
+    "t": "Constitutional delay of growth and puberty",
+    "ok": false,
+    "why": "Common cause of delayed puberty but is not associated with anosmia."
+   },
+   {
+    "t": "Klinefelter syndrome",
+    "ok": false,
+    "why": "Causes hypergonadotrophic hypogonadism (high LH/FSH) with small firm testes; smell is normal."
+   }
+  ],
+  "flip": "Delayed puberty + anosmia + low LH/FSH/testosterone = Kallmann syndrome (GnRH deficiency).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Gigantism",
+  "stem": "A 7-year-old girl is seen with vaginal bleeding and breast development over the last 6 months. She has had two long-bone fractures after minor trauma. Examination shows large café-au-lait macules with irregular 'coast of Maine' borders confined to one side of her trunk. Skeletal survey shows multiple areas of expansile ground-glass lesions. What is the underlying molecular cause of her condition?",
+  "opts": [
+   {
+    "t": "Mutation in the KISS1 receptor causing early GnRH activation",
+    "ok": false,
+    "why": "Would cause central precocious puberty without skin or bone lesions."
+   },
+   {
+    "t": "Germline RET proto-oncogene mutation",
+    "ok": false,
+    "why": "RET causes MEN2 (medullary thyroid cancer, phaeochromocytoma)."
+   },
+   {
+    "t": "Germline mutation in MEN1",
+    "ok": false,
+    "why": "MEN1 causes parathyroid, pancreatic and pituitary tumours, not fibrous dysplasia."
+   },
+   {
+    "t": "Germline loss-of-function mutation in NF1",
+    "ok": false,
+    "why": "NF1 café-au-lait macules have smooth 'coast of California' borders and NF1 does not cause fibrous dysplasia or precocious puberty in this way."
+   },
+   {
+    "t": "Post-zygotic activating mutation of GNAS (Gs-alpha subunit)",
+    "ok": true,
+    "why": "McCune-Albright syndrome: mosaic activating GNAS mutation causing polyostotic fibrous dysplasia, café-au-lait macules and precocious puberty (and sometimes GH excess)."
+   }
+  ],
+  "flip": "McCune-Albright = mosaic activating GNAS mutation: polyostotic fibrous dysplasia + irregular café-au-lait + precocious puberty.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Amenorrhoea",
+  "stem": "A 34-year-old woman presents with 8 months of amenorrhoea, hot flushes and poor sleep. She is not pregnant. FSH is 72 IU/L on two samples taken 6 weeks apart; oestradiol is low. Prolactin and TSH are normal. She has no history of breast cancer or venous thromboembolism. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Bisphosphonate alone",
+    "ok": false,
+    "why": "Does not treat vasomotor symptoms or replace oestrogen; HRT is first-line for bone protection in POI."
+   },
+   {
+    "t": "Cabergoline",
+    "ok": false,
+    "why": "Prolactin is normal."
+   },
+   {
+    "t": "Clomifene citrate",
+    "ok": false,
+    "why": "Ovulation induction is ineffective when the ovaries have failed."
+   },
+   {
+    "t": "Hormone replacement (HRT or combined oral contraceptive) until at least the average age of natural menopause",
+    "ok": true,
+    "why": "Premature ovarian insufficiency: sex steroid replacement treats symptoms and protects bone and cardiovascular health until ~51 years."
+   },
+   {
+    "t": "Reassure and repeat FSH in 12 months",
+    "ok": false,
+    "why": "Diagnosis is already established; leaving her oestrogen-deficient risks osteoporosis and cardiovascular disease."
+   }
+  ],
+  "flip": "Premature ovarian insufficiency (<40 y, raised FSH x2): give HRT/COC until the age of natural menopause.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Excessive Hair Growth",
+  "stem": "A 29-year-old woman reports a 4-month history of rapidly progressive facial hair growth, deepening voice and temporal balding. Her periods stopped 3 months ago. Examination shows clitoromegaly. Serum testosterone is 9.4 nmol/L (0.3-2.4), DHEAS is normal and 17-hydroxyprogesterone is normal. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Idiopathic hirsutism",
+    "ok": false,
+    "why": "Androgens are normal and there is no virilisation."
+   },
+   {
+    "t": "Androgen-secreting ovarian tumour",
+    "ok": true,
+    "why": "Rapid virilisation with testosterone >5 nmol/L and normal DHEAS points to an ovarian source (eg Sertoli-Leydig tumour)."
+   },
+   {
+    "t": "Non-classical congenital adrenal hyperplasia",
+    "ok": false,
+    "why": "17-hydroxyprogesterone would be raised and onset is gradual."
+   },
+   {
+    "t": "Polycystic ovary syndrome",
+    "ok": false,
+    "why": "PCOS causes gradual hirsutism with only mildly raised testosterone and does not cause clitoromegaly."
+   },
+   {
+    "t": "Androgen-secreting adrenal carcinoma",
+    "ok": false,
+    "why": "Adrenal androgen tumours typically produce markedly raised DHEAS."
+   }
+  ],
+  "flip": "Rapid virilisation + testosterone >5 nmol/L = androgen-secreting tumour; high DHEAS suggests adrenal, normal DHEAS suggests ovarian.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Partial Androgen Insensitivity Syndrome",
+  "stem": "A 15-year-old raised as a boy is referred with bilateral gynaecomastia. At birth he had perineal hypospadias and a small phallus. Examination shows small testes palpable in the scrotum and sparse pubic hair. Karyotype is 46,XY. Which pattern of hormone results is most likely?",
+  "opts": [
+   {
+    "t": "High dihydrotestosterone, low testosterone",
+    "ok": false,
+    "why": "5-alpha-reductase deficiency gives a high testosterone:DHT ratio, the opposite."
+   },
+   {
+    "t": "Low testosterone, high LH",
+    "ok": false,
+    "why": "Primary testicular failure (eg Klinefelter, 47,XXY)."
+   },
+   {
+    "t": "High testosterone, high LH",
+    "ok": true,
+    "why": "Androgen receptor resistance removes negative feedback, so LH and testosterone are both raised; aromatisation of excess testosterone causes gynaecomastia."
+   },
+   {
+    "t": "Normal testosterone, low LH",
+    "ok": false,
+    "why": "Not a recognised pattern of androgen resistance."
+   },
+   {
+    "t": "Low testosterone, low LH",
+    "ok": false,
+    "why": "Hypogonadotrophic hypogonadism (eg Kallmann)."
+   }
+  ],
+  "flip": "Androgen insensitivity: 46,XY with raised testosterone and raised LH (loss of feedback).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Paraneoplastic Conditions",
+  "stem": "A 66-year-old man who smokes presents with confusion, constipation and polyuria. Chest X-ray shows a large central cavitating mass. Bloods: adjusted calcium 3.45 mmol/L (2.2-2.6), phosphate 0.7 mmol/L (0.8-1.5), PTH 0.6 pmol/L (1.6-6.9), ALP normal. Bone scan shows no metastases. What is the most likely mechanism of his hypercalcaemia?",
+  "opts": [
+   {
+    "t": "Ectopic secretion of PTH by the tumour",
+    "ok": false,
+    "why": "True ectopic PTH secretion is extremely rare; PTHrP is not detected by PTH assays, so PTH is suppressed."
+   },
+   {
+    "t": "Primary hyperparathyroidism",
+    "ok": false,
+    "why": "PTH would be raised or inappropriately normal."
+   },
+   {
+    "t": "Tumour production of 1,25-dihydroxyvitamin D",
+    "ok": false,
+    "why": "Typical of lymphoma and granulomatous disease, not squamous lung cancer."
+   },
+   {
+    "t": "Osteolytic bone metastases",
+    "ok": false,
+    "why": "Bone scan shows no metastases."
+   },
+   {
+    "t": "Tumour secretion of PTH-related protein",
+    "ok": true,
+    "why": "Humoral hypercalcaemia of malignancy, classically squamous cell lung carcinoma; PTH is suppressed."
+   }
+  ],
+  "flip": "Hypercalcaemia with suppressed PTH and squamous cell lung cancer = PTHrP (humoral hypercalcaemia of malignancy).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Thyroid Cancer",
+  "stem": "A 41-year-old woman has a total thyroidectomy for a thyroid nodule. Histology shows a tumour arising from parafollicular C cells with amyloid stroma. Phaeochromocytoma and hyperparathyroidism have been excluded. Which pair of serum markers is most useful for detecting recurrence during follow-up?",
+  "opts": [
+   {
+    "t": "PTH and adjusted calcium",
+    "ok": false,
+    "why": "Monitor parathyroid disease, not medullary carcinoma recurrence."
+   },
+   {
+    "t": "Calcitonin and carcinoembryonic antigen (CEA)",
+    "ok": true,
+    "why": "Medullary thyroid carcinoma arises from calcitonin-producing C cells; calcitonin and CEA are the follow-up markers."
+   },
+   {
+    "t": "Alpha-fetoprotein and beta-hCG",
+    "ok": false,
+    "why": "Germ cell and hepatocellular tumour markers."
+   },
+   {
+    "t": "Thyroglobulin and anti-thyroglobulin antibodies",
+    "ok": false,
+    "why": "Used for differentiated (papillary/follicular) thyroid cancer, which derives from follicular cells."
+   },
+   {
+    "t": "Chromogranin A and urinary 5-HIAA",
+    "ok": false,
+    "why": "Used for carcinoid/neuroendocrine tumours."
+   }
+  ],
+  "flip": "Medullary thyroid cancer (C cells): follow up with calcitonin and CEA; thyroglobulin is useless here.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypothyroidism",
+  "stem": "A 31-year-old woman with primary hypothyroidism has been stable on levothyroxine 100 micrograms daily, with TSH 1.8 mU/L. She has just had a positive home pregnancy test at 5 weeks' gestation. What is the most appropriate management of her levothyroxine?",
+  "opts": [
+   {
+    "t": "Reduce the dose by 25 micrograms",
+    "ok": false,
+    "why": "Requirements increase, not decrease, in pregnancy."
+   },
+   {
+    "t": "Continue the same dose and check TFTs at the booking visit",
+    "ok": false,
+    "why": "Delaying risks maternal hypothyroxinaemia during early fetal brain development."
+   },
+   {
+    "t": "Increase the dose by about 25-50 micrograms now and check TFTs every 4-6 weeks",
+    "ok": true,
+    "why": "Levothyroxine requirement rises early in pregnancy; dose should be increased as soon as pregnancy is confirmed, with TSH targeted to trimester-specific ranges."
+   },
+   {
+    "t": "Switch to liothyronine",
+    "ok": false,
+    "why": "Levothyroxine is the treatment of choice in pregnancy; T3 does not cross the placenta well."
+   },
+   {
+    "t": "Stop levothyroxine until the end of the first trimester",
+    "ok": false,
+    "why": "Stopping is harmful to mother and fetus."
+   }
+  ],
+  "flip": "Hypothyroid women need ~25-50% more levothyroxine in pregnancy: increase dose as soon as pregnancy is confirmed.",
+  "check": false
+ }
+]

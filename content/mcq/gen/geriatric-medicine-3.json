@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-geriatric-medicine-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Intracranial Haemorrhage",
+  "stem": "An 82-year-old man on apixaban for atrial fibrillation has had 3 weeks of increasing confusion, headache and unsteadiness after a fall at home. GCS 14. Which CT head appearance is most likely?",
+  "opts": [
+   {
+    "t": "Crescent-shaped hypodense collection crossing suture lines",
+    "ok": true,
+    "why": "Correct: chronic subdural haematoma; crescentic, crosses sutures, hypodense when chronic."
+   },
+   {
+    "t": "Biconvex hyperdense collection limited by suture lines",
+    "ok": false,
+    "why": "Typical of extradural haematoma, usually acute after trauma."
+   },
+   {
+    "t": "Hyperdense blood in the basal cisterns",
+    "ok": false,
+    "why": "Typical of subarachnoid haemorrhage."
+   },
+   {
+    "t": "Ring-enhancing lesion with surrounding oedema",
+    "ok": false,
+    "why": "Suggests abscess or tumour."
+   },
+   {
+    "t": "Wedge-shaped hypodensity in a vascular territory",
+    "ok": false,
+    "why": "Suggests ischaemic infarction."
+   }
+  ],
+  "flip": "Chronic subdural: elderly, alcohol, anticoagulation, falls; fluctuating confusion over weeks; crescentic hypodense collection crossing sutures.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Myelodysplasias/Myelodysplastic Syndrome",
+  "stem": "A 76-year-old woman has fatigue. Hb 88 g/L, MCV 104 fL, WCC 2.9 x 10^9/L, platelets 95 x 10^9/L. B12, folate and TFTs are normal. The blood film shows hypogranular neutrophils with bilobed nuclei. Which investigation is most appropriate to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Flow cytometry for CD55/CD59",
+    "ok": false,
+    "why": "Used for paroxysmal nocturnal haemoglobinuria."
+   },
+   {
+    "t": "JAK2 V617F mutation analysis",
+    "ok": false,
+    "why": "Used for myeloproliferative neoplasms."
+   },
+   {
+    "t": "Serum protein electrophoresis",
+    "ok": false,
+    "why": "Used for myeloma, not MDS."
+   },
+   {
+    "t": "Direct antiglobulin test",
+    "ok": false,
+    "why": "Used for autoimmune haemolysis."
+   },
+   {
+    "t": "Bone marrow aspirate and trephine with cytogenetics",
+    "ok": true,
+    "why": "Correct: MDS is diagnosed on marrow dysplasia, blast count and cytogenetics."
+   }
+  ],
+  "flip": "MDS: elderly, macrocytic pancytopenia, pseudo-Pelger-Huet neutrophils, ring sideroblasts; diagnose with bone marrow; risk of AML transformation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Vaccination and Immunisation",
+  "stem": "A 72-year-old woman with rheumatoid arthritis on methotrexate and adalimumab asks about shingles vaccination. She has never received it. What is the most appropriate advice?",
+  "opts": [
+   {
+    "t": "Offer varicella-zoster immunoglobulin",
+    "ok": false,
+    "why": "Post-exposure prophylaxis only, not routine prevention."
+   },
+   {
+    "t": "Offer the live attenuated zoster vaccine",
+    "ok": false,
+    "why": "Live vaccines are contraindicated in significant immunosuppression."
+   },
+   {
+    "t": "Vaccination is contraindicated while on immunosuppressants",
+    "ok": false,
+    "why": "The non-live vaccine can be given."
+   },
+   {
+    "t": "Vaccination is not indicated over the age of 70",
+    "ok": false,
+    "why": "Older age increases benefit; programme covers older adults."
+   },
+   {
+    "t": "Offer the recombinant (non-live) herpes zoster vaccine, 2 doses",
+    "ok": true,
+    "why": "Correct: Shingrix is non-live and suitable for immunosuppressed people; UK programme uses 2 doses."
+   }
+  ],
+  "flip": "UK shingles programme now uses Shingrix (recombinant, non-live, 2 doses) for older adults and the severely immunosuppressed; live Zostavax is contraindicated in immunosuppression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Hospital-acquired Pneumonia",
+  "stem": "An 80-year-old man develops fever, purulent sputum and new right lower lobe consolidation 9 days after admission for a hip fracture. He has received several courses of antibiotics this admission. Which organism is most important to cover empirically?",
+  "opts": [
+   {
+    "t": "Pseudomonas aeruginosa",
+    "ok": true,
+    "why": "Correct: late-onset HAP (>=5 days) and prior antibiotics increase risk of Gram-negatives incl. Pseudomonas, and MRSA."
+   },
+   {
+    "t": "Mycoplasma pneumoniae",
+    "ok": false,
+    "why": "Atypical community pathogen, younger patients."
+   },
+   {
+    "t": "Streptococcus pneumoniae only",
+    "ok": false,
+    "why": "Typical of community-acquired or early-onset HAP."
+   },
+   {
+    "t": "Legionella pneumophila",
+    "ok": false,
+    "why": "Associated with contaminated water systems, not specifically late HAP."
+   },
+   {
+    "t": "Chlamydophila psittaci",
+    "ok": false,
+    "why": "Associated with bird exposure."
+   }
+  ],
+  "flip": "HAP = pneumonia >=48 h after admission; late onset (>=5 days) or multidrug resistance risk: cover Pseudomonas/Gram-negatives (e.g. piperacillin-tazobactam) +/- MRSA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Sialadenitis and Sialolithiasis",
+  "stem": "An 84-year-old woman admitted with dehydration develops painful swelling over the angle of the left jaw. Pus can be expressed from the parotid duct opening. Which organism is most likely responsible?",
+  "opts": [
+   {
+    "t": "Candida albicans",
+    "ok": false,
+    "why": "Not a typical cause of parotitis."
+   },
+   {
+    "t": "Escherichia coli",
+    "ok": false,
+    "why": "Not the typical cause."
+   },
+   {
+    "t": "Mumps virus",
+    "ok": false,
+    "why": "Viral parotitis, usually bilateral, in unvaccinated children/young adults, without pus."
+   },
+   {
+    "t": "Staphylococcus aureus",
+    "ok": true,
+    "why": "Correct: acute suppurative parotitis in dehydrated elderly patients is most often S. aureus."
+   },
+   {
+    "t": "Mycobacterium tuberculosis",
+    "ok": false,
+    "why": "Rare, chronic presentation."
+   }
+  ],
+  "flip": "Acute bacterial parotitis: dehydrated/elderly/post-operative; S. aureus most common; treat with fluids, sialogogues and anti-staphylococcal antibiotics.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Anaemia",
+  "stem": "A 69-year-old woman has tiredness and paraesthesia of the feet. Hb 92 g/L, MCV 118 fL. Serum B12 is low. She has vitiligo. Which test is most specific for the likely underlying cause?",
+  "opts": [
+   {
+    "t": "Anti-tissue transglutaminase antibodies",
+    "ok": false,
+    "why": "Test for coeliac disease."
+   },
+   {
+    "t": "Schilling test",
+    "ok": false,
+    "why": "Historical and no longer used."
+   },
+   {
+    "t": "Serum methylmalonic acid",
+    "ok": false,
+    "why": "Supports B12 deficiency but does not identify the cause."
+   },
+   {
+    "t": "Intrinsic factor antibodies",
+    "ok": true,
+    "why": "Correct: highly specific for pernicious anaemia (but only ~50% sensitive)."
+   },
+   {
+    "t": "Gastric parietal cell antibodies",
+    "ok": false,
+    "why": "More sensitive but less specific."
+   }
+  ],
+  "flip": "Pernicious anaemia: intrinsic factor antibodies are specific; parietal cell antibodies sensitive but non-specific; treat with IM hydroxocobalamin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Neutropenia",
+  "stem": "A 70-year-old man with lymphoma received chemotherapy 9 days ago. He presents with temperature 38.4 C and rigors. HR 108/min, BP 112/70 mmHg. Neutrophils 0.3 x 10^9/L. He has no penicillin allergy. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Granulocyte colony-stimulating factor alone",
+    "ok": false,
+    "why": "Not a substitute for antibiotics."
+   },
+   {
+    "t": "IV vancomycin monotherapy",
+    "ok": false,
+    "why": "Not recommended as empirical monotherapy."
+   },
+   {
+    "t": "IV piperacillin-tazobactam within 1 hour",
+    "ok": true,
+    "why": "Correct: NICE recommends empirical piperacillin-tazobactam monotherapy within 1 hour for suspected neutropenic sepsis."
+   },
+   {
+    "t": "Oral co-amoxiclav and review in 24 hours",
+    "ok": false,
+    "why": "Inadequate for neutropenic sepsis."
+   },
+   {
+    "t": "Await blood culture results before antibiotics",
+    "ok": false,
+    "why": "Delay increases mortality; treat empirically."
+   }
+  ],
+  "flip": "Neutropenic sepsis (neutrophils <0.5 + fever/sepsis): IV piperacillin-tazobactam within 1 hour; do not add aminoglycoside empirically.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Ventilatory Support",
+  "stem": "A 74-year-old woman with COPD is admitted with an exacerbation. After nebulised bronchodilators, steroids and controlled oxygen for 1 hour, ABG on 28% oxygen: pH 7.29, PaCO2 8.4 kPa, PaO2 8.1 kPa, HCO3- 30 mmol/L. She is alert. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "CPAP",
+    "ok": false,
+    "why": "CPAP does not provide ventilatory support for hypercapnia; used in type 1 failure/OSA."
+   },
+   {
+    "t": "Non-invasive ventilation (BiPAP)",
+    "ok": true,
+    "why": "Correct: persistent respiratory acidosis (pH <7.35, PaCO2 >6.5 kPa) despite optimal therapy is the indication for NIV."
+   },
+   {
+    "t": "Increase oxygen to 60% via Venturi mask",
+    "ok": false,
+    "why": "Would worsen hypercapnia; target saturations 88-92%."
+   },
+   {
+    "t": "IV doxapram as first-line",
+    "ok": false,
+    "why": "Only if NIV unavailable or inappropriate."
+   },
+   {
+    "t": "Immediate intubation and invasive ventilation",
+    "ok": false,
+    "why": "Considered if NIV fails or is contraindicated; she is alert."
+   }
+  ],
+  "flip": "Acute hypercapnic respiratory failure in COPD (pH 7.25-7.35 after optimal medical therapy): BiPAP NIV; pH <7.26 has worse prognosis and needs closer monitoring.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Orbital Cellulitis",
+  "stem": "A 66-year-old man with recent sinusitis has a red, swollen left upper eyelid, pain on eye movement, proptosis and reduced visual acuity. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Contrast-enhanced CT of the orbits and sinuses",
+    "ok": true,
+    "why": "Correct: features of orbital (post-septal) cellulitis require CT to assess for subperiosteal abscess."
+   },
+   {
+    "t": "Plain skull X-ray",
+    "ok": false,
+    "why": "Not useful."
+   },
+   {
+    "t": "Conjunctival swab only and review",
+    "ok": false,
+    "why": "Delay risks visual loss, cavernous sinus thrombosis and intracranial spread."
+   },
+   {
+    "t": "Temporal artery biopsy",
+    "ok": false,
+    "why": "Investigation for giant cell arteritis."
+   },
+   {
+    "t": "Ultrasound of the eyelid",
+    "ok": false,
+    "why": "Does not adequately assess orbit and sinuses."
+   }
+  ],
+  "flip": "Orbital vs preseptal cellulitis: pain on eye movement, ophthalmoplegia, proptosis and reduced acuity indicate orbital cellulitis: admit, IV antibiotics, CT orbit.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Dementia",
+  "stem": "A 79-year-old woman is diagnosed with mild Alzheimer's disease. Donepezil is being considered. Which pre-existing condition most requires caution before starting it?",
+  "opts": [
+   {
+    "t": "Sick sinus syndrome with bradycardia",
+    "ok": true,
+    "why": "Correct: acetylcholinesterase inhibitors increase vagal tone and can cause bradycardia, heart block and syncope."
+   },
+   {
+    "t": "Urinary incontinence",
+    "ok": false,
+    "why": "Not a contraindication, though cholinesterase inhibitors may worsen it slightly; not the key caution."
+   },
+   {
+    "t": "Osteoarthritis",
+    "ok": false,
+    "why": "Not a specific caution."
+   },
+   {
+    "t": "Glaucoma treated with prostaglandin analogue drops",
+    "ok": false,
+    "why": "Not a major caution for donepezil."
+   },
+   {
+    "t": "Hypothyroidism on levothyroxine",
+    "ok": false,
+    "why": "Not a specific caution."
+   }
+  ],
+  "flip": "AChE inhibitors (donepezil, rivastigmine, galantamine) for mild-moderate Alzheimer's; cautions: bradycardia/conduction disease, asthma/COPD, peptic ulcer.",
+  "check": false
+ }
+]

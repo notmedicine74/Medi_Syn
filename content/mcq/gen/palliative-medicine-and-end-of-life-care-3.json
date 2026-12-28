@@ -1,0 +1,353 @@
+[
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 74-year-old woman with metastatic breast cancer takes oral morphine 90 mg in 24 hours and now needs a subcutaneous syringe driver of diamorphine. What is the appropriate 24-hour diamorphine dose?",
+  "opts": [
+   {
+    "t": "30 mg",
+    "ok": true,
+    "why": "Correct: oral morphine to SC diamorphine is roughly 3:1."
+   },
+   {
+    "t": "45 mg",
+    "ok": false,
+    "why": "This is the SC morphine equivalent (divide by 2)."
+   },
+   {
+    "t": "90 mg",
+    "ok": false,
+    "why": "Equal to the oral dose; three times too much."
+   },
+   {
+    "t": "15 mg",
+    "ok": false,
+    "why": "Too low; risks uncontrolled pain."
+   },
+   {
+    "t": "60 mg",
+    "ok": false,
+    "why": "Two-thirds of oral dose; too high."
+   }
+  ],
+  "flip": "Diamorphine SC = oral morphine/3; breakthrough = 1/6 of 24-hour dose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 70-year-old man with multiple myeloma has 1 week of constipation, polyuria, thirst and new confusion. Corrected calcium is 3.4 mmol/L (2.2-2.6), creatinine 148 µmol/L (60-110). What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Intravenous 0.9% sodium chloride rehydration followed by intravenous bisphosphonate",
+    "ok": true,
+    "why": "Correct: hypercalcaemia of malignancy: rehydrate first, then zoledronic acid/pamidronate (dose adjusted for renal function)."
+   },
+   {
+    "t": "Intravenous furosemide alone",
+    "ok": false,
+    "why": "Loop diuretics are not first line and worsen dehydration if given before fluids."
+   },
+   {
+    "t": "Oral phosphate enema and macrogol",
+    "ok": false,
+    "why": "Treats the symptom, not the hypercalcaemic cause."
+   },
+   {
+    "t": "Subcutaneous calcitonin alone",
+    "ok": false,
+    "why": "Short-lived effect with tachyphylaxis; adjunct at most."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Mainly for hypercalcaemia due to lymphoma/granulomatous disease, not first line here."
+   }
+  ],
+  "flip": "Hypercalcaemia of malignancy: IV saline then IV bisphosphonate (effect in 2-4 days); a cause of constipation and confusion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 63-year-old woman with metastatic ovarian cancer on regular oral oxycodone has opioid-induced constipation despite maximal doses of senna and docusate and a macrogol. Abdominal examination and radiograph show no bowel obstruction. What is the most appropriate next drug?",
+  "opts": [
+   {
+    "t": "Subcutaneous methylnaltrexone",
+    "ok": true,
+    "why": "Correct: peripherally acting mu-opioid antagonist for refractory opioid-induced constipation; contraindicated in obstruction."
+   },
+   {
+    "t": "Oral naloxone at a high dose",
+    "ok": false,
+    "why": "Crosses the blood-brain barrier at high doses and may reverse analgesia."
+   },
+   {
+    "t": "Loperamide",
+    "ok": false,
+    "why": "An antidiarrhoeal opioid; worsens constipation."
+   },
+   {
+    "t": "Ispaghula husk",
+    "ok": false,
+    "why": "Bulk-forming laxatives are unhelpful in opioid-induced constipation and with poor fluid intake."
+   },
+   {
+    "t": "Stopping oxycodone",
+    "ok": false,
+    "why": "Pain control would be lost; constipation should be treated instead."
+   }
+  ],
+  "flip": "Refractory opioid-induced constipation: peripheral mu antagonists (methylnaltrexone, naloxegol); never if obstruction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "An 80-year-old man with metastatic prostate cancer is in the last days of life. He is restless and agitated. Urinary retention, constipation and pain have been excluded, and he is not distressed by nausea. What is the most appropriate medication?",
+  "opts": [
+   {
+    "t": "Subcutaneous midazolam",
+    "ok": true,
+    "why": "Correct: first-line anticipatory medicine for terminal agitation/anxiety in the dying patient."
+   },
+   {
+    "t": "Subcutaneous hyoscine butylbromide",
+    "ok": false,
+    "why": "For respiratory secretions or colic."
+   },
+   {
+    "t": "Subcutaneous cyclizine",
+    "ok": false,
+    "why": "Antiemetic; not for agitation."
+   },
+   {
+    "t": "Oral diazepam",
+    "ok": false,
+    "why": "Dying patients usually cannot take oral medicines; SC route preferred."
+   },
+   {
+    "t": "Subcutaneous morphine",
+    "ok": false,
+    "why": "For pain or breathlessness, not agitation without pain."
+   }
+  ],
+  "flip": "Last days of life anticipatory meds: midazolam (agitation), morphine (pain/breathlessness), haloperidol/levomepromazine (nausea, delirium), hyoscine (secretions).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 52-year-old woman with metastatic breast cancer gets no pain relief from codeine phosphate 60 mg four times daily, although paracetamol helps a little. She has no adverse effects. Genetic testing would most likely show reduced activity of which enzyme?",
+  "opts": [
+   {
+    "t": "CYP2D6",
+    "ok": true,
+    "why": "Correct: codeine is a prodrug O-demethylated to morphine by CYP2D6; poor metabolisers get little analgesia."
+   },
+   {
+    "t": "CYP3A4",
+    "ok": false,
+    "why": "Metabolises oxycodone and fentanyl; minor route for codeine to norcodeine."
+   },
+   {
+    "t": "UGT2B7",
+    "ok": false,
+    "why": "Glucuronidates morphine to M3G/M6G."
+   },
+   {
+    "t": "Thiopurine methyltransferase",
+    "ok": false,
+    "why": "Metabolises azathioprine."
+   },
+   {
+    "t": "N-acetyltransferase 2",
+    "ok": false,
+    "why": "Acetylates isoniazid, hydralazine."
+   }
+  ],
+  "flip": "Codeine needs CYP2D6 to form morphine: poor metabolisers no effect; ultra-rapid metabolisers risk toxicity.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "A patient is given probenecid with a penicillin to increase plasma penicillin concentrations. What is the mechanism of this interaction?",
+  "opts": [
+   {
+    "t": "Inhibition of organic anion transporters mediating proximal tubular secretion",
+    "ok": true,
+    "why": "Correct: probenecid competes for OAT in the proximal tubule, reducing penicillin secretion."
+   },
+   {
+    "t": "Inhibition of hepatic CYP450 metabolism of penicillin",
+    "ok": false,
+    "why": "Penicillins are mainly renally excreted unchanged."
+   },
+   {
+    "t": "Reduction in glomerular filtration rate",
+    "ok": false,
+    "why": "Probenecid does not reduce GFR."
+   },
+   {
+    "t": "Increased distal tubular reabsorption by urinary acidification",
+    "ok": false,
+    "why": "Not the mechanism; probenecid acts on secretion."
+   },
+   {
+    "t": "Displacement of penicillin from plasma proteins",
+    "ok": false,
+    "why": "Would increase free drug transiently but not explain prolonged levels."
+   }
+  ],
+  "flip": "Probenecid blocks OAT-mediated proximal tubular secretion (penicillins, methotrexate); also uricosuric.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "Which mechanism best explains brain dysfunction in hepatic encephalopathy?",
+  "opts": [
+   {
+    "t": "Astrocyte conversion of ammonia to glutamine causing astrocyte swelling",
+    "ok": true,
+    "why": "Correct: ammonia is detoxified in astrocytes by glutamine synthetase; glutamine accumulation causes osmotic swelling and dysfunction."
+   },
+   {
+    "t": "Direct neuronal destruction by bilirubin",
+    "ok": false,
+    "why": "Kernicterus is a neonatal phenomenon, not HE."
+   },
+   {
+    "t": "Reduced cerebral GABA activity",
+    "ok": false,
+    "why": "HE involves increased GABAergic tone (endogenous benzodiazepines)."
+   },
+   {
+    "t": "Thiamine deficiency in the mammillary bodies",
+    "ok": false,
+    "why": "Wernicke's encephalopathy."
+   },
+   {
+    "t": "Excess urea crossing the blood-brain barrier",
+    "ok": false,
+    "why": "Urea is reduced in liver failure; ammonia is the key toxin."
+   }
+  ],
+  "flip": "HE: gut-derived ammonia bypasses the liver, astrocytes form glutamine and swell; lactulose and rifaximin lower ammonia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 57-year-old man has progressive weakness with fasciculations, brisk reflexes and wasting of the hands, together with apathy, disinhibition and loss of empathy. His father died of a similar illness. Which genetic abnormality is most likely?",
+  "opts": [
+   {
+    "t": "Hexanucleotide repeat expansion in C9orf72",
+    "ok": true,
+    "why": "Correct: commonest cause of familial ALS and ALS-frontotemporal dementia."
+   },
+   {
+    "t": "SOD1 mutation",
+    "ok": false,
+    "why": "Familial ALS without prominent FTD typically."
+   },
+   {
+    "t": "Huntingtin CAG repeat expansion",
+    "ok": false,
+    "why": "Huntington's: chorea, psychiatric features, no LMN signs."
+   },
+   {
+    "t": "SMN1 deletion",
+    "ok": false,
+    "why": "Spinal muscular atrophy, mostly childhood onset, recessive."
+   },
+   {
+    "t": "APP mutation",
+    "ok": false,
+    "why": "Familial early-onset Alzheimer's disease."
+   }
+  ],
+  "flip": "C9orf72 repeat expansion: commonest genetic cause of ALS and ALS-FTD; SOD1 second.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 76-year-old woman with metastatic lung cancer on regular morphine for pain is drowsy but rousable, with a respiratory rate of 7/min and pinpoint pupils after a dose increase. Oxygen saturation is 91% on air. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Intravenous naloxone in small increments titrated to respiratory rate",
+    "ok": true,
+    "why": "Correct: in palliative patients dilute 400 micrograms to 10 mL and give 20 micrograms boluses to reverse respiratory depression without losing analgesia."
+   },
+   {
+    "t": "Intravenous naloxone 2 mg bolus",
+    "ok": false,
+    "why": "Large doses precipitate severe pain and acute withdrawal in long-term opioid users."
+   },
+   {
+    "t": "Stop all opioids permanently",
+    "ok": false,
+    "why": "Pain would return; reduce dose after recovery instead."
+   },
+   {
+    "t": "Intravenous flumazenil",
+    "ok": false,
+    "why": "Reverses benzodiazepines, not opioids."
+   },
+   {
+    "t": "Observe only and repeat observations in 4 hours",
+    "ok": false,
+    "why": "Respiratory rate under 8 with hypoxia needs reversal."
+   }
+  ],
+  "flip": "Opioid respiratory depression in palliative care: titrate small naloxone doses (e.g. 20 micrograms) to respiration, not analgesia.",
+  "check": false
+ }
+]

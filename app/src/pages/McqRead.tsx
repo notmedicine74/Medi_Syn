@@ -6,6 +6,7 @@ import { Back } from '../components/ui'
 import { Mascot, Scene } from '../components/Mascot'
 import type { SceneId } from '../components/Mascot'
 import { sitting } from './Read'
+import { AiNote, CheckNote } from '../components/Mcq'
 import { InkLayer } from '../components/Ink'
 import { loadBank } from './McqPractice'
 import type { BankMcq } from './McqPractice'
@@ -19,7 +20,7 @@ const SECS: { id: string; title: string; scene: SceneId; sub?: string }[] = [
   { id: 'usmle', title: 'USMLE', scene: 'usmle' },
 ]
 const L = 'ABCDEFGH'
-const EXAM: Record<string, string> = { final: 'FINAL', postgrad: 'FCPS1', mrcp1: 'MRCP', usmle: 'USMLE' }
+const EXAM: Record<string, string> = { final: 'FINAL', postgrad: 'FCPS1', mrcp1: 'MRCP1', usmle: 'USMLE' }
 
 export default function McqRead() {
   const { section, group } = useParams()
@@ -78,6 +79,7 @@ function Sec({ sec, items }: { sec: typeof SECS[0]; items: M[] }) {
   return (
     <div className="page"><Back to="/mcq" />
       <Scene id={sec.scene} title={sec.title} />
+      <AiNote on={items.some(m => m.bank === 'mrcp1-gen')} />
       {sec.id === 'final' ? <>
         {systems.some(s => s.paper === 'P1') && <><div className="mq-h">Paper I</div>{grid(systems.filter(s => s.paper === 'P1'))}</>}
         {systems.some(s => s.paper === 'P2') && <><div className="mq-h">Paper II</div>{grid(systems.filter(s => s.paper === 'P2'))}</>}
@@ -108,6 +110,7 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
   return (
     <div className="page"><Back to={`/mcq/${sec.id}`} />
       <h1 className="title">{name}</h1>
+      <AiNote on={items.some(m => m.bank === 'mrcp1-gen' && m.system === group)} />
       <div className="mq-ctl">
         <input placeholder="Search MCQs" value={q} onChange={e => setQ(e.target.value)} />
         {view === 'read' && <button className="btn sm" onClick={() => setShow(!show)}>{show ? 'Hide answers' : 'Show answers'}</button>}
@@ -115,7 +118,7 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
       <div className="seg4" role="group" aria-label="Study mode">
         {([['read', 'Read'], ['tf', 'True/False'], ['written', 'Written']] as const).map(([v, l]) =>
           <button key={v} aria-pressed={view === v} className={view === v ? 'on' : ''} onClick={() => { setView(v); setOpen({}); setPk({}) }}>{l}</button>)}
-        <Link to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${group}`}>Quiz</Link>
+        <Link to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${encodeURIComponent(group!)}`}>Quiz</Link>
       </div>
       <div className="chips">
         {(['All', 'SBA', 'MTF'] as const).map(t => <button key={t} className={`chip ${type === t ? 'on' : ''}`} onClick={() => setType(t)}>{t}</button>)}
@@ -130,6 +133,7 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
             return (
               <div key={m.id} className="mqc">
                 <p className="mq-stem">{m.stem}</p>
+                <CheckNote on={m.check} />
                 {view === 'tf' ? sts.map((o, i) => {
                   const k = `${m.id}:${i}`, a = pk[k + 'v'] as unknown as boolean | undefined, done = k in pk
                   const right = done && (pk[k] === o.ok)
@@ -163,6 +167,7 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
           return (
             <div key={m.id} className="mqc">
               <p className="mq-stem">{m.stem}</p>
+              <CheckNote on={m.check} />
               {m.type === 'SBA'
                 ? (m.opts || []).map((o, i) => (
                   <div key={i}>
@@ -188,7 +193,7 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
         })}
       </InkLayer>
       {n < list.length && <button className="btn" style={{ width: '100%' }} onClick={() => setN(n + 30)}>Show more</button>}
-      <Link className="btn" to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${group}`} style={{ marginTop: 14, width: '100%' }}>Practise these as a quiz</Link>
+      <Link className="btn" to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${encodeURIComponent(group!)}`} style={{ marginTop: 14, width: '100%' }}>Practise these as a quiz</Link>
     </div>
   )
 }

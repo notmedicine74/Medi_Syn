@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-rheumatology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteomyelitis",
+  "stem": "A 19-year-old man has had 3 months of dull, constant pain just above the right ankle. He is afebrile. CRP 18 mg/L (<5). Plain radiograph shows a well-defined lucent cavity in the distal tibial metaphysis surrounded by a thick rim of sclerotic bone; no central nidus or periosteal reaction is seen. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Brodie's abscess",
+    "ok": true,
+    "why": "Subacute metaphyseal osteomyelitis, classically distal tibia in under-25s: lucent cavity with sclerotic rim; cultures may be negative."
+   },
+   {
+    "t": "Osteoid osteoma",
+    "ok": false,
+    "why": "Small radiolucent nidus with surrounding sclerosis and night pain relieved by NSAIDs; no nidus here."
+   },
+   {
+    "t": "Ewing's sarcoma",
+    "ok": false,
+    "why": "Diaphyseal permeative lesion with onion-skin periosteal reaction."
+   },
+   {
+    "t": "Osteosarcoma",
+    "ok": false,
+    "why": "Aggressive metaphyseal lesion with sunburst periosteal reaction and Codman triangle."
+   },
+   {
+    "t": "Simple bone cyst",
+    "ok": false,
+    "why": "Lucent, often thin-walled lesion, usually proximal humerus/femur, without inflammatory markers or thick sclerosis."
+   }
+  ],
+  "flip": "Brodie's abscess = subacute osteomyelitis: distal tibial metaphysis, lucency with sclerotic rim; treat with curettage plus antibiotics.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteomyelitis",
+  "stem": "A 14-year-old boy with homozygous sickle cell disease presents with fever and a 5-day history of increasing pain and swelling over the left tibia. MRI confirms osteomyelitis. Blood cultures grow a non-lactose-fermenting Gram-negative bacillus. Which organism is most likely?",
+  "opts": [
+   {
+    "t": "Escherichia coli",
+    "ok": false,
+    "why": "Lactose fermenter; not the classic sickle-associated organism."
+   },
+   {
+    "t": "Salmonella species",
+    "ok": true,
+    "why": "Characteristically associated with osteomyelitis in sickle cell disease (bowel infarction and hyposplenism); non-lactose-fermenting Gram-negative rod."
+   },
+   {
+    "t": "Haemophilus influenzae",
+    "ok": false,
+    "why": "Gram-negative coccobacillus; historically septic arthritis in unvaccinated young children."
+   },
+   {
+    "t": "Klebsiella pneumoniae",
+    "ok": false,
+    "why": "Lactose-fermenting Gram-negative rod; not typical of sickle osteomyelitis."
+   },
+   {
+    "t": "Neisseria gonorrhoeae",
+    "ok": false,
+    "why": "Gram-negative diplococcus causing septic arthritis/tenosynovitis in sexually active adults."
+   }
+  ],
+  "flip": "Sickle cell disease + osteomyelitis: think Salmonella (Staph aureus remains common overall).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Stills Disease",
+  "stem": "A 24-year-old woman has 3 weeks of daily fevers to 39.5 C occurring each evening, sore throat and pain in the wrists and knees. During fever a salmon-pink macular rash appears on the trunk and fades by morning. Hb 108 g/L, WCC 21 x10^9/L (neutrophils 18), CRP 160 mg/L, ferritin 9800 microgram/L (15-200), ALT 88 U/L. ANA and rheumatoid factor are negative; blood cultures are sterile. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Systemic lupus erythematosus",
+    "ok": false,
+    "why": "ANA would be positive and leucopenia is typical rather than neutrophilia."
+   },
+   {
+    "t": "Acute rheumatic fever",
+    "ok": false,
+    "why": "Needs evidence of streptococcal infection; rash is erythema marginatum and ferritin is not markedly raised."
+   },
+   {
+    "t": "Reactive arthritis",
+    "ok": false,
+    "why": "Asymmetric lower-limb oligoarthritis after GI/GU infection; no quotidian fever or evanescent rash."
+   },
+   {
+    "t": "Adult-onset Still's disease",
+    "ok": true,
+    "why": "Quotidian fever, evanescent salmon rash, arthralgia, sore throat, neutrophilia and very high ferritin with negative ANA/RF."
+   },
+   {
+    "t": "Rheumatoid arthritis",
+    "ok": false,
+    "why": "Symmetrical small-joint polyarthritis; high spiking fever, rash and ferritin of this degree are not features."
+   }
+  ],
+  "flip": "Adult-onset Still's: evening spiking fever + salmon rash + arthritis + neutrophilia + markedly raised ferritin; seronegative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Ankylosing Spondylitis",
+  "stem": "A 46-year-old man with a 20-year history of HLA-B27-positive ankylosing spondylitis reports increasing exertional breathlessness. Examination shows a collapsing pulse and an early diastolic murmur at the left sternal edge, louder sitting forward. Which cardiac lesion is most likely?",
+  "opts": [
+   {
+    "t": "Mitral stenosis",
+    "ok": false,
+    "why": "Mid-diastolic rumbling murmur at the apex; rheumatic in origin."
+   },
+   {
+    "t": "Aortic stenosis",
+    "ok": false,
+    "why": "Ejection systolic murmur with slow-rising pulse."
+   },
+   {
+    "t": "Aortic regurgitation",
+    "ok": true,
+    "why": "Aortitis/aortic root dilatation in AS causes aortic incompetence: collapsing pulse and early diastolic murmur."
+   },
+   {
+    "t": "Mitral regurgitation",
+    "ok": false,
+    "why": "Pansystolic murmur radiating to the axilla."
+   },
+   {
+    "t": "Pulmonary regurgitation",
+    "ok": false,
+    "why": "Early diastolic murmur in pulmonary hypertension (Graham Steell) without collapsing pulse."
+   }
+  ],
+  "flip": "Extra-articular AS: anterior uveitis, aortic regurgitation, conduction block, apical fibrosis, amyloidosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Ankylosing Spondylitis",
+  "stem": "A 29-year-old man with ankylosing spondylitis develops a painful red right eye over 24 hours with photophobia and blurred vision. There is circumcorneal injection and a small, irregular pupil; there is no discharge. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Episcleritis",
+    "ok": false,
+    "why": "Mild, sectoral redness, little pain, no photophobia and normal pupil."
+   },
+   {
+    "t": "Acute anterior uveitis",
+    "ok": true,
+    "why": "Commonest extra-articular feature of HLA-B27 spondyloarthritis: painful red eye, photophobia, ciliary flush, small irregular pupil; needs same-day ophthalmology."
+   },
+   {
+    "t": "Bacterial conjunctivitis",
+    "ok": false,
+    "why": "Purulent discharge, gritty rather than painful, normal pupil and vision."
+   },
+   {
+    "t": "Acute angle-closure glaucoma",
+    "ok": false,
+    "why": "Fixed mid-dilated pupil, hazy cornea, very high intraocular pressure."
+   },
+   {
+    "t": "Scleritis",
+    "ok": false,
+    "why": "Severe boring pain, deep violaceous redness; associated more with RA and vasculitis; pupil normal."
+   }
+  ],
+  "flip": "HLA-B27 + red painful photophobic eye with small irregular pupil = anterior uveitis: same-day ophthalmology.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Fibromyalgia",
+  "stem": "A 44-year-old woman has 2 years of widespread pain above and below the waist, unrefreshing sleep and fatigue. Examination is normal apart from diffuse tenderness. FBC, CRP, CK, TSH and calcium are normal. She has tried paracetamol and a graded exercise programme. Which drug is most appropriate to help her pain and sleep?",
+  "opts": [
+   {
+    "t": "Low-dose amitriptyline at night",
+    "ok": true,
+    "why": "Tricyclic antidepressants are the best-evidenced adjuvants in fibromyalgia, improving pain and sleep."
+   },
+   {
+    "t": "Modified-release morphine",
+    "ok": false,
+    "why": "Strong opioids are ineffective in fibromyalgia and carry dependence risk."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Not an inflammatory condition; steroids have no role."
+   },
+   {
+    "t": "Regular naproxen",
+    "ok": false,
+    "why": "NSAIDs have little benefit in fibromyalgia and cause GI/renal harm."
+   },
+   {
+    "t": "Methotrexate",
+    "ok": false,
+    "why": "DMARD for inflammatory arthritis; no role in fibromyalgia."
+   }
+  ],
+  "flip": "Fibromyalgia: exercise and education first; low-dose amitriptyline (or other antidepressant) for pain/sleep; avoid steroids and strong opioids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Chronic Fatigue Syndrome",
+  "stem": "A 31-year-old teacher has 5 months of debilitating fatigue after a viral illness, unrefreshing sleep and poor concentration. Thyroid function, FBC, ferritin, CRP, glucose and coeliac serology are normal. Which feature is most characteristic of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)?",
+  "opts": [
+   {
+    "t": "Fatigue that improves promptly with rest and regular exercise",
+    "ok": false,
+    "why": "In ME/CFS rest does not restore energy and exertion worsens symptoms."
+   },
+   {
+    "t": "Early-morning stiffness lasting more than 1 hour",
+    "ok": false,
+    "why": "Suggests inflammatory arthritis or PMR."
+   },
+   {
+    "t": "Post-exertional symptom exacerbation, often delayed by a day or more",
+    "ok": true,
+    "why": "Post-exertional malaise is the hallmark feature of ME/CFS."
+   },
+   {
+    "t": "Proximal muscle weakness with raised CK",
+    "ok": false,
+    "why": "Suggests inflammatory myopathy."
+   },
+   {
+    "t": "Low mood with anhedonia as the primary symptom",
+    "ok": false,
+    "why": "Points to depression rather than ME/CFS."
+   }
+  ],
+  "flip": "ME/CFS hallmark = post-exertional malaise (delayed worsening after physical/mental effort); NICE 2021 no longer recommends graded exercise therapy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Systemic Lupus Erythematosus",
+  "stem": "A 38-year-old woman with SLE is started on hydroxychloroquine 200 mg twice daily (weight 85 kg, about 4.7 mg/kg/day). She has normal renal function and takes no tamoxifen. According to UK Royal College of Ophthalmologists guidance, what retinal monitoring is recommended?",
+  "opts": [
+   {
+    "t": "Monthly visual acuity checks by her GP",
+    "ok": false,
+    "why": "Acuity is insensitive; retinopathy is detected by OCT and visual fields."
+   },
+   {
+    "t": "No monitoring unless visual symptoms develop",
+    "ok": false,
+    "why": "Symptoms appear late when retinopathy is irreversible."
+   },
+   {
+    "t": "Retinal imaging every 3 months from the start",
+    "ok": false,
+    "why": "Excessive; retinal toxicity is rare in the first 5 years without risk factors."
+   },
+   {
+    "t": "Annual retinal screening (OCT and visual fields) after 5 years of therapy",
+    "ok": true,
+    "why": "Without additional risk factors, annual monitoring starts after 5 years of treatment; baseline within 12 months is advised for those expected to take it long term."
+   },
+   {
+    "t": "Fluorescein angiography before each dose increase",
+    "ok": false,
+    "why": "Not the screening modality for hydroxychloroquine toxicity."
+   }
+  ],
+  "flip": "Hydroxychloroquine: keep dose <=5 mg/kg/day; annual OCT + fields after 5 years (after 1 year if risk factors: dose >5 mg/kg/day, eGFR <60 or tamoxifen).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 32-year-old woman with well-controlled rheumatoid arthritis on methotrexate 15 mg weekly and folic acid wishes to conceive in the next 6 months. Which disease-modifying drug is most appropriate to switch to before conception?",
+  "opts": [
+   {
+    "t": "Leflunomide",
+    "ok": false,
+    "why": "Teratogenic, with a very long half-life requiring washout with colestyramine."
+   },
+   {
+    "t": "Mycophenolate mofetil",
+    "ok": false,
+    "why": "Teratogenic; contraindicated in pregnancy."
+   },
+   {
+    "t": "Sulfasalazine",
+    "ok": true,
+    "why": "Compatible with conception and pregnancy (with folic acid 5 mg supplementation)."
+   },
+   {
+    "t": "Cyclophosphamide",
+    "ok": false,
+    "why": "Teratogenic and gonadotoxic."
+   },
+   {
+    "t": "Tofacitinib",
+    "ok": false,
+    "why": "JAK inhibitor; avoided in pregnancy because of limited safety data."
+   }
+  ],
+  "flip": "Pregnancy-compatible DMARDs: sulfasalazine, hydroxychloroquine (and azathioprine); stop methotrexate at least 1-3 months before conception.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Osteoarthritis",
+  "stem": "A 66-year-old woman has painful bony swellings of the distal interphalangeal joints of both hands and pain at the base of the right thumb. ESR and CRP are normal; rheumatoid factor is negative. Which radiographic finding is most consistent with the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Periarticular osteopenia with marginal erosions",
+    "ok": false,
+    "why": "Typical of rheumatoid arthritis."
+   },
+   {
+    "t": "Pencil-in-cup deformity at the DIP joints",
+    "ok": false,
+    "why": "Psoriatic arthritis (arthritis mutilans)."
+   },
+   {
+    "t": "Punched-out juxta-articular erosions with overhanging edges",
+    "ok": false,
+    "why": "Chronic tophaceous gout."
+   },
+   {
+    "t": "Linear calcification of articular cartilage",
+    "ok": false,
+    "why": "Chondrocalcinosis of CPPD disease."
+   },
+   {
+    "t": "Joint space narrowing with osteophytes and subchondral sclerosis",
+    "ok": true,
+    "why": "Classic OA changes; Heberden's nodes are DIP osteophytes."
+   }
+  ],
+  "flip": "OA X-ray: Loss of joint space, Osteophytes, Subchondral sclerosis, Subchondral cysts (LOSS).",
+  "check": false
+ }
+]

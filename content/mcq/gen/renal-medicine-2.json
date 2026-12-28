@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mrcp1g-renal-medicine-2-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Drug Nephrotoxicity",
+  "stem": "A 68-year-old woman is treated with high-dose IV aciclovir (10 mg/kg 8-hourly) for suspected herpes simplex encephalitis. She is drinking poorly. On day 3 her creatinine has risen from 72 to 245 µmol/L. Urine microscopy shows needle-shaped birefringent crystals and haematuria. What is the most likely mechanism of her acute kidney injury?",
+  "opts": [
+   {
+    "t": "Intratubular crystal precipitation causing obstruction",
+    "ok": true,
+    "why": "Aciclovir is poorly soluble in urine; rapid IV dosing with dehydration causes intratubular crystal deposition - prevent with hydration and dose adjustment for renal function."
+   },
+   {
+    "t": "Afferent arteriolar vasoconstriction from prostaglandin inhibition",
+    "ok": false,
+    "why": "Mechanism of NSAID nephrotoxicity."
+   },
+   {
+    "t": "Thrombotic microangiopathy",
+    "ok": false,
+    "why": "Linked to ciclosporin, mitomycin-C, quinine; would show MAHA and thrombocytopenia."
+   },
+   {
+    "t": "Myoglobin-induced tubular toxicity",
+    "ok": false,
+    "why": "Rhabdomyolysis (e.g. statins, alcohol) - no crystalluria."
+   },
+   {
+    "t": "Immune-complex glomerulonephritis",
+    "ok": false,
+    "why": "Would give red cell casts and proteinuria, not crystalluria."
+   }
+  ],
+  "flip": "Crystal nephropathy drugs: aciclovir, methotrexate, sulphonamides, ciprofloxacin, ampicillin - hydrate and dose-adjust.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Drug Nephrotoxicity",
+  "stem": "A 76-year-old man with heart failure takes ramipril 10 mg and furosemide 40 mg daily. He buys ibuprofen for knee pain and 5 days later his creatinine has risen from 105 to 230 µmol/L with normal urinalysis and renal tract ultrasound. By which mechanism does ibuprofen chiefly contribute to the fall in GFR?",
+  "opts": [
+   {
+    "t": "Blocking angiotensin II-mediated efferent arteriolar constriction",
+    "ok": false,
+    "why": "This is how the ACE inhibitor reduces glomerular pressure."
+   },
+   {
+    "t": "Inhibiting prostaglandin-mediated afferent arteriolar vasodilatation",
+    "ok": true,
+    "why": "In volume-depleted or ACEi-treated kidneys, GFR depends on prostaglandin-driven afferent vasodilatation; NSAIDs remove this (the 'triple whammy' with ACEi and diuretic)."
+   },
+   {
+    "t": "Direct proximal tubular cell necrosis",
+    "ok": false,
+    "why": "Aminoglycoside/cisplatin-type toxicity; not the main NSAID mechanism here."
+   },
+   {
+    "t": "Intratubular crystal formation",
+    "ok": false,
+    "why": "Not a feature of ibuprofen."
+   },
+   {
+    "t": "Inhibition of the Na-K-2Cl cotransporter in the loop of Henle",
+    "ok": false,
+    "why": "Mechanism of furosemide, not ibuprofen."
+   }
+  ],
+  "flip": "NSAIDs block prostaglandin afferent vasodilatation; with ACEi/ARB (efferent dilatation) + diuretic = 'triple whammy' AKI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Medullary Sponge Kidney",
+  "stem": "A 32-year-old woman has had three episodes of renal colic over 4 years from calcium phosphate stones and occasional microscopic haematuria. Renal function is normal. Plain X-ray shows clusters of small calcifications confined to the renal pyramids bilaterally. Contrast urography shows linear streaks of contrast radiating from the calyces into the papillae ('paintbrush' appearance). What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Autosomal dominant polycystic kidney disease",
+    "ok": false,
+    "why": "Large cortical and medullary cysts with enlarged kidneys and declining GFR."
+   },
+   {
+    "t": "Medullary sponge kidney",
+    "ok": true,
+    "why": "Cystic dilatation of medullary collecting ducts gives a paintbrush appearance, medullary nephrocalcinosis and recurrent calcium stones, often with distal RTA and hypocitraturia."
+   },
+   {
+    "t": "Renal papillary necrosis",
+    "ok": false,
+    "why": "Gives ring shadows or sloughed papillae, usually with diabetes, analgesics or sickle cell."
+   },
+   {
+    "t": "Renal tuberculosis",
+    "ok": false,
+    "why": "Causes sterile pyuria, calyceal distortion and strictures, not paintbrush striations."
+   },
+   {
+    "t": "Primary hyperoxaluria",
+    "ok": false,
+    "why": "Calcium oxalate stones from childhood with progressive renal failure."
+   }
+  ],
+  "flip": "Medullary sponge kidney: 'paintbrush' collecting ducts, medullary nephrocalcinosis, calcium stones, distal RTA, normal GFR usually.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Papillary Necrosis",
+  "stem": "A 61-year-old woman with long-standing poorly controlled type 2 diabetes is admitted with fever, left loin pain and dysuria. On day 2 she develops colicky pain and passes a small fragment of tissue in her urine, followed by a rise in creatinine. CT urography shows contrast-filled cavities at the tips of the left renal papillae with 'ring shadows'. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Emphysematous pyelonephritis",
+    "ok": false,
+    "why": "Shows gas in the renal parenchyma on CT, not papillary ring shadows."
+   },
+   {
+    "t": "Renal papillary necrosis",
+    "ok": true,
+    "why": "Diabetes plus pyelonephritis (also analgesics, sickle cell) causes ischaemic necrosis of papillae; sloughed papillae cause colic and obstruction; CT urography shows cavities/ring signs."
+   },
+   {
+    "t": "Medullary sponge kidney",
+    "ok": false,
+    "why": "Congenital, with paintbrush striations, not acute sloughing."
+   },
+   {
+    "t": "Renal cell carcinoma",
+    "ok": false,
+    "why": "A solid enhancing mass rather than papillary cavities."
+   },
+   {
+    "t": "Xanthogranulomatous pyelonephritis",
+    "ok": false,
+    "why": "Enlarged non-functioning kidney with staghorn calculus ('bear paw' sign)."
+   }
+  ],
+  "flip": "Papillary necrosis causes (POSTCARDS): pyelonephritis, obstruction, sickle cell, TB, cirrhosis, analgesics, renal vein thrombosis, diabetes, systemic vasculitis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Neuropathic Bladder Disorders",
+  "stem": "A 44-year-old woman with relapsing-remitting multiple sclerosis has urgency, frequent leakage and three urinary tract infections in the past 6 months. Bladder scan after voiding shows a residual volume of 260 mL on two occasions. Renal function is normal. Which management is most appropriate to address her incomplete emptying?",
+  "opts": [
+   {
+    "t": "Long-term indwelling urethral catheter as first-line",
+    "ok": false,
+    "why": "Reserved for when intermittent catheterisation is not possible; higher infection and erosion risk."
+   },
+   {
+    "t": "Clean intermittent self-catheterisation",
+    "ok": true,
+    "why": "In neurogenic bladder with significant post-void residual, intermittent self-catheterisation empties the bladder, reduces UTIs and protects the upper tracts; antimuscarinics can be added for overactivity."
+   },
+   {
+    "t": "Oral oxybutynin alone",
+    "ok": false,
+    "why": "Antimuscarinics treat detrusor overactivity but can worsen retention when residual volume is high."
+   },
+   {
+    "t": "Tamsulosin",
+    "ok": false,
+    "why": "Alpha-blockers are mainly for male bladder outlet obstruction."
+   },
+   {
+    "t": "Long-term prophylactic nitrofurantoin alone",
+    "ok": false,
+    "why": "Does not address the underlying incomplete emptying that drives infection."
+   }
+  ],
+  "flip": "Neurogenic bladder with high post-void residual: clean intermittent self-catheterisation first; antimuscarinic for overactivity.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Tubular Physiology",
+  "stem": "A 72-year-old woman started a new antihypertensive 6 weeks ago. Bloods now show sodium 128 mmol/L (133-146), potassium 3.1 mmol/L (3.5-5.3), adjusted calcium 2.62 mmol/L (2.20-2.60) and urate 0.49 mmol/L (0.14-0.36). Which transporter does this drug most likely inhibit?",
+  "opts": [
+   {
+    "t": "Na-K-2Cl cotransporter in the thick ascending limb of the loop of Henle",
+    "ok": false,
+    "why": "Loop diuretics cause hypokalaemia but increase urinary calcium loss (lower serum calcium)."
+   },
+   {
+    "t": "Na-Cl cotransporter in the distal convoluted tubule",
+    "ok": true,
+    "why": "Thiazide-like diuretics inhibit NCC in the DCT, causing hyponatraemia, hypokalaemia, hyperuricaemia and reduced urinary calcium excretion (mild hypercalcaemia)."
+   },
+   {
+    "t": "Epithelial sodium channel (ENaC) in the collecting duct",
+    "ok": false,
+    "why": "Amiloride: causes hyperkalaemia, not hypokalaemia."
+   },
+   {
+    "t": "Carbonic anhydrase in the proximal tubule",
+    "ok": false,
+    "why": "Acetazolamide: hyperchloraemic acidosis; not typically used as an antihypertensive."
+   },
+   {
+    "t": "Mineralocorticoid receptor in the collecting duct",
+    "ok": false,
+    "why": "Spironolactone: causes hyperkalaemia."
+   }
+  ],
+  "flip": "Thiazides (DCT, NCC): low Na, low K, high urate, high Ca (hypocalciuria); loops (TAL, NKCC2) increase calcium excretion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Renal Replacement Therapy",
+  "stem": "A 63-year-old man has been on haemodialysis for 16 years. He has bilateral carpal tunnel syndrome, chronic shoulder pain and stiffness, and X-rays show subchondral bone cysts in the carpal bones and humeral heads. Which protein is most likely deposited in these tissues?",
+  "opts": [
+   {
+    "t": "Serum amyloid A protein",
+    "ok": false,
+    "why": "AA amyloidosis complicates chronic inflammation, presenting with nephrotic syndrome."
+   },
+   {
+    "t": "Immunoglobulin light chains",
+    "ok": false,
+    "why": "AL amyloid in plasma cell dyscrasias."
+   },
+   {
+    "t": "Beta-2 microglobulin",
+    "ok": true,
+    "why": "Dialysis-related amyloidosis: beta-2 microglobulin is poorly cleared by dialysis and deposits in carpal tunnels, joints and bone (cysts) after many years."
+   },
+   {
+    "t": "Transthyretin",
+    "ok": false,
+    "why": "ATTR amyloid causes cardiomyopathy and neuropathy (hereditary or wild-type), not a dialysis complication."
+   },
+   {
+    "t": "Calcium pyrophosphate",
+    "ok": false,
+    "why": "Causes chondrocalcinosis/pseudogout, not amyloid bone cysts."
+   }
+  ],
+  "flip": "Long-term dialysis -> beta-2 microglobulin amyloid: carpal tunnel syndrome, arthropathy, bone cysts.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Renal Replacement Therapy",
+  "stem": "A 47-year-old woman with a renal transplant 3 years ago takes tacrolimus, mycophenolate mofetil and prednisolone. Her GP prescribes clarithromycin for a chest infection. A week later she has a fine tremor and her creatinine has risen from 115 to 168 µmol/L. Which mechanism best explains this?",
+  "opts": [
+   {
+    "t": "Clarithromycin induces CYP3A4, lowering tacrolimus levels and causing rejection",
+    "ok": false,
+    "why": "Clarithromycin inhibits, not induces, CYP3A4; rifampicin is the classic inducer."
+   },
+   {
+    "t": "Clarithromycin inhibits CYP3A4, raising tacrolimus levels and causing calcineurin-inhibitor nephrotoxicity",
+    "ok": true,
+    "why": "Macrolides (not azithromycin as much), azoles and diltiazem inhibit CYP3A4 and raise tacrolimus levels, causing tremor and afferent vasoconstriction-mediated AKI."
+   },
+   {
+    "t": "Clarithromycin causes acute interstitial nephritis by a type IV reaction",
+    "ok": false,
+    "why": "Possible with antibiotics, but tremor plus a known interaction points to tacrolimus toxicity."
+   },
+   {
+    "t": "Mycophenolate accumulation causing tubular toxicity",
+    "ok": false,
+    "why": "MMF is not significantly nephrotoxic; its main toxicities are GI and marrow."
+   },
+   {
+    "t": "Prednisolone-induced hyperglycaemic osmotic diuresis",
+    "ok": false,
+    "why": "Does not explain the tremor or the timing with the new drug."
+   }
+  ],
+  "flip": "Tacrolimus is CYP3A4-metabolised: inhibitors (clarithromycin, azoles, diltiazem, grapefruit) -> toxicity (tremor, AKI, hyperK); inducers (rifampicin, carbamazepine, St John's wort) -> rejection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Urinary Tract Infection – Pyelonephritis",
+  "stem": "A 29-year-old woman who is not pregnant has 2 days of fever 38.4°C, right loin pain, nausea and dysuria. She is haemodynamically stable, tolerating oral fluids and has no allergies. Urine dipstick is positive for nitrites and leucocytes; a mid-stream urine sample has been sent for culture. Which oral antibiotic is most appropriate to start?",
+  "opts": [
+   {
+    "t": "Nitrofurantoin",
+    "ok": false,
+    "why": "Does not achieve adequate renal tissue levels; only for lower UTI."
+   },
+   {
+    "t": "Fosfomycin",
+    "ok": false,
+    "why": "Single-dose oral fosfomycin is for uncomplicated cystitis, not pyelonephritis."
+   },
+   {
+    "t": "Cefalexin",
+    "ok": true,
+    "why": "For acute pyelonephritis in non-pregnant adults, NICE lists oral cefalexin (or co-amoxiclav/trimethoprim if sensitive, ciprofloxacin) for 7-10 days; send culture first."
+   },
+   {
+    "t": "Methenamine hippurate",
+    "ok": false,
+    "why": "A urinary antiseptic for prophylaxis of recurrent UTI, not treatment."
+   },
+   {
+    "t": "Pivmecillinam",
+    "ok": false,
+    "why": "Used for lower UTI; not a recommended choice for pyelonephritis."
+   }
+  ],
+  "flip": "Pyelonephritis needs a drug with renal tissue penetration (cefalexin, co-amoxiclav if sensitive, ciprofloxacin); never nitrofurantoin or fosfomycin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-2-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Vesicoureteric Reflux and Reflux Nephropathy",
+  "stem": "A 9-month-old girl has her second febrile urinary tract infection with E. coli. Renal ultrasound shows mild dilatation of the left renal pelvis and ureter. Which investigation is most appropriate to confirm and grade vesicoureteric reflux?",
+  "opts": [
+   {
+    "t": "DMSA scan",
+    "ok": false,
+    "why": "DMSA identifies renal scarring/pyelonephritis but does not demonstrate reflux."
+   },
+   {
+    "t": "Micturating cystourethrogram",
+    "ok": true,
+    "why": "MCUG (voiding cystourethrography) shows contrast refluxing into the ureters during voiding and is used to grade VUR (I-V)."
+   },
+   {
+    "t": "MAG3 renogram",
+    "ok": false,
+    "why": "Assesses drainage/obstruction and split function rather than grading reflux."
+   },
+   {
+    "t": "CT KUB",
+    "ok": false,
+    "why": "Detects stones; radiation without information on reflux."
+   },
+   {
+    "t": "Intravenous urogram",
+    "ok": false,
+    "why": "Outdated; shows upper tract anatomy but not reflux during voiding."
+   }
+  ],
+  "flip": "VUR: MCUG confirms and grades reflux; DMSA (done after the acute infection) shows scarring; scarring -> hypertension and CKD.",
+  "check": false
+ }
+]
