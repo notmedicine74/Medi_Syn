@@ -20,47 +20,8 @@
   --r: 16px;
   --navh: 64px;
 }
-html[data-theme="gold"] {
-  color-scheme: dark;
-  /* elevation: page < card < raised < popover/selected (warm greys) */
-  --ivory: #141311; --white: #1C1A17; --cream: #25221E; --beige: #2F2B26; --sand: #2A2414;
-  /* text tiers */
-  --ink: #DDD6C6; --char: #B5AD9B; --grey: #9D9584; --plumt: #C9B473; --line: #35312B; --edge: #8A8372;
-  /* yellow tiers: strong CTA/active, soft gold headings/links, butter tint highlights, dim ochre decor */
-  --rose: #D4A82E; --gold1: #E0BC5A; --butter: #E8DAA8; --plum: #4A3F23; --blush: #6E5A2A; --soft: #2D271A;
-  --ok: #7DBE95; --okt: #9AD3AE; --warn: #C9873F; --err: #E48C86; --amber: #A98230;
-  --on: #1A1608; --on-plum: #EBDDB0; --on-blush: #F0E4BC; --on-ok: #0f1a13; --on-err: #1a0b0c; --on-ink: #141311;
-  --okbg: #18261D; --okbg2: #1B2B21; --errbg: #2E1C1B; --glass: rgba(232,212,138,.2); --overlay: rgba(20,19,17,.84); --imgbg: #25221E; --shadow: rgba(12,9,3,.55); --mqok: rgba(125,190,149,.16);
-}
-html[data-theme="gold"] .btn:hover { background: #BF952A; }
-html[data-theme="gold"] .mascot { background: var(--imgbg); border-radius: 16px; padding: 6px; box-sizing: border-box; }
-html[data-theme="gold"] .scene { background: var(--imgbg); }
-html[data-theme="gold"] :focus-visible { outline: 3px solid var(--butter); outline-offset: 2px; }
-html[data-theme="gold"] h1.title { color: var(--gold1); }
-html[data-theme="gold"] h2.sec, html[data-theme="gold"] h2.qa-h, html[data-theme="gold"] .read h2 { color: var(--butter); }
-html[data-theme="gold"] h3.sub, html[data-theme="gold"] .read h3 { color: var(--ink); }
-html[data-theme="gold"] .qa-card, html[data-theme="gold"] .mqc { box-shadow: 0 1px 0 rgba(255,240,200,.04) inset, 0 2px 8px var(--shadow); }
-html[data-theme="gold"] .opt, html[data-theme="gold"] .chip, html[data-theme="gold"] .btn.ghost, html[data-theme="gold"] .btn.secondary,
-html[data-theme="gold"] .qa-show, html[data-theme="gold"] .qa-topics a, html[data-theme="gold"] .mqc .mq-o,
-html[data-theme="gold"] .mq-ctl input, html[data-theme="gold"] input, html[data-theme="gold"] textarea { border-color: var(--edge); }
-html[data-theme="gold"] .opt, html[data-theme="gold"] .chip { background: var(--cream); }
-html[data-theme="gold"] .mqc .mq-o { background: var(--cream); }
-html[data-theme="gold"] .opt.sel { background: var(--soft); border-color: var(--gold1); box-shadow: inset 0 0 0 1px var(--gold1); }
-html[data-theme="gold"] .opt.right, html[data-theme="gold"] .mqc .mq-o.ok { background: var(--okbg2); border-color: var(--ok); }
-html[data-theme="gold"] .opt.wrong, html[data-theme="gold"] .mqc .mq-o.bad { background: var(--errbg); border-color: var(--err); }
 .opt.right::after { content: "\2713"; margin-left: auto; padding-left: 8px; color: var(--okt); font-weight: 700; }
 .opt.wrong::after { content: "\2715"; margin-left: auto; padding-left: 8px; color: var(--err); font-weight: 700; }
-html[data-theme="gold"] .mqc .mq-l, html[data-theme="gold"] .mqc .mq-b { border-color: var(--edge); }
-html[data-theme="gold"] .chip.on { background: var(--rose); border-color: var(--rose); color: var(--on); }
-html[data-theme="gold"] .qa-sit, html[data-theme="gold"] .chip.tint { background: var(--soft); color: var(--butter); border: 1px solid var(--blush); }
-html[data-theme="gold"] .qa-ah, html[data-theme="gold"] .qa-nested { background: var(--cream); }
-html[data-theme="gold"] .qa-nested { border-left-color: var(--rose); }
-html[data-theme="gold"] .qa-body a[data-see], html[data-theme="gold"] .read a { color: var(--gold1); text-decoration: underline; text-underline-offset: 3px; }
-html[data-theme="gold"] .read th, html[data-theme="gold"] .qa-body th { background: #38301B; color: var(--butter); border-color: #4A4234; }
-html[data-theme="gold"] .read td, html[data-theme="gold"] .qa-body td { border-color: #3F392E; }
-html[data-theme="gold"] .read tbody tr:nth-child(even) td, html[data-theme="gold"] .read tr:nth-child(even) > td { background: var(--cream); }
-html[data-theme="gold"] .callout { background: var(--soft); border-left: 4px solid var(--rose); border-radius: 4px var(--r) var(--r) 4px; color: var(--ink); }
-html[data-theme="gold"] .qa-none, html[data-theme="gold"] .qa-body .see-miss { opacity: 1; color: var(--grey); }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--ivory); color: var(--ink); }
 body { font: 400 16px/1.5 var(--ui); -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
@@ -291,7 +252,3 @@ details.fold[open] > summary { margin-bottom: 8px; }
 .opt .chip { min-width: 44px; padding: 0 4px 2px; justify-content: center; }
 .mqc .mq-why { margin-left: 4px; }
 
-.themeseg { display: flex; gap: 4px; background: var(--beige); padding: 4px; border-radius: 12px; }
-.themeseg button { flex: 1 1 0; min-width: 0; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 9px; background: transparent; color: var(--plumt); font: 500 14.5px/1 var(--ui); padding: 0 6px 2px; }
-.themeseg button.on { background: var(--rose); color: var(--on); font-weight: 600; }
-.themeseg i { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid currentColor; display: inline-block; }
