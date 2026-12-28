@@ -1,862 +1,862 @@
 [
- {
-  "id": "mrcp1g-respiratory-medicine-4a-01",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Chronic Obstructive Pulmonary Disease",
-  "stem": "A 64-year-old man who smokes 30 cigarettes a day has progressive breathlessness. Post-bronchodilator spirometry: FEV1 1.4 L (52% predicted), FVC 3.1 L (88% predicted). Which is the most likely diagnosis and GOLD severity grade?",
-  "opts": [
-   {
-    "t": "COPD, moderate (GOLD 2)",
-    "ok": true,
-    "why": "FEV1/FVC 0.45 (<0.7) with FEV1 50–79% predicted = GOLD 2."
-   },
-   {
-    "t": "COPD, severe (GOLD 3)",
-    "ok": false,
-    "why": "GOLD 3 requires FEV1 30–49% predicted."
-   },
-   {
-    "t": "COPD, mild (GOLD 1)",
-    "ok": false,
-    "why": "GOLD 1 requires FEV1 ≥80% predicted."
-   },
-   {
-    "t": "Restrictive lung disease",
-    "ok": false,
-    "why": "FVC preserved and ratio reduced: obstructive, not restrictive."
-   },
-   {
-    "t": "Normal spirometry",
-    "ok": false,
-    "why": "FEV1/FVC ratio is well below 0.7."
-   }
-  ],
-  "flip": "Obstruction = post-bronchodilator FEV1/FVC <0.7; grade by FEV1 % predicted (≥80, 50–79, 30–49, <30).",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-02",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Asthma",
-  "stem": "A 24-year-old woman with acute asthma has PEF 40% of best, RR 26/min, HR 118/min, SpO2 94% on air. ABG on air: pH 7.40, PaO2 9.1 kPa, PaCO2 5.4 kPa. How should this attack be classified?",
-  "opts": [
-   {
-    "t": "Life-threatening asthma",
-    "ok": true,
-    "why": "A normal PaCO2 (4.6–6.0 kPa) in an asthma attack is a life-threatening feature."
-   },
-   {
-    "t": "Acute severe asthma",
-    "ok": false,
-    "why": "Severe features are present but a normal PaCO2 upgrades it to life-threatening."
-   },
-   {
-    "t": "Moderate acute asthma",
-    "ok": false,
-    "why": "PEF <50% and tachycardia exceed moderate criteria."
-   },
-   {
-    "t": "Near-fatal asthma",
-    "ok": false,
-    "why": "Near-fatal requires raised PaCO2 and/or need for ventilation."
-   },
-   {
-    "t": "Mild exacerbation",
-    "ok": false,
-    "why": "PEF 40% is not mild."
-   }
-  ],
-  "flip": "In acute asthma a 'normal' PaCO2 is a sign of tiring = life-threatening; raised PaCO2 = near-fatal.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-03",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Acute Respiratory Distress Syndrome",
-  "stem": "A 52-year-old woman develops worsening hypoxaemia 24 hours after admission with severe acute pancreatitis. Chest X-ray shows bilateral diffuse alveolar infiltrates; echocardiogram shows normal LV function. On PEEP 8 cmH2O and FiO2 0.6 her PaO2 is 10 kPa. Which is the most appropriate ventilatory strategy?",
-  "opts": [
-   {
-    "t": "Tidal volume 6 mL/kg predicted body weight with plateau pressure ≤30 cmH2O",
-    "ok": true,
-    "why": "Lung-protective low tidal volume ventilation reduces mortality in ARDS."
-   },
-   {
-    "t": "Tidal volume 10–12 mL/kg actual body weight",
-    "ok": false,
-    "why": "High tidal volumes cause volutrauma and increase mortality."
-   },
-   {
-    "t": "Zero PEEP to minimise barotrauma",
-    "ok": false,
-    "why": "PEEP recruits alveoli and improves oxygenation."
-   },
-   {
-    "t": "Target PaCO2 4.0 kPa with hyperventilation",
-    "ok": false,
-    "why": "Permissive hypercapnia is accepted to limit lung injury."
-   },
-   {
-    "t": "Routine high-frequency oscillatory ventilation",
-    "ok": false,
-    "why": "HFOV did not improve outcome and is not recommended routinely."
-   }
-  ],
-  "flip": "ARDS: P/F ratio ≈ 16.7 kPa (moderate); ventilate at 6 mL/kg PBW, plateau ≤30, consider proning if severe.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-05",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Chronic Obstructive Pulmonary Disease",
-  "stem": "A 71-year-old man with COPD is admitted with an exacerbation. After 1 hour of nebulised bronchodilators, steroids and controlled oxygen (SpO2 target 88–92%), ABG shows pH 7.29, PaCO2 8.4 kPa, PaO2 8.0 kPa, HCO3- 30 mmol/L. What is the most appropriate next step?",
-  "opts": [
-   {
-    "t": "Non-invasive ventilation (BiPAP)",
-    "ok": true,
-    "why": "Persistent acute hypercapnic respiratory acidosis (pH <7.35, PaCO2 >6.5) despite optimal therapy = NIV."
-   },
-   {
-    "t": "Increase FiO2 to achieve SpO2 >96%",
-    "ok": false,
-    "why": "Excess oxygen worsens hypercapnia in COPD."
-   },
-   {
-    "t": "Intravenous doxapram as first line",
-    "ok": false,
-    "why": "Doxapram is only for when NIV is unavailable or unsuitable."
-   },
-   {
-    "t": "Immediate intubation",
-    "ok": false,
-    "why": "Intubation is reserved for NIV failure or contraindication; NIV first."
-   },
-   {
-    "t": "Intravenous sodium bicarbonate",
-    "ok": false,
-    "why": "Treat the respiratory cause; bicarbonate is not indicated."
-   }
-  ],
-  "flip": "COPD exacerbation: pH <7.35 + PaCO2 >6.5 kPa after 1 h optimal medical therapy → NIV.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-06",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Pleural Effusion",
-  "stem": "A 70-year-old man has a unilateral pleural effusion. Serum protein 60 g/L, serum LDH 200 IU/L (upper limit of normal 250). Pleural fluid protein 32 g/L, pleural LDH 150 IU/L. Which conclusion is correct?",
-  "opts": [
-   {
-    "t": "The effusion is an exudate by Light's criteria",
-    "ok": true,
-    "why": "Pleural/serum LDH = 0.75 (>0.6) - meeting any one Light's criterion makes it an exudate."
-   },
-   {
-    "t": "The effusion is a transudate as pleural protein is >30 g/L",
-    "ok": false,
-    "why": "Protein >30 g/L traditionally suggests exudate, and borderline values need Light's criteria."
-   },
-   {
-    "t": "The effusion is a transudate as protein ratio is <0.5",
-    "ok": false,
-    "why": "Only one Light's criterion needs to be met; LDH ratio >0.6 makes it an exudate."
-   },
-   {
-    "t": "Light's criteria cannot be applied without pleural glucose",
-    "ok": false,
-    "why": "Light's criteria use protein and LDH only."
-   },
-   {
-    "t": "The effusion is a transudate because pleural LDH is below the serum ULN",
-    "ok": false,
-    "why": "The LDH criterion is >2/3 ULN, and the LDH ratio is already >0.6."
-   }
-  ],
-  "flip": "Light's: exudate if pleural/serum protein >0.5, pleural/serum LDH >0.6, or pleural LDH >2/3 ULN (any one).",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-07",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Interstitial Lung Disease",
-  "stem": "A 66-year-old man has progressive breathlessness and fine bibasal inspiratory crackles with finger clubbing. Pulmonary function: FEV1 72% predicted, FVC 65% predicted, FEV1/FVC 0.85, TLCO 45% predicted, KCO reduced. HRCT shows subpleural basal reticulation with honeycombing. What is the most likely diagnosis?",
-  "opts": [
-   {
-    "t": "Idiopathic pulmonary fibrosis",
-    "ok": true,
-    "why": "Restrictive spirometry, low TLCO/KCO and basal subpleural honeycombing (UIP pattern) in an older man."
-   },
-   {
-    "t": "Sarcoidosis",
-    "ok": false,
-    "why": "Sarcoid fibrosis is upper-zone predominant with hilar nodes; clubbing is rare."
-   },
-   {
-    "t": "Hypersensitivity pneumonitis",
-    "ok": false,
-    "why": "Typically mid/upper zone with centrilobular nodules, mosaic attenuation and air trapping."
-   },
-   {
-    "t": "Respiratory muscle weakness",
-    "ok": false,
-    "why": "Gives restriction with preserved or raised KCO."
-   },
-   {
-    "t": "Emphysema",
-    "ok": false,
-    "why": "Gives obstruction (ratio <0.7) with low TLCO."
-   }
-  ],
-  "flip": "Restriction + low TLCO + KCO + basal honeycombing (UIP) = IPF.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-08",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Respiratory Failure",
-  "stem": "A 25-year-old man is found unconscious after a heroin overdose. Respiratory rate 6/min. Arterial blood gas on air: pH 7.21, PaCO2 9.0 kPa, PaO2 7.0 kPa, HCO3- 26 mmol/L. Which is the best interpretation?",
-  "opts": [
-   {
-    "t": "Acute type 2 respiratory failure due to alveolar hypoventilation",
-    "ok": true,
-    "why": "Raised PaCO2 with acidaemia and normal bicarbonate = acute hypoventilation; A-a gradient is normal."
-   },
-   {
-    "t": "Chronic type 2 respiratory failure with metabolic compensation",
-    "ok": false,
-    "why": "Bicarbonate is normal, so no chronic compensation."
-   },
-   {
-    "t": "Type 1 respiratory failure due to V/Q mismatch",
-    "ok": false,
-    "why": "Type 1 has normal/low PaCO2."
-   },
-   {
-    "t": "Mixed respiratory and metabolic acidosis",
-    "ok": false,
-    "why": "A metabolic acidosis would lower bicarbonate."
-   },
-   {
-    "t": "Acute-on-chronic type 2 respiratory failure",
-    "ok": false,
-    "why": "Would show raised bicarbonate with acidaemia."
-   }
-  ],
-  "flip": "Opioid toxicity: pure hypoventilation = acute type 2 failure with normal A-a gradient.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-09",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Asbestos-related Disease",
-  "stem": "A 72-year-old retired shipyard worker is asymptomatic. Chest X-ray shows bilateral calcified 'holly-leaf' opacities over the lateral chest walls and diaphragmatic domes; the lungs are otherwise clear. Spirometry is normal. What is the most likely diagnosis?",
-  "opts": [
-   {
-    "t": "Pleural plaques",
-    "ok": true,
-    "why": "Calcified plaques on parietal pleura/diaphragm are the commonest asbestos manifestation, asymptomatic and benign."
-   },
-   {
-    "t": "Asbestosis",
-    "ok": false,
-    "why": "Asbestosis is lower-zone interstitial fibrosis with restriction."
-   },
-   {
-    "t": "Mesothelioma",
-    "ok": false,
-    "why": "Presents with pain, effusion and unilateral pleural thickening/mass."
-   },
-   {
-    "t": "Diffuse pleural thickening",
-    "ok": false,
-    "why": "Causes restriction and blunting of costophrenic angles, often symptomatic."
-   },
-   {
-    "t": "Silicosis",
-    "ok": false,
-    "why": "Upper-zone nodules with eggshell hilar node calcification."
-   }
-  ],
-  "flip": "Calcified holly-leaf plaques sparing apices/costophrenic angles = benign asbestos pleural plaques.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-10",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Chronic Obstructive Pulmonary Disease",
-  "stem": "A 60-year-old man has stridor and breathlessness. Spirometry: FEV1 1.8 L, PEF markedly reduced. The flow-volume loop shows flattening of both the inspiratory and expiratory limbs. What is the most likely cause?",
-  "opts": [
-   {
-    "t": "Fixed upper airway obstruction such as tracheal stenosis",
-    "ok": true,
-    "why": "Plateau of both limbs = fixed central airway obstruction."
-   },
-   {
-    "t": "COPD",
-    "ok": false,
-    "why": "COPD gives a concave ('scooped') expiratory limb."
-   },
-   {
-    "t": "Variable extrathoracic obstruction (vocal cord palsy)",
-    "ok": false,
-    "why": "Flattens the inspiratory limb only."
-   },
-   {
-    "t": "Variable intrathoracic obstruction",
-    "ok": false,
-    "why": "Flattens the expiratory limb only."
-   },
-   {
-    "t": "Pulmonary fibrosis",
-    "ok": false,
-    "why": "Gives a narrow, tall loop with reduced volume."
-   }
-  ],
-  "flip": "Flattened both limbs = fixed upper airway obstruction; inspiratory only = variable extrathoracic.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-11",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Silicosis",
-  "stem": "A 55-year-old former quarry worker has breathlessness. Chest X-ray shows multiple small nodules in the upper zones and eggshell calcification of the hilar lymph nodes. Which infection is he at particularly increased risk of?",
-  "opts": [
-   {
-    "t": "Tuberculosis",
-    "ok": true,
-    "why": "Silica impairs macrophage function, markedly increasing TB risk."
-   },
-   {
-    "t": "Pneumocystis jirovecii pneumonia",
-    "ok": false,
-    "why": "Associated with T-cell immunodeficiency, not silicosis."
-   },
-   {
-    "t": "Aspergilloma only",
-    "ok": false,
-    "why": "Can colonise cavities but TB is the classic association."
-   },
-   {
-    "t": "Legionella pneumonia",
-    "ok": false,
-    "why": "No specific association."
-   },
-   {
-    "t": "Pseudomonas aeruginosa",
-    "ok": false,
-    "why": "Associated with bronchiectasis/CF."
-   }
-  ],
-  "flip": "Silicosis: upper-zone nodules, eggshell hilar calcification, increased TB risk.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-12",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Diaphragmatic Palsy",
-  "stem": "A 50-year-old man has orthopnoea. Spirometry: FVC 2.6 L sitting and 1.8 L supine. Chest X-ray shows bilaterally elevated hemidiaphragms. What is the most likely diagnosis?",
-  "opts": [
-   {
-    "t": "Bilateral diaphragmatic weakness",
-    "ok": true,
-    "why": "A >20-25% fall in FVC lying flat suggests bilateral diaphragm weakness."
-   },
-   {
-    "t": "Asthma",
-    "ok": false,
-    "why": "Obstructive, not positional restriction."
-   },
-   {
-    "t": "Congestive cardiac failure",
-    "ok": false,
-    "why": "Orthopnoea but no marked supine FVC fall with raised diaphragms."
-   },
-   {
-    "t": "Idiopathic pulmonary fibrosis",
-    "ok": false,
-    "why": "Restrictive but not posture-dependent."
-   },
-   {
-    "t": "Obstructive sleep apnoea",
-    "ok": false,
-    "why": "Normal daytime spirometry usually."
-   }
-  ],
-  "flip": "Supine fall in FVC >20% = diaphragm weakness; confirm with sniff test/fluoroscopy.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-13",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Obstructive Sleep Apnoea",
-  "stem": "A 52-year-old lorry driver with BMI 38 kg/m2 reports daytime sleepiness (Epworth score 15). Home sleep study shows an apnoea-hypopnoea index of 34 events/hour. What is the most appropriate treatment?",
-  "opts": [
-   {
-    "t": "Continuous positive airway pressure (CPAP)",
-    "ok": true,
-    "why": "First-line for moderate-severe symptomatic OSA (AHI ≥15)."
-   },
-   {
-    "t": "Mandibular advancement device",
-    "ok": false,
-    "why": "An option for mild OSA or CPAP intolerance."
-   },
-   {
-    "t": "Modafinil",
-    "ok": false,
-    "why": "Not a treatment for OSA itself."
-   },
-   {
-    "t": "Uvulopalatopharyngoplasty",
-    "ok": false,
-    "why": "Not recommended routinely."
-   },
-   {
-    "t": "Long-term oxygen therapy",
-    "ok": false,
-    "why": "Does not treat airway collapse."
-   }
-  ],
-  "flip": "Severe OSA (AHI >30) with sleepiness: CPAP; inform DVLA if excessive sleepiness.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-14",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Pleural Effusion",
-  "stem": "A 65-year-old woman with pneumonia has an enlarging left pleural effusion. Diagnostic aspiration yields turbid fluid with pH 7.1 and glucose 2.0 mmol/L. What is the most appropriate management?",
-  "opts": [
-   {
-    "t": "Insert a chest drain",
-    "ok": true,
-    "why": "Pleural pH <7.2 in a parapneumonic effusion indicates complicated effusion/empyema needing drainage."
-   },
-   {
-    "t": "Continue antibiotics alone and repeat chest X-ray in 1 week",
-    "ok": false,
-    "why": "Inadequate for pH <7.2."
-   },
-   {
-    "t": "Therapeutic aspiration only",
-    "ok": false,
-    "why": "Complicated effusions require continuous drainage."
-   },
-   {
-    "t": "Talc pleurodesis",
-    "ok": false,
-    "why": "Used for recurrent malignant effusions."
-   },
-   {
-    "t": "Start furosemide",
-    "ok": false,
-    "why": "Infective exudates do not respond to diuretics."
-   }
-  ],
-  "flip": "Parapneumonic effusion with pH <7.2 or pus = chest drain.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-15",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Pneumothorax",
-  "stem": "A 30-year-old man becomes acutely hypotensive and hypoxic while ventilated in ICU. There is reduced air entry on the right and the trachea is deviated to the left. What is the most appropriate immediate step?",
-  "opts": [
-   {
-    "t": "Needle decompression of the right chest",
-    "ok": true,
-    "why": "Tension pneumothorax is a clinical diagnosis; decompress immediately before imaging."
-   },
-   {
-    "t": "Urgent chest X-ray",
-    "ok": false,
-    "why": "Delay to imaging is dangerous in tension pneumothorax."
-   },
-   {
-    "t": "CT pulmonary angiogram",
-    "ok": false,
-    "why": "Not appropriate in an unstable patient with tension signs."
-   },
-   {
-    "t": "Increase PEEP",
-    "ok": false,
-    "why": "Worsens tension physiology."
-   },
-   {
-    "t": "Left-sided chest drain",
-    "ok": false,
-    "why": "Pathology is on the right (trachea deviates away)."
-   }
-  ],
-  "flip": "Tension pneumothorax: treat clinically with immediate decompression, then chest drain.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-16",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Asbestos-related Disease",
-  "stem": "A 68-year-old retired shipyard worker has a chest X-ray before elective surgery. He is asymptomatic, examination is normal and spirometry and transfer factor are normal. The X-ray shown has arrows marking bilateral calcified pleural thickening over the lateral chest walls and both hemidiaphragms. What is the most appropriate management?",
-  "opts": [
-   {
-    "t": "Reassure; no treatment or radiological follow-up is required",
-    "ok": true,
-    "why": "Calcified pleural plaques are benign, asymptomatic and not premalignant."
-   },
-   {
-    "t": "CT-guided pleural biopsy",
-    "ok": false,
-    "why": "Bilateral calcified diaphragmatic plaques are characteristic; biopsy is unnecessary."
-   },
-   {
-    "t": "Annual chest X-ray surveillance for mesothelioma",
-    "ok": false,
-    "why": "Plaques do not transform; surveillance is not indicated."
-   },
-   {
-    "t": "Refer for pleurectomy",
-    "ok": false,
-    "why": "No intervention is needed for benign plaques."
-   },
-   {
-    "t": "Start oral prednisolone",
-    "ok": false,
-    "why": "Plaques are not inflammatory and do not respond to steroids."
-   }
-  ],
-  "flip": "Image: bilateral calcified parietal pleural plaques (lateral walls + diaphragm) = asbestos marker of exposure, benign, no follow-up; may claim compensation.",
-  "check": false,
-  "img": "./packs/notes/pashtaste1/img/respiratory-medicine/image17.webp"
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-17",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Acute Respiratory Distress Syndrome",
-  "stem": "A 40-year-old man with severe pancreatitis develops worsening hypoxia. Chest X-ray shows bilateral diffuse alveolar infiltrates. Echocardiogram shows normal left ventricular function. PaO2 is 10 kPa on FiO2 0.6 with PEEP 8 cmH2O. How severe is the ARDS by the Berlin definition?",
-  "opts": [
-   {
-    "t": "Moderate",
-    "ok": true,
-    "why": "PaO2/FiO2 = 10/0.6 ≈ 16.7 kPa (≈125 mmHg): 13.3-26.6 kPa (100-200 mmHg) is moderate."
-   },
-   {
-    "t": "Mild",
-    "ok": false,
-    "why": "Mild is 26.7-40 kPa (200-300 mmHg)."
-   },
-   {
-    "t": "Severe",
-    "ok": false,
-    "why": "Severe is ≤13.3 kPa (≤100 mmHg)."
-   },
-   {
-    "t": "Not ARDS because PEEP is below 10",
-    "ok": false,
-    "why": "Berlin requires PEEP/CPAP ≥5 cmH2O."
-   },
-   {
-    "t": "Not ARDS because of the pancreatitis",
-    "ok": false,
-    "why": "Pancreatitis is a recognised extrapulmonary cause."
-   }
-  ],
-  "flip": "Berlin ARDS P/F (mmHg): mild 200-300, moderate 100-200, severe ≤100, with PEEP ≥5.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-18",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Hypersensitivity Pneumonitis",
-  "stem": "A 50-year-old pigeon fancier has recurrent fever, cough and breathlessness several hours after cleaning his loft. HRCT shows ground-glass change with centrilobular nodules and mosaic attenuation. What would bronchoalveolar lavage most likely show?",
-  "opts": [
-   {
-    "t": "Marked lymphocytosis",
-    "ok": true,
-    "why": "BAL lymphocytosis (often CD8+) is characteristic of hypersensitivity pneumonitis."
-   },
-   {
-    "t": "Neutrophilia",
-    "ok": false,
-    "why": "More typical of IPF or infection."
-   },
-   {
-    "t": "Eosinophilia",
-    "ok": false,
-    "why": "Suggests eosinophilic pneumonia or EGPA."
-   },
-   {
-    "t": "Asbestos bodies",
-    "ok": false,
-    "why": "Seen with asbestos exposure."
-   },
-   {
-    "t": "PAS-positive material",
-    "ok": false,
-    "why": "Pulmonary alveolar proteinosis."
-   }
-  ],
-  "flip": "Bird fancier's lung: type III/IV hypersensitivity, BAL lymphocytosis, avoid antigen.",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-19",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Chronic Obstructive Pulmonary Disease",
-  "stem": "A 70-year-old man with COPD and FEV1 35% predicted is assessed for long-term oxygen therapy. He has stopped smoking. Two arterial blood gases 3 weeks apart on air show PaO2 7.6 kPa and 7.7 kPa. He has peripheral oedema. What is the most appropriate step?",
-  "opts": [
-   {
-    "t": "Offer long-term oxygen therapy",
-    "ok": true,
-    "why": "LTOT if PaO2 <7.3 kPa, or 7.3-8 kPa with polycythaemia, peripheral oedema or pulmonary hypertension."
-   },
-   {
-    "t": "No LTOT as PaO2 is above 7.3 kPa",
-    "ok": false,
-    "why": "PaO2 7.3-8 kPa qualifies with peripheral oedema."
-   },
-   {
-    "t": "Ambulatory oxygen only",
-    "ok": false,
-    "why": "He meets LTOT criteria."
-   },
-   {
-    "t": "Short-burst oxygen therapy",
-    "ok": false,
-    "why": "Not recommended for chronic hypoxaemia."
-   },
-   {
-    "t": "Repeat gases in 6 months",
-    "ok": false,
-    "why": "Two stable measurements at least 3 weeks apart suffice."
-   }
-  ],
-  "flip": "LTOT: PaO2 <7.3 kPa, or 7.3-8 kPa plus polycythaemia, oedema or pulmonary hypertension (non-smoker).",
-  "check": false
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4a-20",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Coal Workers’ Pneumoconiosis",
-  "stem": "A 62-year-old former coal miner with rheumatoid arthritis has a chest X-ray showing multiple well-defined peripheral nodules 0.5-5 cm in size. What is the most likely diagnosis?",
-  "opts": [
-   {
-    "t": "Caplan syndrome",
-    "ok": true,
-    "why": "Rheumatoid pneumoconiosis: large peripheral nodules in a coal worker with RA."
-   },
-   {
-    "t": "Progressive massive fibrosis",
-    "ok": false,
-    "why": "Upper-zone conglomerate masses, not linked to RA."
-   },
-   {
-    "t": "Simple coal workers' pneumoconiosis",
-    "ok": false,
-    "why": "Small (<1 cm) upper-zone nodules."
-   },
-   {
-    "t": "Silicosis",
-    "ok": false,
-    "why": "Upper-zone nodules with eggshell hilar calcification."
-   },
-   {
-    "t": "Metastatic carcinoma",
-    "ok": false,
-    "why": "Less likely with this occupational/RA context."
-   }
-  ],
-  "flip": "Coal dust + rheumatoid arthritis + peripheral lung nodules = Caplan syndrome.",
-  "check": false
- },
- {
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Pneumothorax",
-  "stem": "A 79-year-old man becomes mildly breathless 4 hours after insertion of a permanent pacemaker via the left subclavian vein. He is haemodynamically stable with SpO2 95% on air. The chest X-ray shown has arrows marking a visceral pleural edge. What is the diagnosis?",
-  "img": "./packs/notes/pashtaste1/img/respiratory-medicine/image21.webp",
-  "opts": [
-   {
-    "t": "Iatrogenic left pneumothorax",
-    "ok": true,
-    "why": "Visible left visceral pleural line with absent lung markings peripherally after subclavian puncture."
-   },
-   {
-    "t": "Tension pneumothorax",
-    "ok": false,
-    "why": "Stable observations and no mediastinal shift."
-   },
-   {
-    "t": "Pacing lead perforation with haemopericardium",
-    "ok": false,
-    "why": "No globular cardiac enlargement; arrows mark the pleural edge."
-   },
-   {
-    "t": "Skin fold artefact",
-    "ok": false,
-    "why": "Skin folds extend beyond the chest wall and lung markings persist lateral to them."
-   },
-   {
-    "t": "Left pleural effusion",
-    "ok": false,
-    "why": "No meniscus or costophrenic blunting."
-   }
-  ],
-  "flip": "Pneumothorax is a recognised complication of subclavian access (pacemakers, central lines); look for the visceral pleural line.",
-  "check": false,
-  "id": "mrcp1g-respiratory-medicine-4a-21"
- },
- {
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Asthma",
-  "stem": "A 29-year-old man has intermittent wheeze and cough. Spirometry: FEV1 2.9 L (70% predicted), FVC 4.4 L, FEV1/FVC 0.66. Fifteen minutes after 400 micrograms inhaled salbutamol FEV1 is 3.4 L. Which finding best supports asthma?",
-  "opts": [
-   {
-    "t": "Bronchodilator reversibility: FEV1 rise of 500 mL (17%)",
-    "ok": true,
-    "why": "Rise ≥12% and ≥200 mL is a positive bronchodilator reversibility test."
-   },
-   {
-    "t": "FEV1/FVC ratio of 0.66 alone",
-    "ok": false,
-    "why": "Obstruction is non-specific (also COPD)."
-   },
-   {
-    "t": "Reduced FVC",
-    "ok": false,
-    "why": "FVC is not reduced; reduction would suggest restriction."
-   },
-   {
-    "t": "Normal transfer factor",
-    "ok": false,
-    "why": "Supportive but not the best discriminating finding here."
-   },
-   {
-    "t": "FEV1 70% predicted",
-    "ok": false,
-    "why": "Severity alone does not establish diagnosis."
-   }
-  ],
-  "flip": "Positive BDR: FEV1 increase ≥12% and ≥200 mL from baseline.",
-  "check": false,
-  "id": "mrcp1g-respiratory-medicine-4a-22"
- },
- {
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "topic": "Bronchiectasis",
-  "stem": "A 45-year-old woman has a daily cough productive of large volumes of purulent sputum and recurrent chest infections. High-resolution CT shows bronchi wider than their accompanying arteries ('signet ring' sign) with lack of tapering towards the periphery. Which is the most appropriate long-term non-pharmacological measure?",
-  "opts": [
-   {
-    "t": "Daily airway clearance techniques taught by a respiratory physiotherapist",
-    "ok": true,
-    "why": "Airway clearance is the cornerstone of bronchiectasis management."
-   },
-   {
-    "t": "Long-term oxygen therapy",
-    "ok": false,
-    "why": "Only if criteria for chronic hypoxaemia are met."
-   },
-   {
-    "t": "Lobectomy",
-    "ok": false,
-    "why": "Surgery is for localised disease refractory to medical treatment."
-   },
-   {
-    "t": "Lung volume reduction surgery",
-    "ok": false,
-    "why": "Used in selected emphysema, not bronchiectasis."
-   },
-   {
-    "t": "Annual pulmonary function tests only",
-    "ok": false,
-    "why": "Monitoring alone does not treat."
-   }
-  ],
-  "flip": "HRCT signet ring sign (bronchus > artery) = bronchiectasis; mainstay is airway clearance.",
-  "check": false,
-  "id": "mrcp1g-respiratory-medicine-4a-23"
- }
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-01",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Chronic Obstructive Pulmonary Disease",
+    "stem": "A 64-year-old man who smokes 30 cigarettes a day has progressive breathlessness. Post-bronchodilator spirometry: FEV1 1.4 L (52% predicted), FVC 3.1 L (88% predicted). Which is the most likely diagnosis and GOLD severity grade?",
+    "opts": [
+      {
+        "t": "COPD, moderate (GOLD 2)",
+        "ok": true,
+        "why": "FEV1/FVC 0.45 (<0.7) with FEV1 50–79% predicted = GOLD 2."
+      },
+      {
+        "t": "COPD, severe (GOLD 3)",
+        "ok": false,
+        "why": "GOLD 3 requires FEV1 30–49% predicted."
+      },
+      {
+        "t": "COPD, mild (GOLD 1)",
+        "ok": false,
+        "why": "GOLD 1 requires FEV1 ≥80% predicted."
+      },
+      {
+        "t": "Restrictive lung disease",
+        "ok": false,
+        "why": "FVC preserved and ratio reduced: obstructive, not restrictive."
+      },
+      {
+        "t": "Normal spirometry",
+        "ok": false,
+        "why": "FEV1/FVC ratio is well below 0.7."
+      }
+    ],
+    "flip": "Obstruction = post-bronchodilator FEV1/FVC <0.7; grade by FEV1 % predicted (≥80, 50–79, 30–49, <30).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-02",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Asthma",
+    "stem": "A 24-year-old woman with acute asthma has PEF 40% of best, RR 26/min, HR 118/min, SpO2 94% on air. ABG on air: pH 7.40, PaO2 9.1 kPa, PaCO2 5.4 kPa. How should this attack be classified?",
+    "opts": [
+      {
+        "t": "Life-threatening asthma",
+        "ok": true,
+        "why": "A normal PaCO2 (4.6–6.0 kPa) in an asthma attack is a life-threatening feature."
+      },
+      {
+        "t": "Acute severe asthma",
+        "ok": false,
+        "why": "Severe features are present but a normal PaCO2 upgrades it to life-threatening."
+      },
+      {
+        "t": "Moderate acute asthma",
+        "ok": false,
+        "why": "PEF <50% and tachycardia exceed moderate criteria."
+      },
+      {
+        "t": "Near-fatal asthma",
+        "ok": false,
+        "why": "Near-fatal requires raised PaCO2 and/or need for ventilation."
+      },
+      {
+        "t": "Mild exacerbation",
+        "ok": false,
+        "why": "PEF 40% is not mild."
+      }
+    ],
+    "flip": "In acute asthma a 'normal' PaCO2 is a sign of tiring = life-threatening; raised PaCO2 = near-fatal.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-03",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Acute Respiratory Distress Syndrome",
+    "stem": "A 52-year-old woman develops worsening hypoxaemia 24 hours after admission with severe acute pancreatitis. Chest X-ray shows bilateral diffuse alveolar infiltrates; echocardiogram shows normal LV function. On PEEP 8 cmH2O and FiO2 0.6 her PaO2 is 10 kPa. Which is the most appropriate ventilatory strategy?",
+    "opts": [
+      {
+        "t": "Tidal volume 6 mL/kg predicted body weight with plateau pressure ≤30 cmH2O",
+        "ok": true,
+        "why": "Lung-protective low tidal volume ventilation reduces mortality in ARDS."
+      },
+      {
+        "t": "Tidal volume 10–12 mL/kg actual body weight",
+        "ok": false,
+        "why": "High tidal volumes cause volutrauma and increase mortality."
+      },
+      {
+        "t": "Zero PEEP to minimise barotrauma",
+        "ok": false,
+        "why": "PEEP recruits alveoli and improves oxygenation."
+      },
+      {
+        "t": "Target PaCO2 4.0 kPa with hyperventilation",
+        "ok": false,
+        "why": "Permissive hypercapnia is accepted to limit lung injury."
+      },
+      {
+        "t": "Routine high-frequency oscillatory ventilation",
+        "ok": false,
+        "why": "HFOV did not improve outcome and is not recommended routinely."
+      }
+    ],
+    "flip": "ARDS: P/F ratio ≈ 16.7 kPa (moderate); ventilate at 6 mL/kg PBW, plateau ≤30, consider proning if severe.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-05",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Chronic Obstructive Pulmonary Disease",
+    "stem": "A 71-year-old man with COPD is admitted with an exacerbation. After 1 hour of nebulised bronchodilators, steroids and controlled oxygen (SpO2 target 88–92%), ABG shows pH 7.29, PaCO2 8.4 kPa, PaO2 8.0 kPa, HCO3- 30 mmol/L. What is the most appropriate next step?",
+    "opts": [
+      {
+        "t": "Non-invasive ventilation (BiPAP)",
+        "ok": true,
+        "why": "Persistent acute hypercapnic respiratory acidosis (pH <7.35, PaCO2 >6.5) despite optimal therapy = NIV."
+      },
+      {
+        "t": "Increase FiO2 to achieve SpO2 >96%",
+        "ok": false,
+        "why": "Excess oxygen worsens hypercapnia in COPD."
+      },
+      {
+        "t": "Intravenous doxapram as first line",
+        "ok": false,
+        "why": "Doxapram is only for when NIV is unavailable or unsuitable."
+      },
+      {
+        "t": "Immediate intubation",
+        "ok": false,
+        "why": "Intubation is reserved for NIV failure or contraindication; NIV first."
+      },
+      {
+        "t": "Intravenous sodium bicarbonate",
+        "ok": false,
+        "why": "Treat the respiratory cause; bicarbonate is not indicated."
+      }
+    ],
+    "flip": "COPD exacerbation: pH <7.35 + PaCO2 >6.5 kPa after 1 h optimal medical therapy → NIV.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-06",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Pleural Effusion",
+    "stem": "A 70-year-old man has a unilateral pleural effusion. Serum protein 60 g/L, serum LDH 200 IU/L (upper limit of normal 250). Pleural fluid protein 32 g/L, pleural LDH 150 IU/L. Which conclusion is correct?",
+    "opts": [
+      {
+        "t": "The effusion is an exudate by Light's criteria",
+        "ok": true,
+        "why": "Pleural/serum LDH = 0.75 (>0.6) - meeting any one Light's criterion makes it an exudate."
+      },
+      {
+        "t": "The effusion is a transudate as pleural protein is >30 g/L",
+        "ok": false,
+        "why": "Protein >30 g/L traditionally suggests exudate, and borderline values need Light's criteria."
+      },
+      {
+        "t": "The effusion is a transudate as protein ratio is <0.5",
+        "ok": false,
+        "why": "Only one Light's criterion needs to be met; LDH ratio >0.6 makes it an exudate."
+      },
+      {
+        "t": "Light's criteria cannot be applied without pleural glucose",
+        "ok": false,
+        "why": "Light's criteria use protein and LDH only."
+      },
+      {
+        "t": "The effusion is a transudate because pleural LDH is below the serum ULN",
+        "ok": false,
+        "why": "The LDH criterion is >2/3 ULN, and the LDH ratio is already >0.6."
+      }
+    ],
+    "flip": "Light's: exudate if pleural/serum protein >0.5, pleural/serum LDH >0.6, or pleural LDH >2/3 ULN (any one).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-07",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Interstitial Lung Disease",
+    "stem": "A 66-year-old man has progressive breathlessness and fine bibasal inspiratory crackles with finger clubbing. Pulmonary function: FEV1 72% predicted, FVC 65% predicted, FEV1/FVC 0.85, TLCO 45% predicted, KCO reduced. HRCT shows subpleural basal reticulation with honeycombing. What is the most likely diagnosis?",
+    "opts": [
+      {
+        "t": "Idiopathic pulmonary fibrosis",
+        "ok": true,
+        "why": "Restrictive spirometry, low TLCO/KCO and basal subpleural honeycombing (UIP pattern) in an older man."
+      },
+      {
+        "t": "Sarcoidosis",
+        "ok": false,
+        "why": "Sarcoid fibrosis is upper-zone predominant with hilar nodes; clubbing is rare."
+      },
+      {
+        "t": "Hypersensitivity pneumonitis",
+        "ok": false,
+        "why": "Typically mid/upper zone with centrilobular nodules, mosaic attenuation and air trapping."
+      },
+      {
+        "t": "Respiratory muscle weakness",
+        "ok": false,
+        "why": "Gives restriction with preserved or raised KCO."
+      },
+      {
+        "t": "Emphysema",
+        "ok": false,
+        "why": "Gives obstruction (ratio <0.7) with low TLCO."
+      }
+    ],
+    "flip": "Restriction + low TLCO + KCO + basal honeycombing (UIP) = IPF.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-08",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Respiratory Failure",
+    "stem": "A 25-year-old man is found unconscious after a heroin overdose. Respiratory rate 6/min. Arterial blood gas on air: pH 7.21, PaCO2 9.0 kPa, PaO2 7.0 kPa, HCO3- 26 mmol/L. Which is the best interpretation?",
+    "opts": [
+      {
+        "t": "Acute type 2 respiratory failure due to alveolar hypoventilation",
+        "ok": true,
+        "why": "Raised PaCO2 with acidaemia and normal bicarbonate = acute hypoventilation; A-a gradient is normal."
+      },
+      {
+        "t": "Chronic type 2 respiratory failure with metabolic compensation",
+        "ok": false,
+        "why": "Bicarbonate is normal, so no chronic compensation."
+      },
+      {
+        "t": "Type 1 respiratory failure due to V/Q mismatch",
+        "ok": false,
+        "why": "Type 1 has normal/low PaCO2."
+      },
+      {
+        "t": "Mixed respiratory and metabolic acidosis",
+        "ok": false,
+        "why": "A metabolic acidosis would lower bicarbonate."
+      },
+      {
+        "t": "Acute-on-chronic type 2 respiratory failure",
+        "ok": false,
+        "why": "Would show raised bicarbonate with acidaemia."
+      }
+    ],
+    "flip": "Opioid toxicity: pure hypoventilation = acute type 2 failure with normal A-a gradient.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-09",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Asbestos-related Disease",
+    "stem": "A 72-year-old retired shipyard worker is asymptomatic. Chest X-ray shows bilateral calcified 'holly-leaf' opacities over the lateral chest walls and diaphragmatic domes; the lungs are otherwise clear. Spirometry is normal. What is the most likely diagnosis?",
+    "opts": [
+      {
+        "t": "Pleural plaques",
+        "ok": true,
+        "why": "Calcified plaques on parietal pleura/diaphragm are the commonest asbestos manifestation, asymptomatic and benign."
+      },
+      {
+        "t": "Asbestosis",
+        "ok": false,
+        "why": "Asbestosis is lower-zone interstitial fibrosis with restriction."
+      },
+      {
+        "t": "Mesothelioma",
+        "ok": false,
+        "why": "Presents with pain, effusion and unilateral pleural thickening/mass."
+      },
+      {
+        "t": "Diffuse pleural thickening",
+        "ok": false,
+        "why": "Causes restriction and blunting of costophrenic angles, often symptomatic."
+      },
+      {
+        "t": "Silicosis",
+        "ok": false,
+        "why": "Upper-zone nodules with eggshell hilar node calcification."
+      }
+    ],
+    "flip": "Calcified holly-leaf plaques sparing apices/costophrenic angles = benign asbestos pleural plaques.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-10",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Chronic Obstructive Pulmonary Disease",
+    "stem": "A 60-year-old man has stridor and breathlessness. Spirometry: FEV1 1.8 L, PEF markedly reduced. The flow-volume loop shows flattening of both the inspiratory and expiratory limbs. What is the most likely cause?",
+    "opts": [
+      {
+        "t": "Fixed upper airway obstruction such as tracheal stenosis",
+        "ok": true,
+        "why": "Plateau of both limbs = fixed central airway obstruction."
+      },
+      {
+        "t": "COPD",
+        "ok": false,
+        "why": "COPD gives a concave ('scooped') expiratory limb."
+      },
+      {
+        "t": "Variable extrathoracic obstruction (vocal cord palsy)",
+        "ok": false,
+        "why": "Flattens the inspiratory limb only."
+      },
+      {
+        "t": "Variable intrathoracic obstruction",
+        "ok": false,
+        "why": "Flattens the expiratory limb only."
+      },
+      {
+        "t": "Pulmonary fibrosis",
+        "ok": false,
+        "why": "Gives a narrow, tall loop with reduced volume."
+      }
+    ],
+    "flip": "Flattened both limbs = fixed upper airway obstruction; inspiratory only = variable extrathoracic.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-11",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Silicosis",
+    "stem": "A 55-year-old former quarry worker has breathlessness. Chest X-ray shows multiple small nodules in the upper zones and eggshell calcification of the hilar lymph nodes. Which infection is he at particularly increased risk of?",
+    "opts": [
+      {
+        "t": "Tuberculosis",
+        "ok": true,
+        "why": "Silica impairs macrophage function, markedly increasing TB risk."
+      },
+      {
+        "t": "Pneumocystis jirovecii pneumonia",
+        "ok": false,
+        "why": "Associated with T-cell immunodeficiency, not silicosis."
+      },
+      {
+        "t": "Aspergilloma only",
+        "ok": false,
+        "why": "Can colonise cavities but TB is the classic association."
+      },
+      {
+        "t": "Legionella pneumonia",
+        "ok": false,
+        "why": "No specific association."
+      },
+      {
+        "t": "Pseudomonas aeruginosa",
+        "ok": false,
+        "why": "Associated with bronchiectasis/CF."
+      }
+    ],
+    "flip": "Silicosis: upper-zone nodules, eggshell hilar calcification, increased TB risk.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-12",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Diaphragmatic Palsy",
+    "stem": "A 50-year-old man has orthopnoea. Spirometry: FVC 2.6 L sitting and 1.8 L supine. Chest X-ray shows bilaterally elevated hemidiaphragms. What is the most likely diagnosis?",
+    "opts": [
+      {
+        "t": "Bilateral diaphragmatic weakness",
+        "ok": true,
+        "why": "A >20-25% fall in FVC lying flat suggests bilateral diaphragm weakness."
+      },
+      {
+        "t": "Asthma",
+        "ok": false,
+        "why": "Obstructive, not positional restriction."
+      },
+      {
+        "t": "Congestive cardiac failure",
+        "ok": false,
+        "why": "Orthopnoea but no marked supine FVC fall with raised diaphragms."
+      },
+      {
+        "t": "Idiopathic pulmonary fibrosis",
+        "ok": false,
+        "why": "Restrictive but not posture-dependent."
+      },
+      {
+        "t": "Obstructive sleep apnoea",
+        "ok": false,
+        "why": "Normal daytime spirometry usually."
+      }
+    ],
+    "flip": "Supine fall in FVC >20% = diaphragm weakness; confirm with sniff test/fluoroscopy.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-13",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Obstructive Sleep Apnoea",
+    "stem": "A 52-year-old lorry driver with BMI 38 kg/m2 reports daytime sleepiness (Epworth score 15). Home sleep study shows an apnoea-hypopnoea index of 34 events/hour. What is the most appropriate treatment?",
+    "opts": [
+      {
+        "t": "Continuous positive airway pressure (CPAP)",
+        "ok": true,
+        "why": "First-line for moderate-severe symptomatic OSA (AHI ≥15)."
+      },
+      {
+        "t": "Mandibular advancement device",
+        "ok": false,
+        "why": "An option for mild OSA or CPAP intolerance."
+      },
+      {
+        "t": "Modafinil",
+        "ok": false,
+        "why": "Not a treatment for OSA itself."
+      },
+      {
+        "t": "Uvulopalatopharyngoplasty",
+        "ok": false,
+        "why": "Not recommended routinely."
+      },
+      {
+        "t": "Long-term oxygen therapy",
+        "ok": false,
+        "why": "Does not treat airway collapse."
+      }
+    ],
+    "flip": "Severe OSA (AHI >30) with sleepiness: CPAP; inform DVLA if excessive sleepiness.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-14",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Pleural Effusion",
+    "stem": "A 65-year-old woman with pneumonia has an enlarging left pleural effusion. Diagnostic aspiration yields turbid fluid with pH 7.1 and glucose 2.0 mmol/L. What is the most appropriate management?",
+    "opts": [
+      {
+        "t": "Insert a chest drain",
+        "ok": true,
+        "why": "Pleural pH <7.2 in a parapneumonic effusion indicates complicated effusion/empyema needing drainage."
+      },
+      {
+        "t": "Continue antibiotics alone and repeat chest X-ray in 1 week",
+        "ok": false,
+        "why": "Inadequate for pH <7.2."
+      },
+      {
+        "t": "Therapeutic aspiration only",
+        "ok": false,
+        "why": "Complicated effusions require continuous drainage."
+      },
+      {
+        "t": "Talc pleurodesis",
+        "ok": false,
+        "why": "Used for recurrent malignant effusions."
+      },
+      {
+        "t": "Start furosemide",
+        "ok": false,
+        "why": "Infective exudates do not respond to diuretics."
+      }
+    ],
+    "flip": "Parapneumonic effusion with pH <7.2 or pus = chest drain.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-15",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Pneumothorax",
+    "stem": "A 30-year-old man becomes acutely hypotensive and hypoxic while ventilated in ICU. There is reduced air entry on the right and the trachea is deviated to the left. What is the most appropriate immediate step?",
+    "opts": [
+      {
+        "t": "Needle decompression of the right chest",
+        "ok": true,
+        "why": "Tension pneumothorax is a clinical diagnosis; decompress immediately before imaging."
+      },
+      {
+        "t": "Urgent chest X-ray",
+        "ok": false,
+        "why": "Delay to imaging is dangerous in tension pneumothorax."
+      },
+      {
+        "t": "CT pulmonary angiogram",
+        "ok": false,
+        "why": "Not appropriate in an unstable patient with tension signs."
+      },
+      {
+        "t": "Increase PEEP",
+        "ok": false,
+        "why": "Worsens tension physiology."
+      },
+      {
+        "t": "Left-sided chest drain",
+        "ok": false,
+        "why": "Pathology is on the right (trachea deviates away)."
+      }
+    ],
+    "flip": "Tension pneumothorax: treat clinically with immediate decompression, then chest drain.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-16",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Asbestos-related Disease",
+    "stem": "A 68-year-old retired shipyard worker has a chest X-ray before elective surgery. He is asymptomatic, examination is normal and spirometry and transfer factor are normal. The X-ray shown has arrows marking bilateral calcified pleural thickening over the lateral chest walls and both hemidiaphragms. What is the most appropriate management?",
+    "opts": [
+      {
+        "t": "Reassure; no treatment or radiological follow-up is required",
+        "ok": true,
+        "why": "Calcified pleural plaques are benign, asymptomatic and not premalignant."
+      },
+      {
+        "t": "CT-guided pleural biopsy",
+        "ok": false,
+        "why": "Bilateral calcified diaphragmatic plaques are characteristic; biopsy is unnecessary."
+      },
+      {
+        "t": "Annual chest X-ray surveillance for mesothelioma",
+        "ok": false,
+        "why": "Plaques do not transform; surveillance is not indicated."
+      },
+      {
+        "t": "Refer for pleurectomy",
+        "ok": false,
+        "why": "No intervention is needed for benign plaques."
+      },
+      {
+        "t": "Start oral prednisolone",
+        "ok": false,
+        "why": "Plaques are not inflammatory and do not respond to steroids."
+      }
+    ],
+    "flip": "Image: bilateral calcified parietal pleural plaques (lateral walls + diaphragm) = asbestos marker of exposure, benign, no follow-up; may claim compensation.",
+    "check": false,
+    "img": "./packs/notes/pashtaste1/img/respiratory-medicine/image17.webp"
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-17",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Acute Respiratory Distress Syndrome",
+    "stem": "A 40-year-old man with severe pancreatitis develops worsening hypoxia. Chest X-ray shows bilateral diffuse alveolar infiltrates. Echocardiogram shows normal left ventricular function. PaO2 is 10 kPa on FiO2 0.6 with PEEP 8 cmH2O. How severe is the ARDS by the Berlin definition?",
+    "opts": [
+      {
+        "t": "Moderate",
+        "ok": true,
+        "why": "PaO2/FiO2 = 10/0.6 ≈ 16.7 kPa (≈125 mmHg): 13.3-26.6 kPa (100-200 mmHg) is moderate."
+      },
+      {
+        "t": "Mild",
+        "ok": false,
+        "why": "Mild is 26.7-40 kPa (200-300 mmHg)."
+      },
+      {
+        "t": "Severe",
+        "ok": false,
+        "why": "Severe is ≤13.3 kPa (≤100 mmHg)."
+      },
+      {
+        "t": "Not ARDS because PEEP is below 10",
+        "ok": false,
+        "why": "Berlin requires PEEP/CPAP ≥5 cmH2O."
+      },
+      {
+        "t": "Not ARDS because of the pancreatitis",
+        "ok": false,
+        "why": "Pancreatitis is a recognised extrapulmonary cause."
+      }
+    ],
+    "flip": "Berlin ARDS P/F (mmHg): mild 200-300, moderate 100-200, severe ≤100, with PEEP ≥5.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-18",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Hypersensitivity Pneumonitis",
+    "stem": "A 50-year-old pigeon fancier has recurrent fever, cough and breathlessness several hours after cleaning his loft. HRCT shows ground-glass change with centrilobular nodules and mosaic attenuation. What would bronchoalveolar lavage most likely show?",
+    "opts": [
+      {
+        "t": "Marked lymphocytosis",
+        "ok": true,
+        "why": "BAL lymphocytosis (often CD8+) is characteristic of hypersensitivity pneumonitis."
+      },
+      {
+        "t": "Neutrophilia",
+        "ok": false,
+        "why": "More typical of IPF or infection."
+      },
+      {
+        "t": "Eosinophilia",
+        "ok": false,
+        "why": "Suggests eosinophilic pneumonia or EGPA."
+      },
+      {
+        "t": "Asbestos bodies",
+        "ok": false,
+        "why": "Seen with asbestos exposure."
+      },
+      {
+        "t": "PAS-positive material",
+        "ok": false,
+        "why": "Pulmonary alveolar proteinosis."
+      }
+    ],
+    "flip": "Bird fancier's lung: type III/IV hypersensitivity, BAL lymphocytosis, avoid antigen.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-19",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Chronic Obstructive Pulmonary Disease",
+    "stem": "A 70-year-old man with COPD and FEV1 35% predicted is assessed for long-term oxygen therapy. He has stopped smoking. Two arterial blood gases 3 weeks apart on air show PaO2 7.6 kPa and 7.7 kPa. He has peripheral oedema. What is the most appropriate step?",
+    "opts": [
+      {
+        "t": "Offer long-term oxygen therapy",
+        "ok": true,
+        "why": "LTOT if PaO2 <7.3 kPa, or 7.3-8 kPa with polycythaemia, peripheral oedema or pulmonary hypertension."
+      },
+      {
+        "t": "No LTOT as PaO2 is above 7.3 kPa",
+        "ok": false,
+        "why": "PaO2 7.3-8 kPa qualifies with peripheral oedema."
+      },
+      {
+        "t": "Ambulatory oxygen only",
+        "ok": false,
+        "why": "He meets LTOT criteria."
+      },
+      {
+        "t": "Short-burst oxygen therapy",
+        "ok": false,
+        "why": "Not recommended for chronic hypoxaemia."
+      },
+      {
+        "t": "Repeat gases in 6 months",
+        "ok": false,
+        "why": "Two stable measurements at least 3 weeks apart suffice."
+      }
+    ],
+    "flip": "LTOT: PaO2 <7.3 kPa, or 7.3-8 kPa plus polycythaemia, oedema or pulmonary hypertension (non-smoker).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-respiratory-medicine-4a-20",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Coal Workers’ Pneumoconiosis",
+    "stem": "A 62-year-old former coal miner with rheumatoid arthritis has a chest X-ray showing multiple well-defined peripheral nodules 0.5-5 cm in size. What is the most likely diagnosis?",
+    "opts": [
+      {
+        "t": "Caplan syndrome",
+        "ok": true,
+        "why": "Rheumatoid pneumoconiosis: large peripheral nodules in a coal worker with RA."
+      },
+      {
+        "t": "Progressive massive fibrosis",
+        "ok": false,
+        "why": "Upper-zone conglomerate masses, not linked to RA."
+      },
+      {
+        "t": "Simple coal workers' pneumoconiosis",
+        "ok": false,
+        "why": "Small (<1 cm) upper-zone nodules."
+      },
+      {
+        "t": "Silicosis",
+        "ok": false,
+        "why": "Upper-zone nodules with eggshell hilar calcification."
+      },
+      {
+        "t": "Metastatic carcinoma",
+        "ok": false,
+        "why": "Less likely with this occupational/RA context."
+      }
+    ],
+    "flip": "Coal dust + rheumatoid arthritis + peripheral lung nodules = Caplan syndrome.",
+    "check": false
+  },
+  {
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Pneumothorax",
+    "stem": "A 79-year-old man becomes mildly breathless 4 hours after insertion of a permanent pacemaker via the left subclavian vein. He is haemodynamically stable with SpO2 95% on air. The chest X-ray shown has arrows marking a visceral pleural edge. What is the diagnosis?",
+    "img": "./packs/notes/pashtaste1/img/respiratory-medicine/image21.webp",
+    "opts": [
+      {
+        "t": "Iatrogenic left pneumothorax",
+        "ok": true,
+        "why": "Visible left visceral pleural line with absent lung markings peripherally after subclavian puncture."
+      },
+      {
+        "t": "Tension pneumothorax",
+        "ok": false,
+        "why": "Stable observations and no mediastinal shift."
+      },
+      {
+        "t": "Pacing lead perforation with haemopericardium",
+        "ok": false,
+        "why": "No globular cardiac enlargement; arrows mark the pleural edge."
+      },
+      {
+        "t": "Skin fold artefact",
+        "ok": false,
+        "why": "Skin folds extend beyond the chest wall and lung markings persist lateral to them."
+      },
+      {
+        "t": "Left pleural effusion",
+        "ok": false,
+        "why": "No meniscus or costophrenic blunting."
+      }
+    ],
+    "flip": "Pneumothorax is a recognised complication of subclavian access (pacemakers, central lines); look for the visceral pleural line.",
+    "check": false,
+    "id": "mrcp1g-respiratory-medicine-4a-21"
+  },
+  {
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Asthma",
+    "stem": "A 29-year-old man has intermittent wheeze and cough. Spirometry: FEV1 2.9 L (70% predicted), FVC 4.4 L, FEV1/FVC 0.66. Fifteen minutes after 400 micrograms inhaled salbutamol FEV1 is 3.4 L. Which finding best supports asthma?",
+    "opts": [
+      {
+        "t": "Bronchodilator reversibility: FEV1 rise of 500 mL (17%)",
+        "ok": true,
+        "why": "Rise ≥12% and ≥200 mL is a positive bronchodilator reversibility test."
+      },
+      {
+        "t": "FEV1/FVC ratio of 0.66 alone",
+        "ok": false,
+        "why": "Obstruction is non-specific (also COPD)."
+      },
+      {
+        "t": "Reduced FVC",
+        "ok": false,
+        "why": "FVC is not reduced; reduction would suggest restriction."
+      },
+      {
+        "t": "Normal transfer factor",
+        "ok": false,
+        "why": "Supportive but not the best discriminating finding here."
+      },
+      {
+        "t": "FEV1 70% predicted",
+        "ok": false,
+        "why": "Severity alone does not establish diagnosis."
+      }
+    ],
+    "flip": "Positive BDR: FEV1 increase ≥12% and ≥200 mL from baseline.",
+    "check": false,
+    "id": "mrcp1g-respiratory-medicine-4a-22"
+  },
+  {
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "respiratory-medicine",
+    "topic": "Bronchiectasis",
+    "stem": "A 45-year-old woman has a daily cough productive of large volumes of purulent sputum and recurrent chest infections. High-resolution CT shows bronchi wider than their accompanying arteries ('signet ring' sign) with lack of tapering towards the periphery. Which is the most appropriate long-term non-pharmacological measure?",
+    "opts": [
+      {
+        "t": "Daily airway clearance techniques taught by a respiratory physiotherapist",
+        "ok": true,
+        "why": "Airway clearance is the cornerstone of bronchiectasis management."
+      },
+      {
+        "t": "Long-term oxygen therapy",
+        "ok": false,
+        "why": "Only if criteria for chronic hypoxaemia are met."
+      },
+      {
+        "t": "Lobectomy",
+        "ok": false,
+        "why": "Surgery is for localised disease refractory to medical treatment."
+      },
+      {
+        "t": "Lung volume reduction surgery",
+        "ok": false,
+        "why": "Used in selected emphysema, not bronchiectasis."
+      },
+      {
+        "t": "Annual pulmonary function tests only",
+        "ok": false,
+        "why": "Monitoring alone does not treat."
+      }
+    ],
+    "flip": "HRCT signet ring sign (bronchus > artery) = bronchiectasis; mainstay is airway clearance.",
+    "check": false,
+    "id": "mrcp1g-respiratory-medicine-4a-23"
+  }
 ]

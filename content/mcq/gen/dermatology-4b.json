@@ -1,22 +1,620 @@
 [
-{"id":"mrcp1g-dermatology-4b-01","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Bullous Pemphigoid","stem":"Regarding bullous pemphigoid:","items":[{"t":"Autoantibodies are directed against hemidesmosomal antigens BP180 and BP230.","ok":true,"why":"IgG targets hemidesmosome proteins at the dermo-epidermal junction."},{"t":"Nikolsky sign is typically positive.","ok":false,"why":"Subepidermal tense blisters; Nikolsky sign is negative (positive in pemphigus)."},{"t":"Oral mucosal involvement is present in most patients.","ok":false,"why":"Mucosal involvement is uncommon (~10-20%), unlike pemphigus vulgaris."},{"t":"Direct immunofluorescence shows linear IgG and C3 along the basement membrane zone.","ok":true,"why":"Linear BMZ deposition is the diagnostic DIF pattern."},{"t":"Potent topical corticosteroids such as clobetasol propionate are an effective first-line treatment.","ok":true,"why":"Superpotent topical steroids are first line, with oral prednisolone for extensive disease."}],"flip":"Pemphigoid: elderly, tense subepidermal blisters, hemidesmosome, linear IgG/C3, Nikolsky negative.","check":false},
-{"id":"mrcp1g-dermatology-4b-02","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Pemphigus","stem":"Regarding pemphigus vulgaris:","items":[{"t":"The target antigen is desmoglein 3.","ok":true,"why":"Anti-desmoglein 3 (+/- desmoglein 1 with skin disease) IgG causes acantholysis."},{"t":"Blisters are tense and rarely rupture.","ok":false,"why":"Intraepidermal blisters are flaccid and rupture easily, leaving erosions."},{"t":"Oral erosions are often the presenting feature.","ok":true,"why":"Mucosal erosions frequently precede skin lesions."},{"t":"Direct immunofluorescence shows intercellular IgG in a 'chicken-wire' pattern.","ok":true,"why":"Intercellular epidermal IgG/C3 deposition is characteristic."},{"t":"Rituximab has no role in management.","ok":false,"why":"Rituximab with corticosteroids is now an established first-line option for moderate-severe disease."}],"flip":"Pemphigus: flaccid intraepidermal blisters, mucosa first, desmoglein 3, Nikolsky positive.","check":false},
-{"id":"mrcp1g-dermatology-4b-03","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Dermatitis Herpetiformis","stem":"Regarding dermatitis herpetiformis:","items":[{"t":"Direct immunofluorescence shows granular IgA deposition in the dermal papillae.","ok":true,"why":"Granular papillary IgA is diagnostic."},{"t":"It is strongly associated with HLA-DQ2 and HLA-DQ8.","ok":true,"why":"Shares HLA associations with coeliac disease."},{"t":"Lesions are typically distributed over flexural surfaces such as the axillae.","ok":false,"why":"Intensely itchy vesicles occur on extensor surfaces: elbows, knees, buttocks, scalp."},{"t":"Dapsone gives rapid relief of itch.","ok":true,"why":"Dapsone controls symptoms within days; check G6PD first."},{"t":"A gluten-free diet has no effect on the skin disease.","ok":false,"why":"Gluten-free diet is the mainstay and allows dapsone withdrawal over months."}],"flip":"DH = cutaneous coeliac: extensor vesicles, granular IgA in papillae, dapsone + gluten-free diet.","check":false},
-{"id":"mrcp1g-dermatology-4b-04","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Psoriasis","stem":"Regarding psoriasis:","items":[{"t":"Koebner phenomenon describes new lesions developing at sites of skin trauma.","ok":true,"why":"Isomorphic response seen in psoriasis, lichen planus and vitiligo."},{"t":"Guttate psoriasis is classically preceded by streptococcal throat infection.","ok":true,"why":"Group A streptococcal pharyngitis precedes guttate flares, often in young people."},{"t":"Beta-blockers, lithium and antimalarials may exacerbate psoriasis.","ok":true,"why":"Recognised drug triggers, as is withdrawal of systemic steroids."},{"t":"Nail pitting is uncommon in patients with psoriatic arthritis.","ok":false,"why":"Nail disease is very common in psoriatic arthritis and predicts joint involvement."},{"t":"Methotrexate is safe to use in pregnancy for severe psoriasis.","ok":false,"why":"Methotrexate is teratogenic and contraindicated in pregnancy."}],"flip":"Psoriasis triggers: strep (guttate), beta-blockers, lithium, antimalarials, steroid withdrawal.","check":false},
-{"id":"mrcp1g-dermatology-4b-05","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Erythema Nodosum","stem":"Regarding erythema nodosum:","items":[{"t":"It is a septal panniculitis.","ok":true,"why":"Inflammation of subcutaneous fat septa without vasculitis."},{"t":"Lesions typically ulcerate and heal with scarring.","ok":false,"why":"Tender shin nodules resolve without ulceration or scarring, bruise-like."},{"t":"Sarcoidosis, streptococcal infection and inflammatory bowel disease are recognised causes.","ok":true,"why":"Classic causes, along with TB, pregnancy and the combined pill."},{"t":"Bilateral hilar lymphadenopathy with erythema nodosum and arthralgia suggests Löfgren syndrome.","ok":true,"why":"Löfgren syndrome is acute sarcoidosis with a good prognosis."},{"t":"The combined oral contraceptive pill is a recognised cause.","ok":true,"why":"Oestrogen-containing drugs and pregnancy are recognised triggers."}],"flip":"EN: tender shin nodules, septal panniculitis, no scarring; think strep, sarcoid, IBD, TB, drugs.","check":false},
-{"id":"mrcp1g-dermatology-4b-06","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Pyoderma Gangrenosum","stem":"Regarding pyoderma gangrenosum:","items":[{"t":"Ulcers characteristically have an undermined violaceous edge.","ok":true,"why":"Rapidly enlarging painful ulcer with purple undermined border."},{"t":"Surgical debridement is the treatment of choice.","ok":false,"why":"Pathergy means surgery can worsen it; treat with corticosteroids or ciclosporin."},{"t":"It is associated with inflammatory bowel disease and rheumatoid arthritis.","ok":true,"why":"About half have an associated systemic disease, IBD most commonly."},{"t":"It is a diagnosis of exclusion with no specific histological finding.","ok":true,"why":"Histology shows a non-specific neutrophilic infiltrate; infection and vasculitis must be excluded."},{"t":"It is associated with myeloproliferative disorders and IgA paraproteinaemia.","ok":true,"why":"Haematological associations are recognised."}],"flip":"PG: neutrophilic dermatosis, undermined violaceous ulcer, pathergy, avoid surgery, IBD/RA/haem links.","check":false},
-{"id":"mrcp1g-dermatology-4b-07","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Neurofibromatosis","stem":"Regarding neurofibromatosis:","items":[{"t":"NF1 is caused by a mutation on chromosome 17.","ok":true,"why":"NF1 gene (neurofibromin) is on chromosome 17."},{"t":"Lisch nodules are iris hamartomas typical of NF1.","ok":true,"why":"Lisch nodules are a diagnostic criterion for NF1."},{"t":"Bilateral vestibular schwannomas are characteristic of NF1.","ok":false,"why":"Bilateral vestibular schwannomas define NF2 (chromosome 22)."},{"t":"Both NF1 and NF2 are inherited in an autosomal recessive pattern.","ok":false,"why":"Both are autosomal dominant, with many new mutations."},{"t":"Axillary or inguinal freckling is a diagnostic criterion for NF1.","ok":true,"why":"Crowe sign is one of the NF1 criteria."}],"flip":"NF1 = chr 17, cafe-au-lait, freckling, Lisch nodules; NF2 = chr 22, bilateral vestibular schwannomas.","check":false},
-{"id":"mrcp1g-dermatology-4b-08","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Tuberous Sclerosis","stem":"Regarding tuberous sclerosis:","items":[{"t":"Ash-leaf macules are hypopigmented and best seen with a Wood's lamp.","ok":true,"why":"Wood's light accentuates hypomelanotic macules."},{"t":"Adenoma sebaceum (facial angiofibromas) typically appear in the first months of life.","ok":false,"why":"Facial angiofibromas usually appear from around 3-5 years, increasing through childhood."},{"t":"It is caused by mutations in TSC1 or TSC2, encoding hamartin and tuberin.","ok":true,"why":"Both genes regulate the mTOR pathway."},{"t":"Renal angiomyolipomas are a recognised feature.","ok":true,"why":"Angiomyolipomas are common and can bleed."},{"t":"mTOR inhibitors such as everolimus are used in management.","ok":true,"why":"Everolimus treats SEGA and angiomyolipomas; topical sirolimus for angiofibromas."}],"flip":"TSC: ash-leaf, shagreen, periungual fibromas, angiofibromas; TSC1/2 -> mTOR -> everolimus.","check":false},
-{"id":"mrcp1g-dermatology-4b-09","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Acne Vulgaris","stem":"Regarding acne vulgaris and its management:","items":[{"t":"Topical antibiotics should be used as monotherapy for mild acne.","ok":false,"why":"Topical antibiotics are combined with benzoyl peroxide or a retinoid to limit resistance."},{"t":"Isotretinoin requires enrolment in a pregnancy prevention programme for women of childbearing potential.","ok":true,"why":"Isotretinoin is highly teratogenic."},{"t":"Tetracyclines should be avoided in pregnancy and in children under 12 years.","ok":true,"why":"Deposit in developing teeth and bone."},{"t":"Isotretinoin commonly causes dry lips and skin.","ok":true,"why":"Cheilitis and xerosis are the commonest side effects."},{"t":"Topical retinoids are safe to use in pregnancy.","ok":false,"why":"Topical retinoids are contraindicated in pregnancy."}],"flip":"Acne: never antibiotic alone; isotretinoin = pregnancy prevention, dry lips, mood monitoring.","check":false},
-{"id":"mrcp1g-dermatology-4b-10","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Malignant Melanoma","stem":"Regarding malignant melanoma:","items":[{"t":"Breslow thickness is the most important prognostic factor in localised disease.","ok":true,"why":"Tumour depth in mm best predicts survival."},{"t":"Superficial spreading melanoma is the most common subtype in fair-skinned populations.","ok":true,"why":"Accounts for around 70% of melanomas."},{"t":"Acral lentiginous melanoma is the commonest subtype in people with darker skin.","ok":true,"why":"Palms, soles and subungual sites, unrelated to UV."},{"t":"The excision margin is determined by the patient's Fitzpatrick skin type.","ok":false,"why":"Wide local excision margin is determined by Breslow thickness."},{"t":"BRAF V600E mutations are found in around half of cutaneous melanomas.","ok":true,"why":"Targetable with BRAF/MEK inhibitors such as dabrafenib plus trametinib."}],"flip":"Melanoma: Breslow thickness guides prognosis and margins; ~50% BRAF V600E.","check":false},
-{"id":"mrcp1g-dermatology-4b-11","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Pellagra","stem":"Regarding pellagra:","items":[{"t":"It results from deficiency of niacin (vitamin B3).","ok":true,"why":"Niacin or its precursor tryptophan is deficient."},{"t":"Classic features are dermatitis, diarrhoea and dementia.","ok":true,"why":"The '3 Ds', with death as the fourth if untreated."},{"t":"Carcinoid syndrome may cause pellagra.","ok":true,"why":"Tryptophan is diverted to serotonin production."},{"t":"Isoniazid therapy protects against pellagra.","ok":false,"why":"Isoniazid depletes pyridoxine, which is needed for niacin synthesis from tryptophan, and can cause pellagra."},{"t":"Hartnup disease can cause a pellagra-like illness.","ok":true,"why":"Impaired neutral amino acid (tryptophan) absorption."}],"flip":"Pellagra = niacin deficiency: photosensitive dermatitis (Casal necklace), diarrhoea, dementia; carcinoid, isoniazid, Hartnup.","check":false},
-{"id":"mrcp1g-dermatology-4b-12","type":"MTF","exam":["MRCP1"],"subject":"dermatology","topic":"Lichen Planus","stem":"Regarding lichen planus:","items":[{"t":"Lesions are typically purple, polygonal, planar, pruritic papules.","ok":true,"why":"The classic 'P' description."},{"t":"Wickham striae are fine white lines on the surface of lesions.","ok":true,"why":"Lacy white striae are seen on papules and in the mouth."},{"t":"It is associated with hepatitis C infection.","ok":true,"why":"Particularly oral lichen planus."},{"t":"Lesions classically affect the extensor surfaces of the elbows and knees.","ok":false,"why":"Typically flexor wrists, forearms, shins and lower back; extensors suggest psoriasis."},{"t":"Erosive oral lichen planus carries no risk of malignant change.","ok":false,"why":"Erosive oral disease carries a small risk of squamous cell carcinoma."}],"flip":"Lichen planus: purple polygonal flexural papules, Wickham striae, Koebner, hep C link, small oral SCC risk.","check":false},
-{"id":"mrcp1g-dermatology-4b-13","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis","stem":"A 38-year-old woman started lamotrigine 2 weeks ago. She has fever, painful dusky target-like macules on the trunk with blistering, and erosions of the lips, mouth and conjunctivae. About 20% of her body surface area is detached.\n\n(a) What is the most likely diagnosis? (b) What type of immune mechanism is involved? (c) List three key steps in immediate management.","answer":"- **(a)** SJS/TEN overlap (10-30% BSA detachment); SJS is <10%, TEN >30%\n- **(b)** Type IV (delayed, cell-mediated) hypersensitivity: drug-specific cytotoxic T cells and NK cells cause keratinocyte apoptosis via granulysin/Fas-FasL; not immune-complex\n- **(c)** Stop lamotrigine immediately\n- Transfer to burns unit or ICU; fluids, warming, analgesia, nutrition, non-adherent dressings\n- Urgent ophthalmology review; mucosal care; calculate SCORTEN","points":["SJS/TEN overlap (10-30% BSA)","Type IV T-cell-mediated hypersensitivity","Stop the culprit drug immediately","Burns unit or ICU supportive care","Urgent ophthalmology review","SCORTEN for prognosis"],"check":false},
-{"id":"mrcp1g-dermatology-4b-14","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Herpes Zoster","stem":"A 74-year-old man has a 2-day history of a painful vesicular rash in the distribution of the ophthalmic division of the right trigeminal nerve. There are vesicles on the tip of his nose.\n\n(a) What is the significance of the nasal vesicles? (b) What treatment should be started? (c) Name one long-term complication.","answer":"- **(a)** Hutchinson sign: nasociliary nerve involvement predicts ocular involvement (herpes zoster ophthalmicus)\n- **(b)** Oral aciclovir 800 mg five times daily (or valaciclovir/famciclovir) for 7 days, started within 72 hours ideally; analgesia\n- Same-day ophthalmology referral\n- **(c)** Postherpetic neuralgia (also keratitis, uveitis, visual loss)","points":["Hutchinson sign predicts eye involvement","Oral antiviral (aciclovir/valaciclovir) for 7 days","Urgent same-day ophthalmology review","Postherpetic neuralgia as complication"],"check":false},
-{"id":"mrcp1g-dermatology-4b-15","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Basal Cell Carcinoma","stem":"A 70-year-old retired gardener has a slowly growing pearly nodule with rolled edges and surface telangiectasia beside his nose. It has bled occasionally.\n\n(a) What is the most likely diagnosis? (b) How does it typically spread? (c) What is the standard treatment, and when is Mohs micrographic surgery preferred?","answer":"- **(a)** Nodular basal cell carcinoma (rodent ulcer)\n- **(b)** Local invasion; metastasis is extremely rare\n- **(c)** Surgical excision with a margin (around 4 mm) is standard\n- Mohs surgery is preferred for high-risk sites (central face, nose, around eyes and ears), recurrent, ill-defined or morphoeic/infiltrative tumours, to spare tissue","points":["Nodular BCC","Pearly rolled edge with telangiectasia","Local invasion, metastasis very rare","Surgical excision standard","Mohs for high-risk facial, recurrent or morphoeic tumours"],"check":false},
-{"id":"mrcp1g-dermatology-4b-16","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Sweet’s Syndrome","stem":"A 58-year-old man has fever and abrupt-onset, tender, red-purple oedematous plaques on his face, neck and arms. Neutrophil count is 14 x 10^9/L. Two months ago he was found to have a macrocytosis.\n\n(a) What is the most likely diagnosis? (b) What would skin biopsy show? (c) What underlying condition should be sought, and what is first-line treatment?","answer":"- **(a)** Sweet's syndrome (acute febrile neutrophilic dermatosis)\n- **(b)** Dense dermal neutrophilic infiltrate without leukocytoclastic vasculitis, with papillary dermal oedema\n- **(c)** Haematological malignancy (AML or myelodysplasia given macrocytosis): blood film, bone marrow\n- Systemic corticosteroids (oral prednisolone) give rapid response","points":["Sweet's syndrome","Dermal neutrophilic infiltrate without vasculitis","Screen for haematological malignancy (AML/MDS)","Oral corticosteroids first line"],"check":false},
-{"id":"mrcp1g-dermatology-4b-17","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Dermatomyositis","stem":"A 55-year-old woman has a violaceous rash on her upper eyelids, scaly red papules over her knuckles and difficulty climbing stairs. Creatine kinase is 3200 U/L.\n\n(a) Name the two skin signs described. (b) Which autoantibody is most specific for this condition? (c) What important associated condition must be screened for?","answer":"- **(a)** Heliotrope rash (eyelids) and Gottron papules (knuckles)\n- **(b)** Anti-Mi-2 is most specific; anti-Jo-1 suggests antisynthetase syndrome with interstitial lung disease; anti-TIF1-gamma suggests malignancy\n- **(c)** Underlying malignancy (ovary, lung, breast, GI, nasopharyngeal): CT chest/abdomen/pelvis, plus CA-125 or mammography as appropriate\n- Also assess for interstitial lung disease","points":["Heliotrope rash","Gottron papules","Anti-Mi-2 most specific","Screen for occult malignancy","Consider interstitial lung disease (anti-Jo-1)"],"check":false},
-{"id":"mrcp1g-dermatology-4b-18","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Acanthosis Nigricans and Palmaris","stem":"A 62-year-old man of normal weight presents with rapidly progressive velvety hyperpigmented plaques in his axillae and neck, and thickened, ridged palms ('tripe palms'). He has lost 6 kg in weight.\n\n(a) Name the skin findings. (b) What is the most likely underlying cause? (c) Give two benign causes of the axillary lesion.","answer":"- **(a)** Acanthosis nigricans with acanthosis palmaris (tripe palms)\n- **(b)** Malignant acanthosis nigricans: underlying internal malignancy, most often gastric adenocarcinoma; needs upper GI endoscopy and cross-sectional imaging\n- **(c)** Benign causes: insulin resistance (obesity, type 2 diabetes, PCOS), Cushing syndrome, acromegaly, hypothyroidism, drugs (e.g. nicotinic acid, combined pill)","points":["Acanthosis nigricans","Tripe palms","Gastric adenocarcinoma most common malignancy","Rapid onset in a non-obese patient suggests malignancy","Insulin resistance/obesity/PCOS as benign causes"],"check":false},
-{"id":"mrcp1g-dermatology-4b-19","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Fungal Nail Infection","stem":"A 50-year-old man with type 2 diabetes has thickened, yellow, crumbly toenails with subungual debris affecting both great toes.\n\n(a) What is the most likely organism? (b) What investigation should be done before treatment? (c) What is first-line treatment and how long is it given?","answer":"- **(a)** Dermatophyte onychomycosis, most commonly Trichophyton rubrum\n- **(b)** Nail clippings and subungual scrapings for microscopy and culture to confirm before starting systemic treatment\n- **(c)** Oral terbinafine 250 mg daily for 3-6 months for toenails (6 weeks-3 months for fingernails); check LFTs\n- Itraconazole pulses are the alternative, particularly for candidal infection","points":["Trichophyton rubrum","Confirm with nail clippings for microscopy and culture","Oral terbinafine first line","3-6 months for toenails"],"check":false},
-{"id":"mrcp1g-dermatology-4b-20","type":"SAQ","exam":["MRCP1"],"subject":"dermatology","topic":"Erythroderma","stem":"A 67-year-old man with known psoriasis stopped his oral prednisolone abruptly. Over a week, over 90% of his skin has become red and scaly. He is shivering, temperature 35.4°C, pulse 112/min.\n\n(a) What is the diagnosis? (b) Give three complications. (c) Outline initial management.","answer":"- **(a)** Erythroderma (erythrodermic psoriasis), triggered by steroid withdrawal\n- **(b)** Hypothermia, high-output cardiac failure, dehydration and electrolyte imbalance, hypoalbuminaemia, secondary infection/sepsis\n- **(c)** Admit; fluid balance and U&Es, maintain warm environment, liberal emollients, monitor temperature\n- Treat infection; restart systemic therapy as directed by dermatology (e.g. ciclosporin or a biologic), avoiding further steroid withdrawal","points":["Erythroderma (>90% BSA)","Steroid withdrawal as trigger","Hypothermia, fluid loss, high-output cardiac failure, infection","Admission with fluids, warmth and emollients","Dermatology-led systemic therapy"],"check":false}
+  {
+    "id": "mrcp1g-dermatology-4b-01",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Bullous Pemphigoid",
+    "stem": "Regarding bullous pemphigoid:",
+    "items": [
+      {
+        "t": "Autoantibodies are directed against hemidesmosomal antigens BP180 and BP230.",
+        "ok": true,
+        "why": "IgG targets hemidesmosome proteins at the dermo-epidermal junction."
+      },
+      {
+        "t": "Nikolsky sign is typically positive.",
+        "ok": false,
+        "why": "Subepidermal tense blisters; Nikolsky sign is negative (positive in pemphigus)."
+      },
+      {
+        "t": "Oral mucosal involvement is present in most patients.",
+        "ok": false,
+        "why": "Mucosal involvement is uncommon (~10-20%), unlike pemphigus vulgaris."
+      },
+      {
+        "t": "Direct immunofluorescence shows linear IgG and C3 along the basement membrane zone.",
+        "ok": true,
+        "why": "Linear BMZ deposition is the diagnostic DIF pattern."
+      },
+      {
+        "t": "Potent topical corticosteroids such as clobetasol propionate are an effective first-line treatment.",
+        "ok": true,
+        "why": "Superpotent topical steroids are first line, with oral prednisolone for extensive disease."
+      }
+    ],
+    "flip": "Pemphigoid: elderly, tense subepidermal blisters, hemidesmosome, linear IgG/C3, Nikolsky negative.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-02",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Pemphigus",
+    "stem": "Regarding pemphigus vulgaris:",
+    "items": [
+      {
+        "t": "The target antigen is desmoglein 3.",
+        "ok": true,
+        "why": "Anti-desmoglein 3 (+/- desmoglein 1 with skin disease) IgG causes acantholysis."
+      },
+      {
+        "t": "Blisters are tense and rarely rupture.",
+        "ok": false,
+        "why": "Intraepidermal blisters are flaccid and rupture easily, leaving erosions."
+      },
+      {
+        "t": "Oral erosions are often the presenting feature.",
+        "ok": true,
+        "why": "Mucosal erosions frequently precede skin lesions."
+      },
+      {
+        "t": "Direct immunofluorescence shows intercellular IgG in a 'chicken-wire' pattern.",
+        "ok": true,
+        "why": "Intercellular epidermal IgG/C3 deposition is characteristic."
+      },
+      {
+        "t": "Rituximab has no role in management.",
+        "ok": false,
+        "why": "Rituximab with corticosteroids is now an established first-line option for moderate-severe disease."
+      }
+    ],
+    "flip": "Pemphigus: flaccid intraepidermal blisters, mucosa first, desmoglein 3, Nikolsky positive.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-03",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Dermatitis Herpetiformis",
+    "stem": "Regarding dermatitis herpetiformis:",
+    "items": [
+      {
+        "t": "Direct immunofluorescence shows granular IgA deposition in the dermal papillae.",
+        "ok": true,
+        "why": "Granular papillary IgA is diagnostic."
+      },
+      {
+        "t": "It is strongly associated with HLA-DQ2 and HLA-DQ8.",
+        "ok": true,
+        "why": "Shares HLA associations with coeliac disease."
+      },
+      {
+        "t": "Lesions are typically distributed over flexural surfaces such as the axillae.",
+        "ok": false,
+        "why": "Intensely itchy vesicles occur on extensor surfaces: elbows, knees, buttocks, scalp."
+      },
+      {
+        "t": "Dapsone gives rapid relief of itch.",
+        "ok": true,
+        "why": "Dapsone controls symptoms within days; check G6PD first."
+      },
+      {
+        "t": "A gluten-free diet has no effect on the skin disease.",
+        "ok": false,
+        "why": "Gluten-free diet is the mainstay and allows dapsone withdrawal over months."
+      }
+    ],
+    "flip": "DH = cutaneous coeliac: extensor vesicles, granular IgA in papillae, dapsone + gluten-free diet.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-04",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Psoriasis",
+    "stem": "Regarding psoriasis:",
+    "items": [
+      {
+        "t": "Koebner phenomenon describes new lesions developing at sites of skin trauma.",
+        "ok": true,
+        "why": "Isomorphic response seen in psoriasis, lichen planus and vitiligo."
+      },
+      {
+        "t": "Guttate psoriasis is classically preceded by streptococcal throat infection.",
+        "ok": true,
+        "why": "Group A streptococcal pharyngitis precedes guttate flares, often in young people."
+      },
+      {
+        "t": "Beta-blockers, lithium and antimalarials may exacerbate psoriasis.",
+        "ok": true,
+        "why": "Recognised drug triggers, as is withdrawal of systemic steroids."
+      },
+      {
+        "t": "Nail pitting is uncommon in patients with psoriatic arthritis.",
+        "ok": false,
+        "why": "Nail disease is very common in psoriatic arthritis and predicts joint involvement."
+      },
+      {
+        "t": "Methotrexate is safe to use in pregnancy for severe psoriasis.",
+        "ok": false,
+        "why": "Methotrexate is teratogenic and contraindicated in pregnancy."
+      }
+    ],
+    "flip": "Psoriasis triggers: strep (guttate), beta-blockers, lithium, antimalarials, steroid withdrawal.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-05",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Erythema Nodosum",
+    "stem": "Regarding erythema nodosum:",
+    "items": [
+      {
+        "t": "It is a septal panniculitis.",
+        "ok": true,
+        "why": "Inflammation of subcutaneous fat septa without vasculitis."
+      },
+      {
+        "t": "Lesions typically ulcerate and heal with scarring.",
+        "ok": false,
+        "why": "Tender shin nodules resolve without ulceration or scarring, bruise-like."
+      },
+      {
+        "t": "Sarcoidosis, streptococcal infection and inflammatory bowel disease are recognised causes.",
+        "ok": true,
+        "why": "Classic causes, along with TB, pregnancy and the combined pill."
+      },
+      {
+        "t": "Bilateral hilar lymphadenopathy with erythema nodosum and arthralgia suggests Löfgren syndrome.",
+        "ok": true,
+        "why": "Löfgren syndrome is acute sarcoidosis with a good prognosis."
+      },
+      {
+        "t": "The combined oral contraceptive pill is a recognised cause.",
+        "ok": true,
+        "why": "Oestrogen-containing drugs and pregnancy are recognised triggers."
+      }
+    ],
+    "flip": "EN: tender shin nodules, septal panniculitis, no scarring; think strep, sarcoid, IBD, TB, drugs.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-06",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Pyoderma Gangrenosum",
+    "stem": "Regarding pyoderma gangrenosum:",
+    "items": [
+      {
+        "t": "Ulcers characteristically have an undermined violaceous edge.",
+        "ok": true,
+        "why": "Rapidly enlarging painful ulcer with purple undermined border."
+      },
+      {
+        "t": "Surgical debridement is the treatment of choice.",
+        "ok": false,
+        "why": "Pathergy means surgery can worsen it; treat with corticosteroids or ciclosporin."
+      },
+      {
+        "t": "It is associated with inflammatory bowel disease and rheumatoid arthritis.",
+        "ok": true,
+        "why": "About half have an associated systemic disease, IBD most commonly."
+      },
+      {
+        "t": "It is a diagnosis of exclusion with no specific histological finding.",
+        "ok": true,
+        "why": "Histology shows a non-specific neutrophilic infiltrate; infection and vasculitis must be excluded."
+      },
+      {
+        "t": "It is associated with myeloproliferative disorders and IgA paraproteinaemia.",
+        "ok": true,
+        "why": "Haematological associations are recognised."
+      }
+    ],
+    "flip": "PG: neutrophilic dermatosis, undermined violaceous ulcer, pathergy, avoid surgery, IBD/RA/haem links.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-07",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Neurofibromatosis",
+    "stem": "Regarding neurofibromatosis:",
+    "items": [
+      {
+        "t": "NF1 is caused by a mutation on chromosome 17.",
+        "ok": true,
+        "why": "NF1 gene (neurofibromin) is on chromosome 17."
+      },
+      {
+        "t": "Lisch nodules are iris hamartomas typical of NF1.",
+        "ok": true,
+        "why": "Lisch nodules are a diagnostic criterion for NF1."
+      },
+      {
+        "t": "Bilateral vestibular schwannomas are characteristic of NF1.",
+        "ok": false,
+        "why": "Bilateral vestibular schwannomas define NF2 (chromosome 22)."
+      },
+      {
+        "t": "Both NF1 and NF2 are inherited in an autosomal recessive pattern.",
+        "ok": false,
+        "why": "Both are autosomal dominant, with many new mutations."
+      },
+      {
+        "t": "Axillary or inguinal freckling is a diagnostic criterion for NF1.",
+        "ok": true,
+        "why": "Crowe sign is one of the NF1 criteria."
+      }
+    ],
+    "flip": "NF1 = chr 17, cafe-au-lait, freckling, Lisch nodules; NF2 = chr 22, bilateral vestibular schwannomas.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-08",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Tuberous Sclerosis",
+    "stem": "Regarding tuberous sclerosis:",
+    "items": [
+      {
+        "t": "Ash-leaf macules are hypopigmented and best seen with a Wood's lamp.",
+        "ok": true,
+        "why": "Wood's light accentuates hypomelanotic macules."
+      },
+      {
+        "t": "Adenoma sebaceum (facial angiofibromas) typically appear in the first months of life.",
+        "ok": false,
+        "why": "Facial angiofibromas usually appear from around 3-5 years, increasing through childhood."
+      },
+      {
+        "t": "It is caused by mutations in TSC1 or TSC2, encoding hamartin and tuberin.",
+        "ok": true,
+        "why": "Both genes regulate the mTOR pathway."
+      },
+      {
+        "t": "Renal angiomyolipomas are a recognised feature.",
+        "ok": true,
+        "why": "Angiomyolipomas are common and can bleed."
+      },
+      {
+        "t": "mTOR inhibitors such as everolimus are used in management.",
+        "ok": true,
+        "why": "Everolimus treats SEGA and angiomyolipomas; topical sirolimus for angiofibromas."
+      }
+    ],
+    "flip": "TSC: ash-leaf, shagreen, periungual fibromas, angiofibromas; TSC1/2 -> mTOR -> everolimus.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-09",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Acne Vulgaris",
+    "stem": "Regarding acne vulgaris and its management:",
+    "items": [
+      {
+        "t": "Topical antibiotics should be used as monotherapy for mild acne.",
+        "ok": false,
+        "why": "Topical antibiotics are combined with benzoyl peroxide or a retinoid to limit resistance."
+      },
+      {
+        "t": "Isotretinoin requires enrolment in a pregnancy prevention programme for women of childbearing potential.",
+        "ok": true,
+        "why": "Isotretinoin is highly teratogenic."
+      },
+      {
+        "t": "Tetracyclines should be avoided in pregnancy and in children under 12 years.",
+        "ok": true,
+        "why": "Deposit in developing teeth and bone."
+      },
+      {
+        "t": "Isotretinoin commonly causes dry lips and skin.",
+        "ok": true,
+        "why": "Cheilitis and xerosis are the commonest side effects."
+      },
+      {
+        "t": "Topical retinoids are safe to use in pregnancy.",
+        "ok": false,
+        "why": "Topical retinoids are contraindicated in pregnancy."
+      }
+    ],
+    "flip": "Acne: never antibiotic alone; isotretinoin = pregnancy prevention, dry lips, mood monitoring.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-10",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Malignant Melanoma",
+    "stem": "Regarding malignant melanoma:",
+    "items": [
+      {
+        "t": "Breslow thickness is the most important prognostic factor in localised disease.",
+        "ok": true,
+        "why": "Tumour depth in mm best predicts survival."
+      },
+      {
+        "t": "Superficial spreading melanoma is the most common subtype in fair-skinned populations.",
+        "ok": true,
+        "why": "Accounts for around 70% of melanomas."
+      },
+      {
+        "t": "Acral lentiginous melanoma is the commonest subtype in people with darker skin.",
+        "ok": true,
+        "why": "Palms, soles and subungual sites, unrelated to UV."
+      },
+      {
+        "t": "The excision margin is determined by the patient's Fitzpatrick skin type.",
+        "ok": false,
+        "why": "Wide local excision margin is determined by Breslow thickness."
+      },
+      {
+        "t": "BRAF V600E mutations are found in around half of cutaneous melanomas.",
+        "ok": true,
+        "why": "Targetable with BRAF/MEK inhibitors such as dabrafenib plus trametinib."
+      }
+    ],
+    "flip": "Melanoma: Breslow thickness guides prognosis and margins; ~50% BRAF V600E.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-11",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Pellagra",
+    "stem": "Regarding pellagra:",
+    "items": [
+      {
+        "t": "It results from deficiency of niacin (vitamin B3).",
+        "ok": true,
+        "why": "Niacin or its precursor tryptophan is deficient."
+      },
+      {
+        "t": "Classic features are dermatitis, diarrhoea and dementia.",
+        "ok": true,
+        "why": "The '3 Ds', with death as the fourth if untreated."
+      },
+      {
+        "t": "Carcinoid syndrome may cause pellagra.",
+        "ok": true,
+        "why": "Tryptophan is diverted to serotonin production."
+      },
+      {
+        "t": "Isoniazid therapy protects against pellagra.",
+        "ok": false,
+        "why": "Isoniazid depletes pyridoxine, which is needed for niacin synthesis from tryptophan, and can cause pellagra."
+      },
+      {
+        "t": "Hartnup disease can cause a pellagra-like illness.",
+        "ok": true,
+        "why": "Impaired neutral amino acid (tryptophan) absorption."
+      }
+    ],
+    "flip": "Pellagra = niacin deficiency: photosensitive dermatitis (Casal necklace), diarrhoea, dementia; carcinoid, isoniazid, Hartnup.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-12",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Lichen Planus",
+    "stem": "Regarding lichen planus:",
+    "items": [
+      {
+        "t": "Lesions are typically purple, polygonal, planar, pruritic papules.",
+        "ok": true,
+        "why": "The classic 'P' description."
+      },
+      {
+        "t": "Wickham striae are fine white lines on the surface of lesions.",
+        "ok": true,
+        "why": "Lacy white striae are seen on papules and in the mouth."
+      },
+      {
+        "t": "It is associated with hepatitis C infection.",
+        "ok": true,
+        "why": "Particularly oral lichen planus."
+      },
+      {
+        "t": "Lesions classically affect the extensor surfaces of the elbows and knees.",
+        "ok": false,
+        "why": "Typically flexor wrists, forearms, shins and lower back; extensors suggest psoriasis."
+      },
+      {
+        "t": "Erosive oral lichen planus carries no risk of malignant change.",
+        "ok": false,
+        "why": "Erosive oral disease carries a small risk of squamous cell carcinoma."
+      }
+    ],
+    "flip": "Lichen planus: purple polygonal flexural papules, Wickham striae, Koebner, hep C link, small oral SCC risk.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-13",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis",
+    "stem": "A 38-year-old woman started lamotrigine 2 weeks ago. She has fever, painful dusky target-like macules on the trunk with blistering, and erosions of the lips, mouth and conjunctivae. About 20% of her body surface area is detached.\n\n(a) What is the most likely diagnosis? (b) What type of immune mechanism is involved? (c) List three key steps in immediate management.",
+    "answer": "- **(a)** SJS/TEN overlap (10-30% BSA detachment); SJS is <10%, TEN >30%\n- **(b)** Type IV (delayed, cell-mediated) hypersensitivity: drug-specific cytotoxic T cells and NK cells cause keratinocyte apoptosis via granulysin/Fas-FasL; not immune-complex\n- **(c)** Stop lamotrigine immediately\n- Transfer to burns unit or ICU; fluids, warming, analgesia, nutrition, non-adherent dressings\n- Urgent ophthalmology review; mucosal care; calculate SCORTEN",
+    "points": [
+      "SJS/TEN overlap (10-30% BSA)",
+      "Type IV T-cell-mediated hypersensitivity",
+      "Stop the culprit drug immediately",
+      "Burns unit or ICU supportive care",
+      "Urgent ophthalmology review",
+      "SCORTEN for prognosis"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-14",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Herpes Zoster",
+    "stem": "A 74-year-old man has a 2-day history of a painful vesicular rash in the distribution of the ophthalmic division of the right trigeminal nerve. There are vesicles on the tip of his nose.\n\n(a) What is the significance of the nasal vesicles? (b) What treatment should be started? (c) Name one long-term complication.",
+    "answer": "- **(a)** Hutchinson sign: nasociliary nerve involvement predicts ocular involvement (herpes zoster ophthalmicus)\n- **(b)** Oral aciclovir 800 mg five times daily (or valaciclovir/famciclovir) for 7 days, started within 72 hours ideally; analgesia\n- Same-day ophthalmology referral\n- **(c)** Postherpetic neuralgia (also keratitis, uveitis, visual loss)",
+    "points": [
+      "Hutchinson sign predicts eye involvement",
+      "Oral antiviral (aciclovir/valaciclovir) for 7 days",
+      "Urgent same-day ophthalmology review",
+      "Postherpetic neuralgia as complication"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-15",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Basal Cell Carcinoma",
+    "stem": "A 70-year-old retired gardener has a slowly growing pearly nodule with rolled edges and surface telangiectasia beside his nose. It has bled occasionally.\n\n(a) What is the most likely diagnosis? (b) How does it typically spread? (c) What is the standard treatment, and when is Mohs micrographic surgery preferred?",
+    "answer": "- **(a)** Nodular basal cell carcinoma (rodent ulcer)\n- **(b)** Local invasion; metastasis is extremely rare\n- **(c)** Surgical excision with a margin (around 4 mm) is standard\n- Mohs surgery is preferred for high-risk sites (central face, nose, around eyes and ears), recurrent, ill-defined or morphoeic/infiltrative tumours, to spare tissue",
+    "points": [
+      "Nodular BCC",
+      "Pearly rolled edge with telangiectasia",
+      "Local invasion, metastasis very rare",
+      "Surgical excision standard",
+      "Mohs for high-risk facial, recurrent or morphoeic tumours"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-16",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Sweet’s Syndrome",
+    "stem": "A 58-year-old man has fever and abrupt-onset, tender, red-purple oedematous plaques on his face, neck and arms. Neutrophil count is 14 x 10^9/L. Two months ago he was found to have a macrocytosis.\n\n(a) What is the most likely diagnosis? (b) What would skin biopsy show? (c) What underlying condition should be sought, and what is first-line treatment?",
+    "answer": "- **(a)** Sweet's syndrome (acute febrile neutrophilic dermatosis)\n- **(b)** Dense dermal neutrophilic infiltrate without leukocytoclastic vasculitis, with papillary dermal oedema\n- **(c)** Haematological malignancy (AML or myelodysplasia given macrocytosis): blood film, bone marrow\n- Systemic corticosteroids (oral prednisolone) give rapid response",
+    "points": [
+      "Sweet's syndrome",
+      "Dermal neutrophilic infiltrate without vasculitis",
+      "Screen for haematological malignancy (AML/MDS)",
+      "Oral corticosteroids first line"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-17",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Dermatomyositis",
+    "stem": "A 55-year-old woman has a violaceous rash on her upper eyelids, scaly red papules over her knuckles and difficulty climbing stairs. Creatine kinase is 3200 U/L.\n\n(a) Name the two skin signs described. (b) Which autoantibody is most specific for this condition? (c) What important associated condition must be screened for?",
+    "answer": "- **(a)** Heliotrope rash (eyelids) and Gottron papules (knuckles)\n- **(b)** Anti-Mi-2 is most specific; anti-Jo-1 suggests antisynthetase syndrome with interstitial lung disease; anti-TIF1-gamma suggests malignancy\n- **(c)** Underlying malignancy (ovary, lung, breast, GI, nasopharyngeal): CT chest/abdomen/pelvis, plus CA-125 or mammography as appropriate\n- Also assess for interstitial lung disease",
+    "points": [
+      "Heliotrope rash",
+      "Gottron papules",
+      "Anti-Mi-2 most specific",
+      "Screen for occult malignancy",
+      "Consider interstitial lung disease (anti-Jo-1)"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-18",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Acanthosis Nigricans and Palmaris",
+    "stem": "A 62-year-old man of normal weight presents with rapidly progressive velvety hyperpigmented plaques in his axillae and neck, and thickened, ridged palms ('tripe palms'). He has lost 6 kg in weight.\n\n(a) Name the skin findings. (b) What is the most likely underlying cause? (c) Give two benign causes of the axillary lesion.",
+    "answer": "- **(a)** Acanthosis nigricans with acanthosis palmaris (tripe palms)\n- **(b)** Malignant acanthosis nigricans: underlying internal malignancy, most often gastric adenocarcinoma; needs upper GI endoscopy and cross-sectional imaging\n- **(c)** Benign causes: insulin resistance (obesity, type 2 diabetes, PCOS), Cushing syndrome, acromegaly, hypothyroidism, drugs (e.g. nicotinic acid, combined pill)",
+    "points": [
+      "Acanthosis nigricans",
+      "Tripe palms",
+      "Gastric adenocarcinoma most common malignancy",
+      "Rapid onset in a non-obese patient suggests malignancy",
+      "Insulin resistance/obesity/PCOS as benign causes"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-19",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Fungal Nail Infection",
+    "stem": "A 50-year-old man with type 2 diabetes has thickened, yellow, crumbly toenails with subungual debris affecting both great toes.\n\n(a) What is the most likely organism? (b) What investigation should be done before treatment? (c) What is first-line treatment and how long is it given?",
+    "answer": "- **(a)** Dermatophyte onychomycosis, most commonly Trichophyton rubrum\n- **(b)** Nail clippings and subungual scrapings for microscopy and culture to confirm before starting systemic treatment\n- **(c)** Oral terbinafine 250 mg daily for 3-6 months for toenails (6 weeks-3 months for fingernails); check LFTs\n- Itraconazole pulses are the alternative, particularly for candidal infection",
+    "points": [
+      "Trichophyton rubrum",
+      "Confirm with nail clippings for microscopy and culture",
+      "Oral terbinafine first line",
+      "3-6 months for toenails"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-dermatology-4b-20",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "dermatology",
+    "topic": "Erythroderma",
+    "stem": "A 67-year-old man with known psoriasis stopped his oral prednisolone abruptly. Over a week, over 90% of his skin has become red and scaly. He is shivering, temperature 35.4°C, pulse 112/min.\n\n(a) What is the diagnosis? (b) Give three complications. (c) Outline initial management.",
+    "answer": "- **(a)** Erythroderma (erythrodermic psoriasis), triggered by steroid withdrawal\n- **(b)** Hypothermia, high-output cardiac failure, dehydration and electrolyte imbalance, hypoalbuminaemia, secondary infection/sepsis\n- **(c)** Admit; fluid balance and U&Es, maintain warm environment, liberal emollients, monitor temperature\n- Treat infection; restart systemic therapy as directed by dermatology (e.g. ciclosporin or a biologic), avoiding further steroid withdrawal",
+    "points": [
+      "Erythroderma (>90% BSA)",
+      "Steroid withdrawal as trigger",
+      "Hypothermia, fluid loss, high-output cardiac failure, infection",
+      "Admission with fluids, warmth and emollients",
+      "Dermatology-led systemic therapy"
+    ],
+    "check": false
+  }
 ]

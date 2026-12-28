@@ -545,7 +545,7 @@
    }
   ],
   "flip": "CKD anaemia: correct iron (ferritin >100, TSAT >20%) before ESA.",
-  "check": false
+  "check": true
  },
  {
   "id": "mrcp1g-haematology-4a-15",

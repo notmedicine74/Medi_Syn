@@ -360,7 +360,7 @@
    }
   ],
   "flip": "Osteomyelitis: flucloxacillin ~6 weeks; vancomycin if MRSA; debride dead bone.",
-  "check": false
+  "check": true
  },
  {
   "id": "mrcp1g-rheumatology-4b-13",

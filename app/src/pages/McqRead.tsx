@@ -119,13 +119,13 @@ function List({ sec, items, group }: { sec: typeof SECS[0]; items: M[]; group: s
         {view === 'read' && <button className="btn sm" onClick={() => setShow(!show)}>{show ? 'Hide answers' : 'Show answers'}</button>}
       </div>
       <div className="seg4" role="group" aria-label="Study mode">
-        {([['read', 'Read'], ['tf', 'True/False'], ['written', 'Written']] as const).map(([v, l]) =>
+        {([['read', 'Read'], ['tf', 'True/False'], ['written', 'Written']] as const).filter(([v]) => v !== 'written' || cnt('written') > 0).map(([v, l]) =>
           <button key={v} aria-pressed={view === v} className={view === v ? 'on' : ''} onClick={() => { setView(v); setOpen({}); setPk({}) }}>{l} {cnt(v)}</button>)}
         <Link to={`/practice/mcq?exam=${EXAM[sec.id] || 'FINAL'}&sys=${encodeURIComponent(group!)}`}>Quiz</Link>
       </div>
-      <div className="chips">
+      {items.some(m => (group === 'other' ? !m.system : m.system === group) && m.du && m.du.length) && <div className="chips">
         <button className={`chip ${du ? 'on' : ''}`} onClick={() => setDu(!du)}>Asked in DU</button>
-      </div>
+      </div>}
       {list.length ? <p className="muted">{list.length} {view === 'read' ? 'MCQs' : view === 'tf' ? 'true/false questions' : 'written questions'}</p>
         : <p className="mode-empty muted">{view === 'read' ? 'No single-best-answer questions here yet.' : view === 'tf' ? 'No true/false questions here yet.' : 'No written questions here yet.'}</p>}
       <InkLayer page={'mcq:' + sec.id + ':' + group}>

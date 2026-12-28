@@ -25,7 +25,7 @@ def subject(item, stem):
     return s.replace('-', ' ').title()
 
 def valid(m):
-    if not isinstance(m, dict) or m.get('type') not in ('SBA', 'MTF', 'SAQ'): return False
+    if not isinstance(m, dict) or m.get('type') not in ('SBA', 'MTF'): return False
     if not isinstance(m.get('stem'), str) or not m['stem'].strip(): return False
     if 'img' in m and not isinstance(m['img'], str): return False
     if m['type'] == 'SAQ':

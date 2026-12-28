@@ -1441,8 +1441,7 @@
    "MRCP1"
   ],
   "subject": "cardiology",
-  "stem": "A 16-year-old girl has syncope while swimming. Her ECG complex is shown: a broad-based T wave with QTc above 480 ms. Which ion channel is most likely affected?",
-  "img": "./packs/notes/pashtaste1/img/cardiology/image19.webp",
+  "stem": "A 16-year-old girl has syncope while swimming. Her ECG shows a broad-based T wave with QTc above 480 ms. Which ion channel is most likely affected?",
   "opts": [
    {
     "t": "KCNQ1 (slow delayed rectifier potassium current, IKs)",
@@ -1524,7 +1523,7 @@
    "MRCP1"
   ],
   "subject": "cardiology",
-  "stem": "A 42-year-old woman has dyspnoea, weight loss and fever. Raised ESR. Auscultation reveals a mid-diastolic 'tumour plop'. Echo shows a pedunculated mass attached to the interatrial septum at the fossa ovalis, prolapsing through the mitral valve in diastole. What is the most appropriate management?",
+  "stem": "A 42-year-old woman has dyspnoea, weight loss and fever. Raised ESR. Auscultation reveals a early diastolic 'tumour plop'. Echo shows a pedunculated mass attached to the interatrial septum at the fossa ovalis, prolapsing through the mitral valve in diastole. What is the most appropriate management?",
   "opts": [
    {
     "t": "Surgical excision",
@@ -2128,178 +2127,6 @@
    }
   ],
   "flip": "HFrEF prognostic drugs: ACEi/ARNI, beta-blocker, MRA, SGLT2i; diuretics are symptomatic only.",
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 58-year-old man presents with 1 hour of central crushing chest pain. ECG shows 3 mm ST elevation in V1–V4. The nearest primary PCI centre can achieve reperfusion within 90 minutes.\n(a) Which coronary artery is most likely occluded?\n(b) What is the preferred reperfusion strategy and the time limit that governs it?\n(c) List the immediate antiplatelet therapy.",
-  "answer": "- (a) Left anterior descending artery (anterior STEMI)\n- (b) Primary PCI, because it can be delivered within 120 minutes of the time fibrinolysis could have been given (presentation within 12 h of onset)\n- (c) Aspirin 300 mg loading dose plus a second antiplatelet (e.g. prasugrel or ticagrelor) per local protocol",
-  "points": [
-   "LAD territory",
-   "Primary PCI preferred",
-   "Within 120 min of when fibrinolysis could be given / within 12 h of onset",
-   "Aspirin 300 mg",
-   "Dual antiplatelet therapy (P2Y12 inhibitor)"
-  ],
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 34-year-old man with Marfan syndrome has an early diastolic murmur at the left sternal edge, a collapsing pulse and a BP of 160/40 mmHg.\n(a) What is the diagnosis?\n(b) Name two eponymous peripheral signs.\n(c) Give two indications for surgery.",
-  "answer": "- (a) Aortic regurgitation (aortic root dilatation in Marfan)\n- (b) Any two: Corrigan's sign (visible carotid pulsation), de Musset's sign (head nodding), Quincke's sign (nail bed pulsation), Traube's sign (pistol-shot femorals), Duroziez's sign\n- (c) Symptomatic severe AR; asymptomatic severe AR with LVEF ≤50% or LV end-systolic dilatation; aortic root dilatation (e.g. ≥50 mm in Marfan)",
-  "points": [
-   "Aortic regurgitation",
-   "Wide pulse pressure/collapsing pulse",
-   "Two eponymous signs",
-   "Symptoms with severe AR",
-   "LV dysfunction or dilatation",
-   "Aortic root dilatation"
-  ],
-  "check": true,
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "An 82-year-old woman on digoxin and furosemide presents with nausea, confusion and yellow vision. Potassium is 2.9 mmol/L; ECG shows frequent ventricular ectopics.\n(a) What is the likely diagnosis and the key precipitating factor?\n(b) Outline management.",
-  "answer": "- (a) Digoxin toxicity precipitated by diuretic-induced hypokalaemia (also consider renal impairment)\n- (b) Stop digoxin; check digoxin level (≥6 h post-dose), U&E, Mg2+\n- Correct potassium (and magnesium) cautiously with ECG monitoring\n- Digoxin-specific antibody fragments (DigiFab) for life-threatening arrhythmia, haemodynamic compromise or severe hyperkalaemia\n- Avoid DC cardioversion if possible",
-  "points": [
-   "Digoxin toxicity",
-   "Hypokalaemia from loop diuretic",
-   "Stop digoxin and measure level",
-   "Correct K+/Mg2+ with monitoring",
-   "Digoxin-specific antibody fragments for severe toxicity"
-  ],
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 45-year-old woman with metastatic breast cancer is breathless and hypotensive (BP 82/60 mmHg). JVP is raised and heart sounds are muffled. Systolic BP falls by 18 mmHg on inspiration.\n(a) What is the diagnosis?\n(b) Name the triad and the sign described.\n(c) What is the definitive emergency treatment?",
-  "answer": "- (a) Cardiac tamponade (malignant pericardial effusion)\n- (b) Beck's triad: hypotension, raised JVP, muffled heart sounds; pulsus paradoxus (>10 mmHg inspiratory fall in systolic BP)\n- (c) Urgent echo-guided pericardiocentesis; avoid diuretics/vasodilators",
-  "points": [
-   "Cardiac tamponade",
-   "Beck's triad components",
-   "Pulsus paradoxus",
-   "Pericardiocentesis",
-   "Avoid diuretics"
-  ],
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 19-year-old footballer collapses during a match and is resuscitated. ECG shows LVH with deep T-wave inversion; his father died suddenly aged 40.\n(a) What is the most likely diagnosis?\n(b) Give two investigations to confirm it.\n(c) Give two markers of high sudden death risk.",
-  "answer": "- (a) Hypertrophic cardiomyopathy\n- (b) Echocardiography (asymmetric septal hypertrophy, SAM of mitral valve, LVOT gradient); cardiac MRI; genetic testing; Holter monitoring\n- (c) Any two: family history of sudden death, unexplained syncope, septal thickness ≥30 mm, NSVT on Holter, abnormal BP response to exercise, LVOT gradient ≥30 mmHg",
-  "points": [
-   "HCM",
-   "Echocardiography",
-   "Cardiac MRI/genetic testing",
-   "Family history of sudden death",
-   "Syncope/NSVT/wall ≥30 mm",
-   "ICD consideration"
-  ],
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 72-year-old woman with hypertension and type 2 diabetes is found to have AF. She has no history of stroke or heart failure.\n(a) Calculate her CHA2DS2-VASc score.\n(b) What stroke-prevention therapy should be offered?\n(c) Name a bleeding-risk tool.",
-  "answer": "- (a) 4: age 65–74 (1), female (1), hypertension (1), diabetes (1)\n- (b) Offer anticoagulation, preferably a DOAC (e.g. apixaban); aspirin is not recommended\n- (c) ORBIT (NICE 2021 preferred) or HAS-BLED",
-  "points": [
-   "Score 4",
-   "Correct components",
-   "Offer anticoagulation",
-   "DOAC preferred",
-   "Not aspirin",
-   "ORBIT/HAS-BLED"
-  ],
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 64-year-old hypertensive man has sudden tearing chest pain radiating to the back. BP is 180/100 mmHg in the right arm and 140/80 mmHg in the left arm; there is a new early diastolic murmur.\n(a) What is the diagnosis and the investigation of choice?\n(b) CT shows involvement of the ascending aorta. What is the classification and management?",
-  "answer": "- (a) Acute aortic dissection; CT aortic angiography (TOE if unstable)\n- (b) Stanford type A: emergency cardiothoracic surgery\n- IV beta-blocker (e.g. labetalol) to target systolic BP 100–120 mmHg and HR <60 while awaiting surgery; analgesia\n- Early diastolic murmur suggests aortic regurgitation from root involvement",
-  "points": [
-   "Aortic dissection",
-   "CT angiography",
-   "Stanford type A",
-   "Emergency surgery",
-   "IV beta-blockade/BP control"
-  ],
-  "system": "Cardiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cardiology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cardiology",
-  "stem": "A 76-year-old man presents with dizziness. HR 34 bpm, BP 84/50 mmHg. ECG shows P waves with no relationship to broad QRS complexes.\n(a) What is the rhythm?\n(b) Outline immediate management.\n(c) What is the definitive treatment?",
-  "answer": "- (a) Complete (third-degree) heart block with a ventricular escape rhythm\n- (b) ABCDE, IV access, monitoring; atropine 500 micrograms IV, repeated up to 3 mg; if ineffective, isoprenaline or adrenaline infusion, or transcutaneous pacing\n- (c) Transvenous then permanent pacemaker (dual-chamber)",
-  "points": [
-   "Complete heart block",
-   "Adverse features (shock)",
-   "Atropine 500 micrograms up to 3 mg",
-   "Isoprenaline/adrenaline or transcutaneous pacing",
-   "Permanent pacemaker"
-  ],
   "system": "Cardiology",
   "tags": [
    "Initially Generated"
@@ -4807,27 +4634,6 @@
   ]
  },
  {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-05",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 24-year-old woman has recurrent episodes of non-pruritic facial and lip swelling without urticaria, plus attacks of abdominal pain. Her father had similar episodes. (a) What is the most likely diagnosis? (b) Which complement tests support it? (c) Name two acute treatments.",
-  "answer": "- (a) Hereditary angioedema (C1 esterase inhibitor deficiency), autosomal dominant, bradykinin-mediated\n- (b) Low C4 (screening, especially during attacks); low C1-INH level or function; C1q normal (low in acquired form)\n- (c) Plasma-derived/recombinant C1-INH concentrate or icatibant (bradykinin B2 antagonist); secure airway\n- Antihistamines, steroids and adrenaline are usually ineffective",
-  "points": [
-   "Hereditary angioedema / C1-INH deficiency",
-   "Low C4",
-   "Low C1-INH level or function",
-   "C1-INH concentrate or icatibant",
-   "Bradykinin-mediated so antihistamines/steroids ineffective"
-  ],
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-06",
   "type": "MTF",
   "exam": [
@@ -4904,69 +4710,6 @@
    }
   ],
   "flip": "Diffuse type = signet ring + CDH1; Virchow node = left supraclavicular.",
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-08",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 45-year-old non-diabetic nurse is found confused with capillary glucose 1.9 mmol/L. Bloods taken during hypoglycaemia show high insulin, low C-peptide. (a) What is the most likely cause? (b) What results would you expect with an insulinoma instead? (c) What is the significance of C-peptide?",
-  "answer": "- (a) Exogenous insulin administration (factitious/surreptitious)\n- (b) Insulinoma: high insulin, high C-peptide, high proinsulin, negative sulfonylurea screen\n- (c) C-peptide is cleaved from proinsulin in equimolar amounts with endogenous insulin; it is absent from pharmaceutical insulin, so it distinguishes endogenous from exogenous hyperinsulinism\n- Sulfonylurea misuse also gives high insulin and high C-peptide, so a drug screen is needed",
-  "points": [
-   "Exogenous insulin",
-   "Insulinoma: high insulin and high C-peptide",
-   "C-peptide released with endogenous insulin from proinsulin",
-   "Exogenous insulin lacks C-peptide",
-   "Sulfonylurea screen to exclude secretagogues"
-  ],
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-09",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 9-month-old child has leukocoria in one eye and is diagnosed with retinoblastoma; the child's mother had bilateral retinoblastoma. (a) Which gene is involved and what is its normal function? (b) Explain the 'two-hit' hypothesis in this context. (c) Which second malignancy is classically associated?",
-  "answer": "- (a) RB1 (chromosome 13q14), a tumour suppressor; hypophosphorylated Rb binds E2F and blocks G1-to-S transition\n- (b) Knudson: both alleles must be inactivated; hereditary cases inherit one germline mutation so a single somatic hit suffices, giving early, bilateral/multifocal tumours\n- (c) Osteosarcoma (also soft tissue sarcomas)",
-  "points": [
-   "RB1 tumour suppressor on 13q14",
-   "Rb binds E2F to block G1/S",
-   "Two-hit hypothesis: both alleles inactivated",
-   "Germline carriers need only one somatic hit, so early/bilateral",
-   "Osteosarcoma"
-  ],
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-10",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A patient with stable angina is started on isosorbide mononitrate. (a) Describe its intracellular mechanism of action. (b) Why does tolerance develop and how is it minimised? (c) Which drug class must be avoided with it and why?",
-  "answer": "- (a) Releases nitric oxide, which activates soluble guanylyl cyclase, raising cGMP, activating protein kinase G and lowering intracellular calcium, causing venodilation (reduced preload)\n- (b) Tolerance from continuous exposure (thiol depletion, neurohormonal counter-regulation); use asymmetric dosing to allow a nitrate-free interval\n- (c) PDE5 inhibitors (e.g. sildenafil): block cGMP breakdown, causing profound hypotension",
-  "points": [
-   "NO activates soluble guanylyl cyclase",
-   "Raised cGMP, reduced intracellular calcium, smooth muscle relaxation",
-   "Predominant venodilation reduces preload",
-   "Nitrate-free interval / asymmetric dosing prevents tolerance",
-   "Avoid PDE5 inhibitors: severe hypotension"
-  ],
   "system": "Cell-Molecular and Membrane Biology",
   "tags": [
    "Initially Generated"
@@ -5055,70 +4798,6 @@
   ]
  },
  {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 30-year-old man has colorectal cancer; his father and aunt had colorectal and endometrial cancer in their 40s. (a) What is the likely syndrome? (b) What is the molecular defect and how is it detected in the tumour? (c) Give one surveillance measure for relatives who carry the mutation.",
-  "answer": "- (a) Lynch syndrome (hereditary non-polyposis colorectal cancer), autosomal dominant\n- (b) Germline mismatch repair gene mutation (MLH1, MSH2, MSH6, PMS2); tumour shows microsatellite instability and loss of MMR protein on immunohistochemistry\n- (c) Regular colonoscopy (e.g. every 2 years from age 25 for MLH1/MSH2); aspirin chemoprevention may be offered",
-  "points": [
-   "Lynch syndrome",
-   "Mismatch repair gene mutation",
-   "Microsatellite instability",
-   "Immunohistochemistry for MMR proteins",
-   "Regular colonoscopy surveillance"
-  ],
-  "check": true,
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 72-year-old woman has an 18-month history of progressive forgetfulness of recent events, getting lost in familiar places and word-finding difficulty. (a) What is the most likely diagnosis? (b) Name the two hallmark histopathological lesions. (c) What first-line drug treatment is recommended for mild-to-moderate disease?",
-  "answer": "- (a) Alzheimer's disease\n- (b) Extracellular amyloid-beta plaques; intracellular neurofibrillary tangles of hyperphosphorylated tau\n- (c) Acetylcholinesterase inhibitor (donepezil, galantamine or rivastigmine); memantine for moderate-severe disease or if AChEI not tolerated",
-  "points": [
-   "Alzheimer's disease",
-   "Amyloid-beta plaques",
-   "Neurofibrillary tangles of tau",
-   "Acetylcholinesterase inhibitor first line",
-   "Memantine for moderate/severe or AChEI intolerance"
-  ],
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 68-year-old man has 3 months of dyspepsia, early satiety and 8 kg weight loss. Haemoglobin is 92 g/L with microcytosis. (a) What is the investigation of choice? (b) Name two risk factors for this condition. (c) How is local staging best performed?",
-  "answer": "- (a) Urgent upper GI endoscopy with biopsies\n- (b) H. pylori infection; smoking; pernicious anaemia/atrophic gastritis; high-salt/smoked foods; family history or CDH1 mutation; blood group A\n- (c) Endoscopic ultrasound for T/N stage; CT chest/abdomen/pelvis (and staging laparoscopy) for distant spread",
-  "points": [
-   "Urgent upper GI endoscopy and biopsy",
-   "H. pylori as risk factor",
-   "Other risk factor (smoking, atrophic gastritis, diet, CDH1)",
-   "Endoscopic ultrasound for local staging",
-   "CT for distant staging"
-  ],
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-16",
   "type": "MTF",
   "exam": [
@@ -5195,27 +4874,6 @@
    }
   ],
   "flip": "Sickle = Glu6Val; Pol II makes mRNA; CAG repeats show anticipation.",
-  "system": "Cell-Molecular and Membrane Biology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-cell-molecular-and-membrane-biology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "cell-molecular-and-membrane-biology",
-  "stem": "A 19-year-old man has bilateral visual loss over weeks; his maternal uncle had the same. (a) What is the likely diagnosis? (b) Explain the inheritance pattern. (c) What is heteroplasmy?",
-  "answer": "- (a) Leber hereditary optic neuropathy (mitochondrial disorder)\n- (b) Mitochondrial (maternal) inheritance: transmitted by mothers to all children; affected men do not pass it on\n- (c) Heteroplasmy: a mixture of mutant and normal mtDNA within cells, so severity varies with the proportion of mutant mtDNA",
-  "points": [
-   "Leber hereditary optic neuropathy",
-   "Mitochondrial DNA disorder",
-   "Maternal transmission only",
-   "Affected males do not transmit",
-   "Heteroplasmy explains variable expression"
-  ],
   "system": "Cell-Molecular and Membrane Biology",
   "tags": [
    "Initially Generated"
@@ -8174,169 +7832,6 @@
   ]
  },
  {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 68-year-old woman presents with confusion, constipation and polyuria. Corrected calcium is 3.4 mmol/L and PTH is suppressed. (a) Give two likely causes. (b) Outline initial management.",
-  "answer": "- (a) Malignancy (bone metastases, PTHrP-secreting tumour, myeloma); others: sarcoidosis, vitamin D excess\n- (b) IV 0.9% sodium chloride rehydration (3–4 L/24 h as tolerated)\n- Then IV bisphosphonate (e.g. zoledronate or pamidronate) after rehydration\n- Stop thiazides/calcium/vitamin D; investigate cause (myeloma screen, CT)",
-  "points": [
-   "Malignancy as leading cause with suppressed PTH",
-   "IV 0.9% sodium chloride first",
-   "IV bisphosphonate after rehydration",
-   "Stop contributing drugs and investigate cause"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 24-year-old woman with anorexia nervosa (BMI 13 kg/m²) is admitted for nasogastric feeding. (a) Which electrolyte is most characteristically affected after feeding starts? (b) Give two measures to reduce risk.",
-  "answer": "- (a) Phosphate (hypophosphataemia); also low potassium and magnesium\n- (b) Start feeding slowly (max 5–10 kcal/kg/day, increase gradually)\n- Give thiamine and vitamin B supplements before and during feeding\n- Monitor and replace phosphate, potassium and magnesium daily",
-  "points": [
-   "Hypophosphataemia",
-   "Low starting rate (5–10 kcal/kg/day)",
-   "Thiamine before feeding",
-   "Daily monitoring and replacement of electrolytes"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 25-year-old woman develops severe abdominal pain, hyponatraemia and proximal weakness after starting the combined oral contraceptive. Abdominal examination is unremarkable. (a) What is the likely diagnosis? (b) What test confirms it? (c) Name a specific treatment.",
-  "answer": "- (a) Acute intermittent porphyria\n- (b) Raised urinary porphobilinogen (urine may darken on standing)\n- (c) IV haem arginate; also IV glucose, analgesia (opioids safe), stop precipitating drugs",
-  "points": [
-   "AIP diagnosis",
-   "Urinary PBG raised",
-   "Haem arginate",
-   "Stop precipitant (e.g. oestrogen)"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 40-year-old woman has weight gain, proximal myopathy, purple striae and hypertension. (a) Name two first-line screening tests. (b) How would you distinguish pituitary from ectopic ACTH-dependent disease?",
-  "answer": "- (a) Overnight 1 mg dexamethasone suppression test; 24-hour urinary free cortisol; late-night salivary cortisol\n- (b) Measure ACTH (raised in ACTH-dependent disease)\n- High-dose dexamethasone suppression: pituitary usually suppresses, ectopic does not\n- Pituitary MRI; inferior petrosal sinus sampling if equivocal",
-  "points": [
-   "Overnight dexamethasone suppression test",
-   "24-h urinary free cortisol or late-night salivary cortisol",
-   "ACTH level",
-   "High-dose dexamethasone test or IPSS"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 62-year-old man with CKD stage 4 has calcium 2.05 mmol/L, phosphate 2.1 mmol/L and PTH markedly raised. (a) What is the diagnosis? (b) Outline the mechanism. (c) Give two treatments.",
-  "answer": "- (a) Secondary hyperparathyroidism (CKD-mineral bone disorder)\n- (b) Reduced phosphate excretion and reduced renal 1-alpha-hydroxylation of vitamin D lead to hypocalcaemia, which drives PTH secretion\n- (c) Dietary phosphate restriction and phosphate binders (e.g. sevelamer, calcium acetate)\n- Active vitamin D (alfacalcidol); cinacalcet or parathyroidectomy if refractory",
-  "points": [
-   "Secondary hyperparathyroidism",
-   "Phosphate retention",
-   "Reduced 1-alpha-hydroxylation",
-   "Phosphate binders/diet",
-   "Alfacalcidol or calcitriol"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 75-year-old man on a thiazide has sodium 118 mmol/L and is drowsy but not seizing. (a) Give two causes of hypovolaemic hyponatraemia. (b) What is the main risk of correcting too quickly and what is the safe limit?",
-  "answer": "- (a) Diuretics (thiazides), vomiting/diarrhoea, Addison disease, salt-wasting nephropathy\n- (b) Osmotic demyelination syndrome (central pontine myelinolysis)\n- Limit correction to no more than 10 mmol/L in 24 hours (8 mmol/L if high risk)",
-  "points": [
-   "Thiazides as cause",
-   "GI losses or Addison disease",
-   "Osmotic demyelination",
-   "Limit about 10 mmol/L per 24 h"
-  ],
-  "check": true,
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 70-year-old woman sustains a wrist fracture after falling from standing height. (a) What investigation confirms osteoporosis and what result defines it? (b) Give first-line treatment and one key counselling point.",
-  "answer": "- (a) DEXA scan: T-score of -2.5 or lower at hip or spine\n- (b) Oral bisphosphonate (alendronic acid weekly) with calcium and vitamin D if deficient\n- Take on an empty stomach with a full glass of water, stay upright for 30 minutes",
-  "points": [
-   "DEXA scan",
-   "T-score -2.5 or below",
-   "Alendronic acid first line",
-   "Calcium and vitamin D",
-   "Correct bisphosphonate administration"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "stem": "A 30-year-old man has mild unconjugated hyperbilirubinaemia noticed during a viral illness. LFTs are otherwise normal and there is no haemolysis. (a) What is the likely diagnosis? (b) What is the enzyme defect? (c) What management is needed?",
-  "answer": "- (a) Gilbert syndrome\n- (b) Reduced UDP-glucuronosyltransferase (UGT1A1) activity\n- (c) Reassurance only; benign condition with no treatment needed; bilirubin rises with fasting or illness",
-  "points": [
-   "Gilbert syndrome",
-   "UGT1A1 reduced activity",
-   "Unconjugated hyperbilirubinaemia with normal LFTs and no haemolysis",
-   "Reassurance"
-  ],
-  "system": "Clinical Biochemistry and Metabolism",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-clinical-biochemistry-and-metabolism-01",
   "type": "SBA",
   "exam": [
@@ -10028,7 +9523,7 @@
   "stem": "A 41-year-old man takes an overdose of dosulepin. Two hours after arrival he has a generalised tonic-clonic seizure lasting 4 minutes. ECG shows QRS duration 130 ms. Arterial pH is 7.38.\n\nWhich of the following ECG findings is the best predictor of seizures and ventricular arrhythmia in tricyclic overdose?",
   "opts": [
    {
-    "t": "QRS duration greater than 100 ms",
+    "t": "Prolonged QRS duration",
     "ok": true,
     "why": "QRS >100 ms predicts seizures and >160 ms predicts ventricular arrhythmias in TCA overdose."
    },
@@ -10669,7 +10164,6 @@
    }
   ],
   "flip": "Venlafaxine overdose: seizures, serotonin toxicity, QRS and QT prolongation; supportive care, bicarbonate for wide QRS.",
-  "check": true,
   "system": "Clinical Pharmacology and Therapeutics",
   "tags": [
    "Initially Generated"
@@ -10711,7 +10205,6 @@
    }
   ],
   "flip": "CO poisoning: SpO2 falsely normal; measure COHb; high-flow oxygen, consider hyperbaric if neurological/cardiac features or pregnancy.",
-  "check": true,
   "system": "Clinical Pharmacology and Therapeutics",
   "tags": [
    "Initially Generated"
@@ -11137,7 +10630,7 @@
   "stem": "Regarding the anion gap:",
   "items": [
    {
-    "t": "It is calculated as (Na+ + K+) − (Cl− + HCO3−).",
+    "t": "It may be calculated as (Na+ + K+) − (Cl− + HCO3−).",
     "ok": true,
     "why": "Standard calculation (some omit K+)."
    },
@@ -11286,172 +10779,6 @@
    }
   ],
   "flip": "Addison's: sick day rules double hydrocortisone; crisis = 100 mg IV/IM.",
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 72-year-old man on warfarin for atrial fibrillation presents with melaena and haemodynamic instability. INR is 7.8.\n1. What is the immediate reversal treatment?\n2. Name two drugs that commonly raise the INR.",
-  "answer": "- Stop warfarin\n- IV vitamin K (phytomenadione) 5–10 mg\n- Prothrombin complex concentrate (FFP if unavailable)\n- INR-raising drugs: clarithromycin/erythromycin, fluconazole, metronidazole, amiodarone, ciprofloxacin",
-  "points": [
-   "Stop warfarin",
-   "IV vitamin K",
-   "Prothrombin complex concentrate",
-   "Any two CYP inhibitors (e.g. macrolides, azoles, amiodarone, metronidazole)"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A family of four present with headache and nausea in winter; symptoms improve when away from home. One has SpO2 99% on air.\n1. What is the likely diagnosis and how is it confirmed?\n2. Why is the SpO2 misleading?\n3. What is the initial treatment?",
-  "answer": "- Carbon monoxide poisoning\n- Confirm: carboxyhaemoglobin on co-oximetry (blood gas)\n- Oximeter cannot distinguish COHb from oxyhaemoglobin\n- High-flow 100% oxygen via non-rebreathe mask; consider hyperbaric oxygen in severe cases",
-  "points": [
-   "Carbon monoxide poisoning",
-   "COHb measurement on co-oximetry",
-   "Pulse oximetry falsely normal",
-   "High-flow 100% oxygen",
-   "Hyperbaric oxygen considered if severe/pregnant/neurological"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 24-year-old man starts chemotherapy for Burkitt lymphoma. 48 hours later he has a rising creatinine.\n1. List the expected electrolyte abnormalities.\n2. What prophylaxis should have been given?",
-  "answer": "- Hyperkalaemia, hyperphosphataemia, hyperuricaemia, hypocalcaemia\n- Prophylaxis: IV hydration\n- Rasburicase (high risk) or allopurinol (lower risk)\n- Check G6PD before rasburicase",
-  "points": [
-   "Hyperkalaemia",
-   "Hyperphosphataemia and hypocalcaemia",
-   "Hyperuricaemia",
-   "IV fluids",
-   "Rasburicase (or allopurinol); avoid rasburicase in G6PD deficiency"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 45-year-old woman took 40 propranolol 40 mg tablets 2 hours ago. HR 38/min, BP 75/40 mmHg.\n1. Outline the management of her bradycardia and hypotension.\n2. Explain the mechanism by which glucagon helps.",
-  "answer": "- ABCDE, IV fluids, consider activated charcoal if within 1 hour\n- IV atropine for bradycardia\n- Glucagon IV bolus then infusion\n- High-dose insulin–euglycaemia therapy; inotropes; pacing if refractory\n- Glucagon activates adenylate cyclase via its own receptor, raising cAMP independent of beta-receptors",
-  "points": [
-   "Atropine",
-   "Glucagon",
-   "High-dose insulin euglycaemia therapy",
-   "Inotropes/cardiac pacing if refractory",
-   "Glucagon raises cAMP bypassing beta-receptor"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 50-year-old man with alcohol dependence is brought in confused and unsteady, with nystagmus.\n1. What is the most likely diagnosis?\n2. What is the immediate treatment and why must it precede glucose?",
-  "answer": "- Wernicke's encephalopathy (thiamine deficiency)\n- IV high-dose thiamine (Pabrinex) urgently\n- Glucose metabolism consumes thiamine; giving glucose first can precipitate/worsen it",
-  "points": [
-   "Wernicke's encephalopathy",
-   "Thiamine deficiency",
-   "IV Pabrinex",
-   "Thiamine before glucose",
-   "Risk of Korsakoff syndrome if untreated"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 79-year-old woman on co-amoxiclav and omeprazole develops profuse diarrhoea. WCC 18 x10^9/L.\n1. What is the likely diagnosis and how is it confirmed?\n2. What is first-line treatment?\n3. Give two infection-control measures.",
-  "answer": "- C. difficile infection (severe: WCC >15)\n- Stool GDH antigen and toxin testing\n- Stop the causative antibiotic and review PPI\n- Oral vancomycin 125 mg QDS for 10 days\n- Side-room isolation; hand washing with soap and water; gloves/aprons",
-  "points": [
-   "C. difficile infection",
-   "Stool toxin testing",
-   "Stop antibiotic/PPI",
-   "Oral vancomycin",
-   "Isolation and soap-and-water hand hygiene"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 30-year-old man is drowsy. ABG: pH 7.18, PaCO2 2.9 kPa, HCO3− 8 mmol/L. Na+ 140, K+ 4, Cl− 100 mmol/L.\n1. Describe the acid–base disturbance.\n2. Calculate the anion gap and give two causes.",
-  "answer": "- Metabolic acidosis with respiratory compensation\n- Anion gap = (140 + 4) − (100 + 8) = 36 mmol/L (raised)\n- Causes: DKA, lactic acidosis, methanol/ethylene glycol, salicylates, renal failure",
-  "points": [
-   "Metabolic acidosis",
-   "Respiratory compensation",
-   "Anion gap 36 (raised)",
-   "Two raised-gap causes"
-  ],
-  "system": "Clinical Pharmacology and Therapeutics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "stem": "A 34-year-old woman with known Addison's disease presents with vomiting, BP 80/50 mmHg, Na+ 124 and K+ 6.1 mmol/L.\n1. What is the diagnosis?\n2. Outline immediate management.\n3. What advice prevents recurrence?",
-  "answer": "- Adrenal crisis\n- Hydrocortisone 100 mg IV/IM immediately\n- IV 0.9% saline; monitor glucose and electrolytes\n- Sick day rules: double oral glucocorticoid in illness\n- Emergency IM hydrocortisone kit and steroid card/alert",
-  "points": [
-   "Adrenal crisis",
-   "Hydrocortisone 100 mg IV/IM",
-   "IV saline",
-   "Sick day rules",
-   "Emergency injection kit/steroid card"
-  ],
   "system": "Clinical Pharmacology and Therapeutics",
   "tags": [
    "Initially Generated"
@@ -13227,7 +12554,7 @@
    "MRCP1"
   ],
   "subject": "clinical-physiology",
-  "stem": "A 34-year-old woman has a severe diarrhoeal illness. Results: Na+ 138 mmol/L, K+ 2.9 mmol/L, Cl- 114 mmol/L, bicarbonate 13 mmol/L. ABG: pH 7.27, PaCO2 3.4 kPa. What is the best interpretation?",
+  "stem": "A 34-year-old woman has a severe diarrhoeal illness. Results: Na+ 138 mmol/L, K+ 2.9 mmol/L, Cl- 114 mmol/L, bicarbonate 13 mmol/L. ABG: pH 7.33, PaCO2 3.4 kPa. What is the best interpretation?",
   "opts": [
    {
     "t": "Raised anion gap metabolic acidosis",
@@ -13586,7 +12913,6 @@
    }
   ],
   "flip": "Liver: ~25% of cardiac output; portal 75% flow, hepatic artery ~50% of O2.",
-  "check": true,
   "system": "Clinical Physiology",
   "tags": [
    "Initially Generated"
@@ -13886,12 +13212,12 @@
    "MRCP1"
   ],
   "subject": "clinical-physiology",
-  "stem": "A 60-year-old man with sepsis has these results: pH 7.32, PaCO2 3.0 kPa, bicarbonate 11 mmol/L, lactate 6 mmol/L. Using Winter's formula, expected PaCO2 = (1.5 x HCO3- + 8) mmHg +/- 2, converted to kPa. What is the respiratory status?",
+  "stem": "A 60-year-old man with sepsis has these results: pH 7.27, PaCO2 3.3 kPa, bicarbonate 11 mmol/L, lactate 6 mmol/L. Using Winter's formula, expected PaCO2 = (1.5 x HCO3- + 8) mmHg +/- 2, converted to kPa. What is the respiratory status?",
   "opts": [
    {
     "t": "Appropriate respiratory compensation",
     "ok": true,
-    "why": "Expected PaCO2 = 1.5x11+8 = 24.5 mmHg (about 3.3 kPa, range 3.0-3.5); measured 3.0 kPa is appropriate."
+    "why": "Expected PaCO2 = 1.5x11+8 = 24.5 mmHg (about 3.3 kPa, range 3.0-3.5); measured 3.3 kPa is appropriate."
    },
    {
     "t": "Coexisting respiratory acidosis",
@@ -13915,7 +13241,6 @@
    }
   ],
   "flip": "Winter's formula checks whether respiratory compensation is appropriate in metabolic acidosis.",
-  "check": true,
   "system": "Clinical Physiology",
   "tags": [
    "Initially Generated"
@@ -14218,7 +13543,7 @@
   "stem": "Regarding diffuse alveolar (pulmonary) haemorrhage:",
   "items": [
    {
-    "t": "The transfer factor for carbon monoxide (KCO) is typically increased.",
+    "t": "The transfer coefficient for carbon monoxide (KCO) is typically increased.",
     "ok": true,
     "why": "Intra-alveolar haemoglobin takes up CO, raising KCO."
    },
@@ -14408,174 +13733,6 @@
    }
   ],
   "flip": "PCSK9 inhibitors spare LDL receptors from degradation; homozygous FH needs apheresis.",
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 70-year-old man on warfarin for atrial fibrillation has an INR of 9.0 and minor gum bleeding. (a) Which clotting factors does warfarin affect? (b) How should he be managed?",
-  "answer": "- (a) Vitamin K-dependent factors II, VII, IX, X (plus proteins C and S)\n- (b) Stop warfarin\n- Give IV vitamin K (phytomenadione) 1-3 mg for minor bleeding\n- Restart warfarin when INR below 5\n- Major bleeding would need prothrombin complex concentrate plus IV vitamin K 5 mg",
-  "points": [
-   "Factors II, VII, IX, X",
-   "Proteins C and S",
-   "Withhold warfarin",
-   "IV vitamin K 1-3 mg",
-   "Restart when INR <5"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 32-year-old man has total cholesterol 9.4 mmol/L, Achilles tendon thickening and a father who had an MI at 45. (a) What is the likely diagnosis and its inheritance? (b) What is the molecular defect? (c) What should happen to his relatives?",
-  "answer": "- (a) Heterozygous familial hypercholesterolaemia, autosomal dominant\n- Definite FH by Simon Broome (cholesterol >7.5 plus tendon xanthomata)\n- (b) Usually LDL receptor mutation (also APOB or PCSK9 gain-of-function), so reduced LDL clearance\n- (c) Cascade testing of first-degree relatives (DNA testing if mutation found)",
-  "points": [
-   "Heterozygous FH",
-   "Autosomal dominant",
-   "LDL receptor defect",
-   "Simon Broome definite FH",
-   "Cascade screening of relatives"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 45-year-old man is found in a garage with a running car engine. SpO2 on pulse oximetry is 99%. (a) Why may oximetry be misleading? (b) What happens to the oxyhaemoglobin dissociation curve? (c) What is the treatment?",
-  "answer": "- (a) Standard oximetry cannot distinguish carboxyhaemoglobin from oxyhaemoglobin, so reads falsely high\n- Measure COHb by co-oximetry on blood gas\n- (b) Curve shifts left: reduced O2 offloading to tissues\n- (c) High-flow 100% oxygen via non-rebreather mask (shortens COHb half-life); consider hyperbaric oxygen in severe cases",
-  "points": [
-   "Oximetry falsely normal",
-   "Co-oximetry COHb",
-   "Left shift of curve",
-   "High-flow 100% oxygen",
-   "Hyperbaric oxygen in selected cases"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 55-year-old man has 3 months of heartburn and new dysphagia to solids, with 5 kg weight loss. (a) What is the next investigation? (b) Name two complications of chronic GORD.",
-  "answer": "- (a) Urgent upper GI endoscopy (dysphagia is a red flag; 2-week-wait pathway)\n- (b) Complications: oesophagitis, peptic stricture, Barrett's oesophagus, oesophageal adenocarcinoma, bleeding",
-  "points": [
-   "Urgent endoscopy",
-   "Dysphagia/weight loss = red flags",
-   "Stricture",
-   "Barrett's oesophagus",
-   "Adenocarcinoma"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 68-year-old woman with bilateral renal artery stenosis starts ramipril; 2 weeks later her creatinine has risen by 60%. (a) Explain the physiology. (b) What should be done?",
-  "answer": "- (a) In renal artery stenosis GFR depends on angiotensin II-mediated efferent arteriolar constriction to maintain glomerular filtration pressure\n- ACE inhibition dilates the efferent arteriole, so glomerular pressure and GFR fall\n- (b) Stop the ACE inhibitor (rise >30% in creatinine); recheck renal function and potassium",
-  "points": [
-   "Angiotensin II constricts efferent arteriole",
-   "ACE inhibitor dilates efferent arteriole",
-   "Fall in glomerular hydrostatic pressure/GFR",
-   "Stop ACE inhibitor if creatinine rise >30%",
-   "Monitor potassium"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 24-year-old man presents with haemoptysis, haematuria and creatinine 420 micromol/L. Chest X-ray shows bilateral alveolar shadowing. (a) Give the likely diagnosis and key blood test. (b) Outline treatment.",
-  "answer": "- (a) Anti-GBM disease (Goodpasture syndrome): pulmonary-renal syndrome\n- Check anti-GBM antibodies (also ANCA to exclude vasculitis)\n- Renal biopsy: linear IgG along the GBM\n- (b) Plasma exchange plus high-dose corticosteroids and cyclophosphamide; supportive care (dialysis, oxygen)",
-  "points": [
-   "Anti-GBM (Goodpasture) disease",
-   "Anti-GBM antibodies and ANCA",
-   "Linear IgG on biopsy",
-   "Plasma exchange",
-   "Steroids plus cyclophosphamide"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 70-year-old man with COPD is given 15 L/min oxygen via a non-rebreather mask; an hour later he is drowsy. ABG: pH 7.24, PaCO2 9.8 kPa, PaO2 18 kPa, HCO3- 32 mmol/L. (a) Interpret the gas. (b) Explain why oxygen caused this. (c) What is the target saturation?",
-  "answer": "- (a) Acute-on-chronic respiratory acidosis (type 2 respiratory failure) with metabolic compensation\n- (b) Loss of hypoxic pulmonary vasoconstriction worsens V/Q mismatch; Haldane effect; reduced hypoxic drive contributes\n- (c) Titrate controlled oxygen (Venturi) to SpO2 88-92%; consider NIV if pH <7.35 persists",
-  "points": [
-   "Acute-on-chronic type 2 respiratory failure",
-   "V/Q mismatch from loss of HPV",
-   "Haldane effect",
-   "Target SpO2 88-92%",
-   "NIV if persistent acidosis"
-  ],
-  "system": "Clinical Physiology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-clinical-physiology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-physiology",
-  "stem": "A 60-year-old woman with sepsis has BP 82/40 mmHg, HR 120/min and warm peripheries. (a) Calculate her mean arterial pressure. (b) What are the determinants of blood pressure? (c) What MAP is usually targeted?",
-  "answer": "- (a) MAP is about 40 + (82-40)/3 = 54 mmHg\n- (b) BP = cardiac output x systemic vascular resistance; CO = stroke volume x heart rate\n- Sepsis lowers SVR through vasodilatation\n- (c) Target MAP of 65 mmHg or more (fluids, then vasopressor such as noradrenaline)",
-  "points": [
-   "MAP approximately 54 mmHg",
-   "BP = CO x SVR",
-   "CO = SV x HR",
-   "Low SVR in sepsis",
-   "Target MAP 65 mmHg or more"
-  ],
   "system": "Clinical Physiology",
   "tags": [
    "Initially Generated"
@@ -16631,7 +15788,6 @@
    }
   ],
   "flip": "Rosacea: no comedones; mild papulopustular disease treated with topical ivermectin; avoid steroids.",
-  "check": true,
   "system": "Dermatology",
   "tags": [
    "Initially Generated"
@@ -17537,172 +16693,6 @@
    }
   ],
   "flip": "Lichen planus: purple polygonal flexural papules, Wickham striae, Koebner, hep C link, small oral SCC risk.",
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 38-year-old woman started lamotrigine 2 weeks ago. She has fever, painful dusky target-like macules on the trunk with blistering, and erosions of the lips, mouth and conjunctivae. About 20% of her body surface area is detached.\n\n(a) What is the most likely diagnosis? (b) What type of immune mechanism is involved? (c) List three key steps in immediate management.",
-  "answer": "- **(a)** SJS/TEN overlap (10-30% BSA detachment); SJS is <10%, TEN >30%\n- **(b)** Type IV (delayed, cell-mediated) hypersensitivity: drug-specific cytotoxic T cells and NK cells cause keratinocyte apoptosis via granulysin/Fas-FasL; not immune-complex\n- **(c)** Stop lamotrigine immediately\n- Transfer to burns unit or ICU; fluids, warming, analgesia, nutrition, non-adherent dressings\n- Urgent ophthalmology review; mucosal care; calculate SCORTEN",
-  "points": [
-   "SJS/TEN overlap (10-30% BSA)",
-   "Type IV T-cell-mediated hypersensitivity",
-   "Stop the culprit drug immediately",
-   "Burns unit or ICU supportive care",
-   "Urgent ophthalmology review",
-   "SCORTEN for prognosis"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 74-year-old man has a 2-day history of a painful vesicular rash in the distribution of the ophthalmic division of the right trigeminal nerve. There are vesicles on the tip of his nose.\n\n(a) What is the significance of the nasal vesicles? (b) What treatment should be started? (c) Name one long-term complication.",
-  "answer": "- **(a)** Hutchinson sign: nasociliary nerve involvement predicts ocular involvement (herpes zoster ophthalmicus)\n- **(b)** Oral aciclovir 800 mg five times daily (or valaciclovir/famciclovir) for 7 days, started within 72 hours ideally; analgesia\n- Same-day ophthalmology referral\n- **(c)** Postherpetic neuralgia (also keratitis, uveitis, visual loss)",
-  "points": [
-   "Hutchinson sign predicts eye involvement",
-   "Oral antiviral (aciclovir/valaciclovir) for 7 days",
-   "Urgent same-day ophthalmology review",
-   "Postherpetic neuralgia as complication"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 70-year-old retired gardener has a slowly growing pearly nodule with rolled edges and surface telangiectasia beside his nose. It has bled occasionally.\n\n(a) What is the most likely diagnosis? (b) How does it typically spread? (c) What is the standard treatment, and when is Mohs micrographic surgery preferred?",
-  "answer": "- **(a)** Nodular basal cell carcinoma (rodent ulcer)\n- **(b)** Local invasion; metastasis is extremely rare\n- **(c)** Surgical excision with a margin (around 4 mm) is standard\n- Mohs surgery is preferred for high-risk sites (central face, nose, around eyes and ears), recurrent, ill-defined or morphoeic/infiltrative tumours, to spare tissue",
-  "points": [
-   "Nodular BCC",
-   "Pearly rolled edge with telangiectasia",
-   "Local invasion, metastasis very rare",
-   "Surgical excision standard",
-   "Mohs for high-risk facial, recurrent or morphoeic tumours"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 58-year-old man has fever and abrupt-onset, tender, red-purple oedematous plaques on his face, neck and arms. Neutrophil count is 14 x 10^9/L. Two months ago he was found to have a macrocytosis.\n\n(a) What is the most likely diagnosis? (b) What would skin biopsy show? (c) What underlying condition should be sought, and what is first-line treatment?",
-  "answer": "- **(a)** Sweet's syndrome (acute febrile neutrophilic dermatosis)\n- **(b)** Dense dermal neutrophilic infiltrate without leukocytoclastic vasculitis, with papillary dermal oedema\n- **(c)** Haematological malignancy (AML or myelodysplasia given macrocytosis): blood film, bone marrow\n- Systemic corticosteroids (oral prednisolone) give rapid response",
-  "points": [
-   "Sweet's syndrome",
-   "Dermal neutrophilic infiltrate without vasculitis",
-   "Screen for haematological malignancy (AML/MDS)",
-   "Oral corticosteroids first line"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 55-year-old woman has a violaceous rash on her upper eyelids, scaly red papules over her knuckles and difficulty climbing stairs. Creatine kinase is 3200 U/L.\n\n(a) Name the two skin signs described. (b) Which autoantibody is most specific for this condition? (c) What important associated condition must be screened for?",
-  "answer": "- **(a)** Heliotrope rash (eyelids) and Gottron papules (knuckles)\n- **(b)** Anti-Mi-2 is most specific; anti-Jo-1 suggests antisynthetase syndrome with interstitial lung disease; anti-TIF1-gamma suggests malignancy\n- **(c)** Underlying malignancy (ovary, lung, breast, GI, nasopharyngeal): CT chest/abdomen/pelvis, plus CA-125 or mammography as appropriate\n- Also assess for interstitial lung disease",
-  "points": [
-   "Heliotrope rash",
-   "Gottron papules",
-   "Anti-Mi-2 most specific",
-   "Screen for occult malignancy",
-   "Consider interstitial lung disease (anti-Jo-1)"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 62-year-old man of normal weight presents with rapidly progressive velvety hyperpigmented plaques in his axillae and neck, and thickened, ridged palms ('tripe palms'). He has lost 6 kg in weight.\n\n(a) Name the skin findings. (b) What is the most likely underlying cause? (c) Give two benign causes of the axillary lesion.",
-  "answer": "- **(a)** Acanthosis nigricans with acanthosis palmaris (tripe palms)\n- **(b)** Malignant acanthosis nigricans: underlying internal malignancy, most often gastric adenocarcinoma; needs upper GI endoscopy and cross-sectional imaging\n- **(c)** Benign causes: insulin resistance (obesity, type 2 diabetes, PCOS), Cushing syndrome, acromegaly, hypothyroidism, drugs (e.g. nicotinic acid, combined pill)",
-  "points": [
-   "Acanthosis nigricans",
-   "Tripe palms",
-   "Gastric adenocarcinoma most common malignancy",
-   "Rapid onset in a non-obese patient suggests malignancy",
-   "Insulin resistance/obesity/PCOS as benign causes"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 50-year-old man with type 2 diabetes has thickened, yellow, crumbly toenails with subungual debris affecting both great toes.\n\n(a) What is the most likely organism? (b) What investigation should be done before treatment? (c) What is first-line treatment and how long is it given?",
-  "answer": "- **(a)** Dermatophyte onychomycosis, most commonly Trichophyton rubrum\n- **(b)** Nail clippings and subungual scrapings for microscopy and culture to confirm before starting systemic treatment\n- **(c)** Oral terbinafine 250 mg daily for 3-6 months for toenails (6 weeks-3 months for fingernails); check LFTs\n- Itraconazole pulses are the alternative, particularly for candidal infection",
-  "points": [
-   "Trichophyton rubrum",
-   "Confirm with nail clippings for microscopy and culture",
-   "Oral terbinafine first line",
-   "3-6 months for toenails"
-  ],
-  "system": "Dermatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-dermatology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "dermatology",
-  "stem": "A 67-year-old man with known psoriasis stopped his oral prednisolone abruptly. Over a week, over 90% of his skin has become red and scaly. He is shivering, temperature 35.4°C, pulse 112/min.\n\n(a) What is the diagnosis? (b) Give three complications. (c) Outline initial management.",
-  "answer": "- **(a)** Erythroderma (erythrodermic psoriasis), triggered by steroid withdrawal\n- **(b)** Hypothermia, high-output cardiac failure, dehydration and electrolyte imbalance, hypoalbuminaemia, secondary infection/sepsis\n- **(c)** Admit; fluid balance and U&Es, maintain warm environment, liberal emollients, monitor temperature\n- Treat infection; restart systemic therapy as directed by dermatology (e.g. ciclosporin or a biologic), avoiding further steroid withdrawal",
-  "points": [
-   "Erythroderma (>90% BSA)",
-   "Steroid withdrawal as trigger",
-   "Hypothermia, fluid loss, high-output cardiac failure, infection",
-   "Admission with fluids, warmth and emollients",
-   "Dermatology-led systemic therapy"
-  ],
   "system": "Dermatology",
   "tags": [
    "Initially Generated"
@@ -19630,7 +18620,6 @@
    }
   ],
   "flip": "Hypothyroid women: increase levothyroxine as soon as pregnancy confirmed; aim trimester-specific TSH.",
-  "check": true,
   "system": "Endocrinology, Diabetes and Metabolic Medicine",
   "tags": [
    "Initially Generated"
@@ -20001,6 +18990,7 @@
    }
   ],
   "flip": "Rapid virilisation + testosterone >5 nmol/L: tumour; normal DHEAS suggests ovarian rather than adrenal.",
+  "check": true,
   "system": "Endocrinology, Diabetes and Metabolic Medicine",
   "tags": [
    "Initially Generated"
@@ -20657,172 +19647,6 @@
    }
   ],
   "flip": "CBS deficiency: Marfanoid, downward lens dislocation, thrombosis, try B6.",
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 55-year-old man presents with sudden severe headache, vomiting and bitemporal visual loss. CT shows haemorrhage into an enlarged pituitary. BP 88/50 mmHg, Na 128 mmol/L.\n(a) What is the most likely diagnosis?\n(b) What is the most urgent drug treatment and why?\n(c) Name two indications for neurosurgical decompression.",
-  "answer": "- (a) Pituitary apoplexy (haemorrhage/infarction of a pituitary adenoma)\n- (b) IV hydrocortisone (e.g. 100 mg) immediately: acute ACTH deficiency causes adrenal crisis (hypotension, hyponatraemia)\n- (c) Severely reduced visual acuity, persistent/deteriorating visual field defect, reduced consciousness",
-  "points": [
-   "Pituitary apoplexy",
-   "IV hydrocortisone urgently",
-   "Treats secondary adrenal insufficiency/adrenal crisis",
-   "Surgery for deteriorating vision or field defect",
-   "Surgery for reduced consciousness"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 30-year-old woman had a major postpartum haemorrhage requiring transfusion 6 weeks ago. She has been unable to breastfeed and now reports fatigue and dizziness.\n(a) What is the likely diagnosis?\n(b) What is the earliest clinical sign?\n(c) Which hormone must be replaced first, and why before thyroxine?",
-  "answer": "- (a) Sheehan syndrome (postpartum pituitary necrosis)\n- (b) Failure of lactation (prolactin deficiency)\n- (c) Glucocorticoid (hydrocortisone) first: starting levothyroxine before steroid can precipitate adrenal crisis by increasing cortisol metabolism",
-  "points": [
-   "Sheehan syndrome",
-   "Failure to lactate is earliest sign",
-   "Replace hydrocortisone first",
-   "Thyroxine first may precipitate adrenal crisis"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 32-year-old woman at 26 weeks' gestation has a 75 g OGTT: fasting glucose 5.9 mmol/L, 2-hour glucose 8.1 mmol/L.\n(a) What is the diagnosis (state the NICE thresholds)?\n(b) Outline first-line management.\n(c) Name two fetal complications.",
-  "answer": "- (a) Gestational diabetes: NICE fasting >=5.6 mmol/L or 2-hour >=7.8 mmol/L\n- (b) Fasting <7.0: diet and exercise; add metformin if targets not met in 1-2 weeks; insulin if fasting >=7.0 at diagnosis or targets not met\n- (c) Macrosomia, shoulder dystocia, neonatal hypoglycaemia, polyhydramnios, stillbirth",
-  "points": [
-   "Gestational diabetes",
-   "Thresholds 5.6 fasting / 7.8 two-hour",
-   "Diet and exercise first",
-   "Metformin then insulin",
-   "Macrosomia / neonatal hypoglycaemia"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 19-year-old with type 1 diabetes presents with vomiting. Glucose 28 mmol/L, pH 7.08, bicarbonate 8 mmol/L, blood ketones 5.2 mmol/L, K 5.6 mmol/L.\n(a) State the diagnostic criteria for DKA.\n(b) Outline the initial fluid and insulin regimen.\n(c) When should potassium be added to IV fluids?",
-  "answer": "- (a) Ketonaemia >=3.0 mmol/L (or ketonuria 2+), glucose >11.0 mmol/L or known diabetes, bicarbonate <15 mmol/L and/or venous pH <7.3\n- (b) 0.9% sodium chloride (e.g. 1 L over 1 hour if SBP >90), fixed-rate IV insulin 0.1 units/kg/hour, continue basal insulin; add 10% glucose when glucose <14 mmol/L\n- (c) Add 40 mmol/L KCl when K is 3.5-5.5 mmol/L; none if >5.5; senior review if <3.5",
-  "points": [
-   "Ketones >=3, glucose >11, pH <7.3 or bicarbonate <15",
-   "0.9% saline",
-   "FRIII 0.1 units/kg/hour",
-   "Add glucose when <14 mmol/L",
-   "Potassium added if 3.5-5.5 mmol/L"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 42-year-old woman has resistant hypertension on three drugs. K 3.1 mmol/L, Na 143 mmol/L. Aldosterone raised, renin suppressed.\n(a) What is the likely diagnosis?\n(b) Name two further investigations to establish the cause.\n(c) How does management differ between the two commonest causes?",
-  "answer": "- (a) Primary hyperaldosteronism\n- (b) Confirmatory test (saline infusion suppression test), adrenal CT, adrenal vein sampling\n- (c) Unilateral aldosterone-producing adenoma (Conn's): laparoscopic adrenalectomy; bilateral adrenal hyperplasia: spironolactone or eplerenone",
-  "points": [
-   "Primary hyperaldosteronism",
-   "Saline suppression test",
-   "Adrenal CT",
-   "Adrenal vein sampling",
-   "Adenoma = adrenalectomy; hyperplasia = MR antagonist"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 38-year-old smoker with Graves' disease reports gritty eyes, proptosis and new double vision.\n(a) Name two modifiable risk factors for progression.\n(b) Which antithyroid treatment may worsen eye disease, and how can this be mitigated?\n(c) Name two features requiring urgent ophthalmology referral.",
-  "answer": "- (a) Smoking, uncontrolled thyroid status (hyper- or hypothyroidism)\n- (b) Radioiodine; give prophylactic oral steroid cover (prednisolone)\n- (c) Reduced visual acuity or colour vision (optic neuropathy), corneal exposure/ulceration, globe subluxation",
-  "points": [
-   "Stop smoking",
-   "Maintain euthyroidism",
-   "Radioiodine worsens eye disease",
-   "Steroid cover",
-   "Optic neuropathy / corneal exposure = urgent"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 60-year-old man has episodic flushing, diarrhoea and wheeze. CT shows multiple liver lesions and a small ileal mass.\n(a) What is the likely diagnosis?\n(b) What is the key urinary investigation?\n(c) Name one drug used for symptom control and one cardiac complication.",
-  "answer": "- (a) Carcinoid syndrome (small bowel neuroendocrine tumour with liver metastases)\n- (b) 24-hour urinary 5-HIAA\n- (c) Octreotide (somatostatin analogue); right-sided heart valve disease (tricuspid regurgitation, pulmonary stenosis)",
-  "points": [
-   "Carcinoid syndrome with liver metastases",
-   "Urinary 5-HIAA",
-   "Octreotide",
-   "Right-sided valve disease"
-  ],
-  "system": "Endocrinology, Diabetes and Metabolic Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "endocrinology-diabetes-and-metabolic-medicine",
-  "stem": "A 51-year-old woman with an intact uterus has troublesome vasomotor symptoms. Her last period was 14 months ago.\n(a) What HRT regimen is appropriate and why?\n(b) Name two risks of combined HRT.\n(c) Which route minimises VTE risk?",
-  "answer": "- (a) Continuous combined oestrogen plus progestogen (>12 months amenorrhoea); progestogen protects against endometrial hyperplasia/cancer\n- (b) Breast cancer, VTE, stroke (oral)\n- (c) Transdermal oestrogen: no increased VTE risk above baseline",
-  "points": [
-   "Continuous combined HRT after 12 months amenorrhoea",
-   "Progestogen protects endometrium",
-   "Breast cancer risk",
-   "VTE/stroke risk",
-   "Transdermal route for lower VTE risk"
-  ],
   "system": "Endocrinology, Diabetes and Metabolic Medicine",
   "tags": [
    "Initially Generated"
@@ -23782,175 +22606,6 @@
   ]
  },
  {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 56-year-old man with alcohol-related cirrhosis presents with increasing abdominal distension, fever and mild confusion. Ascitic tap shows neutrophils 480 cells/mm3; serum albumin 28 g/L, ascitic albumin 10 g/L.\n\n(a) What is the diagnosis?\n(b) Calculate the SAAG and interpret it.\n(c) Outline initial management.",
-  "answer": "- (a) Spontaneous bacterial peritonitis (neutrophils > 250/mm3)\n- (b) SAAG = 28 - 10 = 18 g/L; >= 11 g/L indicates portal hypertension\n- (c) IV broad-spectrum antibiotic (e.g. cefotaxime/per local policy); IV human albumin; send ascitic culture; consider prophylaxis (ciprofloxacin) after recovery; stop nephrotoxic drugs",
-  "points": [
-   "SBP diagnosed by neutrophils > 250/mm3",
-   "SAAG 18 g/L",
-   "SAAG >= 11 g/L = portal hypertension",
-   "IV antibiotics (e.g. cefotaxime)",
-   "IV albumin to reduce hepatorenal syndrome",
-   "Secondary antibiotic prophylaxis"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 28-year-old woman has bloating, loose stools and iron deficiency anaemia. She has an itchy vesicular rash on her elbows.\n\n(a) What is the most likely diagnosis?\n(b) What first-line blood tests would you request?\n(c) How is the diagnosis confirmed and treated?",
-  "answer": "- (a) Coeliac disease with dermatitis herpetiformis\n- (b) IgA tissue transglutaminase antibody plus total IgA (endomysial antibody if equivocal)\n- (c) Duodenal biopsy (on gluten) showing villous atrophy, crypt hyperplasia, raised IELs; lifelong gluten-free diet; dapsone for DH if needed",
-  "points": [
-   "Coeliac disease / dermatitis herpetiformis",
-   "IgA tTG",
-   "Total IgA level",
-   "Duodenal biopsy while on gluten",
-   "Lifelong gluten-free diet"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 24-year-old woman presents with fatigue and jaundice. ALT 820 U/L, bilirubin 64 micromol/L, IgG raised. Viral screen negative. Anti-smooth muscle antibody positive.\n\n(a) What is the likely diagnosis?\n(b) What investigation confirms it?\n(c) What is first-line treatment?",
-  "answer": "- (a) Type 1 autoimmune hepatitis\n- (b) Liver biopsy: interface hepatitis with plasma cell infiltrate\n- (c) Prednisolone, with azathioprine as steroid-sparing maintenance (check TPMT first)",
-  "points": [
-   "Type 1 autoimmune hepatitis",
-   "Raised IgG + ASMA",
-   "Liver biopsy - interface hepatitis",
-   "Prednisolone",
-   "Azathioprine (check TPMT)"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 48-year-old man with heavy alcohol intake stopped drinking 2 days ago. He is tremulous, sweaty and anxious; he now has ataxia, nystagmus and confusion.\n\n(a) Name the neurological syndrome.\n(b) What is the immediate treatment?\n(c) How is his alcohol withdrawal managed?",
-  "answer": "- (a) Wernicke's encephalopathy (thiamine deficiency)\n- (b) Urgent IV thiamine (Pabrinex) before any glucose\n- (c) Reducing-dose long-acting benzodiazepine (chlordiazepoxide), CIWA-Ar monitoring, fluids/electrolytes",
-  "points": [
-   "Wernicke's encephalopathy",
-   "Triad: confusion, ataxia, ophthalmoplegia/nystagmus",
-   "IV Pabrinex",
-   "Thiamine before glucose",
-   "Chlordiazepoxide reducing regimen"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 38-year-old woman has 1 year of progressive dysphagia to solids and liquids, regurgitation of undigested food and weight loss.\n\n(a) What is the likely diagnosis?\n(b) What is the gold-standard investigation and finding?\n(c) Name two definitive treatment options.",
-  "answer": "- (a) Achalasia\n- (b) High-resolution oesophageal manometry: incomplete LOS relaxation, aperistalsis (endoscopy first to exclude pseudoachalasia/malignancy)\n- (c) Pneumatic balloon dilatation; laparoscopic Heller myotomy; POEM (botulinum toxin if unfit)",
-  "points": [
-   "Achalasia",
-   "Manometry is gold standard",
-   "Failed LOS relaxation and aperistalsis",
-   "OGD to exclude malignancy",
-   "Pneumatic dilatation / Heller myotomy / POEM"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 78-year-old woman with atrial fibrillation, not anticoagulated, presents with sudden severe abdominal pain. The abdomen is soft with minimal tenderness. Lactate 6.2 mmol/L.\n\n(a) What is the most likely diagnosis?\n(b) What is the investigation of choice?\n(c) Outline management.",
-  "answer": "- (a) Acute mesenteric ischaemia (SMA embolus)\n- (b) CT angiography\n- (c) Resuscitation, IV fluids, broad-spectrum antibiotics, heparin; urgent revascularisation (embolectomy/endovascular) and resection of non-viable bowel",
-  "points": [
-   "Acute mesenteric ischaemia",
-   "AF embolus to SMA",
-   "Pain out of proportion to signs",
-   "CT angiography",
-   "Heparin + urgent surgical/endovascular revascularisation"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 50-year-old man with long-standing alcohol excess has recurrent epigastric pain radiating to the back, pale offensive stools and weight loss. CT shows pancreatic calcification.\n\n(a) What is the diagnosis?\n(b) Which test confirms exocrine insufficiency?\n(c) Give three management measures.",
-  "answer": "- (a) Chronic pancreatitis\n- (b) Faecal elastase (low)\n- (c) Alcohol and smoking cessation; pancreatic enzyme replacement (Creon) with meals; analgesia; fat-soluble vitamin replacement; screen for diabetes",
-  "points": [
-   "Chronic pancreatitis",
-   "Low faecal elastase",
-   "Abstinence from alcohol/smoking",
-   "Pancreatic enzyme replacement",
-   "Monitor for diabetes / fat-soluble vitamins"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-gastroenterology-and-hepatology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "gastroenterology-and-hepatology",
-  "stem": "A 35-year-old non-smoker has progressive breathlessness. CT shows basal panacinar emphysema; LFTs are mildly deranged.\n\n(a) What is the likely diagnosis?\n(b) Which investigations confirm it?\n(c) What is the typical liver histology?",
-  "answer": "- (a) Alpha-1 antitrypsin deficiency\n- (b) Serum A1AT level (low) and phenotyping/genotyping (PiZZ)\n- (c) PAS-positive, diastase-resistant globules in periportal hepatocytes",
-  "points": [
-   "Alpha-1 antitrypsin deficiency",
-   "Low serum A1AT",
-   "Pi phenotype ZZ",
-   "PAS+ diastase-resistant globules",
-   "Basal panacinar emphysema"
-  ],
-  "system": "Gastroenterology and Hepatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-gastroenterology-and-hepatology-01",
   "type": "SBA",
   "exam": [
@@ -26089,7 +24744,7 @@
    "MRCP1"
   ],
   "subject": "genetics",
-  "stem": "A 10-year-old girl has jaundice, splenomegaly and spherocytes; her father is similarly affected. Which test is preferred to confirm the diagnosis?",
+  "stem": "A 10-year-old girl has jaundice, splenomegaly and spherocytes on the blood film; there is no family history and the direct antiglobulin test is negative. Which test is preferred to confirm the diagnosis?",
   "opts": [
    {
     "t": "EMA binding test by flow cytometry",
@@ -26099,7 +24754,7 @@
    {
     "t": "Direct antiglobulin test",
     "ok": false,
-    "why": "Used to exclude autoimmune haemolysis, not confirm HS."
+    "why": "Already negative; used to exclude autoimmune haemolysis, not confirm HS."
    },
    {
     "t": "Haemoglobin electrophoresis",
@@ -26118,7 +24773,6 @@
    }
   ],
   "flip": "HS: AD, spherocytes, DAT negative; confirm with EMA binding.",
-  "check": true,
   "system": "Genetics",
   "tags": [
    "Initially Generated"
@@ -26740,48 +25394,6 @@
   ]
  },
  {
-  "id": "mrcp1g-genetics-4b-09",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 38-year-old man has chorea, irritability and cognitive decline. His father developed similar symptoms aged 55. (a) What is the genetic mutation? (b) Explain why he presented earlier than his father. (c) Name one drug used for chorea.",
-  "answer": "- (a) CAG trinucleotide repeat expansion in HTT (huntingtin) on chromosome 4p; autosomal dominant\n- (b) Anticipation: repeats expand on transmission, especially paternal; longer repeats give earlier onset\n- (c) Tetrabenazine (VMAT2 inhibitor); alternatives include antipsychotics",
-  "points": [
-   "CAG repeat expansion in HTT",
-   "Chromosome 4, autosomal dominant",
-   "Anticipation",
-   "Paternal transmission favours expansion",
-   "Tetrabenazine"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-10",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 10-year-old girl has intermittent jaundice and splenomegaly. Blood film shows spherocytes; DAT is negative. (a) Give the most likely diagnosis and usual inheritance. (b) Name a confirmatory test. (c) Name one serious acute complication.",
-  "answer": "- (a) Hereditary spherocytosis, usually autosomal dominant (ankyrin, spectrin, band 3 defects)\n- (b) EMA (eosin-5-maleimide) binding test by flow cytometry\n- (c) Parvovirus B19 aplastic crisis (also haemolytic crisis, gallstones)",
-  "points": [
-   "Hereditary spherocytosis",
-   "Autosomal dominant",
-   "Membrane protein defect (spectrin/ankyrin/band 3)",
-   "EMA binding test",
-   "Parvovirus B19 aplastic crisis"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-genetics-4b-11",
   "type": "MTF",
   "exam": [
@@ -26858,131 +25470,6 @@
    }
   ],
   "flip": "mtDNA: maternal, heteroplasmy, ragged red fibres; LHON mostly young men.",
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 19-year-old tall man with arachnodactyly and upward lens dislocation is referred. (a) Name the gene and inheritance. (b) What is the main cause of mortality? (c) Give two management measures to reduce it.",
-  "answer": "- (a) FBN1 (fibrillin-1) on chromosome 15; autosomal dominant\n- (b) Aortic root dilatation leading to dissection/rupture\n- (c) Beta-blocker or ARB (losartan); serial echocardiography/MRI; prophylactic aortic root surgery at threshold diameter; avoid contact/isometric sport",
-  "points": [
-   "FBN1 fibrillin-1",
-   "Autosomal dominant",
-   "Aortic root dilatation/dissection",
-   "Beta-blocker or ARB",
-   "Surveillance imaging and elective root replacement"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 15-year-old girl has short stature, primary amenorrhoea and a webbed neck. (a) What is the karyotype? (b) Name two cardiovascular associations. (c) Give two treatments.",
-  "answer": "- (a) 45,X (or mosaic, e.g. 45,X/46,XX)\n- (b) Bicuspid aortic valve, coarctation of the aorta (also aortic dilatation/dissection, hypertension)\n- (c) Growth hormone for short stature; oestrogen replacement to induce puberty",
-  "points": [
-   "45,X karyotype",
-   "Bicuspid aortic valve",
-   "Coarctation of aorta",
-   "Growth hormone",
-   "Oestrogen replacement"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 3-year-old boy has recurrent knee haemarthroses. APTT is prolonged; PT and platelets are normal. (a) Give two likely diagnoses and their inheritance. (b) Name the confirmatory test. (c) Name one non-factor treatment option.",
-  "answer": "- (a) Haemophilia A (factor VIII) or haemophilia B (factor IX); X-linked recessive\n- (b) Factor VIII and IX assays\n- (c) Emicizumab (bispecific antibody mimicking factor VIIIa) for haemophilia A; desmopressin for mild haemophilia A; tranexamic acid",
-  "points": [
-   "Haemophilia A or B",
-   "X-linked recessive",
-   "Factor VIII/IX assay",
-   "Emicizumab or desmopressin/tranexamic acid"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 40-year-old woman has hypertension, bilateral enlarged cystic kidneys and an eGFR of 55. Her mother needed dialysis. (a) Name the commonest gene and inheritance. (b) Name one extra-renal association to screen for in selected patients. (c) Name a drug that slows cyst growth.",
-  "answer": "- (a) PKD1 (chromosome 16, polycystin-1); autosomal dominant (PKD2 less common, milder)\n- (b) Intracranial berry aneurysm (screen with MRA if family history of SAH); also liver cysts, mitral valve prolapse\n- (c) Tolvaptan (vasopressin V2 receptor antagonist) in rapidly progressive disease",
-  "points": [
-   "PKD1",
-   "Autosomal dominant",
-   "Berry aneurysm/liver cysts",
-   "Tolvaptan",
-   "V2 receptor antagonist"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 22-year-old man with sickle cell anaemia presents with chest pain, fever, hypoxia and new pulmonary infiltrates. (a) What is the diagnosis? (b) Give the underlying molecular defect. (c) Name a drug that reduces the frequency of such episodes and its mechanism.",
-  "answer": "- (a) Acute chest syndrome\n- (b) Point mutation in beta-globin (HBB): glutamic acid to valine at position 6 (Glu6Val), forming HbS which polymerises when deoxygenated\n- (c) Hydroxycarbamide: increases fetal haemoglobin (HbF)",
-  "points": [
-   "Acute chest syndrome",
-   "HBB Glu6Val",
-   "HbS polymerisation on deoxygenation",
-   "Hydroxycarbamide",
-   "Raises HbF"
-  ],
-  "system": "Genetics",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-genetics-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "genetics",
-  "stem": "A 60-year-old man has aquagenic pruritus, plethora and haemoglobin 205 g/L with haematocrit 0.60. (a) Name the mutation found in most cases. (b) Give two first-line management measures. (c) Name one long-term complication.",
-  "answer": "- (a) JAK2 V617F (exon 14) in about 95%; JAK2 exon 12 in most of the remainder\n- (b) Venesection to haematocrit <0.45; low-dose aspirin (cytoreduction e.g. hydroxycarbamide if high risk)\n- (c) Thrombosis; transformation to myelofibrosis or acute myeloid leukaemia",
-  "points": [
-   "JAK2 V617F",
-   "Venesection target Hct <0.45",
-   "Aspirin",
-   "Hydroxycarbamide if high risk",
-   "Thrombosis or myelofibrosis/AML"
-  ],
   "system": "Genetics",
   "tags": [
    "Initially Generated"
@@ -29361,7 +27848,6 @@
    }
   ],
   "flip": "RLS: check ferritin; replace iron if <75 micrograms/L before dopaminergics.",
-  "check": true,
   "system": "Geriatric Medicine",
   "tags": [
    "Initially Generated"
@@ -29936,171 +28422,6 @@
    }
   ],
   "flip": "TB drugs: R induces enzymes/orange urine, I neuropathy (B6), P gout, E optic neuritis.",
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "An 84-year-old woman becomes acutely confused and drowsy two days after a hip fracture repair. She is taking codeine and has not opened her bowels for 4 days. (a) Name a bedside screening tool for delirium. (b) List three reversible precipitants to look for. (c) Outline non-pharmacological management.",
-  "answer": "- (a) 4AT (or CAM)\n- (b) Opioids/drugs, constipation, urinary retention, infection (UTI/chest), hypoxia, electrolyte disturbance, pain, dehydration\n- (c) Reorientation, glasses/hearing aids, consistent staff, sleep hygiene, mobilise, hydration, treat constipation, avoid catheters and restraint",
-  "points": [
-   "4AT or CAM named",
-   "Drugs (opioids) as precipitant",
-   "Constipation/urinary retention",
-   "Infection/hypoxia/electrolytes",
-   "Reorientation and sensory aids",
-   "Avoid sedation where possible"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "A 72-year-old man presents with new temporal headache, scalp tenderness and jaw claudication. ESR is 90 mm/h. He has no visual symptoms. (a) What is the immediate management? (b) Which investigations confirm the diagnosis? (c) Name two long-term considerations.",
-  "answer": "- (a) Start prednisolone 40-60 mg daily immediately; urgent referral\n- (b) Temporal artery biopsy (within 1-2 weeks of steroids) and/or temporal artery ultrasound (halo sign)\n- (c) Bone protection (bisphosphonate, calcium/vitamin D), PPI, monitor glucose, slow steroid taper; consider tocilizumab for relapse",
-  "points": [
-   "Immediate high-dose prednisolone",
-   "Do not delay for biopsy",
-   "Temporal artery biopsy or ultrasound",
-   "Bone protection",
-   "Steroid taper/side-effect monitoring"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "A 76-year-old man has a 6-month history of unsteady 'shuffling' gait, urinary urgency with incontinence and slowed thinking. (a) What is the likely diagnosis? (b) What would CT head show? (c) Which test predicts benefit from definitive treatment and what is that treatment?",
-  "answer": "- (a) Normal pressure hydrocephalus\n- (b) Enlarged ventricles disproportionate to sulcal atrophy\n- (c) High-volume lumbar tap test; ventriculoperitoneal shunt",
-  "points": [
-   "NPH",
-   "Ventriculomegaly out of proportion to atrophy",
-   "Lumbar tap test",
-   "VP shunt"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "A 78-year-old man has fluctuating cognition, vivid visual hallucinations of children in his room and mild bradykinesia. He acts out his dreams at night. (a) What is the most likely diagnosis? (b) Which drug class must be avoided and why? (c) What is first-line pharmacological treatment?",
-  "answer": "- (a) Dementia with Lewy bodies\n- (b) Antipsychotics (especially typical, e.g. haloperidol): severe neuroleptic sensitivity reactions, worsening parkinsonism, increased mortality\n- (c) Acetylcholinesterase inhibitor (donepezil or rivastigmine)",
-  "points": [
-   "DLB",
-   "Avoid antipsychotics",
-   "Neuroleptic sensitivity",
-   "Donepezil/rivastigmine"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "A 68-year-old woman with known myasthenia gravis develops worsening dysphagia and breathlessness after starting a new antibiotic. (a) What is this complication called? (b) How should respiratory function be monitored? (c) List two specific treatments.",
-  "answer": "- (a) Myasthenic crisis\n- (b) Serial forced vital capacity (FVC); consider ventilation if FVC falls (e.g. <20 mL/kg)\n- (c) IV immunoglobulin or plasma exchange; corticosteroids; stop precipitating drug (e.g. aminoglycoside, macrolide, quinolone)",
-  "points": [
-   "Myasthenic crisis",
-   "Serial FVC",
-   "IVIg or plasma exchange",
-   "Stop precipitant",
-   "ITU/ventilatory support"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "An 80-year-old woman has a shallow, exuding ulcer above the medial malleolus with surrounding brown skin staining and varicose veins. (a) What investigation is essential before treatment? (b) What is the mainstay of treatment? (c) Give one cut-off value that contraindicates full compression.",
-  "answer": "- (a) Ankle-brachial pressure index (ABPI) by Doppler\n- (b) Multilayer graduated compression bandaging, leg elevation, simple non-adherent dressings\n- (c) ABPI <0.8 (refer to vascular); ABPI >1.3 suggests calcified vessels and is unreliable",
-  "points": [
-   "ABPI",
-   "Compression bandaging",
-   "ABPI <0.8 contraindicates full compression",
-   "Leg elevation/mobility"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "A 58-year-old woman has a sudden severe occipital headache 'like being hit with a bat'. CT head at 14 hours is normal. (a) What is the next investigation and when? (b) What finding confirms the diagnosis? (c) Name one drug used after diagnosis and its purpose.",
-  "answer": "- (a) Lumbar puncture at least 12 hours after onset\n- (b) Xanthochromia (bilirubin on spectrophotometry)\n- (c) Nimodipine to prevent delayed cerebral ischaemia (vasospasm)",
-  "points": [
-   "LP >=12 h after onset",
-   "Xanthochromia",
-   "Nimodipine",
-   "Prevents vasospasm/delayed ischaemia"
-  ],
-  "system": "Geriatric Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-geriatric-medicine-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "geriatric-medicine",
-  "stem": "A bed-bound 88-year-old man has a sacral wound with full-thickness skin loss and visible subcutaneous fat but no exposed bone or tendon. (a) What category is this ulcer? (b) Name a risk assessment tool. (c) List three management measures.",
-  "answer": "- (a) Category 3\n- (b) Waterlow score (or Braden)\n- (c) Pressure-relieving mattress, 2-4 hourly repositioning, nutritional assessment, moisture/continence care, appropriate dressings, debridement of necrotic tissue",
-  "points": [
-   "Category 3",
-   "Waterlow/Braden",
-   "Pressure relief and repositioning",
-   "Nutrition",
-   "Wound care/dressings"
-  ],
   "system": "Geriatric Medicine",
   "tags": [
    "Initially Generated"
@@ -32317,6 +30638,7 @@
    }
   ],
   "flip": "CKD anaemia: correct iron (ferritin >100, TSAT >20%) before ESA.",
+  "check": true,
   "system": "Haematology",
   "tags": [
    "Initially Generated"
@@ -32687,6 +31009,7 @@
    }
   ],
   "flip": "MetHb: chocolate blood, SpO2 ~85% with normal PaO2; methylene blue unless G6PD deficient.",
+  "check": true,
   "system": "Haematology",
   "tags": [
    "Initially Generated"
@@ -33056,176 +31379,6 @@
    }
   ],
   "flip": "HL: Reed–Sternberg cells, bimodal age, nodular sclerosing commonest, lymphocyte-depleted worst.",
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 68-year-old man on unfractionated heparin after cardiac surgery has a platelet fall from 260 to 90 x10^9/L on day 7, with a new swollen left calf.\n(a) What is the most likely diagnosis?\n(b) Name the confirmatory investigation.\n(c) Outline immediate management.",
-  "answer": "- (a) Heparin-induced thrombocytopenia with thrombosis (HITT)\n- (b) Anti-PF4/heparin antibody immunoassay (with functional assay if needed); 4Ts score\n- (c) Stop all heparin (incl. flushes/LMWH); start non-heparin anticoagulant e.g. argatroban or fondaparinux; do not give platelets; Doppler of leg",
-  "points": [
-   "HIT with thrombosis",
-   "Anti-PF4/heparin antibodies",
-   "Stop all heparin including LMWH",
-   "Non-heparin anticoagulant e.g. argatroban",
-   "Avoid platelet transfusion"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 30-year-old woman becomes cyanosed and breathless after topical benzocaine before endoscopy. SpO2 is 85% on 15 L oxygen; arterial PaO2 is 40 kPa. Her blood is dark brown.\n(a) What is the diagnosis?\n(b) How is it confirmed?\n(c) What is the treatment and its key contraindication?",
-  "answer": "- (a) Acquired methaemoglobinaemia (benzocaine)\n- (b) Co-oximetry on arterial blood gas showing raised methaemoglobin; saturation gap\n- (c) IV methylene blue 1–2 mg/kg; avoid in G6PD deficiency (haemolysis) — use ascorbic acid/exchange transfusion instead",
-  "points": [
-   "Methaemoglobinaemia",
-   "Saturation gap: low SpO2 with normal PaO2",
-   "Co-oximetry",
-   "IV methylene blue",
-   "Contraindicated in G6PD deficiency"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 25-year-old man is to undergo elective splenectomy for refractory immune thrombocytopenia.\n(a) Which vaccinations should he receive and when?\n(b) What long-term measures reduce infection risk?",
-  "answer": "- (a) Pneumococcal, Haemophilus influenzae type b, meningococcal (MenACWY and MenB) vaccines at least 2 weeks before elective splenectomy; annual influenza vaccine\n- (b) Lifelong (or at least long-term) phenoxymethylpenicillin prophylaxis; emergency antibiotic supply; alert card; pneumococcal revaccination per guidance; malaria precautions when travelling",
-  "points": [
-   "Pneumococcal, Hib and meningococcal vaccines",
-   "Give at least 2 weeks pre-operatively",
-   "Annual influenza vaccine",
-   "Antibiotic prophylaxis e.g. phenoxymethylpenicillin",
-   "Patient education/alert card/standby antibiotics"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 70-year-old man with newly diagnosed AML and WCC 120 x10^9/L is due to start induction chemotherapy.\n(a) Name the main metabolic complication to anticipate.\n(b) List three expected biochemical abnormalities.\n(c) How would you prevent it?",
-  "answer": "- (a) Tumour lysis syndrome\n- (b) Hyperkalaemia, hyperphosphataemia, hyperuricaemia, hypocalcaemia (and AKI)\n- (c) Aggressive IV hydration; rasburicase for high-risk patients (allopurinol for lower risk); monitor U&E, urate, phosphate, calcium",
-  "points": [
-   "Tumour lysis syndrome",
-   "Hyperkalaemia/hyperphosphataemia/hyperuricaemia",
-   "Hypocalcaemia",
-   "IV fluids",
-   "Rasburicase (high risk) or allopurinol"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "Ten minutes into a red cell transfusion, a 55-year-old woman develops fever 39°C, rigors, loin pain and hypotension.\n(a) What is the most likely reaction and its usual cause?\n(b) Outline immediate management.",
-  "answer": "- (a) Acute haemolytic transfusion reaction, usually ABO incompatibility from a patient identification error\n- (b) Stop transfusion; keep IV access and give fluids; ABC assessment; check patient ID against unit; return unit and send bloods (FBC, DAT, repeat group and crossmatch, U&E, coagulation, LDH/bilirubin, cultures); monitor urine output; inform blood bank and haematology; report to SHOT/MHRA",
-  "points": [
-   "Acute haemolytic reaction",
-   "ABO incompatibility/ID error",
-   "Stop transfusion immediately",
-   "Supportive fluids and monitoring for DIC/AKI",
-   "Repeat group, DAT, return unit to lab",
-   "Report (SHOT/haemovigilance)"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 58-year-old woman with vitiligo has fatigue, glossitis and paraesthesia of the feet. Hb 82 g/L, MCV 118 fL.\n(a) What is the likely diagnosis?\n(b) Which antibody test is most specific?\n(c) Outline treatment given neurological involvement.",
-  "answer": "- (a) Pernicious anaemia causing B12 deficiency\n- (b) Intrinsic factor antibodies\n- (c) IM hydroxocobalamin 1 mg on alternate days until no further improvement, then every 2 months lifelong; give B12 before folate",
-  "points": [
-   "Pernicious anaemia/B12 deficiency",
-   "Intrinsic factor antibodies",
-   "IM hydroxocobalamin",
-   "Alternate days until no further neurological improvement",
-   "Then 2-monthly lifelong",
-   "Treat B12 before folate"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 4-year-old has bloody diarrhoea, then reduced urine output 5 days later. Hb 72 g/L, platelets 40 x10^9/L, creatinine 260 µmol/L, fragments on film.\n(a) What is the diagnosis and likely organism?\n(b) What is the mainstay of management?",
-  "answer": "- (a) Typical (diarrhoea-associated) haemolytic uraemic syndrome, Shiga toxin-producing E. coli O157:H7\n- (b) Supportive: fluid/electrolyte management, red cell transfusion if needed, renal replacement therapy if required; avoid antibiotics and antimotility agents",
-  "points": [
-   "Haemolytic uraemic syndrome",
-   "E. coli O157 Shiga toxin",
-   "Supportive care",
-   "Dialysis if needed",
-   "Avoid antibiotics/antimotility agents"
-  ],
-  "system": "Haematology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-haematology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "stem": "A 62-year-old woman has a persistent platelet count of 950 x10^9/L, erythromelalgia and a previous TIA. Inflammatory markers and ferritin are normal.\n(a) What is the likely diagnosis?\n(b) Name the commonest associated mutation.\n(c) Outline management.",
-  "answer": "- (a) Essential thrombocythaemia\n- (b) JAK2 V617F (others: CALR, MPL)\n- (c) High risk (age >60, prior thrombosis): cytoreduction with hydroxycarbamide plus low-dose aspirin; manage cardiovascular risk factors",
-  "points": [
-   "Essential thrombocythaemia",
-   "JAK2 V617F (CALR/MPL)",
-   "Low-dose aspirin",
-   "Hydroxycarbamide for high risk",
-   "Exclude reactive causes"
-  ],
   "system": "Haematology",
   "tags": [
    "Initially Generated"
@@ -35774,27 +33927,6 @@
   ]
  },
  {
-  "id": "mrcp1g-immunology-4b-05",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "immunology",
-  "stem": "A 24-year-old woman develops wheeze, facial swelling and a BP of 78/40 mmHg minutes after an IV co-amoxiclav dose.\n\n(a) What is the immediate drug management?\n(b) Which blood test helps confirm the diagnosis, and when should it be taken?\n(c) What should happen before discharge?",
-  "answer": "- (a) Stop the drug; IM adrenaline 500 micrograms (0.5 mL of 1:1000) into the anterolateral thigh, repeated after 5 minutes if no improvement; high-flow oxygen, lie flat with legs raised, IV fluid bolus\n- (b) Mast cell tryptase: as soon as possible after treatment begins, at 1-2 h, and a baseline at 24 h or later\n- (c) Observe (risk of biphasic reaction), refer to an allergy clinic, document the penicillin allergy, and give an adrenaline auto-injector with training if indicated",
-  "points": [
-   "IM adrenaline 500 micrograms, anterolateral thigh",
-   "Repeat after 5 min if no response",
-   "Mast cell tryptase timing (onset, 1-2 h, 24 h)",
-   "Observe for biphasic reaction",
-   "Allergy clinic referral and document the allergy"
-  ],
-  "system": "Immunology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-immunology-4b-06",
   "type": "MTF",
   "exam": [
@@ -35830,90 +33962,6 @@
    }
   ],
   "flip": "Ciclosporin/tacrolimus = calcineurin; sirolimus = mTOR; MMF = IMPDH.",
-  "system": "Immunology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-immunology-4b-07",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "immunology",
-  "stem": "A 31-year-old woman has had three consecutive first-trimester miscarriages. Her APTT is prolonged and does not correct with mixing studies.\n\n(a) What is the likely diagnosis?\n(b) Which antibodies should be tested, and how is persistence confirmed?\n(c) How should a future pregnancy be managed?",
-  "answer": "- (a) Antiphospholipid syndrome (lupus anticoagulant)\n- (b) Lupus anticoagulant, anticardiolipin and anti-beta2-glycoprotein I antibodies; repeat at least 12 weeks apart\n- (c) Low-dose aspirin once pregnancy is confirmed, plus prophylactic LMWH; avoid warfarin (teratogenic)",
-  "points": [
-   "Antiphospholipid syndrome",
-   "Lupus anticoagulant, anticardiolipin, anti-beta2-GPI",
-   "Repeat testing 12 weeks apart",
-   "Aspirin plus LMWH in pregnancy",
-   "Avoid warfarin in pregnancy"
-  ],
-  "system": "Immunology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-immunology-4b-08",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "immunology",
-  "stem": "A 28-year-old man has had four episodes of pneumonia in two years and recurrent sinusitis. IgG, IgA and IgM are all low, but B-cell numbers are normal.\n\n(a) What is the most likely diagnosis?\n(b) How would you confirm a failure of specific antibody production?\n(c) What is the main treatment?",
-  "answer": "- (a) Common variable immunodeficiency (CVID)\n- (b) Poor response to test immunisation (e.g. pneumococcal polysaccharide and tetanus vaccines), measuring specific antibodies before and after\n- (c) Lifelong immunoglobulin replacement (IV or subcutaneous), with prompt antibiotics for infections",
-  "points": [
-   "CVID",
-   "Low IgG plus low IgA and/or IgM",
-   "Poor vaccine response on test immunisation",
-   "Immunoglobulin replacement",
-   "Prompt antibiotics; monitor for bronchiectasis and lymphoma"
-  ],
-  "system": "Immunology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-immunology-4b-09",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "immunology",
-  "stem": "Minutes after the vascular clamps are released in a renal transplant, the kidney becomes mottled and cyanosed.\n\n(a) What type of rejection is this?\n(b) What is the mechanism?\n(c) How is it prevented?",
-  "answer": "- (a) Hyperacute rejection\n- (b) Pre-formed recipient antibodies (anti-ABO or anti-HLA class I) bind donor endothelium, activate complement, and cause thrombosis and ischaemic necrosis of the graft\n- (c) ABO compatibility and a pre-transplant cross-match (recipient serum against donor lymphocytes); the graft must be removed",
-  "points": [
-   "Hyperacute rejection",
-   "Pre-formed antibody (ABO/HLA)",
-   "Complement activation and thrombosis",
-   "ABO matching and cross-match prevent it",
-   "Irreversible; remove the graft"
-  ],
-  "system": "Immunology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-immunology-4b-10",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "immunology",
-  "stem": "A renal transplant recipient on tacrolimus has a creatinine that has risen from 110 to 160 micromol/L, 2 weeks after starting clarithromycin.\n\n(a) What is the likely explanation?\n(b) What investigation would you request first?",
-  "answer": "- (a) Clarithromycin inhibits CYP3A4, raising tacrolimus levels and causing calcineurin-inhibitor nephrotoxicity\n- (b) A trough tacrolimus level; consider biopsy if levels are normal, to exclude acute rejection",
-  "points": [
-   "CYP3A4 inhibition by clarithromycin",
-   "Raised tacrolimus level",
-   "Calcineurin-inhibitor nephrotoxicity",
-   "Measure trough tacrolimus level",
-   "Exclude acute rejection"
-  ],
   "system": "Immunology",
   "tags": [
    "Initially Generated"
@@ -37964,7 +36012,6 @@
    }
   ],
   "flip": "POAG with cupping: start a prostaglandin analogue (or 360-degree SLT per NICE).",
-  "check": true,
   "system": "Medical Ophthalmology",
   "tags": [
    "Initially Generated"
@@ -38457,7 +36504,6 @@
    }
   ],
   "flip": "Hydroxychloroquine: bull's-eye maculopathy; screen with OCT + fields after 5 years (sooner if risk).",
-  "check": true,
   "system": "Medical Ophthalmology",
   "tags": [
    "Initially Generated"
@@ -38950,177 +36996,6 @@
    }
   ],
   "flip": "Keratitis: contact lenses and Pseudomonas; HSV dendrites need antivirals, never steroids alone.",
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 68-year-old long-sighted woman presents 2 hours after the onset of a severely painful red right eye, haloes around lights, headache and vomiting. Visual acuity is reduced; the cornea is hazy and the pupil fixed and mid-dilated.\n\n(a) What is the most likely diagnosis?\n(b) List the immediate medical treatments.\n(c) What is the definitive treatment, and what should be offered to the other eye?",
-  "answer": "- (a) Acute angle-closure glaucoma (primary angle closure)\n- (b) Urgent same-day ophthalmology; IV/oral acetazolamide; topical beta-blocker (timolol), alpha-2 agonist (apraclonidine/brimonidine) and steroid; pilocarpine once IOP is falling; analgesia and antiemetic; consider IV mannitol if refractory; lie supine\n- (c) Laser peripheral iridotomy (or lens extraction); prophylactic laser iridotomy to the fellow eye",
-  "points": [
-   "Acute angle-closure glaucoma",
-   "Acetazolamide",
-   "Topical pressure-lowering drops including pilocarpine/beta-blocker",
-   "Urgent ophthalmology referral",
-   "Laser peripheral iridotomy",
-   "Prophylactic iridotomy of fellow eye"
-  ],
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 76-year-old woman reports sudden loss of vision in her left eye this morning. She has had 4 weeks of headache, scalp tenderness and pain in her jaw when eating. The left optic disc is pale and swollen.\n\n(a) What is the most likely diagnosis?\n(b) Which investigations would you request?\n(c) Outline immediate management.",
-  "answer": "- (a) Arteritic anterior ischaemic optic neuropathy due to giant cell arteritis\n- (b) ESR and CRP (plus FBC, platelets); temporal artery ultrasound (halo sign) and/or temporal artery biopsy\n- (c) Start high-dose steroids immediately without waiting for results (with visual loss: IV methylprednisolone, then high-dose oral prednisolone); urgent ophthalmology/rheumatology; bone and gastric protection",
-  "points": [
-   "Giant cell arteritis / arteritic AION",
-   "ESR and CRP",
-   "Temporal artery biopsy or ultrasound",
-   "Immediate high-dose corticosteroids before results",
-   "IV methylprednisolone given visual loss"
-  ],
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 58-year-old man with a 40 pack-year smoking history has a 2-month history of right shoulder pain radiating down the inner arm, and wasting of the small muscles of the right hand. He has a mild right ptosis and a smaller right pupil.\n\n(a) What eye syndrome is present and what is the likely cause?\n(b) Which investigation would you request first?",
-  "answer": "- (a) Right Horner syndrome (ptosis, miosis, possibly anhidrosis) from a Pancoast (superior sulcus) tumour of the right lung apex invading the sympathetic chain and lower brachial plexus (C8/T1)\n- (b) Chest X-ray, followed by CT chest (and tissue diagnosis)",
-  "points": [
-   "Horner syndrome",
-   "Pancoast / apical lung tumour",
-   "Sympathetic chain involvement (preganglionic)",
-   "T1 brachial plexus involvement explains hand wasting",
-   "Chest X-ray then CT chest"
-  ],
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 71-year-old man with peripheral vascular disease and type 2 diabetes has gradual loss of vision in his right eye with an aching periorbital pain. Fundoscopy shows narrowed retinal arteries, dilated but non-tortuous veins and mid-peripheral dot-blot haemorrhages; there is new vessel growth on the iris.\n\n(a) What is the most likely diagnosis?\n(b) What is the usual underlying cause and how would you confirm it?\n(c) Give two management priorities.",
-  "answer": "- (a) Ocular ischaemic syndrome (chronic ocular hypoperfusion)\n- (b) Severe ipsilateral carotid artery stenosis or occlusion (usually >90%); carotid duplex ultrasound, then CTA/MRA\n- (c) Vascular referral for carotid endarterectomy/stenting where appropriate; panretinal photocoagulation and/or anti-VEGF for neovascularisation; control IOP (neovascular glaucoma); aggressive cardiovascular risk factor management (antiplatelet, statin, BP, glycaemia)",
-  "points": [
-   "Ocular ischaemic syndrome",
-   "Severe ipsilateral carotid stenosis",
-   "Carotid duplex ultrasound",
-   "Carotid revascularisation referral",
-   "PRP/anti-VEGF for neovascularisation",
-   "Cardiovascular risk reduction"
-  ],
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 54-year-old woman with seropositive rheumatoid arthritis complains of gritty, burning eyes and a dry mouth. Visual acuity is normal and the eyes are white.\n\n(a) What is the most likely ocular diagnosis and underlying syndrome?\n(b) Name a bedside test to confirm reduced tear production.\n(c) Outline first-line management.",
-  "answer": "- (a) Keratoconjunctivitis sicca (dry eye) due to secondary Sjogren syndrome\n- (b) Schirmer test (wetting <5 mm in 5 minutes); fluorescein/lissamine staining and tear break-up time support it\n- (c) Preservative-free artificial tears/lubricants, lubricating ointment at night; lid hygiene; punctal plugs or topical ciclosporin if refractory; optimise RA control",
-  "points": [
-   "Keratoconjunctivitis sicca",
-   "Secondary Sjogren syndrome",
-   "Schirmer test",
-   "Artificial tears / lubricants",
-   "Escalation e.g. punctal plugs or topical ciclosporin"
-  ],
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "An 18-month-old child is brought by her parents, who have noticed that her left eye turns inwards in photographs. On examination the corneal light reflex is displaced in the left eye and the left red reflex appears white.\n\n(a) What is the most important diagnosis to exclude, and how urgently should she be referred?\n(b) If no structural cause is found, what visual complication of the squint must be prevented?\n(c) How is this complication treated?",
-  "answer": "- (a) Retinoblastoma (leukocoria with secondary strabismus); urgent referral to ophthalmology (seen within 2 weeks, or sooner per local pathway)\n- (b) Amblyopia (lazy eye) from suppression of the deviating eye\n- (c) Correct refractive error with glasses, then occlusion (patching) of the good eye or atropine penalisation; surgery for cosmesis/alignment if persistent",
-  "points": [
-   "Leukocoria",
-   "Retinoblastoma",
-   "Urgent ophthalmology referral",
-   "Amblyopia",
-   "Glasses then patching or atropine penalisation"
-  ],
-  "check": true,
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 24-year-old man has had difficulty seeing in the dark since his teens and now keeps bumping into objects at the sides. His central acuity is good. Fundoscopy shows peripheral black pigment clumps, attenuated arterioles and a waxy pale optic disc.\n\n(a) What is the diagnosis?\n(b) Which investigation is most useful to confirm it and what would it show?\n(c) Name two systemic syndromes associated with this condition.",
-  "answer": "- (a) Retinitis pigmentosa (rod-cone dystrophy)\n- (b) Electroretinography (ERG): reduced/absent rod (scotopic) responses, later cone responses; visual fields show constriction/ring scotoma; genetic testing\n- (c) Any two: Usher syndrome (deafness), Refsum disease (raised phytanic acid), abetalipoproteinaemia (Bassen-Kornzweig), Kearns-Sayre syndrome, Bardet-Biedl syndrome",
-  "points": [
-   "Retinitis pigmentosa",
-   "Night blindness and peripheral (tunnel) field loss",
-   "Bone-spicule pigmentation, arteriolar attenuation, waxy disc",
-   "Electroretinogram reduced rod responses",
-   "Associated syndrome e.g. Usher, Refsum, abetalipoproteinaemia, Kearns-Sayre"
-  ],
-  "system": "Medical Ophthalmology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-medical-ophthalmology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "medical-ophthalmology",
-  "stem": "A 33-year-old woman with Crohn's disease has a 2-day history of a red left eye with mild discomfort but no visual change. There is a sectoral area of redness in the temporal white of the eye.\n\n(a) Give two possible diagnoses for this sectoral red eye.\n(b) Which bedside clinical feature or test helps distinguish them?\n(c) How would you manage the more benign diagnosis?",
-  "answer": "- (a) Episcleritis (most likely) and scleritis\n- (b) Phenylephrine 10% drops blanch superficial episcleral vessels but not deep scleral vessels; episcleral vessels are mobile over the sclera; scleritis is severely painful, tender and bluish-violet\n- (c) Reassurance (self-limiting); cool compresses and lubricants; oral NSAID or short course of topical steroid if symptomatic; treat underlying IBD; refer if pain, visual change or no improvement",
-  "points": [
-   "Episcleritis",
-   "Scleritis",
-   "Phenylephrine blanching test",
-   "Pain and vessel mobility distinguish",
-   "Reassurance, lubricants, NSAID for episcleritis"
-  ],
   "system": "Medical Ophthalmology",
   "tags": [
    "Initially Generated"
@@ -41418,7 +39293,6 @@
    }
   ],
   "flip": "Enhancing mass in IAM/CPA on gadolinium MRI with unilateral SNHL = vestibular schwannoma.",
-  "check": true,
   "system": "Neurology",
   "tags": [
    "Initially Generated"
@@ -41583,7 +39457,6 @@
    }
   ],
   "flip": "Cavernous sinus: lateral wall III, IV, V1, V2; VI within the sinus with the ICA (affected first).",
-  "check": true,
   "system": "Neurology",
   "tags": [
    "Initially Generated"
@@ -42076,179 +39949,6 @@
    }
   ],
   "flip": "FSHD: AD, asymmetrical facial and scapular weakness, winging, little cardiac involvement.",
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 22-year-old man is struck on the side of the head by a cricket ball. He is briefly unconscious, then talks normally for 2 hours before becoming drowsy with a dilating right pupil. (a) What is the most likely diagnosis? (b) Which vessel is typically injured? (c) What is the expected CT appearance?",
-  "answer": "- (a) Extradural (epidural) haematoma with a lucid interval\n- (b) Middle meningeal artery, often with temporal/pterion skull fracture\n- (c) Biconvex (lentiform) hyperdense collection that does not cross suture lines\n- Management: urgent neurosurgical evacuation (craniotomy)",
-  "points": [
-   "Extradural haematoma",
-   "Lucid interval",
-   "Middle meningeal artery",
-   "Biconvex/lentiform hyperdensity",
-   "Does not cross sutures",
-   "Urgent neurosurgical evacuation"
-  ],
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 68-year-old woman has severe left ear pain followed by a left facial weakness involving the forehead. Vesicles are seen in the external auditory canal. (a) What is the diagnosis and causative organism? (b) Outline the treatment.",
-  "answer": "- (a) Ramsay Hunt syndrome (herpes zoster oticus): reactivation of varicella zoster virus in the geniculate ganglion\n- (b) Oral aciclovir (or valaciclovir) plus oral prednisolone, ideally within 72 hours\n- Eye protection (lubricants, taping) if incomplete closure\n- Prognosis for facial recovery worse than Bell's palsy",
-  "points": [
-   "Ramsay Hunt syndrome",
-   "Varicella zoster virus",
-   "Geniculate ganglion",
-   "Antiviral (aciclovir/valaciclovir)",
-   "Corticosteroid",
-   "Eye protection"
-  ],
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 35-year-old man develops progressive ascending leg weakness and paraesthesia 2 weeks after a diarrhoeal illness. Reflexes are absent. (a) What CSF finding supports the diagnosis? (b) Name two disease-modifying treatments. (c) What bedside test monitors for respiratory compromise?",
-  "answer": "- (a) Raised CSF protein with normal white cell count (albuminocytological dissociation)\n- (b) Intravenous immunoglobulin; plasma exchange\n- (c) Serial forced vital capacity (FVC)\n- Steroids are not effective",
-  "points": [
-   "Albuminocytological dissociation",
-   "IV immunoglobulin",
-   "Plasma exchange",
-   "Serial FVC",
-   "Campylobacter as trigger"
-  ],
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 27-year-old woman with BMI 38 kg/m2 presents with headaches and transient visual obscurations. Fundoscopy shows bilateral papilloedema. MRI and MR venography are normal. (a) What is the likely diagnosis? (b) What would lumbar puncture show? (c) Give two management options.",
-  "answer": "- (a) Idiopathic intracranial hypertension\n- (b) Raised opening pressure (>25 cmH2O) with normal CSF composition\n- (c) Weight loss; acetazolamide; (topiramate)\n- Surgical options for threatened vision: optic nerve sheath fenestration or CSF shunting",
-  "points": [
-   "Idiopathic intracranial hypertension",
-   "Raised opening pressure",
-   "Normal CSF constituents",
-   "Weight loss",
-   "Acetazolamide",
-   "Surgery if vision threatened"
-  ],
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 38-year-old male smoker has nightly attacks of excruciating right periorbital pain lasting 45 minutes, with ipsilateral lacrimation, rhinorrhoea and ptosis. He paces the room during attacks. (a) What is the diagnosis? (b) Give two acute treatments. (c) What is the first-line preventive agent and what monitoring does it require?",
-  "answer": "- (a) Cluster headache (trigeminal autonomic cephalalgia)\n- (b) High-flow 100% oxygen (12-15 L/min); subcutaneous or intranasal sumatriptan\n- (c) Verapamil; ECG monitoring for heart block/PR prolongation",
-  "points": [
-   "Cluster headache",
-   "High-flow oxygen",
-   "Subcutaneous/intranasal triptan",
-   "Verapamil",
-   "ECG monitoring"
-  ],
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 45-year-old man with a recent infected boil on his nose develops fever, bilateral proptosis, chemosis and painful ophthalmoplegia. (a) What is the likely diagnosis? (b) Which cranial nerves may be affected? (c) What imaging confirms it?",
-  "answer": "- (a) Septic cavernous sinus thrombosis\n- (b) Oculomotor (III), trochlear (IV), ophthalmic (V1) and maxillary (V2) divisions of trigeminal, abducens (VI)\n- (c) Contrast-enhanced CT or MRI with venography\n- Treat with IV antibiotics (anticoagulation sometimes considered)",
-  "points": [
-   "Cavernous sinus thrombosis",
-   "CN III, IV, VI",
-   "V1 and V2",
-   "Abducens often first affected",
-   "CT/MR venography",
-   "IV antibiotics"
-  ],
-  "check": true,
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 60-year-old woman has brief spells of vertigo when rolling over in bed. Hearing is normal. (a) Name the diagnostic manoeuvre and its positive finding. (b) What is the treatment? (c) Why are vestibular sedatives not recommended long term?",
-  "answer": "- (a) Dix-Hallpike manoeuvre: torsional, upbeating (geotropic) nystagmus after a short latency, fatiguable, with vertigo\n- (b) Epley (canalith repositioning) manoeuvre; Brandt-Daroff exercises\n- (c) Ineffective for BPPV and delay central vestibular compensation",
-  "points": [
-   "Dix-Hallpike",
-   "Torsional upbeating nystagmus with latency",
-   "Epley manoeuvre",
-   "Brandt-Daroff exercises",
-   "Sedatives impair compensation"
-  ],
-  "system": "Neurology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-neurology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "neurology",
-  "stem": "A 29-year-old woman taking the combined oral contraceptive pill presents 3 weeks postpartum with worsening headache and a focal seizure. (a) What diagnosis must be excluded? (b) What is the investigation of choice? (c) What is the initial treatment?",
-  "answer": "- (a) Cerebral venous sinus thrombosis\n- (b) MR venography (or CT venography)\n- (c) Anticoagulation with low molecular weight heparin, even if venous haemorrhage present, followed by oral anticoagulation\n- Stop COCP; treat seizures",
-  "points": [
-   "Cerebral venous sinus thrombosis",
-   "Prothrombotic risk factors (postpartum, COCP)",
-   "MR/CT venography",
-   "LMWH anticoagulation",
-   "Anticoagulate despite haemorrhage"
-  ],
   "system": "Neurology",
   "tags": [
    "Initially Generated"
@@ -44217,7 +41917,6 @@
    }
   ],
   "flip": "Cervical cancer + hydronephrosis = stage IIIB.",
-  "check": true,
   "system": "Oncology",
   "tags": [
    "Initially Generated"
@@ -44300,7 +41999,6 @@
    }
   ],
   "flip": "Spinal mets pain, no neuro: MRI within 1 week; neuro signs: within 24 h.",
-  "check": true,
   "system": "Oncology",
   "tags": [
    "Initially Generated"
@@ -44424,7 +42122,6 @@
    }
   ],
   "flip": "Stage I seminoma: surveillance or single-dose carboplatin.",
-  "check": true,
   "img": "./packs/notes/pashtaste1/img/oncology/image8.webp",
   "system": "Oncology",
   "tags": [
@@ -45165,173 +42862,6 @@
    }
   ],
   "flip": "Hypercalcaemia of malignancy: PTH low, fluids first, bisphosphonate works over days.",
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 66-year-old man with known metastatic prostate cancer presents with 3 days of worsening thoracic back pain, bilateral leg weakness and difficulty passing urine. (a) What is the most likely diagnosis? (b) What is the investigation of choice and its timing? (c) What immediate drug treatment should be given?",
-  "answer": "- (a) Metastatic spinal cord compression\n- (b) Whole-spine MRI, urgently (within 24 hours; immediately if neurological signs)\n- (c) Dexamethasone 16 mg orally/IV daily with PPI cover, plus analgesia\n- Then definitive radiotherapy and/or surgical decompression; consider urinary catheter",
-  "points": [
-   "Metastatic spinal cord compression",
-   "Whole-spine MRI",
-   "Urgent: within 24 hours",
-   "Dexamethasone 16 mg daily",
-   "Radiotherapy or surgical decompression"
-  ],
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 28-year-old man has a painless hard lump in the left testis. Ultrasound confirms an intratesticular solid mass. (a) Name three serum tumour markers to measure. (b) What is the definitive diagnostic and therapeutic procedure? (c) Which lymph node group is the first site of lymphatic spread?",
-  "answer": "- (a) AFP, beta-hCG, LDH\n- (b) Radical inguinal orchidectomy (avoid trans-scrotal approach)\n- (c) Para-aortic (retroperitoneal) lymph nodes",
-  "points": [
-   "AFP",
-   "Beta-hCG",
-   "LDH",
-   "Radical inguinal orchidectomy",
-   "Para-aortic nodes"
-  ],
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 59-year-old man who smokes presents with visible haematuria, a left flank mass and weight loss. Bloods show haemoglobin 192 g/L and calcium 2.95 mmol/L. (a) What is the most likely diagnosis? (b) Explain the two blood abnormalities. (c) What imaging is used for diagnosis and staging?",
-  "answer": "- (a) Renal cell carcinoma\n- (b) Polycythaemia from ectopic erythropoietin; hypercalcaemia from PTHrP secretion (or bone metastases)\n- (c) CT abdomen/pelvis with contrast plus CT chest for staging",
-  "points": [
-   "Renal cell carcinoma",
-   "Ectopic erythropoietin",
-   "PTHrP / bone metastases",
-   "Contrast CT abdomen and chest"
-  ],
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 70-year-old man with newly diagnosed metastatic prostate cancer is to start goserelin. (a) Explain the mechanism of action of goserelin. (b) What complication may occur in the first weeks and how is it prevented? (c) List two long-term adverse effects of androgen deprivation.",
-  "answer": "- (a) GnRH (LHRH) agonist: continuous stimulation down-regulates pituitary GnRH receptors, reducing LH and testosterone to castrate levels\n- (b) Tumour flare from initial LH/testosterone surge (bone pain, cord compression, retention); prevent with an anti-androgen e.g. bicalutamide started before and continued for first weeks\n- (c) Osteoporosis, hot flushes, loss of libido/erectile dysfunction, gynaecomastia, metabolic syndrome/cardiovascular risk",
-  "points": [
-   "GnRH agonist with receptor down-regulation",
-   "Initial testosterone surge causes tumour flare",
-   "Anti-androgen cover (bicalutamide)",
-   "Osteoporosis",
-   "Hot flushes or sexual dysfunction"
-  ],
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 64-year-old woman, a former 40 pack-year smoker, has one episode of painless visible haematuria. (a) What is the appropriate referral? (b) What is the key diagnostic investigation? (c) Give two risk factors for urothelial carcinoma other than smoking.",
-  "answer": "- (a) Suspected cancer pathway referral (2-week wait) to urology: age 45 or over with unexplained visible haematuria\n- (b) Flexible cystoscopy (with CT urogram for upper tract); TURBT for histology and staging\n- (c) Aromatic amines (dye, rubber, leather industries), cyclophosphamide, pelvic radiotherapy, chronic catheterisation/stones (squamous), schistosomiasis (squamous)",
-  "points": [
-   "2-week-wait urology referral",
-   "Age 45 or over with visible haematuria",
-   "Flexible cystoscopy",
-   "Occupational aromatic amines",
-   "Cyclophosphamide or pelvic radiotherapy"
-  ],
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 41-year-old woman presents with postcoital bleeding. She has not attended cervical screening for 9 years. Speculum examination shows an irregular friable cervical lesion. (a) What is the most likely diagnosis? (b) Name the causative virus and two oncogenic types. (c) How is the diagnosis confirmed?",
-  "answer": "- (a) Cervical carcinoma (most likely squamous cell)\n- (b) Human papillomavirus, types 16 and 18\n- (c) Urgent colposcopy (2-week-wait referral) with biopsy for histology; then MRI pelvis for staging (FIGO)",
-  "points": [
-   "Cervical carcinoma",
-   "HPV",
-   "Types 16 and 18",
-   "Colposcopy and biopsy",
-   "Do not rely on a screening smear for a visible lesion"
-  ],
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 72-year-old man with metastatic lung cancer under palliative care is breathless at rest. Oxygen saturation is 95% on air. Chest X-ray shows no effusion and haemoglobin is normal. (a) Give two non-pharmacological measures. (b) What is the first-line drug for breathlessness, with a typical starting dose? (c) When is oxygen indicated?",
-  "answer": "- (a) Handheld fan to face, open window, positioning, breathing control/pacing techniques, anxiety management\n- (b) Low-dose oral morphine, e.g. immediate-release 1-2.5 mg 4-hourly as needed (or modified-release 10 mg daily) in opioid-naive patients\n- (c) Only if hypoxaemic (e.g. saturations below about 90%); not routinely when normoxaemic",
-  "points": [
-   "Handheld fan",
-   "Breathing techniques or positioning",
-   "Low-dose oral morphine",
-   "Oxygen only if hypoxaemic"
-  ],
-  "check": true,
-  "system": "Oncology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-oncology-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "oncology",
-  "stem": "A 61-year-old woman with metastatic breast cancer presents with confusion, constipation and polyuria. Corrected calcium is 3.4 mmol/L. (a) What is the immediate management? (b) Name the next drug treatment and its mechanism. (c) Give two mechanisms of hypercalcaemia in malignancy.",
-  "answer": "- (a) Aggressive IV rehydration with 0.9% sodium chloride (e.g. 3-4 L over 24 hours as tolerated), monitor fluid balance and U&E\n- (b) IV bisphosphonate (zoledronic acid or pamidronate): inhibits osteoclast-mediated bone resorption; effect over 2-4 days\n- (c) PTHrP secretion (humoral); local osteolysis by bone metastases; ectopic calcitriol (lymphoma)",
-  "points": [
-   "IV 0.9% sodium chloride",
-   "IV bisphosphonate",
-   "Osteoclast inhibition",
-   "PTHrP",
-   "Osteolytic metastases"
-  ],
   "system": "Oncology",
   "tags": [
    "Initially Generated"
@@ -47547,7 +45077,6 @@
    }
   ],
   "flip": "Terminal secretions: hyoscine butylbromide or glycopyrronium.",
-  "check": true,
   "system": "Palliative Medicine and End of Life Care",
   "tags": [
    "Initially Generated"
@@ -48041,6 +45570,7 @@
    }
   ],
   "flip": "Secretions: hyoscine butylbromide; agitation: midazolam; no prokinetic in obstruction with colic.",
+  "check": true,
   "system": "Palliative Medicine and End of Life Care",
   "tags": [
    "Initially Generated"
@@ -48247,169 +45777,6 @@
    }
   ],
   "flip": "HE precipitants: bleeding, infection, constipation, hypokalaemia, sedatives.",
-  "check": true,
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 68-year-old woman with metastatic lung cancer takes modified-release morphine 60 mg twice daily. (a) What oral immediate-release breakthrough dose would you prescribe? (b) She can no longer swallow; what 24-hour subcutaneous morphine dose via syringe driver is equivalent?",
-  "answer": "- (a) Total daily oral = 120 mg; breakthrough = 1/6 = **20 mg oral morphine IR PRN**\n- (b) SC morphine is ~2x as potent: **60 mg over 24 h** by syringe driver\n- SC breakthrough = 1/6 of 60 = 10 mg",
-  "points": [
-   "Total daily dose 120 mg",
-   "Breakthrough 20 mg (1/6)",
-   "SC dose = half oral = 60 mg/24 h",
-   "SC breakthrough 10 mg"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 74-year-old man with metastatic prostate cancer on regular oral morphine develops twitching jerks and visual hallucinations. eGFR has fallen to 18 mL/min/1.73 m2. (a) What is the likely diagnosis? (b) Why has it occurred? (c) Outline management.",
-  "answer": "- (a) **Opioid toxicity** (neurotoxicity: myoclonus, hallucinations)\n- (b) Accumulation of renally excreted active metabolites (morphine-6- and morphine-3-glucuronide) in renal impairment\n- (c) Reduce/stop morphine; switch to an opioid safer in renal failure (e.g. alfentanil or fentanyl, seek palliative advice); hydrate, treat reversible cause; naloxone only if respiratory depression",
-  "points": [
-   "Opioid toxicity",
-   "Metabolite (M3G/M6G) accumulation in renal failure",
-   "Reduce/switch opioid (fentanyl/alfentanil)",
-   "Naloxone only if respiratory depression"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 59-year-old man with alcohol-related cirrhosis presents confused with a flapping tremor. He had melaena yesterday. (a) Name the diagnosis. (b) List two precipitants to look for. (c) Give first-line drug treatment and the drug used to prevent recurrence.",
-  "answer": "- (a) **Hepatic encephalopathy**\n- (b) GI bleed (present), infection/SBP, constipation, hypokalaemia/electrolyte disturbance, sedatives, dehydration/diuretics\n- (c) **Lactulose** (titrate to 2-3 soft stools/day); **rifaximin** for secondary prevention",
-  "points": [
-   "Hepatic encephalopathy",
-   "Precipitants: GI bleed, infection, constipation, hypokalaemia, sedatives",
-   "Lactulose first line",
-   "Rifaximin for prevention"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 63-year-old man has 6 months of progressive weakness, wasting and fasciculations in the hands with brisk reflexes and extensor plantars. Sensation is normal. (a) What is the most likely diagnosis? (b) Name the disease-modifying drug and its mechanism. (c) Name two interventions that improve survival or quality of life.",
-  "answer": "- (a) **Motor neurone disease (ALS)** - mixed UMN and LMN signs, no sensory loss\n- (b) **Riluzole** - reduces glutamate release (anti-glutamatergic)\n- (c) Non-invasive ventilation for respiratory failure; gastrostomy for dysphagia/weight loss; MDT care",
-  "points": [
-   "MND/ALS",
-   "Mixed UMN + LMN signs, sensation spared",
-   "Riluzole - anti-glutamate",
-   "NIV improves survival",
-   "Gastrostomy for nutrition"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 71-year-old woman with metastatic breast cancer on regular oxycodone has not opened her bowels for 6 days. (a) List three causes to consider other than opioids. (b) Which laxative regimen is first line? (c) Name a drug option if this fails.",
-  "answer": "- (a) Hypercalcaemia, dehydration, reduced mobility/intake, spinal cord compression, bowel obstruction, hypothyroidism, other drugs (ondansetron, antimuscarinics)\n- (b) **Stimulant (senna) plus softener** (e.g. docusate), or osmotic e.g. macrogol\n- (c) **Methylnaltrexone** SC (peripheral opioid antagonist) once obstruction excluded",
-  "points": [
-   "Hypercalcaemia",
-   "Spinal cord compression / obstruction",
-   "Stimulant + softener first line",
-   "Methylnaltrexone if refractory",
-   "Exclude obstruction before stimulants"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "An 84-year-old man 3 days after a stroke develops fever and crackles at the right base after being fed despite a failed swallow screen. (a) What is the likely diagnosis? (b) Why is the right lower lobe typically affected? (c) Give two preventive measures.",
-  "answer": "- (a) **Aspiration pneumonia**\n- (b) Right main bronchus is wider, shorter and more vertical\n- (c) Nil by mouth until SALT swallow assessment; texture-modified diet/thickened fluids; upright positioning; oral hygiene; NG feeding if needed",
-  "points": [
-   "Aspiration pneumonia",
-   "Right main bronchus wider and more vertical",
-   "Swallow screen/SALT before oral intake",
-   "Upright positioning, modified diet, oral care"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 78-year-old woman is recognised to be in the last days of life from metastatic colorectal cancer. (a) Name four symptoms for which anticipatory medicines should be prescribed. (b) Give a suitable drug for each.",
-  "answer": "- Pain: **morphine** SC (or oxycodone/alfentanil if renal impairment)\n- Agitation/anxiety: **midazolam** SC\n- Nausea/vomiting: **levomepromazine** or haloperidol SC\n- Respiratory secretions: **hyoscine butylbromide** (or glycopyrronium) SC",
-  "points": [
-   "Pain - SC opioid",
-   "Agitation - midazolam",
-   "Nausea - levomepromazine/haloperidol",
-   "Secretions - hyoscine butylbromide/glycopyrronium"
-  ],
-  "system": "Palliative Medicine and End of Life Care",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "palliative-medicine-and-end-of-life-care",
-  "stem": "A 30-year-old woman presents after a salicylate overdose with a rising plasma level. (a) Explain how urinary alkalinisation increases salicylate elimination. (b) What agent is used? (c) Give one indication for haemodialysis.",
-  "answer": "- (a) **Ion trapping**: salicylate is a weak acid; alkaline urine increases its ionised fraction, which cannot be reabsorbed across the tubule\n- (b) IV **sodium bicarbonate** (target urine pH 7.5-8.5)\n- (c) Very high salicylate level (e.g. >700 mg/L), severe acidosis, seizures/coma, AKI, pulmonary oedema",
-  "points": [
-   "Weak acid ionised in alkaline urine",
-   "Ion trapping reduces tubular reabsorption",
-   "IV sodium bicarbonate",
-   "Haemodialysis for very high level, acidosis, CNS features, AKI or pulmonary oedema"
-  ],
   "system": "Palliative Medicine and End of Life Care",
   "tags": [
    "Initially Generated"
@@ -50190,7 +47557,7 @@
    {
     "t": "Stop clozapine immediately and treat as neutropenic sepsis",
     "ok": true,
-    "why": "Neutrophils <1.0 x10^9/L on clozapine (red result) mandates stopping and urgent infection management."
+    "why": "Neutrophils <1.5 x10^9/L on clozapine (red result) mandates stopping and urgent infection management."
    },
    {
     "t": "Continue clozapine and repeat FBC in 1 week",
@@ -50595,12 +47962,12 @@
    "MRCP1"
   ],
   "subject": "psychiatry",
-  "stem": "A 9-year-old boy is diagnosed with ADHD and methylphenidate is planned. His uncle died suddenly aged 30. Examination is normal. Which assessment is most important before starting treatment?",
+  "stem": "A 9-year-old boy is diagnosed with ADHD and methylphenidate is planned. His older brother died suddenly aged 19 of a suspected cardiac cause. Examination is normal. Which assessment is most important before starting treatment?",
   "opts": [
    {
     "t": "ECG and cardiology review",
     "ok": true,
-    "why": "Family history of sudden cardiac death warrants ECG (and specialist cardiac review) before a stimulant."
+    "why": "Sudden cardiac death in a first-degree relative under 40 warrants ECG and cardiology review before a stimulant (NICE NG87)."
    },
    {
     "t": "EEG",
@@ -51362,181 +48729,6 @@
    }
   ],
   "flip": "Suicide risk: male, previous self-harm, single/divorced, recent discharge; don't use scales to predict.",
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "An 18-year-old woman with anorexia nervosa (BMI 12.8 kg/m2, minimal intake for 2 weeks) is admitted for nutritional rehabilitation. On day 3 of feeding she develops weakness and confusion. (a) Name the syndrome and the most characteristic electrolyte abnormality. (b) Explain the mechanism. (c) List three measures to prevent it.",
-  "answer": "- (a) Refeeding syndrome; hypophosphataemia (also hypokalaemia, hypomagnesaemia)\n- (b) Carbohydrate load triggers insulin release, driving phosphate, potassium and magnesium into cells; increased thiamine demand\n- (c) Start feeding cautiously (NICE CG32 high risk: no more than 10 kcal/kg/day, 5 kcal/kg/day if extreme) and increase gradually\n- Give thiamine and B vitamins before and during feeding\n- Check and replace phosphate, potassium and magnesium; monitor daily in first week, with fluid balance and ECG if needed",
-  "points": [
-   "Refeeding syndrome",
-   "Hypophosphataemia",
-   "Insulin-driven intracellular shift",
-   "Cautious calorie start with gradual increase",
-   "Thiamine before feeding",
-   "Daily electrolyte monitoring and replacement"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "A 39-year-old man with chronic schizophrenia is found drowsy on the ward. Sodium 119 mmol/L, plasma osmolality 252 mOsm/kg, urine osmolality 70 mOsm/kg, urine sodium 12 mmol/L. Staff report he drinks from taps constantly. (a) What is the most likely diagnosis? (b) How do the urine results help distinguish this from SIADH? (c) Outline management.",
-  "answer": "- (a) Psychogenic polydipsia causing dilutional hyponatraemia\n- (b) Maximally dilute urine (osmolality <100 mOsm/kg) shows ADH is suppressed; in SIADH urine is inappropriately concentrated (>100) with urine Na usually >30 mmol/L\n- (c) Fluid restriction with supervised access and daily weights; avoid over-rapid correction (limit ~8-10 mmol/L in 24 h) because aquaresis can cause rapid rise - risk of osmotic demyelination\n- Hypertonic saline only if severe symptoms (seizures, reduced consciousness)\n- Review psychiatric treatment (clozapine may help); avoid desmopressin",
-  "points": [
-   "Psychogenic polydipsia",
-   "Urine osmolality <100 = ADH suppressed",
-   "SIADH has concentrated urine",
-   "Fluid restriction",
-   "Avoid over-rapid sodium correction / ODS",
-   "Hypertonic saline only for severe symptoms"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "A 20-year-old student falls asleep in lectures despite sleeping 8 hours a night. When she laughs, her knees buckle and her jaw drops, but she remains aware. She sometimes cannot move on waking. (a) What is the diagnosis and name the episodes triggered by laughter? (b) Name two investigations that support the diagnosis. (c) Name one drug for daytime sleepiness and one for the laughter-triggered episodes.",
-  "answer": "- (a) Narcolepsy type 1 (with cataplexy); cataplexy\n- (b) Overnight polysomnography followed by multiple sleep latency test (mean sleep latency <=8 min with >=2 sleep-onset REM periods); CSF orexin (hypocretin) low; HLA-DQB1*06:02 supportive\n- (c) Sleepiness: modafinil (alternatives pitolisant, methylphenidate); cataplexy: sodium oxybate (alternatives antidepressants such as venlafaxine or clomipramine)\n- Plus sleep hygiene and scheduled daytime naps; DVLA notification",
-  "points": [
-   "Narcolepsy with cataplexy",
-   "Cataplexy with preserved consciousness",
-   "PSG + MSLT with SOREMPs",
-   "Low CSF orexin",
-   "Modafinil for sleepiness",
-   "Sodium oxybate for cataplexy"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "An 8-year-old boy is diagnosed with ADHD by a specialist. Environmental modifications and parent training have not helped. (a) What is the first-line drug? (b) List the baseline and ongoing monitoring required. (c) Name two common adverse effects.",
-  "answer": "- (a) Methylphenidate (stimulant) for children aged 5 and over\n- (b) Baseline: height, weight, heart rate, blood pressure, cardiovascular history/examination; ECG if cardiac history or abnormal findings\n- Ongoing: height and weight (plotted on growth chart), pulse and BP after each dose change and every 6 months\n- (c) Reduced appetite and weight loss/growth slowing; insomnia; headache; abdominal pain; raised heart rate and BP; irritability",
-  "points": [
-   "Methylphenidate first line",
-   "Baseline height, weight, HR, BP",
-   "ECG if cardiac history",
-   "Growth monitoring on centile chart",
-   "Appetite suppression/insomnia"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "A 32-year-old woman presents with sudden inability to move her right leg after an argument. Tone, reflexes and plantars are normal. When she flexes her left hip against resistance, the right hip extends strongly. (a) Name this clinical sign and what it indicates. (b) Name the likely diagnosis. (c) Outline management.",
-  "answer": "- (a) Hoover's sign: involuntary extension of the 'weak' leg during contralateral hip flexion shows preserved power - a positive sign of functional weakness\n- (b) Functional neurological symptom disorder (conversion disorder)\n- (c) Clear, non-judgemental explanation of the diagnosis as genuine and potentially reversible, based on positive signs\n- Avoid unnecessary repeated investigations\n- Physiotherapy; psychological therapy (CBT); treat comorbid anxiety/depression",
-  "points": [
-   "Hoover's sign",
-   "Positive sign of functional weakness",
-   "Functional neurological disorder/conversion",
-   "Explain diagnosis non-judgementally",
-   "Physiotherapy and CBT",
-   "Avoid unnecessary investigations"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "A 27-year-old man has had recurrent, unexpected episodes of palpitations, chest tightness, tremor and fear of dying, each peaking within 10 minutes, for 3 months. He now avoids going out alone. (a) What is the likely diagnosis? (b) List three organic conditions to exclude. (c) Outline NICE-recommended treatment.",
-  "answer": "- (a) Panic disorder (with agoraphobic avoidance)\n- (b) Hyperthyroidism (TFTs); arrhythmia (ECG); phaeochromocytoma; hypoglycaemia; substance misuse/caffeine or withdrawal\n- (c) Stepped care: psychoeducation/self-help, then CBT or an SSRI\n- If SSRI ineffective after 12 weeks: imipramine or clomipramine\n- Avoid benzodiazepines, sedating antihistamines and antipsychotics",
-  "points": [
-   "Panic disorder",
-   "Exclude hyperthyroidism",
-   "Exclude arrhythmia (ECG)",
-   "Exclude phaeochromocytoma/hypoglycaemia/substances",
-   "CBT or SSRI",
-   "Avoid benzodiazepines"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "A 62-year-old man's wife died 4 months ago. He cries daily, sleeps poorly and briefly 'heard' her voice calling him. He still enjoys seeing his grandchildren and denies worthlessness. (a) Is this normal grief? Justify. (b) Give three features suggesting depression instead. (c) When would prolonged grief disorder be diagnosed (ICD-11)?",
-  "answer": "- (a) Yes - normal grief: within expected timescale; brief pseudohallucinations of the deceased are common; self-esteem and capacity for pleasure preserved\n- (b) Pervasive low mood and anhedonia unrelated to the loss; worthlessness/guilt not related to the deceased; active suicidal ideation; psychomotor retardation; marked functional impairment\n- (c) Persistent pervasive longing for or preoccupation with the deceased with intense emotional pain lasting at least 6 months after the loss and exceeding cultural norms, causing significant impairment",
-  "points": [
-   "Normal grief",
-   "Pseudohallucinations of deceased are normal",
-   "Preserved self-esteem/enjoyment",
-   "Worthlessness, anhedonia, suicidality suggest depression",
-   "Prolonged grief disorder >=6 months (ICD-11)",
-   "Functional impairment beyond cultural norms"
-  ],
-  "system": "Psychiatry",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-psychiatry-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "psychiatry",
-  "stem": "A 55-year-old divorced man is medically fit for discharge after a paracetamol overdose. He took it in a hotel room after leaving a note and was found by chance. (a) List four features of this overdose that indicate high suicidal intent. (b) List four further demographic or clinical risk factors to ask about. (c) What should happen before discharge?",
-  "answer": "- (a) Planning in advance; isolation (hotel room); precautions against discovery; suicide note/final acts; belief that the method would be lethal; regret at survival\n- (b) Male, middle-aged, divorced/living alone; previous self-harm; psychiatric illness (depression, psychosis); alcohol/substance misuse; chronic physical illness/pain; unemployment, debt; family history of suicide; access to means\n- (c) Psychosocial assessment by a mental health professional before discharge (not a risk scale); safety plan, means restriction, involve family with consent, follow-up arranged",
-  "points": [
-   "Planning and isolation",
-   "Precautions against discovery",
-   "Suicide note/final acts",
-   "Demographic risks: male, divorced, alone",
-   "Previous self-harm/psychiatric illness/alcohol",
-   "Specialist psychosocial assessment before discharge"
-  ],
   "system": "Psychiatry",
   "tags": [
    "Initially Generated"
@@ -53341,7 +50533,6 @@
    }
   ],
   "flip": "CKD-MBD with high phosphate despite diet: calcium acetate first.",
-  "check": true,
   "system": "Renal Medicine",
   "tags": [
    "Initially Generated"
@@ -53916,7 +51107,6 @@
    }
   ],
   "flip": "CIN: creatinine up at 24-72 h, peaks 3-5 days; atheroemboli: weeks, livedo, eosinophilia, low C3.",
-  "check": true,
   "system": "Renal Medicine",
   "tags": [
    "Initially Generated"
@@ -54128,111 +51318,6 @@
   ]
  },
  {
-  "id": "mrcp1g-renal-medicine-4b-06",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 70-year-old man with AKI has a serum potassium of 7.1 mmol/L. ECG shows tall tented T waves and broadened QRS complexes. (a) What is the immediate first drug treatment? (b) Name two treatments that shift potassium into cells.",
-  "answer": "- (a) IV calcium gluconate 10% 30 mL (or calcium chloride) to stabilise the myocardium\n- (b) IV insulin with glucose (e.g. 10 units soluble insulin in 25 g glucose); nebulised salbutamol",
-  "points": [
-   "IV calcium gluconate first",
-   "Calcium stabilises cardiac membrane, does not lower potassium",
-   "Insulin-glucose",
-   "Nebulised salbutamol",
-   "Monitor glucose and repeat potassium"
-  ],
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-renal-medicine-4b-07",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 55-year-old woman develops oliguric AKI 2 days after septic shock from pneumonia. Urine microscopy shows muddy brown granular casts. (a) What is the likely diagnosis? (b) Give two urinary biochemical findings supporting it. (c) Name the three clinical phases of recovery.",
-  "answer": "- (a) Ischaemic acute tubular necrosis\n- (b) Urine sodium >40 mmol/L; FENa >2%; urine osmolality <350 mOsm/kg\n- (c) Initiation, maintenance (oliguric) and recovery (polyuric) phases",
-  "points": [
-   "Ischaemic ATN",
-   "Urine Na >40 mmol/L",
-   "FENa >2%",
-   "Low urine osmolality",
-   "Polyuric recovery phase"
-  ],
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-renal-medicine-4b-08",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 60-year-old man on haemodialysis has calcium 2.75 mmol/L, phosphate 2.1 mmol/L and a markedly raised PTH. He has been on dialysis for 9 years. (a) What is the diagnosis? (b) What is the definitive treatment if medical therapy fails?",
-  "answer": "- (a) Tertiary hyperparathyroidism (autonomous PTH secretion after long-standing secondary hyperparathyroidism)\n- (b) Parathyroidectomy; cinacalcet is the medical option",
-  "points": [
-   "Tertiary hyperparathyroidism",
-   "Hypercalcaemia with high PTH",
-   "Autonomous parathyroid hyperplasia",
-   "Parathyroidectomy",
-   "Cinacalcet as medical alternative"
-  ],
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-renal-medicine-4b-09",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 68-year-old man with type 2 diabetes and eGFR 28 mL/min/1.73 m2 is booked for coronary angiography. (a) Give two risk factors he has for contrast-induced nephropathy. (b) Give two preventive measures.",
-  "answer": "- (a) CKD (eGFR <30); diabetes; older age\n- (b) IV isotonic fluids (0.9% saline) before and after; lowest dose of low/iso-osmolar contrast; withhold nephrotoxins (NSAIDs); check creatinine at 48-72 h",
-  "points": [
-   "Pre-existing CKD",
-   "Diabetes",
-   "IV isotonic fluid",
-   "Minimise contrast volume, low-osmolar agent",
-   "Stop nephrotoxins and recheck creatinine"
-  ],
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-renal-medicine-4b-10",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 45-year-old woman develops fever, a maculopapular rash and rising creatinine 10 days after starting omeprazole. Urinalysis shows sterile pyuria. (a) What is the likely diagnosis? (b) Name one urinary finding that supports it. (c) What is the first step in management?",
-  "answer": "- (a) Drug-induced acute interstitial nephritis\n- (b) Urinary white cell casts or eosinophiluria\n- (c) Stop the offending drug (omeprazole); corticosteroids if no prompt improvement",
-  "points": [
-   "Acute interstitial nephritis",
-   "PPI as cause",
-   "White cell casts or sterile pyuria",
-   "Stop the drug",
-   "Consider corticosteroids"
-  ],
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-renal-medicine-4b-11",
   "type": "MTF",
   "exam": [
@@ -54309,48 +51394,6 @@
    }
   ],
   "flip": "ATN is usually reversible because the tubular basement membrane survives; watch for polyuria in recovery.",
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-renal-medicine-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 78-year-old man presents with AKI and a palpable, non-tender suprapubic mass. (a) What is the most likely cause of his AKI? (b) What is the first investigation? (c) What electrolyte complication may follow relief of the obstruction?",
-  "answer": "- (a) Post-renal AKI from bladder outflow obstruction (e.g. benign prostatic hyperplasia)\n- (b) Bladder scan then urinary catheterisation; renal tract ultrasound for hydronephrosis\n- (c) Post-obstructive diuresis with hypokalaemia, hyponatraemia and volume depletion",
-  "points": [
-   "Post-renal obstruction",
-   "Bladder outflow obstruction/BPH",
-   "Catheterise and ultrasound",
-   "Post-obstructive diuresis",
-   "Monitor fluid balance and electrolytes"
-  ],
-  "system": "Renal Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-renal-medicine-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "renal-medicine",
-  "stem": "A 50-year-old woman with CKD stage 4 has phosphate 2.0 mmol/L, adjusted calcium 2.10 mmol/L and a raised PTH. (a) What is the diagnosis? (b) Give two first-line management steps.",
-  "answer": "- (a) Secondary hyperparathyroidism due to CKD-MBD\n- (b) Dietary phosphate restriction (dietitian review); phosphate binder with meals (calcium acetate first line or sevelamer); active vitamin D (alfacalcidol) if PTH stays high",
-  "points": [
-   "Secondary hyperparathyroidism",
-   "Low/normal calcium, high phosphate, high PTH",
-   "Dietary phosphate restriction",
-   "Phosphate binder with meals",
-   "Alfacalcidol or calcitriol"
-  ],
   "system": "Renal Medicine",
   "tags": [
    "Initially Generated"
@@ -57188,70 +54231,6 @@
   ]
  },
  {
-  "id": "mrcp1g-respiratory-medicine-4b-08",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "stem": "A 26-year-old woman with asthma presents breathless. She cannot complete sentences. RR 28/min, HR 118/min, SpO2 94% on air, PEF 42% of best. (a) Classify the severity of this attack. (b) List the immediate treatments. (c) Give two findings that would prompt ICU referral.",
-  "answer": "- (a) Acute severe asthma (PEF 33–50%, RR ≥25, HR ≥110, unable to complete sentences)\n- (b) Oxygen to SpO2 94–98%; nebulised salbutamol 5 mg (O2-driven, repeat/back-to-back); nebulised ipratropium 0.5 mg; prednisolone 40–50 mg orally (or IV hydrocortisone 100 mg); consider IV magnesium sulfate 1.2–2 g over 20 min if poor response\n- (c) ICU referral: deteriorating PEF, persisting/worsening hypoxia, normal or rising PaCO2, acidosis, exhaustion/drowsiness/confusion, respiratory arrest",
-  "points": [
-   "Acute severe asthma",
-   "High-flow oxygen to SpO2 94–98%",
-   "Nebulised salbutamol ± ipratropium",
-   "Oral prednisolone 40–50 mg or IV hydrocortisone",
-   "IV magnesium if inadequate response",
-   "Rising/normal PaCO2, exhaustion or worsening hypoxia → ICU"
-  ],
-  "system": "Respiratory Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4b-09",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "stem": "A 70-year-old man with COPD is admitted with an exacerbation. After 1 hour of nebulised bronchodilators, prednisolone and controlled oxygen, ABG shows pH 7.29, PaCO2 8.4 kPa, PaO2 8.1 kPa, HCO3- 30 mmol/L. (a) Interpret the gas. (b) What is the next step in management? (c) What oxygen saturation target should be used?",
-  "answer": "- (a) Acute-on-chronic type 2 respiratory failure: respiratory acidosis with partial metabolic compensation (raised bicarbonate)\n- (b) Non-invasive ventilation (BiPAP), as pH <7.35 and PaCO2 >6.5 kPa persist despite optimal medical therapy; agree ceiling of care/escalation plan\n- (c) SpO2 88–92%",
-  "points": [
-   "Type 2 respiratory failure",
-   "Respiratory acidosis, acute-on-chronic (raised HCO3-)",
-   "NIV indicated: pH <7.35, PaCO2 >6.5 kPa despite medical therapy",
-   "Document escalation/ceiling of care",
-   "Target SpO2 88–92%"
-  ],
-  "system": "Respiratory Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-respiratory-medicine-4b-10",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "respiratory-medicine",
-  "stem": "A 74-year-old retired shipyard worker has 3 months of chest pain, weight loss and breathlessness. Chest X-ray shows a large right pleural effusion with nodular pleural thickening. (a) What is the most likely diagnosis? (b) How would you confirm it? (c) Name one occupational/legal issue to address.",
-  "answer": "- (a) Malignant pleural mesothelioma\n- (b) Contrast CT thorax, then pleural biopsy (CT-guided or thoracoscopic) for histology; pleural fluid cytology has low sensitivity\n- (c) Eligible for industrial injuries compensation; death must be reported to the coroner (industrial disease)",
-  "points": [
-   "Mesothelioma",
-   "CT thorax with contrast",
-   "Histology via CT-guided or thoracoscopic pleural biopsy",
-   "Cytology often non-diagnostic",
-   "Compensation claim / coroner referral"
-  ],
-  "system": "Respiratory Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-respiratory-medicine-4b-11",
   "type": "MTF",
   "exam": [
@@ -57266,9 +54245,9 @@
     "why": "Standard positive reversibility threshold."
    },
    {
-    "t": "A FeNO of 40 ppb or more supports the diagnosis in adults (NICE).",
+    "t": "A FeNO of 50 ppb or more supports the diagnosis in adults (NICE).",
     "ok": true,
-    "why": "NICE uses ≥40 ppb as positive in adults."
+    "why": "NICE/BTS/SIGN 2024 (NG245): FeNO ≥50 ppb is a positive test in adults."
    },
    {
     "t": "Aspirin-exacerbated respiratory disease is associated with nasal polyps.",
@@ -57286,8 +54265,7 @@
     "why": "LABA without ICS increases asthma deaths and must not be used."
    }
   ],
-  "flip": "Asthma: reversibility ≥12% + 200 mL; FeNO ≥40 ppb; PEF variability >20%; never LABA without ICS.",
-  "check": true,
+  "flip": "Asthma: reversibility ≥12% + 200 mL; FeNO ≥50 ppb (adults); PEF variability >20%; never LABA without ICS.",
   "system": "Respiratory Medicine",
   "tags": [
    "Initially Generated"
@@ -59918,106 +56896,6 @@
   ]
  },
  {
-  "id": "mrcp1g-rheumatology-4b-06",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 74-year-old woman presents with a hot, swollen right knee. Joint aspirate shows rhomboid-shaped, weakly positively birefringent crystals. (a) What is the diagnosis? (b) Which investigation must still be performed on the aspirate? (c) Give two first-line treatment options.",
-  "answer": "- (a) Acute calcium pyrophosphate crystal arthritis (pseudogout)\n- (b) Gram stain and culture to exclude septic arthritis\n- (c) NSAID (with PPI) or colchicine; intra-articular corticosteroid once infection excluded",
-  "points": [
-   "CPPD / pseudogout",
-   "Gram stain and culture",
-   "NSAID or colchicine",
-   "Intra-articular steroid after excluding sepsis"
-  ],
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-rheumatology-4b-07",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 71-year-old man has 3 weeks of bilateral shoulder and hip girdle pain with morning stiffness lasting 2 hours. ESR is 62 mm/h and CK is normal. (a) What is the most likely diagnosis? (b) What initial treatment is given? (c) Name two measures to protect against treatment-related complications.",
-  "answer": "- (a) Polymyalgia rheumatica\n- (b) Prednisolone 15 mg daily, tapering slowly\n- (c) Bone protection (calcium/vitamin D, consider bisphosphonate); steroid card / sick-day rules; PPI if GI risk",
-  "points": [
-   "PMR",
-   "Prednisolone 15 mg",
-   "Bone protection",
-   "Steroid card / sick-day advice"
-  ],
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-rheumatology-4b-08",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 52-year-old woman has 2 months of difficulty climbing stairs and rising from a chair, and a dry cough. CK is 4500 U/L. (a) What is the likely diagnosis? (b) Which autoantibody is most associated with her cough? (c) Which investigation confirms the diagnosis?",
-  "answer": "- (a) Polymyositis (antisynthetase syndrome)\n- (b) Anti-Jo-1 (interstitial lung disease)\n- (c) Muscle biopsy (supported by EMG and MRI)",
-  "points": [
-   "Polymyositis",
-   "Anti-Jo-1",
-   "Interstitial lung disease",
-   "Muscle biopsy"
-  ],
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-rheumatology-4b-09",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 58-year-old man with type 2 diabetes has a foot ulcer over the first metatarsal head; a probe reaches bone. (a) What complication is suspected? (b) What is the imaging of choice? (c) What is the most likely organism?",
-  "answer": "- (a) Osteomyelitis\n- (b) MRI\n- (c) Staphylococcus aureus (often polymicrobial in diabetic foot)",
-  "points": [
-   "Osteomyelitis",
-   "Positive probe-to-bone test",
-   "MRI",
-   "Staphylococcus aureus"
-  ],
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-rheumatology-4b-10",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 63-year-old woman has painful knees worse on walking, with morning stiffness under 30 minutes. BMI is 34. (a) Is imaging required for diagnosis? (b) List two core non-pharmacological measures. (c) What is the first-line analgesic for knee OA per NICE?",
-  "answer": "- (a) No, clinical diagnosis if typical\n- (b) Therapeutic exercise; weight loss\n- (c) Topical NSAID",
-  "points": [
-   "Clinical diagnosis without imaging",
-   "Exercise",
-   "Weight loss",
-   "Topical NSAID first-line"
-  ],
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
   "id": "mrcp1g-rheumatology-4b-11",
   "type": "MTF",
   "exam": [
@@ -60094,46 +56972,7 @@
    }
   ],
   "flip": "Osteomyelitis: flucloxacillin ~6 weeks; vancomycin if MRSA; debride dead bone.",
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-rheumatology-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 76-year-old woman being treated for polymyalgia rheumatica develops new right temporal headache and pain on chewing. (a) What complication is suspected? (b) What is the immediate management? (c) Name the confirmatory investigation.",
-  "answer": "- (a) Giant cell arteritis\n- (b) Urgent high-dose prednisolone (40-60 mg) without waiting for tests; IV methylprednisolone if visual loss\n- (c) Temporal artery biopsy or temporal artery ultrasound (halo sign)",
-  "points": [
-   "Giant cell arteritis",
-   "Start high-dose steroid immediately",
-   "IV methylprednisolone if visual symptoms",
-   "Temporal artery biopsy / ultrasound"
-  ],
-  "system": "Rheumatology",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-rheumatology-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "rheumatology",
-  "stem": "A 45-year-old man presents with chondrocalcinosis of both knees on X-ray. (a) Why is this unusual at his age? (b) List three metabolic causes to screen for.",
-  "answer": "- (a) CPPD is usually a disease of older people; young onset suggests a secondary cause\n- (b) Haemochromatosis (ferritin/transferrin saturation); hyperparathyroidism (calcium/PTH); hypomagnesaemia; hypophosphatasia",
-  "points": [
-   "Young onset implies secondary cause",
-   "Haemochromatosis",
-   "Hyperparathyroidism",
-   "Hypomagnesaemia"
-  ],
+  "check": true,
   "system": "Rheumatology",
   "tags": [
    "Initially Generated"
@@ -63091,168 +59930,6 @@
    }
   ],
   "flip": "Lead-time and length-time biases inflate survival; mortality in RCTs is the fair end point.",
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A new faecal test for colorectal cancer is evaluated in 1000 symptomatic patients, of whom 100 have cancer on colonoscopy. The test is positive in 90 patients with cancer and in 180 patients without cancer.\n(a) Calculate the sensitivity and specificity.\n(b) Calculate the positive and negative predictive values.",
-  "answer": "- TP 90, FN 10, FP 180, TN 720\n- Sensitivity = 90/100 = **90%**\n- Specificity = 720/900 = **80%**\n- PPV = 90/270 = **33%**\n- NPV = 720/730 = **98.6%**",
-  "points": [
-   "Correct 2x2 table (TP 90, FN 10, FP 180, TN 720)",
-   "Sensitivity 90%",
-   "Specificity 80%",
-   "PPV 33%",
-   "NPV about 99%"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "In a randomised trial of a statin, the 5-year risk of myocardial infarction was 10% in the placebo group and 6% in the statin group.\n(a) Calculate the absolute risk reduction and relative risk reduction.\n(b) Calculate the number needed to treat and interpret it.",
-  "answer": "- ARR = 10% - 6% = **4%**\n- Relative risk = 0.6, so RRR = **40%**\n- NNT = 1/0.04 = **25**\n- 25 patients must be treated for 5 years to prevent one MI",
-  "points": [
-   "ARR 4%",
-   "RRR 40%",
-   "NNT 25",
-   "Interpretation includes time frame (5 years)"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A case-control study of mesothelioma recruits 200 cases and 400 controls. Asbestos exposure is reported by 120 cases and 80 controls.\n(a) Calculate the odds ratio.\n(b) Name two biases particular to this design.",
-  "answer": "- Odds of exposure in cases = 120/80 = 1.5\n- Odds in controls = 80/320 = 0.25\n- **OR = 6**\n- Biases: recall bias; selection bias (control selection)",
-  "points": [
-   "Odds in cases 1.5",
-   "Odds in controls 0.25",
-   "OR = 6",
-   "Recall bias",
-   "Selection bias"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A sample of 64 patients with chronic kidney disease has a mean serum phosphate of 1.6 mmol/L with a standard deviation of 0.4 mmol/L.\n(a) Calculate the standard error of the mean.\n(b) Calculate the approximate 95% confidence interval for the mean.",
-  "answer": "- SE = SD/sqrt(n) = 0.4/8 = **0.05 mmol/L**\n- 95% CI = 1.6 +/- 1.96 x 0.05\n- = **1.50 to 1.70 mmol/L**",
-  "points": [
-   "SE = SD/sqrt(n)",
-   "SE 0.05 mmol/L",
-   "Uses 1.96 x SE",
-   "CI about 1.50-1.70 mmol/L"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A trial compares HbA1c (normally distributed) between two independent groups of patients receiving different drugs, and the proportion achieving HbA1c < 53 mmol/mol in each group.\n(a) Name the appropriate test for comparing mean HbA1c.\n(b) Name the appropriate test for comparing the proportions.\n(c) Name the test if HbA1c were skewed.",
-  "answer": "- (a) **Unpaired (Student's) t test**\n- (b) **Chi-squared test** (Fisher's exact if small expected counts)\n- (c) **Mann-Whitney U test**",
-  "points": [
-   "Unpaired t test",
-   "Chi-squared test",
-   "Fisher's exact if expected counts small",
-   "Mann-Whitney U for skewed data"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A meta-analysis of 12 trials of an antiemetic shows an asymmetrical funnel plot with an absence of small studies showing no benefit, and I-squared of 75%.\n(a) What does the funnel plot suggest?\n(b) What does the I-squared value indicate, and how should it affect analysis?",
-  "answer": "- (a) **Publication bias** (small negative studies unpublished)\n- (b) **Substantial heterogeneity** between studies\n- Use a **random-effects model**, explore sources (subgroup/sensitivity analysis)",
-  "points": [
-   "Publication bias",
-   "Substantial heterogeneity",
-   "Random-effects model",
-   "Explore heterogeneity with subgroup or sensitivity analysis"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A test has a sensitivity of 80% and a specificity of 90%.\n(a) Calculate the positive likelihood ratio.\n(b) Calculate the negative likelihood ratio.\n(c) What do these values mean?",
-  "answer": "- (a) LR+ = 0.8/(1 - 0.9) = **8**\n- (b) LR- = (1 - 0.8)/0.9 = **0.22**\n- (c) A positive result raises the odds of disease eightfold; a negative result reduces the odds to about a fifth\n- Likelihood ratios are independent of prevalence",
-  "points": [
-   "LR+ = sens/(1-spec) = 8",
-   "LR- = (1-sens)/spec = 0.22",
-   "Positive result increases post-test odds",
-   "Independent of prevalence"
-  ],
-  "system": "Statistics, Epidemiology and Evidence-Based Medicine",
-  "tags": [
-   "Initially Generated"
-  ]
- },
- {
-  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "statistics-epidemiology-and-evidence-based-medicine",
-  "stem": "A cohort of 2000 smokers and 4000 non-smokers is followed for 10 years. Bladder cancer develops in 40 smokers and 20 non-smokers.\n(a) Calculate the relative risk.\n(b) Calculate the attributable risk.",
-  "answer": "- Risk in smokers = 40/2000 = 2%\n- Risk in non-smokers = 20/4000 = 0.5%\n- (a) **RR = 4**\n- (b) **Attributable risk = 1.5%** (15 per 1000 over 10 years)",
-  "points": [
-   "Risk in exposed 2%",
-   "Risk in unexposed 0.5%",
-   "RR = 4",
-   "Attributable risk 1.5%"
-  ],
   "system": "Statistics, Epidemiology and Evidence-Based Medicine",
   "tags": [
    "Initially Generated"

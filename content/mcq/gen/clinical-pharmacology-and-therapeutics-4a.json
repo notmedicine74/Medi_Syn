@@ -1,782 +1,782 @@
 [
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-01",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Antidepressant and Venlafaxine Overdose",
-  "stem": "A 34-year-old woman is brought to the emergency department 3 hours after taking an unknown quantity of amitriptyline. She is drowsy with dilated pupils, a dry flushed skin and a heart rate of 128/min. Blood pressure is 92/58 mmHg. ECG shows sinus tachycardia with a QRS duration of 140 ms and a prominent terminal R wave in lead aVR. Venous pH is 7.31.\n\nWhat is the most appropriate immediate treatment?",
-  "opts": [
-   {
-    "t": "Intravenous sodium bicarbonate",
-    "ok": true,
-    "why": "Alkalinisation and sodium load overcome fast sodium-channel blockade; indicated for QRS >100 ms, arrhythmia or hypotension in TCA toxicity."
-   },
-   {
-    "t": "Intravenous flumazenil",
-    "ok": false,
-    "why": "Contraindicated in mixed/TCA overdose as it may precipitate seizures."
-   },
-   {
-    "t": "Intravenous amiodarone",
-    "ok": false,
-    "why": "Class III agents prolong QT and worsen TCA cardiotoxicity; avoid."
-   },
-   {
-    "t": "Intravenous physostigmine",
-    "ok": false,
-    "why": "Associated with asystole in TCA poisoning; not recommended."
-   },
-   {
-    "t": "Activated charcoal alone",
-    "ok": false,
-    "why": "May be given if airway protected and early, but does not treat established QRS widening."
-   }
-  ],
-  "flip": "TCA overdose with QRS >100 ms or terminal R in aVR: give IV sodium bicarbonate.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-02",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Antidepressant and Venlafaxine Overdose",
-  "stem": "A 41-year-old man takes an overdose of dosulepin. Two hours after arrival he has a generalised tonic-clonic seizure lasting 4 minutes. ECG shows QRS duration 130 ms. Arterial pH is 7.38.\n\nWhich of the following ECG findings is the best predictor of seizures and ventricular arrhythmia in tricyclic overdose?",
-  "opts": [
-   {
-    "t": "QRS duration greater than 100 ms",
-    "ok": true,
-    "why": "QRS >100 ms predicts seizures and >160 ms predicts ventricular arrhythmias in TCA overdose."
-   },
-   {
-    "t": "PR interval greater than 200 ms",
-    "ok": false,
-    "why": "First-degree block may occur but is a weak predictor."
-   },
-   {
-    "t": "ST depression in V5-V6",
-    "ok": false,
-    "why": "Non-specific and not a recognised predictor of TCA toxicity."
-   },
-   {
-    "t": "Sinus tachycardia",
-    "ok": false,
-    "why": "Common anticholinergic effect, but poorly predictive of serious toxicity."
-   },
-   {
-    "t": "U waves in V2-V3",
-    "ok": false,
-    "why": "Suggest hypokalaemia, not sodium-channel blockade."
-   }
-  ],
-  "flip": "TCA overdose: QRS >100 ms predicts seizures; >160 ms predicts VT/VF.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-03",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Antidepressant and Venlafaxine Overdose",
-  "stem": "A 29-year-old woman takes 40 tablets of citalopram 20 mg. She is alert. Blood pressure 124/76 mmHg, heart rate 92/min. ECG shows sinus rhythm with a QTc of 540 ms. Potassium 3.3 mmol/L, magnesium 0.62 mmol/L.\n\nWhat is the most appropriate next step?",
-  "opts": [
-   {
-    "t": "Cardiac monitoring with correction of potassium and magnesium",
-    "ok": true,
-    "why": "Citalopram causes dose-related QT prolongation; monitor and correct electrolytes to reduce torsades risk."
-   },
-   {
-    "t": "Intravenous sodium bicarbonate",
-    "ok": false,
-    "why": "Used for sodium-channel (QRS) toxicity, not isolated QT prolongation."
-   },
-   {
-    "t": "Intravenous cyproheptadine",
-    "ok": false,
-    "why": "Oral cyproheptadine is used for serotonin syndrome, which is not present."
-   },
-   {
-    "t": "Discharge with psychiatric follow-up",
-    "ok": false,
-    "why": "QTc 540 ms carries torsades risk and needs monitoring."
-   },
-   {
-    "t": "Intravenous amiodarone",
-    "ok": false,
-    "why": "Further prolongs QT and is contraindicated."
-   }
-  ],
-  "flip": "Citalopram/escitalopram overdose prolongs QTc: monitor, correct K+ and Mg2+; IV magnesium for torsades.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-04",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Beta-Blocker Overdose",
-  "stem": "A 58-year-old man takes an overdose of propranolol. Heart rate is 38/min and blood pressure 72/40 mmHg despite 1.2 mg intravenous atropine. ECG shows sinus bradycardia with first-degree heart block. Capillary glucose is 3.1 mmol/L.\n\nWhich is the most appropriate next drug?",
-  "opts": [
-   {
-    "t": "Intravenous glucagon",
-    "ok": true,
-    "why": "Glucagon raises cAMP independently of beta-receptors, increasing heart rate and contractility."
-   },
-   {
-    "t": "Intravenous adenosine",
-    "ok": false,
-    "why": "Causes AV block; would worsen bradycardia."
-   },
-   {
-    "t": "Intravenous digoxin-specific antibody fragments",
-    "ok": false,
-    "why": "Only for digoxin toxicity."
-   },
-   {
-    "t": "Intravenous verapamil",
-    "ok": false,
-    "why": "Negatively chronotropic and inotropic; would worsen shock."
-   },
-   {
-    "t": "Intravenous flumazenil",
-    "ok": false,
-    "why": "Benzodiazepine antagonist; no role."
-   }
-  ],
-  "flip": "Beta-blocker overdose refractory to atropine: IV glucagon (then high-dose insulin euglycaemia, pacing).",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-05",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Beta-Blocker Overdose",
-  "stem": "A 46-year-old woman takes an overdose of sotalol. Her ECG shows sinus bradycardia at 48/min and a QTc of 590 ms. Shortly afterwards the monitor shows a polymorphic broad-complex tachycardia with a twisting QRS axis around the baseline; she remains conscious with a blood pressure of 100/60 mmHg.\n\nWhat is the most appropriate immediate treatment?",
-  "opts": [
-   {
-    "t": "Intravenous magnesium sulfate 2 g",
-    "ok": true,
-    "why": "First-line for torsades de pointes regardless of serum magnesium."
-   },
-   {
-    "t": "Intravenous amiodarone",
-    "ok": false,
-    "why": "Prolongs QT and may worsen torsades."
-   },
-   {
-    "t": "Intravenous flecainide",
-    "ok": false,
-    "why": "Class Ic; proarrhythmic and not used for torsades."
-   },
-   {
-    "t": "Intravenous sodium bicarbonate",
-    "ok": false,
-    "why": "For sodium-channel blockade (wide QRS), not QT-related torsades."
-   },
-   {
-    "t": "Oral bisoprolol",
-    "ok": false,
-    "why": "Bradycardia promotes torsades; beta-blockade is inappropriate."
-   }
-  ],
-  "flip": "Sotalol (class II + III) overdose causes QT prolongation and torsades: give IV magnesium; overdrive pacing/isoprenaline if recurrent.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-06",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Drugs Requiring Therapeutic Monitoring",
-  "stem": "An 82-year-old woman with atrial fibrillation on digoxin presents with nausea, anorexia and seeing yellow halos around lights. She recently started furosemide. eGFR is 28 mL/min/1.73m2, potassium 3.0 mmol/L. ECG shows atrial fibrillation with a ventricular rate of 52/min and downsloping 'reverse tick' ST depression in V5-V6.\n\nWhich factor has most likely precipitated her digoxin toxicity?",
-  "opts": [
-   {
-    "t": "Hypokalaemia",
-    "ok": true,
-    "why": "Low K+ increases digoxin binding to Na+/K+-ATPase, potentiating toxicity; reduced renal clearance contributes."
-   },
-   {
-    "t": "Hypercalcaemia alone",
-    "ok": false,
-    "why": "Hypercalcaemia potentiates toxicity but her K+ is the documented abnormality."
-   },
-   {
-    "t": "Hypermagnesaemia",
-    "ok": false,
-    "why": "It is hypomagnesaemia that predisposes to toxicity."
-   },
-   {
-    "t": "Hyponatraemia",
-    "ok": false,
-    "why": "Not a major precipitant of digoxin toxicity."
-   },
-   {
-    "t": "Hyperthyroidism",
-    "ok": false,
-    "why": "Hypothyroidism, not hyperthyroidism, increases digoxin sensitivity."
-   }
-  ],
-  "flip": "Digoxin toxicity precipitants: hypokalaemia, hypomagnesaemia, hypercalcaemia, renal impairment, hypothyroidism, interacting drugs (amiodarone, verapamil).",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-07",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Drugs Requiring Therapeutic Monitoring",
-  "stem": "A 74-year-old man on digoxin is admitted confused and vomiting. ECG shows atrial tachycardia with 2:1 AV block and frequent multifocal ventricular ectopics. Potassium is 6.4 mmol/L and the serum digoxin level is 4.8 microgram/L.\n\nWhat is the most appropriate treatment?",
-  "opts": [
-   {
-    "t": "Digoxin-specific antibody fragments (DigiFab)",
-    "ok": true,
-    "why": "Indicated for life-threatening arrhythmia or K+ >5 mmol/L in digoxin toxicity."
-   },
-   {
-    "t": "Intravenous calcium gluconate",
-    "ok": false,
-    "why": "Traditionally avoided in digoxin toxicity; antidote treats the cause."
-   },
-   {
-    "t": "Intravenous amiodarone",
-    "ok": false,
-    "why": "Raises digoxin levels and is not first-line here."
-   },
-   {
-    "t": "Synchronised DC cardioversion",
-    "ok": false,
-    "why": "May precipitate VF in digoxin toxicity; avoid if possible."
-   },
-   {
-    "t": "Haemodialysis",
-    "ok": false,
-    "why": "Digoxin has a large volume of distribution and is not dialysable."
-   }
-  ],
-  "flip": "Life-threatening digoxin toxicity (arrhythmia, hyperkalaemia): give digoxin-specific Fab fragments.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-08",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Lithium Toxicity",
-  "stem": "A 52-year-old woman with bipolar disorder on lithium is started on a new drug by her GP. Two weeks later she has a coarse tremor, ataxia and diarrhoea. Serum lithium is 2.4 mmol/L. ECG shows T-wave flattening and a QTc of 470 ms.\n\nWhich newly prescribed drug is most likely responsible?",
-  "opts": [
-   {
-    "t": "Bendroflumethiazide",
-    "ok": true,
-    "why": "Thiazides reduce lithium clearance and commonly precipitate toxicity."
-   },
-   {
-    "t": "Amlodipine",
-    "ok": false,
-    "why": "No significant effect on lithium clearance."
-   },
-   {
-    "t": "Theophylline",
-    "ok": false,
-    "why": "Increases lithium excretion, lowering levels."
-   },
-   {
-    "t": "Paracetamol",
-    "ok": false,
-    "why": "No interaction with lithium."
-   },
-   {
-    "t": "Omeprazole",
-    "ok": false,
-    "why": "Not a recognised cause of raised lithium levels."
-   }
-  ],
-  "flip": "Thiazides, ACE inhibitors/ARBs and NSAIDs raise lithium levels; theophylline lowers them.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-09",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Theophylline Toxicity",
-  "stem": "A 67-year-old man with COPD on modified-release theophylline is prescribed clarithromycin for a chest infection. Three days later he has vomiting, palpitations and a seizure. ECG shows a narrow-complex tachycardia at 150/min. Potassium is 2.8 mmol/L and glucose 11.2 mmol/L.\n\nWhat is the mechanism of this interaction?",
-  "opts": [
-   {
-    "t": "Inhibition of cytochrome P450 1A2/3A4 reducing theophylline metabolism",
-    "ok": true,
-    "why": "Macrolides inhibit hepatic metabolism, raising theophylline levels."
-   },
-   {
-    "t": "Induction of cytochrome P450 increasing theophylline metabolism",
-    "ok": false,
-    "why": "Induction would lower levels."
-   },
-   {
-    "t": "Displacement of theophylline from albumin",
-    "ok": false,
-    "why": "Not the clinically important mechanism."
-   },
-   {
-    "t": "Reduced renal tubular secretion of theophylline",
-    "ok": false,
-    "why": "Theophylline is mainly hepatically cleared."
-   },
-   {
-    "t": "Additive QT prolongation",
-    "ok": false,
-    "why": "Clarithromycin prolongs QT but this picture is theophylline toxicity."
-   }
-  ],
-  "flip": "Theophylline toxicity: vomiting, tachyarrhythmia, seizures, hypokalaemia, hyperglycaemia; precipitated by CYP inhibitors (macrolides, ciprofloxacin).",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-10",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Mode of Action of Drugs in Cardiology",
-  "stem": "A 63-year-old woman is commenced on a drug for paroxysmal atrial fibrillation. A month later her ECG shows sinus rhythm at 58/min with a QTc of 520 ms; previously it was 430 ms.\n\nWhich drug is most likely responsible?",
-  "opts": [
-   {
-    "t": "Amiodarone",
-    "ok": true,
-    "why": "Class III agent blocking potassium channels, prolonging repolarisation and QT."
-   },
-   {
-    "t": "Bisoprolol",
-    "ok": false,
-    "why": "Causes bradycardia but not significant QT prolongation."
-   },
-   {
-    "t": "Diltiazem",
-    "ok": false,
-    "why": "Calcium channel blocker; does not prolong QT."
-   },
-   {
-    "t": "Digoxin",
-    "ok": false,
-    "why": "Causes ST depression and shortens QT."
-   },
-   {
-    "t": "Apixaban",
-    "ok": false,
-    "why": "Anticoagulant; no ECG effect."
-   }
-  ],
-  "flip": "Class III antiarrhythmics (amiodarone, sotalol, dronedarone) block K+ channels and prolong QT; digoxin shortens QT.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-11",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Salicylate Overdose",
-  "stem": "A 24-year-old man presents 6 hours after taking 60 aspirin 300 mg tablets. He has tinnitus, sweating and a respiratory rate of 30/min. Arterial blood gas on air: pH 7.48, PaCO2 3.0 kPa, HCO3- 17 mmol/L. Salicylate level 620 mg/L.\n\nWhich acid-base disturbance is present?",
-  "opts": [
-   {
-    "t": "Mixed respiratory alkalosis and metabolic acidosis",
-    "ok": true,
-    "why": "Salicylates stimulate the respiratory centre and cause a high anion gap metabolic acidosis; early net alkalaemia."
-   },
-   {
-    "t": "Isolated metabolic acidosis",
-    "ok": false,
-    "why": "pH is alkalaemic, so a primary respiratory alkalosis is also present."
-   },
-   {
-    "t": "Compensated respiratory acidosis",
-    "ok": false,
-    "why": "PaCO2 is low, not high."
-   },
-   {
-    "t": "Metabolic alkalosis",
-    "ok": false,
-    "why": "Bicarbonate is low."
-   },
-   {
-    "t": "Isolated respiratory alkalosis with renal compensation",
-    "ok": false,
-    "why": "Bicarbonate fall within 6 h is too large for renal compensation alone."
-   }
-  ],
-  "flip": "Salicylate overdose: early respiratory alkalosis, then high anion gap metabolic acidosis; level >700 mg/L or severe acidosis = haemodialysis.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-12",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Psychiatric Prescribing",
-  "stem": "A 45-year-old man with schizophrenia is treated with intramuscular haloperidol for acute agitation. He also takes methadone. Baseline ECG showed QTc 455 ms. Which additional factor would most increase his risk of torsades de pointes?",
-  "opts": [
-   {
-    "t": "Hypokalaemia",
-    "ok": true,
-    "why": "Hypokalaemia prolongs repolarisation and potentiates drug-induced QT prolongation."
-   },
-   {
-    "t": "Hypercalcaemia",
-    "ok": false,
-    "why": "Shortens the QT interval."
-   },
-   {
-    "t": "Hyperkalaemia",
-    "ok": false,
-    "why": "Does not prolong QT; causes peaked T waves."
-   },
-   {
-    "t": "Tachycardia",
-    "ok": false,
-    "why": "Bradycardia, not tachycardia, predisposes to torsades."
-   },
-   {
-    "t": "Male sex",
-    "ok": false,
-    "why": "Female sex is the recognised risk factor."
-   }
-  ],
-  "flip": "Torsades risk factors: hypokalaemia, hypomagnesaemia, hypocalcaemia, bradycardia, female sex, combined QT-prolonging drugs (haloperidol, methadone).",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-13",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Opiate Toxicity",
-  "stem": "A 38-year-old man on methadone 150 mg daily has two episodes of syncope. ECG shows sinus rhythm 60/min, normal QRS and a QTc of 560 ms. Electrolytes are normal.\n\nWhat is the most appropriate action?",
-  "opts": [
-   {
-    "t": "Review and reduce methadone dose, or switch to buprenorphine",
-    "ok": true,
-    "why": "Methadone causes dose-dependent hERG blockade and QT prolongation; buprenorphine has minimal QT effect."
-   },
-   {
-    "t": "Administer intravenous naloxone",
-    "ok": false,
-    "why": "He is not opioid-toxic; naloxone does not treat QT prolongation."
-   },
-   {
-    "t": "Start oral amiodarone",
-    "ok": false,
-    "why": "Would further prolong QT."
-   },
-   {
-    "t": "Add clarithromycin",
-    "ok": false,
-    "why": "QT-prolonging and inhibits methadone metabolism."
-   },
-   {
-    "t": "No action as syncope is unrelated",
-    "ok": false,
-    "why": "QTc >500 ms with syncope suggests torsades."
-   }
-  ],
-  "flip": "Methadone prolongs QT (dose-dependent); ECG monitoring at high doses, consider buprenorphine.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-14",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Serotonin Syndrome",
-  "stem": "A 31-year-old woman on sertraline is prescribed tramadol. Twelve hours later she is agitated with temperature 38.6 C, heart rate 124/min, dilated pupils, diaphoresis and inducible ankle clonus with hyperreflexia, most marked in the legs.\n\nWhat is the most likely diagnosis?",
-  "opts": [
-   {
-    "t": "Serotonin syndrome",
-    "ok": true,
-    "why": "Rapid onset after serotonergic combination with clonus and hyperreflexia (Hunter criteria)."
-   },
-   {
-    "t": "Neuroleptic malignant syndrome",
-    "ok": false,
-    "why": "Slower onset, lead-pipe rigidity, bradyreflexia, follows dopamine antagonists."
-   },
-   {
-    "t": "Anticholinergic syndrome",
-    "ok": false,
-    "why": "Dry skin, not diaphoresis; no clonus."
-   },
-   {
-    "t": "Malignant hyperthermia",
-    "ok": false,
-    "why": "Follows volatile anaesthetics/suxamethonium."
-   },
-   {
-    "t": "Thyroid storm",
-    "ok": false,
-    "why": "Clonus and drug timing point to serotonin toxicity."
-   }
-  ],
-  "flip": "Serotonin syndrome: hours onset, clonus/hyperreflexia, diaphoresis, mydriasis; treat with supportive care, benzodiazepines, cyproheptadine.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-15",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Neuroleptic Malignant Syndrome",
-  "stem": "A 50-year-old man started olanzapine 5 days ago. He is now confused with temperature 39.8 C, generalised 'lead-pipe' rigidity and labile blood pressure. Creatine kinase is 18,500 U/L.\n\nAfter stopping the antipsychotic and cooling, which drug may be used specifically for this condition?",
-  "opts": [
-   {
-    "t": "Dantrolene",
-    "ok": true,
-    "why": "Reduces calcium release from sarcoplasmic reticulum, lessening rigidity and hyperthermia; bromocriptine also used."
-   },
-   {
-    "t": "Cyproheptadine",
-    "ok": false,
-    "why": "5-HT2A antagonist for serotonin syndrome."
-   },
-   {
-    "t": "Haloperidol",
-    "ok": false,
-    "why": "Dopamine antagonist; would worsen NMS."
-   },
-   {
-    "t": "Metoclopramide",
-    "ok": false,
-    "why": "Dopamine antagonist; contraindicated."
-   },
-   {
-    "t": "Paracetamol",
-    "ok": false,
-    "why": "Central hyperthermia in NMS does not respond to antipyretics."
-   }
-  ],
-  "flip": "NMS: days onset, lead-pipe rigidity, high CK; stop drug, supportive care, dantrolene or bromocriptine.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-16",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Drugs Requiring Therapeutic Monitoring",
-  "stem": "A 70-year-old man takes digoxin 125 micrograms daily for atrial fibrillation. He is asymptomatic. Serum digoxin (taken 8 hours post-dose) is 1.1 microgram/L and electrolytes are normal.\n\nWhich ECG finding is expected at this therapeutic level?",
-  "opts": [
-   {
-    "t": "Down-sloping ST depression with a shortened QT interval",
-    "ok": true,
-    "why": "The 'digoxin effect' (reverse tick) and QT shortening occur at therapeutic levels and do not indicate toxicity."
-   },
-   {
-    "t": "QT prolongation",
-    "ok": false,
-    "why": "Digoxin shortens the QT."
-   },
-   {
-    "t": "Peaked T waves",
-    "ok": false,
-    "why": "Seen with hyperkalaemia, e.g. acute digoxin toxicity."
-   },
-   {
-    "t": "Bidirectional ventricular tachycardia",
-    "ok": false,
-    "why": "Highly suggestive of digoxin toxicity, not therapeutic effect."
-   },
-   {
-    "t": "Widened QRS with terminal R in aVR",
-    "ok": false,
-    "why": "Sodium-channel blockade, e.g. TCA overdose."
-   }
-  ],
-  "flip": "Digoxin effect (reverse tick ST depression, short QT) = exposure, not toxicity; levels taken at least 6 h post-dose.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-17",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Antidepressant and Venlafaxine Overdose",
-  "stem": "A 36-year-old woman presents after a large venlafaxine overdose. She is agitated, tachycardic at 135/min and has a temperature of 37.9 C. ECG shows sinus tachycardia, QRS 118 ms and QTc 510 ms.\n\nWhich statement about venlafaxine overdose is correct?",
-  "opts": [
-   {
-    "t": "It is more cardiotoxic in overdose than SSRIs and can cause seizures and QRS/QT prolongation",
-    "ok": true,
-    "why": "Venlafaxine (SNRI) has sodium-channel blocking effects and a higher fatal toxicity index than SSRIs."
-   },
-   {
-    "t": "It is safer in overdose than citalopram",
-    "ok": false,
-    "why": "Venlafaxine is more toxic in overdose than SSRIs."
-   },
-   {
-    "t": "Specific antidote is flumazenil",
-    "ok": false,
-    "why": "No specific antidote; supportive care, benzodiazepines for seizures."
-   },
-   {
-    "t": "Haemodialysis is first-line",
-    "ok": false,
-    "why": "Large volume of distribution; dialysis is ineffective."
-   },
-   {
-    "t": "QRS widening should be treated with amiodarone",
-    "ok": false,
-    "why": "Sodium bicarbonate is used for QRS widening; amiodarone worsens QT."
-   }
-  ],
-  "flip": "Venlafaxine overdose: seizures, serotonin toxicity, QRS and QT prolongation; supportive care, bicarbonate for wide QRS.",
-  "check": true
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-18",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Carbon Monoxide Poisoning",
-  "stem": "A 55-year-old man is found confused in a garage with a running car engine. He reports chest tightness. Pulse oximetry reads 98% on 15 L/min oxygen. ECG shows ST depression in V4-V6. Carboxyhaemoglobin is 28%.\n\nWhy is the pulse oximetry reading misleading?",
-  "opts": [
-   {
-    "t": "Standard oximeters cannot distinguish carboxyhaemoglobin from oxyhaemoglobin",
-    "ok": true,
-    "why": "COHb absorbs light at similar wavelengths, giving falsely normal saturations; co-oximetry required."
-   },
-   {
-    "t": "Carbon monoxide shifts the dissociation curve to the right",
-    "ok": false,
-    "why": "CO shifts the curve to the left."
-   },
-   {
-    "t": "Oxygen therapy causes falsely high readings",
-    "ok": false,
-    "why": "Oxygen is correct treatment; the artefact is due to COHb."
-   },
-   {
-    "t": "Methaemoglobin is formed",
-    "ok": false,
-    "why": "Methaemoglobinaemia gives readings around 85%, not this picture."
-   },
-   {
-    "t": "Peripheral vasoconstriction",
-    "ok": false,
-    "why": "Would give a poor trace, not a falsely normal value."
-   }
-  ],
-  "flip": "CO poisoning: SpO2 falsely normal; measure COHb; high-flow oxygen, consider hyperbaric if neurological/cardiac features or pregnancy.",
-  "check": true
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-19",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Phenytoin Toxicity",
-  "stem": "A 22-year-old man in status epilepticus is given intravenous phenytoin. During the infusion his heart rate falls to 40/min and blood pressure to 78/42 mmHg. ECG shows sinus bradycardia with a PR interval of 240 ms.\n\nWhat is the most appropriate immediate step?",
-  "opts": [
-   {
-    "t": "Stop or slow the phenytoin infusion",
-    "ok": true,
-    "why": "IV phenytoin causes bradycardia, AV block and hypotension, related to infusion rate; requires ECG and BP monitoring."
-   },
-   {
-    "t": "Give intravenous sodium bicarbonate",
-    "ok": false,
-    "why": "Not first-line; this is infusion-rate cardiotoxicity."
-   },
-   {
-    "t": "Give intravenous flumazenil",
-    "ok": false,
-    "why": "Seizure risk; not relevant to phenytoin."
-   },
-   {
-    "t": "Increase the infusion rate to stop seizures faster",
-    "ok": false,
-    "why": "Would worsen cardiotoxicity."
-   },
-   {
-    "t": "Give intravenous verapamil",
-    "ok": false,
-    "why": "Worsens bradycardia and hypotension."
-   }
-  ],
-  "flip": "IV phenytoin: max 50 mg/min (lower in elderly), continuous ECG/BP monitoring; bradycardia/hypotension = slow or stop infusion.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-20",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-pharmacology-and-therapeutics",
-  "topic": "Paracetamol Overdose",
-  "stem": "A 19-year-old woman ingested 24 g of paracetamol at a single time 5 hours ago. She weighs 60 kg. ECG is normal. The 4-hour paracetamol level is sent but, because of a laboratory fault, will not be available for another 4 hours.\n\nWhat is the most appropriate management?",
-  "opts": [
-   {
-    "t": "Start intravenous acetylcysteine immediately",
-    "ok": true,
-    "why": "Presentation 4-8 h with a result not available until after 8 h post-ingestion: start acetylcysteine now (dose here 400 mg/kg)."
-   },
-   {
-    "t": "Wait for the paracetamol level before treating",
-    "ok": false,
-    "why": "The result will come back after 8 h, when acetylcysteine efficacy falls; do not delay."
-   },
-   {
-    "t": "Give activated charcoal only",
-    "ok": false,
-    "why": "Charcoal is useful within 1 hour; she is 5 h post-ingestion."
-   },
-   {
-    "t": "Give oral methionine",
-    "ok": false,
-    "why": "Not first-line in UK practice."
-   },
-   {
-    "t": "Refer for liver transplant",
-    "ok": false,
-    "why": "No evidence of liver failure yet."
-   }
-  ],
-  "flip": "Paracetamol overdose: treat with acetylcysteine if level above 100 mg/L line, or empirically if >150 mg/kg and result delayed beyond 8 h; efficacy falls after 8 h.",
-  "check": false
- }
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-01",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Antidepressant and Venlafaxine Overdose",
+    "stem": "A 34-year-old woman is brought to the emergency department 3 hours after taking an unknown quantity of amitriptyline. She is drowsy with dilated pupils, a dry flushed skin and a heart rate of 128/min. Blood pressure is 92/58 mmHg. ECG shows sinus tachycardia with a QRS duration of 140 ms and a prominent terminal R wave in lead aVR. Venous pH is 7.31.\n\nWhat is the most appropriate immediate treatment?",
+    "opts": [
+      {
+        "t": "Intravenous sodium bicarbonate",
+        "ok": true,
+        "why": "Alkalinisation and sodium load overcome fast sodium-channel blockade; indicated for QRS >100 ms, arrhythmia or hypotension in TCA toxicity."
+      },
+      {
+        "t": "Intravenous flumazenil",
+        "ok": false,
+        "why": "Contraindicated in mixed/TCA overdose as it may precipitate seizures."
+      },
+      {
+        "t": "Intravenous amiodarone",
+        "ok": false,
+        "why": "Class III agents prolong QT and worsen TCA cardiotoxicity; avoid."
+      },
+      {
+        "t": "Intravenous physostigmine",
+        "ok": false,
+        "why": "Associated with asystole in TCA poisoning; not recommended."
+      },
+      {
+        "t": "Activated charcoal alone",
+        "ok": false,
+        "why": "May be given if airway protected and early, but does not treat established QRS widening."
+      }
+    ],
+    "flip": "TCA overdose with QRS >100 ms or terminal R in aVR: give IV sodium bicarbonate.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-02",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Antidepressant and Venlafaxine Overdose",
+    "stem": "A 41-year-old man takes an overdose of dosulepin. Two hours after arrival he has a generalised tonic-clonic seizure lasting 4 minutes. ECG shows QRS duration 130 ms. Arterial pH is 7.38.\n\nWhich of the following ECG findings is the best predictor of seizures and ventricular arrhythmia in tricyclic overdose?",
+    "opts": [
+      {
+        "t": "Prolonged QRS duration",
+        "ok": true,
+        "why": "QRS >100 ms predicts seizures and >160 ms predicts ventricular arrhythmias in TCA overdose."
+      },
+      {
+        "t": "PR interval greater than 200 ms",
+        "ok": false,
+        "why": "First-degree block may occur but is a weak predictor."
+      },
+      {
+        "t": "ST depression in V5-V6",
+        "ok": false,
+        "why": "Non-specific and not a recognised predictor of TCA toxicity."
+      },
+      {
+        "t": "Sinus tachycardia",
+        "ok": false,
+        "why": "Common anticholinergic effect, but poorly predictive of serious toxicity."
+      },
+      {
+        "t": "U waves in V2-V3",
+        "ok": false,
+        "why": "Suggest hypokalaemia, not sodium-channel blockade."
+      }
+    ],
+    "flip": "TCA overdose: QRS >100 ms predicts seizures; >160 ms predicts VT/VF.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-03",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Antidepressant and Venlafaxine Overdose",
+    "stem": "A 29-year-old woman takes 40 tablets of citalopram 20 mg. She is alert. Blood pressure 124/76 mmHg, heart rate 92/min. ECG shows sinus rhythm with a QTc of 540 ms. Potassium 3.3 mmol/L, magnesium 0.62 mmol/L.\n\nWhat is the most appropriate next step?",
+    "opts": [
+      {
+        "t": "Cardiac monitoring with correction of potassium and magnesium",
+        "ok": true,
+        "why": "Citalopram causes dose-related QT prolongation; monitor and correct electrolytes to reduce torsades risk."
+      },
+      {
+        "t": "Intravenous sodium bicarbonate",
+        "ok": false,
+        "why": "Used for sodium-channel (QRS) toxicity, not isolated QT prolongation."
+      },
+      {
+        "t": "Intravenous cyproheptadine",
+        "ok": false,
+        "why": "Oral cyproheptadine is used for serotonin syndrome, which is not present."
+      },
+      {
+        "t": "Discharge with psychiatric follow-up",
+        "ok": false,
+        "why": "QTc 540 ms carries torsades risk and needs monitoring."
+      },
+      {
+        "t": "Intravenous amiodarone",
+        "ok": false,
+        "why": "Further prolongs QT and is contraindicated."
+      }
+    ],
+    "flip": "Citalopram/escitalopram overdose prolongs QTc: monitor, correct K+ and Mg2+; IV magnesium for torsades.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-04",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Beta-Blocker Overdose",
+    "stem": "A 58-year-old man takes an overdose of propranolol. Heart rate is 38/min and blood pressure 72/40 mmHg despite 1.2 mg intravenous atropine. ECG shows sinus bradycardia with first-degree heart block. Capillary glucose is 3.1 mmol/L.\n\nWhich is the most appropriate next drug?",
+    "opts": [
+      {
+        "t": "Intravenous glucagon",
+        "ok": true,
+        "why": "Glucagon raises cAMP independently of beta-receptors, increasing heart rate and contractility."
+      },
+      {
+        "t": "Intravenous adenosine",
+        "ok": false,
+        "why": "Causes AV block; would worsen bradycardia."
+      },
+      {
+        "t": "Intravenous digoxin-specific antibody fragments",
+        "ok": false,
+        "why": "Only for digoxin toxicity."
+      },
+      {
+        "t": "Intravenous verapamil",
+        "ok": false,
+        "why": "Negatively chronotropic and inotropic; would worsen shock."
+      },
+      {
+        "t": "Intravenous flumazenil",
+        "ok": false,
+        "why": "Benzodiazepine antagonist; no role."
+      }
+    ],
+    "flip": "Beta-blocker overdose refractory to atropine: IV glucagon (then high-dose insulin euglycaemia, pacing).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-05",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Beta-Blocker Overdose",
+    "stem": "A 46-year-old woman takes an overdose of sotalol. Her ECG shows sinus bradycardia at 48/min and a QTc of 590 ms. Shortly afterwards the monitor shows a polymorphic broad-complex tachycardia with a twisting QRS axis around the baseline; she remains conscious with a blood pressure of 100/60 mmHg.\n\nWhat is the most appropriate immediate treatment?",
+    "opts": [
+      {
+        "t": "Intravenous magnesium sulfate 2 g",
+        "ok": true,
+        "why": "First-line for torsades de pointes regardless of serum magnesium."
+      },
+      {
+        "t": "Intravenous amiodarone",
+        "ok": false,
+        "why": "Prolongs QT and may worsen torsades."
+      },
+      {
+        "t": "Intravenous flecainide",
+        "ok": false,
+        "why": "Class Ic; proarrhythmic and not used for torsades."
+      },
+      {
+        "t": "Intravenous sodium bicarbonate",
+        "ok": false,
+        "why": "For sodium-channel blockade (wide QRS), not QT-related torsades."
+      },
+      {
+        "t": "Oral bisoprolol",
+        "ok": false,
+        "why": "Bradycardia promotes torsades; beta-blockade is inappropriate."
+      }
+    ],
+    "flip": "Sotalol (class II + III) overdose causes QT prolongation and torsades: give IV magnesium; overdrive pacing/isoprenaline if recurrent.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-06",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Drugs Requiring Therapeutic Monitoring",
+    "stem": "An 82-year-old woman with atrial fibrillation on digoxin presents with nausea, anorexia and seeing yellow halos around lights. She recently started furosemide. eGFR is 28 mL/min/1.73m2, potassium 3.0 mmol/L. ECG shows atrial fibrillation with a ventricular rate of 52/min and downsloping 'reverse tick' ST depression in V5-V6.\n\nWhich factor has most likely precipitated her digoxin toxicity?",
+    "opts": [
+      {
+        "t": "Hypokalaemia",
+        "ok": true,
+        "why": "Low K+ increases digoxin binding to Na+/K+-ATPase, potentiating toxicity; reduced renal clearance contributes."
+      },
+      {
+        "t": "Hypercalcaemia alone",
+        "ok": false,
+        "why": "Hypercalcaemia potentiates toxicity but her K+ is the documented abnormality."
+      },
+      {
+        "t": "Hypermagnesaemia",
+        "ok": false,
+        "why": "It is hypomagnesaemia that predisposes to toxicity."
+      },
+      {
+        "t": "Hyponatraemia",
+        "ok": false,
+        "why": "Not a major precipitant of digoxin toxicity."
+      },
+      {
+        "t": "Hyperthyroidism",
+        "ok": false,
+        "why": "Hypothyroidism, not hyperthyroidism, increases digoxin sensitivity."
+      }
+    ],
+    "flip": "Digoxin toxicity precipitants: hypokalaemia, hypomagnesaemia, hypercalcaemia, renal impairment, hypothyroidism, interacting drugs (amiodarone, verapamil).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-07",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Drugs Requiring Therapeutic Monitoring",
+    "stem": "A 74-year-old man on digoxin is admitted confused and vomiting. ECG shows atrial tachycardia with 2:1 AV block and frequent multifocal ventricular ectopics. Potassium is 6.4 mmol/L and the serum digoxin level is 4.8 microgram/L.\n\nWhat is the most appropriate treatment?",
+    "opts": [
+      {
+        "t": "Digoxin-specific antibody fragments (DigiFab)",
+        "ok": true,
+        "why": "Indicated for life-threatening arrhythmia or K+ >5 mmol/L in digoxin toxicity."
+      },
+      {
+        "t": "Intravenous calcium gluconate",
+        "ok": false,
+        "why": "Traditionally avoided in digoxin toxicity; antidote treats the cause."
+      },
+      {
+        "t": "Intravenous amiodarone",
+        "ok": false,
+        "why": "Raises digoxin levels and is not first-line here."
+      },
+      {
+        "t": "Synchronised DC cardioversion",
+        "ok": false,
+        "why": "May precipitate VF in digoxin toxicity; avoid if possible."
+      },
+      {
+        "t": "Haemodialysis",
+        "ok": false,
+        "why": "Digoxin has a large volume of distribution and is not dialysable."
+      }
+    ],
+    "flip": "Life-threatening digoxin toxicity (arrhythmia, hyperkalaemia): give digoxin-specific Fab fragments.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-08",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Lithium Toxicity",
+    "stem": "A 52-year-old woman with bipolar disorder on lithium is started on a new drug by her GP. Two weeks later she has a coarse tremor, ataxia and diarrhoea. Serum lithium is 2.4 mmol/L. ECG shows T-wave flattening and a QTc of 470 ms.\n\nWhich newly prescribed drug is most likely responsible?",
+    "opts": [
+      {
+        "t": "Bendroflumethiazide",
+        "ok": true,
+        "why": "Thiazides reduce lithium clearance and commonly precipitate toxicity."
+      },
+      {
+        "t": "Amlodipine",
+        "ok": false,
+        "why": "No significant effect on lithium clearance."
+      },
+      {
+        "t": "Theophylline",
+        "ok": false,
+        "why": "Increases lithium excretion, lowering levels."
+      },
+      {
+        "t": "Paracetamol",
+        "ok": false,
+        "why": "No interaction with lithium."
+      },
+      {
+        "t": "Omeprazole",
+        "ok": false,
+        "why": "Not a recognised cause of raised lithium levels."
+      }
+    ],
+    "flip": "Thiazides, ACE inhibitors/ARBs and NSAIDs raise lithium levels; theophylline lowers them.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-09",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Theophylline Toxicity",
+    "stem": "A 67-year-old man with COPD on modified-release theophylline is prescribed clarithromycin for a chest infection. Three days later he has vomiting, palpitations and a seizure. ECG shows a narrow-complex tachycardia at 150/min. Potassium is 2.8 mmol/L and glucose 11.2 mmol/L.\n\nWhat is the mechanism of this interaction?",
+    "opts": [
+      {
+        "t": "Inhibition of cytochrome P450 1A2/3A4 reducing theophylline metabolism",
+        "ok": true,
+        "why": "Macrolides inhibit hepatic metabolism, raising theophylline levels."
+      },
+      {
+        "t": "Induction of cytochrome P450 increasing theophylline metabolism",
+        "ok": false,
+        "why": "Induction would lower levels."
+      },
+      {
+        "t": "Displacement of theophylline from albumin",
+        "ok": false,
+        "why": "Not the clinically important mechanism."
+      },
+      {
+        "t": "Reduced renal tubular secretion of theophylline",
+        "ok": false,
+        "why": "Theophylline is mainly hepatically cleared."
+      },
+      {
+        "t": "Additive QT prolongation",
+        "ok": false,
+        "why": "Clarithromycin prolongs QT but this picture is theophylline toxicity."
+      }
+    ],
+    "flip": "Theophylline toxicity: vomiting, tachyarrhythmia, seizures, hypokalaemia, hyperglycaemia; precipitated by CYP inhibitors (macrolides, ciprofloxacin).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-10",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Mode of Action of Drugs in Cardiology",
+    "stem": "A 63-year-old woman is commenced on a drug for paroxysmal atrial fibrillation. A month later her ECG shows sinus rhythm at 58/min with a QTc of 520 ms; previously it was 430 ms.\n\nWhich drug is most likely responsible?",
+    "opts": [
+      {
+        "t": "Amiodarone",
+        "ok": true,
+        "why": "Class III agent blocking potassium channels, prolonging repolarisation and QT."
+      },
+      {
+        "t": "Bisoprolol",
+        "ok": false,
+        "why": "Causes bradycardia but not significant QT prolongation."
+      },
+      {
+        "t": "Diltiazem",
+        "ok": false,
+        "why": "Calcium channel blocker; does not prolong QT."
+      },
+      {
+        "t": "Digoxin",
+        "ok": false,
+        "why": "Causes ST depression and shortens QT."
+      },
+      {
+        "t": "Apixaban",
+        "ok": false,
+        "why": "Anticoagulant; no ECG effect."
+      }
+    ],
+    "flip": "Class III antiarrhythmics (amiodarone, sotalol, dronedarone) block K+ channels and prolong QT; digoxin shortens QT.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-11",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Salicylate Overdose",
+    "stem": "A 24-year-old man presents 6 hours after taking 60 aspirin 300 mg tablets. He has tinnitus, sweating and a respiratory rate of 30/min. Arterial blood gas on air: pH 7.48, PaCO2 3.0 kPa, HCO3- 17 mmol/L. Salicylate level 620 mg/L.\n\nWhich acid-base disturbance is present?",
+    "opts": [
+      {
+        "t": "Mixed respiratory alkalosis and metabolic acidosis",
+        "ok": true,
+        "why": "Salicylates stimulate the respiratory centre and cause a high anion gap metabolic acidosis; early net alkalaemia."
+      },
+      {
+        "t": "Isolated metabolic acidosis",
+        "ok": false,
+        "why": "pH is alkalaemic, so a primary respiratory alkalosis is also present."
+      },
+      {
+        "t": "Compensated respiratory acidosis",
+        "ok": false,
+        "why": "PaCO2 is low, not high."
+      },
+      {
+        "t": "Metabolic alkalosis",
+        "ok": false,
+        "why": "Bicarbonate is low."
+      },
+      {
+        "t": "Isolated respiratory alkalosis with renal compensation",
+        "ok": false,
+        "why": "Bicarbonate fall within 6 h is too large for renal compensation alone."
+      }
+    ],
+    "flip": "Salicylate overdose: early respiratory alkalosis, then high anion gap metabolic acidosis; level >700 mg/L or severe acidosis = haemodialysis.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-12",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Psychiatric Prescribing",
+    "stem": "A 45-year-old man with schizophrenia is treated with intramuscular haloperidol for acute agitation. He also takes methadone. Baseline ECG showed QTc 455 ms. Which additional factor would most increase his risk of torsades de pointes?",
+    "opts": [
+      {
+        "t": "Hypokalaemia",
+        "ok": true,
+        "why": "Hypokalaemia prolongs repolarisation and potentiates drug-induced QT prolongation."
+      },
+      {
+        "t": "Hypercalcaemia",
+        "ok": false,
+        "why": "Shortens the QT interval."
+      },
+      {
+        "t": "Hyperkalaemia",
+        "ok": false,
+        "why": "Does not prolong QT; causes peaked T waves."
+      },
+      {
+        "t": "Tachycardia",
+        "ok": false,
+        "why": "Bradycardia, not tachycardia, predisposes to torsades."
+      },
+      {
+        "t": "Male sex",
+        "ok": false,
+        "why": "Female sex is the recognised risk factor."
+      }
+    ],
+    "flip": "Torsades risk factors: hypokalaemia, hypomagnesaemia, hypocalcaemia, bradycardia, female sex, combined QT-prolonging drugs (haloperidol, methadone).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-13",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Opiate Toxicity",
+    "stem": "A 38-year-old man on methadone 150 mg daily has two episodes of syncope. ECG shows sinus rhythm 60/min, normal QRS and a QTc of 560 ms. Electrolytes are normal.\n\nWhat is the most appropriate action?",
+    "opts": [
+      {
+        "t": "Review and reduce methadone dose, or switch to buprenorphine",
+        "ok": true,
+        "why": "Methadone causes dose-dependent hERG blockade and QT prolongation; buprenorphine has minimal QT effect."
+      },
+      {
+        "t": "Administer intravenous naloxone",
+        "ok": false,
+        "why": "He is not opioid-toxic; naloxone does not treat QT prolongation."
+      },
+      {
+        "t": "Start oral amiodarone",
+        "ok": false,
+        "why": "Would further prolong QT."
+      },
+      {
+        "t": "Add clarithromycin",
+        "ok": false,
+        "why": "QT-prolonging and inhibits methadone metabolism."
+      },
+      {
+        "t": "No action as syncope is unrelated",
+        "ok": false,
+        "why": "QTc >500 ms with syncope suggests torsades."
+      }
+    ],
+    "flip": "Methadone prolongs QT (dose-dependent); ECG monitoring at high doses, consider buprenorphine.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-14",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Serotonin Syndrome",
+    "stem": "A 31-year-old woman on sertraline is prescribed tramadol. Twelve hours later she is agitated with temperature 38.6 C, heart rate 124/min, dilated pupils, diaphoresis and inducible ankle clonus with hyperreflexia, most marked in the legs.\n\nWhat is the most likely diagnosis?",
+    "opts": [
+      {
+        "t": "Serotonin syndrome",
+        "ok": true,
+        "why": "Rapid onset after serotonergic combination with clonus and hyperreflexia (Hunter criteria)."
+      },
+      {
+        "t": "Neuroleptic malignant syndrome",
+        "ok": false,
+        "why": "Slower onset, lead-pipe rigidity, bradyreflexia, follows dopamine antagonists."
+      },
+      {
+        "t": "Anticholinergic syndrome",
+        "ok": false,
+        "why": "Dry skin, not diaphoresis; no clonus."
+      },
+      {
+        "t": "Malignant hyperthermia",
+        "ok": false,
+        "why": "Follows volatile anaesthetics/suxamethonium."
+      },
+      {
+        "t": "Thyroid storm",
+        "ok": false,
+        "why": "Clonus and drug timing point to serotonin toxicity."
+      }
+    ],
+    "flip": "Serotonin syndrome: hours onset, clonus/hyperreflexia, diaphoresis, mydriasis; treat with supportive care, benzodiazepines, cyproheptadine.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-15",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Neuroleptic Malignant Syndrome",
+    "stem": "A 50-year-old man started olanzapine 5 days ago. He is now confused with temperature 39.8 C, generalised 'lead-pipe' rigidity and labile blood pressure. Creatine kinase is 18,500 U/L.\n\nAfter stopping the antipsychotic and cooling, which drug may be used specifically for this condition?",
+    "opts": [
+      {
+        "t": "Dantrolene",
+        "ok": true,
+        "why": "Reduces calcium release from sarcoplasmic reticulum, lessening rigidity and hyperthermia; bromocriptine also used."
+      },
+      {
+        "t": "Cyproheptadine",
+        "ok": false,
+        "why": "5-HT2A antagonist for serotonin syndrome."
+      },
+      {
+        "t": "Haloperidol",
+        "ok": false,
+        "why": "Dopamine antagonist; would worsen NMS."
+      },
+      {
+        "t": "Metoclopramide",
+        "ok": false,
+        "why": "Dopamine antagonist; contraindicated."
+      },
+      {
+        "t": "Paracetamol",
+        "ok": false,
+        "why": "Central hyperthermia in NMS does not respond to antipyretics."
+      }
+    ],
+    "flip": "NMS: days onset, lead-pipe rigidity, high CK; stop drug, supportive care, dantrolene or bromocriptine.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-16",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Drugs Requiring Therapeutic Monitoring",
+    "stem": "A 70-year-old man takes digoxin 125 micrograms daily for atrial fibrillation. He is asymptomatic. Serum digoxin (taken 8 hours post-dose) is 1.1 microgram/L and electrolytes are normal.\n\nWhich ECG finding is expected at this therapeutic level?",
+    "opts": [
+      {
+        "t": "Down-sloping ST depression with a shortened QT interval",
+        "ok": true,
+        "why": "The 'digoxin effect' (reverse tick) and QT shortening occur at therapeutic levels and do not indicate toxicity."
+      },
+      {
+        "t": "QT prolongation",
+        "ok": false,
+        "why": "Digoxin shortens the QT."
+      },
+      {
+        "t": "Peaked T waves",
+        "ok": false,
+        "why": "Seen with hyperkalaemia, e.g. acute digoxin toxicity."
+      },
+      {
+        "t": "Bidirectional ventricular tachycardia",
+        "ok": false,
+        "why": "Highly suggestive of digoxin toxicity, not therapeutic effect."
+      },
+      {
+        "t": "Widened QRS with terminal R in aVR",
+        "ok": false,
+        "why": "Sodium-channel blockade, e.g. TCA overdose."
+      }
+    ],
+    "flip": "Digoxin effect (reverse tick ST depression, short QT) = exposure, not toxicity; levels taken at least 6 h post-dose.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-17",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Antidepressant and Venlafaxine Overdose",
+    "stem": "A 36-year-old woman presents after a large venlafaxine overdose. She is agitated, tachycardic at 135/min and has a temperature of 37.9 C. ECG shows sinus tachycardia, QRS 118 ms and QTc 510 ms.\n\nWhich statement about venlafaxine overdose is correct?",
+    "opts": [
+      {
+        "t": "It is more cardiotoxic in overdose than SSRIs and can cause seizures and QRS/QT prolongation",
+        "ok": true,
+        "why": "Venlafaxine (SNRI) has sodium-channel blocking effects and a higher fatal toxicity index than SSRIs."
+      },
+      {
+        "t": "It is safer in overdose than citalopram",
+        "ok": false,
+        "why": "Venlafaxine is more toxic in overdose than SSRIs."
+      },
+      {
+        "t": "Specific antidote is flumazenil",
+        "ok": false,
+        "why": "No specific antidote; supportive care, benzodiazepines for seizures."
+      },
+      {
+        "t": "Haemodialysis is first-line",
+        "ok": false,
+        "why": "Large volume of distribution; dialysis is ineffective."
+      },
+      {
+        "t": "QRS widening should be treated with amiodarone",
+        "ok": false,
+        "why": "Sodium bicarbonate is used for QRS widening; amiodarone worsens QT."
+      }
+    ],
+    "flip": "Venlafaxine overdose: seizures, serotonin toxicity, QRS and QT prolongation; supportive care, bicarbonate for wide QRS.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-18",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Carbon Monoxide Poisoning",
+    "stem": "A 55-year-old man is found confused in a garage with a running car engine. He reports chest tightness. Pulse oximetry reads 98% on 15 L/min oxygen. ECG shows ST depression in V4-V6. Carboxyhaemoglobin is 28%.\n\nWhy is the pulse oximetry reading misleading?",
+    "opts": [
+      {
+        "t": "Standard oximeters cannot distinguish carboxyhaemoglobin from oxyhaemoglobin",
+        "ok": true,
+        "why": "COHb absorbs light at similar wavelengths, giving falsely normal saturations; co-oximetry required."
+      },
+      {
+        "t": "Carbon monoxide shifts the dissociation curve to the right",
+        "ok": false,
+        "why": "CO shifts the curve to the left."
+      },
+      {
+        "t": "Oxygen therapy causes falsely high readings",
+        "ok": false,
+        "why": "Oxygen is correct treatment; the artefact is due to COHb."
+      },
+      {
+        "t": "Methaemoglobin is formed",
+        "ok": false,
+        "why": "Methaemoglobinaemia gives readings around 85%, not this picture."
+      },
+      {
+        "t": "Peripheral vasoconstriction",
+        "ok": false,
+        "why": "Would give a poor trace, not a falsely normal value."
+      }
+    ],
+    "flip": "CO poisoning: SpO2 falsely normal; measure COHb; high-flow oxygen, consider hyperbaric if neurological/cardiac features or pregnancy.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-19",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Phenytoin Toxicity",
+    "stem": "A 22-year-old man in status epilepticus is given intravenous phenytoin. During the infusion his heart rate falls to 40/min and blood pressure to 78/42 mmHg. ECG shows sinus bradycardia with a PR interval of 240 ms.\n\nWhat is the most appropriate immediate step?",
+    "opts": [
+      {
+        "t": "Stop or slow the phenytoin infusion",
+        "ok": true,
+        "why": "IV phenytoin causes bradycardia, AV block and hypotension, related to infusion rate; requires ECG and BP monitoring."
+      },
+      {
+        "t": "Give intravenous sodium bicarbonate",
+        "ok": false,
+        "why": "Not first-line; this is infusion-rate cardiotoxicity."
+      },
+      {
+        "t": "Give intravenous flumazenil",
+        "ok": false,
+        "why": "Seizure risk; not relevant to phenytoin."
+      },
+      {
+        "t": "Increase the infusion rate to stop seizures faster",
+        "ok": false,
+        "why": "Would worsen cardiotoxicity."
+      },
+      {
+        "t": "Give intravenous verapamil",
+        "ok": false,
+        "why": "Worsens bradycardia and hypotension."
+      }
+    ],
+    "flip": "IV phenytoin: max 50 mg/min (lower in elderly), continuous ECG/BP monitoring; bradycardia/hypotension = slow or stop infusion.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-pharmacology-and-therapeutics-4a-20",
+    "type": "SBA",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-pharmacology-and-therapeutics",
+    "topic": "Paracetamol Overdose",
+    "stem": "A 19-year-old woman ingested 24 g of paracetamol at a single time 5 hours ago. She weighs 60 kg. ECG is normal. The 4-hour paracetamol level is sent but, because of a laboratory fault, will not be available for another 4 hours.\n\nWhat is the most appropriate management?",
+    "opts": [
+      {
+        "t": "Start intravenous acetylcysteine immediately",
+        "ok": true,
+        "why": "Presentation 4-8 h with a result not available until after 8 h post-ingestion: start acetylcysteine now (dose here 400 mg/kg)."
+      },
+      {
+        "t": "Wait for the paracetamol level before treating",
+        "ok": false,
+        "why": "The result will come back after 8 h, when acetylcysteine efficacy falls; do not delay."
+      },
+      {
+        "t": "Give activated charcoal only",
+        "ok": false,
+        "why": "Charcoal is useful within 1 hour; she is 5 h post-ingestion."
+      },
+      {
+        "t": "Give oral methionine",
+        "ok": false,
+        "why": "Not first-line in UK practice."
+      },
+      {
+        "t": "Refer for liver transplant",
+        "ok": false,
+        "why": "No evidence of liver failure yet."
+      }
+    ],
+    "flip": "Paracetamol overdose: treat with acetylcysteine if level above 100 mg/L line, or empirically if >150 mg/kg and result delayed beyond 8 h; efficacy falls after 8 h.",
+    "check": false
+  }
 ]

@@ -105,3 +105,5 @@ h2.qa-h small{font-family:var(--ui);font-size:12px;font-weight:400;letter-spacin
 .mqc .mq-o.ok .mq-l,.mqc .mq-o.bad .mq-l,.opt.right .k,.opt.wrong .k{color:#FFFCFA}
 
 .mcq-tag{display:inline-block;align-self:flex-start;width:auto}
+
+.mqc .mq-why,.mqc>.mq-why,.why,.mqc .mq-flip,.mqc .flip,.mqc .mq-take,.saq-answer{border-left:0!important;border-radius:10px!important}

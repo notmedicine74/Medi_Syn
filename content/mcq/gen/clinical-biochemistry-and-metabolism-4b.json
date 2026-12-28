@@ -1,616 +1,616 @@
 [
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-01",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Acute Intermittent Porphyria",
-  "stem": "Regarding acute intermittent porphyria:",
-  "items": [
-   {
-    "t": "It is inherited in an autosomal dominant pattern.",
-    "ok": true,
-    "why": "AIP is autosomal dominant with low penetrance."
-   },
-   {
-    "t": "It results from deficiency of porphobilinogen deaminase (hydroxymethylbilane synthase).",
-    "ok": true,
-    "why": "HMBS/PBG deaminase deficiency is the defect."
-   },
-   {
-    "t": "Photosensitive blistering skin lesions are a typical feature.",
-    "ok": false,
-    "why": "AIP has no cutaneous features; blistering suggests PCT or variegate porphyria."
-   },
-   {
-    "t": "Urinary porphobilinogen is raised during an acute attack.",
-    "ok": true,
-    "why": "Raised urinary PBG (and ALA) is the key diagnostic test in an attack."
-   },
-   {
-    "t": "Intravenous haem arginate is used to treat severe acute attacks.",
-    "ok": true,
-    "why": "Haem arginate suppresses ALA synthase."
-   }
-  ],
-  "flip": "AIP: AD, PBG deaminase, abdominal pain/neuro/psych, no skin signs, raised urinary PBG.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-02",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Porphyria Cutanea Tarda",
-  "stem": "Regarding porphyria cutanea tarda:",
-  "items": [
-   {
-    "t": "It is caused by reduced activity of uroporphyrinogen decarboxylase.",
-    "ok": true,
-    "why": "UROD deficiency (hepatic) underlies PCT."
-   },
-   {
-    "t": "Hepatitis C infection is a recognised precipitant.",
-    "ok": true,
-    "why": "HCV, alcohol, oestrogens and iron overload precipitate PCT."
-   },
-   {
-    "t": "Acute neurovisceral attacks with abdominal pain are characteristic.",
-    "ok": false,
-    "why": "PCT is a cutaneous porphyria without acute attacks."
-   },
-   {
-    "t": "Venesection is an effective treatment.",
-    "ok": true,
-    "why": "Reducing iron stores by venesection induces remission."
-   },
-   {
-    "t": "Low-dose hydroxychloroquine may be used in treatment.",
-    "ok": true,
-    "why": "Low-dose hydroxychloroquine/chloroquine mobilises hepatic porphyrins."
-   }
-  ],
-  "flip": "PCT: UROD, blisters on sun-exposed skin, precipitated by alcohol/HCV/iron/oestrogen; treat with venesection or low-dose hydroxychloroquine.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-03",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Refeeding Syndrome",
-  "stem": "Regarding refeeding syndrome:",
-  "items": [
-   {
-    "t": "Hypophosphataemia is the hallmark biochemical abnormality.",
-    "ok": true,
-    "why": "Insulin-driven intracellular shift of phosphate is the key feature."
-   },
-   {
-    "t": "Thiamine should be given before starting feeding in high-risk patients.",
-    "ok": true,
-    "why": "Thiamine prevents Wernicke encephalopathy when carbohydrate is reintroduced."
-   },
-   {
-    "t": "Hyperkalaemia is a typical feature.",
-    "ok": false,
-    "why": "Hypokalaemia occurs as insulin drives potassium into cells."
-   },
-   {
-    "t": "Patients with negligible intake for more than 5 days are at risk.",
-    "ok": true,
-    "why": "NICE: little or no intake for >5 days is a risk factor."
-   },
-   {
-    "t": "Hypomagnesaemia is a recognised feature.",
-    "ok": true,
-    "why": "Magnesium shifts intracellularly with refeeding."
-   }
-  ],
-  "flip": "Refeeding: low phosphate, potassium and magnesium; give thiamine; start feeding slowly.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-04",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Renal Tubular Acidosis",
-  "stem": "Regarding renal tubular acidosis (RTA):",
-  "items": [
-   {
-    "t": "Type 1 (distal) RTA is associated with nephrocalcinosis and renal stones.",
-    "ok": true,
-    "why": "Distal RTA causes hypercalciuria and alkaline urine leading to stones."
-   },
-   {
-    "t": "In type 1 RTA the urine pH cannot be lowered below 5.3.",
-    "ok": true,
-    "why": "Distal H+ secretion fails, so the urine cannot be acidified."
-   },
-   {
-    "t": "Type 2 (proximal) RTA may occur as part of Fanconi syndrome.",
-    "ok": true,
-    "why": "Proximal tubular dysfunction impairs bicarbonate reabsorption."
-   },
-   {
-    "t": "Type 4 RTA is characterised by hypokalaemia.",
-    "ok": false,
-    "why": "Type 4 (hypoaldosteronism) causes hyperkalaemia."
-   },
-   {
-    "t": "Renal tubular acidosis produces a raised anion gap metabolic acidosis.",
-    "ok": false,
-    "why": "RTA causes a normal anion gap (hyperchloraemic) acidosis."
-   }
-  ],
-  "flip": "RTA = normal anion gap acidosis; types 1 and 2 low K+, type 4 high K+.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-05",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Paget’s Disease",
-  "stem": "Regarding Paget's disease of bone:",
-  "items": [
-   {
-    "t": "Serum alkaline phosphatase is typically raised.",
-    "ok": true,
-    "why": "Increased bone turnover raises ALP."
-   },
-   {
-    "t": "Serum calcium is usually raised.",
-    "ok": false,
-    "why": "Calcium and phosphate are usually normal (may rise with immobilisation)."
-   },
-   {
-    "t": "Bisphosphonates are first-line treatment for bone pain.",
-    "ok": true,
-    "why": "Bisphosphonates (e.g. zoledronate) are first line."
-   },
-   {
-    "t": "Sensorineural or conductive deafness is a recognised complication.",
-    "ok": true,
-    "why": "Skull involvement causes deafness."
-   },
-   {
-    "t": "Osteosarcoma is a rare complication.",
-    "ok": true,
-    "why": "Sarcomatous change occurs in about 1%."
-   }
-  ],
-  "flip": "Paget's: isolated high ALP, normal calcium, treat pain with bisphosphonates.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-06",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Multiple Myeloma",
-  "stem": "Regarding multiple myeloma:",
-  "items": [
-   {
-    "t": "Hypercalcaemia is a recognised presenting feature.",
-    "ok": true,
-    "why": "Osteolytic bone disease causes hypercalcaemia."
-   },
-   {
-    "t": "Serum alkaline phosphatase is typically markedly raised.",
-    "ok": false,
-    "why": "ALP is usually normal because osteoblast activity is suppressed."
-   },
-   {
-    "t": "Bence Jones proteins are free immunoglobulin light chains.",
-    "ok": true,
-    "why": "Urinary Bence Jones protein = free light chains."
-   },
-   {
-    "t": "Isotope bone scans are the most sensitive imaging test for myeloma lesions.",
-    "ok": false,
-    "why": "Lytic lesions are often missed on bone scan; whole-body MRI/low-dose CT is preferred."
-   },
-   {
-    "t": "Rouleaux formation may be seen on the blood film.",
-    "ok": true,
-    "why": "High paraprotein causes rouleaux and raised ESR."
-   }
-  ],
-  "flip": "Myeloma: CRAB features, normal ALP, bone scan insensitive.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-07",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Osteomalacia and Rickets",
-  "stem": "Regarding osteomalacia due to vitamin D deficiency:",
-  "items": [
-   {
-    "t": "Serum alkaline phosphatase is usually raised.",
-    "ok": true,
-    "why": "ALP rises with increased osteoblast activity."
-   },
-   {
-    "t": "Serum phosphate is typically low.",
-    "ok": true,
-    "why": "Secondary hyperparathyroidism causes phosphaturia."
-   },
-   {
-    "t": "Parathyroid hormone is typically suppressed.",
-    "ok": false,
-    "why": "PTH is raised (secondary hyperparathyroidism)."
-   },
-   {
-    "t": "Looser zones (pseudofractures) are a characteristic radiological feature.",
-    "ok": true,
-    "why": "Looser zones are typical of osteomalacia."
-   },
-   {
-    "t": "Proximal myopathy is a recognised feature.",
-    "ok": true,
-    "why": "Proximal muscle weakness is common."
-   }
-  ],
-  "flip": "Osteomalacia: low/normal Ca, low phosphate, high ALP, high PTH, Looser zones.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-08",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Congenital Adrenal Hyperplasia",
-  "stem": "Regarding congenital adrenal hyperplasia due to 21-hydroxylase deficiency:",
-  "items": [
-   {
-    "t": "It is inherited in an autosomal recessive pattern.",
-    "ok": true,
-    "why": "CAH is autosomal recessive."
-   },
-   {
-    "t": "Serum 17-hydroxyprogesterone is raised.",
-    "ok": true,
-    "why": "Substrate proximal to the block accumulates."
-   },
-   {
-    "t": "Salt-wasting forms present with hyponatraemia and hyperkalaemia.",
-    "ok": true,
-    "why": "Aldosterone deficiency causes salt wasting."
-   },
-   {
-    "t": "Affected female neonates may have ambiguous genitalia.",
-    "ok": true,
-    "why": "Excess adrenal androgens virilise female fetuses."
-   },
-   {
-    "t": "Hypertension is a typical feature.",
-    "ok": false,
-    "why": "Hypertension suggests 11-beta-hydroxylase or 17-hydroxylase deficiency."
-   }
-  ],
-  "flip": "21-OH deficiency: most common CAH, raised 17-OHP, salt wasting, virilisation; no hypertension.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-09",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Primary Biliary Cholangitis",
-  "stem": "Regarding primary biliary cholangitis:",
-  "items": [
-   {
-    "t": "Anti-mitochondrial antibodies are present in most patients.",
-    "ok": true,
-    "why": "AMA (M2) is positive in about 95%."
-   },
-   {
-    "t": "It predominantly affects middle-aged women.",
-    "ok": true,
-    "why": "Female:male ratio is about 9:1."
-   },
-   {
-    "t": "Ursodeoxycholic acid is first-line treatment.",
-    "ok": true,
-    "why": "UDCA improves biochemistry and outcomes."
-   },
-   {
-    "t": "Serum IgA is characteristically raised.",
-    "ok": false,
-    "why": "IgM is characteristically raised."
-   },
-   {
-    "t": "Pruritus is a common early symptom.",
-    "ok": true,
-    "why": "Pruritus and fatigue are typical early symptoms."
-   }
-  ],
-  "flip": "PBC: middle-aged woman, itch, raised ALP, AMA, IgM; treat with UDCA.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-10",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Hyperparathyroidism",
-  "stem": "Regarding primary hyperparathyroidism:",
-  "items": [
-   {
-    "t": "A single parathyroid adenoma is the most common cause.",
-    "ok": true,
-    "why": "About 85% are due to a solitary adenoma."
-   },
-   {
-    "t": "Serum phosphate is typically low.",
-    "ok": true,
-    "why": "PTH increases renal phosphate excretion."
-   },
-   {
-    "t": "Urinary calcium excretion is typically very low.",
-    "ok": false,
-    "why": "Low urinary calcium suggests familial hypocalciuric hypercalcaemia."
-   },
-   {
-    "t": "It may form part of multiple endocrine neoplasia type 1.",
-    "ok": true,
-    "why": "MEN1 includes parathyroid hyperplasia."
-   },
-   {
-    "t": "Cinacalcet acts as a calcimimetic at the calcium-sensing receptor.",
-    "ok": true,
-    "why": "Cinacalcet increases receptor sensitivity to calcium, lowering PTH."
-   }
-  ],
-  "flip": "Primary HPT: high Ca, low phosphate, high/inappropriately normal PTH; exclude FHH with urinary calcium.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-11",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Hypertriglyceridaemia",
-  "stem": "Regarding lipid-lowering therapy:",
-  "items": [
-   {
-    "t": "Statins inhibit HMG-CoA reductase.",
-    "ok": true,
-    "why": "HMG-CoA reductase is the rate-limiting enzyme in cholesterol synthesis."
-   },
-   {
-    "t": "Ezetimibe reduces intestinal cholesterol absorption.",
-    "ok": true,
-    "why": "It blocks the NPC1L1 transporter."
-   },
-   {
-    "t": "Fibrates act as PPAR-alpha agonists.",
-    "ok": true,
-    "why": "PPAR-alpha activation lowers triglycerides."
-   },
-   {
-    "t": "Severe hypertriglyceridaemia (>20 mmol/L) is a risk factor for acute pancreatitis.",
-    "ok": true,
-    "why": "Very high triglycerides cause pancreatitis."
-   },
-   {
-    "t": "Statin-induced myopathy risk is reduced by co-prescribing clarithromycin.",
-    "ok": false,
-    "why": "Clarithromycin inhibits CYP3A4 and increases myopathy risk."
-   }
-  ],
-  "flip": "Know mechanisms: statin (HMG-CoA reductase), ezetimibe (NPC1L1), fibrate (PPAR-alpha).",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-12",
-  "type": "MTF",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Genetic Counselling Including Patterns of Inheritance",
-  "stem": "Regarding patterns of inheritance:",
-  "items": [
-   {
-    "t": "Male-to-male transmission excludes X-linked inheritance.",
-    "ok": true,
-    "why": "Fathers pass their Y, not X, to sons."
-   },
-   {
-    "t": "Haemophilia A is inherited in an X-linked recessive pattern.",
-    "ok": true,
-    "why": "Factor VIII gene is on the X chromosome."
-   },
-   {
-    "t": "Cystic fibrosis is inherited in an autosomal dominant pattern.",
-    "ok": false,
-    "why": "CF is autosomal recessive."
-   },
-   {
-    "t": "Myotonic dystrophy shows anticipation.",
-    "ok": true,
-    "why": "Trinucleotide (CTG) repeat expansion causes anticipation."
-   },
-   {
-    "t": "Each child of two carriers of an autosomal recessive condition has a 1 in 4 risk of being affected.",
-    "ok": true,
-    "why": "Carrier x carrier gives 25% affected."
-   }
-  ],
-  "flip": "No male-to-male transmission in X-linked disease; repeat disorders show anticipation.",
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-13",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
-  "stem": "A 68-year-old woman presents with confusion, constipation and polyuria. Corrected calcium is 3.4 mmol/L and PTH is suppressed. (a) Give two likely causes. (b) Outline initial management.",
-  "answer": "- (a) Malignancy (bone metastases, PTHrP-secreting tumour, myeloma); others: sarcoidosis, vitamin D excess\n- (b) IV 0.9% sodium chloride rehydration (3–4 L/24 h as tolerated)\n- Then IV bisphosphonate (e.g. zoledronate or pamidronate) after rehydration\n- Stop thiazides/calcium/vitamin D; investigate cause (myeloma screen, CT)",
-  "points": [
-   "Malignancy as leading cause with suppressed PTH",
-   "IV 0.9% sodium chloride first",
-   "IV bisphosphonate after rehydration",
-   "Stop contributing drugs and investigate cause"
-  ],
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-14",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Refeeding Syndrome",
-  "stem": "A 24-year-old woman with anorexia nervosa (BMI 13 kg/m²) is admitted for nasogastric feeding. (a) Which electrolyte is most characteristically affected after feeding starts? (b) Give two measures to reduce risk.",
-  "answer": "- (a) Phosphate (hypophosphataemia); also low potassium and magnesium\n- (b) Start feeding slowly (max 5–10 kcal/kg/day, increase gradually)\n- Give thiamine and vitamin B supplements before and during feeding\n- Monitor and replace phosphate, potassium and magnesium daily",
-  "points": [
-   "Hypophosphataemia",
-   "Low starting rate (5–10 kcal/kg/day)",
-   "Thiamine before feeding",
-   "Daily monitoring and replacement of electrolytes"
-  ],
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-15",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Acute Intermittent Porphyria",
-  "stem": "A 25-year-old woman develops severe abdominal pain, hyponatraemia and proximal weakness after starting the combined oral contraceptive. Abdominal examination is unremarkable. (a) What is the likely diagnosis? (b) What test confirms it? (c) Name a specific treatment.",
-  "answer": "- (a) Acute intermittent porphyria\n- (b) Raised urinary porphobilinogen (urine may darken on standing)\n- (c) IV haem arginate; also IV glucose, analgesia (opioids safe), stop precipitating drugs",
-  "points": [
-   "AIP diagnosis",
-   "Urinary PBG raised",
-   "Haem arginate",
-   "Stop precipitant (e.g. oestrogen)"
-  ],
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-16",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Cushing Syndrome",
-  "stem": "A 40-year-old woman has weight gain, proximal myopathy, purple striae and hypertension. (a) Name two first-line screening tests. (b) How would you distinguish pituitary from ectopic ACTH-dependent disease?",
-  "answer": "- (a) Overnight 1 mg dexamethasone suppression test; 24-hour urinary free cortisol; late-night salivary cortisol\n- (b) Measure ACTH (raised in ACTH-dependent disease)\n- High-dose dexamethasone suppression: pituitary usually suppresses, ectopic does not\n- Pituitary MRI; inferior petrosal sinus sampling if equivocal",
-  "points": [
-   "Overnight dexamethasone suppression test",
-   "24-h urinary free cortisol or late-night salivary cortisol",
-   "ACTH level",
-   "High-dose dexamethasone test or IPSS"
-  ],
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-17",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Chronic Kidney Disease",
-  "stem": "A 62-year-old man with CKD stage 4 has calcium 2.05 mmol/L, phosphate 2.1 mmol/L and PTH markedly raised. (a) What is the diagnosis? (b) Outline the mechanism. (c) Give two treatments.",
-  "answer": "- (a) Secondary hyperparathyroidism (CKD-mineral bone disorder)\n- (b) Reduced phosphate excretion and reduced renal 1-alpha-hydroxylation of vitamin D lead to hypocalcaemia, which drives PTH secretion\n- (c) Dietary phosphate restriction and phosphate binders (e.g. sevelamer, calcium acetate)\n- Active vitamin D (alfacalcidol); cinacalcet or parathyroidectomy if refractory",
-  "points": [
-   "Secondary hyperparathyroidism",
-   "Phosphate retention",
-   "Reduced 1-alpha-hydroxylation",
-   "Phosphate binders/diet",
-   "Alfacalcidol or calcitriol"
-  ],
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-18",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Sodium Balance",
-  "stem": "A 75-year-old man on a thiazide has sodium 118 mmol/L and is drowsy but not seizing. (a) Give two causes of hypovolaemic hyponatraemia. (b) What is the main risk of correcting too quickly and what is the safe limit?",
-  "answer": "- (a) Diuretics (thiazides), vomiting/diarrhoea, Addison disease, salt-wasting nephropathy\n- (b) Osmotic demyelination syndrome (central pontine myelinolysis)\n- Limit correction to no more than 10 mmol/L in 24 hours (8 mmol/L if high risk)",
-  "points": [
-   "Thiazides as cause",
-   "GI losses or Addison disease",
-   "Osmotic demyelination",
-   "Limit about 10 mmol/L per 24 h"
-  ],
-  "check": true
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-19",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Osteoporosis and Osteoporotic Fractures",
-  "stem": "A 70-year-old woman sustains a wrist fracture after falling from standing height. (a) What investigation confirms osteoporosis and what result defines it? (b) Give first-line treatment and one key counselling point.",
-  "answer": "- (a) DEXA scan: T-score of -2.5 or lower at hip or spine\n- (b) Oral bisphosphonate (alendronic acid weekly) with calcium and vitamin D if deficient\n- Take on an empty stomach with a full glass of water, stay upright for 30 minutes",
-  "points": [
-   "DEXA scan",
-   "T-score -2.5 or below",
-   "Alendronic acid first line",
-   "Calcium and vitamin D",
-   "Correct bisphosphonate administration"
-  ],
-  "check": false
- },
- {
-  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-20",
-  "type": "SAQ",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "clinical-biochemistry-and-metabolism",
-  "topic": "Jaundice",
-  "stem": "A 30-year-old man has mild unconjugated hyperbilirubinaemia noticed during a viral illness. LFTs are otherwise normal and there is no haemolysis. (a) What is the likely diagnosis? (b) What is the enzyme defect? (c) What management is needed?",
-  "answer": "- (a) Gilbert syndrome\n- (b) Reduced UDP-glucuronosyltransferase (UGT1A1) activity\n- (c) Reassurance only; benign condition with no treatment needed; bilirubin rises with fasting or illness",
-  "points": [
-   "Gilbert syndrome",
-   "UGT1A1 reduced activity",
-   "Unconjugated hyperbilirubinaemia with normal LFTs and no haemolysis",
-   "Reassurance"
-  ],
-  "check": false
- }
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-01",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Acute Intermittent Porphyria",
+    "stem": "Regarding acute intermittent porphyria:",
+    "items": [
+      {
+        "t": "It is inherited in an autosomal dominant pattern.",
+        "ok": true,
+        "why": "AIP is autosomal dominant with low penetrance."
+      },
+      {
+        "t": "It results from deficiency of porphobilinogen deaminase (hydroxymethylbilane synthase).",
+        "ok": true,
+        "why": "HMBS/PBG deaminase deficiency is the defect."
+      },
+      {
+        "t": "Photosensitive blistering skin lesions are a typical feature.",
+        "ok": false,
+        "why": "AIP has no cutaneous features; blistering suggests PCT or variegate porphyria."
+      },
+      {
+        "t": "Urinary porphobilinogen is raised during an acute attack.",
+        "ok": true,
+        "why": "Raised urinary PBG (and ALA) is the key diagnostic test in an attack."
+      },
+      {
+        "t": "Intravenous haem arginate is used to treat severe acute attacks.",
+        "ok": true,
+        "why": "Haem arginate suppresses ALA synthase."
+      }
+    ],
+    "flip": "AIP: AD, PBG deaminase, abdominal pain/neuro/psych, no skin signs, raised urinary PBG.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-02",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Porphyria Cutanea Tarda",
+    "stem": "Regarding porphyria cutanea tarda:",
+    "items": [
+      {
+        "t": "It is caused by reduced activity of uroporphyrinogen decarboxylase.",
+        "ok": true,
+        "why": "UROD deficiency (hepatic) underlies PCT."
+      },
+      {
+        "t": "Hepatitis C infection is a recognised precipitant.",
+        "ok": true,
+        "why": "HCV, alcohol, oestrogens and iron overload precipitate PCT."
+      },
+      {
+        "t": "Acute neurovisceral attacks with abdominal pain are characteristic.",
+        "ok": false,
+        "why": "PCT is a cutaneous porphyria without acute attacks."
+      },
+      {
+        "t": "Venesection is an effective treatment.",
+        "ok": true,
+        "why": "Reducing iron stores by venesection induces remission."
+      },
+      {
+        "t": "Low-dose hydroxychloroquine may be used in treatment.",
+        "ok": true,
+        "why": "Low-dose hydroxychloroquine/chloroquine mobilises hepatic porphyrins."
+      }
+    ],
+    "flip": "PCT: UROD, blisters on sun-exposed skin, precipitated by alcohol/HCV/iron/oestrogen; treat with venesection or low-dose hydroxychloroquine.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-03",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Refeeding Syndrome",
+    "stem": "Regarding refeeding syndrome:",
+    "items": [
+      {
+        "t": "Hypophosphataemia is the hallmark biochemical abnormality.",
+        "ok": true,
+        "why": "Insulin-driven intracellular shift of phosphate is the key feature."
+      },
+      {
+        "t": "Thiamine should be given before starting feeding in high-risk patients.",
+        "ok": true,
+        "why": "Thiamine prevents Wernicke encephalopathy when carbohydrate is reintroduced."
+      },
+      {
+        "t": "Hyperkalaemia is a typical feature.",
+        "ok": false,
+        "why": "Hypokalaemia occurs as insulin drives potassium into cells."
+      },
+      {
+        "t": "Patients with negligible intake for more than 5 days are at risk.",
+        "ok": true,
+        "why": "NICE: little or no intake for >5 days is a risk factor."
+      },
+      {
+        "t": "Hypomagnesaemia is a recognised feature.",
+        "ok": true,
+        "why": "Magnesium shifts intracellularly with refeeding."
+      }
+    ],
+    "flip": "Refeeding: low phosphate, potassium and magnesium; give thiamine; start feeding slowly.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-04",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Renal Tubular Acidosis",
+    "stem": "Regarding renal tubular acidosis (RTA):",
+    "items": [
+      {
+        "t": "Type 1 (distal) RTA is associated with nephrocalcinosis and renal stones.",
+        "ok": true,
+        "why": "Distal RTA causes hypercalciuria and alkaline urine leading to stones."
+      },
+      {
+        "t": "In type 1 RTA the urine pH cannot be lowered below 5.3.",
+        "ok": true,
+        "why": "Distal H+ secretion fails, so the urine cannot be acidified."
+      },
+      {
+        "t": "Type 2 (proximal) RTA may occur as part of Fanconi syndrome.",
+        "ok": true,
+        "why": "Proximal tubular dysfunction impairs bicarbonate reabsorption."
+      },
+      {
+        "t": "Type 4 RTA is characterised by hypokalaemia.",
+        "ok": false,
+        "why": "Type 4 (hypoaldosteronism) causes hyperkalaemia."
+      },
+      {
+        "t": "Renal tubular acidosis produces a raised anion gap metabolic acidosis.",
+        "ok": false,
+        "why": "RTA causes a normal anion gap (hyperchloraemic) acidosis."
+      }
+    ],
+    "flip": "RTA = normal anion gap acidosis; types 1 and 2 low K+, type 4 high K+.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-05",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Paget’s Disease",
+    "stem": "Regarding Paget's disease of bone:",
+    "items": [
+      {
+        "t": "Serum alkaline phosphatase is typically raised.",
+        "ok": true,
+        "why": "Increased bone turnover raises ALP."
+      },
+      {
+        "t": "Serum calcium is usually raised.",
+        "ok": false,
+        "why": "Calcium and phosphate are usually normal (may rise with immobilisation)."
+      },
+      {
+        "t": "Bisphosphonates are first-line treatment for bone pain.",
+        "ok": true,
+        "why": "Bisphosphonates (e.g. zoledronate) are first line."
+      },
+      {
+        "t": "Sensorineural or conductive deafness is a recognised complication.",
+        "ok": true,
+        "why": "Skull involvement causes deafness."
+      },
+      {
+        "t": "Osteosarcoma is a rare complication.",
+        "ok": true,
+        "why": "Sarcomatous change occurs in about 1%."
+      }
+    ],
+    "flip": "Paget's: isolated high ALP, normal calcium, treat pain with bisphosphonates.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-06",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Multiple Myeloma",
+    "stem": "Regarding multiple myeloma:",
+    "items": [
+      {
+        "t": "Hypercalcaemia is a recognised presenting feature.",
+        "ok": true,
+        "why": "Osteolytic bone disease causes hypercalcaemia."
+      },
+      {
+        "t": "Serum alkaline phosphatase is typically markedly raised.",
+        "ok": false,
+        "why": "ALP is usually normal because osteoblast activity is suppressed."
+      },
+      {
+        "t": "Bence Jones proteins are free immunoglobulin light chains.",
+        "ok": true,
+        "why": "Urinary Bence Jones protein = free light chains."
+      },
+      {
+        "t": "Isotope bone scans are the most sensitive imaging test for myeloma lesions.",
+        "ok": false,
+        "why": "Lytic lesions are often missed on bone scan; whole-body MRI/low-dose CT is preferred."
+      },
+      {
+        "t": "Rouleaux formation may be seen on the blood film.",
+        "ok": true,
+        "why": "High paraprotein causes rouleaux and raised ESR."
+      }
+    ],
+    "flip": "Myeloma: CRAB features, normal ALP, bone scan insensitive.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-07",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Osteomalacia and Rickets",
+    "stem": "Regarding osteomalacia due to vitamin D deficiency:",
+    "items": [
+      {
+        "t": "Serum alkaline phosphatase is usually raised.",
+        "ok": true,
+        "why": "ALP rises with increased osteoblast activity."
+      },
+      {
+        "t": "Serum phosphate is typically low.",
+        "ok": true,
+        "why": "Secondary hyperparathyroidism causes phosphaturia."
+      },
+      {
+        "t": "Parathyroid hormone is typically suppressed.",
+        "ok": false,
+        "why": "PTH is raised (secondary hyperparathyroidism)."
+      },
+      {
+        "t": "Looser zones (pseudofractures) are a characteristic radiological feature.",
+        "ok": true,
+        "why": "Looser zones are typical of osteomalacia."
+      },
+      {
+        "t": "Proximal myopathy is a recognised feature.",
+        "ok": true,
+        "why": "Proximal muscle weakness is common."
+      }
+    ],
+    "flip": "Osteomalacia: low/normal Ca, low phosphate, high ALP, high PTH, Looser zones.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-08",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Congenital Adrenal Hyperplasia",
+    "stem": "Regarding congenital adrenal hyperplasia due to 21-hydroxylase deficiency:",
+    "items": [
+      {
+        "t": "It is inherited in an autosomal recessive pattern.",
+        "ok": true,
+        "why": "CAH is autosomal recessive."
+      },
+      {
+        "t": "Serum 17-hydroxyprogesterone is raised.",
+        "ok": true,
+        "why": "Substrate proximal to the block accumulates."
+      },
+      {
+        "t": "Salt-wasting forms present with hyponatraemia and hyperkalaemia.",
+        "ok": true,
+        "why": "Aldosterone deficiency causes salt wasting."
+      },
+      {
+        "t": "Affected female neonates may have ambiguous genitalia.",
+        "ok": true,
+        "why": "Excess adrenal androgens virilise female fetuses."
+      },
+      {
+        "t": "Hypertension is a typical feature.",
+        "ok": false,
+        "why": "Hypertension suggests 11-beta-hydroxylase or 17-hydroxylase deficiency."
+      }
+    ],
+    "flip": "21-OH deficiency: most common CAH, raised 17-OHP, salt wasting, virilisation; no hypertension.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-09",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Primary Biliary Cholangitis",
+    "stem": "Regarding primary biliary cholangitis:",
+    "items": [
+      {
+        "t": "Anti-mitochondrial antibodies are present in most patients.",
+        "ok": true,
+        "why": "AMA (M2) is positive in about 95%."
+      },
+      {
+        "t": "It predominantly affects middle-aged women.",
+        "ok": true,
+        "why": "Female:male ratio is about 9:1."
+      },
+      {
+        "t": "Ursodeoxycholic acid is first-line treatment.",
+        "ok": true,
+        "why": "UDCA improves biochemistry and outcomes."
+      },
+      {
+        "t": "Serum IgA is characteristically raised.",
+        "ok": false,
+        "why": "IgM is characteristically raised."
+      },
+      {
+        "t": "Pruritus is a common early symptom.",
+        "ok": true,
+        "why": "Pruritus and fatigue are typical early symptoms."
+      }
+    ],
+    "flip": "PBC: middle-aged woman, itch, raised ALP, AMA, IgM; treat with UDCA.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-10",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Hyperparathyroidism",
+    "stem": "Regarding primary hyperparathyroidism:",
+    "items": [
+      {
+        "t": "A single parathyroid adenoma is the most common cause.",
+        "ok": true,
+        "why": "About 85% are due to a solitary adenoma."
+      },
+      {
+        "t": "Serum phosphate is typically low.",
+        "ok": true,
+        "why": "PTH increases renal phosphate excretion."
+      },
+      {
+        "t": "Urinary calcium excretion is typically very low.",
+        "ok": false,
+        "why": "Low urinary calcium suggests familial hypocalciuric hypercalcaemia."
+      },
+      {
+        "t": "It may form part of multiple endocrine neoplasia type 1.",
+        "ok": true,
+        "why": "MEN1 includes parathyroid hyperplasia."
+      },
+      {
+        "t": "Cinacalcet acts as a calcimimetic at the calcium-sensing receptor.",
+        "ok": true,
+        "why": "Cinacalcet increases receptor sensitivity to calcium, lowering PTH."
+      }
+    ],
+    "flip": "Primary HPT: high Ca, low phosphate, high/inappropriately normal PTH; exclude FHH with urinary calcium.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-11",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Hypertriglyceridaemia",
+    "stem": "Regarding lipid-lowering therapy:",
+    "items": [
+      {
+        "t": "Statins inhibit HMG-CoA reductase.",
+        "ok": true,
+        "why": "HMG-CoA reductase is the rate-limiting enzyme in cholesterol synthesis."
+      },
+      {
+        "t": "Ezetimibe reduces intestinal cholesterol absorption.",
+        "ok": true,
+        "why": "It blocks the NPC1L1 transporter."
+      },
+      {
+        "t": "Fibrates act as PPAR-alpha agonists.",
+        "ok": true,
+        "why": "PPAR-alpha activation lowers triglycerides."
+      },
+      {
+        "t": "Severe hypertriglyceridaemia (>20 mmol/L) is a risk factor for acute pancreatitis.",
+        "ok": true,
+        "why": "Very high triglycerides cause pancreatitis."
+      },
+      {
+        "t": "Statin-induced myopathy risk is reduced by co-prescribing clarithromycin.",
+        "ok": false,
+        "why": "Clarithromycin inhibits CYP3A4 and increases myopathy risk."
+      }
+    ],
+    "flip": "Know mechanisms: statin (HMG-CoA reductase), ezetimibe (NPC1L1), fibrate (PPAR-alpha).",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-12",
+    "type": "MTF",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Genetic Counselling Including Patterns of Inheritance",
+    "stem": "Regarding patterns of inheritance:",
+    "items": [
+      {
+        "t": "Male-to-male transmission excludes X-linked inheritance.",
+        "ok": true,
+        "why": "Fathers pass their Y, not X, to sons."
+      },
+      {
+        "t": "Haemophilia A is inherited in an X-linked recessive pattern.",
+        "ok": true,
+        "why": "Factor VIII gene is on the X chromosome."
+      },
+      {
+        "t": "Cystic fibrosis is inherited in an autosomal dominant pattern.",
+        "ok": false,
+        "why": "CF is autosomal recessive."
+      },
+      {
+        "t": "Myotonic dystrophy shows anticipation.",
+        "ok": true,
+        "why": "Trinucleotide (CTG) repeat expansion causes anticipation."
+      },
+      {
+        "t": "Each child of two carriers of an autosomal recessive condition has a 1 in 4 risk of being affected.",
+        "ok": true,
+        "why": "Carrier x carrier gives 25% affected."
+      }
+    ],
+    "flip": "No male-to-male transmission in X-linked disease; repeat disorders show anticipation.",
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-13",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+    "stem": "A 68-year-old woman presents with confusion, constipation and polyuria. Corrected calcium is 3.4 mmol/L and PTH is suppressed. (a) Give two likely causes. (b) Outline initial management.",
+    "answer": "- (a) Malignancy (bone metastases, PTHrP-secreting tumour, myeloma); others: sarcoidosis, vitamin D excess\n- (b) IV 0.9% sodium chloride rehydration (3–4 L/24 h as tolerated)\n- Then IV bisphosphonate (e.g. zoledronate or pamidronate) after rehydration\n- Stop thiazides/calcium/vitamin D; investigate cause (myeloma screen, CT)",
+    "points": [
+      "Malignancy as leading cause with suppressed PTH",
+      "IV 0.9% sodium chloride first",
+      "IV bisphosphonate after rehydration",
+      "Stop contributing drugs and investigate cause"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-14",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Refeeding Syndrome",
+    "stem": "A 24-year-old woman with anorexia nervosa (BMI 13 kg/m²) is admitted for nasogastric feeding. (a) Which electrolyte is most characteristically affected after feeding starts? (b) Give two measures to reduce risk.",
+    "answer": "- (a) Phosphate (hypophosphataemia); also low potassium and magnesium\n- (b) Start feeding slowly (max 5–10 kcal/kg/day, increase gradually)\n- Give thiamine and vitamin B supplements before and during feeding\n- Monitor and replace phosphate, potassium and magnesium daily",
+    "points": [
+      "Hypophosphataemia",
+      "Low starting rate (5–10 kcal/kg/day)",
+      "Thiamine before feeding",
+      "Daily monitoring and replacement of electrolytes"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-15",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Acute Intermittent Porphyria",
+    "stem": "A 25-year-old woman develops severe abdominal pain, hyponatraemia and proximal weakness after starting the combined oral contraceptive. Abdominal examination is unremarkable. (a) What is the likely diagnosis? (b) What test confirms it? (c) Name a specific treatment.",
+    "answer": "- (a) Acute intermittent porphyria\n- (b) Raised urinary porphobilinogen (urine may darken on standing)\n- (c) IV haem arginate; also IV glucose, analgesia (opioids safe), stop precipitating drugs",
+    "points": [
+      "AIP diagnosis",
+      "Urinary PBG raised",
+      "Haem arginate",
+      "Stop precipitant (e.g. oestrogen)"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-16",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Cushing Syndrome",
+    "stem": "A 40-year-old woman has weight gain, proximal myopathy, purple striae and hypertension. (a) Name two first-line screening tests. (b) How would you distinguish pituitary from ectopic ACTH-dependent disease?",
+    "answer": "- (a) Overnight 1 mg dexamethasone suppression test; 24-hour urinary free cortisol; late-night salivary cortisol\n- (b) Measure ACTH (raised in ACTH-dependent disease)\n- High-dose dexamethasone suppression: pituitary usually suppresses, ectopic does not\n- Pituitary MRI; inferior petrosal sinus sampling if equivocal",
+    "points": [
+      "Overnight dexamethasone suppression test",
+      "24-h urinary free cortisol or late-night salivary cortisol",
+      "ACTH level",
+      "High-dose dexamethasone test or IPSS"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-17",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Chronic Kidney Disease",
+    "stem": "A 62-year-old man with CKD stage 4 has calcium 2.05 mmol/L, phosphate 2.1 mmol/L and PTH markedly raised. (a) What is the diagnosis? (b) Outline the mechanism. (c) Give two treatments.",
+    "answer": "- (a) Secondary hyperparathyroidism (CKD-mineral bone disorder)\n- (b) Reduced phosphate excretion and reduced renal 1-alpha-hydroxylation of vitamin D lead to hypocalcaemia, which drives PTH secretion\n- (c) Dietary phosphate restriction and phosphate binders (e.g. sevelamer, calcium acetate)\n- Active vitamin D (alfacalcidol); cinacalcet or parathyroidectomy if refractory",
+    "points": [
+      "Secondary hyperparathyroidism",
+      "Phosphate retention",
+      "Reduced 1-alpha-hydroxylation",
+      "Phosphate binders/diet",
+      "Alfacalcidol or calcitriol"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-18",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Sodium Balance",
+    "stem": "A 75-year-old man on a thiazide has sodium 118 mmol/L and is drowsy but not seizing. (a) Give two causes of hypovolaemic hyponatraemia. (b) What is the main risk of correcting too quickly and what is the safe limit?",
+    "answer": "- (a) Diuretics (thiazides), vomiting/diarrhoea, Addison disease, salt-wasting nephropathy\n- (b) Osmotic demyelination syndrome (central pontine myelinolysis)\n- Limit correction to no more than 10 mmol/L in 24 hours (8 mmol/L if high risk)",
+    "points": [
+      "Thiazides as cause",
+      "GI losses or Addison disease",
+      "Osmotic demyelination",
+      "Limit about 10 mmol/L per 24 h"
+    ],
+    "check": true
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-19",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Osteoporosis and Osteoporotic Fractures",
+    "stem": "A 70-year-old woman sustains a wrist fracture after falling from standing height. (a) What investigation confirms osteoporosis and what result defines it? (b) Give first-line treatment and one key counselling point.",
+    "answer": "- (a) DEXA scan: T-score of -2.5 or lower at hip or spine\n- (b) Oral bisphosphonate (alendronic acid weekly) with calcium and vitamin D if deficient\n- Take on an empty stomach with a full glass of water, stay upright for 30 minutes",
+    "points": [
+      "DEXA scan",
+      "T-score -2.5 or below",
+      "Alendronic acid first line",
+      "Calcium and vitamin D",
+      "Correct bisphosphonate administration"
+    ],
+    "check": false
+  },
+  {
+    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4b-20",
+    "type": "SAQ",
+    "exam": [
+      "MRCP1"
+    ],
+    "subject": "clinical-biochemistry-and-metabolism",
+    "topic": "Jaundice",
+    "stem": "A 30-year-old man has mild unconjugated hyperbilirubinaemia noticed during a viral illness. LFTs are otherwise normal and there is no haemolysis. (a) What is the likely diagnosis? (b) What is the enzyme defect? (c) What management is needed?",
+    "answer": "- (a) Gilbert syndrome\n- (b) Reduced UDP-glucuronosyltransferase (UGT1A1) activity\n- (c) Reassurance only; benign condition with no treatment needed; bilirubin rises with fasting or illness",
+    "points": [
+      "Gilbert syndrome",
+      "UGT1A1 reduced activity",
+      "Unconjugated hyperbilirubinaemia with normal LFTs and no haemolysis",
+      "Reassurance"
+    ],
+    "check": false
+  }
 ]
