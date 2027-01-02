@@ -127,6 +127,12 @@ Then give the task. This file holds everything the previous (very long) chat kne
 - **The MRCP "Written" tab was removed** at the user's request (SAQ items dropped). The Written mode button only appears if a bank has SAQ items. The "Asked in DU" filter only appears where items have DU tags.
 - **Sharing tags:** `index.html` has OG/Twitter tags with the placeholder `https://YOUR-DOMAIN.example/` (3 places). Replace it once the real domain is known. Preview image: `app/public/og-image.png` (1200×630).
 
+### Update, 2 January 2027
+- **Final Prof Q&A:** all 4,458 Q&As reviewed. 222 factual corrections (each checked twice), about 1,870 typo fixes, about 1,920 structure fixes (nested lists, rebuilt tables). 311 wrong "See the answer" links re-targeted and 74 turned into plain text. 25 answers copied from the wrong question were replaced or cleared. Open points and the list of factual corrections: `docs/qa-review-2027-01.md`.
+- **MCQs:** round 5 added (`content/mcq/gen/*-5.json`), so `mrcp1-gen` now has 1,828 questions (1,546 SBA, 282 true/false). Round 4 and round 5 were fully reviewed and no item is flagged. `merge-gen-mcq.py` now shuffles SBA options by id, because 60% of answers used to be the first option.
+- `finalprof-qa`: 250 MCQs reviewed and wrong keys corrected.
+- **Rejected request:** the full text and figures of a commercial textbook were not added. A private on-device reader was offered instead.
+
 ### Errors found in the user's PashTaste 1 notes (not yet corrected in the notes; questions avoid them)
 - Sheehan syndrome: listed with "galactorrhoea"; it's failure to lactate.
 - SJS/TEN: called "immune-complex", which is wrong.

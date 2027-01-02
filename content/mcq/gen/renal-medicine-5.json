@@ -1,0 +1,431 @@
+[
+ {
+  "id": "mrcp1g-renal-medicine-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Tubular Physiology",
+  "stem": "A 24-year-old woman has cramps and fatigue. BP 106/66 mmHg. K 2.8 mmol/L (3.5-5.3), bicarbonate 32 mmol/L (22-29), magnesium 0.52 mmol/L (0.7-1.0), urine calcium low. She takes no medicines and denies vomiting.\n\nWhich transporter is most likely to be defective?",
+  "opts": [
+   {
+    "t": "H+-ATPase of the alpha-intercalated cell",
+    "ok": false,
+    "why": "Failure causes a metabolic acidosis."
+   },
+   {
+    "t": "Na-glucose cotransporter 2 of the proximal tubule",
+    "ok": false,
+    "why": "Loss causes isolated glycosuria."
+   },
+   {
+    "t": "Na-K-2Cl cotransporter of the loop of Henle",
+    "ok": false,
+    "why": "Bartter syndrome usually presents earlier with normal or high urine calcium."
+   },
+   {
+    "t": "Epithelial sodium channel of the collecting duct",
+    "ok": false,
+    "why": "Gain of function causes hypertension; loss causes hyperkalaemia."
+   },
+   {
+    "t": "Thiazide-sensitive Na-Cl cotransporter",
+    "ok": true,
+    "why": "Gitelman syndrome: hypokalaemic alkalosis with hypomagnesaemia and hypocalciuria."
+   }
+  ],
+  "flip": "Gitelman mimics thiazide use: low K, low Mg, alkalosis, hypocalciuria, normal or low BP.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Tubular Physiology",
+  "stem": "A 66-year-old man with type 2 diabetes and eGFR 38 mL/min/1.73m² has K 5.9 mmol/L (3.5-5.3), chloride 112 mmol/L (95-108), bicarbonate 18 mmol/L (22-29) and sodium 138 mmol/L. Urine pH is 5.1.\n\nWhich is the most likely cause of the acid-base disturbance?",
+  "opts": [
+   {
+    "t": "Gastrointestinal loss of bicarbonate",
+    "ok": false,
+    "why": "Diarrhoea usually lowers potassium."
+   },
+   {
+    "t": "Hyporeninaemic hypoaldosteronism",
+    "ok": true,
+    "why": "Type 4 renal tubular acidosis: hyperkalaemic normal anion gap acidosis with preserved urine acidification, typical in diabetes."
+   },
+   {
+    "t": "Accumulation of lactate from metformin",
+    "ok": false,
+    "why": "This gives a raised anion gap."
+   },
+   {
+    "t": "Failure of proximal bicarbonate reabsorption",
+    "ok": false,
+    "why": "Type 2 RTA usually causes hypokalaemia."
+   },
+   {
+    "t": "Failure of distal hydrogen ion secretion",
+    "ok": false,
+    "why": "Type 1 RTA causes hypokalaemia and urine pH above 5.5."
+   }
+  ],
+  "flip": "Diabetes + hyperkalaemia + normal anion gap acidosis = type 4 RTA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Urinary Tract Calculi",
+  "stem": "A 58-year-old man with gout and type 2 diabetes has a 9 mm radiolucent stone in the renal pelvis, without obstruction or infection. Urine pH is consistently 5.0.\n\nWhich treatment is most likely to dissolve the stone?",
+  "opts": [
+   {
+    "t": "Calcium acetate",
+    "ok": false,
+    "why": "This is a phosphate binder and has no effect on uric acid stones."
+   },
+   {
+    "t": "Bendroflumethiazide",
+    "ok": false,
+    "why": "This lowers urine calcium but raises serum urate."
+   },
+   {
+    "t": "Colestyramine",
+    "ok": false,
+    "why": "This binds bile acids and does not dissolve urinary stones."
+   },
+   {
+    "t": "Ammonium chloride",
+    "ok": false,
+    "why": "Acidifying the urine would promote uric acid precipitation."
+   },
+   {
+    "t": "Potassium citrate",
+    "ok": true,
+    "why": "Alkalinising the urine to about pH 6.5-7 greatly increases uric acid solubility."
+   }
+  ],
+  "flip": "Radiolucent stone with acid urine = uric acid: alkalinise, fluids, allopurinol if hyperuricosuric.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Urinary Tract Calculi",
+  "stem": "A 17-year-old boy has his third renal stone. The stone is faintly radio-opaque and urine microscopy shows flat hexagonal crystals. His sister is also affected.\n\nWhich is the underlying defect?",
+  "opts": [
+   {
+    "t": "Intestinal hyperabsorption of dietary calcium",
+    "ok": false,
+    "why": "This causes calcium stones without hexagonal crystals."
+   },
+   {
+    "t": "Impaired tubular reabsorption of dibasic amino acids",
+    "ok": true,
+    "why": "Cystinuria: cystine, ornithine, lysine and arginine are lost, and poorly soluble cystine forms stones."
+   },
+   {
+    "t": "Deficiency of hepatic alanine-glyoxylate aminotransferase",
+    "ok": false,
+    "why": "Primary hyperoxaluria produces calcium oxalate stones."
+   },
+   {
+    "t": "Deficiency of xanthine oxidase",
+    "ok": false,
+    "why": "Xanthine stones are radiolucent."
+   },
+   {
+    "t": "Failure of distal tubular hydrogen ion secretion",
+    "ok": false,
+    "why": "Distal RTA causes calcium phosphate stones."
+   }
+  ],
+  "flip": "Hexagonal crystals = cystinuria: high fluid intake, urine alkalinisation, then penicillamine or tiopronin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Urinary Tract Calculi",
+  "stem": "A 49-year-old woman with Crohn's disease has had an extensive ileal resection; her colon is intact. She has chronic diarrhoea and now has recurrent renal stones.\n\nWhich mechanism best explains the stones?",
+  "opts": [
+   {
+    "t": "Increased intestinal absorption of calcium",
+    "ok": false,
+    "why": "Fat malabsorption reduces free luminal calcium."
+   },
+   {
+    "t": "Increased urinary excretion of citrate",
+    "ok": false,
+    "why": "Citrate inhibits stones and is usually reduced with diarrhoea."
+   },
+   {
+    "t": "Increased colonic absorption of oxalate",
+    "ok": true,
+    "why": "Unabsorbed fatty acids bind calcium, leaving oxalate free; bile salts also increase colonic permeability."
+   },
+   {
+    "t": "Increased hepatic production of uric acid",
+    "ok": false,
+    "why": "This does not follow ileal resection."
+   },
+   {
+    "t": "Reduced tubular reabsorption of cystine",
+    "ok": false,
+    "why": "This is an inherited transport defect."
+   }
+  ],
+  "flip": "Ileal disease with an intact colon causes enteric hyperoxaluria and calcium oxalate stones.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Glomerulonephritis (Nephrotic and Nephritic syndrome)",
+  "stem": "A 54-year-old man has months of nasal crusting and epistaxis, then haemoptysis. Creatinine has risen from 90 to 380 µmol/L in 3 weeks, with blood and protein on urinalysis. PR3-ANCA is strongly positive.\n\nWhich renal biopsy finding is most likely?",
+  "opts": [
+   {
+    "t": "Pauci-immune necrotising crescentic glomerulonephritis",
+    "ok": true,
+    "why": "Granulomatosis with polyangiitis causes segmental necrosis and crescents with few immune deposits."
+   },
+   {
+    "t": "Diffuse effacement of podocyte foot processes alone",
+    "ok": false,
+    "why": "This is minimal change disease."
+   },
+   {
+    "t": "Linear IgG along the glomerular basement membrane",
+    "ok": false,
+    "why": "This indicates anti-GBM disease."
+   },
+   {
+    "t": "Granular subepithelial IgG with basement membrane spikes",
+    "ok": false,
+    "why": "This is membranous nephropathy."
+   },
+   {
+    "t": "Mesangial IgA with mesangial hypercellularity",
+    "ok": false,
+    "why": "This is IgA nephropathy or IgA vasculitis."
+   }
+  ],
+  "flip": "ENT disease + lung haemorrhage + PR3-ANCA = GPA: pauci-immune crescentic GN; treat with glucocorticoids plus rituximab or cyclophosphamide.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Renal Replacement Therapy",
+  "stem": "A 43-year-old man, 3 months after renal transplantation, has fever, malaise, diarrhoea, leucopenia and ALT 120 U/L (<40). The donor was CMV seropositive and he was seronegative. Prophylaxis has recently stopped.\n\nWhich investigation is most useful to confirm the likely diagnosis?",
+  "opts": [
+   {
+    "t": "EBV viral capsid IgM serology",
+    "ok": false,
+    "why": "This does not address the likely CMV disease."
+   },
+   {
+    "t": "CMV IgG serology",
+    "ok": false,
+    "why": "Antibody responses are unreliable in immunosuppressed patients."
+   },
+   {
+    "t": "Stool microscopy for ova and parasites",
+    "ok": false,
+    "why": "This does not explain the donor-recipient mismatch picture."
+   },
+   {
+    "t": "Quantitative CMV DNA PCR on blood",
+    "ok": true,
+    "why": "This confirms CMV viraemia and allows monitoring of treatment."
+   },
+   {
+    "t": "Blood film for atypical lymphocytes",
+    "ok": false,
+    "why": "This is non-specific."
+   }
+  ],
+  "flip": "Donor-positive, recipient-negative is highest CMV risk; diagnose by PCR and treat with valganciclovir or ganciclovir.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Chronic Kidney Disease Mineral and Bone Disorder",
+  "stem": "A 59-year-old woman on haemodialysis takes warfarin for atrial fibrillation. She has extremely painful violaceous, net-like patches on her thighs, one now with a black eschar. Phosphate is 2.4 mmol/L (0.8-1.5); peripheral pulses are present.\n\nWhich is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Cholesterol embolisation",
+    "ok": false,
+    "why": "This usually follows vascular instrumentation and affects the feet."
+   },
+   {
+    "t": "Necrobiosis lipoidica",
+    "ok": false,
+    "why": "This causes indolent yellow-brown shin plaques."
+   },
+   {
+    "t": "Calciphylaxis",
+    "ok": true,
+    "why": "Arteriolar calcification with skin ischaemia; dialysis, high phosphate and warfarin are risk factors."
+   },
+   {
+    "t": "Nephrogenic systemic fibrosis",
+    "ok": false,
+    "why": "This causes skin thickening after gadolinium exposure."
+   },
+   {
+    "t": "Pyoderma gangrenosum",
+    "ok": false,
+    "why": "This causes ulcers with undermined violaceous edges rather than livedo and eschar."
+   }
+  ],
+  "flip": "Calciphylaxis: painful necrotic lesions in dialysis; stop warfarin, control phosphate, consider sodium thiosulfate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Urinary Tract Obstruction",
+  "stem": "A 76-year-old man is catheterised for chronic retention with creatinine 720 µmol/L. Over the next 12 hours he passes 4.5 L of urine, and BP falls from 150/90 to 102/64 mmHg on standing.\n\nWhat is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Replace every millilitre of urine with 5% glucose",
+    "ok": false,
+    "why": "This perpetuates diuresis and causes hyponatraemia."
+   },
+   {
+    "t": "Give subcutaneous desmopressin",
+    "ok": false,
+    "why": "The diuresis reflects solute and tubular dysfunction, and this risks hyponatraemia."
+   },
+   {
+    "t": "Intravenous isotonic fluid guided by volume status and electrolytes",
+    "ok": true,
+    "why": "Post-obstructive diuresis can cause hypovolaemia and electrolyte loss, needing careful replacement."
+   },
+   {
+    "t": "Restrict fluids until urine output settles",
+    "ok": false,
+    "why": "This worsens hypovolaemia and renal injury."
+   },
+   {
+    "t": "Clamp the catheter for several hours at a time",
+    "ok": false,
+    "why": "This re-creates obstruction and does not treat the deficit."
+   }
+  ],
+  "flip": "After relief of obstruction monitor output, weight, BP and electrolytes and replace losses judiciously.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Tubular Physiology",
+  "stem": "Regarding renal tubular physiology:",
+  "items": [
+   {
+    "t": "Most filtered sodium is reabsorbed in the proximal tubule",
+    "ok": true,
+    "why": "About two thirds is reabsorbed there."
+   },
+   {
+    "t": "The thick ascending limb is highly permeable to water",
+    "ok": false,
+    "why": "It is impermeable to water and dilutes tubular fluid."
+   },
+   {
+    "t": "Vasopressin inserts aquaporin-2 channels through V2 receptors",
+    "ok": true,
+    "why": "This occurs in principal cells of the collecting duct via cAMP."
+   },
+   {
+    "t": "Alpha-intercalated cells secrete hydrogen ions",
+    "ok": true,
+    "why": "They acidify urine in the distal nephron."
+   },
+   {
+    "t": "Parathyroid hormone increases proximal phosphate reabsorption",
+    "ok": false,
+    "why": "It is phosphaturic."
+   }
+  ],
+  "flip": "Proximal bulk reabsorption, water-impermeable thick limb, V2/aquaporin-2 in the collecting duct.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Renal Replacement Therapy",
+  "stem": "Regarding immunosuppressive drugs after renal transplantation:",
+  "items": [
+   {
+    "t": "Tacrolimus can cause new-onset diabetes",
+    "ok": true,
+    "why": "It impairs insulin secretion."
+   },
+   {
+    "t": "Ciclosporin causes gum hypertrophy and hirsutism",
+    "ok": true,
+    "why": "These are characteristic effects."
+   },
+   {
+    "t": "Mycophenolate commonly causes diarrhoea and marrow suppression",
+    "ok": true,
+    "why": "Gastrointestinal and haematological toxicity are typical."
+   },
+   {
+    "t": "Sirolimus impairs wound healing",
+    "ok": true,
+    "why": "mTOR inhibition reduces cell proliferation."
+   },
+   {
+    "t": "Allopurinol can safely be added to full-dose azathioprine",
+    "ok": false,
+    "why": "Xanthine oxidase inhibition causes dangerous thiopurine toxicity."
+   }
+  ],
+  "flip": "Learn each drug's signature toxicity and the azathioprine-allopurinol interaction.",
+  "check": false
+ }
+]

@@ -21,7 +21,7 @@
      "q": [
       "Define venereal disease."
      ],
-     "a": "<p>Venereal diseases:</p>\n<p>The diseases which are transmitted as a result of homo or heterosexual intercourse with an infected individual are called venereal diseases.</p>\n<p><b>Example:</b></p>\n<ul><li>Gonorrhoea.</li><li>Syphilis.</li><li>Chancroid.</li><li>Granuloma inguinale.</li><li>Lymphogranulomavenereum.</li></ul>",
+     "a": "<p>Venereal diseases:</p>\n<p>The diseases which are transmitted as a result of homo or heterosexual intercourse with an infected individual are called venereal diseases.</p>\n<p><b>Example:</b></p>\n<ul><li>Gonorrhoea.</li><li>Syphilis.</li><li>Chancroid.</li><li>Granuloma inguinale.</li><li>Lymphogranuloma venereum.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -33,7 +33,7 @@
       "Write down etiological classification of sexually transmitted disease.",
       "Name sexually transmitted disease with causative agent."
      ],
-     "a": "<p>Classification of STDs with causative organisms:</p>\n<table><thead><tr><th>Classification</th><th>Pathogen</th><th>Disease or Syndrome</th></tr></thead><tbody><tr><td>Bacterial</td><td>Neisseria gonorrhoeae</td><td>Gonorrhoea, PID, urethritis, neonatal conjunctivitis</td></tr><tr><td></td><td>Treponema pallidum</td><td>Syphilis</td></tr><tr><td></td><td>Haemophilus ducreyi</td><td>Chancroid</td></tr><tr><td></td><td>Chlamydia trachomatis</td><td>PID, urethritis, neonatal conjunctivitis</td></tr><tr><td></td><td>Calymmatobacterium granulomatis</td><td>Granuloma inguinale</td></tr><tr><td>Viral</td><td>Herpes simplex virus</td><td>Genital herpes</td></tr><tr><td></td><td>Hepatitis B virus</td><td>Acute &amp; chronic hepatitis, hepatocellular carcinoma</td></tr><tr><td></td><td>Hepatitis C virus</td><td>Acute &amp; chronic hepatitis, hepatocellular carcinoma</td></tr><tr><td></td><td>HIV</td><td>AIDS</td></tr><tr><td></td><td>Human papilloma (HPV)</td><td>Genital &amp; anal warts</td></tr></tbody></table>\n<p>Molluscumcontagiosum virus Genital Molluscumcontagiosum</p>\n<table><thead><tr><th>Classification</th><th>Pathogen</th><th>Disease or Syndrome</th></tr></thead><tbody><tr><td>Protozoal</td><td>Trichomonas vaginalis</td><td>Vaginitis</td></tr><tr><td></td><td>Giardia lamblia</td><td>Giardiasis</td></tr><tr><td></td><td>Entamoeba histolytica</td><td>Amoebiasis</td></tr><tr><td>Fungal</td><td>Candida albicans</td><td>Vaginitis (Moniliasis)</td></tr><tr><td>Ectoparasites</td><td>Sarcoptes scabiei</td><td>Scabies</td></tr><tr><td></td><td>Phthirus pubis</td><td>Pubic pediculosis</td></tr></tbody></table>",
+     "a": "<p>Classification of STDs with causative organisms:</p>\n<table><thead><tr><th>Classification</th><th>Pathogen</th><th>Disease or Syndrome</th></tr></thead><tbody><tr><td>Bacterial</td><td>Neisseria gonorrhoeae</td><td>Gonorrhoea, PID, urethritis, neonatal conjunctivitis</td></tr><tr><td></td><td>Treponema pallidum</td><td>Syphilis</td></tr><tr><td></td><td>Haemophilus ducreyi</td><td>Chancroid</td></tr><tr><td></td><td>Chlamydia trachomatis</td><td>PID, urethritis, neonatal conjunctivitis</td></tr><tr><td></td><td>Calymmatobacterium granulomatis</td><td>Granuloma inguinale</td></tr><tr><td>Viral</td><td>Herpes simplex virus</td><td>Genital herpes</td></tr><tr><td></td><td>Hepatitis B virus</td><td>Acute &amp; chronic hepatitis, hepatocellular carcinoma</td></tr><tr><td></td><td>Hepatitis C virus</td><td>Acute &amp; chronic hepatitis, hepatocellular carcinoma</td></tr><tr><td></td><td>HIV</td><td>AIDS</td></tr><tr><td></td><td>Human papilloma virus (HPV)</td><td>Genital &amp; anal warts</td></tr><tr><td></td><td>Molluscum contagiosum virus</td><td>Genital molluscum contagiosum</td></tr><tr><td>Protozoal</td><td>Trichomonas vaginalis</td><td>Vaginitis</td></tr><tr><td></td><td>Giardia lamblia</td><td>Giardiasis</td></tr><tr><td></td><td>Entamoeba histolytica</td><td>Amoebiasis</td></tr><tr><td>Fungal</td><td>Candida albicans</td><td>Vaginitis (Moniliasis)</td></tr><tr><td>Ectoparasites</td><td>Sarcoptes scabiei</td><td>Scabies</td></tr><tr><td></td><td>Phthirus pubis</td><td>Pubic pediculosis</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -44,7 +44,7 @@
       "Name 5 sexually transmitted infections with their etiology.",
       "Mention the common STDs with their causative organisms."
      ],
-     "a": "<p>Common STDs with causative agents:</p>\n<p>Common STDCausative agent</p>\n<ul><li>Gonorrhoea Neisseria gonorrhoeae.</li><li>Syphilis Treponema pallidum.</li><li>Genital herpes Herpes simplex (type-2).</li><li>AIDS HIV virus.</li><li>Chronic hepatitis Hepatitis B &amp; C viruses.</li><li>Genital warts Human papilloma virus.</li></ul>",
+     "a": "<p>Common STDs with causative agents:</p>\n<table><thead><tr><th>Common STD</th><th>Causative agent</th></tr></thead><tbody><tr><td>Gonorrhoea</td><td>Neisseria gonorrhoeae.</td></tr><tr><td>Syphilis</td><td>Treponema pallidum.</td></tr><tr><td>Genital herpes</td><td>Herpes simplex (type-2).</td></tr><tr><td>AIDS</td><td>HIV virus.</td></tr><tr><td>Chronic hepatitis</td><td>Hepatitis B &amp; C viruses.</td></tr><tr><td>Genital warts</td><td>Human papilloma virus.</td></tr></tbody></table>",
      "tags": [
       "DU",
       "17J"
@@ -56,7 +56,7 @@
      "q": [
       "Mention the sexually transmitted viral infections with their causative agents."
      ],
-     "a": "<p>Important viral sexual transmitted infection (STI) with their causative agents:</p>\n<p>Viral STICausative agent</p>\n<ul><li>Genital herpes Herpes simplex (type-2).</li><li>AIDS HIV virus.</li><li>Chronic hepatitis Hepatitis B &amp; C viruses.</li><li>Genital warts Human papilloma virus.</li></ul>",
+     "a": "<p>Important viral sexually transmitted infection (STI) with their causative agents:</p>\n<table><thead><tr><th>Viral STI</th><th>Causative agent</th></tr></thead><tbody><tr><td>Genital herpes</td><td>Herpes simplex (type-2).</td></tr><tr><td>AIDS</td><td>HIV virus.</td></tr><tr><td>Chronic hepatitis</td><td>Hepatitis B &amp; C viruses.</td></tr><tr><td>Genital warts</td><td>Human papilloma virus.</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -65,7 +65,7 @@
      "q": [
       "Mention 4 steps of prevention of sexually transmitted disease."
      ],
-     "a": "<p>Steps of prevention of sexually transmitted infections:</p>\n<ul><li><b>Abstinence:</b> the most reliable way to avoid infection is to not have sex.</li><li><b>Vaccination:</b> Against Hepatitis B, HPV.</li><li>Reduce number of sex partners.</li><li>Mutual monogamy.</li><li>Use of condom.</li></ul>\n<p><i>Ref: CDC guideline</i></p>\n<p>FOR ... &amp; VIVA Symptoms of STIs</p>",
+     "a": "<p>Steps of prevention of sexually transmitted infections:</p>\n<ul><li><b>Abstinence:</b> the most reliable way to avoid infection is to not have sex.</li><li><b>Vaccination:</b> Against Hepatitis B, HPV.</li><li>Reduce number of sex partners.</li><li>Mutual monogamy.</li><li>Use of condom.</li></ul>\n<p><i>Ref: CDC guideline</i></p>\n",
      "tags": [],
      "topics": []
     },
@@ -74,7 +74,7 @@
      "q": [
       "What are the presenting problems of STI in men & women?"
      ],
-     "a": "<p>Presenting problems of STI in men:</p>\n<ul><li>Urethral discharge</li><li>Genital itch and/or rash</li><li>Genital ulceration</li><li>Genital lumps</li><li>Proctitis (in men who have sex with men)</li><li>Lower abdominal pain.</li></ul>\n\n<ul><li>Vaginal discharge</li><li>Lower abdominal pain</li><li>Genital ulceration</li><li>Genital lumps</li><li>Chronic vulval pain and/or itch.</li></ul>",
+     "a": "<p>Presenting problems of STI in men:</p>\n<ul><li>Urethral discharge</li><li>Genital itch and/or rash</li><li>Genital ulceration</li><li>Genital lumps</li><li>Proctitis (in men who have sex with men)</li><li>Lower abdominal pain.</li></ul>\n\n<p>Presenting problems of STI in women:</p><ul><li>Vaginal discharge</li><li>Lower abdominal pain</li><li>Genital ulceration</li><li>Genital lumps</li><li>Chronic vulval pain and/or itch.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -92,7 +92,7 @@
      "q": [
       "What are the types of urethritis and name the organism?"
      ],
-     "a": "<p>Types of urethritis:</p>\n<ul><li><b>Gonococcal urethritis:</b><ul><li>Neisseria gonorrhoeae</li></ul></li><li>Non-gonococcal urethritis<ul><li>Chlamydia trachomatis</li><li>Mycoplasma genitalicum</li><li>Ureaplasma genitalicum</li><li>Trichomonas vaginalis</li><li>Herpes simplex virus</li></ul></li></ul>\n<p>Chapter-04 175</p>",
+     "a": "<p>Types of urethritis:</p>\n<ul><li><b>Gonococcal urethritis:</b><ul><li>Neisseria gonorrhoeae</li></ul></li><li>Non-gonococcal urethritis<ul><li>Chlamydia trachomatis</li><li>Mycoplasma genitalium</li><li>Ureaplasma urealyticum</li><li>Trichomonas vaginalis</li><li>Herpes simplex virus</li></ul></li></ul>\n",
      "tags": [],
      "topics": []
     },
@@ -116,7 +116,7 @@
       "How will you investigate to establish diagnosis?",
       "Outline management plan of such a patient."
      ],
-     "a": "<p>Pertinent history:</p>\n<ul><li>History of unsafe sexual exposure.</li><li>History of partner with gonorrhea.</li><li>History of men sex with men.</li><li>History of sexual intercourse with female or with male.</li><li>History of vaginal or anal or oral sex.</li><li>History of dysuria.</li><li>History of anal discomfort, discharge or rectal bleeding.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Urethral smear for routine and microscopic examination and C/S.</li><li>Urine R/M/E and C/S in first voided urine.</li><li>Urine / urethral swab for NAAT for gonorrhea and chlamydia.</li><li>PCR of urethral swab.</li></ul>\n<p><b>Management:</b></p>\n<p>Treatment according to cause, such as</p>\n<ul><li>Neisseria gonorrhoeae → Cefixime 400 mg stat or Ciprofloxacin 500 mg orally stat or Ofloxacin 400 mg orally stat.</li><li>Chamydia trachomatis → Doxycycline 100 mg 12 hourly for 7 days</li><li>Mycoplasma genitalicum → Macrolides.</li><li>Trichomonas vaginalis → Metronidazole.</li><li>Herpes simplex virus → Anti-viral drugs.</li></ul>",
+     "a": "<p>Pertinent history:</p>\n<ul><li>History of unsafe sexual exposure.</li><li>History of partner with gonorrhea.</li><li>History of men sex with men.</li><li>History of sexual intercourse with female or with male.</li><li>History of vaginal or anal or oral sex.</li><li>History of dysuria.</li><li>History of anal discomfort, discharge or rectal bleeding.</li></ul>\n<p><b>Investigation:</b></p>\n<ul><li>Urethral smear for routine and microscopic examination and C/S.</li><li>Urine R/M/E and C/S in first voided urine.</li><li>Urine / urethral swab for NAAT for gonorrhea and chlamydia.</li><li>PCR of urethral swab.</li></ul>\n<p><b>Management:</b></p>\n<p>Treatment according to cause, such as</p>\n<ul><li>Neisseria gonorrhoeae → Cefixime 400 mg stat or Ciprofloxacin 500 mg orally stat or Ofloxacin 400 mg orally stat.</li><li>Chlamydia trachomatis → Doxycycline 100 mg 12 hourly for 7 days</li><li>Mycoplasma genitalium → Macrolides.</li><li>Trichomonas vaginalis → Metronidazole.</li><li>Herpes simplex virus → Anti-viral drugs.</li></ul>",
      "tags": [
       "DU",
       "24N"
@@ -131,7 +131,7 @@
       "How will you investigate this case?",
       "How will you treat this case?"
      ],
-     "a": "<p>Pathogens: <a data-see=\"p2-c20-0105\" href=\"#\">See the answer: Name the fungal, bacterial, viral infections found in AIDS.</a></p>\n<p><b>Investigation:</b> <a data-see=\"p2-c20-0073\" href=\"#\">See the answer: A 35 years old truck driver with H/O multiple unsafe sexual exposure presented…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0021\" href=\"#\">See the answer: A middle aged married woman presents to you with profuse vaginal discharge with…</a></p>",
+     "a": "<p>Pathogens: <a data-see=\"p2-c20-0009\" href=\"#\">See the answer: What are the types of urethritis and name the organism?</a></p>\n<p><b>Investigation:</b> <a data-see=\"p2-c20-0011\" href=\"#\">See the answer: A 32 year old man presented with dysuria and purulent urethral dischar…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0021\" href=\"#\">See the answer: A middle aged married woman presents to you with profuse vaginal discharge with…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -153,7 +153,7 @@
       "A 30 years old man presented to you with purulent urethral discharge after having sexual exposure 5 days back.",
       "What is your provisional diagnosis?",
       "What investigations you will do to confirm your diagnosis?",
-      "How will manage such a case?"
+      "How will you manage such a case?"
      ],
      "a": "",
      "tags": [],
@@ -179,7 +179,7 @@
       "What is your diagnosis?",
       "How will you investigate and manage such a case?"
      ],
-     "a": "<p>Clinical diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia urethritis</li><li>Non specific urethritis</li><li><b>Trichomonas vaginalis Investigations:</b></li></ul>\n<p>Please see below.</p>\n<p><b>Treatment of Gonorrhoea:</b></p>\n<p>Please see below.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia urethritis</li><li>Non specific urethritis</li><li>Trichomonas vaginalis</li></ul><p><b>Investigations:</b></p>\n<p>Please see below.</p>\n<p><b>Treatment of Gonorrhoea:</b></p>\n<p>Please see below.</p>",
      "tags": [],
      "topics": []
     },
@@ -188,7 +188,7 @@
      "q": [
       "A day labour reported to you with purulent urethral discharge and dysuria for last 03 days following an extra-marital sexual exposure."
      ],
-     "a": "<ul><li>What is the most likely diagnosis? What is the cause of the diseases and how you will confirm your diagnosis?</li><li>Write 03 others causes of urethral discharge. How will you treat such case? Answer</li><li><b>Most likely diagnosis:</b> Gonorrhoea.</li><li><b>Causes of Gonorrhoea:</b><ul><li>Unsafe sexual exposure &gt; Partner with gonorrhea &gt; Men sex with men</li></ul></li><li><b>Confirmation of diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Causes of urethral discharge:</b> <a data-see=\"p2-c20-0008\" href=\"#\">See the answer: What are the common causes of urethral discharge?</a></li></ul>",
+     "a": "<ul><li>What is the most likely diagnosis? What is the cause of the diseases and how you will confirm your diagnosis?</li><li>Write 03 other causes of urethral discharge. How will you treat such case? </li></ul><ul><li><b>Most likely diagnosis:</b> Gonorrhoea.</li><li><b>Causes of Gonorrhoea:</b><ul><li>Unsafe sexual exposure</li><li>Partner with gonorrhea</li><li>Men sex with men</li></ul></li><li><b>Confirmation of diagnosis:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Causes of urethral discharge:</b> <a data-see=\"p2-c20-0008\" href=\"#\">See the answer: What are the common causes of urethral discharge?</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -197,9 +197,9 @@
      "q": [
       "A 26 years old married man presented with promiscuous sexual behavior with urethral discharge.",
       "What are the differential diagnoses with causative agents?",
-      "How will diagnose and manage the case?"
+      "How will you diagnose and manage the case?"
      ],
-     "a": "<p>Differential diagnosis with causative agents:</p>\n<table><thead><tr><th>Disease</th><th>Causative agent</th></tr></thead><tbody><tr><td>Gonorrhoea</td><td>Neisseria gonorrhoeae</td></tr><tr><td>Non-gonococcal urethritis</td><td>Chlamydia trachomatis, Mycoplasma, herpes simplex, ureaplasma <i>etc.</i></td></tr></tbody></table>\n<p><b>Diagnosis:</b> <a data-see=\"p2-c20-0016\" href=\"#\">See the answer: A 28 year old male patient presented with profuse purulent discharge per urethr…</a> Treatment: <a data-see=\"p2-c20-0020\" href=\"#\">See the answer: A 29 year old married lady presented with purulent vaginal discharge for 3 days…</a></p>",
+     "a": "<p>Differential diagnosis with causative agents:</p>\n<table><thead><tr><th>Disease</th><th>Causative agent</th></tr></thead><tbody><tr><td>Gonorrhoea</td><td>Neisseria gonorrhoeae</td></tr><tr><td>Non-gonococcal urethritis</td><td>Chlamydia trachomatis, Mycoplasma, herpes simplex, ureaplasma <i>etc.</i></td></tr></tbody></table>\n<p><b>Diagnosis:</b> <a data-see=\"p2-c20-0016\" href=\"#\">See the answer: A 28 year old male patient presented with profuse purulent discharge per urethr…</a></p><p><b>Treatment:</b> <a data-see=\"p2-c20-0020\" href=\"#\">See the answer: A 29 year old married lady presented with purulent vaginal discharge for 3 days…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -230,9 +230,9 @@
       "A middle aged married woman presents to you with profuse vaginal discharge with dysuria for last one week.",
       "Write down 3 important differential diagnoses.",
       "How will you investigate her for diagnosis?",
-      "Write a treatment for non gonococal urethritis."
+      "Write a treatment for non gonococcal urethritis."
      ],
-     "a": "<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li><b>Chlamydia Investigations:</b></li><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li><b>PCR of urethral swab Treatment of non gonococcal urethritis:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a>(chlamydial urethritis).</li></ul>",
+     "a": "<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li>Chlamydia</li></ul><p><b>Investigations:</b></p><ul><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li>PCR of urethral swab</li></ul><p><b>Treatment of non gonococcal urethritis:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a> (chlamydial urethritis).</p>",
      "tags": [],
      "topics": []
     },
@@ -244,7 +244,7 @@
       "Mention 2 important differential diagnoses.",
       "Write a treatment plan for this patient."
      ],
-     "a": "<p>Provisional diagnosis: Vaginal candidiasis.</p>\n<p>2 important differential diagnoses:</p>\n<ul><li>G o n o c o c c a l in f e c tio n</li><li>Chlamydial infection</li></ul>\n<p><b>Treatment plan:</b></p>\n<ul><li>Establishment of the cause by proper investigation</li><li><b>Investigations:</b><ul><li>Specular examination ✓ Vaginal discharge for routine microscopy and Gram staining ✓ Vaginal pH determination</li></ul></li><li><b>Treatment of vaginal candidiasis:</b><ul><li>Clotrimazole 500 mg pressary at night stat ✓ Econazole 150 mg pressary for 3 night ✓ Fluconazole 150 mg orally stat</li></ul></li></ul>",
+     "a": "<p>Provisional diagnosis: Vaginal candidiasis.</p>\n<p>2 important differential diagnoses:</p>\n<ul><li>Gonococcal infection</li><li>Chlamydial infection</li></ul>\n<p><b>Treatment plan:</b></p>\n<ul><li>Establishment of the cause by proper investigation</li><li><b>Investigations:</b><ul><li>Speculum examination</li><li>Vaginal discharge for routine microscopy and Gram staining</li><li>Vaginal pH determination</li></ul></li><li><b>Treatment of vaginal candidiasis:</b><ul><li>Clotrimazole 500 mg pessary at night stat</li><li>Econazole 150 mg pessary for 3 nights</li><li>Fluconazole 150 mg orally stat</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -256,7 +256,7 @@
       "How will you investigate for confirmation of your diagnosis?",
       "Write down the treatment schedule for discharging sexually transmitted disease."
      ],
-     "a": "<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li><b>Chlamydia Investigations:</b></li><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li>PCR of urethral swab Treatment schedule of discharging sexually transmitted infections:<ul><li><b>Treatment of gonorrhoea:</b></li></ul></li></ul>\n<p>Ceftriaxone 1 g IM as a single dose.</p>\n<p>Ciprofloxacin 500 mg orally as a single dose.</p>\n<ul><li><b>Treatment of chlamydia:</b></li></ul>\n<p>Azithromycin 1 gm orally as a single dose or Doxycycline 100 mg 12 hourly for 7 days</p>\n<ul><li><b>Treatment of genital herpes simplex:</b></li></ul>\n<p>Aciclovir 200 mg 5 times daily for 5 days or Valaciclovir 500 mg 12 hourly for 5 days GENITAL ITCH / RASH</p>",
+     "a": "<p>3 important differential diagnoses:</p>\n<ul><li>Gonorrhoea</li><li>Trichomonas vaginitis</li><li>Chlamydia</li></ul><p><b>Investigations:</b></p><ul><li>Urethral and cervical swab for routine and microscopic examination and C/S</li><li>Urine R/M/E and C/S in first voided urine</li><li>PCR of urethral swab</li></ul><p><b>Treatment schedule of discharging sexually transmitted infections:</b></p><ul><li><b>Treatment of gonorrhoea:</b><ul><li>Ceftriaxone 1 g IM as a single dose.</li><li>Ciprofloxacin 500 mg orally as a single dose.</li></ul></li><li><b>Treatment of chlamydia:</b> Azithromycin 1 gm orally as a single dose or Doxycycline 100 mg 12 hourly for 7 days</li><li><b>Treatment of genital herpes simplex:</b> Aciclovir 200 mg 5 times daily for 5 days or Valaciclovir 500 mg 12 hourly for 5 days</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -265,7 +265,7 @@
      "q": [
       "Write down 5 important D/D of genital itch and/or rash."
      ],
-     "a": "<p>Important D/D of genital itch and/or rash:</p>\n<ul><li>Subclinical urethritis</li><li>Candida</li><li>Anaerobic (erosive) balanitis</li><li>Pthirus pubis (‘crab lice’)</li><li>Lichen planus</li><li><b>Dermatoses:</b> Eczema or psoriasis</li><li>Genital herpes</li><li>Circinatebalanitis</li></ul>\n<p><i>Ref: Davida... 4th .... 15</i></p>\n<ul><li>Genital herpes (most common cause)</li><li>Primary syphilis (chancre)</li><li>Chancroid</li><li>Lymphogranulomavenereum (LGV)</li><li>Granuloma inguinale</li><li>Stevens-Johnson syndrome</li><li>Fixed drug reactions</li><li>Behcet's syndrome</li><li>Trauma with secondary infection</li><li>In older patients, malignant and pre-malignant conditions such as squamous cell carcinoma and erythroplasia of Queyrat (intra-epidermal carcinoma).</li></ul>",
+     "a": "<p>Important D/D of genital itch and/or rash:</p>\n<ul><li>Subclinical urethritis</li><li>Candida</li><li>Anaerobic (erosive) balanitis</li><li>Pthirus pubis (‘crab lice’)</li><li>Lichen planus</li><li><b>Dermatoses:</b> Eczema or psoriasis</li><li>Genital herpes</li><li>Circinate balanitis</li></ul>\n<p><b>D/D of genital ulcer:</b></p>\n<ul><li>Genital herpes (most common cause)</li><li>Primary syphilis (chancre)</li><li>Chancroid</li><li>Lymphogranuloma venereum (LGV)</li><li>Granuloma inguinale</li><li>Stevens-Johnson syndrome</li><li>Fixed drug reactions</li><li>Behcet's syndrome</li><li>Trauma with secondary infection</li><li>In older patients, malignant and pre-malignant conditions such as squamous cell carcinoma and erythroplasia of Queyrat (intra-epidermal carcinoma).</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -305,7 +305,7 @@
      "q": [
       "Name the ulcer producing sexually transmitted infections with causative agent."
      ],
-     "a": "<p>Ulcer producing sexually transmitted infections with causative agent:</p>\n<table><thead><tr><th>Disease</th><th>Causative agent</th></tr></thead><tbody><tr><td>Genital herpes</td><td>Herpes simplex (type-2)</td></tr><tr><td>Primary syphilis</td><td>Treponema pallidum</td></tr><tr><td>Chancroid</td><td>Haemophilus ducreyi</td></tr><tr><td>Lymphogranuloma venerum</td><td>Chlamydia trachomatis</td></tr><tr><td>Granuloma inguinale</td><td>Klebsiella granulomatis</td></tr></tbody></table>",
+     "a": "<p>Ulcer producing sexually transmitted infections with causative agent:</p>\n<table><thead><tr><th>Disease</th><th>Causative agent</th></tr></thead><tbody><tr><td>Genital herpes</td><td>Herpes simplex (type-2)</td></tr><tr><td>Primary syphilis</td><td>Treponema pallidum</td></tr><tr><td>Chancroid</td><td>Haemophilus ducreyi</td></tr><tr><td>Lymphogranuloma venereum</td><td>Chlamydia trachomatis</td></tr><tr><td>Granuloma inguinale</td><td>Klebsiella granulomatis</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -327,7 +327,7 @@
       "Name the disease with their causative agent.",
       "What laboratory test will you do for diagnosis?"
      ],
-     "a": "<p>Causative agents: <a data-see=\"p2-c20-0018\" href=\"#\">See the answer: A 26 years old married man presented with promiscuous sexual behavior with uret…</a></p>\n<p><b>Laboratory test:</b> <a data-see=\"p2-c20-0058\" href=\"#\">See the answer: A 20 years old male patient came to you with profuse purulent urethral discharg…</a></p>",
+     "a": "<p>Causative agents: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Laboratory test:</b> <a data-see=\"p2-c20-0028\" href=\"#\">See the answer: Write down the investigations for diagnosis of genital ulcer.</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -341,7 +341,7 @@
       "How will you investigate such a case?",
       "Mention the treatment of herpes genitalis."
      ],
-     "a": "<p>D/D of genital ulcer in this patient:</p>\n<ul><li>Primary syphilis (chancre)</li><li>Genital herpes (most common cause)</li><li>Chancroid</li><li>Lymphogranulomavenereum (LGV)</li><li>Granuloma inguinale</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Swab for microbiology &amp; culture.</li><li>TPHA &amp; VDRL for syphilis.</li><li>PCR for herpes simplex.</li></ul>\n<p><b>Treatment of herpes genitalis:</b></p>\n<p><b>First episode:</b></p>\n<p>The following 5 day oral regimens should be started within 5 days of the beginning of the episode or while lesion are still forming-</p>\n<ul><li>Acyclovir 400 mg three times daily</li><li>Valaciclovir 500 mg twice daily</li><li>Analgesia</li><li>Saline bathing for soothing</li><li>Suprapubic catheterization if urinary retention</li></ul>\n<p>Recurrent genital herpes</p>\n<ul><li>Symptomatic recurrence is usually mild and may not require treatment</li><li>One of the following 5 day oral resigems can be use- ➢ Acyclovir 400 mg three times daily ➢ Valaciclovir 500 mg twice daily</li></ul>",
+     "a": "<p>D/D of genital ulcer in this patient:</p>\n<ul><li>Primary syphilis (chancre)</li><li>Genital herpes (most common cause)</li><li>Chancroid</li><li>Lymphogranuloma venereum (LGV)</li><li>Granuloma inguinale</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Swab for microbiology &amp; culture.</li><li>TPHA &amp; VDRL for syphilis.</li><li>PCR for herpes simplex.</li></ul>\n<p><b>Treatment of herpes genitalis:</b></p>\n<p><b>First episode:</b></p>\n<p>The following 5 day oral regimens should be started within 5 days of the beginning of the episode or while lesions are still forming-</p>\n<ul><li>Acyclovir 400 mg three times daily</li><li>Valaciclovir 500 mg twice daily</li><li>Analgesia</li><li>Saline bathing for soothing</li><li>Suprapubic catheterization if urinary retention</li></ul>\n<p>Recurrent genital herpes</p>\n<ul><li>Symptomatic recurrence is usually mild and may not require treatment</li><li>One of the following 5 day oral regimens can be used-<ul><li>Acyclovir 400 mg three times daily</li><li>Valaciclovir 500 mg twice daily</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -352,7 +352,7 @@
      "q": [
       "What do you mean by syphilis? State the morphology and mode of transmission of Treponema pallidum."
      ],
-     "a": "<p><b>Syphilis:</b> Syphilis is a chronic systemic disease caused by Treponema pallidum, which is usually sexually transmitted and may be acquired or congenital.</p>\n<p><b>Morphology of Treponema pallidum:</b> ➢ Long (4-30 mm), thin walled, flexible, spiral rods.</p>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1422</i></p>\n<ul><li>Motile with axial filaments. (other bacteria are motile with flagella) ➢ Pathogenic strains cannot be cultured in bacteriological media.</li><li>Do not take Gram's stain.</li></ul>\n<p><b>Mode of transmission of syphilis:</b></p>\n<p><i>Ref: LANGE review / 17th</i></p>\n<ul><li>Sexually transmission (main).</li><li>Kissing.</li><li>Blood transfusion.</li><li>Percutaneous injury.</li><li>Transplacental.</li></ul>",
+     "a": "<p><b>Syphilis:</b> Syphilis is a chronic systemic disease caused by Treponema pallidum, which is usually sexually transmitted and may be acquired or congenital.</p>\n<p><b>Morphology of Treponema pallidum:</b> Long (4-30 µm), thin walled, flexible, spiral rods.</p>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1422</i></p>\n<ul><li>Motile with axial filaments. (other bacteria are motile with flagella) </li><li>Pathogenic strains cannot be cultured in bacteriological media.</li><li>Do not take Gram's stain.</li></ul>\n<p><b>Mode of transmission of syphilis:</b></p>\n<p><i>Ref: LANGE review / 17th</i></p>\n<ul><li>Sexual transmission (main).</li><li>Kissing.</li><li>Blood transfusion.</li><li>Percutaneous injury.</li><li>Transplacental.</li></ul>",
      "tags": [],
      "topics": [
       "P2-syphilis"
@@ -363,7 +363,7 @@
      "q": [
       "Mention the natural course of untreated syphilis."
      ],
-     "a": "<p>Natural course of untreated syphilis:</p>\n<p>Exposure → Incubation period → Primary lesion (Chancre) (within 2-6 weeks) → (9-90 days)</p>\n<p>Heal → Secondary syphilis (After 6-8 weeks of chancre) → Heal → Early latent → Late latent (33%) → Tertiary syphilis</p>",
+     "a": "<p>Natural course of untreated syphilis:</p>\n<p>Exposure → Incubation period (9-90 days) → Primary lesion (Chancre) → (within 2-6 weeks) Heal → Secondary syphilis (After 6-8 weeks of chancre) → Heal → Early latent → Late latent (33%) → Tertiary syphilis</p>",
      "tags": [],
      "topics": [
       "P2-syphilis"
@@ -390,7 +390,7 @@
       "What are the main clinical features of secondary syphilis?",
       "Mention the lesion found in secondary syphilis."
      ],
-     "a": "<p>Clinical features of syphilis:</p>\n<p><b>Primary syphilis:</b></p>\n<ul><li>Between 9 and 90 days (mean 21 days) after exposure, a papule develops at the site of inoculation.</li><li>Papule ulcerates and develops firm chancre.</li><li>Painless regional lymphadenopathy.</li></ul>\n<p><b>Secondary syphilis:</b></p>\n<ul><li><b>General:</b> Fever, malaise, arthralgia, sore throat and generalized lymphadenopathy.</li><li><b>Skin:</b> Red or brown maculopapular non-itchy, sometimes scaly rash; condylomalata.</li><li><b>Mucous membranes:</b> Mucous patches, 'snail-track' ulcers in oropharynx and on genitalia.</li></ul>\n<p>Tertiary syphilis:</p>\n<ul><li><b>Late benign:</b> Gummas (bone and viscera).</li><li><b>Cardiovascular:</b> Aortitis and aortic regurgitation.</li><li><b>Neurosyphilis:</b> Meningovascular involvement, general paralysis of the insane (GPI) and tabes dorsalis.</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1423</i></p>",
+     "a": "<p>Clinical features of syphilis:</p>\n<p><b>Primary syphilis:</b></p>\n<ul><li>Between 9 and 90 days (mean 21 days) after exposure, a papule develops at the site of inoculation.</li><li>Papule ulcerates and develops firm chancre.</li><li>Painless regional lymphadenopathy.</li></ul>\n<p><b>Secondary syphilis:</b></p>\n<ul><li><b>General:</b> Fever, malaise, arthralgia, sore throat and generalized lymphadenopathy.</li><li><b>Skin:</b> Red or brown maculopapular non-itchy, sometimes scaly rash; condylomata lata.</li><li><b>Mucous membranes:</b> Mucous patches, 'snail-track' ulcers in oropharynx and on genitalia.</li></ul>\n<p>Tertiary syphilis:</p>\n<ul><li><b>Late benign:</b> Gummas (bone and viscera).</li><li><b>Cardiovascular:</b> Aortitis and aortic regurgitation.</li><li><b>Neurosyphilis:</b> Meningovascular involvement, general paralysis of the insane (GPI) and tabes dorsalis.</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1423</i></p>",
      "tags": [
       "DU",
       "16J",
@@ -410,7 +410,7 @@
       "How will you treat early syphilis allergic to penicillin?",
       "How will you investigate and treat a case of primary syphilis having pregnancy?"
      ],
-     "a": "<p>Investigations for syphilis:</p>\n<ul><li>Serum is collected from - chancres in primary syphilis and moist or eroded area in secondary syphilis.</li></ul>\n<p>From serum diagnosis is made by- ➢ Dark – field microscopy.</p>\n<ul><li>A direct fluorescent antibody test.</li><li>PCR.</li><li><b>Serological tests:</b></li></ul>\n<p><b>Non-treponemal (non-specific) tests:</b></p>\n<ul><li>Venereal Diseases Research Laboratory (VDRL) test</li><li>Rapid plasma reagin (RPR) test Treponemal (specific) antibody tests:</li><li>Treponemal antigen-based enzyme immunoassay (EIA) for IgG and IgM.</li><li>T. pallidumhaemagglutination assay (TPHA).</li><li>T. pallidum particle agglutination assay (TPPA).</li><li>Fluorescent treponemal antibody-absorbed (FTA-ABS) Test.</li><li><b>CSF study (If quaternary syphilis). Treatment of syphilis:</b></li></ul>\n\n<ul><li>Penicillin is the drug of choice. Specific regimens depend on the stage of infection. Longer courses are required in late syphilis.</li><li>Doxycycline is indicated for patients allergic to penicillin. It is contraindicated in pregnancy.</li><li>Azithromycin is a further alternative.</li><li>All patients must be followed up to ensure cure.</li><li>Partner notification is of particular importance.</li><li><b>In pregnancy:</b></li><li>Penicillin is the treatment of choice.</li><li>If hypersensitive to penicillin, erythromycin can be given. Or</li><li>Intramuscular ceftriaxone 500 mg daily for 10 days (2 g daily for late infection/neurosyphilis).</li></ul>\n<p><b>Follow up:</b></p>\n<ul><li>Resolution of clinical signs in early syphilis with declining titres for non-treponemal tests, usually to undetectable levels within 6 months for primary syphilis and 12 – 18 months for secondary syphilis, are indicators of successful treatment.</li><li>In patients who have had syphilis for many years, there may be little serological response following treatment.</li></ul>\n\n<ul><li>Infectious mononucleosis</li><li>Chicken pox</li><li>Malaria</li><li>Pregnancy</li></ul>",
+     "a": "<p>Investigations for syphilis:</p>\n<ul><li>Serum is collected from - chancres in primary syphilis and moist or eroded area in secondary syphilis.</li></ul>\n<p>From serum diagnosis is made by-</p><ul><li>Dark-field microscopy.</li><li>A direct fluorescent antibody test.</li><li>PCR.</li></ul><p><b>Serological tests:</b></p>\n<p><b>Non-treponemal (non-specific) tests:</b></p>\n<ul><li>Venereal Disease Research Laboratory (VDRL) test</li><li>Rapid plasma reagin (RPR) test </li></ul><p><b>Treponemal (specific) antibody tests:</b></p><ul><li>Treponemal antigen-based enzyme immunoassay (EIA) for IgG and IgM.</li><li>T. pallidum haemagglutination assay (TPHA).</li><li>T. pallidum particle agglutination assay (TPPA).</li><li>Fluorescent treponemal antibody-absorbed (FTA-ABS) Test.</li></ul><p><b>CSF study</b> (If quaternary syphilis).</p><p><b>Treatment of syphilis:</b></p>\n\n<ul><li>Penicillin is the drug of choice. Specific regimens depend on the stage of infection. Longer courses are required in late syphilis.</li><li>Doxycycline is indicated for patients allergic to penicillin. It is contraindicated in pregnancy.</li><li>Azithromycin is a further alternative.</li><li>All patients must be followed up to ensure cure.</li><li>Partner notification is of particular importance.</li><li><b>In pregnancy:</b><ul><li>Penicillin is the treatment of choice.</li><li>If hypersensitive to penicillin, erythromycin can be given. Or</li><li>Intramuscular ceftriaxone 500 mg daily for 10 days (2 g daily for late infection/neurosyphilis).</li></ul></li></ul>\n<p><b>Follow up:</b></p>\n<ul><li>Resolution of clinical signs in early syphilis with declining titres for non-treponemal tests, usually to undetectable levels within 6 months for primary syphilis and 12 – 18 months for secondary syphilis, are indicators of successful treatment.</li><li>In patients who have had syphilis for many years, there may be little serological response following treatment.</li></ul>\n\n<ul><li>Infectious mononucleosis</li><li>Chicken pox</li><li>Malaria</li><li>Pregnancy</li></ul>",
      "tags": [
       "DU",
       "16J",
@@ -425,7 +425,7 @@
      "q": [
       "What do you mean by chancre? Write down the cardinal features and outcome of chancre."
      ],
-     "a": "<p>Chancre:</p>\n<p>A dull red macule becomes papular and then erodes to form an indurated ulcer called chancre.</p>\n<p><b>Cardinal features of chancre:</b></p>\n<ul><li>Develops at the site of infection, usually in the genital area.</li><li>A dull red macule becomes papular and then erodes to form an indurated ulcer.</li><li>The chancre is painless and non-tender, unless there is concurrent or secondary infection.</li><li><b>Lymphadenopathy:</b> The draining inguinal lymph nodes may become moderately enlarged, mobile, discrete and rubbery. They are painless and non-tender.</li><li>Chancres may develop on the vaginal wall and on the cervix. Extragenital chancres are found in about 10% of patients, affecting sites such as the finger, lip, tongue, tonsil, nipple, anus or rectum.</li><li>Anal chancres often resemble fissures and may be painful.</li></ul>\n<p><b>Out come of chancre:</b></p>\n<ul><li>Without treatment, the chancre will resolve within 2 - 6 weeks to leave a thin atrophic scar.</li><li>Eventually turns into secondary, latent and tertiary syphilis.</li></ul>\n\n<p>Please see above - the investigations for syphilis.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above - the treatment of syphilis.</p>",
+     "a": "<p>Chancre:</p>\n<p>A dull red macule becomes papular and then erodes to form an indurated ulcer called chancre.</p>\n<p><b>Cardinal features of chancre:</b></p>\n<ul><li>Develops at the site of infection, usually in the genital area.</li><li>A dull red macule becomes papular and then erodes to form an indurated ulcer.</li><li>The chancre is painless and non-tender, unless there is concurrent or secondary infection.</li><li><b>Lymphadenopathy:</b> The draining inguinal lymph nodes may become moderately enlarged, mobile, discrete and rubbery. They are painless and non-tender.</li><li>Chancres may develop on the vaginal wall and on the cervix. Extragenital chancres are found in about 10% of patients, affecting sites such as the finger, lip, tongue, tonsil, nipple, anus or rectum.</li><li>Anal chancres often resemble fissures and may be painful.</li></ul>\n<p><b>Outcome of chancre:</b></p>\n<ul><li>Without treatment, the chancre will resolve within 2 - 6 weeks to leave a thin atrophic scar.</li><li>Eventually turns into secondary, latent and tertiary syphilis.</li></ul>\n\n<p>Please see above - the investigations for syphilis.</p>\n<p><b>Treatment:</b></p>\n<p>Please see above - the treatment of syphilis.</p>",
      "tags": [],
      "topics": []
     },
@@ -489,7 +489,7 @@
       "What are the cardinal features of primary & secondary syphilis?",
       "Write down the manifestations of secondary syphilis."
      ],
-     "a": "<p>Cardinal features of primary syphilis:</p>\n<ul><li>Chancre, which develops usually in the genital area, and is painless and non-tender.</li><li><b>Lymphadenopathy:</b> The draining inguinal lymph nodes may become moderately enlarged, mobile, discrete and rubbery. They are painless and non-tender.</li></ul>\n<p><b>Cardinal features of secondary syphilis:</b></p>\n<ul><li>Fever, malaise, headache.</li><li>Rash on the trunk and limbs that may later involve the palms and soles.</li><li>Rashes are initially macular but evolves to maculopapular or popular forms.</li><li>Rashes are generalized, symmetrical and non-irritable.</li><li>Scales may form on the papules later.</li><li>Condylomalatala (papule coalescing plague)</li><li>Generalized non-tender lymphadenopathy.</li><li>Mucous patches, may affect the genitalia, mouth, pharynx or larynx and are essentially modified papules, which become eroded.</li></ul>",
+     "a": "<p>Cardinal features of primary syphilis:</p>\n<ul><li>Chancre, which develops usually in the genital area, and is painless and non-tender.</li><li><b>Lymphadenopathy:</b> The draining inguinal lymph nodes may become moderately enlarged, mobile, discrete and rubbery. They are painless and non-tender.</li></ul>\n<p><b>Cardinal features of secondary syphilis:</b></p>\n<ul><li>Fever, malaise, headache.</li><li>Rash on the trunk and limbs that may later involve the palms and soles.</li><li>Rashes are initially macular but evolve to maculopapular or papular forms.</li><li>Rashes are generalized, symmetrical and non-irritable.</li><li>Scales may form on the papules later.</li><li>Condylomata lata (papules coalescing to plaques)</li><li>Generalized non-tender lymphadenopathy.</li><li>Mucous patches, may affect the genitalia, mouth, pharynx or larynx and are essentially modified papules, which become eroded.</li></ul>",
      "tags": [
       "DU",
       "10Ju"
@@ -514,16 +514,16 @@
      "q": [
       "What is syphilids?"
      ],
-     "a": "<p>Syphilids:</p>\n<p>The skin manifestations of secondary syphilis have been called syphilids and occurs in 80% or more of case of secondary syphilis.</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Early eruption are symmetrical, more or less generalized, superficial nondestructive, exanthematic, transient and macular.</li><li>Late changes are maculopapular or popular eruptions which are usually polymorphus and less often scaly, pustular or pigmentated.</li></ul>",
+     "a": "<p>Syphilids:</p>\n<p>The skin manifestations of secondary syphilis have been called syphilids and occur in 80% or more of cases of secondary syphilis.</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Early eruptions are symmetrical, more or less generalized, superficial nondestructive, exanthematic, transient and macular.</li><li>Late changes are maculopapular or papular eruptions which are usually polymorphous and less often scaly, pustular or pigmented.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c20-0044",
      "q": [
-      "What is condylomalatata?"
+      "What is condylomata lata?"
      ],
-     "a": "<p>Condylomalatata:</p>\n<p>It is a feature of secondary syphilis where papules coalesce to plaques. It may develop in warm, moist sites such as the vulva or peri-anal area.</p>",
+     "a": "<p>Condylomata lata:</p>\n<p>It is a feature of secondary syphilis where papules coalesce to plaques. It may develop in warm, moist sites such as the vulva or peri-anal area.</p>",
      "tags": [],
      "topics": []
     },
@@ -532,7 +532,7 @@
      "q": [
       "What do you mean by quaternary syphilis? Mention the clinical features of neurosyphilis & cardiovascular syphilis?"
      ],
-     "a": "<p>Quaternary syphilis:</p>\n<p>Neurosyphilis &amp; cardiovascular syphilis may coexist and are termed as quaternary syphilis.</p>\n<p><b>Clinical features of neurosyphilis:</b></p>\n<p><b>Meningovascular:</b> (5 years)</p>\n<ul><li>Stroke</li><li>Cranial nerve palsies</li><li>Seizures / mass lesion</li></ul>\n<p><b>General paralysis of the insane:</b> (5 – 15 years)</p>\n<ul><li>Dementia</li><li>Tremor</li><li>Bilateral upper motor signs</li></ul>\n<p><b>Tabes dorsalis:</b></p>\n<ul><li>Lightning pains</li><li>Sensory ataxia</li><li>Visual failure</li><li>Abdominal crises</li><li>Incontinence</li><li>Trophic changes</li></ul>\n<p><b>Any of the above:</b></p>\n<ul><li>Argyll Robertson pupils</li></ul>\n\n<p><b>Clinical features of cardiovascular syphilis:</b></p>\n<ul><li><b>Aortitis:</b> Involves aortic valve and or coronary ostea, is the key feature.</li><li>Aortic incompetence.</li><li>Aortic aneurysm.</li><li>Angina.</li></ul>",
+     "a": "<p>Quaternary syphilis:</p>\n<p>Neurosyphilis &amp; cardiovascular syphilis may coexist and are termed as quaternary syphilis.</p>\n<p><b>Clinical features of neurosyphilis:</b></p>\n<p><b>Meningovascular:</b> (5 years)</p>\n<ul><li>Stroke</li><li>Cranial nerve palsies</li><li>Seizures / mass lesion</li></ul>\n<p><b>General paralysis of the insane:</b> (5 – 15 years)</p>\n<ul><li>Dementia</li><li>Tremor</li><li>Bilateral upper motor signs</li></ul>\n<p><b>Tabes dorsalis:</b></p>\n<ul><li>Lightning pains</li><li>Sensory ataxia</li><li>Visual failure</li><li>Abdominal crises</li><li>Incontinence</li><li>Trophic changes</li></ul>\n<p><b>Any of the above:</b></p>\n<ul><li>Argyll Robertson pupils</li></ul>\n\n<p><b>Clinical features of cardiovascular syphilis:</b></p>\n<ul><li><b>Aortitis:</b> Involves aortic valve and/or coronary ostia, is the key feature.</li><li>Aortic incompetence.</li><li>Aortic aneurysm.</li><li>Angina.</li></ul>",
      "tags": [],
      "topics": [
       "P2-syphilis"
@@ -566,7 +566,7 @@
       "Write short note on: VDRL test.",
       "What are the advantages and disadvantages of VDRL test?"
      ],
-     "a": "<p>VDRL (Venereal Disease Research Laboratory) test:</p>\n<ul><li>It is mostly used simple and rapid test for syphilis.</li><li>It is non-specific but a useful screening test.</li><li>It becomes positive within 3 weeks or primary infection.</li><li>Known antigen.</li><li>Detection of unknown antibody from serum of the syphilitic patient.</li></ul>\n<p><b>Advantages:</b></p>\n<ul><li>Simple, easy to perform.</li><li>Inexpensive.</li><li>Suitable as a screening test.</li><li>Positive in about 70% of primary syphilis and 98% secondary syphilis.</li></ul>\n<p><b>Disadvantages:</b></p>\n<ul><li>Non-specific and false positive results may occur in some diseases like malaria, kala-azar <i>etc.</i></li><li>May be positive in late latent stage.</li><li>The VDRL antigen must be fresh and so it is to be prepared daily.</li></ul>",
+     "a": "<p>VDRL (Venereal Disease Research Laboratory) test:</p>\n<ul><li>It is mostly used simple and rapid test for syphilis.</li><li>It is non-specific but a useful screening test.</li><li>It becomes positive within 3 weeks of primary infection.</li><li>Known antigen.</li><li>Detection of unknown antibody from serum of the syphilitic patient.</li></ul>\n<p><b>Advantages:</b></p>\n<ul><li>Simple, easy to perform.</li><li>Inexpensive.</li><li>Suitable as a screening test.</li><li>Positive in about 70% of primary syphilis and 98% secondary syphilis.</li></ul>\n<p><b>Disadvantages:</b></p>\n<ul><li>Non-specific and false positive results may occur in some diseases like malaria, kala-azar <i>etc.</i></li><li>May be positive in late latent stage.</li><li>The VDRL antigen must be fresh and so it is to be prepared daily.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -576,7 +576,7 @@
       "Write short note on: TPHA test.",
       "What are the advantages & disadvantages of TPHA tests?"
      ],
-     "a": "<p>TPHA test: (Treponemapallidumhaemagglutination test)</p>\n<ul><li>It is a specific haemagglutination test for diagnosis of syphilis Principle:</li></ul>\n<p>Red blood cells are treated to absorb treponemes on their surface mixed with patient's serum. If patient's serum contains anti-treponemal antibodies, the cells become clumped.</p>\n<p><b>Advantages:</b></p>\n<ul><li>Easy to perform.</li><li>Quite sensitive.</li><li>Highly specific.</li></ul>\n<p><b>Disadvantages:</b></p>\n<ul><li>Time consuming.</li><li>Cannot determine the response to treatment.</li></ul>\n<p><b>GONORRHOEA Caused by:</b></p>\n<p>Neisseria gonorrhoeae, a Gram negative diplococci.</p>",
+     "a": "<p>TPHA test: (Treponema pallidum haemagglutination test)</p>\n<ul><li>It is a specific haemagglutination test for diagnosis of syphilis .</li></ul><p><b>Principle:</b></p>\n<p>Red blood cells are treated to adsorb treponemes on their surface and mixed with patient's serum. If patient's serum contains anti-treponemal antibodies, the cells become clumped.</p>\n<p><b>Advantages:</b></p>\n<ul><li>Easy to perform.</li><li>Quite sensitive.</li><li>Highly specific.</li></ul>\n<p><b>Disadvantages:</b></p>\n<ul><li>Time consuming.</li><li>Cannot determine the response to treatment.</li></ul>\n<p><b>Gonorrhoea is caused by:</b></p>\n<p>Neisseria gonorrhoeae, a Gram negative diplococcus.</p>",
      "tags": [],
      "topics": []
     },
@@ -593,7 +593,7 @@
       "Outline the treatment of a male presented to you with a history suggestive of gonorrhoea.",
       "Write down the features of acute gonorrhoea. Name the drugs used in clinical practice."
      ],
-     "a": "<p>Management of gonorrhoea:</p>\n<p><b>Clinical features:</b></p>\n<p><b>In men:</b></p>\n<ul><li><b>Urethral discharge:</b> Purulent or mucopurulent.</li><li>Dysuria.</li><li>May be asymptomatic in 10% cases.</li><li>Rectal infection is manifested by – anal discomfort, discharge or rectal bleeding. Proctoscopy may reveal evidence of proctitis.</li></ul>\n<p><b>In women:</b></p>\n<ul><li>Vaginal discharge.</li><li>Dysuria.</li><li>Lower abdominal pain, dyspareunia and intermenstrual bleeding may be indicative of PID.</li><li>Pus may be expressed from urethra, paraurethral ducts or Bartholin's duct.</li><li>The cervix may be inflamed, with mucopurulent discharge and contact bleeding.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Microscopic examination of smears from infected sites:</b> Gram negative diplococci within polymorphonuclear leucocytes.</li><li>Culture of specimen in Thayer Martin media.</li><li>Urine for routine &amp; microscopic examinations.</li></ul>\n<p><b>Treatment of uncomplicated gonorrhoea:</b></p>\n<ul><li>Both partners should be treated simultaneously.</li><li><b>Drugs:</b></li></ul>\n<p><b>Uncomplicated infection:</b></p>\n<ul><li>Cefixime 400 mg stat or</li><li>Ciprofloxacin 500 mg orally stat, or</li><li>Ofloxacin 400 mg orally stat, or</li><li>Amoxicillin 3 g plus probenecid 1 g orally stat</li></ul>\n<p><b>Quinolone resistance:</b></p>\n<ul><li>Ceftriaxone 250 mg i.m. stat or</li><li>Spectinomycin 2 g i.m. stat</li></ul>\n<p><b>Pregnancy and breastfeeding:</b></p>\n<ul><li>Cefixime 400 mg stat or</li><li>Ceftriaxone 250 mg i.m. stat or</li><li>Amoxicillin 3 g plus probenecid 1 g orally stat or</li><li>Spectinomycin 2 g i.m. stat</li></ul>\n<p><b>Pharyngeal gonorrhoea:</b></p>\n<ul><li>Cefixime 400 mg stat or</li><li>Ceftriaxone 250 mg i.m. stat or</li><li>Ciprofloxacin 500 mg, orally stat or</li><li>Ofloxacin 400 mg, orally stat</li><li>Longer courses of antibiotics are required for complicated infections.</li></ul>",
+     "a": "<p>Management of gonorrhoea:</p>\n<p><b>Clinical features:</b></p>\n<p><b>In men:</b></p>\n<ul><li><b>Urethral discharge:</b> Purulent or mucopurulent.</li><li>Dysuria.</li><li>May be asymptomatic in 10% cases.</li><li>Rectal infection is manifested by – anal discomfort, discharge or rectal bleeding. Proctoscopy may reveal evidence of proctitis.</li></ul>\n<p><b>In women:</b></p>\n<ul><li>Vaginal discharge.</li><li>Dysuria.</li><li>Lower abdominal pain, dyspareunia and intermenstrual bleeding may be indicative of PID.</li><li>Pus may be expressed from urethra, paraurethral ducts or Bartholin's duct.</li><li>The cervix may be inflamed, with mucopurulent discharge and contact bleeding.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Microscopic examination of smears from infected sites:</b> Gram negative diplococci within polymorphonuclear leucocytes.</li><li>Culture of specimen in Thayer Martin media.</li><li>Urine for routine &amp; microscopic examinations.</li></ul>\n<p><b>Treatment of uncomplicated gonorrhoea:</b></p>\n<ul><li>Both partners should be treated simultaneously.</li></ul><p><b>Drugs:</b></p>\n<p><b>Uncomplicated infection:</b></p>\n<ul><li>Cefixime 400 mg stat or</li><li>Ciprofloxacin 500 mg orally stat, or</li><li>Ofloxacin 400 mg orally stat, or</li><li>Amoxicillin 3 g plus probenecid 1 g orally stat</li></ul>\n<p><b>Quinolone resistance:</b></p>\n<ul><li>Ceftriaxone 250 mg i.m. stat or</li><li>Spectinomycin 2 g i.m. stat</li></ul>\n<p><b>Pregnancy and breastfeeding:</b></p>\n<ul><li>Cefixime 400 mg stat or</li><li>Ceftriaxone 250 mg i.m. stat or</li><li>Amoxicillin 3 g plus probenecid 1 g orally stat or</li><li>Spectinomycin 2 g i.m. stat</li></ul>\n<p><b>Pharyngeal gonorrhoea:</b></p>\n<ul><li>Cefixime 400 mg stat or</li><li>Ceftriaxone 250 mg i.m. stat or</li><li>Ciprofloxacin 500 mg, orally stat or</li><li>Ofloxacin 400 mg, orally stat</li></ul><p>Longer courses of antibiotics are required for complicated infections.</p>",
      "tags": [
       "DU",
       "15Ju",
@@ -638,7 +638,7 @@
      "id": "p2-c20-0053",
      "q": [
       "A 30 year old man presents in the dermatology and venereal outpatient department with the complaints of dysuria and purulent urethral discharge for 2 days. He had history of extramarital sexual exposure 5 days back.",
-      "What is the most likely diagnosis and will you confirm the diagnosis?",
+      "What is the most likely diagnosis and how will you confirm the diagnosis?",
       "How will you treat him?"
      ],
      "a": "<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a></p>",
@@ -670,7 +670,7 @@
       "Discuss about drug treatment for him.",
       "Give a list of complications he may develop if remain untreated."
      ],
-     "a": "<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0039\" href=\"#\">See the answer: A young male patient came to you with a single ulcer on the penis, bilateral en…</a></p>\n<p><b>Drug treatment:</b> <a data-see=\"p2-c20-0051\" href=\"#\">See the answer: Name 2 parenteral drug regimens used in acute gonorrhoea.</a></p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Diagnosis: Gonorrhoea.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a></p>\n<p><b>Drug treatment:</b> <a data-see=\"p2-c20-0051\" href=\"#\">See the answer: Name 2 parenteral drug regimens used in acute gonorrhoea.</a></p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -683,7 +683,7 @@
       "What are the chronic complications of such case?",
       "How will you treat the patient?"
      ],
-     "a": "<ul><li><b>Provisional diagnosis:</b> Gonorrhoea.</li><li><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Chronic complication:</b><ul><li>Urethral stricture.</li><li>PID.</li><li>Infertility.</li></ul></li><li><b>Treatment:</b> <a data-see=\"p2-c20-0055\" href=\"#\">See the answer: A 34 year old inter-district truck driver presents with urethral discharge for…</a></li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Gonorrhoea.</li><li><b>Confirmation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Chronic complication:</b><ul><li>Urethral stricture.</li><li>Infertility.</li></ul></li><li><b>Treatment:</b> <a data-see=\"p2-c20-0055\" href=\"#\">See the answer: A 34 year old inter-district truck driver presents with urethral discharge for…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -708,7 +708,7 @@
       "What laboratory investigations are required in such a case?",
       "Name 4 complications of this disease in male."
      ],
-     "a": "<p><b>Diagnosis:</b></p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia ➢ Mycoplasma ➢ Ureaplasma ➢ Herpes simplex virus</li></ul>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Four complications in male:</b></p>\n<ul><li>Acute prostatitis.</li><li>Epididymo-orchitis.</li><li>Bartholin's gland abscess.</li><li>Disseminated gonococcal infection.</li></ul>",
+     "a": "<p><b>Diagnosis:</b></p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydia</li><li>Mycoplasma</li><li>Ureaplasma</li><li>Herpes simplex virus</li></ul>\n<p><b>Investigations:</b></p>\n<p>Please see above.</p>\n<p><b>Four complications in male:</b></p>\n<ul><li>Acute prostatitis.</li><li>Epididymo-orchitis.</li><li>Urethral stricture.</li><li>Disseminated gonococcal infection.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -744,7 +744,7 @@
       "What investigations will you do?",
       "What are the complications?"
      ],
-     "a": "<p>Diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydial infection</li><li>Herpes simplex virus</li></ul>\n<p><b>FOR ————— VIVA Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c20-0062\" href=\"#\">See the answer: A 26 years male patient came to you with purulent urethral discharge and pricki…</a></p>",
+     "a": "<p>Diagnosis:</p>\n<p>Gonorrhoea.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Chlamydial infection</li><li>Herpes simplex virus</li></ul>\n<p><b>Investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Complications:</b> <a data-see=\"p2-c20-0062\" href=\"#\">See the answer: A 26 years male patient came to you with purulent urethral discharge and pricki…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -754,10 +754,10 @@
       "A 26 years male patient came to you with purulent urethral discharge and pricking sensation in his urethra. He had history of exposure 6 days back.",
       "What is your clinical diagnosis and what is your differential diagnosis?",
       "Mention the name of aetiological agent.",
-      "What investigations you may do for confirmation the diagnosis?",
+      "What investigations you may do for confirmation of the diagnosis?",
       "Write two options of treatment and complications of this patient."
      ],
-     "a": "<p>Clinical diagnosis: Gonococcal urethritis.</p>\n<p><b>Differential diagnosis:</b> Non gonococcal urethritis.</p>\n<p><b>Aetiological agents:</b> Neisseria gonorrhoeae.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0061\" href=\"#\">See the answer: A male patient of 20 yrs presented with profuse purulent urethral discharge wit…</a></p>\n<p><b>Treatment options:</b> <a data-see=\"p2-c20-0040\" href=\"#\">See the answer: A young man of 25 years came to you with a painless genital ulcer with history…</a>Complications: <a data-see=\"p2-c20-0074\" href=\"#\">See the answer: A 20 years male presented with multiple painful genital ulcers with unilateral…</a></p>",
+     "a": "<p>Clinical diagnosis: Gonococcal urethritis.</p>\n<p><b>Differential diagnosis:</b> Non gonococcal urethritis.</p>\n<p><b>Aetiological agents:</b> Neisseria gonorrhoeae.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c20-0061\" href=\"#\">See the answer: A male patient of 20 yrs presented with profuse purulent urethral discharge wit…</a></p>\n<p><b>Treatment options:</b> <a data-see=\"p2-c20-0050\" href=\"#\">See the answer: How do you diagnose and treat gonococcal urethritis?</a></p><p><b>Complications:</b> <a data-see=\"p2-c20-0058\" href=\"#\">See the answer: A 20 years old male patient came to you with profuse purulent urethral…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -767,7 +767,7 @@
       "A 20 year old man presented with creamy urethral discharge, painful testicular swelling and history of exposure.",
       "Write down the diagnosis and differential diagnosis. How will you investigate to confirm the diagnosis?"
      ],
-     "a": "<p>Clinical diagnosis: Gonococcal with epididymo-orchitis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Nongonococcal urethritis mainly Chlamydia infection.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Microscopic examination of smears from infected sites.</li><li>Culture of specimen.</li><li>Urine for routine &amp; microscopic examinations.</li></ul>",
+     "a": "<p>Clinical diagnosis: Gonococcal urethritis with epididymo-orchitis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Nongonococcal urethritis mainly Chlamydia infection.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Microscopic examination of smears from infected sites.</li><li>Culture of specimen.</li><li>Urine for routine &amp; microscopic examinations.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -788,7 +788,7 @@
       "What is your clinical diagnosis? Name two painful ulcerated STDs.",
       "How will you investigate and manage the case?"
      ],
-     "a": "<p>Clinical diagnosis:</p>\n<p>Genital herpes.</p>\n<p><b>Two painful ulcerated STD:</b></p>\n<ul><li>Chancroid</li><li>Lymphogranuloma venerum (LGV)</li></ul>\n<p><b>Investigations and management:</b> <a data-see=\"p2-c20-0064\" href=\"#\">See the answer: Write down the clinical features of genital herpes with its management.</a></p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Genital herpes.</p>\n<p><b>Two painful ulcerated STD:</b></p>\n<ul><li>Chancroid</li><li>Genital herpes</li></ul>\n<p><b>Investigations and management:</b> <a data-see=\"p2-c20-0064\" href=\"#\">See the answer: Write down the clinical features of genital herpes with its management.</a></p>",
      "tags": [],
      "topics": []
     },
@@ -816,7 +816,7 @@
       "How will you confirm it?",
       "Name two specific agents for treatment."
      ],
-     "a": "<p>Diagnosis: Genital herpes simplex.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Fixed drug eruption ✓ Chancroid</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Urinary retention due to autonomic neuropathy ✓ Aseptic meningitis</li></ul>\n<p><b>Confirmation:</b></p>\n<ul><li>Swab taken from vesicular fluid or ulcers for detection of DNA by PCR</li></ul>\n<p><b>Two specific agents for treatment:</b></p>\n<ul><li>Aciclovir ✓ Valaciclovir</li></ul>",
+     "a": "<p>Diagnosis: Genital herpes simplex.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Fixed drug eruption</li><li>Chancroid</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Urinary retention due to autonomic neuropathy</li><li>Aseptic meningitis</li></ul>\n<p><b>Confirmation:</b></p>\n<ul><li>Swab taken from vesicular fluid or ulcers for detection of DNA by PCR</li></ul>\n<p><b>Two specific agents for treatment:</b></p>\n<ul><li>Aciclovir</li><li>Valaciclovir</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -828,7 +828,7 @@
       "How will you treat chancroid?",
       "Give an outline of the treatment of Chancroid."
      ],
-     "a": "<p>Chancroid:</p>\n<p><b>Causative agent:</b> Haemophilus ducreyi (short Gramnegative bacillus).</p>\n<p><b>Incubation period:</b> 3 – 10 days.</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Genital lesion:</b> Single or multiple painful ulcers with ragged undermined edges.</li><li><b>Lymph nodes:</b><ul><li>Tender, usually unilateral, matted, adherent, unilocular, suppurative bubo.</li><li>Inguinal nodes involved in ~ 50% cases.</li></ul></li></ul>\n<p>Investigations:</p>\n<p>Microscopy and culture of scrapings from ulcer or pus from bubo for short gram negative bacilli.</p>\n<p><b>Treatment:</b></p>\n<ul><li>Azithromycin 1 g orally once, or</li><li>Ceftriaxone 250 mg i.m. once, or</li><li>Ciprofloxacin 500 mg 12-hourly orally for 3 days, or</li><li>Erythromycin 500 mg 6-hourly orally for 7 days.</li></ul>",
+     "a": "<p>Chancroid:</p>\n<p><b>Causative agent:</b> Haemophilus ducreyi (short Gram negative bacillus).</p>\n<p><b>Incubation period:</b> 3 – 10 days.</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Genital lesion:</b> Single or multiple painful ulcers with ragged undermined edges.</li><li><b>Lymph nodes:</b><ul><li>Tender, usually unilateral, matted, adherent, unilocular, suppurative bubo.</li><li>Inguinal nodes involved in ~ 50% cases.</li></ul></li></ul>\n<p>Investigations:</p>\n<p>Microscopy and culture of scrapings from ulcer or pus from bubo for short gram negative bacilli.</p>\n<p><b>Treatment:</b></p>\n<ul><li>Azithromycin 1 g orally once, or</li><li>Ceftriaxone 250 mg i.m. once, or</li><li>Ciprofloxacin 500 mg 12-hourly orally for 3 days, or</li><li>Erythromycin 500 mg 6-hourly orally for 7 days.</li></ul>",
      "tags": [
       "DU",
       "14J"
@@ -842,7 +842,7 @@
      "q": [
       "How will you differentiate Chancroid from Chancre?"
      ],
-     "a": "<p>Difference between chancroid and chancre Traits Chancroid Chancre</p>\n<ul><li>Incubation period Short (3-5 days) Long (9-90 days)</li><li>Number Multiple Single</li><li>Pain Present Painless</li><li>Margin Irregular, ragged margin Regular margin</li><li>Induration Not indurated Button-like induration</li><li>On pressure Bleed Exudes serum</li><li>Lymphadenopathy Bubo Shotty lymphadenopathy</li><li>VDRL Negative Positive</li></ul>",
+     "a": "<p>Difference between chancroid and chancre :</p><table><thead><tr><th>Traits</th><th>Chancroid</th><th>Chancre</th></tr></thead><tbody><tr><td>Incubation period</td><td>Short (3-5 days)</td><td>Long (9-90 days)</td></tr><tr><td>Number</td><td>Multiple</td><td>Single</td></tr><tr><td>Pain</td><td>Present</td><td>Painless</td></tr><tr><td>Margin</td><td>Irregular, ragged margin</td><td>Regular margin</td></tr><tr><td>Induration</td><td>Not indurated</td><td>Button-like induration</td></tr><tr><td>On pressure</td><td>Bleed</td><td>Exudes serum</td></tr><tr><td>Lymphadenopathy</td><td>Bubo</td><td>Shotty lymphadenopathy</td></tr><tr><td>VDRL</td><td>Negative</td><td>Positive</td></tr></tbody></table>",
      "tags": [
       "DU",
       "19M"
@@ -856,7 +856,7 @@
      "q": [
       "Mention the differential features between syphilitic ulcer and chancroid."
      ],
-     "a": "<p>Differences between primary syphilis (chancre) &amp; chancroid:</p>\n<p>Traits Primary syphilis (chancre) Chancroid</p>\n<ul><li>Causative agent Treponema pallidum. Haemophilus ducreyi.</li><li>Pain in ulcer Painless. Painful.</li><li>Edge of ulcer Punched out. Ragged, undermined.</li><li>Draining lymph nodes Painless. Painful.</li><li>Response to penicillin Penicillin is the drug of choice. Penicillin is not the drug of choice.</li></ul>",
+     "a": "<p>Differences between primary syphilis (chancre) &amp; chancroid:</p>\n<table><thead><tr><th>Traits</th><th>Primary syphilis (chancre)</th><th>Chancroid</th></tr></thead><tbody><tr><td>Causative agent</td><td>Treponema pallidum.</td><td>Haemophilus ducreyi.</td></tr><tr><td>Pain in ulcer</td><td>Painless.</td><td>Painful.</td></tr><tr><td>Edge of ulcer</td><td>Punched out.</td><td>Ragged, undermined.</td></tr><tr><td>Draining lymph nodes</td><td>Painless.</td><td>Painful.</td></tr><tr><td>Response to penicillin</td><td>Penicillin is the drug of choice.</td><td>Penicillin is not the drug of choice.</td></tr></tbody></table>",
      "tags": [],
      "topics": [
       "P2-chancroid"
@@ -886,7 +886,7 @@
       "Write down the investigations with interpretation.",
       "Write down treatment option of any one condition."
      ],
-     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li>Chancroid</li></ul>\n<p><b>Investigations:</b> Please see investigations of primary syphilis and chancroid. Treatment: <a data-see=\"p2-c20-0037\" href=\"#\">See the answer: A 25 year old man presented with painless ulcer over the glans penis. He gives…</a></p>",
+     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li>Chancroid</li></ul>\n<p><b>Investigations:</b> Please see investigations of primary syphilis and chancroid. </p><p><b>Treatment:</b> <a data-see=\"p2-c20-0037\" href=\"#\">See the answer: A 25 year old man presented with painless ulcer over the glans penis. He gives…</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer",
@@ -897,12 +897,12 @@
     {
      "id": "p2-c20-0073",
      "q": [
-      "A 35 years old truck driver with H/O multiple unsafe sexual exposure presented significant weight loss and generalized lymphadenopathy.",
+      "A 35 years old truck driver with H/O multiple unsafe sexual exposure presented with significant weight loss and generalized lymphadenopathy.",
       "Mention two differential diagnoses.",
       "Write down the clinical clue search for this patient.",
       "What will be the investigation plan?"
      ],
-     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li><b>Chancroid Clinical clue:</b> Please see clinical features of primary syphilis and chancroid. Investigation: <a data-see=\"p2-c20-0034\" href=\"#\">See the answer: What are the cardinal features of primary syphilis?</a></li></ul>",
+     "a": "<p>Two differential diagnosis:</p>\n<ul><li>Primary syphilis</li><li>Chancroid</li></ul><p><b>Clinical clue:</b> Please see clinical features of primary syphilis and chancroid.</p><p><b>Investigation:</b> <a data-see=\"p2-c20-0034\" href=\"#\">See the answer: What are the cardinal features of primary syphilis?</a></p>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -917,7 +917,7 @@
       "Name three differential diagnoses.",
       "Mention three treatment options."
      ],
-     "a": "<p>Probable diagnosis: Chancroid.</p>\n<p>3 D/D:</p>\n<ul><li>Genital herpes.</li><li>Lymphogranulomavenerium.</li><li>Lymphogranulomainguinale.</li></ul>\n<p><b>3 treatment options:</b> <a data-see=\"p2-c20-0062\" href=\"#\">See the answer: A 26 years male patient came to you with purulent urethral discharge and pricki…</a></p>",
+     "a": "<p>Probable diagnosis: Chancroid.</p>\n<p>3 D/D:</p>\n<ul><li>Genital herpes.</li><li>Lymphogranuloma venereum.</li><li>Granuloma inguinale.</li></ul>\n<p><b>3 treatment options:</b> <a data-see=\"p2-c20-0068\" href=\"#\">See the answer: Write short note on: Chancroid.</a></p>",
      "tags": [],
      "topics": [
       "P2-genital-ulcer"
@@ -928,7 +928,7 @@
      "q": [
       "A middle age man presented with painful soft ulcer in the coronal sulcus of penis with painful inguinal bubo developed seven days after sexual intercourse with a commercial sex worker."
      ],
-     "a": "<ul><li>what is your provisional diagnosis? Write one differential diagnosis.</li><li>Mention two important tests for early diagnosis.</li><li>What will be treatment of choice for this patient?</li></ul>\n\n<p>Provisional diagnosis: Chancroid.</p>\n<p><b>One differential diagnosis:</b> Primary syphilis.</p>\n<p><b>Test for early diagnosis:</b></p>\n<ul><li>Microscopy and culture of scrapings from ulcer or pus from bubo.</li><li><b>PCR from the pus (50% diagnosis) Treatment:</b></li></ul>\n<p>Please see above.</p>",
+     "a": "<ul><li>what is your provisional diagnosis? Write one differential diagnosis.</li><li>Mention two important tests for early diagnosis.</li><li>What will be treatment of choice for this patient?</li></ul>\n\n<p>Provisional diagnosis: Chancroid.</p>\n<p><b>One differential diagnosis:</b> Primary syphilis.</p>\n<p><b>Test for early diagnosis:</b></p>\n<ul><li>Microscopy and culture of scrapings from ulcer or pus from bubo.</li><li>PCR from the pus (50% diagnosis)</li></ul><p><b>Treatment:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -940,7 +940,7 @@
       "Classify genital ulcer.",
       "How will you manage this patient?"
      ],
-     "a": "<p>Clinical diagnosis:</p>\n<p>Chancroid.</p>\n<p><b>Chapter-.. 197 Genital ulcer:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Clinical diagnosis:</p>\n<p>Chancroid.</p>\n<p><b>Genital ulcer:</b></p>\n<p>Please see above.</p>\n<p><b>Management:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -955,7 +955,7 @@
       "Mention the investigation and treatment plan of primary syphilis.",
       "Write down the management plan of non-gonococcal urethritis."
      ],
-     "a": "<p>Clinical diagnosis: Chancroid.</p>\n<p><b>Investigation of primary syphilis:</b> <a data-see=\"p2-c20-0041\" href=\"#\">See the answer: What are the cardinal features of primary &amp; secondary syphilis?</a></p>\n<p><b>Treatment of primary syphilis:</b> <a data-see=\"p2-c20-0035\" href=\"#\">See the answer: How will you investigate syphilis?</a></p>\n<p><b>Management of non-gonococcal urethritis:</b></p>\n<ul><li>Intake planty of fluid</li><li>Keep genital hygiene</li><li>Antimicrobials according to cause, such as Chamydia trachomatis → Doxycycline, if Mycoplasma genitalicum → Macrolides, if Trichomonas vaginalis → Metronidazole, if Herpes simplex virus → Anti-viral drugs.</li></ul>",
+     "a": "<p>Clinical diagnosis: Chancroid.</p>\n<p><b>Investigation of primary syphilis:</b> <a data-see=\"p2-c20-0041\" href=\"#\">See the answer: What are the cardinal features of primary &amp; secondary syphilis?</a></p>\n<p><b>Treatment of primary syphilis:</b> <a data-see=\"p2-c20-0035\" href=\"#\">See the answer: How will you investigate syphilis?</a></p>\n<p><b>Management of non-gonococcal urethritis:</b></p>\n<ul><li>Intake plenty of fluid</li><li>Keep genital hygiene</li><li>Antimicrobials according to cause, such as Chlamydia trachomatis → Doxycycline, if Mycoplasma genitalium → Macrolides, if Trichomonas vaginalis → Metronidazole, if Herpes simplex virus → Anti-viral drugs.</li></ul>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -967,7 +967,7 @@
      "q": [
       "Write down the present situation of HIV/AIDS in Bangladesh."
      ],
-     "a": "<p>Present situation of HIV / AIDS in Bangladesh:</p>\n<p>Although Bangladesh continues to be a low prevalence area, it is surrounded by high prevalence countries (High prevalence of HIV/AIDS in neighboring India).</p>\n<p>Unemployment, slum housing, family fragility, frequent cross-border movement of people, lack of information, unsafe blood transfusion, physical and sexual abuse-that create a \"risk environment\" of violence for many young people in the region. In addition increased number of migrant workers, unsafe practice in health service, unsafe sex practice <i>etc.</i> movement of population, less use of condom, polygamy, homosexuality, extra-marital relations, further increases the susceptibility.</p>\n<ul><li>The country faces a concentrated epidemic, and its very low HIV-prevalence rate is partly due to prevention efforts, focusing on men who have sex with men, female sex workers, and intravenous drug users.</li><li>Number of HIV-positive individuals has increased steadily since 1994 to approximately 7,500 people in 2005 according to the InternationalCenter for Diarrhoeal Disease Research, Bangladesh. UNAIDS estimates the number to be slightly higher at 11,000 people.</li><li>HIV prevalence amongst Most At Risk Populations (MARPs) is 0.7%. In some cases it is as high as 2.7%, for instance among casual sex workers in Hili, a small border town in northwest Bangladesh.</li><li>Many of the estimated 11,000 people living with HIV are migrant workers.</li><li>Bangladesh's HIV/AIDS prevention program started in 1985.</li></ul>\n<p>Estimated number of adults and children living with HIV/AIDS, end of 2003: Adults and children:</p>\n<p><b>Low estimate:</b> 2,500 High estimate: 15,000 Women (15-49 years):</p>\n<p><b>Low estimate:</b> 400 High estimate: 2,500</p>\n<p><b>Estimated number of deaths in 2003:</b></p>\n<p><b>Deaths in 2003:</b></p>\n<p><b>Low estimate:</b></p>\n<p><b>High estimate:</b> &lt; 400</p>",
+     "a": "<p>Present situation of HIV / AIDS in Bangladesh:</p>\n<p>Although Bangladesh continues to be a low prevalence area, it is surrounded by high prevalence countries (High prevalence of HIV/AIDS in neighboring India).</p>\n<p>Unemployment, slum housing, family fragility, frequent cross-border movement of people, lack of information, unsafe blood transfusion, physical and sexual abuse create a \"risk environment\" of violence for many young people in the region. In addition increased number of migrant workers, unsafe practice in health service, unsafe sex practice <i>etc.</i> movement of population, less use of condom, polygamy, homosexuality, extra-marital relations, further increases the susceptibility.</p>\n<ul><li>The country faces a concentrated epidemic, and its very low HIV-prevalence rate is partly due to prevention efforts, focusing on men who have sex with men, female sex workers, and intravenous drug users.</li><li>Number of HIV-positive individuals has increased steadily since 1994 to approximately 7,500 people in 2005 according to the International Center for Diarrhoeal Disease Research, Bangladesh. UNAIDS estimates the number to be slightly higher at 11,000 people.</li><li>HIV prevalence amongst Most At Risk Populations (MARPs) is 0.7%. In some cases it is as high as 2.7%, for instance among casual sex workers in Hili, a small border town in northwest Bangladesh.</li><li>Many of the estimated 11,000 people living with HIV are migrant workers.</li><li>Bangladesh's HIV/AIDS prevention program started in 1985.</li></ul>\n<p>Estimated number of adults and children living with HIV/AIDS, end of 2003: Adults and children:</p>\n<p><b>Low estimate:</b> 2,500; <b>High estimate:</b> 15,000</p><p>Women (15-49 years):</p>\n<p><b>Low estimate:</b> 400; <b>High estimate:</b> 2,500</p>\n<p><b>Estimated number of deaths in 2003:</b></p>\n<p><b>Deaths in 2003:</b></p>\n<p><b>Low estimate:</b></p>\n<p><b>High estimate:</b> &lt; 400</p>",
      "tags": [],
      "topics": []
     },
@@ -978,7 +978,7 @@
       "Discuss the mode of transmission of HIV.",
       "Write down the mode of transmission of HIV."
      ],
-     "a": "<p>Modes of transmission of HIV:</p>\n<ul><li><b>Sexual:</b><ul><li>Vaginal intercourse ➢ Anal intercourse ➢ Oral intercourse</li></ul></li><li><b>Blood exposure:</b><ul><li>Blood transfusion (Most common) ➢ Intravenous drug user sharing needle ➢ Percutaneous needle-stick injury ➢ Mucous membrane splash</li></ul></li><li><b>Mother to child:</b><ul><li>Vaginal delivery ➢ Breast feeding</li></ul></li></ul>",
+     "a": "<p>Modes of transmission of HIV:</p>\n<ul><li><b>Sexual:</b><ul><li>Vaginal intercourse </li><li> Anal intercourse </li><li> Oral intercourse</li></ul></li><li><b>Blood exposure:</b><ul><li>Blood transfusion (Most common) </li><li> Intravenous drug user sharing needle </li><li> Percutaneous needle-stick injury </li><li> Mucous membrane splash</li></ul></li><li><b>Mother to child:</b><ul><li>Vaginal delivery </li><li> Breast feeding</li></ul></li></ul>",
      "tags": [
       "DU",
       "12J"
@@ -1015,7 +1015,7 @@
       "Mention the common presentation of AIDS.",
       "Write down the clinical features of HIV infection / AIDS."
      ],
-     "a": "<p>Natural history and classification of HIV infection or Clinical features of HIV infection / AIDS:</p>\n<ul><li><b>Primary infection:</b><ul><li>Fever</li><li>Maculopapular rash.</li><li>Myalgia/arthralgia.</li><li>Diarrhea</li><li>Headache.</li><li>Meningoencephalitis</li><li>O r a l a n d g e nit a l u l c e r a tio n.</li><li>Pharyngitis</li><li>Lymphadenopathy</li><li>Bell's palsy</li></ul></li><li><b>Asymptomatic infection:</b><ul><li>A prolong period of clinical latency follows primary infection, during which individual are asymptomatic.</li><li>Persistent generalised lymphadenopathy with nodes &lt;2cm is a common findings.</li><li>The median time of development of AIDS is about 9 years.</li></ul></li><li><b>Minor HIV associated disorder:</b><ul><li>Unexplained moderate to severe weight loss</li><li>Unexplained anemia or thrombocytopenia</li><li>Unexplained chronic diarrhoea for &gt; 1 month</li><li>Unexplained persistent fever (&gt; 37.5°C for &gt; 1 month)</li><li>Recurrent upper respiratory tract infection</li><li>Herpes zoster</li><li>Angular cheilitis</li><li>Recurrent oral ulcer</li><li>Persistent oral candidiasis</li><li>Unexplained persistent fever</li><li>Oral hairy leukoplakia</li><li>Severe bacterial infection</li></ul></li><li><b>Acquired immunodeficiency syndrome (AIDS):</b><ul><li>Candidiasis of oesophagus, trachea, bronchi and lung</li><li>Cervical carcinoma – Invasive</li><li>Cryptococcosis, chronic (&gt;1 month)</li><li>Herpes simplex, chronic</li><li>HIV encephalopathy</li><li>HIV wasting syndrome</li><li>Kaposi sarcoma</li><li>Lymphoma</li><li>Mycobacterial infection, non tubercular, extrapulmonary</li><li>Pneumocystitis pneumonia</li><li>Progressive multifocalleucoenchephalopathy</li><li>Sepsis – recurrent.</li></ul></li></ul>",
+     "a": "<p>Natural history and classification of HIV infection or Clinical features of HIV infection / AIDS:</p>\n<ul><li><b>Primary infection:</b><ul><li>Fever</li><li>Maculopapular rash.</li><li>Myalgia/arthralgia.</li><li>Diarrhea</li><li>Headache.</li><li>Meningoencephalitis</li><li>Oral and genital ulceration.</li><li>Pharyngitis</li><li>Lymphadenopathy</li><li>Bell's palsy</li></ul></li><li><b>Asymptomatic infection:</b><ul><li>A prolonged period of clinical latency follows primary infection, during which individuals are asymptomatic.</li><li>Persistent generalised lymphadenopathy with nodes &lt;2cm is a common finding.</li><li>The median time of development of AIDS is about 9 years.</li></ul></li><li><b>Minor HIV associated disorder:</b><ul><li>Unexplained moderate to severe weight loss</li><li>Unexplained anemia or thrombocytopenia</li><li>Unexplained chronic diarrhoea for &gt; 1 month</li><li>Unexplained persistent fever (&gt; 37.5°C for &gt; 1 month)</li><li>Recurrent upper respiratory tract infection</li><li>Herpes zoster</li><li>Angular cheilitis</li><li>Recurrent oral ulcer</li><li>Persistent oral candidiasis</li><li>Unexplained persistent fever</li><li>Oral hairy leukoplakia</li><li>Severe bacterial infection</li></ul></li><li><b>Acquired immunodeficiency syndrome (AIDS):</b><ul><li>Candidiasis of oesophagus, trachea, bronchi and lung</li><li>Cervical carcinoma – Invasive</li><li>Cryptosporidiosis, chronic (&gt;1 month)</li><li>Herpes simplex, chronic</li><li>HIV encephalopathy</li><li>HIV wasting syndrome</li><li>Kaposi sarcoma</li><li>Lymphoma</li><li>Mycobacterial infection, non-tuberculous, extrapulmonary</li><li>Pneumocystis pneumonia</li><li>Progressive multifocal leucoencephalopathy</li><li>Sepsis – recurrent.</li></ul></li></ul>",
      "tags": [
       "DU",
       "19M",
@@ -1031,7 +1031,7 @@
       "Mention skin manifestations of AIDS.",
       "What are the mucocutaneous manifestations of AIDS?"
      ],
-     "a": "<p>Mucocutaneous / skin manifestation of AIDS:</p>\n<ul><li>Seborrhoeic dermatitis</li><li>Herpes simplex infection</li><li>Herpes zoster</li><li>Kaposi sarcoma</li><li>Bacillary angiomatosis</li><li>Popular pruritic eruption</li><li>Drug rashes</li><li>Oral condition – oropharyngeal candidiasis, angular chelitis, herpes simplex infection.</li><li>Nail disorder – onychomycosis.</li></ul>",
+     "a": "<p>Mucocutaneous / skin manifestation of AIDS:</p>\n<ul><li>Seborrhoeic dermatitis</li><li>Herpes simplex infection</li><li>Herpes zoster</li><li>Kaposi sarcoma</li><li>Bacillary angiomatosis</li><li>Papular pruritic eruption</li><li>Drug rashes</li><li>Oral condition – oropharyngeal candidiasis, angular cheilitis, herpes simplex infection.</li><li>Nail disorder – onychomycosis.</li></ul>",
      "tags": [
       "DU",
       "18J",
@@ -1056,7 +1056,7 @@
      "q": [
       "What respiratory complications can occur in HIV/ AIDS?"
      ],
-     "a": "<p>Respiratory complications of HIV / AIDS:</p>\n<ul><li>An increase in upper and lower respiratory tract infections.</li><li>Frequent sinusitis.</li><li>Chronic otitis media.</li><li>Lymphoid interstitial pneumonitis (LIP) is well described in paediatric HIV infection but is uncommon in adults.</li><li>There is an infiltration of lymphocytes, plasma cells and lymphoblasts in alveolar tissue.</li><li>Epstein–Barr virus may be present.</li><li>The patient presents with dyspnoea and a dry cough, which may be confused with Pneumocystis infection.</li><li>Reticular nodular shadowing is seen on chest X-ray.</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1432</i></p>",
+     "a": "<p>Respiratory complications of HIV / AIDS:</p>\n<ul><li>An increase in upper and lower respiratory tract infections.</li><li>Frequent sinusitis.</li><li>Chronic otitis media.</li><li>Lymphoid interstitial pneumonitis (LIP) is well described in paediatric HIV infection but is uncommon in adults.<ul><li>There is an infiltration of lymphocytes, plasma cells and lymphoblasts in alveolar tissue.</li><li>Epstein–Barr virus may be present.</li><li>The patient presents with dyspnoea and a dry cough, which may be confused with Pneumocystis infection.</li><li>Reticular nodular shadowing is seen on chest X-ray.</li></ul></li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1432</i></p>",
      "tags": [],
      "topics": []
     },
@@ -1065,7 +1065,7 @@
      "q": [
       "Write down the systemic manifestations of AIDS."
      ],
-     "a": "<p>Systemic manifestations of AIDS:</p>\n<ul><li><b>Clinical features of primary infection:</b></li><li>Fever</li><li>Macula-papular rash</li><li>Pharyngitis</li><li>Lymphadenopathy</li><li>Myalgia/arthralgia</li><li>Diarrhea</li><li>Headache</li><li>Oral and genital ulceration</li><li>Meningoenchephalitis</li><li>Bell's palsy</li><li><b>Clinical feature in asymptomatic infection:</b><ul><li>Persistently generalized lymphadenopathy</li></ul></li></ul>",
+     "a": "<p>Systemic manifestations of AIDS:</p>\n<ul><li><b>Clinical features of primary infection:</b><ul><li>Fever</li><li>Maculopapular rash</li><li>Pharyngitis</li><li>Lymphadenopathy</li><li>Myalgia/arthralgia</li><li>Diarrhea</li><li>Headache</li><li>Oral and genital ulceration</li><li>Meningoencephalitis</li><li>Bell's palsy</li></ul></li><li><b>Clinical feature in asymptomatic infection:</b><ul><li>Persistent generalized lymphadenopathy</li></ul></li></ul>",
      "tags": [
       "DU",
       "10Ju"
@@ -1105,7 +1105,7 @@
      "q": [
       "How will you prevent HIV transmission?"
      ],
-     "a": "<p>Prevention measures for HIV transmission:</p>\n<p>Sexual</p>\n<ul><li>Comprehensive sex education programmes in schools.</li><li>Public awareness campaigns for HIV.</li><li>Easily accessible/discreet testing centres.</li><li>Safe sex practices (avoiding penetrative intercourse, delaying sexual debut, condom use, fewer sexual partners).</li><li>Targeting safe sex methods to high-risk groups.</li><li>Control of STIs.</li><li>Effective treatment of HIV-infected persons.</li><li>Post-sexual exposure prophylaxis.</li></ul>\n<p>Parenteral</p>\n<ul><li><b>Blood product transmission:</b> donor questionnaire, routine screening of donated blood, blood substitute use.</li><li><b>Injection drug use:</b> education, needle/syringe exchange, avoidance of 'shooting galleries', sharing and support for methadone maintenance programmes.</li></ul>\n<p>Perinatal</p>\n<ul><li>Routine 'opt-out' antenatal HIV antibody testing.</li><li>Counseling about planning/risks of pregnancy if HIV-seropositive.</li><li>Measures to reduce vertical transmission.</li></ul>\n<p>Occupational</p>\n<ul><li><b>Education/training:</b> universal precautions, needlestick avoidance.</li><li>Post-exposure prophylaxis.</li></ul>",
+     "a": "<p>Prevention measures for HIV transmission:</p>\n<p>Sexual</p>\n<ul><li>Comprehensive sex education programmes in schools.</li><li>Public awareness campaigns for HIV.</li><li>Easily accessible/discreet testing centres.</li><li>Safe sex practices (avoiding penetrative intercourse, delaying sexual debut, condom use, fewer sexual partners).</li><li>Targeting safe sex methods to high-risk groups.</li><li>Control of STIs.</li><li>Effective treatment of HIV-infected persons.</li><li>Post-sexual exposure prophylaxis.</li></ul>\n<p>Parenteral</p>\n<ul><li><b>Blood product transmission:</b> donor questionnaire, routine screening of donated blood, blood substitute use.</li><li><b>Injection drug use:</b> education, needle/syringe exchange, avoidance of 'shooting galleries' and sharing, and support for methadone maintenance programmes.</li></ul>\n<p>Perinatal</p>\n<ul><li>Routine 'opt-out' antenatal HIV antibody testing.</li><li>Counseling about planning/risks of pregnancy if HIV-seropositive.</li><li>Measures to reduce vertical transmission.</li></ul>\n<p>Occupational</p>\n<ul><li><b>Education/training:</b> universal precautions, needlestick avoidance.</li><li>Post-exposure prophylaxis.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1136,7 +1136,7 @@
       "Name four important investigations to confirm diagnosis.",
       "How will you treat the case?"
      ],
-     "a": "<p>Your provisional diagnosis:</p>\n<p>AIDS (Acquired Immuno Deficiency Syndrome).</p>\n<p><b>Four important investigations:</b></p>\n<ul><li>Complete Blood Count</li><li>Western blot</li><li>PCR for HIV</li><li><b>CD4 count Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
+     "a": "<p>Your provisional diagnosis:</p>\n<p>AIDS (Acquired Immuno Deficiency Syndrome).</p>\n<p><b>Four important investigations:</b></p>\n<ul><li>Complete Blood Count</li><li>Western blot</li><li>PCR for HIV</li><li>CD4 count</li></ul><p><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-lymphadenopathy-adult",
@@ -1151,7 +1151,7 @@
       "What are the tests you should do to confirm your diagnosis?",
       "What are the skin diseases you may get in this patient?"
      ],
-     "a": "<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> <a data-see=\"p2-c20-0059\" href=\"#\">See the answer: A commercial sex worker presented to you with purulent discharge per urethra wi…</a></p>\n<p><b>Skin diseases in AIDS:</b> <a data-see=\"p2-c20-0091\" href=\"#\">See the answer: What are the skin diseases occur in AIDS?</a></p>",
+     "a": "<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> <a data-see=\"p2-c20-0088\" href=\"#\">See the answer: What are the investigations you may do for the diagnosis of AIDS?</a></p>\n<p><b>Skin diseases in AIDS:</b> <a data-see=\"p2-c20-0091\" href=\"#\">See the answer: What are the skin diseases occur in AIDS?</a></p>",
      "tags": [],
      "topics": []
     },
@@ -1170,7 +1170,7 @@
       "A young man of 35 years wants to go to abroad from Bangladesh.",
       "What important investigations will you suggest him?"
      ],
-     "a": "<p>Important investigations:</p>\n<ul><li>Complete blood count ➢ X ray chest P/A view ➢ ECG ➢ RBS ➢ Serum creatinine ➢ Urine R/M/E ➢ HBsAg ➢ Anti-HCV ➢ Anti-HIV ➢ TPHA, VDRL</li></ul>",
+     "a": "<p>Important investigations:</p>\n<ul><li>Complete blood count</li><li>X ray chest P/A view</li><li>ECG</li><li>RBS</li><li>Serum creatinine</li><li>Urine R/M/E</li><li>HBsAg</li><li>Anti-HCV</li><li>Anti-HIV</li><li>TPHA, VDRL</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1178,9 +1178,9 @@
      "id": "p2-c20-0097",
      "q": [
       "A middle aged Bangladeshi male garments worker hailing from Dubai presents to you with persistent diarrhea, severe weight loss and pyrexia of undetermined origin.",
-      "What relevant investigations will you advice for diagnosis?"
+      "What relevant investigations will you advise for diagnosis?"
      ],
-     "a": "<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> <a data-see=\"p2-c20-0059\" href=\"#\">See the answer: A commercial sex worker presented to you with purulent discharge per urethra wi…</a></p>\n<p><b>Skin diseases in AIDS:</b> <a data-see=\"p2-c20-0091\" href=\"#\">See the answer: What are the skin diseases occur in AIDS?</a></p>",
+     "a": "<p>Provisional diagnosis: AIDS.</p>\n<p><b>Test for confirmation of the disease:</b> <a data-see=\"p2-c20-0088\" href=\"#\">See the answer: What are the investigations you may do for the diagnosis of AIDS?</a></p>\n<p><b>Skin diseases in AIDS:</b> <a data-see=\"p2-c20-0091\" href=\"#\">See the answer: What are the skin diseases occur in AIDS?</a></p>",
      "tags": [],
      "topics": [],
      "see": "p2-c20-0094"
@@ -1193,7 +1193,7 @@
       "What test you should do to confirm the diagnosis?",
       "What are the skin disease you may get in this patient?"
      ],
-     "a": "<p>Provisional diagnosis:</p>\n<p>AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Disseminated tuberculosis.</li><li>Malignancy.</li></ul>\n<p><b>Confirmation of diagnosis:</b></p>\n<ul><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>CD4 count</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool. Skin disease in this patient: <a data-see=\"p2-c20-0110\" href=\"#\">See the answer: A 40 years woman came to you with history of marked weight loss, prolonged feve…</a></li></ul>",
+     "a": "<p>Provisional diagnosis:</p>\n<p>AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Two differential diagnosis:</b></p>\n<ul><li>Disseminated tuberculosis.</li><li>Malignancy.</li></ul>\n<p><b>Confirmation of diagnosis:</b></p>\n<ul><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>CD4 count</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool.</li></ul><p><b>Skin disease in this patient:</b> <a data-see=\"p2-c20-0110\" href=\"#\">See the answer: A 40 years woman came to you with history of marked weight loss, prolonged feve…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -1225,7 +1225,7 @@
      "q": [
       "A Bangladeshi emigrant is sent to you for screening of HIV/AIDS."
      ],
-     "a": "<ul><li>What screening test will you do? What investigations will you suggest to categorize the disease?</li><li>What do you mean by window period of HIV infection?</li></ul>\n\n<p>Screening test:</p>\n<p>By using commercial ELISA screening test Other investigations to categorize the disease:</p>\n<p>When screening test is positive it doesn't indicates disease is positive. for confirmation of the disease we have to do following test -</p>\n<ul><li>Western blot and</li><li>Nucleic acid amplification test (PCR) Window period of HIV infection:</li></ul>\n<p>When a person is infected with HIV there is certain period during which HIV test is negative is called window period of HIV infection. This window period varies from 9 days to 3 – 6 month. It depends on patient's body response and methods of HIV testing. ELISA test require more time to be positive than PCR.</p>",
+     "a": "<ul><li>What screening test will you do? What investigations will you suggest to categorize the disease?</li><li>What do you mean by window period of HIV infection?</li></ul>\n\n<p>Screening test:</p>\n<p>By using commercial ELISA screening test</p><p><b>Other investigations to categorize the disease:</b></p>\n<p>When screening test is positive it doesn't indicate disease is positive. For confirmation of the disease we have to do following test -</p>\n<ul><li>Western blot and</li><li>Nucleic acid amplification test (PCR)</li></ul><p><b>Window period of HIV infection:</b></p>\n<p>When a person is infected with HIV there is certain period during which HIV test is negative is called window period of HIV infection. This window period varies from 9 days to 3 – 6 month. It depends on patient's body response and methods of HIV testing. ELISA test require more time to be positive than PCR.</p>",
      "tags": [],
      "topics": []
     },
@@ -1237,7 +1237,7 @@
       "What investigations you may do for confirming your diagnosis?",
       "What other cutaneous disease you may get in this case?"
      ],
-     "a": "<p>Clinical diagnosis: AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Investigations for confirming diagnosis:</b> <a data-see=\"p2-c20-0038\" href=\"#\">See the answer: A 25 years young male presented with single painless genital ulcer with palpabl…</a></p>\n<p><b>Other cutaneous diseases:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
+     "a": "<p>Clinical diagnosis: AIDS or Acquired immune deficiency syndrome.</p>\n<p><b>Investigations for confirming diagnosis:</b> <a data-see=\"p2-c20-0088\" href=\"#\">See the answer: What are the investigations you may do for the diagnosis of AIDS?</a></p>\n<p><b>Other cutaneous diseases:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -1251,7 +1251,7 @@
       "What are the differential diagnoses?",
       "How will you confirm this diagnosis?"
      ],
-     "a": "<p>D/D:</p>\n<ul><li>AIDS.</li><li>Disseminated tuberculosis.</li><li>Malignancy.</li><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool.</li></ul>",
+     "a": "<p>D/D:</p>\n<ul><li>AIDS.</li><li>Disseminated tuberculosis.</li><li>Malignancy.</li></ul><p><b>Confirmation of diagnosis:</b></p><ul><li>Western blot for HIV.</li><li>PCR for HIV.</li><li>Chest X-ray P/A view.</li><li>Blood for TC, DC, ESR.</li><li>Colonoscopy.</li><li>Routine &amp; microscopic examinations of stool.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1272,7 +1272,7 @@
       "What are the opportunistic infections occur in HIV infection?",
       "What are the HIV-associated pathogens?"
      ],
-     "a": "<p>Opportunistic infections in HIV infected person / HIV-associated pathogens: Protozoa</p>\n<ul><li>Toxoplasma gondii</li><li>Cryptosporidium parvum</li><li>Microsporidia spp.</li><li>Leishmania donovani</li><li>Isospora belli Viruses</li><li>Cytomegalovirus</li><li>Herpes simplex</li><li>Varicella zoster</li><li>Human papillomavirus</li><li>JC polyoma virus Fungi &amp; yeasts &gt; Pneumocystis jiroveci (formerly P. carinii) &gt; Cryptococcus neoformans &gt; Candida spp.</li><li>Dermatophytes (Trichophyton) &gt; Aspergillus fumigatus &gt; Histoplasma capsulatum &gt; Coccidioides immitis Bacteria</li><li>Salmonella spp.</li><li>Mycobacterium tuberculosis</li><li>M. avium-intracellulare</li><li>Streptococcus pneumoniae</li><li>Staphylococcus aureus</li><li>Haemophilus influenzae</li><li>Moraxella catarrhalis</li><li>Rhodococcus equi</li><li>Bartonella quintana</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 1432 (Table: 37.13)</i></p>\n<ul><li>Nocardia</li></ul>",
+     "a": "<p>Opportunistic infections in HIV infected person / HIV-associated pathogens:</p><ul><li><b>Protozoa:</b><ul><li>Toxoplasma gondii</li><li>Cryptosporidium parvum</li><li>Microsporidia spp.</li><li>Leishmania donovani</li><li>Isospora belli</li></ul></li><li><b>Viruses:</b><ul><li>Cytomegalovirus</li><li>Herpes simplex</li><li>Varicella zoster</li><li>Human papillomavirus</li><li>JC polyoma virus</li></ul></li><li><b>Fungi &amp; yeasts:</b><ul><li>Pneumocystis jiroveci (formerly P. carinii)</li><li>Cryptococcus neoformans</li><li>Candida spp.</li><li>Dermatophytes (Trichophyton)</li><li>Aspergillus fumigatus</li><li>Histoplasma capsulatum</li><li>Coccidioides immitis</li></ul></li><li><b>Bacteria:</b><ul><li>Salmonella spp.</li><li>Mycobacterium tuberculosis</li><li>M. avium-intracellulare</li><li>Streptococcus pneumoniae</li><li>Staphylococcus aureus</li><li>Haemophilus influenzae</li><li>Moraxella catarrhalis</li><li>Rhodococcus equi</li><li>Bartonella quintana</li><li>Nocardia</li></ul></li></ul><p><i>Ref: Kumar &amp; Clark / 10th / 1432 (Table: 37.13)</i></p>",
      "tags": [],
      "topics": []
     },
@@ -1328,7 +1328,7 @@
       "What other skin disease you may get in this case?",
       "How will you treat this case?"
      ],
-     "a": "<p>Probable diagnosis: AIDS.</p>\n<p><b>Lab tests:</b> <a data-see=\"p2-c20-0094\" href=\"#\">See the answer: A 35 years old patient presented himself to you with weight loss, diarrhea and…</a></p>\n<p><b>Other skin disease in AIDS:</b></p>\n<ul><li>Secondary syphilis.</li><li>Seborrhoeic dermatitis.</li><li>Molluscum contagiosum.</li><li>Kaposi's sarcoma.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0074\" href=\"#\">See the answer: A 20 years male presented with multiple painful genital ulcers with unilateral…</a></p>\n<p>Multiple choice questions (MCQ)</p>",
+     "a": "<p>Probable diagnosis: AIDS.</p>\n<p><b>Lab tests:</b> <a data-see=\"p2-c20-0094\" href=\"#\">See the answer: A 35 years old patient presented himself to you with weight loss, diarrhea and…</a></p>\n<p><b>Other skin disease in AIDS:</b></p>\n<ul><li>Secondary syphilis.</li><li>Seborrhoeic dermatitis.</li><li>Molluscum contagiosum.</li><li>Kaposi's sarcoma.</li></ul>\n<p><b>Treatment:</b> <a data-see=\"p2-c20-0092\" href=\"#\">See the answer: Mention 4 antiretroviral drugs taking one from each group of anti retr…</a></p>\n<p>Multiple choice questions (MCQ)</p>",
      "tags": [],
      "topics": [
       "P2-tuberculosis-tb",
@@ -1358,7 +1358,7 @@
      "q": [
       "Regarding HIV/AIDS:"
      ],
-     "a": "<ul><li>It may occurs without sexual contact</li><li>Southern blot is a confirmatory test</li><li>Zidovudine may be safely use in pregnancy</li><li>Handshake is not allowed with HIV patient</li><li>HIV is an DNA virus</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
+     "a": "<ul><li>It may occur without sexual contact</li><li>Southern blot is a confirmatory test</li><li>Zidovudine may be safely used in pregnancy</li><li>Handshake is not allowed with HIV patient</li><li>HIV is a DNA virus</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
      "tags": [],
      "topics": []
     },
@@ -1379,7 +1379,7 @@
      "q": [
       "Features of primary syphilis are:"
      ],
-     "a": "<ul><li>Lymphadenopathy</li><li>Painless genital ulcer</li><li>Urethral discharge</li><li>Uveitis</li></ul>\n<p>Ans. a) <b>F</b>, b) <b>T</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
+     "a": "<ul><li>Lymphadenopathy</li><li>Painless genital ulcer</li><li>Urethral discharge</li><li>Uveitis</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>T</b>, c) <b>F</b>, d) <b>F</b>.</p>",
      "tags": [
       "DU",
       "18Ju"
@@ -1417,7 +1417,7 @@
      "q": [
       "Following drugs are used in the treatment of gonorrhea:"
      ],
-     "a": "<ul><li>Gentamicin</li><li>Cefixime</li><li>Ceftriaxone</li><li>Ciprofloxacine</li><li>Linezolide</li></ul>\n<p>Ans. a) <b>F</b>, b) <b>T</b>, c) <b>T</b>, d) <b>T</b>, e) <b>F</b>.</p>",
+     "a": "<ul><li>Gentamicin</li><li>Cefixime</li><li>Ceftriaxone</li><li>Ciprofloxacin</li><li>Linezolid</li></ul>\n<p>Ans. a) <b>F</b>, b) <b>T</b>, c) <b>T</b>, d) <b>T</b>, e) <b>F</b>.</p>",
      "tags": [
       "DU",
       "18J"

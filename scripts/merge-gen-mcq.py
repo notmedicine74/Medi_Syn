@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge content/mcq/gen/*.json into content/mcq/mrcp1-gen.json. Usage: python3 -I scripts/merge-gen-mcq.py [gen-dir]"""
-import json, re, sys
+import json, random, re, sys
 from collections import Counter
 from pathlib import Path
 
@@ -10,6 +10,7 @@ BANK = 'mrcp1-gen'
 gen = Path(sys.argv[1]) if len(sys.argv) > 1 else MCQ / 'gen'
 meta = json.loads((ROOT / 'content/notes/pashtaste1/meta.json').read_text(encoding='utf-8'))
 NAMES = {s['slug']: s['name'] for s in meta['subjects']}
+ORDERED = re.compile(r'\b(all|none|both|neither) of (the above|these)\b', re.I)
 slugify = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 def subject(item, stem):
@@ -61,7 +62,10 @@ for f in sorted(gen.glob('*.json')):
             continue
         ids.add(i); stems.add(key)
         item = {**m, 'id': i, 'exam': ['MRCP1'], 'system': subject(m, f.stem), 'tags': ['Initially Generated']}
-        if m['type'] == 'SBA': item['opts'] = [{**o, 'ok': o.get('ok') is True} for o in m['opts']]
+        if m['type'] == 'SBA':
+            item['opts'] = [{**o, 'ok': o.get('ok') is True} for o in m['opts']]
+            # Writers put the answer first too often: reorder by id so the key position is even and stable between builds.
+            if not ORDERED.search(' '.join(o['t'] for o in m['opts'])): random.Random(i).shuffle(item['opts'])
         if not item.get('img'): item.pop('img', None)
         for k in ('du', 'src', 'topic'): item.pop(k, None)
         item['check'] = bool(m.get('check'))

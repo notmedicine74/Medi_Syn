@@ -354,13 +354,13 @@
     "why": "Glycopeptide for MRSA."
    },
    {
-    "t": "Surgical debridement is never required.",
+    "t": "Surgical debridement should be avoided until antibiotics have eradicated the infection.",
     "ok": false,
-    "why": "Needed for necrotic bone, abscess or chronic disease."
+    "why": "Debridement is part of treatment when there is necrotic bone, abscess or chronic disease, because antibiotics penetrate dead bone poorly."
    }
   ],
   "flip": "Osteomyelitis: flucloxacillin ~6 weeks; vancomycin if MRSA; debride dead bone.",
-  "check": true
+  "check": false
  },
  {
   "id": "mrcp1g-rheumatology-4b-13",

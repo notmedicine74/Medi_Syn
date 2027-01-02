@@ -319,7 +319,7 @@
   ],
   "subject": "rheumatology",
   "topic": "Felty Syndrome",
-  "stem": "A 66-year-old woman with long-standing seropositive nodular rheumatoid arthritis has recurrent chest infections. Examination shows splenomegaly. Results: Hb 112 g/L, WCC 2.1 x 10^9/L, neutrophils 0.4 x 10^9/L, platelets 160 x 10^9/L. Rheumatoid factor is strongly positive. Which is the most likely diagnosis?",
+  "stem": "A 66-year-old woman with long-standing seropositive nodular rheumatoid arthritis has recurrent chest infections. Examination shows splenomegaly. Results: Hb 112 g/L, WCC 2.1 x 10^9/L, neutrophils 0.4 x 10^9/L, lymphocytes 1.3 x 10^9/L, platelets 160 x 10^9/L. Blood film and lymphocyte immunophenotyping show no abnormal lymphocyte population. Rheumatoid factor is strongly positive. Which is the most likely diagnosis?",
   "opts": [
    {
     "t": "Felty syndrome",
@@ -329,7 +329,7 @@
    {
     "t": "Large granular lymphocyte leukaemia",
     "ok": false,
-    "why": "Can mimic Felty but needs lymphocytosis of LGLs on film/flow cytometry."
+    "why": "Can mimic Felty syndrome, but the film and immunophenotyping would show a clonal large granular lymphocyte population."
    },
    {
     "t": "Methotrexate-induced pancytopenia",

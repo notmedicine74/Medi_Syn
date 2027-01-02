@@ -1,22 +1,782 @@
 [
-{"id":"mrcp1g-respiratory-medicine-01","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"A 26-year-old woman is diagnosed with asthma after spirometry shows an FEV1 increase of 15% (310 mL) following salbutamol and her FeNO is 52 ppb. She has symptoms three times a week and has never used an inhaler. What is the most appropriate initial treatment?","opts":[{"t":"Salbutamol inhaler as required","ok":false,"why":"SABA-alone reliever therapy is no longer recommended first line because it provides no anti-inflammatory treatment."},{"t":"Low-dose budesonide/formoterol inhaler taken as required","ok":true,"why":"Current NICE/BTS/SIGN guidance starts newly diagnosed adults on as-needed low-dose ICS/formoterol (anti-inflammatory reliever, AIR) therapy."},{"t":"Regular low-dose beclometasone plus salbutamol as required","ok":false,"why":"This was the previous step 1-2 approach; it has been replaced by ICS/formoterol AIR therapy."},{"t":"Montelukast 10 mg once daily","ok":false,"why":"LTRAs are add-on options only after moderate-dose MART has failed."},{"t":"Salmeterol inhaler twice daily","ok":false,"why":"LABA monotherapy without ICS is unsafe in asthma."}],"flip":"New adult asthma: start as-needed low-dose ICS/formoterol (AIR); SABA alone is no longer first line.","check":false},
-{"id":"mrcp1g-respiratory-medicine-02","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"A 34-year-old man with asthma uses a low-dose budesonide/formoterol inhaler as needed. Over the past 3 months he has used it most days and woken at night with wheeze twice a week. His inhaler technique and adherence are good. What is the most appropriate next step?","opts":[{"t":"Add montelukast","ok":false,"why":"LTRA is considered only after moderate-dose MART fails."},{"t":"Switch to low-dose maintenance and reliever therapy (MART) with budesonide/formoterol","ok":true,"why":"If uncontrolled on AIR, escalate to low-dose MART using the same ICS/formoterol inhaler for maintenance and relief."},{"t":"Refer for biologic therapy","ok":false,"why":"Specialist referral comes after failure of moderate-dose MART with raised FeNO or eosinophils."},{"t":"Start a 5-day course of oral prednisolone and continue current treatment","ok":false,"why":"He has poor chronic control, not an acute attack; steroid bursts do not address maintenance therapy."},{"t":"Add tiotropium inhaler","ok":false,"why":"LAMA is an add-on after moderate-dose MART, not the next step after AIR."}],"flip":"Uncontrolled on AIR: step up to low-dose MART, then moderate-dose MART.","check":false},
-{"id":"mrcp1g-respiratory-medicine-03","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"A 45-year-old woman has uncontrolled asthma despite moderate-dose budesonide/formoterol MART taken correctly. Rhinitis and reflux have been treated. FeNO is 18 ppb and blood eosinophil count is 0.15 x10^9/L (normal <0.4). What is the most appropriate next step?","opts":[{"t":"Refer for mepolizumab","ok":false,"why":"Anti-IL-5 therapy is for severe eosinophilic asthma; FeNO and eosinophils are not raised."},{"t":"Start maintenance oral prednisolone","ok":false,"why":"Long-term oral steroids are a specialist last resort with major adverse effects."},{"t":"Trial of montelukast for 8-12 weeks","ok":true,"why":"With normal FeNO and eosinophils, guidance recommends an 8-12 week trial of add-on LTRA or LAMA, then reassess."},{"t":"Add regular salbutamol four times daily","ok":false,"why":"Regular SABA does not improve control and the reliever is already ICS/formoterol."},{"t":"Start oral theophylline","ok":false,"why":"Theophylline is not part of the current add-on pathway before specialist review."}],"flip":"Uncontrolled on moderate-dose MART: raised FeNO/eosinophils means refer; normal means trial LTRA or LAMA for 8-12 weeks.","check":false},
-{"id":"mrcp1g-respiratory-medicine-04","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asthma","stem":"A 22-year-old man with asthma presents to the emergency department with breathlessness. He can speak only in short phrases. RR 30/min, HR 118 bpm, SpO2 93% on air, PEF 40% of best. Arterial blood gas on air: pH 7.40, PaO2 9.1 kPa, PaCO2 5.3 kPa (4.7-6.0). How should this attack be classified?","opts":[{"t":"Moderate exacerbation","ok":false,"why":"Moderate attacks have PEF >50-75% without features of severe asthma."},{"t":"Acute severe asthma","ok":false,"why":"He has severe features, but a normal PaCO2 in a breathless asthmatic upgrades the attack."},{"t":"Life-threatening asthma","ok":true,"why":"A normal PaCO2 in a tachypnoeic asthmatic means he is tiring; this is a life-threatening feature."},{"t":"Near-fatal asthma","ok":false,"why":"Near-fatal asthma requires a raised PaCO2 or need for mechanical ventilation."},{"t":"Brittle asthma","ok":false,"why":"Brittle asthma describes a pattern of wide PEF variability, not a severity grade of an attack."}],"flip":"In acute asthma a 'normal' PaCO2 is a life-threatening sign; a raised PaCO2 means near-fatal.","check":false},
-{"id":"mrcp1g-respiratory-medicine-05","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Pleural Effusion","stem":"A 70-year-old man has a unilateral pleural effusion. Pleural fluid: protein 28 g/L, LDH 190 IU/L. Serum: protein 68 g/L, LDH 210 IU/L (upper limit of normal 250 IU/L). What is the correct interpretation?","opts":[{"t":"Transudate, because pleural protein is below 30 g/L","ok":false,"why":"Protein between 25-35 g/L needs Light's criteria rather than a single cut-off."},{"t":"Exudate, because the pleural:serum LDH ratio is greater than 0.6","ok":true,"why":"LDH ratio is 0.9 (>0.6) and pleural LDH exceeds two-thirds of the serum ULN; one Light's criterion makes it an exudate."},{"t":"Transudate, because the pleural:serum protein ratio is below 0.5","ok":false,"why":"Only one Light's criterion needs to be met; the LDH criteria are met here."},{"t":"Indeterminate; the aspiration should be repeated","ok":false,"why":"Light's criteria give a definite classification here."},{"t":"Empyema, because pleural LDH is raised","ok":false,"why":"Empyema is diagnosed by frank pus, positive Gram stain/culture or low pH, not by these LDH values."}],"flip":"Light's: exudate if pleural:serum protein >0.5, pleural:serum LDH >0.6, or pleural LDH >2/3 of the serum ULN.","check":false},
-{"id":"mrcp1g-respiratory-medicine-06","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Empyema","stem":"A 58-year-old man treated for 3 days with IV antibiotics for right lower lobe pneumonia remains febrile. Ultrasound shows a moderate effusion. Diagnostic aspiration yields cloudy, non-purulent fluid with pH 7.05, glucose 2.1 mmol/L. Gram stain is negative. What is the most appropriate management?","opts":[{"t":"Continue IV antibiotics and repeat ultrasound in one week","ok":false,"why":"A pleural pH <7.2 means a complicated parapneumonic effusion that needs drainage, not antibiotics alone."},{"t":"Insert an intercostal chest drain","ok":true,"why":"Pleural pH <7.2 in suspected pleural infection is an indication for chest tube drainage."},{"t":"Refer for immediate decortication","ok":false,"why":"Surgery is for failure of drainage plus antibiotics, not first line."},{"t":"Switch to oral antibiotics and discharge","ok":false,"why":"Persistent sepsis with a complicated effusion needs drainage."},{"t":"Therapeutic aspiration to dryness only","ok":false,"why":"Repeated aspiration is not adequate drainage for a complicated parapneumonic effusion."}],"flip":"Parapneumonic effusion with pH <7.2, frank pus or a positive Gram stain/culture needs a chest drain.","check":false},
-{"id":"mrcp1g-respiratory-medicine-07","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Pneumothorax","stem":"A 21-year-old tall man who smokes presents with sudden left-sided chest pain and breathlessness on minimal exertion. He has no lung disease. SpO2 95% on air, BP 124/76 mmHg. Chest X-ray shows a left pneumothorax with a 2.5 cm rim at the hilum and no mediastinal shift. What is the most appropriate initial management?","opts":[{"t":"Discharge with outpatient review in 2-4 weeks","ok":false,"why":"He is breathless with a large pneumothorax, so he needs intervention."},{"t":"Percutaneous needle aspiration","ok":true,"why":"Symptomatic or large (>2 cm) primary spontaneous pneumothorax: needle aspiration is first-line intervention, with a drain if it fails."},{"t":"Large-bore chest drain inserted with a trocar","ok":false,"why":"Trocar insertion is dangerous, and a large-bore drain is not first line."},{"t":"Video-assisted thoracoscopic pleurectomy","ok":false,"why":"Surgery is for recurrence, persistent air leak or high-risk occupations, not first presentation."},{"t":"Emergency needle decompression","ok":false,"why":"There is no tension: he is haemodynamically stable with no mediastinal shift."}],"flip":"Primary pneumothorax >2 cm or breathless: needle aspiration first; chest drain if it fails.","check":false},
-{"id":"mrcp1g-respiratory-medicine-08","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Chronic Obstructive Pulmonary Disease","stem":"A 66-year-old ex-smoker with COPD (FEV1/FVC 0.58, FEV1 55% predicted) remains breathless despite salbutamol as required. He has had one exacerbation in the past year. Blood eosinophils are 0.1 x10^9/L, there is no history of asthma or atopy, and spirometry shows no significant reversibility. What is the most appropriate next treatment?","opts":[{"t":"LABA plus inhaled corticosteroid","ok":false,"why":"LABA/ICS is chosen when there are asthmatic or steroid-responsive features, which he does not have."},{"t":"LABA plus LAMA","ok":true,"why":"With no asthmatic or steroid-responsive features, NICE recommends LABA + LAMA as the next step after a short-acting bronchodilator."},{"t":"Oral theophylline","ok":false,"why":"Theophylline is used only after long-acting inhaled therapy or when inhalers cannot be used."},{"t":"Roflumilast","ok":false,"why":"Roflumilast is reserved for severe COPD with frequent exacerbations despite triple therapy."},{"t":"Long-term oxygen therapy","ok":false,"why":"LTOT depends on chronic hypoxaemia shown on ABG, not on breathlessness alone."}],"flip":"COPD step 2: no steroid-responsive features means LABA+LAMA; asthmatic features mean LABA+ICS.","check":false},
-{"id":"mrcp1g-respiratory-medicine-09","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Chronic Obstructive Pulmonary Disease","stem":"A 71-year-old woman with severe COPD who stopped smoking 2 years ago has two arterial blood gases on air, 3 weeks apart, while clinically stable: PaO2 7.6 kPa and 7.5 kPa, PaCO2 5.9 kPa. She has bilateral ankle oedema and a raised JVP. Haematocrit is 0.47. What is the most appropriate management of her hypoxaemia?","opts":[{"t":"No oxygen indicated because PaO2 is above 7.3 kPa","ok":false,"why":"A PaO2 of 7.3-8 kPa qualifies when there is secondary polycythaemia, peripheral oedema or pulmonary hypertension."},{"t":"Long-term oxygen therapy for at least 15 hours a day","ok":true,"why":"PaO2 7.3-8 kPa with peripheral oedema (cor pulmonale) meets LTOT criteria; it improves survival when used at least 15 h/day."},{"t":"Short-burst oxygen therapy as required","ok":false,"why":"Short-burst oxygen has no survival benefit and is not recommended for chronic hypoxaemia."},{"t":"Ambulatory oxygen only","ok":false,"why":"Ambulatory oxygen is for exercise desaturation in patients who benefit; it does not treat chronic hypoxaemia."},{"t":"Nocturnal CPAP","ok":false,"why":"CPAP treats obstructive sleep apnoea, not chronic hypoxaemic COPD."}],"flip":"LTOT: PaO2 <7.3 kPa, or 7.3-8 kPa plus polycythaemia, peripheral oedema or pulmonary hypertension; non-smokers; at least 15 h/day.","check":false},
-{"id":"mrcp1g-respiratory-medicine-10","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Chronic Obstructive Pulmonary Disease","stem":"A 69-year-old man with COPD is admitted with an exacerbation. After 1 hour of controlled oxygen (target SpO2 88-92%), nebulised salbutamol and ipratropium, oral prednisolone and antibiotics, his ABG shows pH 7.27, PaCO2 8.9 kPa, PaO2 8.2 kPa. He is alert and has no contraindications to any treatment. What is the most appropriate next step?","opts":[{"t":"Increase oxygen to 15 L/min via a non-rebreather mask","ok":false,"why":"High-flow oxygen worsens hypercapnia in COPD; target saturations are 88-92%."},{"t":"Non-invasive ventilation (BiPAP)","ok":true,"why":"Persistent hypercapnic respiratory acidosis (pH <7.35) despite optimal medical therapy is the main indication for NIV."},{"t":"CPAP","ok":false,"why":"CPAP does not provide ventilatory support for type 2 respiratory failure."},{"t":"IV doxapram","ok":false,"why":"Doxapram is used only when NIV is unavailable or unsuitable."},{"t":"Immediate intubation and invasive ventilation","ok":false,"why":"He is alert and suitable for NIV; intubation is for NIV failure or contraindications."}],"flip":"AECOPD with pH <7.35 and raised PaCO2 despite optimal medical therapy: start NIV (BiPAP).","check":false},
-{"id":"mrcp1g-respiratory-medicine-11","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Obstructive Sleep Apnoea","stem":"A 52-year-old lorry driver with a BMI of 36 kg/m2 reports loud snoring and falling asleep in meetings. His Epworth Sleepiness Score is 15. Home respiratory polygraphy shows an apnoea-hypopnoea index of 34 events/hour. He has started a weight loss programme. What is the most appropriate treatment?","opts":[{"t":"Mandibular advancement device","ok":false,"why":"Intra-oral devices are mainly for mild OSA or CPAP intolerance."},{"t":"Continuous positive airway pressure (CPAP)","ok":true,"why":"CPAP is first-line treatment for moderate to severe OSA (AHI 15 or more) with sleepiness; he must also inform the DVLA."},{"t":"Modafinil","ok":false,"why":"Wakefulness agents do not treat airway obstruction and are not first line."},{"t":"Uvulopalatopharyngoplasty","ok":false,"why":"Palatal surgery is not recommended as treatment for moderate-severe OSA."},{"t":"Non-invasive BiPAP ventilation","ok":false,"why":"BiPAP is for hypoventilation syndromes, not uncomplicated OSA."}],"flip":"OSA: Epworth >10 means excessive sleepiness; moderate-severe OSA is treated with CPAP, and the patient must notify the DVLA.","check":false},
-{"id":"mrcp1g-respiratory-medicine-12","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Hypersensitivity Pneumonitis","stem":"A 48-year-old man who keeps racing pigeons has had progressive breathlessness and a dry cough for 6 months. HRCT shows centrilobular ground-glass nodules and mosaic attenuation with air-trapping. Which bronchoalveolar lavage finding would most support the likely diagnosis?","opts":[{"t":"Neutrophilia greater than 50%","ok":false,"why":"Neutrophil-predominant lavage suggests IPF or infection."},{"t":"Lymphocytosis greater than 40%","ok":true,"why":"Hypersensitivity pneumonitis typically produces a marked BAL lymphocytosis (often >40%)."},{"t":"Eosinophilia greater than 25%","ok":false,"why":"Marked BAL eosinophilia suggests eosinophilic pneumonia."},{"t":"Haemosiderin-laden macrophages","ok":false,"why":"These indicate diffuse alveolar haemorrhage."},{"t":"PAS-positive lipoproteinaceous material","ok":false,"why":"This is the finding in pulmonary alveolar proteinosis."}],"flip":"Hypersensitivity pneumonitis: BAL lymphocytosis (>40%); precipitins show exposure, not disease.","check":false},
-{"id":"mrcp1g-respiratory-medicine-13","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Silicosis","stem":"A 60-year-old retired stonemason has small nodules in both upper zones and eggshell calcification of the hilar lymph nodes on chest X-ray. For which condition does he have the greatest increase in risk?","opts":[{"t":"Mesothelioma","ok":false,"why":"Mesothelioma is linked to asbestos, not silica."},{"t":"Pulmonary tuberculosis","ok":true,"why":"Silica impairs macrophage function, so silicosis carries a markedly increased risk of tuberculosis."},{"t":"Sarcoidosis","ok":false,"why":"Bilateral hilar nodes are typical of sarcoidosis, but silicosis does not predispose to it."},{"t":"Pulmonary alveolar proteinosis","ok":false,"why":"Acute heavy silica exposure can cause silicoproteinosis, but this is far rarer than TB."},{"t":"Bronchiectasis","ok":false,"why":"Bronchiectasis is not a characteristic complication of silicosis."}],"flip":"Silicosis: upper-zone nodules and eggshell calcification of hilar nodes; increased TB risk.","check":false},
-{"id":"mrcp1g-respiratory-medicine-14","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Asbestos-related Disease","stem":"A 74-year-old retired shipyard worker has a CT chest for an unrelated reason that shows bilateral calcified pleural plaques. He has no symptoms, there is no effusion or pulmonary fibrosis, and his lung function is normal. What is the most appropriate management?","opts":[{"t":"Reassure: plaques are benign and do not become malignant","ok":true,"why":"Pleural plaques are markers of asbestos exposure; they are benign, not premalignant, and need no treatment."},{"t":"CT-guided pleural biopsy","ok":false,"why":"Typical calcified plaques do not need tissue diagnosis."},{"t":"Annual CT surveillance for mesothelioma","ok":false,"why":"Plaques do not turn into mesothelioma and surveillance is not recommended."},{"t":"Oral prednisolone","ok":false,"why":"There is no inflammatory process to treat."},{"t":"Referral for pleurectomy","ok":false,"why":"Surgery is not indicated for asymptomatic plaques."}],"flip":"Pleural plaques show asbestos exposure; they are benign and asymptomatic and do not become mesothelioma.","check":false},
-{"id":"mrcp1g-respiratory-medicine-15","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Mesothelioma and Other Asbestos Related Conditions","stem":"A 67-year-old retired plumber has a recurrent right pleural effusion. Two ultrasound-guided aspirations show an exudate with negative cytology. CT shows nodular pleural thickening. What is the most appropriate next investigation?","opts":[{"t":"Third diagnostic pleural aspiration","ok":false,"why":"After two negative cytology samples, further aspiration has low yield."},{"t":"Thoracoscopy with pleural biopsy","ok":true,"why":"When aspiration is non-diagnostic and malignancy (eg mesothelioma) is suspected, thoracoscopic biopsy gives the diagnosis."},{"t":"Flexible bronchoscopy","ok":false,"why":"Bronchoscopy has low yield for pleural disease without an endobronchial lesion."},{"t":"Serum mesothelin","ok":false,"why":"Serum biomarkers are not diagnostic."},{"t":"Talc pleurodesis","ok":false,"why":"Talc pleurodesis can be done at thoracoscopy, but tissue diagnosis comes first."}],"flip":"Suspected malignant effusion with negative cytology: thoracoscopy with pleural biopsy.","check":false},
-{"id":"mrcp1g-respiratory-medicine-16","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Eosinophilic Granulomatosis with Polyangiitis","stem":"A 41-year-old woman with adult-onset asthma and nasal polyps develops right foot drop and numbness over the left ulnar border. Blood eosinophils are 4.2 x10^9/L (normal <0.4). Chest X-ray shows migratory patchy infiltrates. Which antibody is most likely to be positive?","opts":[{"t":"c-ANCA (anti-PR3)","ok":false,"why":"PR3-ANCA is typical of granulomatosis with polyangiitis."},{"t":"p-ANCA (anti-MPO)","ok":true,"why":"This is EGPA (asthma, eosinophilia, mononeuritis multiplex); about half of patients are pANCA/MPO positive."},{"t":"Anti-GBM antibody","ok":false,"why":"Anti-GBM disease causes pulmonary haemorrhage and glomerulonephritis without eosinophilia or asthma."},{"t":"Anti-Aspergillus IgE","ok":false,"why":"ABPA causes asthma and eosinophilia but not mononeuritis multiplex."},{"t":"Hepatitis B surface antigen","ok":false,"why":"HBsAg is associated with polyarteritis nodosa, which spares the lungs."}],"flip":"EGPA: late-onset asthma, eosinophilia and mononeuritis multiplex; pANCA (MPO) in about 50%.","check":false},
-{"id":"mrcp1g-respiratory-medicine-17","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Polyarteritis Nodosa","stem":"A 46-year-old man presents with weight loss, testicular pain, livedo reticularis, new hypertension and left wrist drop. Urinalysis shows no red cell casts. ANCA is negative. Renal angiography shows multiple microaneurysms. Which further test result is most likely?","opts":[{"t":"Positive anti-dsDNA antibodies","ok":false,"why":"This suggests SLE, which does not cause visceral microaneurysms."},{"t":"Positive hepatitis B surface antigen","ok":true,"why":"Classic PAN (ANCA-negative, microaneurysms, no glomerulonephritis) is associated with hepatitis B."},{"t":"Low C1 esterase inhibitor","ok":false,"why":"This suggests hereditary angioedema."},{"t":"Positive cryoglobulins with hepatitis C","ok":false,"why":"Cryoglobulinaemic vasculitis is small-vessel disease with glomerulonephritis, not microaneurysms."},{"t":"Raised serum IgG4","ok":false,"why":"IgG4-related disease does not usually cause mononeuritis and microaneurysms."}],"flip":"PAN: medium-vessel, ANCA-negative, microaneurysms, spares lungs and glomeruli; associated with hepatitis B.","check":false},
-{"id":"mrcp1g-respiratory-medicine-18","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Interstitial Lung Disease","stem":"A 73-year-old man is diagnosed with idiopathic pulmonary fibrosis by a multidisciplinary team, with a usual interstitial pneumonia pattern on HRCT. FVC is 68% predicted. What is the most appropriate disease-modifying treatment?","opts":[{"t":"Prednisolone, azathioprine and N-acetylcysteine","ok":false,"why":"This triple therapy increased mortality in IPF and is contraindicated."},{"t":"Pirfenidone","ok":true,"why":"Antifibrotics (pirfenidone or nintedanib) slow FVC decline in IPF; NICE supports them, eg when FVC is 50-80%."},{"t":"High-dose oral prednisolone","ok":false,"why":"Corticosteroids do not benefit IPF and cause harm."},{"t":"IV cyclophosphamide","ok":false,"why":"Cyclophosphamide is used for some CTD-related ILD, not IPF."},{"t":"Methotrexate","ok":false,"why":"Methotrexate has no role in IPF and can itself cause pneumonitis."}],"flip":"IPF: antifibrotics (pirfenidone/nintedanib); avoid steroids and immunosuppression.","check":false},
-{"id":"mrcp1g-respiratory-medicine-19","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Bronchiectasis","stem":"A 55-year-old woman with idiopathic non-cystic fibrosis bronchiectasis has had four infective exacerbations needing antibiotics in the past year despite daily airway clearance physiotherapy. Repeated sputum cultures grow Haemophilus influenzae; Pseudomonas has never been isolated. What is the most appropriate additional treatment?","opts":[{"t":"Nebulised dornase alfa","ok":false,"why":"rhDNase is not recommended in non-CF bronchiectasis and may be harmful."},{"t":"Long-term azithromycin three times weekly","ok":true,"why":"Three or more exacerbations a year despite airway clearance: consider long-term macrolide prophylaxis such as azithromycin."},{"t":"Nebulised colistin","ok":false,"why":"Nebulised antipseudomonal antibiotics are mainly for Pseudomonas colonisation."},{"t":"High-dose inhaled corticosteroid","ok":false,"why":"ICS are not routinely recommended in bronchiectasis without asthma or COPD."},{"t":"Long-term oral prednisolone","ok":false,"why":"This is not indicated and raises infection risk."}],"flip":"Bronchiectasis with 3 or more exacerbations a year: consider azithromycin prophylaxis; avoid DNase in non-CF disease.","check":false},
-{"id":"mrcp1g-respiratory-medicine-20","type":"SBA","exam":["MRCP1"],"subject":"respiratory-medicine","topic":"Occupational Asthma","stem":"A 36-year-old car body spray painter has developed wheeze and chest tightness that are worse at the end of the working week and improve during holidays. Which investigation is most useful to establish the diagnosis of occupational asthma?","opts":[{"t":"Skin prick testing to isocyanates","ok":false,"why":"Isocyanates are low-molecular-weight chemicals and skin prick tests are unreliable for them."},{"t":"Serial peak expiratory flow measurements at and away from work","ok":true,"why":"Serial PEF recorded several times a day over weeks at work and away from work is the key first investigation for occupational asthma."},{"t":"High-resolution CT chest","ok":false,"why":"CT does not diagnose asthma."},{"t":"Single spirometry with reversibility","ok":false,"why":"This may confirm asthma but cannot link it to the workplace."},{"t":"Total serum IgE","ok":false,"why":"Total IgE is non-specific and does not show a work relationship."}],"flip":"Occupational asthma (eg isocyanates in paint sprayers): serial PEF at work vs away from work; refer to a specialist.","check":false}
+ {
+  "id": "mrcp1g-respiratory-medicine-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 26-year-old woman is diagnosed with asthma after spirometry shows an FEV1 increase of 15% (310 mL) following salbutamol and her FeNO is 52 ppb. She has symptoms three times a week and has never used an inhaler. What is the most appropriate initial treatment?",
+  "opts": [
+   {
+    "t": "Salbutamol inhaler as required",
+    "ok": false,
+    "why": "SABA-alone reliever therapy is no longer recommended first line because it provides no anti-inflammatory treatment."
+   },
+   {
+    "t": "Low-dose budesonide/formoterol inhaler taken as required",
+    "ok": true,
+    "why": "Current NICE/BTS/SIGN guidance starts newly diagnosed adults on as-needed low-dose ICS/formoterol (anti-inflammatory reliever, AIR) therapy."
+   },
+   {
+    "t": "Regular low-dose beclometasone plus salbutamol as required",
+    "ok": false,
+    "why": "This was the previous step 1-2 approach; it has been replaced by ICS/formoterol AIR therapy."
+   },
+   {
+    "t": "Montelukast 10 mg once daily",
+    "ok": false,
+    "why": "LTRAs are add-on options only after moderate-dose MART has failed."
+   },
+   {
+    "t": "Salmeterol inhaler twice daily",
+    "ok": false,
+    "why": "LABA monotherapy without ICS is unsafe in asthma."
+   }
+  ],
+  "flip": "New adult asthma: start as-needed low-dose ICS/formoterol (AIR); SABA alone is no longer first line.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 34-year-old man with asthma uses a low-dose budesonide/formoterol inhaler as needed. Over the past 3 months he has used it most days and woken at night with wheeze twice a week. His inhaler technique and adherence are good. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Add montelukast",
+    "ok": false,
+    "why": "LTRA is considered only after moderate-dose MART fails."
+   },
+   {
+    "t": "Switch to low-dose maintenance and reliever therapy (MART) with budesonide/formoterol",
+    "ok": true,
+    "why": "If uncontrolled on AIR, escalate to low-dose MART using the same ICS/formoterol inhaler for maintenance and relief."
+   },
+   {
+    "t": "Refer for biologic therapy",
+    "ok": false,
+    "why": "Specialist referral comes after failure of moderate-dose MART with raised FeNO or eosinophils."
+   },
+   {
+    "t": "Start a 5-day course of oral prednisolone and continue current treatment",
+    "ok": false,
+    "why": "He has poor chronic control, not an acute attack; steroid bursts do not address maintenance therapy."
+   },
+   {
+    "t": "Add tiotropium inhaler",
+    "ok": false,
+    "why": "LAMA is an add-on after moderate-dose MART, not the next step after AIR."
+   }
+  ],
+  "flip": "Uncontrolled on AIR: step up to low-dose MART, then moderate-dose MART.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 45-year-old woman has uncontrolled asthma despite moderate-dose budesonide/formoterol MART taken correctly. Rhinitis and reflux have been treated. FeNO is 18 ppb and blood eosinophil count is 0.15 x10^9/L (normal <0.4). What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Refer for mepolizumab",
+    "ok": false,
+    "why": "Anti-IL-5 therapy is for severe eosinophilic asthma; FeNO and eosinophils are not raised."
+   },
+   {
+    "t": "Start maintenance oral prednisolone",
+    "ok": false,
+    "why": "Long-term oral steroids are a specialist last resort with major adverse effects."
+   },
+   {
+    "t": "Trial of montelukast for 8-12 weeks",
+    "ok": true,
+    "why": "With normal FeNO and eosinophils, guidance recommends an 8-12 week trial of add-on LTRA or LAMA, then reassess."
+   },
+   {
+    "t": "Add regular salbutamol four times daily",
+    "ok": false,
+    "why": "Regular SABA does not improve control and the reliever is already ICS/formoterol."
+   },
+   {
+    "t": "Start oral theophylline",
+    "ok": false,
+    "why": "Theophylline is not part of the current add-on pathway before specialist review."
+   }
+  ],
+  "flip": "Uncontrolled on moderate-dose MART: raised FeNO/eosinophils means refer; normal means trial LTRA or LAMA for 8-12 weeks.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 22-year-old man with asthma presents to the emergency department with breathlessness. He can speak only in short phrases. RR 30/min, HR 118 bpm, SpO2 93% on air, PEF 40% of best. Arterial blood gas on air: pH 7.40, PaO2 9.1 kPa, PaCO2 5.3 kPa (4.7-6.0). How should this attack be classified?",
+  "opts": [
+   {
+    "t": "Moderate exacerbation",
+    "ok": false,
+    "why": "Moderate attacks have PEF >50-75% without features of severe asthma."
+   },
+   {
+    "t": "Acute severe asthma",
+    "ok": false,
+    "why": "He has severe features, but a normal PaCO2 in a breathless asthmatic upgrades the attack."
+   },
+   {
+    "t": "Life-threatening asthma",
+    "ok": true,
+    "why": "A normal PaCO2 in a tachypnoeic asthmatic means he is tiring; this is a life-threatening feature."
+   },
+   {
+    "t": "Near-fatal asthma",
+    "ok": false,
+    "why": "Near-fatal asthma requires a raised PaCO2 or need for mechanical ventilation."
+   },
+   {
+    "t": "Brittle asthma",
+    "ok": false,
+    "why": "Brittle asthma describes a pattern of wide PEF variability, not a severity grade of an attack."
+   }
+  ],
+  "flip": "In acute asthma a 'normal' PaCO2 is a life-threatening sign; a raised PaCO2 means near-fatal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pleural Effusion",
+  "stem": "A 70-year-old man has a unilateral pleural effusion. Pleural fluid: protein 28 g/L, LDH 190 IU/L. Serum: protein 68 g/L, LDH 210 IU/L (upper limit of normal 250 IU/L). What is the correct interpretation?",
+  "opts": [
+   {
+    "t": "Transudate, because pleural protein is below 30 g/L",
+    "ok": false,
+    "why": "Protein between 25-35 g/L needs Light's criteria rather than a single cut-off."
+   },
+   {
+    "t": "Exudate, because the pleural:serum LDH ratio is greater than 0.6",
+    "ok": true,
+    "why": "LDH ratio is 0.9 (>0.6) and pleural LDH exceeds two-thirds of the serum ULN; one Light's criterion makes it an exudate."
+   },
+   {
+    "t": "Transudate, because the pleural:serum protein ratio is below 0.5",
+    "ok": false,
+    "why": "Only one Light's criterion needs to be met; the LDH criteria are met here."
+   },
+   {
+    "t": "Indeterminate; the aspiration should be repeated",
+    "ok": false,
+    "why": "Light's criteria give a definite classification here."
+   },
+   {
+    "t": "Empyema, because pleural LDH is raised",
+    "ok": false,
+    "why": "Empyema is diagnosed by frank pus, positive Gram stain/culture or low pH, not by these LDH values."
+   }
+  ],
+  "flip": "Light's: exudate if pleural:serum protein >0.5, pleural:serum LDH >0.6, or pleural LDH >2/3 of the serum ULN.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Empyema",
+  "stem": "A 58-year-old man treated for 3 days with IV antibiotics for right lower lobe pneumonia remains febrile. Ultrasound shows a moderate effusion. Diagnostic aspiration yields cloudy, non-purulent fluid with pH 7.05, glucose 2.1 mmol/L. Gram stain is negative. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Continue IV antibiotics and repeat ultrasound in one week",
+    "ok": false,
+    "why": "A pleural pH <7.2 means a complicated parapneumonic effusion that needs drainage, not antibiotics alone."
+   },
+   {
+    "t": "Insert an intercostal chest drain",
+    "ok": true,
+    "why": "Pleural pH <7.2 in suspected pleural infection is an indication for chest tube drainage."
+   },
+   {
+    "t": "Refer for immediate decortication",
+    "ok": false,
+    "why": "Surgery is for failure of drainage plus antibiotics, not first line."
+   },
+   {
+    "t": "Switch to oral antibiotics and discharge",
+    "ok": false,
+    "why": "Persistent sepsis with a complicated effusion needs drainage."
+   },
+   {
+    "t": "Therapeutic aspiration to dryness only",
+    "ok": false,
+    "why": "Repeated aspiration is not adequate drainage for a complicated parapneumonic effusion."
+   }
+  ],
+  "flip": "Parapneumonic effusion with pH <7.2, frank pus or a positive Gram stain/culture needs a chest drain.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pneumothorax",
+  "stem": "A 21-year-old tall man who smokes presents with sudden left-sided chest pain and breathlessness on minimal exertion. He has no lung disease. SpO2 95% on air, BP 124/76 mmHg. Chest X-ray shows a left pneumothorax with a 2.5 cm rim at the hilum and no mediastinal shift. What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Discharge with outpatient review in 2-4 weeks",
+    "ok": false,
+    "why": "He is breathless with a large pneumothorax, so he needs intervention."
+   },
+   {
+    "t": "Percutaneous needle aspiration",
+    "ok": true,
+    "why": "Symptomatic or large (>2 cm) primary spontaneous pneumothorax: needle aspiration is first-line intervention, with a drain if it fails."
+   },
+   {
+    "t": "Large-bore chest drain inserted with a trocar",
+    "ok": false,
+    "why": "Trocar insertion is dangerous, and a large-bore drain is not first line."
+   },
+   {
+    "t": "Video-assisted thoracoscopic pleurectomy",
+    "ok": false,
+    "why": "Surgery is for recurrence, persistent air leak or high-risk occupations, not first presentation."
+   },
+   {
+    "t": "Emergency needle decompression",
+    "ok": false,
+    "why": "There is no tension: he is haemodynamically stable with no mediastinal shift."
+   }
+  ],
+  "flip": "Primary pneumothorax >2 cm or breathless: needle aspiration first; chest drain if it fails.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chronic Obstructive Pulmonary Disease",
+  "stem": "A 66-year-old ex-smoker with COPD (FEV1/FVC 0.58, FEV1 55% predicted) remains breathless despite salbutamol as required. He has had one exacerbation in the past year. Blood eosinophils are 0.1 x10^9/L, there is no history of asthma or atopy, and spirometry shows no significant reversibility. What is the most appropriate next treatment?",
+  "opts": [
+   {
+    "t": "LABA plus inhaled corticosteroid",
+    "ok": false,
+    "why": "LABA/ICS is chosen when there are asthmatic or steroid-responsive features, which he does not have."
+   },
+   {
+    "t": "LABA plus LAMA",
+    "ok": true,
+    "why": "With no asthmatic or steroid-responsive features, NICE recommends LABA + LAMA as the next step after a short-acting bronchodilator."
+   },
+   {
+    "t": "Oral theophylline",
+    "ok": false,
+    "why": "Theophylline is used only after long-acting inhaled therapy or when inhalers cannot be used."
+   },
+   {
+    "t": "Roflumilast",
+    "ok": false,
+    "why": "Roflumilast is reserved for severe COPD with frequent exacerbations despite triple therapy."
+   },
+   {
+    "t": "Long-term oxygen therapy",
+    "ok": false,
+    "why": "LTOT depends on chronic hypoxaemia shown on ABG, not on breathlessness alone."
+   }
+  ],
+  "flip": "COPD step 2: no steroid-responsive features means LABA+LAMA; asthmatic features mean LABA+ICS.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chronic Obstructive Pulmonary Disease",
+  "stem": "A 71-year-old woman with severe COPD who stopped smoking 2 years ago has two arterial blood gases on air, 3 weeks apart, while clinically stable: PaO2 7.6 kPa and 7.5 kPa, PaCO2 5.9 kPa. She has bilateral ankle oedema and a raised JVP. Haematocrit is 0.47. What is the most appropriate management of her hypoxaemia?",
+  "opts": [
+   {
+    "t": "No oxygen indicated because PaO2 is above 7.3 kPa",
+    "ok": false,
+    "why": "A PaO2 of 7.3-8 kPa qualifies when there is secondary polycythaemia, peripheral oedema or pulmonary hypertension."
+   },
+   {
+    "t": "Long-term oxygen therapy for at least 15 hours a day",
+    "ok": true,
+    "why": "PaO2 7.3-8 kPa with peripheral oedema (cor pulmonale) meets LTOT criteria; it improves survival when used at least 15 h/day."
+   },
+   {
+    "t": "Short-burst oxygen therapy as required",
+    "ok": false,
+    "why": "Short-burst oxygen has no survival benefit and is not recommended for chronic hypoxaemia."
+   },
+   {
+    "t": "Ambulatory oxygen only",
+    "ok": false,
+    "why": "Ambulatory oxygen is for exercise desaturation in patients who benefit; it does not treat chronic hypoxaemia."
+   },
+   {
+    "t": "Nocturnal CPAP",
+    "ok": false,
+    "why": "CPAP treats obstructive sleep apnoea, not chronic hypoxaemic COPD."
+   }
+  ],
+  "flip": "LTOT: PaO2 <7.3 kPa, or 7.3-8 kPa plus polycythaemia, peripheral oedema or pulmonary hypertension; non-smokers; at least 15 h/day.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chronic Obstructive Pulmonary Disease",
+  "stem": "A 69-year-old man with COPD is admitted with an exacerbation. After 1 hour of controlled oxygen (target SpO2 88-92%), nebulised salbutamol and ipratropium, oral prednisolone and antibiotics, his ABG shows pH 7.27, PaCO2 8.9 kPa, PaO2 8.2 kPa. He is alert and has no contraindications to any treatment. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Increase oxygen to 15 L/min via a non-rebreather mask",
+    "ok": false,
+    "why": "High-flow oxygen worsens hypercapnia in COPD; target saturations are 88-92%."
+   },
+   {
+    "t": "Non-invasive ventilation (BiPAP)",
+    "ok": true,
+    "why": "Persistent hypercapnic respiratory acidosis (pH <7.35) despite optimal medical therapy is the main indication for NIV."
+   },
+   {
+    "t": "CPAP",
+    "ok": false,
+    "why": "CPAP does not provide ventilatory support for type 2 respiratory failure."
+   },
+   {
+    "t": "IV doxapram",
+    "ok": false,
+    "why": "Doxapram is used only when NIV is unavailable or unsuitable."
+   },
+   {
+    "t": "Immediate intubation and invasive ventilation",
+    "ok": false,
+    "why": "He is alert and suitable for NIV; intubation is for NIV failure or contraindications."
+   }
+  ],
+  "flip": "AECOPD with pH <7.35 and raised PaCO2 despite optimal medical therapy: start NIV (BiPAP).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Obstructive Sleep Apnoea",
+  "stem": "A 52-year-old lorry driver with a BMI of 36 kg/m2 reports loud snoring and falling asleep in meetings. His Epworth Sleepiness Score is 15. Home respiratory polygraphy shows an apnoea-hypopnoea index of 34 events/hour. He has started a weight loss programme. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Mandibular advancement device",
+    "ok": false,
+    "why": "Intra-oral devices are mainly for mild OSA or CPAP intolerance."
+   },
+   {
+    "t": "Continuous positive airway pressure (CPAP)",
+    "ok": true,
+    "why": "CPAP is first-line treatment for moderate to severe OSA (AHI 15 or more) with sleepiness; he must also inform the DVLA."
+   },
+   {
+    "t": "Modafinil",
+    "ok": false,
+    "why": "Wakefulness agents do not treat airway obstruction and are not first line."
+   },
+   {
+    "t": "Uvulopalatopharyngoplasty",
+    "ok": false,
+    "why": "Palatal surgery is not recommended as treatment for moderate-severe OSA."
+   },
+   {
+    "t": "Non-invasive BiPAP ventilation",
+    "ok": false,
+    "why": "BiPAP is for hypoventilation syndromes, not uncomplicated OSA."
+   }
+  ],
+  "flip": "OSA: Epworth >10 means excessive sleepiness; moderate-severe OSA is treated with CPAP, and the patient must notify the DVLA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Hypersensitivity Pneumonitis",
+  "stem": "A 48-year-old man who keeps racing pigeons has had progressive breathlessness and a dry cough for 6 months. HRCT shows centrilobular ground-glass nodules and mosaic attenuation with air-trapping. Which bronchoalveolar lavage finding would most support the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Neutrophilia greater than 50%",
+    "ok": false,
+    "why": "Neutrophil-predominant lavage suggests IPF or infection."
+   },
+   {
+    "t": "Lymphocytosis greater than 40%",
+    "ok": true,
+    "why": "Hypersensitivity pneumonitis typically produces a marked BAL lymphocytosis (often >40%)."
+   },
+   {
+    "t": "Eosinophilia greater than 25%",
+    "ok": false,
+    "why": "Marked BAL eosinophilia suggests eosinophilic pneumonia."
+   },
+   {
+    "t": "Haemosiderin-laden macrophages",
+    "ok": false,
+    "why": "These indicate diffuse alveolar haemorrhage."
+   },
+   {
+    "t": "PAS-positive lipoproteinaceous material",
+    "ok": false,
+    "why": "This is the finding in pulmonary alveolar proteinosis."
+   }
+  ],
+  "flip": "Hypersensitivity pneumonitis: BAL lymphocytosis (>40%); precipitins show exposure, not disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Silicosis",
+  "stem": "A 60-year-old retired stonemason has small nodules in both upper zones and eggshell calcification of the hilar lymph nodes on chest X-ray. For which condition does he have the greatest increase in risk?",
+  "opts": [
+   {
+    "t": "Mesothelioma",
+    "ok": false,
+    "why": "Mesothelioma is linked to asbestos, not silica."
+   },
+   {
+    "t": "Pulmonary tuberculosis",
+    "ok": true,
+    "why": "Silica impairs macrophage function, so silicosis carries a markedly increased risk of tuberculosis."
+   },
+   {
+    "t": "Sarcoidosis",
+    "ok": false,
+    "why": "Bilateral hilar nodes are typical of sarcoidosis, but silicosis does not predispose to it."
+   },
+   {
+    "t": "Pulmonary alveolar proteinosis",
+    "ok": false,
+    "why": "Acute heavy silica exposure can cause silicoproteinosis, but this is far rarer than TB."
+   },
+   {
+    "t": "Bronchiectasis",
+    "ok": false,
+    "why": "Bronchiectasis is not a characteristic complication of silicosis."
+   }
+  ],
+  "flip": "Silicosis: upper-zone nodules and eggshell calcification of hilar nodes; increased TB risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asbestos-related Disease",
+  "stem": "A 74-year-old retired shipyard worker has a CT chest for an unrelated reason that shows bilateral calcified pleural plaques. He has no symptoms, there is no effusion or pulmonary fibrosis, and his lung function is normal. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Reassure: plaques are benign and do not become malignant",
+    "ok": true,
+    "why": "Pleural plaques are markers of asbestos exposure; they are benign, not premalignant, and need no treatment."
+   },
+   {
+    "t": "CT-guided pleural biopsy",
+    "ok": false,
+    "why": "Typical calcified plaques do not need tissue diagnosis."
+   },
+   {
+    "t": "Annual CT surveillance for mesothelioma",
+    "ok": false,
+    "why": "Plaques do not turn into mesothelioma and surveillance is not recommended."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "There is no inflammatory process to treat."
+   },
+   {
+    "t": "Referral for pleurectomy",
+    "ok": false,
+    "why": "Surgery is not indicated for asymptomatic plaques."
+   }
+  ],
+  "flip": "Pleural plaques show asbestos exposure; they are benign and asymptomatic and do not become mesothelioma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Mesothelioma and Other Asbestos Related Conditions",
+  "stem": "A 67-year-old retired plumber has a recurrent right pleural effusion. Two ultrasound-guided aspirations show an exudate with negative cytology. CT shows nodular pleural thickening. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Third diagnostic pleural aspiration",
+    "ok": false,
+    "why": "After two negative cytology samples, further aspiration has low yield."
+   },
+   {
+    "t": "Thoracoscopy with pleural biopsy",
+    "ok": true,
+    "why": "When aspiration is non-diagnostic and malignancy (eg mesothelioma) is suspected, thoracoscopic biopsy gives the diagnosis."
+   },
+   {
+    "t": "Flexible bronchoscopy",
+    "ok": false,
+    "why": "Bronchoscopy has low yield for pleural disease without an endobronchial lesion."
+   },
+   {
+    "t": "Serum mesothelin",
+    "ok": false,
+    "why": "Serum biomarkers are not diagnostic."
+   },
+   {
+    "t": "Talc pleurodesis",
+    "ok": false,
+    "why": "Talc pleurodesis can be done at thoracoscopy, but tissue diagnosis comes first."
+   }
+  ],
+  "flip": "Suspected malignant effusion with negative cytology: thoracoscopy with pleural biopsy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Eosinophilic Granulomatosis with Polyangiitis",
+  "stem": "A 41-year-old woman with adult-onset asthma and nasal polyps develops right foot drop and numbness over the left ulnar border. Blood eosinophils are 4.2 x10^9/L (normal <0.4). Chest X-ray shows migratory patchy infiltrates. Which antibody is most likely to be positive?",
+  "opts": [
+   {
+    "t": "c-ANCA (anti-PR3)",
+    "ok": false,
+    "why": "PR3-ANCA is typical of granulomatosis with polyangiitis."
+   },
+   {
+    "t": "p-ANCA (anti-MPO)",
+    "ok": true,
+    "why": "This is EGPA (asthma, eosinophilia, mononeuritis multiplex); about half of patients are pANCA/MPO positive."
+   },
+   {
+    "t": "Anti-GBM antibody",
+    "ok": false,
+    "why": "Anti-GBM disease causes pulmonary haemorrhage and glomerulonephritis without eosinophilia or asthma."
+   },
+   {
+    "t": "Anti-Aspergillus IgE",
+    "ok": false,
+    "why": "ABPA causes asthma and eosinophilia but not mononeuritis multiplex."
+   },
+   {
+    "t": "Hepatitis B surface antigen",
+    "ok": false,
+    "why": "HBsAg is associated with polyarteritis nodosa, which spares the lungs."
+   }
+  ],
+  "flip": "EGPA: late-onset asthma, eosinophilia and mononeuritis multiplex; pANCA (MPO) in about 50%.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Polyarteritis Nodosa",
+  "stem": "A 46-year-old man presents with weight loss, testicular pain, livedo reticularis, new hypertension and left wrist drop. Urinalysis shows no red cell casts. ANCA is negative. Renal angiography shows multiple microaneurysms. Which further test result is most likely?",
+  "opts": [
+   {
+    "t": "Positive anti-dsDNA antibodies",
+    "ok": false,
+    "why": "This suggests SLE, which does not cause visceral microaneurysms."
+   },
+   {
+    "t": "Positive hepatitis B surface antigen",
+    "ok": true,
+    "why": "Classic PAN (ANCA-negative, microaneurysms, no glomerulonephritis) is associated with hepatitis B."
+   },
+   {
+    "t": "Low C1 esterase inhibitor",
+    "ok": false,
+    "why": "This suggests hereditary angioedema."
+   },
+   {
+    "t": "Positive cryoglobulins with hepatitis C",
+    "ok": false,
+    "why": "Cryoglobulinaemic vasculitis is small-vessel disease with glomerulonephritis, not microaneurysms."
+   },
+   {
+    "t": "Raised serum IgG4",
+    "ok": false,
+    "why": "IgG4-related disease does not usually cause mononeuritis and microaneurysms."
+   }
+  ],
+  "flip": "PAN: medium-vessel, ANCA-negative, microaneurysms, spares lungs and glomeruli; associated with hepatitis B.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Interstitial Lung Disease",
+  "stem": "A 73-year-old man is diagnosed with idiopathic pulmonary fibrosis by a multidisciplinary team, with a usual interstitial pneumonia pattern on HRCT. FVC is 68% predicted. What is the most appropriate disease-modifying treatment?",
+  "opts": [
+   {
+    "t": "Prednisolone, azathioprine and N-acetylcysteine",
+    "ok": false,
+    "why": "This triple therapy increased mortality in IPF and is contraindicated."
+   },
+   {
+    "t": "Pirfenidone",
+    "ok": true,
+    "why": "Antifibrotics (pirfenidone or nintedanib) slow FVC decline in IPF; NICE supports them, eg when FVC is 50-80%."
+   },
+   {
+    "t": "High-dose oral prednisolone",
+    "ok": false,
+    "why": "Corticosteroids do not benefit IPF and cause harm."
+   },
+   {
+    "t": "IV cyclophosphamide",
+    "ok": false,
+    "why": "Cyclophosphamide is used for some CTD-related ILD, not IPF."
+   },
+   {
+    "t": "Methotrexate",
+    "ok": false,
+    "why": "Methotrexate has no role in IPF and can itself cause pneumonitis."
+   }
+  ],
+  "flip": "IPF: antifibrotics (pirfenidone/nintedanib); avoid steroids and immunosuppression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Bronchiectasis",
+  "stem": "A 55-year-old woman with idiopathic non-cystic fibrosis bronchiectasis has had four infective exacerbations needing antibiotics in the past year despite daily airway clearance physiotherapy. Repeated sputum cultures grow Haemophilus influenzae; Pseudomonas has never been isolated. What is the most appropriate additional treatment?",
+  "opts": [
+   {
+    "t": "Nebulised dornase alfa",
+    "ok": false,
+    "why": "rhDNase is not recommended in non-CF bronchiectasis and may be harmful."
+   },
+   {
+    "t": "Long-term azithromycin three times weekly",
+    "ok": true,
+    "why": "Three or more exacerbations a year despite airway clearance: consider long-term macrolide prophylaxis such as azithromycin."
+   },
+   {
+    "t": "Nebulised colistin",
+    "ok": false,
+    "why": "Nebulised antipseudomonal antibiotics are mainly for Pseudomonas colonisation."
+   },
+   {
+    "t": "High-dose inhaled corticosteroid",
+    "ok": false,
+    "why": "ICS are not routinely recommended in bronchiectasis without asthma or COPD."
+   },
+   {
+    "t": "Long-term oral prednisolone",
+    "ok": false,
+    "why": "This is not indicated and raises infection risk."
+   }
+  ],
+  "flip": "Bronchiectasis with 3 or more exacerbations a year: consider azithromycin prophylaxis; avoid DNase in non-CF disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Occupational Asthma",
+  "stem": "A 36-year-old car body spray painter has developed wheeze and chest tightness that are worse at the end of the working week and improve during holidays. Which investigation is most useful to establish the diagnosis of occupational asthma?",
+  "opts": [
+   {
+    "t": "Skin prick testing to isocyanates",
+    "ok": false,
+    "why": "Isocyanates are low-molecular-weight chemicals and skin prick tests are unreliable for them."
+   },
+   {
+    "t": "Serial peak expiratory flow measurements at and away from work",
+    "ok": true,
+    "why": "Serial PEF recorded several times a day over weeks at work and away from work is the key first investigation for occupational asthma."
+   },
+   {
+    "t": "High-resolution CT chest",
+    "ok": false,
+    "why": "CT does not diagnose asthma."
+   },
+   {
+    "t": "Single spirometry with reversibility",
+    "ok": false,
+    "why": "This may confirm asthma but cannot link it to the workplace."
+   },
+   {
+    "t": "Total serum IgE",
+    "ok": false,
+    "why": "Total IgE is non-specific and does not show a work relationship."
+   }
+  ],
+  "flip": "Occupational asthma (eg isocyanates in paint sprayers): serial PEF at work vs away from work; refer to a specialist.",
+  "check": false
+ }
 ]

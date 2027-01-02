@@ -304,7 +304,7 @@
     "why": "For paracetamol toxicity."
    },
    {
-    "t": "Exchange transfusion as first line",
+    "t": "Exchange transfusion",
     "ok": false,
     "why": "Reserved for refractory cases or G6PD deficiency."
    }
@@ -519,12 +519,12 @@
   "stem": "A 64-year-old man with CKD stage 4 has Hb 92 g/L, MCV 86 fL, ferritin 70 ug/L and transferrin saturation 14%. What is the most appropriate next step?",
   "opts": [
    {
-    "t": "Intravenous iron before considering an erythropoiesis-stimulating agent",
+    "t": "Iron replacement before considering an erythropoiesis-stimulating agent",
     "ok": true,
-    "why": "Functional/absolute iron deficiency (ferritin <100, TSAT <20%) should be corrected first."
+    "why": "Iron deficiency (ferritin <100 ug/L, TSAT <20%) is corrected first. Off haemodialysis a trial of oral iron is reasonable, with IV iron if it is not tolerated or the Hb target is not reached within 3 months."
    },
    {
-    "t": "Start erythropoietin immediately without iron",
+    "t": "Erythropoietin immediately without iron",
     "ok": false,
     "why": "ESA response is poor with iron deficiency."
    },
@@ -544,8 +544,8 @@
     "why": "Normocytic anaemia explained by CKD and iron deficiency."
    }
   ],
-  "flip": "CKD anaemia: correct iron (ferritin >100, TSAT >20%) before ESA.",
-  "check": true
+  "flip": "CKD anaemia: correct iron deficiency before an ESA. Not on haemodialysis: consider oral iron first, IV if it fails by 3 months; on haemodialysis: IV iron.",
+  "check": false
  },
  {
   "id": "mrcp1g-haematology-4a-15",
@@ -598,9 +598,9 @@
   "stem": "A 4-year-old girl has bone pain, pallor and petechiae. WCC 48 x10^9/L with blasts, Hb 70 g/L, platelets 25 x10^9/L. Flow cytometry shows CD10, CD19 and TdT positive blasts. Which cytogenetic finding confers the best prognosis?",
   "opts": [
    {
-    "t": "Hyperdiploidy (or t(12;21) ETV6-RUNX1)",
+    "t": "High hyperdiploidy",
     "ok": true,
-    "why": "Favourable cytogenetics in childhood B-ALL."
+    "why": "Favourable in childhood B-ALL, as is t(12;21) ETV6-RUNX1."
    },
    {
     "t": "t(9;22) BCR-ABL1",
@@ -702,45 +702,6 @@
    }
   ],
   "flip": "Thalassaemia major: cardiac iron overload is the leading cause of death; monitor T2* and chelate (desferrioxamine, deferasirox).",
-  "check": false
- },
- {
-  "id": "mrcp1g-haematology-4a-19",
-  "type": "SBA",
-  "exam": [
-   "MRCP1"
-  ],
-  "subject": "haematology",
-  "topic": "Immunodeficiency",
-  "stem": "A 10-month-old boy has recurrent bacterial pneumonia since 6 months of age. Serum IgG, IgA and IgM are all very low and flow cytometry shows absent CD19+ B cells. Which gene is most likely mutated?",
-  "opts": [
-   {
-    "t": "BTK",
-    "ok": true,
-    "why": "X-linked agammaglobulinaemia: absent B cells, low all immunoglobulins, presents after maternal IgG wanes."
-   },
-   {
-    "t": "CD40 ligand",
-    "ok": false,
-    "why": "Hyper-IgM syndrome with normal/high IgM."
-   },
-   {
-    "t": "WAS",
-    "ok": false,
-    "why": "Wiskott-Aldrich: eczema, thrombocytopenia, small platelets."
-   },
-   {
-    "t": "ADA",
-    "ok": false,
-    "why": "SCID with absent T cells."
-   },
-   {
-    "t": "22q11 deletion",
-    "ok": false,
-    "why": "DiGeorge: T-cell defect, hypocalcaemia."
-   }
-  ],
-  "flip": "XLA (BTK): boys, infections after 6 months, absent B cells, all Ig low.",
   "check": false
  },
  {

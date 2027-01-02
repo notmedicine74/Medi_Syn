@@ -1,0 +1,743 @@
+[
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypothyroidism",
+  "stem": "An 81-year-old woman is found drowsy at home in January. Temperature 33.4°C, pulse 44/min, BP 92/60 mmHg. Sodium 124 mmol/L (135-145), glucose 3.4 mmol/L, TSH 68 mU/L (0.4-4.0), free T4 2 pmol/L (12-22). Blood has been taken for cortisol.\nWhat is the most appropriate immediate drug treatment?",
+  "opts": [
+   {
+    "t": "Oral levothyroxine 25 micrograms daily alone",
+    "ok": false,
+    "why": "This is too slow and poorly absorbed in myxoedema coma, and omits steroid cover."
+   },
+   {
+    "t": "Intravenous dobutamine infusion",
+    "ok": false,
+    "why": "Inotropes do not correct the cause and risk arrhythmia in a cold myocardium."
+   },
+   {
+    "t": "Intravenous hydrocortisone, followed by thyroid hormone replacement",
+    "ok": true,
+    "why": "Possible coexisting adrenal insufficiency must be covered before thyroid hormone raises cortisol clearance."
+   },
+   {
+    "t": "High-dose intravenous levothyroxine alone",
+    "ok": false,
+    "why": "Giving thyroid hormone without steroid cover can precipitate adrenal crisis."
+   },
+   {
+    "t": "Intravenous 3% sodium chloride",
+    "ok": false,
+    "why": "She has no seizure, and the hyponatraemia mainly corrects with steroid, thyroid hormone and supportive treatment."
+   }
+  ],
+  "flip": "Myxoedema coma: give hydrocortisone first, then thyroid hormone, with supportive care.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperprolactinaemia and Prolactinoma",
+  "stem": "A 34-year-old woman with schizophrenia, stable on risperidone, has 6 months of amenorrhoea and galactorrhoea. Pregnancy test is negative, TSH and renal function are normal, and prolactin is 2,600 mU/L (<500).\nWhich mechanism best explains the raised prolactin?",
+  "opts": [
+   {
+    "t": "Reduced renal clearance of prolactin",
+    "ok": false,
+    "why": "Renal function is normal."
+   },
+   {
+    "t": "Autonomous secretion from a lactotroph adenoma",
+    "ok": false,
+    "why": "A drug cause is far more likely at this level with risperidone."
+   },
+   {
+    "t": "Stimulation of TRH receptors on lactotrophs",
+    "ok": false,
+    "why": "TRH raises prolactin in primary hypothyroidism, which is excluded."
+   },
+   {
+    "t": "Blockade of D2 receptors on pituitary lactotrophs",
+    "ok": true,
+    "why": "Dopamine tonically inhibits prolactin; risperidone removes this brake."
+   },
+   {
+    "t": "Blockade of 5-HT2A receptors on lactotrophs",
+    "ok": false,
+    "why": "Serotonin blockade does not raise prolactin; D2 antagonism does."
+   }
+  ],
+  "flip": "Antipsychotics raise prolactin by D2 blockade; do not switch without psychiatric advice.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetic Ketoacidosis",
+  "stem": "A 54-year-old man with type 2 diabetes taking metformin and dapagliflozin has 2 days of vomiting after an operation for which he fasted. Capillary glucose 10.2 mmol/L, blood ketones 5.8 mmol/L (<0.6), venous pH 7.18, bicarbonate 11 mmol/L, lactate 1.4 mmol/L.\nWhich is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Starvation ketosis",
+    "ok": false,
+    "why": "Starvation rarely causes this degree of acidosis or ketonaemia."
+   },
+   {
+    "t": "SGLT2 inhibitor-associated ketoacidosis",
+    "ok": true,
+    "why": "Glycosuria keeps glucose near normal while fasting and illness drive ketogenesis."
+   },
+   {
+    "t": "Renal tubular acidosis",
+    "ok": false,
+    "why": "It does not cause high ketones."
+   },
+   {
+    "t": "Metformin-associated lactic acidosis",
+    "ok": false,
+    "why": "Lactate is normal."
+   },
+   {
+    "t": "Hyperosmolar hyperglycaemic state",
+    "ok": false,
+    "why": "This requires marked hyperglycaemia and little ketosis."
+   }
+  ],
+  "flip": "Check ketones in any unwell patient on an SGLT2 inhibitor, even with near-normal glucose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetic Ketoacidosis",
+  "stem": "An 18-year-old woman is 7 hours into treatment for severe diabetic ketoacidosis. Glucose and ketones are falling, but she develops headache and becomes drowsy. Pulse 52/min, BP 148/92 mmHg, glucose 12 mmol/L.\nWhich is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "Intravenous 20% glucose",
+    "ok": false,
+    "why": "Glucose of 12 mmol/L does not explain her symptoms."
+   },
+   {
+    "t": "Intravenous hypertonic saline or mannitol",
+    "ok": true,
+    "why": "Headache, falling consciousness, bradycardia and hypertension indicate cerebral oedema."
+   },
+   {
+    "t": "A faster rate of 0.9% sodium chloride",
+    "ok": false,
+    "why": "Extra fluid could worsen cerebral swelling."
+   },
+   {
+    "t": "A higher fixed-rate insulin infusion",
+    "ok": false,
+    "why": "Her ketones are already falling and this does not treat raised intracranial pressure."
+   },
+   {
+    "t": "Intravenous sodium bicarbonate",
+    "ok": false,
+    "why": "Bicarbonate is not indicated and is associated with cerebral oedema in the young."
+   }
+  ],
+  "flip": "Neurological deterioration during DKA treatment: treat as cerebral oedema and call critical care.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetes in Pregnancy",
+  "stem": "A 29-year-old woman with type 2 diabetes plans a pregnancy. She takes metformin, ramipril and atorvastatin. HbA1c is 46 mmol/mol, BP 124/76 mmHg and urine albumin:creatinine ratio 1.2 mg/mmol (<3).\nWhich is the most appropriate advice before she stops contraception?",
+  "opts": [
+   {
+    "t": "Delay conception until HbA1c is below 38 mmol/mol",
+    "ok": false,
+    "why": "Her HbA1c already meets the usual target of below 48 mmol/mol."
+   },
+   {
+    "t": "Continue atorvastatin and replace ramipril with losartan",
+    "ok": false,
+    "why": "Statins and angiotensin receptor blockers are both avoided in pregnancy."
+   },
+   {
+    "t": "Stop ramipril and atorvastatin and start folic acid 5 mg daily",
+    "ok": true,
+    "why": "Both drugs should be stopped and diabetes warrants high-dose folic acid."
+   },
+   {
+    "t": "Stop metformin and continue ramipril with folic acid 400 micrograms",
+    "ok": false,
+    "why": "Metformin may continue; ramipril should not and the folate dose is too low."
+   },
+   {
+    "t": "Continue all drugs until the pregnancy test is positive",
+    "ok": false,
+    "why": "Fetal exposure should be prevented by changing drugs before conception."
+   }
+  ],
+  "flip": "Pre-conception diabetes care: folic acid 5 mg, stop ACE inhibitor and statin, aim HbA1c <48 mmol/mol.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetes in Pregnancy",
+  "stem": "A 33-year-old woman had gestational diabetes treated with metformin. She delivered a healthy baby, and metformin was stopped after birth. Capillary glucose values on the ward are normal.\nWhich is the most appropriate follow-up test?",
+  "opts": [
+   {
+    "t": "Glutamic acid decarboxylase antibodies at 1 year",
+    "ok": false,
+    "why": "Antibody testing is not routine follow-up without features of type 1 diabetes."
+   },
+   {
+    "t": "HbA1c at 2 weeks after birth",
+    "ok": false,
+    "why": "HbA1c is unreliable so soon after pregnancy and delivery."
+   },
+   {
+    "t": "Fasting plasma glucose at 6 to 13 weeks after birth",
+    "ok": true,
+    "why": "This screens for persisting diabetes; HbA1c is then checked annually."
+   },
+   {
+    "t": "Oral glucose tolerance test before discharge",
+    "ok": false,
+    "why": "An OGTT is not routinely recommended and this is too early."
+   },
+   {
+    "t": "Random glucose only if symptoms develop",
+    "ok": false,
+    "why": "She has a high risk of type 2 diabetes and needs active screening."
+   }
+  ],
+  "flip": "After gestational diabetes: fasting glucose at 6-13 weeks, then annual HbA1c.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Autonomic Neuropathy",
+  "stem": "A 52-year-old man with type 1 diabetes for 35 years reports reduced exercise tolerance and dizziness on standing. His resting pulse is 104/min and varies very little with deep breathing. Haemoglobin and thyroid function are normal.\nWhich is the most likely explanation for the resting heart rate?",
+  "opts": [
+   {
+    "t": "Adrenal medullary catecholamine excess",
+    "ok": false,
+    "why": "Nothing suggests phaeochromocytoma."
+   },
+   {
+    "t": "Loss of sympathetic innervation of the heart alone",
+    "ok": false,
+    "why": "Isolated sympathetic loss would tend to slow the heart."
+   },
+   {
+    "t": "Loss of vagal parasympathetic innervation of the heart",
+    "ok": true,
+    "why": "The longest autonomic fibres, in the vagus, are affected early, leaving sympathetic tone unopposed."
+   },
+   {
+    "t": "Primary disease of the sinoatrial node",
+    "ok": false,
+    "why": "This more often causes bradycardia or pauses and is not linked to fixed tachycardia here."
+   },
+   {
+    "t": "Increased sensitivity of carotid baroreceptors",
+    "ok": false,
+    "why": "Baroreflex function is impaired, not heightened."
+   }
+  ],
+  "flip": "Cardiac autonomic neuropathy: early vagal loss gives resting tachycardia and poor heart rate variability.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Excessive Hair Growth",
+  "stem": "A 21-year-old woman of Ashkenazi Jewish descent has hirsutism and acne since her mid-teens and irregular periods. Testosterone is mildly raised; prolactin and thyroid function are normal. Non-classic congenital adrenal hyperplasia is suspected.\nWhich is the most appropriate screening test?",
+  "opts": [
+   {
+    "t": "Overnight dexamethasone suppression test",
+    "ok": false,
+    "why": "This screens for Cushing syndrome."
+   },
+   {
+    "t": "Serum anti-Müllerian hormone",
+    "ok": false,
+    "why": "It may be raised in polycystic ovaries but does not detect adrenal enzyme deficiency."
+   },
+   {
+    "t": "Midnight salivary cortisol",
+    "ok": false,
+    "why": "This also tests for cortisol excess, not an enzyme block."
+   },
+   {
+    "t": "Plasma free metanephrines",
+    "ok": false,
+    "why": "These test for phaeochromocytoma."
+   },
+   {
+    "t": "Early-morning follicular-phase 17-hydroxyprogesterone",
+    "ok": true,
+    "why": "21-hydroxylase deficiency causes this precursor to accumulate; a Synacthen test confirms borderline results."
+   }
+  ],
+  "flip": "Screen for non-classic CAH with a morning follicular 17-hydroxyprogesterone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Amenorrhoea",
+  "stem": "A 17-year-old girl has never menstruated. Her height is below the 0.4th centile and she has little breast development. FSH is 82 IU/L and karyotype is 45,X.\nWhich investigation is most important to arrange because of a potentially life-threatening association?",
+  "opts": [
+   {
+    "t": "Echocardiography",
+    "ok": true,
+    "why": "Turner syndrome carries risk of bicuspid aortic valve, coarctation and aortic dissection."
+   },
+   {
+    "t": "MRI of the pituitary",
+    "ok": false,
+    "why": "The high FSH shows primary ovarian failure, not pituitary disease."
+   },
+   {
+    "t": "Liver biopsy",
+    "ok": false,
+    "why": "Mild liver enzyme rises occur but biopsy is not routinely needed."
+   },
+   {
+    "t": "Thyroid ultrasound",
+    "ok": false,
+    "why": "Autoimmune hypothyroidism is common but is screened with blood tests and is rarely dangerous."
+   },
+   {
+    "t": "Colonoscopy",
+    "ok": false,
+    "why": "Turner syndrome is not a polyposis or colorectal cancer syndrome."
+   }
+  ],
+  "flip": "Turner syndrome: image the heart and aorta at diagnosis and repeatedly, especially before pregnancy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Paraneoplastic Conditions",
+  "stem": "A 70-year-old woman with metastatic breast cancer is confused and thirsty. Adjusted calcium is 3.6 mmol/L (2.2-2.6), creatinine 156 µmol/L (45-90) and PTH is undetectable. She is clinically dehydrated.\nWhat is the most appropriate first step in management?",
+  "opts": [
+   {
+    "t": "Oral cinacalcet",
+    "ok": false,
+    "why": "Cinacalcet targets PTH-driven hypercalcaemia, and her PTH is suppressed."
+   },
+   {
+    "t": "Intravenous furosemide",
+    "ok": false,
+    "why": "A loop diuretic worsens volume depletion."
+   },
+   {
+    "t": "Intravenous zoledronic acid before any fluid",
+    "ok": false,
+    "why": "It is given after rehydration to limit kidney injury and takes days to act."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Steroids help vitamin D-mediated or myeloma-related hypercalcaemia, not as first step here."
+   },
+   {
+    "t": "Intravenous 0.9% sodium chloride",
+    "ok": true,
+    "why": "Rehydration restores renal calcium excretion and precedes an intravenous bisphosphonate."
+   }
+  ],
+  "flip": "Severe hypercalcaemia: rehydrate with saline first, then give an IV bisphosphonate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Paraneoplastic Conditions",
+  "stem": "A 64-year-old man with small cell lung cancer has a generalised seizure and remains drowsy. He is euvolaemic. Sodium 108 mmol/L (135-145), serum osmolality 230 mOsm/kg, urine osmolality 520 mOsm/kg and urine sodium 62 mmol/L.\nWhich is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "Oral tolvaptan",
+    "ok": false,
+    "why": "It is not used for emergency treatment and risks uncontrolled correction."
+   },
+   {
+    "t": "Fluid restriction to 750 mL daily",
+    "ok": false,
+    "why": "This suits stable SIADH but is far too slow after a seizure."
+   },
+   {
+    "t": "Intravenous 0.9% sodium chloride over 12 hours",
+    "ok": false,
+    "why": "In SIADH isotonic saline can lower sodium further when urine is very concentrated."
+   },
+   {
+    "t": "Oral demeclocycline",
+    "ok": false,
+    "why": "Its effect takes days."
+   },
+   {
+    "t": "Intravenous bolus of 3% sodium chloride",
+    "ok": true,
+    "why": "Severe symptomatic hyponatraemia needs prompt partial correction with close sodium monitoring."
+   }
+  ],
+  "flip": "Seizure or coma with hyponatraemia: hypertonic saline first, limit the 24-hour rise to about 10 mmol/L.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Acromegaly",
+  "stem": "A 45-year-old man with acromegaly has persistent disease after surgery, radiotherapy and a somatostatin analogue. Pegvisomant is started.\nWhich test is most appropriate for monitoring the biochemical response?",
+  "opts": [
+   {
+    "t": "Serum growth hormone-releasing hormone",
+    "ok": false,
+    "why": "This is only relevant to rare ectopic GHRH secretion."
+   },
+   {
+    "t": "Serum insulin-like growth factor 1",
+    "ok": true,
+    "why": "Pegvisomant blocks the GH receptor, lowering IGF-1, which reflects activity."
+   },
+   {
+    "t": "Serum prolactin",
+    "ok": false,
+    "why": "Prolactin does not measure GH action."
+   },
+   {
+    "t": "Random serum growth hormone",
+    "ok": false,
+    "why": "GH rises on pegvisomant and the drug can interfere with assays."
+   },
+   {
+    "t": "Growth hormone during an oral glucose tolerance test",
+    "ok": false,
+    "why": "GH levels cannot be used to judge response to a receptor antagonist."
+   }
+  ],
+  "flip": "Pegvisomant is a GH receptor antagonist: monitor IGF-1, not GH, plus liver tests and tumour size.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Neuroendocrine Tumours",
+  "stem": "A 59-year-old woman with a metastatic small-bowel neuroendocrine tumour and carcinoid syndrome is due to undergo hepatic artery embolisation.\nWhich measure is most important to prevent an acute crisis during the procedure?",
+  "opts": [
+   {
+    "t": "Intravenous octreotide infusion before and during the procedure",
+    "ok": true,
+    "why": "It suppresses the release of vasoactive mediators that cause flushing, hypotension and bronchospasm."
+   },
+   {
+    "t": "Oral loperamide the night before",
+    "ok": false,
+    "why": "This only treats diarrhoea."
+   },
+   {
+    "t": "Oral phenoxybenzamine for 2 weeks",
+    "ok": false,
+    "why": "Alpha blockade is preparation for phaeochromocytoma."
+   },
+   {
+    "t": "Intravenous insulin and glucose infusion",
+    "ok": false,
+    "why": "Hypoglycaemia is not the main risk with this tumour."
+   },
+   {
+    "t": "Intravenous adrenaline infusion during the procedure",
+    "ok": false,
+    "why": "Catecholamines can provoke further mediator release."
+   }
+  ],
+  "flip": "Cover procedures in carcinoid syndrome with IV octreotide to prevent carcinoid crisis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperprolactinaemia and Prolactinoma",
+  "stem": "A 30-year-old woman with a 6 mm prolactinoma has regular cycles on cabergoline and now has a positive pregnancy test. She has no headache and her visual fields are normal.\nWhich is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Arrange MRI with gadolinium each trimester",
+    "ok": false,
+    "why": "Imaging is only needed for symptoms, and gadolinium is avoided."
+   },
+   {
+    "t": "Stop cabergoline and review symptoms during pregnancy",
+    "ok": true,
+    "why": "Microprolactinomas rarely enlarge significantly in pregnancy."
+   },
+   {
+    "t": "Arrange trans-sphenoidal surgery in the second trimester",
+    "ok": false,
+    "why": "Surgery is reserved for rare complications unresponsive to drugs."
+   },
+   {
+    "t": "Continue cabergoline and measure prolactin monthly",
+    "ok": false,
+    "why": "Routine continuation is unnecessary and prolactin rises physiologically in pregnancy."
+   },
+   {
+    "t": "Offer pituitary radiotherapy after delivery",
+    "ok": false,
+    "why": "Radiotherapy is not used for a responsive microadenoma."
+   }
+  ],
+  "flip": "Microprolactinoma in pregnancy: stop the dopamine agonist and monitor clinically, not with prolactin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypopituitarism and Growth Hormone Deficiency in Adults",
+  "stem": "Two days after trans-sphenoidal surgery, a 48-year-old man passes 400 mL of urine an hour and is very thirsty. Sodium 149 mmol/L (135-145), glucose 5.6 mmol/L, urine osmolality 110 mOsm/kg.\nWhich is the most appropriate treatment, alongside fluid replacement?",
+  "opts": [
+   {
+    "t": "Fludrocortisone",
+    "ok": false,
+    "why": "Mineralocorticoid does not restore water reabsorption."
+   },
+   {
+    "t": "Desmopressin",
+    "ok": true,
+    "why": "This is arginine vasopressin deficiency (cranial diabetes insipidus) after pituitary surgery."
+   },
+   {
+    "t": "Bendroflumethiazide",
+    "ok": false,
+    "why": "Thiazides are used in nephrogenic diabetes insipidus."
+   },
+   {
+    "t": "Tolvaptan",
+    "ok": false,
+    "why": "A vasopressin antagonist would worsen water loss."
+   },
+   {
+    "t": "Demeclocycline",
+    "ok": false,
+    "why": "It induces nephrogenic diabetes insipidus."
+   }
+  ],
+  "flip": "Polyuria with dilute urine and high sodium after pituitary surgery: give desmopressin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Renin–Angiotensin–Aldosterone System",
+  "stem": "A 72-year-old man with widespread atherosclerosis starts ramipril. One week later creatinine has risen from 118 to 246 µmol/L and potassium is 5.6 mmol/L. Bilateral renal artery stenosis is suspected.\nWhich change most directly explains the fall in glomerular filtration rate?",
+  "opts": [
+   {
+    "t": "Dilatation of the efferent arteriole",
+    "ok": true,
+    "why": "Angiotensin II normally constricts this vessel to keep filtration pressure when perfusion is low."
+   },
+   {
+    "t": "Increased glomerular capillary oncotic pressure from proteinuria",
+    "ok": false,
+    "why": "This is not the mechanism of ACE inhibitor kidney injury."
+   },
+   {
+    "t": "Constriction of the afferent arteriole",
+    "ok": false,
+    "why": "ACE inhibitors do not directly constrict the afferent arteriole."
+   },
+   {
+    "t": "Constriction of the efferent arteriole",
+    "ok": false,
+    "why": "This is the angiotensin II effect that is lost."
+   },
+   {
+    "t": "Reduced proximal tubular hydrostatic pressure",
+    "ok": false,
+    "why": "This would tend to favour filtration."
+   }
+  ],
+  "flip": "With low renal perfusion, GFR depends on angiotensin II constricting the efferent arteriole.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Renin–Angiotensin–Aldosterone System",
+  "stem": "Regarding the renin-angiotensin-aldosterone system:",
+  "items": [
+   {
+    "t": "Beta-1 adrenergic stimulation increases renin release",
+    "ok": true,
+    "why": "Sympathetic input to juxtaglomerular cells stimulates renin."
+   },
+   {
+    "t": "Increased sodium delivery to the macula densa increases renin release",
+    "ok": false,
+    "why": "Reduced sodium chloride delivery stimulates renin."
+   },
+   {
+    "t": "Angiotensinogen is produced mainly by the liver",
+    "ok": true,
+    "why": "Renin cleaves this hepatic protein to angiotensin I."
+   },
+   {
+    "t": "Aldosterone is synthesised in the zona fasciculata",
+    "ok": false,
+    "why": "It is made in the zona glomerulosa."
+   },
+   {
+    "t": "ACE also breaks down bradykinin",
+    "ok": true,
+    "why": "This explains ACE inhibitor cough and angioedema."
+   }
+  ],
+  "flip": "Renin responds to low pressure, low distal sodium chloride and sympathetic drive.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Menopause and Hormone Replacement Therapy",
+  "stem": "Regarding hormone replacement therapy:",
+  "items": [
+   {
+    "t": "Oral oestrogen raises venous thromboembolism risk more than transdermal oestradiol",
+    "ok": true,
+    "why": "Transdermal delivery avoids first-pass hepatic effects on clotting factors."
+   },
+   {
+    "t": "Women with an intact uterus can safely take unopposed systemic oestrogen",
+    "ok": false,
+    "why": "A progestogen is needed to prevent endometrial hyperplasia and cancer."
+   },
+   {
+    "t": "Combined HRT increases breast cancer risk more than oestrogen-only HRT",
+    "ok": true,
+    "why": "The progestogen component adds risk."
+   },
+   {
+    "t": "Low-dose vaginal oestrogen requires added systemic progestogen",
+    "ok": false,
+    "why": "Systemic absorption is minimal."
+   },
+   {
+    "t": "HRT is usually advised until about age 51 in premature ovarian insufficiency",
+    "ok": true,
+    "why": "It protects bone and cardiovascular health, unless contraindicated."
+   }
+  ],
+  "flip": "Give progestogen with a uterus; prefer transdermal oestrogen when clot risk is raised.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Excessive Hair Growth",
+  "stem": "Regarding polycystic ovary syndrome:",
+  "items": [
+   {
+    "t": "Hyperinsulinaemia lowers hepatic sex hormone-binding globulin",
+    "ok": true,
+    "why": "This raises free testosterone."
+   },
+   {
+    "t": "Insulin reduces ovarian theca cell androgen production",
+    "ok": false,
+    "why": "Insulin acts with LH to increase it."
+   },
+   {
+    "t": "A polycystic ovary appearance on ultrasound is essential for diagnosis",
+    "ok": false,
+    "why": "Two of three Rotterdam features suffice after excluding other causes."
+   },
+   {
+    "t": "Long gaps between periods raise the risk of endometrial hyperplasia",
+    "ok": true,
+    "why": "Anovulation leaves oestrogen unopposed."
+   },
+   {
+    "t": "Letrozole is a first-line drug for ovulation induction",
+    "ok": true,
+    "why": "It gives higher live birth rates than clomifene."
+   }
+  ],
+  "flip": "PCOS links insulin resistance, androgen excess and anovulation; protect the endometrium.",
+  "check": false
+ }
+]

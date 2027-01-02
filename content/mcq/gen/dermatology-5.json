@@ -1,0 +1,665 @@
+[
+ {
+  "id": "mrcp1g-dermatology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Darier’s Disease",
+  "stem": "A 22-year-old man has greasy, crusted brown papules on his chest and scalp that worsen in summer. His nails show red and white longitudinal bands with V-shaped notches. His father is similarly affected.\nWhich is the underlying defect?",
+  "opts": [
+   {
+    "t": "Faulty nucleotide excision repair of DNA",
+    "ok": false,
+    "why": "This is xeroderma pigmentosum."
+   },
+   {
+    "t": "Deficiency of the filaggrin barrier protein",
+    "ok": false,
+    "why": "This underlies ichthyosis vulgaris and predisposes to eczema."
+   },
+   {
+    "t": "Defective type VII collagen anchoring fibrils",
+    "ok": false,
+    "why": "This causes dystrophic epidermolysis bullosa."
+   },
+   {
+    "t": "Impaired calcium pump in the endoplasmic reticulum",
+    "ok": true,
+    "why": "ATP2A2 variants disrupt SERCA2, impairing keratinocyte adhesion."
+   },
+   {
+    "t": "Antibodies against desmoglein adhesion proteins",
+    "ok": false,
+    "why": "This is pemphigus, an acquired autoimmune disease."
+   }
+  ],
+  "flip": "Darier disease: autosomal dominant ATP2A2, greasy seborrhoeic papules and V-notched nails.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Dermatitis Artefacta",
+  "stem": "A 27-year-old care worker has recurrent angular, sharply demarcated erosions on her left forearm. They appear fully formed, with normal surrounding skin, and she cannot describe how they began. Investigations are normal.\nWhat is the most appropriate approach?",
+  "opts": [
+   {
+    "t": "Repeated biopsies until a dermatosis is identified",
+    "ok": false,
+    "why": "Further invasive tests reinforce illness behaviour."
+   },
+   {
+    "t": "Discharge with advice that no disease is present",
+    "ok": false,
+    "why": "This abandons a patient at risk of further harm."
+   },
+   {
+    "t": "Supportive follow-up with wound care and psychological referral",
+    "ok": true,
+    "why": "A non-confrontational alliance allows underlying distress to be addressed."
+   },
+   {
+    "t": "Direct confrontation about self-infliction of the lesions",
+    "ok": false,
+    "why": "This usually leads to disengagement."
+   },
+   {
+    "t": "A course of high-dose oral prednisolone",
+    "ok": false,
+    "why": "There is no inflammatory dermatosis to treat."
+   }
+  ],
+  "flip": "Bizarre geometric lesions with a hollow history suggest dermatitis artefacta; avoid confrontation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Leishmaniasis",
+  "stem": "A 31-year-old soldier returning from the Middle East has a painless crusted ulcer with a raised edge on his forearm, enlarging over 2 months despite antibiotics.\nWhat would a biopsy from the ulcer edge most likely show?",
+  "opts": [
+   {
+    "t": "Multinucleate keratinocytes with inclusions",
+    "ok": false,
+    "why": "This indicates herpes virus infection."
+   },
+   {
+    "t": "Spirochaetes around blood vessels",
+    "ok": false,
+    "why": "This suggests syphilis."
+   },
+   {
+    "t": "Amastigotes within macrophages",
+    "ok": true,
+    "why": "Cutaneous leishmaniasis is spread by sandflies; the parasite multiplies inside macrophages."
+   },
+   {
+    "t": "Acid-fast bacilli within nerve fibres",
+    "ok": false,
+    "why": "This suggests leprosy."
+   },
+   {
+    "t": "Broad-based budding yeast forms",
+    "ok": false,
+    "why": "This suggests blastomycosis."
+   }
+  ],
+  "flip": "Non-healing ulcer after travel to a sandfly area: send biopsy for histology and PCR for Leishmania.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Melasma",
+  "stem": "A 34-year-old woman taking a combined oral contraceptive has symmetrical, irregular brown patches on her cheeks, forehead and upper lip that darken each summer. There is no scale or inflammation.\nWhich measure is most important as the foundation of treatment?",
+  "opts": [
+   {
+    "t": "Narrowband ultraviolet B phototherapy",
+    "ok": false,
+    "why": "Ultraviolet light would darken melasma."
+   },
+   {
+    "t": "Cryotherapy to each patch",
+    "ok": false,
+    "why": "This risks worsening dyspigmentation."
+   },
+   {
+    "t": "Potent topical corticosteroid alone",
+    "ok": false,
+    "why": "Long-term facial use causes atrophy and does not treat the trigger."
+   },
+   {
+    "t": "Daily broad-spectrum sun protection",
+    "ok": true,
+    "why": "Ultraviolet and visible light drive the pigmentation; without protection other treatments fail."
+   },
+   {
+    "t": "Oral antifungal therapy",
+    "ok": false,
+    "why": "This is not a fungal infection."
+   }
+  ],
+  "flip": "Melasma: photoprotection and remove hormonal triggers, then topical depigmenting agents.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Onycholysis",
+  "stem": "A 20-year-old woman on treatment for acne returns from a beach holiday with painful separation of several fingernails from the nail bed. Her toenails are normal.\nWhich medication is most likely responsible?",
+  "opts": [
+   {
+    "t": "Trimethoprim",
+    "ok": false,
+    "why": "This rarely causes photo-onycholysis."
+   },
+   {
+    "t": "Doxycycline",
+    "ok": true,
+    "why": "Tetracyclines cause photo-onycholysis."
+   },
+   {
+    "t": "Erythromycin",
+    "ok": false,
+    "why": "Photosensitivity is not a typical effect."
+   },
+   {
+    "t": "Benzoyl peroxide",
+    "ok": false,
+    "why": "This causes irritation and bleaching."
+   },
+   {
+    "t": "Azelaic acid",
+    "ok": false,
+    "why": "This causes mild local irritation only."
+   }
+  ],
+  "flip": "Tetracyclines, especially doxycycline, are phototoxic and can lift the nails.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Skin and Systemic Disease",
+  "stem": "A 52-year-old man who drinks heavily has fragile skin, blisters and milia on the backs of his hands and increased facial hair. Ferritin is 780 micrograms/L (30-400). Urine fluoresces pink under Wood's lamp.\nWhich enzyme has reduced activity?",
+  "opts": [
+   {
+    "t": "Coproporphyrinogen oxidase",
+    "ok": false,
+    "why": "This is hereditary coproporphyria, usually with acute attacks."
+   },
+   {
+    "t": "Ferrochelatase",
+    "ok": false,
+    "why": "This causes erythropoietic protoporphyria with immediate painful photosensitivity."
+   },
+   {
+    "t": "Aminolaevulinic acid synthase",
+    "ok": false,
+    "why": "This first enzyme is linked to sideroblastic anaemia."
+   },
+   {
+    "t": "Uroporphyrinogen decarboxylase",
+    "ok": true,
+    "why": "Deficiency causes porphyria cutanea tarda, triggered by iron, alcohol and hepatitis C."
+   },
+   {
+    "t": "Porphobilinogen deaminase",
+    "ok": false,
+    "why": "This is acute intermittent porphyria, which has no skin lesions."
+   }
+  ],
+  "flip": "Porphyria cutanea tarda: treat with venesection or low-dose hydroxychloroquine and remove triggers.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Skin Infections",
+  "stem": "A 3-year-old boy has fever, tender widespread erythema and superficial peeling that is worst in the flexures. Gentle rubbing shears the skin. His mouth and eyes are spared.\nWhich mechanism explains the skin splitting?",
+  "opts": [
+   {
+    "t": "Direct bacterial invasion of the dermis",
+    "ok": false,
+    "why": "The blisters are usually sterile and toxin mediated."
+   },
+   {
+    "t": "Autoantibodies against hemidesmosomes",
+    "ok": false,
+    "why": "This is pemphigoid, with deep tense blisters."
+   },
+   {
+    "t": "Cytotoxic T cell killing of keratinocytes",
+    "ok": false,
+    "why": "This is Stevens-Johnson syndrome or TEN, with mucosal disease."
+   },
+   {
+    "t": "Bacterial toxin cleaving desmoglein 3",
+    "ok": false,
+    "why": "This would affect mucosa, which is spared."
+   },
+   {
+    "t": "Bacterial toxin cleaving desmoglein 1",
+    "ok": true,
+    "why": "Staphylococcal exfoliative toxins split the superficial epidermis; mucosa is protected by desmoglein 3."
+   }
+  ],
+  "flip": "Staphylococcal scalded skin: superficial split, mucosa spared; treat with anti-staphylococcal antibiotics.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Skin Infections",
+  "stem": "A 64-year-old man with diabetes has a red thigh with pain far out of proportion to the signs. Over 4 hours the skin becomes dusky with bullae. Temperature 39.1 C, BP 88/54 mmHg, CRP 340 mg/L (<5).\nAfter resuscitation and broad-spectrum antibiotics, what is the most important next step?",
+  "opts": [
+   {
+    "t": "Immediate surgical debridement",
+    "ok": true,
+    "why": "Necrotising fasciitis needs source control; delay increases mortality."
+   },
+   {
+    "t": "Magnetic resonance imaging of the thigh",
+    "ok": false,
+    "why": "Imaging must not delay theatre."
+   },
+   {
+    "t": "Intravenous immunoglobulin alone",
+    "ok": false,
+    "why": "This is at most an adjunct in streptococcal toxic shock."
+   },
+   {
+    "t": "Skin surface swabs and await culture",
+    "ok": false,
+    "why": "Results come too late and may miss deep organisms."
+   },
+   {
+    "t": "Review of the marked margin at 24 hours",
+    "ok": false,
+    "why": "Progression over hours makes waiting dangerous."
+   }
+  ],
+  "flip": "Pain out of proportion plus sepsis: treat as necrotising fasciitis and operate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Malignant and Pre-malignant Skin Lesions",
+  "stem": "A 76-year-old bald man has many rough, scaly, pink macules across a sun-damaged scalp. None is indurated, tender or rapidly growing.\nWhich is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Mohs micrographic surgery",
+    "ok": false,
+    "why": "This is used for high-risk invasive tumours."
+   },
+   {
+    "t": "Oral terbinafine for 6 weeks",
+    "ok": false,
+    "why": "This is not a fungal infection."
+   },
+   {
+    "t": "Wide local excision of the scalp",
+    "ok": false,
+    "why": "This is disproportionate for premalignant disease."
+   },
+   {
+    "t": "Topical clobetasol for 12 weeks",
+    "ok": false,
+    "why": "Corticosteroids do not clear dysplastic keratinocytes."
+   },
+   {
+    "t": "Topical fluorouracil to the affected field",
+    "ok": true,
+    "why": "Multiple actinic keratoses suit field therapy that treats visible and subclinical lesions."
+   }
+  ],
+  "flip": "Multiple actinic keratoses: field treatment; biopsy any indurated or fast-growing lesion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Drug-Induced Rashes",
+  "stem": "A 42-year-old man has a single round dusky-red patch on his penis that has recurred at exactly the same site three times, leaving brown pigmentation. Each episode followed treatment for a chest or urinary infection.\nWhich is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Fixed drug eruption",
+    "ok": true,
+    "why": "Resident memory T cells cause recurrence at the same site on re-exposure."
+   },
+   {
+    "t": "Lichen sclerosus",
+    "ok": false,
+    "why": "This causes persistent white atrophic plaques."
+   },
+   {
+    "t": "Recurrent erythema multiforme",
+    "ok": false,
+    "why": "This gives multiple acral target lesions."
+   },
+   {
+    "t": "Genital herpes simplex",
+    "ok": false,
+    "why": "This produces grouped vesicles and painful ulcers."
+   },
+   {
+    "t": "Circinate balanitis",
+    "ok": false,
+    "why": "This is linked to reactive arthritis and is not drug-timed."
+   }
+  ],
+  "flip": "Same-site recurrence with residual pigmentation: fixed drug eruption; identify and avoid the drug.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Herpes Zoster",
+  "stem": "A 63-year-old woman has severe right ear pain, vesicles in the external auditory canal and a complete right-sided lower motor neurone facial weakness.\nIn which ganglion has the virus reactivated?",
+  "opts": [
+   {
+    "t": "Ciliary ganglion",
+    "ok": false,
+    "why": "This is parasympathetic supply to the eye."
+   },
+   {
+    "t": "Geniculate ganglion",
+    "ok": true,
+    "why": "Varicella zoster reactivation here causes Ramsay Hunt syndrome."
+   },
+   {
+    "t": "Otic ganglion",
+    "ok": false,
+    "why": "This is parasympathetic supply to the parotid."
+   },
+   {
+    "t": "Trigeminal ganglion",
+    "ok": false,
+    "why": "This causes zoster in a trigeminal division."
+   },
+   {
+    "t": "Superior cervical ganglion",
+    "ok": false,
+    "why": "This is sympathetic and not a site of latency causing this picture."
+   }
+  ],
+  "flip": "Ear vesicles plus facial palsy: Ramsay Hunt syndrome; give antivirals and corticosteroid with eye care.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Syphilis",
+  "stem": "A 29-year-old man with secondary syphilis is given intramuscular benzathine benzylpenicillin 2.4 million units. Six hours later he has fever, rigors, headache and a more prominent rash. BP is 118/72 mmHg with no wheeze.\nWhat is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Antipyretics, fluids and reassurance",
+    "ok": true,
+    "why": "The Jarisch-Herxheimer reaction is cytokine release from dying treponemes and is self-limiting."
+   },
+   {
+    "t": "Switch to oral doxycycline",
+    "ok": false,
+    "why": "This is not penicillin allergy."
+   },
+   {
+    "t": "High-dose intravenous methylprednisolone",
+    "ok": false,
+    "why": "Not needed for an uncomplicated reaction."
+   },
+   {
+    "t": "Intravenous broad-spectrum antibiotics",
+    "ok": false,
+    "why": "This is not new sepsis."
+   },
+   {
+    "t": "Intramuscular adrenaline",
+    "ok": false,
+    "why": "There is no hypotension, airway compromise or bronchospasm."
+   }
+  ],
+  "flip": "Fever within hours of treating early syphilis is usually Jarisch-Herxheimer, not allergy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Erythroderma",
+  "stem": "A 69-year-old man with ischaemic heart disease has redness and scaling over 95% of his skin for 2 weeks. He is breathless with warm peripheries, pulse 118/min, BP 104/56 mmHg and bibasal crackles.\nWhich mechanism best explains his breathlessness?",
+  "opts": [
+   {
+    "t": "Low-output failure from toxic cardiomyopathy",
+    "ok": false,
+    "why": "Warm peripheries argue against a low-output state."
+   },
+   {
+    "t": "Restrictive lung disease from skin tightening",
+    "ok": false,
+    "why": "Scaling erythema does not splint the chest."
+   },
+   {
+    "t": "Pulmonary oedema from high oncotic pressure",
+    "ok": false,
+    "why": "Protein loss lowers oncotic pressure."
+   },
+   {
+    "t": "Bronchospasm from systemic histamine release",
+    "ok": false,
+    "why": "There is no wheeze."
+   },
+   {
+    "t": "High-output cardiac failure from cutaneous vasodilatation",
+    "ok": true,
+    "why": "Massively increased skin blood flow raises cardiac work, especially with existing heart disease."
+   }
+  ],
+  "flip": "Erythroderma is skin failure: watch temperature, fluid, protein, infection and high-output failure.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Psoriasis",
+  "stem": "A 55-year-old man with extensive plaque psoriasis has been applying calcipotriol ointment well above the recommended weekly amount. He now has thirst and constipation; adjusted calcium is 2.85 mmol/L (2.2-2.6).\nWhat is the intended therapeutic action of this drug on psoriatic skin?",
+  "opts": [
+   {
+    "t": "Binds retinoic acid receptors to reduce scale",
+    "ok": false,
+    "why": "This is a retinoid such as tazarotene."
+   },
+   {
+    "t": "Inhibits dihydrofolate reductase in dividing cells",
+    "ok": false,
+    "why": "This is methotrexate."
+   },
+   {
+    "t": "Inhibits calcineurin to block T cell activation",
+    "ok": false,
+    "why": "This is tacrolimus."
+   },
+   {
+    "t": "Cross-links DNA after activation by light",
+    "ok": false,
+    "why": "This is psoralen with UVA."
+   },
+   {
+    "t": "Slows keratinocyte proliferation and promotes differentiation",
+    "ok": true,
+    "why": "It acts on vitamin D receptors; excessive use can cause hypercalcaemia."
+   }
+  ],
+  "flip": "Calcipotriol is a vitamin D analogue; respect the weekly maximum to avoid hypercalcaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Atopic Dermatitis and Eczema",
+  "stem": "Regarding the treatment of atopic eczema:",
+  "items": [
+   {
+    "t": "Emollients should be continued when the skin is clear.",
+    "ok": true,
+    "why": "They maintain barrier function and reduce flares."
+   },
+   {
+    "t": "Fabric soaked with paraffin-free emollient carries no fire risk.",
+    "ok": false,
+    "why": "Residue of paraffin-free products also increases flammability."
+   },
+   {
+    "t": "Topical tacrolimus characteristically causes skin atrophy.",
+    "ok": false,
+    "why": "It does not cause atrophy; burning on application is common."
+   },
+   {
+    "t": "Intermittent twice-weekly topical corticosteroid can reduce relapse at frequently affected sites.",
+    "ok": true,
+    "why": "This is recognised proactive therapy."
+   },
+   {
+    "t": "Sedating antihistamines are a substitute for topical anti-inflammatory treatment.",
+    "ok": false,
+    "why": "They may aid sleep briefly but do not control inflammation."
+   }
+  ],
+  "flip": "Emollients plus adequately potent topical anti-inflammatories are the core of eczema care.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Skin Infections",
+  "stem": "Regarding cellulitis and erysipelas:",
+  "items": [
+   {
+    "t": "Erysipelas typically has a raised, well-demarcated edge.",
+    "ok": true,
+    "why": "It involves the upper dermis and superficial lymphatics."
+   },
+   {
+    "t": "Streptococcus pyogenes is the usual cause of erysipelas.",
+    "ok": true,
+    "why": "Group A streptococcus predominates."
+   },
+   {
+    "t": "Blood cultures are positive in most uncomplicated cellulitis.",
+    "ok": false,
+    "why": "Yield is low, under 10%."
+   },
+   {
+    "t": "Toe web fungal infection is a recognised portal of entry for lower limb cellulitis.",
+    "ok": true,
+    "why": "Treating it reduces recurrence."
+   },
+   {
+    "t": "Symmetrical redness of both lower legs usually indicates bilateral cellulitis.",
+    "ok": false,
+    "why": "This more often reflects venous eczema or oedema."
+   }
+  ],
+  "flip": "Bilateral red legs are rarely cellulitis; look for the portal of entry in unilateral disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Squamous Cell Carcinoma",
+  "stem": "Regarding cutaneous squamous cell carcinoma:",
+  "items": [
+   {
+    "t": "Bowen disease is squamous cell carcinoma in situ.",
+    "ok": true,
+    "why": "Atypia spans the epidermis without dermal invasion."
+   },
+   {
+    "t": "A tumour arising in a chronic ulcer carries a relatively high risk of spread.",
+    "ok": true,
+    "why": "Marjolin ulcers behave aggressively."
+   },
+   {
+    "t": "Tumours of the lip or ear are lower risk than those on the trunk.",
+    "ok": false,
+    "why": "Lip and ear are high-risk sites."
+   },
+   {
+    "t": "Immunosuppression increases the risk of metastasis.",
+    "ok": true,
+    "why": "Transplant recipients have more aggressive tumours."
+   },
+   {
+    "t": "Perineural invasion on histology is a favourable feature.",
+    "ok": false,
+    "why": "It predicts recurrence and metastasis."
+   }
+  ],
+  "flip": "High-risk SCC: lip or ear, large or deep, perineural invasion, immunosuppression, scar or ulcer origin.",
+  "check": false
+ }
+]

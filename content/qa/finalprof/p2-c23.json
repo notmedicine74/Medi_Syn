@@ -13,7 +13,7 @@
       "What is stroke?",
       "Classify stroke."
      ],
-     "a": "<p>Stroke: In 1970s the WHO defined stroke as — Neurological deficit due to non-traumatic vascular cause, lasting more than 24 hours or is interrupted by death within 24 hours and evidenced by radiology (CT scan or MRI).</p>\n<ul><li><b>Pathological classification of stroke:</b></li><li><b>Ischaemic stroke:</b> Due to occlusion of cerebral artery. It causes infarction of the brain substance.</li><li><b>Haemorrhagic stroke:</b> Due to rupture of vessels of brain.</li><li><b>Intra-cerebral haemorrhage:</b> Haemorrhage within the brain substance.</li><li><b>Subarachnoid haemorrhage:</b> Haemorrhage in the subarachnoid space.</li><li><b>Cerebellar haemorrhage:</b> Haemorrhage in the cerebellum.</li></ul>",
+     "a": "<p>Stroke: In 1970s the WHO defined stroke as — Neurological deficit due to non-traumatic vascular cause, lasting more than 24 hours or is interrupted by death within 24 hours and evidenced by radiology (CT scan or MRI).</p>\n<p><b>Pathological classification of stroke:</b></p><ul><li><b>Ischaemic stroke:</b> Due to occlusion of cerebral artery. It causes infarction of the brain substance.</li><li><b>Haemorrhagic stroke:</b> Due to rupture of vessels of brain.<ul><li><b>Intra-cerebral haemorrhage:</b> Haemorrhage within the brain substance.</li><li><b>Subarachnoid haemorrhage:</b> Haemorrhage in the subarachnoid space.</li><li><b>Cerebellar haemorrhage:</b> Haemorrhage in the cerebellum.</li></ul></li></ul>",
      "tags": [
       "DU",
       "12Ju"
@@ -27,7 +27,7 @@
      "q": [
       "How will you differentiate ischaemic stroke from haemorrhagic stroke?"
      ],
-     "a": "<p>Differences between ischemic stroke &amp; haemorrhagic stroke:</p>\n<p>Traits Ischemic stroke Haemorrhagic stroke</p>\n<ul><li>Pathophysiology Occlusion of cerebral vessels by atherosclerotic plaque or a thrombus or embolus. Rupture of cerebral vessels due to any cause (may be due to microaneurysm by atherosclerosis).</li><li>Situation of onset of symptoms Usually in resting condition of patients. Usually during excitement, emotion, exertion <i>etc.</i></li><li>Headache, convulsion &amp; coma Less common. More common.</li><li>Aggressiveness Small infarct is less aggressive. Usually more aggressive.</li><li>CT scan within 6 hours May not be diagnosed by early CT scan. Can be diagnosed by early CT scan.</li><li>Anticoagulant therapy (including aspirin) Indicated. Contraindicated.</li></ul>",
+     "a": "<p>Differences between ischemic stroke &amp; haemorrhagic stroke:</p>\n<table><thead><tr><th>Traits</th><th>Ischemic stroke</th><th>Haemorrhagic stroke</th></tr></thead><tbody><tr><td>Pathophysiology</td><td>Occlusion of cerebral vessels by atherosclerotic plaque or a thrombus or embolus.</td><td>Rupture of cerebral vessels due to any cause (may be due to microaneurysm by atherosclerosis).</td></tr><tr><td>Situation of onset of symptoms</td><td>Usually in resting condition of patients.</td><td>Usually during excitement, emotion, exertion <i>etc.</i></td></tr><tr><td>Headache, convulsion &amp; coma</td><td>Less common.</td><td>More common.</td></tr><tr><td>Aggressiveness</td><td>Small infarct is less aggressive.</td><td>Usually more aggressive.</td></tr><tr><td>CT scan within 6 hours</td><td>May not be diagnosed by early CT scan.</td><td>Can be diagnosed by early CT scan.</td></tr><tr><td>Antithrombotic therapy (including aspirin)</td><td>Indicated.</td><td>Contraindicated.</td></tr></tbody></table>",
      "tags": [
       "DU",
       "16Ju"
@@ -41,7 +41,7 @@
      "q": [
       "What are the causes of stroke?"
      ],
-     "a": "<p>Causes of stroke:</p>\n<ul><li><b>Causes of ischaemic stroke:</b><ul><li>Atherosclerosis.</li><li>Arteriolar sclerosis.</li><li>Embolism from heart valves.</li><li>Arteritis <i>e.g.</i> SLE, giant cell arteritis.</li><li>Hypercoagulable state.</li><li>Polycythaemia.</li></ul></li></ul>\n<p><b>Cause of stroke in old age:</b></p>\n<ul><li>Hypertension.</li><li>Diabetes mellitus.</li><li>IHD.</li><li>Atherosclerosis.<ul><li><b>Causes of haemorrhagic stroke:</b></li></ul></li><li>Complex small vessel disease with disruption of vessel wall; <i>e.g.</i> microaneurysm by atheroma.</li><li>Vascular anomaly <i>e.g.</i> aneurysm.</li><li>Arterio-venous malformations.</li><li>Impaired blood clotting.</li><li>Anticoagulant therapy.</li><li>Thrombolytic therapy.</li></ul>\n<p><b>Cause of stroke in young age:</b></p>\n<ul><li>Vulvular heart disease.</li><li>Rupture of Barry aneurism.</li><li>Arterio-venous malformation.</li><li>Vasculitis.</li><li>Amyloid angiopathy.</li><li>Substance misuse.</li></ul>",
+     "a": "<p>Causes of stroke:</p>\n<ul><li><b>Causes of ischaemic stroke:</b><ul><li>Atherosclerosis.</li><li>Arteriolar sclerosis.</li><li>Embolism from heart valves.</li><li>Arteritis <i>e.g.</i> SLE, giant cell arteritis.</li><li>Hypercoagulable state.</li><li>Polycythaemia.</li></ul></li></ul>\n<p><b>Cause of stroke in old age:</b></p>\n<ul><li>Hypertension.</li><li>Diabetes mellitus.</li><li>IHD.</li><li>Atherosclerosis.</li></ul><p><b>Causes of haemorrhagic stroke:</b></p><ul><li>Complex small vessel disease with disruption of vessel wall; <i>e.g.</i> microaneurysm by atheroma.</li><li>Vascular anomaly <i>e.g.</i> aneurysm.</li><li>Arterio-venous malformations.</li><li>Impaired blood clotting.</li><li>Anticoagulant therapy.</li><li>Thrombolytic therapy.</li></ul>\n<p><b>Cause of stroke in young age:</b></p>\n<ul><li>Valvular heart disease.</li><li>Rupture of Berry aneurysm.</li><li>Arterio-venous malformation.</li><li>Vasculitis.</li><li>Amyloid angiopathy.</li><li>Substance misuse.</li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -71,7 +71,7 @@
      "q": [
       "What clinical signs do you search to identify the anatomical site/sites of lesion in stroke?"
      ],
-     "a": "<p>Clinical signs to identify the anatomical site/sites of lesion stroke:</p>\n<ul><li><b>Total anterior circulation stroke (TACS):</b> Combination of: Hemiparesis, higher cerebral dysfunction (<i>e.g.</i> aphasia), hemi-sensory loss, homonymous hemianopia (damage to optic radiations).</li><li><b>Partial anterior circulation stroke (PACS):</b> Isolated motor loss (<i>e.g.</i> leg only, arm only, face), isolated higher cerebral dysfunction (<i>e.g.</i> aphasia, neglect), mixture of higher cerebral dysfunction and motor loss (<i>e.g.</i> aphasia with right hemiparesis).</li><li><b>Lacunar system (LACS):</b> Pure motor stroke – affects two limbs, pure sensory stroke, sensory-motor stroke, no higher cerebral dysfunction or hemianopia.</li><li><b>Posterior circulation stroke (POCS):</b> Homonymous hemianopia (damage to visual cortex), cerebellar syndrome, cranial nerve syndromes.</li></ul>",
+     "a": "<p>Clinical signs to identify the anatomical site/sites of lesion in stroke:</p>\n<ul><li><b>Total anterior circulation stroke (TACS):</b> Combination of: Hemiparesis, higher cerebral dysfunction (<i>e.g.</i> aphasia), hemi-sensory loss, homonymous hemianopia (damage to optic radiations).</li><li><b>Partial anterior circulation stroke (PACS):</b> Isolated motor loss (<i>e.g.</i> leg only, arm only, face), isolated higher cerebral dysfunction (<i>e.g.</i> aphasia, neglect), mixture of higher cerebral dysfunction and motor loss (<i>e.g.</i> aphasia with right hemiparesis).</li><li><b>Lacunar syndrome (LACS):</b> Pure motor stroke – affects two limbs, pure sensory stroke, sensory-motor stroke, no higher cerebral dysfunction or hemianopia.</li><li><b>Posterior circulation stroke (POCS):</b> Homonymous hemianopia (damage to visual cortex), cerebellar syndrome, cranial nerve syndromes.</li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -104,7 +104,7 @@
       "What are the presentations of stroke? How will you manage a patient with ischaemic stroke?",
       "How will you manage a patient with ischaemic stroke with blood pressure 180/100 mmHg and reported to emergency department within 2 hours?"
      ],
-     "a": "<p>Management of stroke:</p>\n<p><b>History:</b></p>\n<ul><li>History of hypertension.</li><li>Smoking.</li><li>Diabetes mellitus.</li><li>Previous same type of attack.</li><li>Any cardiac disease.</li></ul>\n<p><b>Clinical assessment:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Weakness (usually hemiparesis or hemiplegia).</li><li>Facial deviation.</li><li>Difficulty in speech.</li><li>Visual deficit.</li><li>Ataxia.</li><li>Headache.</li><li>Seizure.</li><li>Coma (may be in haemorrhagic stroke, brainstem stroke).</li></ul>\n<p><b>General examination:</b></p>\n<ul><li>Blood pressure – May be high.</li><li>Pulse – May be irregular.</li><li>Skin and eye changes of diabetes mellitus.</li><li>Features of dyslipidaemia <i>e.g.</i> xanthelasma.</li></ul>\n<p><b>Examination of nervous system:</b></p>\n<ul><li><b>Level of consciousness:</b> By GCS scoring.</li><li><b>Jerks:</b> Exaggerated in contralateral side.</li><li><b>Plantar response:</b> Extensor in contralateral side.</li></ul>\n<p><b>Investigations of a patient of acute stroke:</b></p>\n<p><b>Routinely done investigations:</b></p>\n<ul><li>CT scan of brain.</li><li>ECG.</li><li>Blood sugar level.</li><li>Serum electrolytes.</li><li>Serum creatinine.</li><li>Plasma lipid profile.</li></ul>\n<p><b>In special situations:</b></p>\n<ul><li>Echocardiogram – To see any cardiac source of embolism.</li><li>Lumbar puncture – To see whether there is subarachnoid haemorrhage.</li><li>Duplex ultrasound of carotids – To see carotid stenosis.</li><li>Magnetic resonance angiography (MRA).</li><li>CT angiography (CTA).</li><li>Contrast angiography.</li><li>Full blood count, cholesterol, blood glucose, serum creatinine – To find out risk factors.</li><li>ESR, clotting or thrombophilia screen – To identify any unusual cause.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>General treatment:</b><ul><li><b>Maintenance of airway:</b> Clear airway. Oropharyngeal suction if necessary.</li><li><b>Maintenance of breathing:</b></li></ul></li></ul>\n<p>Extension of neck and lateral position.</p>\n<p>O2 inhalation.</p>\n<p>Mouth to mouth breathing, intubation or tracheostomy if necessary.</p>\n<ul><li><b>Maintenance of circulation:</b> Secure intravenous channel and start normal saline if appropriate. Cardiopulmonary resuscitation if necessary.</li><li>Maintain intake-output chart.</li><li><b>Care of the bladder:</b> Catheterization with sterile procedure.</li><li><b>Care of bowel:</b> Bed pan is used to soiling of cloth.</li><li><b>Care of the skin:</b> Change posture 2 hourly to avoid bed sore or decubitus ulcer.</li><li><b>Care of the eyes:</b> Antibiotic eye drop 4-6 hourly.</li><li><b>Care of the oral cavity:</b> Antifungal oral gel or oral drop 8 hourly.</li><li><b>Feeding:</b> Nasogastric feeding, 200 ml 2 hourly from 6:00 AM to 10:00 PM.</li><li><b>Control of infection:</b> By IV broad spectrum antibiotic.<ul><li><b>Specific medical treatment for ischaemic stroke:</b> Antiplatelet drugs <i>e.g.</i> aspirin, clopidogrel.</li><li><b>Specific treatment for haemorrhagic stroke:</b></li></ul></li><li><b>Intracerebral haemorrhage:</b> Suction of haematoma by bar hole operation, if indicated.</li><li><b>Subarachnoid haemorrhage:</b></li></ul>\n<p>Nimodipine 360 mg daily in divided doses for 21 days.</p>\n<p><b>If there is vascular aneurysm:</b> Platinum coiling or neurosurgical clipping.</p>\n<p>Viva</p>",
+     "a": "<p>Management of stroke:</p>\n<p><b>History:</b></p>\n<ul><li>History of hypertension.</li><li>Smoking.</li><li>Diabetes mellitus.</li><li>Previous same type of attack.</li><li>Any cardiac disease.</li></ul>\n<p><b>Clinical assessment:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Weakness (usually hemiparesis or hemiplegia).</li><li>Facial deviation.</li><li>Difficulty in speech.</li><li>Visual deficit.</li><li>Ataxia.</li><li>Headache.</li><li>Seizure.</li><li>Coma (may be in haemorrhagic stroke, brainstem stroke).</li></ul>\n<p><b>General examination:</b></p>\n<ul><li>Blood pressure – May be high.</li><li>Pulse – May be irregular.</li><li>Skin and eye changes of diabetes mellitus.</li><li>Features of dyslipidaemia <i>e.g.</i> xanthelasma.</li></ul>\n<p><b>Examination of nervous system:</b></p>\n<ul><li><b>Level of consciousness:</b> By GCS scoring.</li><li><b>Jerks:</b> Exaggerated in contralateral side.</li><li><b>Plantar response:</b> Extensor in contralateral side.</li></ul>\n<p><b>Investigations of a patient of acute stroke:</b></p>\n<p><b>Routinely done investigations:</b></p>\n<ul><li>CT scan of brain.</li><li>ECG.</li><li>Blood sugar level.</li><li>Serum electrolytes.</li><li>Serum creatinine.</li><li>Plasma lipid profile.</li></ul>\n<p><b>In special situations:</b></p>\n<ul><li>Echocardiogram – To see any cardiac source of embolism.</li><li>Lumbar puncture – To see whether there is subarachnoid haemorrhage.</li><li>Duplex ultrasound of carotids – To see carotid stenosis.</li><li>Magnetic resonance angiography (MRA).</li><li>CT angiography (CTA).</li><li>Contrast angiography.</li><li>Full blood count, cholesterol, blood glucose, serum creatinine – To find out risk factors.</li><li>ESR, clotting or thrombophilia screen – To identify any unusual cause.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>General treatment:</b><ul><li><b>Maintenance of airway:</b> Clear airway. Oropharyngeal suction if necessary.</li><li><b>Maintenance of breathing:</b><ul><li>Extension of neck and lateral position.</li><li>O2 inhalation.</li><li>Mouth to mouth breathing, intubation or tracheostomy if necessary.</li></ul></li><li><b>Maintenance of circulation:</b> Secure intravenous channel and start normal saline if appropriate. Cardiopulmonary resuscitation if necessary.</li><li>Maintain intake-output chart.</li><li><b>Care of the bladder:</b> Catheterization with sterile procedure.</li><li><b>Care of bowel:</b> Bed pan is used to avoid soiling of cloth.</li><li><b>Care of the skin:</b> Change posture 2 hourly to avoid bed sore or decubitus ulcer.</li><li><b>Care of the eyes:</b> Antibiotic eye drop 4-6 hourly.</li><li><b>Care of the oral cavity:</b> Antifungal oral gel or oral drop 8 hourly.</li><li><b>Feeding:</b> Nasogastric feeding, 200 ml 2 hourly from 6:00 AM to 10:00 PM.</li><li><b>Control of infection:</b> By IV broad spectrum antibiotic.</li></ul></li><li><b>Specific medical treatment for ischaemic stroke:</b> Antiplatelet drugs <i>e.g.</i> aspirin, clopidogrel.</li><li><b>Specific treatment for haemorrhagic stroke:</b><ul><li><b>Intracerebral haemorrhage:</b> Suction of haematoma by burr hole operation, if indicated.</li><li><b>Subarachnoid haemorrhage:</b><ul><li>Nimodipine 360 mg daily in divided doses for 21 days.</li><li><b>If there is vascular aneurysm:</b> Platinum coiling or neurosurgical clipping.</li></ul></li></ul></li></ul>",
      "tags": [
       "DU",
       "12Ju"
@@ -118,7 +118,7 @@
      "q": [
       "What are the CT-scan findings of ischaemic & haemorrhagic stroke?"
      ],
-     "a": "<p>In CT-scan of brain</p>\n<ul><li>&gt; Hyperdense (white) → haemorrhagic stroke.</li><li>&gt; Hypodense (black) → ischaemic / infarctive stroke.</li></ul>\n<p><b>Figure:</b> An intra-cerebral haemorrhage (bottom arrow) with surrounding edema (top arrow).</p>\n<p><b>Figure:</b> An infarct in the right parietal lobe.</p>",
+     "a": "<p>In CT-scan of brain</p>\n<ul><li>Hyperdense (white) → haemorrhagic stroke.</li><li>Hypodense (black) → ischaemic / infarctive stroke.</li></ul>\n<p><b>Figure:</b> An intra-cerebral haemorrhage (bottom arrow) with surrounding edema (top arrow).</p>\n<p><b>Figure:</b> An infarct in the right parietal lobe.</p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -155,7 +155,7 @@
       "Describe primary and secondary prevention of stroke.",
       "Outline the strategy for secondary prevention of stroke."
      ],
-     "a": "<p>Prevention of stroke A) Primary prevention of stroke:</p>\n<ul><li>Treatment of hypertension.</li><li><b>Modification of lifestyle:</b><ul><li>Cessation of smoking<ul><li>Moderate alcohol consumption</li><li>Regular aerobic exercise</li><li>Loss excess weight</li><li>Lower salt intake</li></ul></li></ul></li><li>Control of blood lipid – Reduction of LDL cholesterol by statins.</li><li>Anticoagulation in atrial fibrillation.<ul><li><b>Secondary prevention of stroke:</b></li></ul></li><li><b>Anti-platelet drugs:</b> In ischaemic stroke, aspirin 75 mg daily or clopidogrel 75 mg daily or their combination reduces the risk of recurrent stroke.</li><li><b>Statins:</b> Use of atorvastatin 20 mg daily reduces the risk of recurrent stroke.</li><li><b>Blood pressure lowering:</b> Reduces the risk of recurrent stroke.</li><li><b>Anticoagulants:</b> It is beneficial in infarctive stroke with atrial fibrillation.</li></ul>\n<p>Viva</p>",
+     "a": "<p>Prevention of stroke</p><p><b>Primary prevention of stroke:</b></p>\n<ul><li>Treatment of hypertension.</li><li><b>Modification of lifestyle:</b><ul><li>Cessation of smoking</li><li>Moderate alcohol consumption</li><li>Regular aerobic exercise</li><li>Loss of excess weight</li><li>Lower salt intake</li></ul></li><li>Control of blood lipid – Reduction of LDL cholesterol by statins.</li><li>Anticoagulation in atrial fibrillation.</li></ul><p><b>Secondary prevention of stroke:</b></p><ul><li><b>Anti-platelet drugs:</b> In ischaemic stroke, aspirin 75 mg daily or clopidogrel 75 mg daily or their combination reduces the risk of recurrent stroke.</li><li><b>Statins:</b> Use of atorvastatin 20 mg daily reduces the risk of recurrent stroke.</li><li><b>Blood pressure lowering:</b> Reduces the risk of recurrent stroke.</li><li><b>Anticoagulants:</b> It is beneficial in infarctive stroke with atrial fibrillation.</li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -166,7 +166,7 @@
      "q": [
       "What are the features of brainstem involvement?"
      ],
-     "a": "<p>Features of brainstem involvement:</p>\n<ul><li>Ataxia (loss of balance).</li><li>Vertigo.</li><li>Crossed hemiplegia.</li><li>Dysarthria (difficulty in articulation).</li><li>Dysphagia.</li><li>Dysphonia.</li><li>Diplopia.</li></ul>\n<p>Viva</p>",
+     "a": "<p>Features of brainstem involvement:</p>\n<ul><li>Ataxia (loss of balance).</li><li>Vertigo.</li><li>Crossed hemiplegia.</li><li>Dysarthria (difficulty in articulation).</li><li>Dysphagia.</li><li>Dysphonia.</li><li>Diplopia.</li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -177,7 +177,7 @@
      "q": [
       "What do you mean by crossed hemiplegia?"
      ],
-     "a": "<p>Crossed hemiplegia:</p>\n<p>It means LMN type of cranial nerve lesion in one side &amp; hemiparesis in the opposite side (Cause-Brainstem lesion).</p>\n<p>Viva</p>",
+     "a": "<p>Crossed hemiplegia:</p>\n<p>It means LMN type of cranial nerve lesion in one side &amp; hemiparesis in the opposite side (Cause-Brainstem lesion).</p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -202,7 +202,7 @@
       "Mention investigations for proper assessment along with reasons for selection.",
       "How would you manage him?"
      ],
-     "a": "<p>Most likely diagnosis: Hypertension with acute stroke with right sided hemiparesis. Investigation with reasons: <a data-see=\"p2-c23-0007\" href=\"#\">See the answer: How do you manage an acute ischaemic stroke?</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c23-0007\" href=\"#\">See the answer: How do you manage an acute ischaemic stroke?</a></p>",
+     "a": "<p>Most likely diagnosis: Hypertension with acute stroke with right sided hemiparesis.</p><p><b>Investigation with reasons:</b> <a data-see=\"p2-c23-0007\" href=\"#\">See the answer: How do you manage an acute ischaemic stroke?</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c23-0007\" href=\"#\">See the answer: How do you manage an acute ischaemic stroke?</a></p>",
      "tags": [
       "DU",
       "23M"
@@ -219,7 +219,7 @@
       "What important physical findings will you search for?",
       "Mention three pertinent investigations with interpretation."
      ],
-     "a": "<p>Diagnosis: Acute stroke with right sided hemiparesis with atrial fibrillation.</p>\n<p><b>Important physical findings:</b> <a data-see=\"p2-c23-0017\" href=\"#\">See the answer: A 30 year old lady presented with sudden weakness of right side of the body for…</a></p>\n<p><b>Investigations with interpretation:</b></p>\n<ul><li>ECG- absent P wave, R-R irregular.</li><li>Echocardiographypresence of mitral valular heart disease.</li><li><b>CT scan of brain:</b> Hypo or hyperdense area.</li></ul>",
+     "a": "<p>Diagnosis: Acute stroke with right sided hemiparesis with atrial fibrillation.</p>\n<p><b>Important physical findings:</b> <a data-see=\"p2-c23-0017\" href=\"#\">See the answer: A 30 year old lady presented with sudden weakness of right side of the body for…</a></p>\n<p><b>Investigations with interpretation:</b></p>\n<ul><li>ECG- absent P wave, R-R irregular.</li><li>Echocardiography- presence of mitral valvular heart disease.</li><li><b>CT scan of brain:</b> Hypo or hyperdense area.</li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -233,7 +233,7 @@
       "Mention the physical findings that you will get in this patient.",
       "How will you treat this patient?"
      ],
-     "a": "<p>My diagnosis: Acute stroke with right sided hemiparesis with atrial fibrillation. Physical findings: <a data-see=\"p2-c23-0016\" href=\"#\">See the answer: A 30 years old lady presented with sudden weakness of right side of the body. H…</a></p>\n<p><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
+     "a": "<p>My diagnosis: Acute stroke with right sided hemiparesis with atrial fibrillation.</p><p><b>Physical findings:</b> <a data-see=\"p2-c23-0016\" href=\"#\">See the answer: A 30 years old lady presented with sudden weakness of right side of the body. H…</a></p>\n<p><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -274,7 +274,7 @@
       "How will you clinically evaluate her?",
       "Enumerate the management of the patient?"
      ],
-     "a": "<p>Evaluation: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c23-0019\" href=\"#\">See the answer: A 65 year old hypertensive and diabetic lady admitted to your hospital with sud…</a>management with management of atrial fibrillation.</p>",
+     "a": "<p>Evaluation: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c23-0019\" href=\"#\">See the answer: A 65 year old hypertensive and diabetic lady admitted to your hospital with sud…</a> along with management of atrial fibrillation.</p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -331,7 +331,7 @@
       "What is your clinical diagnosis? Mention 2 important investigations.",
       "How will you manage him?"
      ],
-     "a": "<ul><li><b>Clinical diagnosis:</b> Stroke with left sided hemiparesis.</li></ul>\n<p>2 important investigations:</p>\n<ul><li>CT scan of brain.</li><li>Blood sugar level.</li><li><b>Management:</b> <a data-see=\"p2-c23-0023\" href=\"#\">See the answer: A 65 year-old male presented with sudden weakness of right upper and lower limb…</a></li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Stroke with left sided hemiparesis.</li></ul>\n<p>2 important investigations:</p>\n<ul><li>CT scan of brain.</li><li>Blood sugar level.</li></ul><ul><li><b>Management:</b> <a data-see=\"p2-c23-0023\" href=\"#\">See the answer: A 65 year-old male presented with sudden weakness of right upper and lower limb…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -355,12 +355,12 @@
      "id": "p2-c23-0026",
      "q": [
       "A 78 year old man presented with sudden development of weakness of right side of upper and lower limb for 2 hours. He has a history of hypertension for 20 years.",
-      "What are the others risk factors for development of his acute illness?",
+      "What are the other risk factors for development of his acute illness?",
       "How will you investigate to establish diagnosis?",
       "How will you investigate addressing risk factors?",
       "How will you treat the patient?"
      ],
-     "a": "<p>Other risk factors: <a data-see=\"p2-c23-0025\" href=\"#\">See the answer: A 60 years old man presented with sudden weakness of the left half of the body…</a></p>\n<p><b>Investigation for diagnosis:</b> <a data-see=\"p2-c23-0025\" href=\"#\">See the answer: A 60 years old man presented with sudden weakness of the left half of the body…</a>routine investigations.</p>\n<p><b>Investigation to address risk factor:</b> <a data-see=\"p2-c23-0031\" href=\"#\">See the answer: A 70 years male with past history of ischaemic heart disease presented with sud…</a>investigation for special situation. Treatment: <a data-see=\"p2-c23-0031\" href=\"#\">See the answer: A 70 years male with past history of ischaemic heart disease presented with sud…</a></p>",
+     "a": "<p>Other risk factors: <a data-see=\"p2-c23-0025\" href=\"#\">See the answer: A 60 years old man presented with sudden weakness of the left half of the body…</a></p>\n<p><b>Investigation for diagnosis:</b> <a data-see=\"p2-c23-0025\" href=\"#\">See the answer: A 60 years old man presented with sudden weakness of the left half of the body…</a> routine investigations.</p>\n<p><b>Investigation to address risk factor:</b> <a data-see=\"p2-c23-0031\" href=\"#\">See the answer: A 70 years male with past history of ischaemic heart disease presented with sud…</a> investigation for special situation.</p><p><b>Treatment:</b> <a data-see=\"p2-c23-0031\" href=\"#\">See the answer: A 70 years male with past history of ischaemic heart disease presented with sud…</a></p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -374,7 +374,7 @@
       "How will you treat the patient?",
       "What complications may arise in this patient?"
      ],
-     "a": "<p>Clinical diagnosis: Hypertension with acute stroke with right sided hemiparesis. Treatment: <a data-see=\"p2-c23-0026\" href=\"#\">See the answer: A 78 year old man presented with sudden development of weakness of right side o…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c23-0019\" href=\"#\">See the answer: A 65 year old hypertensive and diabetic lady admitted to your hospital with sud…</a></p>",
+     "a": "<p>Clinical diagnosis: Hypertension with acute stroke with right sided hemiparesis.</p><p><b>Treatment:</b> <a data-see=\"p2-c23-0026\" href=\"#\">See the answer: A 78 year old man presented with sudden development of weakness of right side o…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c23-0019\" href=\"#\">See the answer: A 65 year old hypertensive and diabetic lady admitted to your hospital with sud…</a></p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -386,9 +386,9 @@
       "A 65 years hypertensive and diabetic presented with sudden weakness of the right side of the body for 2 days and aphasia.",
       "What is your diagnosis?",
       "What are the physical findings you will get in this patient?",
-      "What are the risk factors that may responsible for this condition?"
+      "What are the risk factors that may be responsible for this condition?"
      ],
-     "a": "<p>Diagnosis: Hypertension and Diabetes with Acute stroke with right sided hemiparesis. Physical findings: <a data-see=\"p2-c23-0026\" href=\"#\">See the answer: A 78 year old man presented with sudden development of weakness of right side o…</a></p>\n<p><b>Risk factors:</b> <a data-see=\"p2-c23-0026\" href=\"#\">See the answer: A 78 year old man presented with sudden development of weakness of right side o…</a></p>",
+     "a": "<p>Diagnosis: Hypertension and Diabetes with Acute stroke with right sided hemiparesis.</p><p><b>Physical findings:</b> <a data-see=\"p2-c23-0026\" href=\"#\">See the answer: A 78 year old man presented with sudden development of weakness of right side o…</a></p>\n<p><b>Risk factors:</b> <a data-see=\"p2-c23-0026\" href=\"#\">See the answer: A 78 year old man presented with sudden development of weakness of right side o…</a></p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -442,10 +442,10 @@
      "q": [
       "A 75 years old male, hypertensive and diabetic presented with sudden weakness of the right side of the body and difficulty in speech for 2 days. His BP was 170/100 mmHg.",
       "What is your diagnosis?",
-      "What investigations will you advice for this patient?",
+      "What investigations will you advise for this patient?",
       "How will you manage this patient?"
      ],
-     "a": "<p>Diagnosis: Hypertension and Diabetes with Stroke with right sided hemiparesis. Investigations: <a data-see=\"p2-c23-0030\" href=\"#\">See the answer: A 68-year-old hypertensive shopkeeper presents with sudden development of right…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c23-0031\" href=\"#\">See the answer: A 70 years male with past history of ischaemic heart disease presented with sud…</a></p>",
+     "a": "<p>Diagnosis: Hypertension and Diabetes with Stroke with right sided hemiparesis.</p><p><b>Investigations:</b> <a data-see=\"p2-c23-0030\" href=\"#\">See the answer: A 68-year-old hypertensive shopkeeper presents with sudden development of right…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c23-0031\" href=\"#\">See the answer: A 70 years male with past history of ischaemic heart disease presented with sud…</a></p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -456,10 +456,10 @@
      "q": [
       "A 72 years hypertensive and diabetic patient admitted to your hospital with sudden onset of right sided weakness.",
       "Outline the possible diagnosis and management of this patient.",
-      "Write two investigations which will you help in diagnosis and management?",
+      "Write two investigations which will help you in diagnosis and management?",
       "What complications may develop in this patient?"
      ],
-     "a": "<p>Possible diagnosis: Hypertension and Diabetes with Stroke with right sided hemiparesis. Two investigations for diagnosis and management:</p>\n<ul><li>CT scan Brain</li><li><b>ECG Complications:</b> <a data-see=\"p2-c23-0030\" href=\"#\">See the answer: A 68-year-old hypertensive shopkeeper presents with sudden development of right…</a></li></ul>",
+     "a": "<p>Possible diagnosis: Hypertension and Diabetes with Stroke with right sided hemiparesis.</p><p><b>Two investigations for diagnosis and management:</b></p>\n<ul><li>CT scan Brain</li><li>ECG</li></ul><ul><li><b>Complications:</b> <a data-see=\"p2-c23-0030\" href=\"#\">See the answer: A 68-year-old hypertensive shopkeeper presents with sudden development of right…</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -582,7 +582,7 @@
       "What immediate investigations you want to do?",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Stroke with right sided hemiparesis.</li><li><b>Modifiable risk factors:</b> <a data-see=\"p2-c23-0025\" href=\"#\">See the answer: A 60 years old man presented with sudden weakness of the left half of the body…</a></li><li><b>Immediate investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>– Routinely done investigations in stroke.</li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Stroke with right sided hemiparesis.</li><li><b>Modifiable risk factors:</b> <a data-see=\"p2-c23-0025\" href=\"#\">See the answer: A 60 years old man presented with sudden weakness of the left half of the body…</a></li><li><b>Immediate investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span> – Routinely done investigations in stroke.</li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -596,7 +596,7 @@
       "What are the changes do you expect at her retina?",
       "Mention 5 important investigations of her."
      ],
-     "a": "<ul><li><b>Likely diagnosis:</b> Stroke.</li><li><b>Expected changes at retina:</b> Papilloedema in case of raised intra-cranial pressure and changes due to hypertensive retinopathy.</li><li><b>5 important investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>for details.<ul><li>ECG.</li><li>RBS.</li><li>Serum creatinine.</li><li>CT-scan of brain.</li><li>Lumbar puncture.</li><li>Echocardiogram.</li></ul></li></ul>",
+     "a": "<ul><li><b>Likely diagnosis:</b> Stroke.</li><li><b>Expected changes at retina:</b> Papilloedema in case of raised intra-cranial pressure and changes due to hypertensive retinopathy.</li><li><b>5 important investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span> for details.<ul><li>ECG.</li><li>RBS.</li><li>Serum creatinine.</li><li>CT-scan of brain.</li><li>Lumbar puncture.</li><li>Echocardiogram.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -648,7 +648,7 @@
       "How will you treat a case of TIA?",
       "Write short note on: TIA (transient ischaemic attack)."
      ],
-     "a": "<p>Transient ischaemic attack (TIA):</p>\n<p>This describes focal dysfunction of brain in which symptoms resolve within 24 hours — an arbitrary cut off. It indicates that underlying cerebral haemorrhage or extensive cerebral infarction is extremely unlikely.</p>\n<p><b>Clinical features:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Sudden weakness of any limb or hemiperesis.</li><li>Sudden loss of vision.</li><li>Aphasia.</li><li>Deafness.</li><li>Vertigo.</li><li>Ataxia.</li><li>Transient global amnesia.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Initially signs of neurological deficit may be found.</li><li>Carotid bruit may be found.</li><li>Blood pressure may be high.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CT scan or MRI of brain.</li><li>Doppler USG of carotid vessels.</li><li>Angiography.</li><li>Complete blood count with PBF and platelet count.</li><li>Blood sugar.</li><li>ECG.</li><li>Echocardiography.</li><li>Chest X-ray.</li><li>Urine for R/M/E.</li></ul>\n<p><b>Treatment:</b></p>\n<p><b>Aim:</b> Prevention of stroke in a stroke prone patient.</p>\n<p><b>Drug therapy:</b> Tab. Aspirin, 75 – 150 mg daily.</p>\n<p><b>Treatment of risk factors:</b> <i>e.g.</i> treatment of hypertension, diabetes mellitus, carotid atheroma <i>etc.</i></p>",
+     "a": "<p>Transient ischaemic attack (TIA):</p>\n<p>This describes focal dysfunction of brain in which symptoms resolve within 24 hours — an arbitrary cut off. It indicates that underlying cerebral haemorrhage or extensive cerebral infarction is extremely unlikely.</p>\n<p><b>Clinical features:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Sudden weakness of any limb or hemiparesis.</li><li>Sudden loss of vision.</li><li>Aphasia.</li><li>Deafness.</li><li>Vertigo.</li><li>Ataxia.</li><li>Transient global amnesia.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Initially signs of neurological deficit may be found.</li><li>Carotid bruit may be found.</li><li>Blood pressure may be high.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CT scan or MRI of brain.</li><li>Doppler USG of carotid vessels.</li><li>Angiography.</li><li>Complete blood count with PBF and platelet count.</li><li>Blood sugar.</li><li>ECG.</li><li>Echocardiography.</li><li>Chest X-ray.</li><li>Urine for R/M/E.</li></ul>\n<p><b>Treatment:</b></p>\n<p><b>Aim:</b> Prevention of stroke in a stroke prone patient.</p>\n<p><b>Drug therapy:</b> Tab. Aspirin, 75 – 150 mg daily.</p>\n<p><b>Treatment of risk factors:</b> <i>e.g.</i> treatment of hypertension, diabetes mellitus, carotid atheroma <i>etc.</i></p>",
      "tags": [],
      "topics": [
       "P2-stroke"
@@ -676,7 +676,7 @@
       "How will you establish your diagnosis?",
       "Outline management plan of such case."
      ],
-     "a": "<p><b>Management of subarachnoid haemorrhage:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li>Sudden, severe 'thunderclap' headache (often occipital) which lasts for hours or even days.</li><li>Vomiting.</li><li>Loss of consciousness at the onset.</li></ul>\n<p><b>On examination:</b></p>\n<ul><li>Patient is usually distressed and irritable.</li><li>Photophobia.</li><li>There may be neck stiffnes.</li><li>Focal hemisphere signs (hemiparesis, aphasia <i>etc.</i>) may be present at onset if there is an associated intracerebral haematoma.</li><li>3rd nerve palsy may be present due to local pressure from an aneurysm of the posterior communicating artery (rare).</li><li>Fundoscopy may reveal a subhyaloid haemorrhage.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CT scan of brain.</li><li>MRI of brain.</li><li>Lumbar puncture and CSF study.</li><li>Magnetic resonance angiography (MRA).</li><li>CT angiography (CTA).</li><li>Contrast angiography.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Supportive treatment:</b></li></ul>\n<p>Maintenance of airway, breathing &amp; circulation.</p>\n<p>Feeding.</p>\n<p>Bladder &amp; bowel care.</p>\n<p>Passive exercise of limbs to prevent DVT.</p>\n<ul><li>Regular change of posture to prevent pressure sores.</li><li>Prophylactic antibiotic.</li><li><b>Specific treatment:</b></li><li>Nimodipine (60 mg) is given 6 times daily for 21 days to prevent vasospasm in the acute phase.</li><li>Platinum coiling or surgical clipping of the aneurysm.</li><li>Arteriovenous malformations can be managed by – surgical removal, ligation of the blood vessels, or injection of material to occlude the fistula or draining veins.</li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Re-bleed.</li><li>Obstructive hydrocephalus.</li><li>Delayed cerebral ischaemia due to vasospasm.</li><li>Hyponatraemia.</li></ul>\n<p>Systemic complications associated with immobility, <i>e.g.</i></p>\n<ul><li>Chest infection</li><li>Pulmonary embolism</li></ul>",
+     "a": "<p><b>Management of subarachnoid haemorrhage:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li>Sudden, severe 'thunderclap' headache (often occipital) which lasts for hours or even days.</li><li>Vomiting.</li><li>Loss of consciousness at the onset.</li></ul>\n<p><b>On examination:</b></p>\n<ul><li>Patient is usually distressed and irritable.</li><li>Photophobia.</li><li>There may be neck stiffness.</li><li>Focal hemisphere signs (hemiparesis, aphasia <i>etc.</i>) may be present at onset if there is an associated intracerebral haematoma.</li><li>3rd nerve palsy may be present due to local pressure from an aneurysm of the posterior communicating artery (rare).</li><li>Fundoscopy may reveal a subhyaloid haemorrhage.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>CT scan of brain.</li><li>MRI of brain.</li><li>Lumbar puncture and CSF study.</li><li>Magnetic resonance angiography (MRA).</li><li>CT angiography (CTA).</li><li>Contrast angiography.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Supportive treatment:</b><ul><li>Maintenance of airway, breathing &amp; circulation.</li><li>Feeding.</li><li>Bladder &amp; bowel care.</li><li>Passive exercise of limbs to prevent DVT.</li><li>Regular change of posture to prevent pressure sores.</li><li>Prophylactic antibiotic.</li></ul></li><li><b>Specific treatment:</b><ul><li>Nimodipine (60 mg) is given 6 times daily for 21 days to prevent vasospasm in the acute phase.</li><li>Platinum coiling or surgical clipping of the aneurysm.</li><li>Arteriovenous malformations can be managed by – surgical removal, ligation of the blood vessels, or injection of material to occlude the fistula or draining veins.</li></ul></li></ul>\n<p><b>Complications:</b></p>\n<ul><li>Re-bleed.</li><li>Obstructive hydrocephalus.</li><li>Delayed cerebral ischaemia due to vasospasm.</li><li>Hyponatraemia.</li></ul>\n<p>Systemic complications associated with immobility, <i>e.g.</i></p>\n<ul><li>Chest infection</li><li>Pulmonary embolism</li></ul>",
      "tags": [
       "DU",
       "10J"
@@ -720,7 +720,7 @@
       "How will you investigate the patient?",
       "What is the definitive therapy of this patient?"
      ],
-     "a": "<p><b>My clinical diagnosis:</b> Subarachnoid haemorrhage.</p>\n<p><b>Causes of this disease:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Investigations:</b> <a data-see=\"p2-c23-0042\" href=\"#\">See the answer: A 76 years old man admitted for sudden onset of right sided weakness and diffic…</a></p>\n<p><b>Definitive therapy:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li>What is the most important diagnosis?</li><li>What would be the expected physical findings in this patient?</li><li>What bed side investigation might help you and what would be the expected findings?</li></ul>\n\n<p>Most important diagnosis:</p>\n<p>Subarachnoid haemorrhage.</p>\n<p><b>Physical findings:</b></p>\n<p>Please see above.</p>\n<p><b>Bed side investigation:</b></p>\n<p>Lumbar puncture and CSF study for xanthocromia or fundoscopy to reveal subhyaloid haemorrhage.</p>",
+     "a": "<p><b>My clinical diagnosis:</b> Subarachnoid haemorrhage.</p>\n<p><b>Causes of this disease:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Investigations:</b> <a data-see=\"p2-c23-0049\" href=\"#\">See the answer: How would you diagnose a case of subarachnoid haemorrhage?</a></p>\n<p><b>Definitive therapy:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li>What is the most important diagnosis?</li><li>What would be the expected physical findings in this patient?</li><li>What bed side investigation might help you and what would be the expected findings?</li></ul>\n\n<p>Most important diagnosis:</p>\n<p>Subarachnoid haemorrhage.</p>\n<p><b>Physical findings:</b></p>\n<p>Please see above.</p>\n<p><b>Bed side investigation:</b></p>\n<p>Lumbar puncture and CSF study for xanthochromia or fundoscopy to reveal subhyaloid haemorrhage.</p>",
      "tags": [],
      "topics": []
     },
@@ -733,7 +733,7 @@
       "How will you investigate the patient?",
       "Write down the complications of this condition that subsequently develop."
      ],
-     "a": "<p>Most probable diagnosis: Subarachnoid haemorrhage.</p>\n<p><b>Causes of this disease:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Investigation:</b> <a data-see=\"p2-c23-0050\" href=\"#\">See the answer: A 65 years old male presented with sudden severe headache for last 4 hours foll…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c23-0033\" href=\"#\">See the answer: A 72 years hypertensive and diabetic patient admitted to your hospital with sud…</a></p>",
+     "a": "<p>Most probable diagnosis: Subarachnoid haemorrhage.</p>\n<p><b>Causes of this disease:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Investigation:</b> <a data-see=\"p2-c23-0050\" href=\"#\">See the answer: A 65 years old male presented with sudden severe headache for last 4 hours foll…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c23-0049\" href=\"#\">See the answer: How would you diagnose a case of subarachnoid haemorrhage?</a></p>",
      "tags": [],
      "topics": []
     },
@@ -805,7 +805,7 @@
       "What is the most probable diagnosis?",
       "What is the commonest cause? What investigations are needed to confirm the diagnosis?"
      ],
-     "a": "<ul><li><b>Most probable diagnosis:</b> Subarachnoid haemorrhage.</li><li><b>Commonest cause:</b> Rupture of berry aneurysm.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c23-0058\" href=\"#\">See the answer: A 40 years male normotensive, non-diabetic presented with sudden severe headach…</a></p>\n<p>Viva</p>",
+     "a": "<ul><li><b>Most probable diagnosis:</b> Subarachnoid haemorrhage.</li><li><b>Commonest cause:</b> Rupture of berry aneurysm.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c23-0058\" href=\"#\">See the answer: A 40 years male normotensive, non-diabetic presented with sudden severe headach…</a></p>\n",
      "tags": [],
      "topics": []
     },

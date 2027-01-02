@@ -1,0 +1,665 @@
+[
+ {
+  "id": "mrcp1g-oncology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 66-year-old man is receiving weekly intravesical BCG after resection of high-risk non-muscle-invasive bladder cancer. Two days after the fourth dose he has a temperature of 39.4 °C, rigors and hypotension. ALT is 180 U/L (10-40). Urine and blood cultures show no growth at 48 hours.\nAfter resuscitation and broad-spectrum antibacterials, what is the most appropriate additional treatment?",
+  "opts": [
+   {
+    "t": "Rifampicin, isoniazid and pyrazinamide",
+    "ok": false,
+    "why": "BCG is intrinsically resistant to pyrazinamide."
+   },
+   {
+    "t": "Intravesical mitomycin C instillation",
+    "ok": false,
+    "why": "This treats tumour, not disseminated mycobacterial infection."
+   },
+   {
+    "t": "Oral aciclovir and topical therapy",
+    "ok": false,
+    "why": "There is no reason to suspect herpesvirus infection."
+   },
+   {
+    "t": "Rifampicin, isoniazid and ethambutol",
+    "ok": true,
+    "why": "Systemic BCG infection needs antituberculous therapy; Mycobacterium bovis BCG is resistant to pyrazinamide."
+   },
+   {
+    "t": "Continue BCG with paracetamol cover",
+    "ok": false,
+    "why": "Further BCG is contraindicated after systemic infection."
+   }
+  ],
+  "flip": "Fever persisting with organ dysfunction after intravesical BCG means possible BCG sepsis: stop BCG and give antituberculous drugs without pyrazinamide.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 70-year-old woman had a radical cystectomy with ileal conduit 8 months ago. She is tired and breathless on exertion. Sodium 138 mmol/L (135-145), potassium 3.1 mmol/L (3.5-5.0), chloride 114 mmol/L (95-107), bicarbonate 15 mmol/L (22-29), creatinine 96 µmol/L (45-90).\nWhat is the most likely mechanism of her acid-base disturbance?",
+  "opts": [
+   {
+    "t": "Bowel absorbs urinary chloride in exchange for bicarbonate",
+    "ok": true,
+    "why": "Ileal mucosa exposed to urine takes up chloride and ammonium and loses bicarbonate."
+   },
+   {
+    "t": "Proximal tubules fail to reclaim filtered bicarbonate",
+    "ok": false,
+    "why": "This is proximal renal tubular acidosis, not a diversion effect."
+   },
+   {
+    "t": "Tumour recurrence produces large amounts of lactate",
+    "ok": false,
+    "why": "Lactic acidosis raises the anion gap, which is normal here."
+   },
+   {
+    "t": "Kidneys retain organic acids because filtration is low",
+    "ok": false,
+    "why": "Kidney function is near normal and this would raise the anion gap."
+   },
+   {
+    "t": "Distal tubules fail to secrete hydrogen ions into urine",
+    "ok": false,
+    "why": "Distal renal tubular acidosis is not the usual consequence of an ileal conduit."
+   }
+  ],
+  "flip": "Urinary diversion through bowel causes hyperchloraemic, normal anion gap metabolic acidosis, often with hypokalaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 63-year-old man has muscle-invasive urothelial carcinoma of the bladder, staged T2 N0 M0. He is fit and radical cystectomy is planned. eGFR is 82 mL/min/1.73 m² and audiometry is normal.\nWhat should be offered before surgery?",
+  "opts": [
+   {
+    "t": "Androgen deprivation with an LHRH analogue",
+    "ok": false,
+    "why": "This is prostate cancer treatment."
+   },
+   {
+    "t": "A single instillation of intravesical mitomycin",
+    "ok": false,
+    "why": "This reduces recurrence of superficial tumours after resection."
+   },
+   {
+    "t": "Cisplatin-based combination chemotherapy",
+    "ok": true,
+    "why": "Neoadjuvant cisplatin-based chemotherapy improves survival in fit patients with muscle-invasive disease."
+   },
+   {
+    "t": "A six-week course of intravesical BCG",
+    "ok": false,
+    "why": "BCG is for non-muscle-invasive disease."
+   },
+   {
+    "t": "Single-agent oral capecitabine therapy",
+    "ok": false,
+    "why": "This is not standard neoadjuvant treatment for urothelial cancer."
+   }
+  ],
+  "flip": "Fit patient with muscle-invasive bladder cancer: neoadjuvant cisplatin combination, then cystectomy or radical radiotherapy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 24-year-old biology student asks how high-risk human papillomavirus causes cervical cancer. She has read that two viral proteins are responsible for transforming infected epithelial cells.\nWhich is the main action of the viral E7 protein?",
+  "opts": [
+   {
+    "t": "Inactivation of the retinoblastoma protein",
+    "ok": true,
+    "why": "E7 binds Rb, releasing E2F and driving entry into S phase."
+   },
+   {
+    "t": "Fusion of the BCR and ABL1 gene sequences",
+    "ok": false,
+    "why": "This is the Philadelphia translocation."
+   },
+   {
+    "t": "Inhibition of DNA mismatch repair enzymes",
+    "ok": false,
+    "why": "Mismatch repair failure underlies Lynch syndrome."
+   },
+   {
+    "t": "Ubiquitin-mediated degradation of p53",
+    "ok": false,
+    "why": "This is the action of E6."
+   },
+   {
+    "t": "Activating mutation of the KRAS proto-oncogene",
+    "ok": false,
+    "why": "HPV proteins do not act by mutating KRAS."
+   }
+  ],
+  "flip": "HPV: E6 degrades p53, E7 inactivates Rb.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 47-year-old woman completed pelvic radiotherapy with concurrent cisplatin for stage IIB cervical cancer 2 years ago. She now has intermittent fresh rectal bleeding and urgency. Hb is 112 g/L (115-160). Flexible sigmoidoscopy shows pale rectal mucosa with multiple telangiectasiae.\nWhat is the most likely underlying process?",
+  "opts": [
+   {
+    "t": "Cisplatin-induced direct mucosal necrosis",
+    "ok": false,
+    "why": "Cisplatin toxicity does not present years later with telangiectasiae."
+   },
+   {
+    "t": "Reactivation of cytomegalovirus in the rectum",
+    "ok": false,
+    "why": "This occurs with immunosuppression and causes ulceration."
+   },
+   {
+    "t": "Direct tumour invasion of the rectal wall",
+    "ok": false,
+    "why": "Invasion would appear as a mass or ulcer."
+   },
+   {
+    "t": "Relapsing immune-mediated ulcerative colitis",
+    "ok": false,
+    "why": "Colitis gives continuous inflammation rather than this appearance."
+   },
+   {
+    "t": "Radiation-induced obliterative endarteritis",
+    "ok": true,
+    "why": "Late radiation injury causes vascular damage, ischaemia, fibrosis and telangiectasiae."
+   }
+  ],
+  "flip": "Late radiotherapy toxicity is vascular and fibrotic, appearing months to years after treatment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 59-year-old man with a 9 cm renal cell carcinoma has fever and weight loss. ALP 310 U/L (30-130), ALT 62 U/L (10-40), prothrombin time 16 s (11-14). Ultrasound shows mild hepatomegaly with no focal lesion, and bile ducts are normal.\nWhat is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Autoimmune primary biliary cholangitis",
+    "ok": false,
+    "why": "This does not explain the systemic features in this setting."
+   },
+   {
+    "t": "Paraneoplastic hepatic dysfunction",
+    "ok": true,
+    "why": "Stauffer syndrome is cytokine-mediated, non-metastatic liver dysfunction that can resolve after nephrectomy."
+   },
+   {
+    "t": "Extrahepatic obstruction by nodal metastases",
+    "ok": false,
+    "why": "The bile ducts would be dilated."
+   },
+   {
+    "t": "Budd-Chiari syndrome from vein invasion",
+    "ok": false,
+    "why": "This usually causes ascites, pain and abnormal hepatic venous flow."
+   },
+   {
+    "t": "Diffuse hepatic metastatic infiltration",
+    "ok": false,
+    "why": "Renal metastases usually form discrete lesions visible on imaging."
+   }
+  ],
+  "flip": "Cholestatic liver tests with renal cancer and no liver metastases suggests Stauffer syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 31-year-old woman with facial angiofibromas and childhood-onset epilepsy presents with sudden right flank pain. CT shows bilateral renal masses containing areas of fat density, with a retroperitoneal haematoma around the 6 cm right-sided lesion.\nWhich underlying signalling abnormality explains her renal lesions?",
+  "opts": [
+   {
+    "t": "Loss of function of the WT1 transcription factor",
+    "ok": false,
+    "why": "This is associated with Wilms' tumour in childhood."
+   },
+   {
+    "t": "Accumulation of hypoxia-inducible factor",
+    "ok": false,
+    "why": "This follows VHL loss and causes clear cell carcinoma."
+   },
+   {
+    "t": "Activating mutation of the MET receptor",
+    "ok": false,
+    "why": "This causes hereditary papillary renal carcinoma."
+   },
+   {
+    "t": "Loss of polycystin-mediated calcium entry",
+    "ok": false,
+    "why": "This causes polycystic kidney disease with cysts, not fatty masses."
+   },
+   {
+    "t": "Uncontrolled activation of the mTOR pathway",
+    "ok": true,
+    "why": "Loss of TSC1 or TSC2 removes inhibition of mTORC1, producing angiomyolipomas."
+   }
+  ],
+  "flip": "Fat-containing renal masses in tuberous sclerosis are angiomyolipomas; they bleed and respond to mTOR inhibitors such as everolimus.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 55-year-old man with metastatic clear cell renal carcinoma is treated with nivolumab and ipilimumab. After the third cycle he has headache, profound fatigue and dizziness. BP 94/58 mmHg, sodium 127 mmol/L (135-145), 09:00 cortisol 40 nmol/L, TSH 0.2 mU/L (0.4-4.5), free T4 7 pmol/L (10-22).\nWhat is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "Fluid restriction of one litre daily",
+    "ok": false,
+    "why": "This would worsen hypotension from cortisol deficiency."
+   },
+   {
+    "t": "Oral fludrocortisone replacement alone",
+    "ok": false,
+    "why": "Mineralocorticoid function is preserved in pituitary disease."
+   },
+   {
+    "t": "Intravenous hydrocortisone replacement",
+    "ok": true,
+    "why": "Immune hypophysitis has caused secondary adrenal insufficiency, which must be treated first."
+   },
+   {
+    "t": "Intravenous infliximab infusion",
+    "ok": false,
+    "why": "This is used for steroid-refractory colitis, not hormone deficiency."
+   },
+   {
+    "t": "Oral levothyroxine replacement alone",
+    "ok": false,
+    "why": "Thyroxine before glucocorticoid can precipitate adrenal crisis."
+   }
+  ],
+  "flip": "Checkpoint inhibitor hypophysitis: give glucocorticoid before thyroxine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 72-year-old woman has visible haematuria. CT urography shows an irregular filling defect in the left renal pelvis; the other kidney is normal and there is no spread. Ureteroscopic biopsy confirms high-grade urothelial carcinoma. She had colorectal cancer at 46 years.\nWhat is the most appropriate operation?",
+  "opts": [
+   {
+    "t": "Radical nephrectomy leaving the ureter in place",
+    "ok": false,
+    "why": "The ureteric stump has a high risk of recurrence."
+   },
+   {
+    "t": "Radical cystectomy with an ileal conduit",
+    "ok": false,
+    "why": "The bladder is not the site of the tumour."
+   },
+   {
+    "t": "Partial nephrectomy with a clear margin",
+    "ok": false,
+    "why": "This suits small renal parenchymal tumours."
+   },
+   {
+    "t": "Percutaneous radiofrequency ablation",
+    "ok": false,
+    "why": "Ablation is for selected small parenchymal masses."
+   },
+   {
+    "t": "Nephroureterectomy with excision of a bladder cuff",
+    "ok": true,
+    "why": "High-grade upper tract urothelial cancer needs removal of kidney, whole ureter and bladder cuff."
+   }
+  ],
+  "flip": "Upper tract urothelial cancer after early colorectal cancer suggests Lynch syndrome; high-grade disease needs nephroureterectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 69-year-old man with bone metastases and chronic kidney disease (eGFR 24 mL/min/1.73 m²) is given denosumab. Ten days later he has perioral tingling and carpal spasm. Adjusted calcium is 1.74 mmol/L (2.20-2.60).\nWhat is the mechanism of action of the drug responsible?",
+  "opts": [
+   {
+    "t": "Intermittent stimulation of PTH receptors",
+    "ok": false,
+    "why": "Teriparatide does this and does not cause this picture."
+   },
+   {
+    "t": "Activation of the calcium-sensing receptor",
+    "ok": false,
+    "why": "This is the action of cinacalcet."
+   },
+   {
+    "t": "Antibody neutralisation of RANK ligand",
+    "ok": true,
+    "why": "Denosumab stops osteoclast formation and activity, so calcium release from bone falls."
+   },
+   {
+    "t": "Inhibition of farnesyl pyrophosphate synthase",
+    "ok": false,
+    "why": "This is how nitrogen-containing bisphosphonates act."
+   },
+   {
+    "t": "Antibody neutralisation of sclerostin",
+    "ok": false,
+    "why": "Romosozumab does this to increase bone formation."
+   }
+  ],
+  "flip": "Denosumab is not renally cleared but causes marked hypocalcaemia in kidney impairment; replace calcium and vitamin D and monitor.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 68-year-old man with metastatic prostate cancer started abiraterone with prednisolone 8 weeks ago. BP is 168/96 mmHg and he has ankle oedema. Potassium is 2.9 mmol/L (3.5-5.0).\nWhat best explains these findings?",
+  "opts": [
+   {
+    "t": "Excess aldosterone from an adrenal metastasis",
+    "ok": false,
+    "why": "Drug effect explains the timing; aldosterone is not raised by this mechanism."
+   },
+   {
+    "t": "Inhibition of renal 11β-hydroxysteroid dehydrogenase",
+    "ok": false,
+    "why": "This is the mechanism of liquorice excess."
+   },
+   {
+    "t": "Constitutive activation of renal sodium channels",
+    "ok": false,
+    "why": "This describes Liddle syndrome, an inherited disorder."
+   },
+   {
+    "t": "Direct stimulation of the androgen receptor",
+    "ok": false,
+    "why": "Abiraterone reduces androgen synthesis."
+   },
+   {
+    "t": "ACTH-driven excess of mineralocorticoid precursors",
+    "ok": true,
+    "why": "CYP17 blockade lowers cortisol, ACTH rises and upstream mineralocorticoids such as deoxycorticosterone accumulate."
+   }
+  ],
+  "flip": "Abiraterone causes mineralocorticoid excess; glucocorticoid co-treatment suppresses ACTH and limits it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 27-year-old man had a left orchidectomy for a non-seminomatous germ cell tumour. Preoperative serum AFP was 1600 µg/L (<10). There is no metastatic disease on CT. The AFP half-life is about 6 days.\nAssuming all tumour has been removed, what AFP concentration is expected about 18 days after surgery?",
+  "opts": [
+   {
+    "t": "About 50 µg/L",
+    "ok": false,
+    "why": "This needs five half-lives, about 30 days."
+   },
+   {
+    "t": "About 800 µg/L",
+    "ok": false,
+    "why": "This represents only one half-life."
+   },
+   {
+    "t": "About 530 µg/L",
+    "ok": false,
+    "why": "This wrongly divides by the number of half-lives."
+   },
+   {
+    "t": "About 10 µg/L",
+    "ok": false,
+    "why": "This would need more than seven half-lives."
+   },
+   {
+    "t": "About 200 µg/L",
+    "ok": true,
+    "why": "Three half-lives reduce 1600 to 800, 400 and then 200."
+   }
+  ],
+  "flip": "Slower than expected marker fall after orchidectomy implies residual disease; AFP half-life is 5-7 days, hCG 1-1.5 days.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 29-year-old man has a hard right testicular mass. His GP wonders about needle biopsy, but the urologist advises inguinal orchidectomy without any scrotal incision. Staging CT is requested.\nWhich lymph nodes are the first expected site of spread from this tumour?",
+  "opts": [
+   {
+    "t": "Deep inguinal nodes beside the femoral vein",
+    "ok": false,
+    "why": "These drain the lower limb and perineum."
+   },
+   {
+    "t": "Para-aortic nodes near the renal vessels",
+    "ok": true,
+    "why": "Testicular lymphatics follow the gonadal vessels to the retroperitoneum."
+   },
+   {
+    "t": "Superficial inguinal nodes in the groin",
+    "ok": false,
+    "why": "These drain scrotal skin and are involved if the scrotum is breached."
+   },
+   {
+    "t": "External iliac nodes along the pelvic brim",
+    "ok": false,
+    "why": "These are not the primary testicular drainage."
+   },
+   {
+    "t": "Internal iliac nodes deep in the pelvis",
+    "ok": false,
+    "why": "These drain pelvic viscera such as the prostate."
+   }
+  ],
+  "flip": "Testis drains to para-aortic nodes; scrotum drains to inguinal nodes, hence the inguinal approach.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 33-year-old man had BEP chemotherapy for metastatic teratoma 6 months ago. He is to have resection of a residual retroperitoneal mass under general anaesthetic.\nWhich perioperative precaution is most important because of his previous chemotherapy?",
+  "opts": [
+   {
+    "t": "Avoid unnecessarily high inspired oxygen",
+    "ok": true,
+    "why": "Bleomycin-exposed lungs are at risk of oxygen-potentiated pneumonitis."
+   },
+   {
+    "t": "Give high-volume fluid loading throughout",
+    "ok": false,
+    "why": "Excess fluid can worsen lung injury."
+   },
+   {
+    "t": "Avoid depolarising neuromuscular blockers",
+    "ok": false,
+    "why": "BEP drugs do not create a specific contraindication."
+   },
+   {
+    "t": "Avoid all volatile anaesthetic agents",
+    "ok": false,
+    "why": "These are not a specific hazard after BEP."
+   },
+   {
+    "t": "Give prophylactic platelet transfusion",
+    "ok": false,
+    "why": "Counts should have recovered after 6 months."
+   }
+  ],
+  "flip": "After bleomycin, use the lowest oxygen concentration that keeps saturation adequate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-16",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "Regarding causes and types of bladder tumours:",
+  "items": [
+   {
+    "t": "Aromatic amines used in dye and rubber manufacture are recognised causes",
+    "ok": true,
+    "why": "Occupational exposure to 2-naphthylamine and benzidine causes urothelial cancer."
+   },
+   {
+    "t": "Long-term cyclophosphamide increases risk through the metabolite acrolein",
+    "ok": true,
+    "why": "Acrolein injures urothelium; mesna reduces exposure."
+   },
+   {
+    "t": "Urachal tumours are typically adenocarcinomas arising at the bladder dome",
+    "ok": true,
+    "why": "The urachal remnant gives rise to adenocarcinoma."
+   },
+   {
+    "t": "Chronic indwelling catheterisation mainly predisposes to small cell carcinoma",
+    "ok": false,
+    "why": "Chronic irritation predisposes to squamous cell carcinoma."
+   },
+   {
+    "t": "Smoking risk returns to that of a never-smoker within a year of stopping",
+    "ok": false,
+    "why": "Risk falls after cessation but stays raised for many years."
+   }
+  ],
+  "flip": "Urothelial: smoking, amines, cyclophosphamide. Squamous: chronic irritation and schistosomiasis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-17",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "Regarding HPV vaccination and cervical disease prevention in the UK:",
+  "items": [
+   {
+    "t": "The current vaccine is a virus-like particle preparation containing no viral DNA",
+    "ok": true,
+    "why": "L1 virus-like particles are non-infectious."
+   },
+   {
+    "t": "HPV types 6 and 11 are the usual causes of cervical carcinoma",
+    "ok": false,
+    "why": "These are low-risk types causing genital warts; 16 and 18 predominate in cancer."
+   },
+   {
+    "t": "A single dose is the routine schedule for eligible adolescents",
+    "ok": true,
+    "why": "The UK moved to one dose for the adolescent programme in 2023."
+   },
+   {
+    "t": "Vaccinated women no longer need to attend cervical screening",
+    "ok": false,
+    "why": "The vaccine does not cover all oncogenic types."
+   },
+   {
+    "t": "Vaccination is offered to boys as well as girls in school",
+    "ok": true,
+    "why": "Boys have been included since 2019."
+   }
+  ],
+  "flip": "Nonavalent VLP vaccine, one adolescent dose, screening still required.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-5-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 73-year-old man with hormone-relapsed prostate cancer has widespread painful bone metastases and no visceral or bulky nodal disease. His oncologist proposes radium-223.\nWhich property of this treatment is correct?",
+  "opts": [
+   {
+    "t": "Alpha emission targeted to sites of high bone turnover",
+    "ok": true,
+    "why": "Radium behaves like calcium and delivers short-range alpha particles to osteoblastic metastases."
+   },
+   {
+    "t": "Beta emission carried by an antibody against PSMA",
+    "ok": false,
+    "why": "This describes lutetium-177 PSMA therapy."
+   },
+   {
+    "t": "Beta emission concentrated by the sodium-iodide symporter",
+    "ok": false,
+    "why": "This describes radioiodine."
+   },
+   {
+    "t": "Positron emission used to image glucose uptake",
+    "ok": false,
+    "why": "This is FDG PET, a diagnostic test."
+   },
+   {
+    "t": "Gamma emission delivered by an external linear accelerator",
+    "ok": false,
+    "why": "Radium-223 is an injected radionuclide."
+   }
+  ],
+  "flip": "Radium-223: calcium mimic, alpha emitter, for symptomatic bone-only metastatic castration-resistant disease.",
+  "check": false
+ }
+]

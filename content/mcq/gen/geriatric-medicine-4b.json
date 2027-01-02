@@ -1,22 +1,619 @@
 [
-{"id":"mrcp1g-geriatric-medicine-4b-01","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Delirium","stem":"Regarding delirium in older inpatients:","items":[{"t":"Hypoactive delirium is associated with a worse prognosis than hyperactive delirium.","ok":true,"why":"Hypoactive delirium is often missed and carries higher mortality."},{"t":"An acute onset and fluctuating course are core features.","ok":true,"why":"Acute onset and fluctuation distinguish delirium from dementia."},{"t":"Benzodiazepines are first-line for agitation in delirium of any cause.","ok":false,"why":"They may worsen delirium; reserve for alcohol withdrawal or where antipsychotics are contraindicated (e.g. Parkinson's)."},{"t":"The 4AT is a validated screening tool for delirium.","ok":true,"why":"4AT assesses alertness, AMT4, attention and acute change/fluctuation."},{"t":"Pre-existing dementia reduces the risk of developing delirium.","ok":false,"why":"Dementia is a major predisposing risk factor."}],"flip":"Delirium = acute, fluctuating inattention; hypoactive form is commonest and most lethal.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-02","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Normal Pressure Hydrocephalus","stem":"Regarding normal pressure hydrocephalus:","items":[{"t":"The classic triad is gait disturbance, urinary incontinence and cognitive impairment.","ok":true,"why":"Hakim triad; gait disturbance usually comes first."},{"t":"Imaging shows ventricular enlargement out of proportion to sulcal atrophy.","ok":true,"why":"Ventriculomegaly disproportionate to sulcal widening is typical."},{"t":"Opening pressure at lumbar puncture is typically markedly raised.","ok":false,"why":"Opening pressure is normal or only intermittently raised."},{"t":"Improvement after large-volume CSF removal predicts response to shunting.","ok":true,"why":"A positive tap test supports ventriculoperitoneal shunting."},{"t":"Gait is characteristically wide-based, small-stepped and 'magnetic'.","ok":true,"why":"Magnetic gait with difficulty initiating steps is classic."}],"flip":"NPH: wet, wobbly, wacky; tap test predicts VP shunt benefit.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-03","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Dementia with Lewy Bodies","stem":"Regarding dementia with Lewy bodies (DLB):","items":[{"t":"Recurrent well-formed visual hallucinations are a core clinical feature.","ok":true,"why":"Core features: visual hallucinations, fluctuating cognition, REM sleep behaviour disorder, parkinsonism."},{"t":"Haloperidol is the preferred agent for treating hallucinations.","ok":false,"why":"Severe neuroleptic sensitivity reactions occur; avoid typical antipsychotics."},{"t":"Reduced dopamine transporter uptake on DaTscan supports the diagnosis.","ok":true,"why":"DaT-SPECT shows reduced striatal uptake in DLB but not Alzheimer's."},{"t":"Acetylcholinesterase inhibitors such as donepezil or rivastigmine are recommended.","ok":true,"why":"NICE recommends AChEIs for mild to moderate DLB."},{"t":"By convention, DLB is diagnosed when parkinsonism precedes dementia by more than one year.","ok":false,"why":"That defines Parkinson's disease dementia; in DLB dementia occurs before or within 1 year of parkinsonism."}],"flip":"DLB: dementia first (or within 1 year), hallucinations, fluctuation; avoid antipsychotics.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-04","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Giant Cell Arteritis","stem":"Regarding giant cell arteritis:","items":[{"t":"It is rare in people under 50 years of age.","ok":true,"why":"Age >50 is a classification criterion."},{"t":"Glucocorticoids should be withheld until temporal artery biopsy is performed.","ok":false,"why":"Start steroids immediately; biopsy remains positive for 1-2 weeks after starting."},{"t":"Jaw claudication is the symptom most predictive of a positive biopsy.","ok":true,"why":"Jaw claudication has high positive predictive value."},{"t":"A negative temporal artery biopsy excludes the diagnosis.","ok":false,"why":"Skip lesions cause false negatives."},{"t":"Visual loss is usually due to anterior ischaemic optic neuropathy.","ok":true,"why":"Occlusion of posterior ciliary arteries causes AION."}],"flip":"GCA: treat on suspicion with steroids; biopsy can be negative due to skip lesions.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-05","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Pressure Ulcers","stem":"Regarding pressure ulcers:","items":[{"t":"A category 1 pressure ulcer is non-blanching erythema of intact skin.","ok":true,"why":"Category 1 = intact skin with non-blanchable redness."},{"t":"The Waterlow score is used to assess pressure ulcer risk.","ok":true,"why":"Waterlow (or Braden) is used for risk assessment."},{"t":"Exposed bone or tendon indicates a category 4 ulcer.","ok":true,"why":"Category 4 = full-thickness tissue loss with exposed bone, tendon or muscle."},{"t":"Routine wound swabs should be taken from all pressure ulcers.","ok":false,"why":"Ulcers are colonised; swab only with clinical signs of infection."},{"t":"Systemic antibiotics are indicated for all category 3 ulcers.","ok":false,"why":"Antibiotics only for cellulitis, osteomyelitis or systemic infection."}],"flip":"Pressure ulcers: risk-assess (Waterlow), relieve pressure, treat infection only if clinically infected.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-06","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Myasthenia Gravis","stem":"Regarding myasthenia gravis:","items":[{"t":"Antibodies against the acetylcholine receptor are found in most patients with generalised disease.","ok":true,"why":"Anti-AChR antibodies are positive in about 85% of generalised MG."},{"t":"Weakness characteristically improves with repeated exertion.","ok":false,"why":"Fatigable weakness worsens with exertion; improvement suggests Lambert-Eaton."},{"t":"Thymoma is present in a minority of patients.","ok":true,"why":"Around 10-15% have thymoma; CT thorax is required."},{"t":"Gentamicin may precipitate a myasthenic crisis.","ok":true,"why":"Aminoglycosides impair neuromuscular transmission."},{"t":"Peak expiratory flow is the best bedside monitor of respiratory function in crisis.","ok":false,"why":"Serial forced vital capacity is used."}],"flip":"MG: fatigable weakness, anti-AChR, check for thymoma, monitor FVC in crisis.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-07","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Restless Leg Syndrome","stem":"Regarding restless legs syndrome:","items":[{"t":"Symptoms are relieved by movement and worse in the evening.","ok":true,"why":"These are core diagnostic criteria."},{"t":"Iron deficiency is a recognised secondary cause.","ok":true,"why":"Check ferritin; supplement if low."},{"t":"Dopamine agonists can cause augmentation of symptoms.","ok":true,"why":"Augmentation (earlier onset, greater severity) is a recognised complication."},{"t":"Nerve conduction studies are required to confirm the diagnosis.","ok":false,"why":"Diagnosis is clinical."},{"t":"Pregnancy reduces the incidence of restless legs.","ok":false,"why":"Pregnancy is a recognised precipitant."}],"flip":"RLS: clinical diagnosis; check ferritin; beware dopamine agonist augmentation.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-08","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Venous Leg Ulcer","stem":"Regarding venous leg ulcers:","items":[{"t":"They typically occur over the medial malleolus (gaiter area).","ok":true,"why":"Gaiter area, especially medial, is classic."},{"t":"An ABPI should be measured before applying compression.","ok":true,"why":"Exclude significant arterial disease before compression."},{"t":"Multilayer compression bandaging is the mainstay of treatment.","ok":true,"why":"Compression improves healing rates."},{"t":"An ABPI of 0.5 is safe for full compression.","ok":false,"why":"ABPI <0.8 indicates arterial disease; full compression contraindicated."},{"t":"Lipodermatosclerosis and haemosiderin staining are features of arterial insufficiency.","ok":false,"why":"These are features of chronic venous hypertension."}],"flip":"Venous ulcer: gaiter area, check ABPI (>=0.8) then compress.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-09","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Legionella","stem":"Regarding Legionella pneumophila pneumonia:","items":[{"t":"Hyponatraemia is a recognised feature.","ok":true,"why":"Hyponatraemia is classically associated."},{"t":"Urinary antigen testing detects serogroup 1 infection.","ok":true,"why":"Urinary antigen detects serogroup 1 only."},{"t":"It is spread by person-to-person transmission.","ok":false,"why":"Spread is by inhalation of contaminated water aerosols."},{"t":"Amoxicillin monotherapy is adequate treatment.","ok":false,"why":"Intracellular organism; treat with a macrolide or fluoroquinolone."},{"t":"Diarrhoea and confusion may accompany the respiratory illness.","ok":true,"why":"Extrapulmonary features are common."}],"flip":"Legionella: water aerosols, hyponatraemia, urinary antigen, macrolide/quinolone.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-10","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Transient Ischaemic Attack","stem":"Regarding transient ischaemic attack (TIA):","items":[{"t":"Aspirin 300 mg should be given immediately unless contraindicated.","ok":true,"why":"NICE recommends immediate aspirin 300 mg."},{"t":"Suspected TIA should be assessed by a specialist within 24 hours.","ok":true,"why":"NICE: specialist assessment within 24 h of onset."},{"t":"Carotid endarterectomy is recommended for symptomatic stenosis of 50-99% (NASCET).","ok":true,"why":"NICE recommends urgent endarterectomy for 50-99% symptomatic stenosis."},{"t":"The ABCD2 score should be used to triage referral urgency.","ok":false,"why":"NICE (2019) advises against risk scores such as ABCD2."},{"t":"Diffusion-weighted MRI is preferred over CT to identify ischaemia when imaging is needed.","ok":true,"why":"MRI DWI is preferred where imaging is required."}],"flip":"TIA: aspirin 300 mg now, specialist within 24 h; ABCD2 no longer used.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-11","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Subarachnoid Haemorrhage","stem":"Regarding subarachnoid haemorrhage (SAH):","items":[{"t":"Non-contrast CT within 6 hours of onset has very high sensitivity.","ok":true,"why":"Sensitivity approaches 100% within 6 h."},{"t":"Xanthochromia on lumbar puncture is best detected at least 12 hours after onset.","ok":true,"why":"Bilirubin takes ~12 h to form."},{"t":"Nimodipine is given to reduce the risk of delayed cerebral ischaemia.","ok":true,"why":"Nimodipine 60 mg 4-hourly for 21 days."},{"t":"Hypernatraemia is the commonest electrolyte disturbance after SAH.","ok":false,"why":"Hyponatraemia (SIADH or cerebral salt wasting) is commonest."},{"t":"Endovascular coiling is generally preferred to clipping where feasible.","ok":true,"why":"ISAT showed better outcomes with coiling."}],"flip":"SAH: CT <6 h, LP >=12 h for xanthochromia, nimodipine, coil.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-12","type":"MTF","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Tuberculosis","stem":"Regarding antituberculous therapy:","items":[{"t":"Rifampicin is a potent hepatic enzyme inducer.","ok":true,"why":"Induces CYP450, reducing levels of warfarin, OCP, steroids."},{"t":"Isoniazid-induced peripheral neuropathy is prevented by pyridoxine.","ok":true,"why":"Pyridoxine (vitamin B6) prophylaxis is given."},{"t":"Ethambutol can cause optic neuritis.","ok":true,"why":"Check visual acuity and colour vision before treatment."},{"t":"Pyrazinamide commonly causes hypouricaemia.","ok":false,"why":"It causes hyperuricaemia and may precipitate gout."},{"t":"Standard pulmonary TB treatment lasts 12 months.","ok":false,"why":"Standard regimen is 6 months (2 RIPE + 4 RI)."}],"flip":"TB drugs: R induces enzymes/orange urine, I neuropathy (B6), P gout, E optic neuritis.","check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-13","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Delirium","stem":"An 84-year-old woman becomes acutely confused and drowsy two days after a hip fracture repair. She is taking codeine and has not opened her bowels for 4 days. (a) Name a bedside screening tool for delirium. (b) List three reversible precipitants to look for. (c) Outline non-pharmacological management.","answer":"- (a) 4AT (or CAM)\n- (b) Opioids/drugs, constipation, urinary retention, infection (UTI/chest), hypoxia, electrolyte disturbance, pain, dehydration\n- (c) Reorientation, glasses/hearing aids, consistent staff, sleep hygiene, mobilise, hydration, treat constipation, avoid catheters and restraint","points":["4AT or CAM named","Drugs (opioids) as precipitant","Constipation/urinary retention","Infection/hypoxia/electrolytes","Reorientation and sensory aids","Avoid sedation where possible"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-14","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Giant Cell Arteritis","stem":"A 72-year-old man presents with new temporal headache, scalp tenderness and jaw claudication. ESR is 90 mm/h. He has no visual symptoms. (a) What is the immediate management? (b) Which investigations confirm the diagnosis? (c) Name two long-term considerations.","answer":"- (a) Start prednisolone 40-60 mg daily immediately; urgent referral\n- (b) Temporal artery biopsy (within 1-2 weeks of steroids) and/or temporal artery ultrasound (halo sign)\n- (c) Bone protection (bisphosphonate, calcium/vitamin D), PPI, monitor glucose, slow steroid taper; consider tocilizumab for relapse","points":["Immediate high-dose prednisolone","Do not delay for biopsy","Temporal artery biopsy or ultrasound","Bone protection","Steroid taper/side-effect monitoring"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-15","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Normal Pressure Hydrocephalus","stem":"A 76-year-old man has a 6-month history of unsteady 'shuffling' gait, urinary urgency with incontinence and slowed thinking. (a) What is the likely diagnosis? (b) What would CT head show? (c) Which test predicts benefit from definitive treatment and what is that treatment?","answer":"- (a) Normal pressure hydrocephalus\n- (b) Enlarged ventricles disproportionate to sulcal atrophy\n- (c) High-volume lumbar tap test; ventriculoperitoneal shunt","points":["NPH","Ventriculomegaly out of proportion to atrophy","Lumbar tap test","VP shunt"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-16","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Dementia with Lewy Bodies","stem":"A 78-year-old man has fluctuating cognition, vivid visual hallucinations of children in his room and mild bradykinesia. He acts out his dreams at night. (a) What is the most likely diagnosis? (b) Which drug class must be avoided and why? (c) What is first-line pharmacological treatment?","answer":"- (a) Dementia with Lewy bodies\n- (b) Antipsychotics (especially typical, e.g. haloperidol): severe neuroleptic sensitivity reactions, worsening parkinsonism, increased mortality\n- (c) Acetylcholinesterase inhibitor (donepezil or rivastigmine)","points":["DLB","Avoid antipsychotics","Neuroleptic sensitivity","Donepezil/rivastigmine"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-17","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Myasthenia Gravis","stem":"A 68-year-old woman with known myasthenia gravis develops worsening dysphagia and breathlessness after starting a new antibiotic. (a) What is this complication called? (b) How should respiratory function be monitored? (c) List two specific treatments.","answer":"- (a) Myasthenic crisis\n- (b) Serial forced vital capacity (FVC); consider ventilation if FVC falls (e.g. <20 mL/kg)\n- (c) IV immunoglobulin or plasma exchange; corticosteroids; stop precipitating drug (e.g. aminoglycoside, macrolide, quinolone)","points":["Myasthenic crisis","Serial FVC","IVIg or plasma exchange","Stop precipitant","ITU/ventilatory support"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-18","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Venous Leg Ulcer","stem":"An 80-year-old woman has a shallow, exuding ulcer above the medial malleolus with surrounding brown skin staining and varicose veins. (a) What investigation is essential before treatment? (b) What is the mainstay of treatment? (c) Give one cut-off value that contraindicates full compression.","answer":"- (a) Ankle-brachial pressure index (ABPI) by Doppler\n- (b) Multilayer graduated compression bandaging, leg elevation, simple non-adherent dressings\n- (c) ABPI <0.8 (refer to vascular); ABPI >1.3 suggests calcified vessels and is unreliable","points":["ABPI","Compression bandaging","ABPI <0.8 contraindicates full compression","Leg elevation/mobility"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-19","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Subarachnoid Haemorrhage","stem":"A 58-year-old woman has a sudden severe occipital headache 'like being hit with a bat'. CT head at 14 hours is normal. (a) What is the next investigation and when? (b) What finding confirms the diagnosis? (c) Name one drug used after diagnosis and its purpose.","answer":"- (a) Lumbar puncture at least 12 hours after onset\n- (b) Xanthochromia (bilirubin on spectrophotometry)\n- (c) Nimodipine to prevent delayed cerebral ischaemia (vasospasm)","points":["LP >=12 h after onset","Xanthochromia","Nimodipine","Prevents vasospasm/delayed ischaemia"],"check":false},
-{"id":"mrcp1g-geriatric-medicine-4b-20","type":"SAQ","exam":["MRCP1"],"subject":"geriatric-medicine","topic":"Pressure Ulcers","stem":"A bed-bound 88-year-old man has a sacral wound with full-thickness skin loss and visible subcutaneous fat but no exposed bone or tendon. (a) What category is this ulcer? (b) Name a risk assessment tool. (c) List three management measures.","answer":"- (a) Category 3\n- (b) Waterlow score (or Braden)\n- (c) Pressure-relieving mattress, 2-4 hourly repositioning, nutritional assessment, moisture/continence care, appropriate dressings, debridement of necrotic tissue","points":["Category 3","Waterlow/Braden","Pressure relief and repositioning","Nutrition","Wound care/dressings"],"check":false}
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Delirium",
+  "stem": "Regarding delirium in older inpatients:",
+  "items": [
+   {
+    "t": "Hypoactive delirium is associated with a worse prognosis than hyperactive delirium.",
+    "ok": true,
+    "why": "Hypoactive delirium is often missed and carries higher mortality."
+   },
+   {
+    "t": "An acute onset and fluctuating course are core features.",
+    "ok": true,
+    "why": "Acute onset and fluctuation distinguish delirium from dementia."
+   },
+   {
+    "t": "Benzodiazepines are first-line for agitation in delirium of any cause.",
+    "ok": false,
+    "why": "They may worsen delirium; reserve for alcohol withdrawal or where antipsychotics are contraindicated (e.g. Parkinson's)."
+   },
+   {
+    "t": "The 4AT is a validated screening tool for delirium.",
+    "ok": true,
+    "why": "4AT assesses alertness, AMT4, attention and acute change/fluctuation."
+   },
+   {
+    "t": "Pre-existing dementia reduces the risk of developing delirium.",
+    "ok": false,
+    "why": "Dementia is a major predisposing risk factor."
+   }
+  ],
+  "flip": "Delirium = acute, fluctuating inattention; hypoactive form is commonest and most lethal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Normal Pressure Hydrocephalus",
+  "stem": "Regarding normal pressure hydrocephalus:",
+  "items": [
+   {
+    "t": "The classic triad is gait disturbance, urinary incontinence and cognitive impairment.",
+    "ok": true,
+    "why": "Hakim triad; gait disturbance usually comes first."
+   },
+   {
+    "t": "Imaging shows ventricular enlargement out of proportion to sulcal atrophy.",
+    "ok": true,
+    "why": "Ventriculomegaly disproportionate to sulcal widening is typical."
+   },
+   {
+    "t": "Opening pressure at lumbar puncture is typically markedly raised.",
+    "ok": false,
+    "why": "Opening pressure is normal or only intermittently raised."
+   },
+   {
+    "t": "Improvement after large-volume CSF removal predicts response to shunting.",
+    "ok": true,
+    "why": "A positive tap test supports ventriculoperitoneal shunting."
+   },
+   {
+    "t": "Gait is characteristically wide-based, small-stepped and 'magnetic'.",
+    "ok": true,
+    "why": "Magnetic gait with difficulty initiating steps is classic."
+   }
+  ],
+  "flip": "NPH: wet, wobbly, wacky; tap test predicts VP shunt benefit.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Dementia with Lewy Bodies",
+  "stem": "Regarding dementia with Lewy bodies (DLB):",
+  "items": [
+   {
+    "t": "Recurrent well-formed visual hallucinations are a core clinical feature.",
+    "ok": true,
+    "why": "Core features: visual hallucinations, fluctuating cognition, REM sleep behaviour disorder, parkinsonism."
+   },
+   {
+    "t": "Haloperidol is the preferred agent for treating hallucinations.",
+    "ok": false,
+    "why": "Severe neuroleptic sensitivity reactions occur; avoid typical antipsychotics."
+   },
+   {
+    "t": "Reduced dopamine transporter uptake on DaTscan supports the diagnosis.",
+    "ok": true,
+    "why": "DaT-SPECT shows reduced striatal uptake in DLB but not Alzheimer's."
+   },
+   {
+    "t": "Acetylcholinesterase inhibitors such as donepezil or rivastigmine are recommended.",
+    "ok": true,
+    "why": "NICE recommends AChEIs for mild to moderate DLB."
+   },
+   {
+    "t": "By convention, DLB is diagnosed when parkinsonism precedes dementia by more than one year.",
+    "ok": false,
+    "why": "That defines Parkinson's disease dementia; in DLB dementia occurs before or within 1 year of parkinsonism."
+   }
+  ],
+  "flip": "DLB: dementia first (or within 1 year), hallucinations, fluctuation; avoid antipsychotics.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Giant Cell Arteritis",
+  "stem": "Regarding giant cell arteritis:",
+  "items": [
+   {
+    "t": "It is rare in people under 50 years of age.",
+    "ok": true,
+    "why": "Age >50 is a classification criterion."
+   },
+   {
+    "t": "Glucocorticoids should be withheld until temporal artery biopsy is performed.",
+    "ok": false,
+    "why": "Start steroids immediately; biopsy remains positive for 1-2 weeks after starting."
+   },
+   {
+    "t": "Jaw claudication is the symptom most predictive of a positive biopsy.",
+    "ok": true,
+    "why": "Jaw claudication has high positive predictive value."
+   },
+   {
+    "t": "A negative temporal artery biopsy excludes the diagnosis.",
+    "ok": false,
+    "why": "Skip lesions cause false negatives."
+   },
+   {
+    "t": "Visual loss is usually due to anterior ischaemic optic neuropathy.",
+    "ok": true,
+    "why": "Occlusion of posterior ciliary arteries causes AION."
+   }
+  ],
+  "flip": "GCA: treat on suspicion with steroids; biopsy can be negative due to skip lesions.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Pressure Ulcers",
+  "stem": "Regarding pressure ulcers:",
+  "items": [
+   {
+    "t": "A category 1 pressure ulcer is non-blanching erythema of intact skin.",
+    "ok": true,
+    "why": "Category 1 = intact skin with non-blanchable redness."
+   },
+   {
+    "t": "The Waterlow score is used to assess pressure ulcer risk.",
+    "ok": true,
+    "why": "Waterlow (or Braden) is used for risk assessment."
+   },
+   {
+    "t": "Exposed bone or tendon indicates a category 4 ulcer.",
+    "ok": true,
+    "why": "Category 4 = full-thickness tissue loss with exposed bone, tendon or muscle."
+   },
+   {
+    "t": "Routine wound swabs should be taken from all pressure ulcers.",
+    "ok": false,
+    "why": "Ulcers are colonised; swab only with clinical signs of infection."
+   },
+   {
+    "t": "Systemic antibiotics are indicated for all category 3 ulcers.",
+    "ok": false,
+    "why": "Antibiotics only for cellulitis, osteomyelitis or systemic infection."
+   }
+  ],
+  "flip": "Pressure ulcers: risk-assess (Waterlow), relieve pressure, treat infection only if clinically infected.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Myasthenia Gravis",
+  "stem": "Regarding myasthenia gravis:",
+  "items": [
+   {
+    "t": "Antibodies against the acetylcholine receptor are found in most patients with generalised disease.",
+    "ok": true,
+    "why": "Anti-AChR antibodies are positive in about 85% of generalised MG."
+   },
+   {
+    "t": "Weakness characteristically improves with repeated exertion.",
+    "ok": false,
+    "why": "Fatigable weakness worsens with exertion; improvement suggests Lambert-Eaton."
+   },
+   {
+    "t": "Thymoma is present in a minority of patients.",
+    "ok": true,
+    "why": "Around 10-15% have thymoma; CT thorax is required."
+   },
+   {
+    "t": "Gentamicin may precipitate a myasthenic crisis.",
+    "ok": true,
+    "why": "Aminoglycosides impair neuromuscular transmission."
+   },
+   {
+    "t": "Peak expiratory flow is the best bedside monitor of respiratory function in crisis.",
+    "ok": false,
+    "why": "Serial forced vital capacity is used."
+   }
+  ],
+  "flip": "MG: fatigable weakness, anti-AChR, check for thymoma, monitor FVC in crisis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Restless Leg Syndrome",
+  "stem": "Regarding restless legs syndrome:",
+  "items": [
+   {
+    "t": "Symptoms are relieved by movement and worse in the evening.",
+    "ok": true,
+    "why": "These are core diagnostic criteria."
+   },
+   {
+    "t": "Iron deficiency is a recognised secondary cause.",
+    "ok": true,
+    "why": "Check ferritin; supplement if low."
+   },
+   {
+    "t": "Dopamine agonists can cause augmentation of symptoms.",
+    "ok": true,
+    "why": "Augmentation (earlier onset, greater severity) is a recognised complication."
+   },
+   {
+    "t": "Nerve conduction studies are required to confirm the diagnosis.",
+    "ok": false,
+    "why": "Diagnosis is clinical."
+   },
+   {
+    "t": "Pregnancy reduces the incidence of restless legs.",
+    "ok": false,
+    "why": "Pregnancy is a recognised precipitant."
+   }
+  ],
+  "flip": "RLS: clinical diagnosis; check ferritin; beware dopamine agonist augmentation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Venous Leg Ulcer",
+  "stem": "Regarding venous leg ulcers:",
+  "items": [
+   {
+    "t": "They typically occur over the medial malleolus (gaiter area).",
+    "ok": true,
+    "why": "Gaiter area, especially medial, is classic."
+   },
+   {
+    "t": "An ABPI should be measured before applying compression.",
+    "ok": true,
+    "why": "Exclude significant arterial disease before compression."
+   },
+   {
+    "t": "Multilayer compression bandaging is the mainstay of treatment.",
+    "ok": true,
+    "why": "Compression improves healing rates."
+   },
+   {
+    "t": "An ABPI of 0.5 is safe for full compression.",
+    "ok": false,
+    "why": "ABPI <0.8 indicates arterial disease; full compression contraindicated."
+   },
+   {
+    "t": "Lipodermatosclerosis and haemosiderin staining are features of arterial insufficiency.",
+    "ok": false,
+    "why": "These are features of chronic venous hypertension."
+   }
+  ],
+  "flip": "Venous ulcer: gaiter area, check ABPI (>=0.8) then compress.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Legionella",
+  "stem": "Regarding Legionella pneumophila pneumonia:",
+  "items": [
+   {
+    "t": "Hyponatraemia is a recognised feature.",
+    "ok": true,
+    "why": "Hyponatraemia is classically associated."
+   },
+   {
+    "t": "Urinary antigen testing detects serogroup 1 infection.",
+    "ok": true,
+    "why": "Urinary antigen detects serogroup 1 only."
+   },
+   {
+    "t": "It is spread by person-to-person transmission.",
+    "ok": false,
+    "why": "Spread is by inhalation of contaminated water aerosols."
+   },
+   {
+    "t": "Amoxicillin monotherapy is adequate treatment.",
+    "ok": false,
+    "why": "Intracellular organism; treat with a macrolide or fluoroquinolone."
+   },
+   {
+    "t": "Diarrhoea and confusion may accompany the respiratory illness.",
+    "ok": true,
+    "why": "Extrapulmonary features are common."
+   }
+  ],
+  "flip": "Legionella: water aerosols, hyponatraemia, urinary antigen, macrolide/quinolone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Transient Ischaemic Attack",
+  "stem": "Regarding transient ischaemic attack (TIA):",
+  "items": [
+   {
+    "t": "Aspirin 300 mg should be given immediately unless contraindicated.",
+    "ok": true,
+    "why": "NICE recommends immediate aspirin 300 mg."
+   },
+   {
+    "t": "Suspected TIA within the past week should be assessed by a specialist within 24 hours.",
+    "ok": true,
+    "why": "NICE: specialist assessment within 24 hours if the event was in the last week; within 7 days if it was longer ago."
+   },
+   {
+    "t": "Carotid endarterectomy is recommended for symptomatic stenosis of 50-99% (NASCET).",
+    "ok": true,
+    "why": "NICE recommends urgent endarterectomy for 50-99% symptomatic stenosis."
+   },
+   {
+    "t": "The ABCD2 score should be used to triage referral urgency.",
+    "ok": false,
+    "why": "NICE (2019) advises against risk scores such as ABCD2."
+   },
+   {
+    "t": "Diffusion-weighted MRI is preferred over CT to identify ischaemia when imaging is needed.",
+    "ok": true,
+    "why": "MRI DWI is preferred where imaging is required."
+   }
+  ],
+  "flip": "TIA: aspirin 300 mg now, specialist within 24 h; ABCD2 no longer used.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Subarachnoid Haemorrhage",
+  "stem": "Regarding subarachnoid haemorrhage (SAH):",
+  "items": [
+   {
+    "t": "Non-contrast CT within 6 hours of onset has very high sensitivity.",
+    "ok": true,
+    "why": "Sensitivity approaches 100% within 6 h."
+   },
+   {
+    "t": "Xanthochromia on lumbar puncture is best detected at least 12 hours after onset.",
+    "ok": true,
+    "why": "Bilirubin takes ~12 h to form."
+   },
+   {
+    "t": "Nimodipine is given to reduce the risk of delayed cerebral ischaemia.",
+    "ok": true,
+    "why": "Nimodipine 60 mg 4-hourly for 21 days."
+   },
+   {
+    "t": "Hypernatraemia is the commonest electrolyte disturbance after SAH.",
+    "ok": false,
+    "why": "Hyponatraemia (SIADH or cerebral salt wasting) is commonest."
+   },
+   {
+    "t": "Endovascular coiling is generally preferred to clipping where feasible.",
+    "ok": true,
+    "why": "ISAT showed better outcomes with coiling."
+   }
+  ],
+  "flip": "SAH: CT <6 h, LP >=12 h for xanthochromia, nimodipine, coil.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Tuberculosis",
+  "stem": "Regarding antituberculous therapy:",
+  "items": [
+   {
+    "t": "Rifampicin is a potent hepatic enzyme inducer.",
+    "ok": true,
+    "why": "Induces CYP450, reducing levels of warfarin, OCP, steroids."
+   },
+   {
+    "t": "Isoniazid-induced peripheral neuropathy is prevented by pyridoxine.",
+    "ok": true,
+    "why": "Pyridoxine (vitamin B6) prophylaxis is given."
+   },
+   {
+    "t": "Ethambutol can cause optic neuritis.",
+    "ok": true,
+    "why": "Check visual acuity and colour vision before treatment."
+   },
+   {
+    "t": "Pyrazinamide commonly causes hypouricaemia.",
+    "ok": false,
+    "why": "It causes hyperuricaemia and may precipitate gout."
+   },
+   {
+    "t": "Standard pulmonary TB treatment lasts 12 months.",
+    "ok": false,
+    "why": "Standard regimen is 6 months (2 RIPE + 4 RI)."
+   }
+  ],
+  "flip": "TB drugs: R induces enzymes/orange urine, I neuropathy (B6), P gout, E optic neuritis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Delirium",
+  "stem": "An 84-year-old woman becomes acutely confused and drowsy two days after a hip fracture repair. She is taking codeine and has not opened her bowels for 4 days. (a) Name a bedside screening tool for delirium. (b) List three reversible precipitants to look for. (c) Outline non-pharmacological management.",
+  "answer": "- (a) 4AT (or CAM)\n- (b) Opioids/drugs, constipation, urinary retention, infection (UTI/chest), hypoxia, electrolyte disturbance, pain, dehydration\n- (c) Reorientation, glasses/hearing aids, consistent staff, sleep hygiene, mobilise, hydration, treat constipation, avoid catheters and restraint",
+  "points": [
+   "4AT or CAM named",
+   "Drugs (opioids) as precipitant",
+   "Constipation/urinary retention",
+   "Infection/hypoxia/electrolytes",
+   "Reorientation and sensory aids",
+   "Avoid sedation where possible"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Giant Cell Arteritis",
+  "stem": "A 72-year-old man presents with new temporal headache, scalp tenderness and jaw claudication. ESR is 90 mm/h. He has no visual symptoms. (a) What is the immediate management? (b) Which investigations confirm the diagnosis? (c) Name two long-term considerations.",
+  "answer": "- (a) Start prednisolone 40-60 mg daily immediately; urgent referral\n- (b) Temporal artery biopsy (within 1-2 weeks of steroids) and/or temporal artery ultrasound (halo sign)\n- (c) Bone protection (bisphosphonate, calcium/vitamin D), PPI, monitor glucose, slow steroid taper; consider tocilizumab for relapse",
+  "points": [
+   "Immediate high-dose prednisolone",
+   "Do not delay for biopsy",
+   "Temporal artery biopsy or ultrasound",
+   "Bone protection",
+   "Steroid taper/side-effect monitoring"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Normal Pressure Hydrocephalus",
+  "stem": "A 76-year-old man has a 6-month history of unsteady 'shuffling' gait, urinary urgency with incontinence and slowed thinking. (a) What is the likely diagnosis? (b) What would CT head show? (c) Which test predicts benefit from definitive treatment and what is that treatment?",
+  "answer": "- (a) Normal pressure hydrocephalus\n- (b) Enlarged ventricles disproportionate to sulcal atrophy\n- (c) High-volume lumbar tap test; ventriculoperitoneal shunt",
+  "points": [
+   "NPH",
+   "Ventriculomegaly out of proportion to atrophy",
+   "Lumbar tap test",
+   "VP shunt"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Dementia with Lewy Bodies",
+  "stem": "A 78-year-old man has fluctuating cognition, vivid visual hallucinations of children in his room and mild bradykinesia. He acts out his dreams at night. (a) What is the most likely diagnosis? (b) Which drug class must be avoided and why? (c) What is first-line pharmacological treatment?",
+  "answer": "- (a) Dementia with Lewy bodies\n- (b) Antipsychotics (especially typical, e.g. haloperidol): severe neuroleptic sensitivity reactions, worsening parkinsonism, increased mortality\n- (c) Acetylcholinesterase inhibitor (donepezil or rivastigmine)",
+  "points": [
+   "DLB",
+   "Avoid antipsychotics",
+   "Neuroleptic sensitivity",
+   "Donepezil/rivastigmine"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Myasthenia Gravis",
+  "stem": "A 68-year-old woman with known myasthenia gravis develops worsening dysphagia and breathlessness after starting a new antibiotic. (a) What is this complication called? (b) How should respiratory function be monitored? (c) List two specific treatments.",
+  "answer": "- (a) Myasthenic crisis\n- (b) Serial forced vital capacity (FVC); consider ventilation if FVC falls (e.g. <20 mL/kg)\n- (c) IV immunoglobulin or plasma exchange; corticosteroids; stop precipitating drug (e.g. aminoglycoside, macrolide, quinolone)",
+  "points": [
+   "Myasthenic crisis",
+   "Serial FVC",
+   "IVIg or plasma exchange",
+   "Stop precipitant",
+   "ITU/ventilatory support"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Venous Leg Ulcer",
+  "stem": "An 80-year-old woman has a shallow, exuding ulcer above the medial malleolus with surrounding brown skin staining and varicose veins. (a) What investigation is essential before treatment? (b) What is the mainstay of treatment? (c) Give one cut-off value that contraindicates full compression.",
+  "answer": "- (a) Ankle-brachial pressure index (ABPI) by Doppler\n- (b) Multilayer graduated compression bandaging, leg elevation, simple non-adherent dressings\n- (c) ABPI <0.8 (refer to vascular); ABPI >1.3 suggests calcified vessels and is unreliable",
+  "points": [
+   "ABPI",
+   "Compression bandaging",
+   "ABPI <0.8 contraindicates full compression",
+   "Leg elevation/mobility"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Subarachnoid Haemorrhage",
+  "stem": "A 58-year-old woman has a sudden severe occipital headache 'like being hit with a bat'. CT head at 14 hours is normal. (a) What is the next investigation and when? (b) What finding confirms the diagnosis? (c) Name one drug used after diagnosis and its purpose.",
+  "answer": "- (a) Lumbar puncture at least 12 hours after onset\n- (b) Xanthochromia (bilirubin on spectrophotometry)\n- (c) Nimodipine to prevent delayed cerebral ischaemia (vasospasm)",
+  "points": [
+   "LP >=12 h after onset",
+   "Xanthochromia",
+   "Nimodipine",
+   "Prevents vasospasm/delayed ischaemia"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Pressure Ulcers",
+  "stem": "A bed-bound 88-year-old man has a sacral wound with full-thickness skin loss and visible subcutaneous fat but no exposed bone or tendon. (a) What category is this ulcer? (b) Name a risk assessment tool. (c) List three management measures.",
+  "answer": "- (a) Category 3\n- (b) Waterlow score (or Braden)\n- (c) Pressure-relieving mattress, 2-4 hourly repositioning, nutritional assessment, moisture/continence care, appropriate dressings, debridement of necrotic tissue",
+  "points": [
+   "Category 3",
+   "Waterlow/Braden",
+   "Pressure relief and repositioning",
+   "Nutrition",
+   "Wound care/dressings"
+  ],
+  "check": false
+ }
 ]

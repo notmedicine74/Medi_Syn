@@ -1,0 +1,470 @@
+[
+ {
+  "id": "mrcp1g-rheumatology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Gout",
+  "stem": "A 56-year-old man of Han Chinese ancestry with recurrent gout and CKD stage 3 is due to start urate-lowering therapy with allopurinol.\nWhich test is most appropriate before the first dose?",
+  "opts": [
+   {
+    "t": "HLA-B*57:01 genotyping",
+    "ok": false,
+    "why": "Predicts abacavir hypersensitivity."
+   },
+   {
+    "t": "HLA-B*58:01 genotyping",
+    "ok": true,
+    "why": "This allele strongly predicts severe cutaneous reactions to allopurinol."
+   },
+   {
+    "t": "HLA-B27 typing",
+    "ok": false,
+    "why": "Associated with spondyloarthritis, not drug reactions."
+   },
+   {
+    "t": "Thiopurine methyltransferase activity",
+    "ok": false,
+    "why": "Relevant before azathioprine, not allopurinol."
+   },
+   {
+    "t": "Glucose-6-phosphate dehydrogenase activity",
+    "ok": false,
+    "why": "Needed before rasburicase rather than allopurinol."
+   }
+  ],
+  "flip": "Check HLA-B*58:01 in high-risk ancestries before allopurinol.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 48-year-old woman with psoriatic arthritis remains active despite two conventional DMARDs and is to start adalimumab. She has no respiratory symptoms.\nWhich assessment is essential before treatment?",
+  "opts": [
+   {
+    "t": "Bone marrow aspirate",
+    "ok": false,
+    "why": "Not part of routine biological screening."
+   },
+   {
+    "t": "Serum anti-dsDNA titre alone",
+    "ok": false,
+    "why": "Does not identify the main infective risk."
+   },
+   {
+    "t": "Interferon-gamma release assay and chest X-ray",
+    "ok": true,
+    "why": "TNF blockade can reactivate latent tuberculosis."
+   },
+   {
+    "t": "Ophthalmic retinal imaging",
+    "ok": false,
+    "why": "This is monitoring for hydroxychloroquine."
+   },
+   {
+    "t": "Echocardiogram for all patients",
+    "ok": false,
+    "why": "Only needed if heart failure is suspected."
+   }
+  ],
+  "flip": "Screen for latent TB and hepatitis before anti-TNF therapy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 39-year-old woman on tocilizumab for adult-onset Still's disease has cough, malaise and new right basal crackles. Temperature is 37.4 C and CRP is <3 mg/L.\nHow should the CRP result be interpreted?",
+  "opts": [
+   {
+    "t": "It shows that symptoms are due to a flare of Still's disease",
+    "ok": false,
+    "why": "CRP cannot make that distinction here."
+   },
+   {
+    "t": "It suggests a viral rather than bacterial cause",
+    "ok": false,
+    "why": "CRP is suppressed regardless of the organism."
+   },
+   {
+    "t": "It indicates that the drug is no longer working",
+    "ok": false,
+    "why": "Loss of effect would be expected to raise CRP."
+   },
+   {
+    "t": "It excludes bacterial pneumonia",
+    "ok": false,
+    "why": "A normal value cannot be relied on with this drug."
+   },
+   {
+    "t": "It is unreliable because interleukin-6 blockade suppresses CRP synthesis",
+    "ok": true,
+    "why": "The liver needs IL-6 signalling to make CRP, so serious infection can be masked."
+   }
+  ],
+  "flip": "On tocilizumab, a normal CRP does not exclude infection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 31-year-old woman with psoriatic arthritis stopped leflunomide last month and wishes to conceive soon.\nWhat is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Wait 2 weeks and then try to conceive",
+    "ok": false,
+    "why": "The half-life is far too long for this to be safe."
+   },
+   {
+    "t": "Advise conception immediately as the drug has been stopped",
+    "ok": false,
+    "why": "Teriflunomide may still be present at teratogenic levels."
+   },
+   {
+    "t": "Give a colestyramine washout and confirm low metabolite levels",
+    "ok": true,
+    "why": "The active metabolite persists for many months through enterohepatic recycling."
+   },
+   {
+    "t": "Give high-dose folic acid to reverse the effect",
+    "ok": false,
+    "why": "Leflunomide inhibits pyrimidine synthesis, not folate metabolism."
+   },
+   {
+    "t": "Switch to methotrexate until pregnancy is confirmed",
+    "ok": false,
+    "why": "Methotrexate is also teratogenic."
+   }
+  ],
+  "flip": "Leflunomide needs active washout before pregnancy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Ankylosing Spondylitis",
+  "stem": "A 29-year-old man with ankylosing spondylitis and active Crohn disease has persistent back pain despite two NSAIDs.\nWhich biological therapy is most appropriate?",
+  "opts": [
+   {
+    "t": "Etanercept",
+    "ok": false,
+    "why": "Helps the spine but is ineffective for Crohn disease."
+   },
+   {
+    "t": "Secukinumab",
+    "ok": false,
+    "why": "IL-17A blockade can worsen inflammatory bowel disease."
+   },
+   {
+    "t": "Adalimumab",
+    "ok": true,
+    "why": "A monoclonal anti-TNF treats both the spinal and bowel disease."
+   },
+   {
+    "t": "Tocilizumab",
+    "ok": false,
+    "why": "IL-6 blockade does not work in axial disease."
+   },
+   {
+    "t": "Rituximab",
+    "ok": false,
+    "why": "Not effective in axial spondyloarthritis."
+   }
+  ],
+  "flip": "Axial spondyloarthritis with Crohn disease: use a monoclonal anti-TNF.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Ankylosing Spondylitis",
+  "stem": "A 60-year-old man with long-standing ankylosing spondylitis and a fused spine has new neck pain after a minor fall from standing. Neurology is normal and cervical radiographs show no definite abnormality.\nWhat is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Immobilise in his usual posture and arrange CT of the whole spine",
+    "ok": true,
+    "why": "The rigid osteoporotic spine fractures unstably and plain films often miss it."
+   },
+   {
+    "t": "Fit a rigid collar forcing the neck into neutral",
+    "ok": false,
+    "why": "Forcing a fused kyphotic neck can displace a fracture."
+   },
+   {
+    "t": "Reassure him and prescribe an NSAID",
+    "ok": false,
+    "why": "An occult unstable fracture could cause cord injury."
+   },
+   {
+    "t": "Repeat the radiographs in 2 weeks",
+    "ok": false,
+    "why": "Delay risks neurological deterioration."
+   },
+   {
+    "t": "Refer for neck mobilisation physiotherapy",
+    "ok": false,
+    "why": "Movement of an unrecognised fracture is dangerous."
+   }
+  ],
+  "flip": "Fused spine plus minor trauma plus pain: assume fracture until cross-sectional imaging excludes it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyositis",
+  "stem": "A 66-year-old man on atorvastatin has progressive proximal weakness that continues 3 months after stopping it. CK is 6500 U/L (<200) and biopsy shows necrotic fibres with little inflammation.\nWhich antibody is most likely?",
+  "opts": [
+   {
+    "t": "Anti-HMG-CoA reductase",
+    "ok": true,
+    "why": "Marks statin-associated immune-mediated necrotising myopathy."
+   },
+   {
+    "t": "Anti-Jo-1",
+    "ok": false,
+    "why": "Associated with antisynthetase syndrome and lung disease."
+   },
+   {
+    "t": "Anti-Mi-2",
+    "ok": false,
+    "why": "Associated with classic dermatomyositis."
+   },
+   {
+    "t": "Anti-voltage-gated calcium channel",
+    "ok": false,
+    "why": "Found in Lambert-Eaton syndrome."
+   },
+   {
+    "t": "Anti-acetylcholine receptor",
+    "ok": false,
+    "why": "Found in myasthenia gravis with normal CK."
+   }
+  ],
+  "flip": "Weakness persisting after statin withdrawal: test anti-HMGCR and immunosuppress.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyositis",
+  "stem": "A 58-year-old woman has a heliotrope rash, papules over the knuckles and proximal weakness. Anti-TIF1-gamma antibodies are positive.\nWhich is the most important next step alongside treating the myositis?",
+  "opts": [
+   {
+    "t": "Test for HLA-B27",
+    "ok": false,
+    "why": "Relevant to spondyloarthritis only."
+   },
+   {
+    "t": "Arrange renal biopsy",
+    "ok": false,
+    "why": "Renal disease is not characteristic."
+   },
+   {
+    "t": "Arrange temporal artery biopsy",
+    "ok": false,
+    "why": "There is no feature of giant cell arteritis."
+   },
+   {
+    "t": "Screen for latent viral myocarditis",
+    "ok": false,
+    "why": "Not the association of this antibody."
+   },
+   {
+    "t": "Screen for an underlying malignancy",
+    "ok": true,
+    "why": "This antibody carries a high risk of cancer-associated dermatomyositis."
+   }
+  ],
+  "flip": "Anti-TIF1-gamma dermatomyositis in adults: search for cancer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Polymyositis",
+  "stem": "A 68-year-old man has 3 years of slowly progressive falls and difficulty gripping. There is asymmetric weakness of the finger flexors and quadriceps. CK is 420 U/L (<200) and prednisolone has not helped.\nWhat is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Polymyositis",
+    "ok": false,
+    "why": "Causes symmetrical proximal weakness and usually responds to immunosuppression."
+   },
+   {
+    "t": "Polymyalgia rheumatica",
+    "ok": false,
+    "why": "Causes pain and stiffness without true weakness or raised CK."
+   },
+   {
+    "t": "Steroid-induced myopathy",
+    "ok": false,
+    "why": "Symptoms began before treatment and CK is normally not raised."
+   },
+   {
+    "t": "Myasthenia gravis",
+    "ok": false,
+    "why": "Causes fatigable weakness with normal CK."
+   },
+   {
+    "t": "Inclusion body myositis",
+    "ok": true,
+    "why": "Older men with finger flexor and quadriceps weakness that resists steroids."
+   }
+  ],
+  "flip": "Finger flexor plus quadriceps weakness in an older man: inclusion body myositis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Pseudogout",
+  "stem": "A 43-year-old man has an acute knee effusion containing positively birefringent rhomboid crystals. He has fatigue and bronzed skin.\nWhich investigation is most likely to identify the underlying cause?",
+  "opts": [
+   {
+    "t": "Serum copper",
+    "ok": false,
+    "why": "Wilson disease is not the best explanation for these features."
+   },
+   {
+    "t": "Serum angiotensin-converting enzyme",
+    "ok": false,
+    "why": "Not linked to pyrophosphate deposition."
+   },
+   {
+    "t": "Serum ferritin and transferrin saturation",
+    "ok": true,
+    "why": "Early calcium pyrophosphate disease should prompt testing for haemochromatosis."
+   },
+   {
+    "t": "Serum urate",
+    "ok": false,
+    "why": "Relates to gout, which has negatively birefringent needles."
+   },
+   {
+    "t": "Anti-CCP antibodies",
+    "ok": false,
+    "why": "Test for rheumatoid arthritis, not a metabolic cause."
+   }
+  ],
+  "flip": "CPPD under 55: check iron, calcium, PTH, magnesium and phosphate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "Regarding adverse effects of disease-modifying drugs:",
+  "items": [
+   {
+    "t": "Methotrexate can cause an acute pneumonitis.",
+    "ok": true,
+    "why": "New cough and breathlessness need urgent assessment."
+   },
+   {
+    "t": "Sulfasalazine can cause reversible oligospermia.",
+    "ok": true,
+    "why": "Sperm counts recover after stopping."
+   },
+   {
+    "t": "Hydroxychloroquine requires weekly full blood count monitoring.",
+    "ok": false,
+    "why": "The main monitoring concern is retinal toxicity."
+   },
+   {
+    "t": "Leflunomide can raise blood pressure.",
+    "ok": true,
+    "why": "Blood pressure should be monitored."
+   },
+   {
+    "t": "Rituximab depletes CD4 T lymphocytes as its primary action.",
+    "ok": false,
+    "why": "It targets CD20 on B cells."
+   }
+  ],
+  "flip": "Match each DMARD with its signature toxicity and monitoring.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-rheumatology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "rheumatology",
+  "topic": "Gout",
+  "stem": "Regarding gout and its treatment:",
+  "items": [
+   {
+    "t": "Thiazide diuretics raise serum urate.",
+    "ok": true,
+    "why": "They reduce renal urate excretion."
+   },
+   {
+    "t": "A normal serum urate during an acute attack excludes gout.",
+    "ok": false,
+    "why": "Levels often fall during a flare."
+   },
+   {
+    "t": "Febuxostat inhibits xanthine oxidase.",
+    "ok": true,
+    "why": "It is an alternative to allopurinol."
+   },
+   {
+    "t": "Losartan has a modest uricosuric effect.",
+    "ok": true,
+    "why": "It is useful when hypertension coexists."
+   },
+   {
+    "t": "Colchicine acts by blocking urate production.",
+    "ok": false,
+    "why": "It disrupts microtubules and neutrophil activity."
+   }
+  ],
+  "flip": "Check urate after the flare and treat to target.",
+  "check": false
+ }
+]

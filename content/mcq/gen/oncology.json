@@ -1,22 +1,782 @@
 [
-{"id": "mrcp1g-oncology-01", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Bladder Cancer", "stem": "A 48-year-old man who grew up in the Nile delta and had recurrent painless haematuria as a teenager now presents with visible haematuria and frequency. Cystoscopy shows a solid tumour on the bladder wall with surrounding calcified, thickened mucosa. Which histological type is most likely?", "opts": [{"t": "Transitional (urothelial) cell carcinoma", "ok": false, "why": "Most common bladder cancer overall (smoking, aniline dyes), but chronic schistosomiasis predisposes to a different type."}, {"t": "Squamous cell carcinoma", "ok": true, "why": "Chronic Schistosoma haematobium infection causes squamous metaplasia and squamous cell carcinoma of the bladder."}, {"t": "Adenocarcinoma", "ok": false, "why": "Associated with urachal remnants and bladder exstrophy."}, {"t": "Small cell carcinoma", "ok": false, "why": "Rare, aggressive neuroendocrine bladder tumour without this association."}, {"t": "Leiomyosarcoma", "ok": false, "why": "Rare mesenchymal tumour; associated with prior cyclophosphamide or radiotherapy."}], "flip": "Bladder: TCC (smoking, aniline dyes, rubber industry, cyclophosphamide); squamous cell (schistosomiasis, chronic catheters/stones).", "check": false},
-{"id": "mrcp1g-oncology-02", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Bladder Cancer", "stem": "A 64-year-old man who has smoked 30 pack-years presents with two episodes of painless visible haematuria. Urine culture is negative. Renal function is normal. He is referred on a suspected cancer pathway. Which investigation is most appropriate to confirm or exclude a bladder tumour?", "opts": [{"t": "Urine cytology", "ok": false, "why": "Low sensitivity for low-grade tumours; cannot exclude cancer."}, {"t": "Renal tract ultrasound", "ok": false, "why": "Used for the upper tracts; cannot reliably exclude bladder tumours."}, {"t": "Flexible cystoscopy", "ok": true, "why": "Flexible cystoscopy (with biopsy/TURBT if a lesion is seen) is the key diagnostic test for bladder cancer."}, {"t": "CT colonography", "ok": false, "why": "Investigation for colorectal cancer."}, {"t": "Prostate-specific antigen", "ok": false, "why": "Not an investigation of haematuria."}], "flip": "Visible haematuria >=45 y: 2-week-wait; flexible cystoscopy + upper tract imaging (CT urogram/ultrasound).", "check": false},
-{"id": "mrcp1g-oncology-03", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Bladder Cancer", "stem": "A 70-year-old woman undergoes transurethral resection of a bladder tumour (TURBT). Histology shows a high-grade (G3) urothelial carcinoma invading the lamina propria (T1) but not the detrusor muscle; detrusor muscle is present in the specimen. CT shows no nodal or distant disease. What is the most appropriate next management?", "opts": [{"t": "Surveillance cystoscopy at 12 months only", "ok": false, "why": "For low-risk disease; inadequate for high-risk NMIBC."}, {"t": "Repeat TURBT within 6 weeks followed by intravesical BCG", "ok": true, "why": "High-risk non-muscle-invasive bladder cancer: re-resection within 6 weeks and induction plus maintenance intravesical BCG (or primary cystectomy in selected patients)."}, {"t": "Single post-operative instillation of intravesical mitomycin only", "ok": false, "why": "Used for low-risk tumours; insufficient for T1G3."}, {"t": "Systemic cisplatin-based chemotherapy", "ok": false, "why": "Neoadjuvant/metastatic setting for muscle-invasive disease."}, {"t": "External beam radiotherapy", "ok": false, "why": "Radical option for muscle-invasive disease, not standard first line for NMIBC."}], "flip": "High-risk NMIBC (TaG3/T1): re-TURBT within 6 weeks + intravesical BCG (immune adjuvant); lifelong cystoscopic follow-up.", "check": false},
-{"id": "mrcp1g-oncology-04", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Breathlessness", "stem": "A 74-year-old man with metastatic non-small cell lung cancer, under palliative care, is breathless at rest. SpO2 is 95% on air. A recent chest X-ray showed no effusion, his haemoglobin is 121 g/L, and a pulmonary embolism has been excluded. Fan and positioning measures have helped only partly. He has normal renal function and is not anxious. What is the most appropriate drug treatment for his breathlessness?", "opts": [{"t": "Supplemental oxygen via nasal cannulae", "ok": false, "why": "Not indicated for breathlessness in a patient who is not hypoxaemic."}, {"t": "Low-dose immediate-release oral morphine", "ok": true, "why": "Opioids reduce the sensation of breathlessness; start low-dose oral immediate-release morphine for refractory breathlessness in advanced cancer."}, {"t": "Regular oral lorazepam", "ok": false, "why": "Benzodiazepines are second line, mainly when anxiety contributes or in the last days of life."}, {"t": "Nebulised salbutamol", "ok": false, "why": "Only helpful if there is reversible airways obstruction."}, {"t": "Oral dexamethasone", "ok": false, "why": "Used for specific causes such as lymphangitis or airway obstruction, not general breathlessness."}], "flip": "Palliative breathlessness: treat reversible causes, non-drug measures (fan), then low-dose oral morphine; benzodiazepine if anxiety; oxygen only if hypoxic.", "check": false},
-{"id": "mrcp1g-oncology-05", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Cervical Cancer", "stem": "A 33-year-old woman is diagnosed with squamous cell carcinoma of the cervix. Tumour tissue is positive for HPV type 16 DNA. Which molecular mechanism best explains the oncogenic effect of this virus?", "opts": [{"t": "Viral E6 protein promotes degradation of p53 and E7 protein inactivates retinoblastoma protein", "ok": true, "why": "High-risk HPV E6 targets p53 for degradation and E7 binds and inactivates Rb, releasing E2F and driving cell cycle progression."}, {"t": "Viral integration activates the MYC proto-oncogene by translocation", "ok": false, "why": "MYC translocation t(8;14) characterises Burkitt lymphoma (EBV-associated)."}, {"t": "Viral LMP1 mimics a constitutively active CD40 receptor", "ok": false, "why": "Mechanism of Epstein-Barr virus."}, {"t": "Viral Tax protein transactivates host growth genes", "ok": false, "why": "Mechanism of HTLV-1 in adult T-cell leukaemia."}, {"t": "Chronic inflammation causes repeated hepatocyte-like regeneration", "ok": false, "why": "Indirect mechanism of hepatitis B/C in hepatocellular carcinoma."}], "flip": "HPV 16 and 18 cause about 75% of cervical cancers; E6 inhibits p53, E7 inhibits Rb; prevented by HPV vaccination.", "check": false},
-{"id": "mrcp1g-oncology-06", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Cervical Cancer", "stem": "A 29-year-old woman attends routine NHS cervical screening. The sample is positive for high-risk HPV, and reflex cytology shows high-grade dyskaryosis (moderate). She is asymptomatic. What is the most appropriate next step?", "opts": [{"t": "Repeat HPV testing in 12 months", "ok": false, "why": "For HPV-positive samples with normal cytology."}, {"t": "Return to routine recall", "ok": false, "why": "For HPV-negative samples; routine recall at this age is now 5-yearly in England (from July 2025), as in Scotland and Wales."}, {"t": "Refer for colposcopy", "ok": true, "why": "Abnormal cytology in an HPV-positive sample requires colposcopic assessment (urgent for high-grade dyskaryosis)."}, {"t": "Perform a total abdominal hysterectomy", "ok": false, "why": "Grossly excessive without histological diagnosis."}, {"t": "Start a course of antiviral therapy", "ok": false, "why": "No effective antiviral treatment for HPV infection exists."}], "flip": "Cervical screening: HPV primary testing; HPV+ with abnormal cytology -> colposcopy; HPV+ normal cytology -> repeat in 12 months.", "check": false},
-{"id": "mrcp1g-oncology-07", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Kidney and Urinary Tract Tumours", "stem": "A 61-year-old male smoker presents with visible haematuria, left loin pain and weight loss. He has recently developed a left-sided varicocele that does not empty on lying down. Hb 188 g/L, haematocrit 0.56. CT shows a 7 cm solid enhancing mass in the left kidney with tumour extending into the left renal vein. What is the most likely histological type?", "opts": [{"t": "Clear cell renal cell carcinoma", "ok": true, "why": "Clear cell carcinoma is the commonest renal adenocarcinoma; renal vein invasion causes left varicocele and EPO secretion causes polycythaemia."}, {"t": "Oncocytoma", "ok": false, "why": "Benign; typically a central stellate scar and does not invade the renal vein."}, {"t": "Angiomyolipoma", "ok": false, "why": "Fat-containing benign tumour, associated with tuberous sclerosis."}, {"t": "Wilms tumour", "ok": false, "why": "Childhood tumour, peak age 1-3 years."}, {"t": "Transitional cell carcinoma of the renal pelvis", "ok": false, "why": "Arises in the collecting system rather than as a solid parenchymal mass with polycythaemia."}], "flip": "RCC: haematuria, loin pain, mass; left varicocele (renal vein invasion); paraneoplastic polycythaemia (EPO), hypercalcaemia (PTHrP), Stauffer syndrome.", "check": false},
-{"id": "mrcp1g-oncology-08", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Kidney and Urinary Tract Tumours", "stem": "A 34-year-old woman is found to have multiple bilateral renal masses, cysts in the pancreas and a cerebellar haemangioblastoma. She had laser treatment for a retinal angioma at 22 and her father had an adrenal phaeochromocytoma. A germline mutation in which gene is most likely?", "opts": [{"t": "TSC2", "ok": false, "why": "Tuberous sclerosis: angiomyolipomas, ash-leaf macules, epilepsy."}, {"t": "VHL", "ok": true, "why": "Von Hippel-Lindau (autosomal dominant tumour suppressor, chromosome 3p): bilateral clear cell RCC, retinal and CNS haemangioblastomas, phaeochromocytoma, pancreatic cysts."}, {"t": "RET", "ok": false, "why": "MEN2: medullary thyroid cancer, phaeochromocytoma, hyperparathyroidism."}, {"t": "NF1", "ok": false, "why": "Neurofibromatosis type 1: neurofibromas, cafe-au-lait macules, phaeochromocytoma."}, {"t": "WT1", "ok": false, "why": "Associated with Wilms tumour in children."}], "flip": "VHL: AD, chromosome 3p; multiple bilateral clear cell RCC, haemangioblastomas (retina, cerebellum, spine), phaeochromocytoma.", "check": false},
-{"id": "mrcp1g-oncology-09", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Kidney and Urinary Tract Tumours", "stem": "A 3-year-old boy is brought by his mother, who felt a large mass while bathing him. He is otherwise well, with mild hypertension. Examination shows a smooth, firm left flank mass that does not cross the midline. Urinary catecholamine metabolites are normal. Ultrasound shows a solid mass arising from the left kidney. What is the most likely diagnosis?", "opts": [{"t": "Neuroblastoma", "ok": false, "why": "Arises from the adrenal/sympathetic chain, often crosses the midline, raised urinary catecholamines, child usually unwell."}, {"t": "Wilms tumour (nephroblastoma)", "ok": true, "why": "Peak age 1-3 years, well child with a smooth flank mass not crossing the midline, from embryonic renal tissue (WT1/WT2)."}, {"t": "Renal cell carcinoma", "ok": false, "why": "Adult tumour, rare in young children."}, {"t": "Hydronephrosis due to pelviureteric junction obstruction", "ok": false, "why": "Would be cystic, not solid, on ultrasound."}, {"t": "Burkitt lymphoma", "ok": false, "why": "Abdominal Burkitt typically involves bowel/ileocaecal region with rapid growth."}], "flip": "Wilms tumour: age 1-3, flank mass not crossing midline, WT1; associations WAGR, Beckwith-Wiedemann; good prognosis (about 90% 5-year survival).", "check": false},
-{"id": "mrcp1g-oncology-10", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Metastatic Bone Cancer", "stem": "A 76-year-old man presents with low back pain and weight loss. Alkaline phosphatase is 640 U/L (30-130), adjusted calcium 2.38 mmol/L. Plain radiographs of the lumbar spine and pelvis show multiple dense, sclerotic lesions. Which primary tumour is most likely?", "opts": [{"t": "Renal cell carcinoma", "ok": false, "why": "Bone metastases are typically lytic and expansile."}, {"t": "Prostate adenocarcinoma", "ok": true, "why": "Prostate cancer characteristically causes osteoblastic (sclerotic) metastases with high ALP."}, {"t": "Multiple myeloma", "ok": false, "why": "Purely lytic lesions with normal ALP."}, {"t": "Thyroid carcinoma", "ok": false, "why": "Bone metastases are typically lytic."}, {"t": "Small cell lung carcinoma", "ok": false, "why": "Lung metastases are usually lytic."}], "flip": "Sclerotic bone mets = prostate (also some breast); lytic = myeloma, kidney, thyroid, lung; >80% of bone mets come from prostate, breast or lung.", "check": false},
-{"id": "mrcp1g-oncology-11", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Metastatic Bone Cancer", "stem": "A 68-year-old woman with known metastatic breast cancer has 2 weeks of worsening thoracic back pain, worse lying flat, and 24 hours of bilateral leg weakness with numbness below the umbilicus. Power is 3/5 in both legs. Bladder function is normal. What is the most appropriate immediate management?", "opts": [{"t": "Oral dexamethasone 16 mg and MRI of the whole spine within 24 hours", "ok": true, "why": "Suspected metastatic spinal cord compression with neurological deficit: give dexamethasone 16 mg immediately and arrange whole-spine MRI within 24 hours, then definitive surgery or radiotherapy."}, {"t": "Plain radiographs of the thoracic spine and review in clinic", "ok": false, "why": "X-rays cannot exclude cord compression; delay worsens neurological outcome."}, {"t": "Lumbar puncture", "ok": false, "why": "Not indicated and potentially harmful with a compressive lesion."}, {"t": "Isotope bone scan within 1 week", "ok": false, "why": "Does not image the cord and is too slow."}, {"t": "Intravenous zoledronic acid alone", "ok": false, "why": "Helps bone pain and hypercalcaemia but does not treat cord compression."}], "flip": "MSCC: dexamethasone 16 mg stat, whole-spine MRI within 24 h, then surgery or radiotherapy; ambulatory status at treatment predicts outcome.", "check": false},
-{"id": "mrcp1g-oncology-12", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Metastatic Bone Cancer", "stem": "A 59-year-old woman with metastatic breast cancer presents with confusion, thirst and constipation. Adjusted calcium 3.61 mmol/L (2.20-2.60), urea 11.2 mmol/L, creatinine 128 µmol/L (baseline 80). She is clinically dehydrated. What is the most appropriate initial management?", "opts": [{"t": "Intravenous 0.9% sodium chloride rehydration followed by intravenous zoledronic acid", "ok": true, "why": "Severe hypercalcaemia of malignancy: rehydrate with IV saline first, then IV bisphosphonate (dose adjusted to renal function)."}, {"t": "Intravenous furosemide as first-line therapy", "ok": false, "why": "Loop diuretics before rehydration worsen dehydration; not routinely used."}, {"t": "Oral alendronic acid", "ok": false, "why": "Too slow and poorly absorbed for acute severe hypercalcaemia."}, {"t": "Intravenous hydrocortisone", "ok": false, "why": "Useful for vitamin D-mediated hypercalcaemia (lymphoma, sarcoid), not PTHrP/bony metastatic hypercalcaemia."}, {"t": "Oral cinacalcet", "ok": false, "why": "Calcimimetic for hyperparathyroidism."}], "flip": "Hypercalcaemia of malignancy: IV 0.9% saline then IV bisphosphonate (zoledronic acid/pamidronate); denosumab if refractory.", "check": false},
-{"id": "mrcp1g-oncology-13", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Metastatic Bone Cancer", "stem": "A 67-year-old man has back pain, anaemia, raised total protein and a serum paraprotein. Plain radiographs show multiple punched-out lesions in the skull and spine, yet an isotope (technetium-99m) bone scan is reported as normal. What is the best explanation for the normal bone scan?", "opts": [{"t": "The isotope is taken up only by tumour cells of epithelial origin", "ok": false, "why": "Bone scintigraphy does not depend on tumour cell type."}, {"t": "Uptake depends on osteoblastic activity, which is suppressed in myeloma", "ok": true, "why": "Bone scans detect reactive bone formation; purely lytic lesions with osteoblast suppression (myeloma) may not show increased uptake."}, {"t": "The lesions are too small to be detected by any imaging", "ok": false, "why": "They are already visible on plain radiographs."}, {"t": "Hypercalcaemia blocks isotope binding to hydroxyapatite", "ok": false, "why": "Not a recognised mechanism."}, {"t": "Paraprotein binds and neutralises the isotope in the plasma", "ok": false, "why": "Not a recognised mechanism."}], "flip": "Isotope bone scans rely on osteoblastic activity: may be falsely negative in myeloma; use whole-body MRI/low-dose CT.", "check": false},
-{"id": "mrcp1g-oncology-14", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Prostate Cancer", "stem": "A 72-year-old man is diagnosed with metastatic prostate cancer with multiple painful bone deposits in the thoracic spine but no neurological deficit. The urologist plans androgen deprivation therapy with a gonadorelin (LHRH) analogue, goserelin. What should be started before the first goserelin injection?", "opts": [{"t": "Finasteride", "ok": false, "why": "5-alpha-reductase inhibitor used for BPH; does not block the testosterone surge."}, {"t": "An anti-androgen such as bicalutamide or cyproterone acetate", "ok": true, "why": "LHRH agonists cause an initial LH and testosterone surge (tumour flare), risking cord compression; start an anti-androgen beforehand and continue for the first weeks."}, {"t": "Tamsulosin", "ok": false, "why": "Alpha-blocker for lower urinary tract symptoms."}, {"t": "Oral prednisolone", "ok": false, "why": "Used with abiraterone or docetaxel, not to prevent flare."}, {"t": "Diethylstilbestrol", "ok": false, "why": "Oestrogen now rarely used; thrombotic risk, not standard flare cover."}], "flip": "LHRH agonists (goserelin, leuprorelin): initial testosterone surge -> tumour flare; cover with anti-androgen; continuous stimulation then suppresses LH.", "check": false},
-{"id": "mrcp1g-oncology-15", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Prostate Cancer", "stem": "A 61-year-old man asks his GP for a PSA test because his brother was recently diagnosed with prostate cancer. He is currently being treated with antibiotics for a urine infection confirmed on culture 5 days ago, with dysuria and frequency. What is the most appropriate advice about PSA testing?", "opts": [{"t": "Test PSA today, as infection does not affect the result", "ok": false, "why": "UTI and prostatitis can markedly raise PSA."}, {"t": "Defer PSA testing until at least 6 weeks after the infection has been treated", "ok": true, "why": "Active or recent urinary infection can raise PSA; postpone testing for at least 6 weeks after treatment."}, {"t": "Refer directly for transrectal prostate biopsy", "ok": false, "why": "No indication without a raised PSA or abnormal DRE."}, {"t": "Measure free-to-total PSA ratio today instead", "ok": false, "why": "Also affected by infection; does not avoid false positives."}, {"t": "PSA testing is not appropriate because of his family history", "ok": false, "why": "Family history increases risk and is a reason to discuss testing."}], "flip": "PSA can be raised by UTI/prostatitis (defer 6 weeks), ejaculation or vigorous exercise (48 h), biopsy, catheterisation and BPH.", "check": false},
-{"id": "mrcp1g-oncology-16", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Prostate Cancer", "stem": "A 66-year-old man has a PSA of 9.2 ng/mL (age-specific upper limit 4.5) on two occasions, with no urinary infection. Digital rectal examination reveals a mildly enlarged prostate without nodules. He is fit and wishes to proceed with investigation. According to UK guidance, what is the most appropriate first investigation in secondary care?", "opts": [{"t": "Multiparametric MRI of the prostate", "ok": true, "why": "NICE recommends multiparametric MRI as the first-line investigation for suspected clinically localised prostate cancer, to guide or avoid biopsy."}, {"t": "Isotope bone scan", "ok": false, "why": "Staging investigation for confirmed higher-risk disease."}, {"t": "CT abdomen and pelvis", "ok": false, "why": "Poor local staging; used for nodal staging in selected cases."}, {"t": "Repeat PSA in 12 months", "ok": false, "why": "Persistently raised PSA warrants investigation."}, {"t": "Cystoscopy", "ok": false, "why": "Investigation for haematuria/bladder pathology."}], "flip": "Suspected localised prostate cancer: multiparametric MRI first, then MRI-targeted biopsy if Likert/PI-RADS >=3.", "check": false},
-{"id": "mrcp1g-oncology-17", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Prostate Cancer", "stem": "A 68-year-old man is diagnosed with prostate cancer after MRI-targeted biopsy. PSA 6.1 ng/mL, Gleason score 3+3=6 (Grade Group 1) in 2 of 12 cores, clinical stage T1c. He has no urinary symptoms and wishes to avoid treatment side effects if possible. What is the most appropriate management?", "opts": [{"t": "Radical prostatectomy", "ok": false, "why": "An option for intermediate/high risk; overtreatment for low-risk disease."}, {"t": "Active surveillance with PSA monitoring, MRI and repeat biopsy as indicated", "ok": true, "why": "Low-risk localised disease (PSA <10, Gleason 6, T1-T2a): active surveillance is preferred, with radical treatment if progression."}, {"t": "Androgen deprivation therapy with goserelin", "ok": false, "why": "For locally advanced/metastatic disease or with radiotherapy for higher risk."}, {"t": "Docetaxel chemotherapy", "ok": false, "why": "Used in metastatic hormone-sensitive or castration-resistant disease."}, {"t": "Radical external beam radiotherapy", "ok": false, "why": "Overtreatment for low-risk disease where surveillance is appropriate."}], "flip": "Low-risk localised prostate cancer (PSA <10, Gleason 6, T1-T2a): active surveillance; Gleason score = sum of the two most prevalent patterns.", "check": false},
-{"id": "mrcp1g-oncology-18", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Testicular Tumours", "stem": "A 26-year-old man presents with a painless, hard swelling of the right testis. Ultrasound shows a heterogeneous intratesticular mass. Serum alpha-fetoprotein (AFP) is 840 kU/L (<10), beta-hCG 25 IU/L (<5), LDH mildly raised. What type of tumour is most likely?", "opts": [{"t": "Pure classical seminoma", "ok": false, "why": "Pure seminoma never secretes AFP; a raised AFP excludes it."}, {"t": "Non-seminomatous germ cell tumour", "ok": true, "why": "Raised AFP indicates non-seminomatous elements (e.g. yolk sac tumour, embryonal carcinoma, teratoma)."}, {"t": "Leydig cell tumour", "ok": false, "why": "Sex cord-stromal tumour that may produce androgens/oestrogens, not AFP."}, {"t": "Testicular lymphoma", "ok": false, "why": "Occurs in older men (over 60) and does not secrete AFP."}, {"t": "Epididymal cyst", "ok": false, "why": "Extratesticular, transilluminates, benign."}], "flip": "Testicular markers: AFP = non-seminoma only; hCG = choriocarcinoma/embryonal (low in 5-10% of seminomas); LDH = tumour bulk; PLAP in seminoma.", "check": false},
-{"id": "mrcp1g-oncology-19", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Testicular Tumours", "stem": "A 31-year-old man has a 2 cm firm, painless mass in the left testis confirmed as intratesticular and solid on ultrasound. Tumour markers have been sent and CT staging is arranged. What is the most appropriate definitive initial treatment?", "opts": [{"t": "Transscrotal fine-needle aspiration biopsy", "ok": false, "why": "Breaches the scrotum and alters lymphatic drainage, risking tumour seeding."}, {"t": "Radical inguinal orchidectomy", "ok": true, "why": "Diagnosis and initial treatment of a suspected testicular germ cell tumour is radical orchidectomy through an inguinal incision with high ligation of the cord."}, {"t": "Scrotal orchidectomy", "ok": false, "why": "Scrotal approach risks spread to inguinal nodes and local recurrence."}, {"t": "Platinum-based chemotherapy before any surgery", "ok": false, "why": "Only considered first in life-threatening metastatic disease."}, {"t": "Repeat ultrasound in 6 weeks", "ok": false, "why": "A solid intratesticular mass should be presumed malignant and treated promptly."}], "flip": "Suspected testicular cancer: markers, then radical inguinal orchidectomy; never scrotal biopsy; offer sperm banking.", "check": false},
-{"id": "mrcp1g-oncology-20", "type": "SBA", "exam": ["MRCP1"], "subject": "oncology", "topic": "Testicular Tumours", "stem": "A 23-year-old man presents with tender bilateral breast enlargement for 2 months and a painless right testicular lump. He takes no medications or anabolic steroids. Which serum marker produced by the tumour is most likely responsible for his gynaecomastia?", "opts": [{"t": "Alpha-fetoprotein", "ok": false, "why": "Marker of yolk sac elements; has no endocrine effect on breast tissue."}, {"t": "Lactate dehydrogenase", "ok": false, "why": "Non-specific marker of tumour bulk."}, {"t": "Beta-human chorionic gonadotropin", "ok": true, "why": "hCG stimulates Leydig cell aromatase and oestrogen production; gynaecomastia occurs in about 5% of testicular germ cell tumours."}, {"t": "Placental alkaline phosphatase", "ok": false, "why": "Seminoma marker without endocrine effects."}, {"t": "Prolactin", "ok": false, "why": "Not produced by testicular germ cell tumours."}], "flip": "Gynaecomastia + testicular mass = hCG-secreting germ cell tumour (choriocarcinoma/embryonal elements); always examine testes in young men with gynaecomastia.", "check": false}
+ {
+  "id": "mrcp1g-oncology-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 48-year-old man who grew up in the Nile delta and had recurrent painless haematuria as a teenager now presents with visible haematuria and frequency. Cystoscopy shows a solid tumour on the bladder wall with surrounding calcified, thickened mucosa. Which histological type is most likely?",
+  "opts": [
+   {
+    "t": "Transitional (urothelial) cell carcinoma",
+    "ok": false,
+    "why": "Most common bladder cancer overall (smoking, aniline dyes), but chronic schistosomiasis predisposes to a different type."
+   },
+   {
+    "t": "Squamous cell carcinoma",
+    "ok": true,
+    "why": "Chronic Schistosoma haematobium infection causes squamous metaplasia and squamous cell carcinoma of the bladder."
+   },
+   {
+    "t": "Adenocarcinoma",
+    "ok": false,
+    "why": "Associated with urachal remnants and bladder exstrophy."
+   },
+   {
+    "t": "Small cell carcinoma",
+    "ok": false,
+    "why": "Rare, aggressive neuroendocrine bladder tumour without this association."
+   },
+   {
+    "t": "Leiomyosarcoma",
+    "ok": false,
+    "why": "Rare mesenchymal tumour; associated with prior cyclophosphamide or radiotherapy."
+   }
+  ],
+  "flip": "Bladder: TCC (smoking, aniline dyes, rubber industry, cyclophosphamide); squamous cell (schistosomiasis, chronic catheters/stones).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 64-year-old man who has smoked 30 pack-years presents with two episodes of painless visible haematuria. Urine culture is negative. Renal function is normal. He is referred on a suspected cancer pathway. Which investigation is most appropriate to confirm or exclude a bladder tumour?",
+  "opts": [
+   {
+    "t": "Urine cytology",
+    "ok": false,
+    "why": "Low sensitivity for low-grade tumours; cannot exclude cancer."
+   },
+   {
+    "t": "Renal tract ultrasound",
+    "ok": false,
+    "why": "Used for the upper tracts; cannot reliably exclude bladder tumours."
+   },
+   {
+    "t": "Flexible cystoscopy",
+    "ok": true,
+    "why": "Flexible cystoscopy (with biopsy/TURBT if a lesion is seen) is the key diagnostic test for bladder cancer."
+   },
+   {
+    "t": "CT colonography",
+    "ok": false,
+    "why": "Investigation for colorectal cancer."
+   },
+   {
+    "t": "Prostate-specific antigen",
+    "ok": false,
+    "why": "Not an investigation of haematuria."
+   }
+  ],
+  "flip": "Visible haematuria >=45 y: 2-week-wait; flexible cystoscopy + upper tract imaging (CT urogram/ultrasound).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Bladder Cancer",
+  "stem": "A 70-year-old woman undergoes transurethral resection of a bladder tumour (TURBT). Histology shows a high-grade (G3) urothelial carcinoma invading the lamina propria (T1) but not the detrusor muscle; detrusor muscle is present in the specimen. CT shows no nodal or distant disease. What is the most appropriate next management?",
+  "opts": [
+   {
+    "t": "Surveillance cystoscopy at 12 months only",
+    "ok": false,
+    "why": "For low-risk disease; inadequate for high-risk NMIBC."
+   },
+   {
+    "t": "Repeat TURBT within 6 weeks followed by intravesical BCG",
+    "ok": true,
+    "why": "High-risk non-muscle-invasive bladder cancer: re-resection within 6 weeks and induction plus maintenance intravesical BCG (or primary cystectomy in selected patients)."
+   },
+   {
+    "t": "Single post-operative instillation of intravesical mitomycin only",
+    "ok": false,
+    "why": "Used for low-risk tumours; insufficient for T1G3."
+   },
+   {
+    "t": "Systemic cisplatin-based chemotherapy",
+    "ok": false,
+    "why": "Neoadjuvant/metastatic setting for muscle-invasive disease."
+   },
+   {
+    "t": "External beam radiotherapy",
+    "ok": false,
+    "why": "Radical option for muscle-invasive disease, not standard first line for NMIBC."
+   }
+  ],
+  "flip": "High-risk NMIBC (TaG3/T1): re-TURBT within 6 weeks + intravesical BCG (immune adjuvant); lifelong cystoscopic follow-up.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Breathlessness",
+  "stem": "A 74-year-old man with metastatic non-small cell lung cancer, under palliative care, is breathless at rest. SpO2 is 95% on air. A recent chest X-ray showed no effusion, his haemoglobin is 121 g/L, and a pulmonary embolism has been excluded. Fan and positioning measures have helped only partly. He has normal renal function and is not anxious. What is the most appropriate drug treatment for his breathlessness?",
+  "opts": [
+   {
+    "t": "Supplemental oxygen via nasal cannulae",
+    "ok": false,
+    "why": "Not indicated for breathlessness in a patient who is not hypoxaemic."
+   },
+   {
+    "t": "Low-dose immediate-release oral morphine",
+    "ok": true,
+    "why": "Opioids reduce the sensation of breathlessness; start low-dose oral immediate-release morphine for refractory breathlessness in advanced cancer."
+   },
+   {
+    "t": "Regular oral lorazepam",
+    "ok": false,
+    "why": "Benzodiazepines are second line, mainly when anxiety contributes or in the last days of life."
+   },
+   {
+    "t": "Nebulised salbutamol",
+    "ok": false,
+    "why": "Only helpful if there is reversible airways obstruction."
+   },
+   {
+    "t": "Oral dexamethasone",
+    "ok": false,
+    "why": "Used for specific causes such as lymphangitis or airway obstruction, not general breathlessness."
+   }
+  ],
+  "flip": "Palliative breathlessness: treat reversible causes, non-drug measures (fan), then low-dose oral morphine; benzodiazepine if anxiety; oxygen only if hypoxic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 33-year-old woman is diagnosed with squamous cell carcinoma of the cervix. Tumour tissue is positive for HPV type 16 DNA. Which molecular mechanism best explains the oncogenic effect of this virus?",
+  "opts": [
+   {
+    "t": "Viral E6 protein promotes degradation of p53 and E7 protein inactivates retinoblastoma protein",
+    "ok": true,
+    "why": "High-risk HPV E6 targets p53 for degradation and E7 binds and inactivates Rb, releasing E2F and driving cell cycle progression."
+   },
+   {
+    "t": "Viral integration activates the MYC proto-oncogene by translocation",
+    "ok": false,
+    "why": "MYC translocation t(8;14) characterises Burkitt lymphoma (EBV-associated)."
+   },
+   {
+    "t": "Viral LMP1 mimics a constitutively active CD40 receptor",
+    "ok": false,
+    "why": "Mechanism of Epstein-Barr virus."
+   },
+   {
+    "t": "Viral Tax protein transactivates host growth genes",
+    "ok": false,
+    "why": "Mechanism of HTLV-1 in adult T-cell leukaemia."
+   },
+   {
+    "t": "Chronic inflammation causes repeated hepatocyte-like regeneration",
+    "ok": false,
+    "why": "Indirect mechanism of hepatitis B/C in hepatocellular carcinoma."
+   }
+  ],
+  "flip": "HPV 16 and 18 cause about 75% of cervical cancers; E6 inhibits p53, E7 inhibits Rb; prevented by HPV vaccination.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Cervical Cancer",
+  "stem": "A 29-year-old woman attends routine NHS cervical screening. The sample is positive for high-risk HPV, and reflex cytology shows high-grade dyskaryosis (moderate). She is asymptomatic. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Repeat HPV testing in 12 months",
+    "ok": false,
+    "why": "For HPV-positive samples with normal cytology."
+   },
+   {
+    "t": "Return to routine recall",
+    "ok": false,
+    "why": "For HPV-negative samples; routine recall at this age is now 5-yearly in England (from July 2025), as in Scotland and Wales."
+   },
+   {
+    "t": "Refer for colposcopy",
+    "ok": true,
+    "why": "Abnormal cytology in an HPV-positive sample requires colposcopic assessment (urgent for high-grade dyskaryosis)."
+   },
+   {
+    "t": "Perform a total abdominal hysterectomy",
+    "ok": false,
+    "why": "Grossly excessive without histological diagnosis."
+   },
+   {
+    "t": "Start a course of antiviral therapy",
+    "ok": false,
+    "why": "No effective antiviral treatment for HPV infection exists."
+   }
+  ],
+  "flip": "Cervical screening: HPV primary testing; HPV+ with abnormal cytology -> colposcopy; HPV+ normal cytology -> repeat in 12 months.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 61-year-old male smoker presents with visible haematuria, left loin pain and weight loss. He has recently developed a left-sided varicocele that does not empty on lying down. Hb 188 g/L, haematocrit 0.56. CT shows a 7 cm solid enhancing mass in the left kidney with tumour extending into the left renal vein. What is the most likely histological type?",
+  "opts": [
+   {
+    "t": "Clear cell renal cell carcinoma",
+    "ok": true,
+    "why": "Clear cell carcinoma is the commonest renal adenocarcinoma; renal vein invasion causes left varicocele and EPO secretion causes polycythaemia."
+   },
+   {
+    "t": "Oncocytoma",
+    "ok": false,
+    "why": "Benign; typically a central stellate scar and does not invade the renal vein."
+   },
+   {
+    "t": "Angiomyolipoma",
+    "ok": false,
+    "why": "Fat-containing benign tumour, associated with tuberous sclerosis."
+   },
+   {
+    "t": "Wilms tumour",
+    "ok": false,
+    "why": "Childhood tumour, peak age 1-3 years."
+   },
+   {
+    "t": "Transitional cell carcinoma of the renal pelvis",
+    "ok": false,
+    "why": "Arises in the collecting system rather than as a solid parenchymal mass with polycythaemia."
+   }
+  ],
+  "flip": "RCC: haematuria, loin pain, mass; left varicocele (renal vein invasion); paraneoplastic polycythaemia (EPO), hypercalcaemia (PTHrP), Stauffer syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 34-year-old woman is found to have multiple bilateral renal masses, cysts in the pancreas and a cerebellar haemangioblastoma. She had laser treatment for a retinal angioma at 22 and her father had an adrenal phaeochromocytoma. A germline mutation in which gene is most likely?",
+  "opts": [
+   {
+    "t": "TSC2",
+    "ok": false,
+    "why": "Tuberous sclerosis: angiomyolipomas, ash-leaf macules, epilepsy."
+   },
+   {
+    "t": "VHL",
+    "ok": true,
+    "why": "Von Hippel-Lindau (autosomal dominant tumour suppressor, chromosome 3p): bilateral clear cell RCC, retinal and CNS haemangioblastomas, phaeochromocytoma, pancreatic cysts."
+   },
+   {
+    "t": "RET",
+    "ok": false,
+    "why": "MEN2: medullary thyroid cancer, phaeochromocytoma, hyperparathyroidism."
+   },
+   {
+    "t": "NF1",
+    "ok": false,
+    "why": "Neurofibromatosis type 1: neurofibromas, cafe-au-lait macules, phaeochromocytoma."
+   },
+   {
+    "t": "WT1",
+    "ok": false,
+    "why": "Associated with Wilms tumour in children."
+   }
+  ],
+  "flip": "VHL: AD, chromosome 3p; multiple bilateral clear cell RCC, haemangioblastomas (retina, cerebellum, spine), phaeochromocytoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Kidney and Urinary Tract Tumours",
+  "stem": "A 3-year-old boy is brought by his mother, who felt a large mass while bathing him. He is otherwise well, with mild hypertension. Examination shows a smooth, firm left flank mass that does not cross the midline. Urinary catecholamine metabolites are normal. Ultrasound shows a solid mass arising from the left kidney. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Neuroblastoma",
+    "ok": false,
+    "why": "Arises from the adrenal/sympathetic chain, often crosses the midline, raised urinary catecholamines, child usually unwell."
+   },
+   {
+    "t": "Wilms tumour (nephroblastoma)",
+    "ok": true,
+    "why": "Peak age 1-3 years, well child with a smooth flank mass not crossing the midline, from embryonic renal tissue (WT1/WT2)."
+   },
+   {
+    "t": "Renal cell carcinoma",
+    "ok": false,
+    "why": "Adult tumour, rare in young children."
+   },
+   {
+    "t": "Hydronephrosis due to pelviureteric junction obstruction",
+    "ok": false,
+    "why": "Would be cystic, not solid, on ultrasound."
+   },
+   {
+    "t": "Burkitt lymphoma",
+    "ok": false,
+    "why": "Abdominal Burkitt typically involves bowel/ileocaecal region with rapid growth."
+   }
+  ],
+  "flip": "Wilms tumour: age 1-3, flank mass not crossing midline, WT1; associations WAGR, Beckwith-Wiedemann; good prognosis (about 90% 5-year survival).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 76-year-old man presents with low back pain and weight loss. Alkaline phosphatase is 640 U/L (30-130), adjusted calcium 2.38 mmol/L. Plain radiographs of the lumbar spine and pelvis show multiple dense, sclerotic lesions. Which primary tumour is most likely?",
+  "opts": [
+   {
+    "t": "Renal cell carcinoma",
+    "ok": false,
+    "why": "Bone metastases are typically lytic and expansile."
+   },
+   {
+    "t": "Prostate adenocarcinoma",
+    "ok": true,
+    "why": "Prostate cancer characteristically causes osteoblastic (sclerotic) metastases with high ALP."
+   },
+   {
+    "t": "Multiple myeloma",
+    "ok": false,
+    "why": "Purely lytic lesions with normal ALP."
+   },
+   {
+    "t": "Thyroid carcinoma",
+    "ok": false,
+    "why": "Bone metastases are typically lytic."
+   },
+   {
+    "t": "Small cell lung carcinoma",
+    "ok": false,
+    "why": "Lung metastases are usually lytic."
+   }
+  ],
+  "flip": "Sclerotic bone mets = prostate (also some breast); lytic = myeloma, kidney, thyroid, lung; >80% of bone mets come from prostate, breast or lung.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 68-year-old woman with known metastatic breast cancer has 2 weeks of worsening thoracic back pain, worse lying flat, and 24 hours of bilateral leg weakness with numbness below the umbilicus. Power is 3/5 in both legs. Bladder function is normal. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Oral dexamethasone 16 mg and MRI of the whole spine within 24 hours",
+    "ok": true,
+    "why": "Suspected metastatic spinal cord compression with neurological deficit: give dexamethasone 16 mg immediately and arrange whole-spine MRI within 24 hours, then definitive surgery or radiotherapy."
+   },
+   {
+    "t": "Plain radiographs of the thoracic spine and review in clinic",
+    "ok": false,
+    "why": "X-rays cannot exclude cord compression; delay worsens neurological outcome."
+   },
+   {
+    "t": "Lumbar puncture",
+    "ok": false,
+    "why": "Not indicated and potentially harmful with a compressive lesion."
+   },
+   {
+    "t": "Isotope bone scan within 1 week",
+    "ok": false,
+    "why": "Does not image the cord and is too slow."
+   },
+   {
+    "t": "Intravenous zoledronic acid alone",
+    "ok": false,
+    "why": "Helps bone pain and hypercalcaemia but does not treat cord compression."
+   }
+  ],
+  "flip": "MSCC: dexamethasone 16 mg stat, whole-spine MRI within 24 h, then surgery or radiotherapy; ambulatory status at treatment predicts outcome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 59-year-old woman with metastatic breast cancer presents with confusion, thirst and constipation. Adjusted calcium 3.61 mmol/L (2.20-2.60), urea 11.2 mmol/L, creatinine 128 µmol/L (baseline 80). She is clinically dehydrated. What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Intravenous 0.9% sodium chloride rehydration followed by intravenous zoledronic acid",
+    "ok": true,
+    "why": "Severe hypercalcaemia of malignancy: rehydrate with IV saline first, then IV bisphosphonate (dose adjusted to renal function)."
+   },
+   {
+    "t": "Intravenous furosemide as first-line therapy",
+    "ok": false,
+    "why": "Loop diuretics before rehydration worsen dehydration; not routinely used."
+   },
+   {
+    "t": "Oral alendronic acid",
+    "ok": false,
+    "why": "Too slow and poorly absorbed for acute severe hypercalcaemia."
+   },
+   {
+    "t": "Intravenous hydrocortisone",
+    "ok": false,
+    "why": "Useful for vitamin D-mediated hypercalcaemia (lymphoma, sarcoid), not PTHrP/bony metastatic hypercalcaemia."
+   },
+   {
+    "t": "Oral cinacalcet",
+    "ok": false,
+    "why": "Calcimimetic for hyperparathyroidism."
+   }
+  ],
+  "flip": "Hypercalcaemia of malignancy: IV 0.9% saline then IV bisphosphonate (zoledronic acid/pamidronate); denosumab if refractory.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Metastatic Bone Cancer",
+  "stem": "A 67-year-old man has back pain, anaemia, raised total protein and a serum paraprotein. Plain radiographs show multiple punched-out lesions in the skull and spine, yet an isotope (technetium-99m) bone scan is reported as normal. What is the best explanation for the normal bone scan?",
+  "opts": [
+   {
+    "t": "The isotope is taken up only by tumour cells of epithelial origin",
+    "ok": false,
+    "why": "Bone scintigraphy does not depend on tumour cell type."
+   },
+   {
+    "t": "Uptake depends on osteoblastic activity, which is suppressed in myeloma",
+    "ok": true,
+    "why": "Bone scans detect reactive bone formation; purely lytic lesions with osteoblast suppression (myeloma) may not show increased uptake."
+   },
+   {
+    "t": "The lesions are too small to be detected by any imaging",
+    "ok": false,
+    "why": "They are already visible on plain radiographs."
+   },
+   {
+    "t": "Hypercalcaemia blocks isotope binding to hydroxyapatite",
+    "ok": false,
+    "why": "Not a recognised mechanism."
+   },
+   {
+    "t": "Paraprotein binds and neutralises the isotope in the plasma",
+    "ok": false,
+    "why": "Not a recognised mechanism."
+   }
+  ],
+  "flip": "Isotope bone scans rely on osteoblastic activity: may be falsely negative in myeloma; use whole-body MRI/low-dose CT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 72-year-old man is diagnosed with metastatic prostate cancer with multiple painful bone deposits in the thoracic spine but no neurological deficit. The urologist plans androgen deprivation therapy with a gonadorelin (LHRH) analogue, goserelin. What should be started before the first goserelin injection?",
+  "opts": [
+   {
+    "t": "Finasteride",
+    "ok": false,
+    "why": "5-alpha-reductase inhibitor used for BPH; does not block the testosterone surge."
+   },
+   {
+    "t": "An anti-androgen such as bicalutamide or cyproterone acetate",
+    "ok": true,
+    "why": "LHRH agonists cause an initial LH and testosterone surge (tumour flare), risking cord compression; start an anti-androgen beforehand and continue for the first weeks."
+   },
+   {
+    "t": "Tamsulosin",
+    "ok": false,
+    "why": "Alpha-blocker for lower urinary tract symptoms."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Used with abiraterone or docetaxel, not to prevent flare."
+   },
+   {
+    "t": "Diethylstilbestrol",
+    "ok": false,
+    "why": "Oestrogen now rarely used; thrombotic risk, not standard flare cover."
+   }
+  ],
+  "flip": "LHRH agonists (goserelin, leuprorelin): initial testosterone surge -> tumour flare; cover with anti-androgen; continuous stimulation then suppresses LH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 61-year-old man asks his GP for a PSA test because his brother was recently diagnosed with prostate cancer. He is currently being treated with antibiotics for a urine infection confirmed on culture 5 days ago, with dysuria and frequency. What is the most appropriate advice about PSA testing?",
+  "opts": [
+   {
+    "t": "Test PSA today, as infection does not affect the result",
+    "ok": false,
+    "why": "UTI and prostatitis can markedly raise PSA."
+   },
+   {
+    "t": "Defer PSA testing until at least 6 weeks after the infection has been treated",
+    "ok": true,
+    "why": "Active or recent urinary infection can raise PSA; postpone testing for at least 6 weeks after treatment."
+   },
+   {
+    "t": "Refer directly for transrectal prostate biopsy",
+    "ok": false,
+    "why": "No indication without a raised PSA or abnormal DRE."
+   },
+   {
+    "t": "Measure free-to-total PSA ratio today instead",
+    "ok": false,
+    "why": "Also affected by infection; does not avoid false positives."
+   },
+   {
+    "t": "PSA testing is not appropriate because of his family history",
+    "ok": false,
+    "why": "Family history increases risk and is a reason to discuss testing."
+   }
+  ],
+  "flip": "PSA can be raised by UTI/prostatitis (defer 6 weeks), ejaculation or vigorous exercise (48 h), biopsy, catheterisation and BPH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 66-year-old man has a PSA of 9.2 ng/mL (age-specific upper limit 4.5) on two occasions, with no urinary infection. Digital rectal examination reveals a mildly enlarged prostate without nodules. He is fit and wishes to proceed with investigation. According to UK guidance, what is the most appropriate first investigation in secondary care?",
+  "opts": [
+   {
+    "t": "Multiparametric MRI of the prostate",
+    "ok": true,
+    "why": "NICE recommends multiparametric MRI as the first-line investigation for suspected clinically localised prostate cancer, to guide or avoid biopsy."
+   },
+   {
+    "t": "Isotope bone scan",
+    "ok": false,
+    "why": "Staging investigation for confirmed higher-risk disease."
+   },
+   {
+    "t": "CT abdomen and pelvis",
+    "ok": false,
+    "why": "Poor local staging; used for nodal staging in selected cases."
+   },
+   {
+    "t": "Repeat PSA in 12 months",
+    "ok": false,
+    "why": "Persistently raised PSA warrants investigation."
+   },
+   {
+    "t": "Cystoscopy",
+    "ok": false,
+    "why": "Investigation for haematuria/bladder pathology."
+   }
+  ],
+  "flip": "Suspected localised prostate cancer: multiparametric MRI first, then MRI-targeted biopsy if Likert/PI-RADS >=3.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Prostate Cancer",
+  "stem": "A 68-year-old man is diagnosed with prostate cancer after MRI-targeted biopsy. PSA 6.1 ng/mL, Gleason score 3+3=6 (Grade Group 1) in 2 of 12 cores, clinical stage T1c. He has no urinary symptoms and wishes to avoid treatment side effects if possible. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Radical prostatectomy",
+    "ok": false,
+    "why": "An option for intermediate/high risk; overtreatment for low-risk disease."
+   },
+   {
+    "t": "Active surveillance with PSA monitoring, MRI and repeat biopsy as indicated",
+    "ok": true,
+    "why": "Low-risk localised disease (PSA <10, Gleason 6, T1-T2a): active surveillance is preferred, with radical treatment if progression."
+   },
+   {
+    "t": "Androgen deprivation therapy with goserelin",
+    "ok": false,
+    "why": "For locally advanced/metastatic disease or with radiotherapy for higher risk."
+   },
+   {
+    "t": "Docetaxel chemotherapy",
+    "ok": false,
+    "why": "Used in metastatic hormone-sensitive or castration-resistant disease."
+   },
+   {
+    "t": "Radical external beam radiotherapy",
+    "ok": false,
+    "why": "Overtreatment for low-risk disease where surveillance is appropriate."
+   }
+  ],
+  "flip": "Low-risk localised prostate cancer (PSA <10, Gleason 6, T1-T2a): active surveillance; Gleason score = sum of the two most prevalent patterns.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 26-year-old man presents with a painless, hard swelling of the right testis. Ultrasound shows a heterogeneous intratesticular mass. Serum alpha-fetoprotein (AFP) is 840 kU/L (<10), beta-hCG 25 IU/L (<5), LDH mildly raised. What type of tumour is most likely?",
+  "opts": [
+   {
+    "t": "Pure classical seminoma",
+    "ok": false,
+    "why": "Pure seminoma never secretes AFP; a raised AFP excludes it."
+   },
+   {
+    "t": "Non-seminomatous germ cell tumour",
+    "ok": true,
+    "why": "Raised AFP indicates non-seminomatous elements (e.g. yolk sac tumour, embryonal carcinoma, teratoma)."
+   },
+   {
+    "t": "Leydig cell tumour",
+    "ok": false,
+    "why": "Sex cord-stromal tumour that may produce androgens/oestrogens, not AFP."
+   },
+   {
+    "t": "Testicular lymphoma",
+    "ok": false,
+    "why": "Occurs in older men (over 60) and does not secrete AFP."
+   },
+   {
+    "t": "Epididymal cyst",
+    "ok": false,
+    "why": "Extratesticular, transilluminates, benign."
+   }
+  ],
+  "flip": "Testicular markers: AFP = non-seminoma only; hCG = choriocarcinoma/embryonal (low in 5-10% of seminomas); LDH = tumour bulk; PLAP in seminoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 31-year-old man has a 2 cm firm, painless mass in the left testis confirmed as intratesticular and solid on ultrasound. Tumour markers have been sent and CT staging is arranged. What is the most appropriate definitive initial treatment?",
+  "opts": [
+   {
+    "t": "Transscrotal fine-needle aspiration biopsy",
+    "ok": false,
+    "why": "Breaches the scrotum and alters lymphatic drainage, risking tumour seeding."
+   },
+   {
+    "t": "Radical inguinal orchidectomy",
+    "ok": true,
+    "why": "Diagnosis and initial treatment of a suspected testicular germ cell tumour is radical orchidectomy through an inguinal incision with high ligation of the cord."
+   },
+   {
+    "t": "Scrotal orchidectomy",
+    "ok": false,
+    "why": "Scrotal approach risks spread to inguinal nodes and local recurrence."
+   },
+   {
+    "t": "Platinum-based chemotherapy before any surgery",
+    "ok": false,
+    "why": "Only considered first in life-threatening metastatic disease."
+   },
+   {
+    "t": "Repeat ultrasound in 6 weeks",
+    "ok": false,
+    "why": "A solid intratesticular mass should be presumed malignant and treated promptly."
+   }
+  ],
+  "flip": "Suspected testicular cancer: markers, then radical inguinal orchidectomy; never scrotal biopsy; offer sperm banking.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-oncology-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "oncology",
+  "topic": "Testicular Tumours",
+  "stem": "A 23-year-old man presents with tender bilateral breast enlargement for 2 months and a painless right testicular lump. He takes no medications or anabolic steroids. Which serum marker produced by the tumour is most likely responsible for his gynaecomastia?",
+  "opts": [
+   {
+    "t": "Alpha-fetoprotein",
+    "ok": false,
+    "why": "Marker of yolk sac elements; has no endocrine effect on breast tissue."
+   },
+   {
+    "t": "Lactate dehydrogenase",
+    "ok": false,
+    "why": "Non-specific marker of tumour bulk."
+   },
+   {
+    "t": "Beta-human chorionic gonadotropin",
+    "ok": true,
+    "why": "hCG stimulates Leydig cell aromatase and oestrogen production; gynaecomastia occurs in about 5% of testicular germ cell tumours."
+   },
+   {
+    "t": "Placental alkaline phosphatase",
+    "ok": false,
+    "why": "Seminoma marker without endocrine effects."
+   },
+   {
+    "t": "Prolactin",
+    "ok": false,
+    "why": "Not produced by testicular germ cell tumours."
+   }
+  ],
+  "flip": "Gynaecomastia + testicular mass = hCG-secreting germ cell tumour (choriocarcinoma/embryonal elements); always examine testes in young men with gynaecomastia.",
+  "check": false
+ }
 ]

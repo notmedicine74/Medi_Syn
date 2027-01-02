@@ -1,0 +1,665 @@
+[
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Tumour Markers",
+  "stem": "A 64-year-old man has histologically confirmed pancreatic adenocarcinoma with widespread liver metastases. Serum CA 19-9 is undetectable (<2 U/mL; normal <37). Which is the most likely explanation?",
+  "opts": [
+   {
+    "t": "He has blood group O",
+    "ok": false,
+    "why": "ABO group does not abolish CA 19-9 synthesis."
+   },
+   {
+    "t": "He lacks the Lewis blood group antigen",
+    "ok": true,
+    "why": "CA 19-9 is a sialylated Lewis-a antigen, which Lewis-negative people cannot synthesise."
+   },
+   {
+    "t": "He has obstructive jaundice",
+    "ok": false,
+    "why": "Biliary obstruction raises CA 19-9."
+   },
+   {
+    "t": "Liver metastases have increased its clearance",
+    "ok": false,
+    "why": "Liver disease and cholestasis tend to raise the level."
+   },
+   {
+    "t": "The tumour is neuroendocrine",
+    "ok": false,
+    "why": "Histology has established adenocarcinoma."
+   }
+  ],
+  "flip": "A normal CA 19-9 does not exclude pancreatic cancer; some people cannot make it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Tumour Markers",
+  "stem": "A 57-year-old man with hepatitis C cirrhosis attends 6-monthly surveillance. Ultrasound shows a new 2.4 cm liver nodule and alpha-fetoprotein has risen from 6 to 180 kU/L (<10). What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Multiphase contrast-enhanced CT or MRI",
+    "ok": true,
+    "why": "Arterial enhancement with washout can diagnose hepatocellular carcinoma in cirrhosis without biopsy."
+   },
+   {
+    "t": "FDG PET-CT",
+    "ok": false,
+    "why": "Many well-differentiated hepatocellular carcinomas are not FDG-avid, so this is not the diagnostic test."
+   },
+   {
+    "t": "Percutaneous biopsy straight away",
+    "ok": false,
+    "why": "Reserved for imaging that is not characteristic."
+   },
+   {
+    "t": "Repeat alpha-fetoprotein in 6 months",
+    "ok": false,
+    "why": "A new nodule with a rising marker cannot wait."
+   },
+   {
+    "t": "Repeat ultrasound in 3 months",
+    "ok": false,
+    "why": "Short-interval ultrasound is for nodules under 1 cm; larger lesions need contrast imaging now."
+   }
+  ],
+  "flip": "In cirrhosis, characteristic vascular pattern on cross-sectional imaging is enough to diagnose HCC.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Local Invasion and Metastatic Disease",
+  "stem": "Biopsy of an invasive carcinoma shows that tumour cells have separated from one another and acquired a spindle-shaped, migratory phenotype. Loss of which molecule is most closely linked to this change?",
+  "opts": [
+   {
+    "t": "E-cadherin",
+    "ok": true,
+    "why": "Loss of this adherens junction protein is a hallmark of epithelial-mesenchymal transition."
+   },
+   {
+    "t": "Matrix metalloproteinase-9",
+    "ok": false,
+    "why": "Its increased activity promotes invasion."
+   },
+   {
+    "t": "Vimentin",
+    "ok": false,
+    "why": "A mesenchymal filament that is upregulated."
+   },
+   {
+    "t": "Vascular endothelial growth factor",
+    "ok": false,
+    "why": "Promotes angiogenesis rather than cell adhesion."
+   },
+   {
+    "t": "N-cadherin",
+    "ok": false,
+    "why": "This usually increases during the transition."
+   }
+  ],
+  "flip": "Invasion begins with losing E-cadherin, then degrading matrix with metalloproteinases.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Local Invasion and Metastatic Disease",
+  "stem": "A 63-year-old woman with breast cancer and lytic bone metastases is started on denosumab. By which mechanism does this reduce skeletal events?",
+  "opts": [
+   {
+    "t": "Stimulating osteoblast PTH receptors",
+    "ok": false,
+    "why": "This is the action of teriparatide."
+   },
+   {
+    "t": "Neutralising RANK ligand",
+    "ok": true,
+    "why": "Without RANK ligand signalling, osteoclast formation and activity fall."
+   },
+   {
+    "t": "Inducing osteoclast apoptosis after binding hydroxyapatite",
+    "ok": false,
+    "why": "This describes bisphosphonates."
+   },
+   {
+    "t": "Inhibiting sclerostin",
+    "ok": false,
+    "why": "This is the action of romosozumab."
+   },
+   {
+    "t": "Blocking parathyroid hormone-related peptide",
+    "ok": false,
+    "why": "Denosumab does not target this peptide."
+   }
+  ],
+  "flip": "Tumour-derived PTHrP drives RANKL, which drives osteoclasts; denosumab breaks the cycle.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Local Invasion and Metastatic Disease",
+  "stem": "A 69-year-old man with prostate cancer has 1 week of worsening thoracic back pain and now leg weakness with a sensory level at T8. What is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Isotope bone scan within a week",
+    "ok": false,
+    "why": "Too slow and does not show the cord."
+   },
+   {
+    "t": "Plain radiographs of the thoracic spine",
+    "ok": false,
+    "why": "These cannot exclude cord compression."
+   },
+   {
+    "t": "Analgesia and outpatient oncology review",
+    "ok": false,
+    "why": "Delay risks permanent paraplegia."
+   },
+   {
+    "t": "Oral dexamethasone 16 mg and urgent whole-spine MRI",
+    "ok": true,
+    "why": "Suspected metastatic cord compression needs steroid and same-day imaging to preserve function."
+   },
+   {
+    "t": "CT of the abdomen and pelvis",
+    "ok": false,
+    "why": "Does not adequately assess the whole spinal cord."
+   }
+  ],
+  "flip": "Back pain plus neurology in cancer is an emergency: dexamethasone and MRI of the whole spine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "A 47-year-old woman with a BMI of 41 kg/m2 starts tirzepatide. Which receptors does this drug activate?",
+  "opts": [
+   {
+    "t": "Melanocortin-4 receptors",
+    "ok": false,
+    "why": "This is the target of setmelanotide, used in certain rare genetic forms of obesity."
+   },
+   {
+    "t": "GLP-1 receptors only",
+    "ok": false,
+    "why": "This describes semaglutide or liraglutide."
+   },
+   {
+    "t": "GIP and GLP-1 receptors",
+    "ok": true,
+    "why": "It is a dual incretin receptor agonist that reduces appetite and enhances glucose-dependent insulin release."
+   },
+   {
+    "t": "Cannabinoid CB1 receptors",
+    "ok": false,
+    "why": "The target of the withdrawn antagonist rimonabant, not of this drug."
+   },
+   {
+    "t": "Glucagon receptors only",
+    "ok": false,
+    "why": "Not the action of tirzepatide."
+   }
+  ],
+  "flip": "Tirzepatide is dual GIP/GLP-1; semaglutide is GLP-1 alone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "A 5-year-old boy has had severe obesity and intense hyperphagia since infancy. He is tall for his age, developmentally normal and has no dysmorphic features. A single-gene cause is suspected. Which gene is most likely affected?",
+  "opts": [
+   {
+    "t": "SNORD116",
+    "ok": false,
+    "why": "Loss occurs in Prader-Willi, with short stature and hypotonia."
+   },
+   {
+    "t": "FTO",
+    "ok": false,
+    "why": "A common polygenic risk locus rather than a single-gene cause."
+   },
+   {
+    "t": "MC4R",
+    "ok": true,
+    "why": "Melanocortin-4 receptor variants are the commonest monogenic cause and are associated with increased linear growth."
+   },
+   {
+    "t": "LEP",
+    "ok": false,
+    "why": "Congenital leptin deficiency is far rarer and causes hypogonadism later."
+   },
+   {
+    "t": "BBS1",
+    "ok": false,
+    "why": "Bardet-Biedl syndrome has polydactyly and retinal dystrophy."
+   }
+  ],
+  "flip": "Early severe obesity with tall stature and no syndrome suggests MC4R deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "A 42-year-old woman has vomited repeatedly for 5 weeks after sleeve gastrectomy. She is now confused, with nystagmus and an unsteady gait. Capillary glucose is 4.2 mmol/L. What is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "Intravenous copper",
+    "ok": false,
+    "why": "Deficiency causes a slower myeloneuropathy."
+   },
+   {
+    "t": "Oral multivitamin tablet",
+    "ok": false,
+    "why": "Absorption and tolerance are inadequate."
+   },
+   {
+    "t": "High-dose intravenous thiamine",
+    "ok": true,
+    "why": "This is Wernicke encephalopathy from depleted stores and poor intake, and it needs urgent parenteral replacement."
+   },
+   {
+    "t": "Intravenous glucose before any vitamins",
+    "ok": false,
+    "why": "Glucose first can precipitate or worsen the encephalopathy."
+   },
+   {
+    "t": "Intramuscular hydroxocobalamin",
+    "ok": false,
+    "why": "B12 stores last far longer than a few weeks."
+   }
+  ],
+  "flip": "Persistent vomiting after bariatric surgery: give thiamine early.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Hypoglycaemia Unrelated to Diabetes",
+  "stem": "A 55-year-old man is found confused after several days of heavy drinking with little food. Blood glucose is 2.0 mmol/L. Which mechanism best explains the hypoglycaemia?",
+  "opts": [
+   {
+    "t": "Blockade of hepatic insulin receptors",
+    "ok": false,
+    "why": "This would raise rather than lower glucose."
+   },
+   {
+    "t": "Increased renal glucose loss",
+    "ok": false,
+    "why": "Ethanol does not cause significant glycosuria."
+   },
+   {
+    "t": "Accelerated glycogen synthesis",
+    "ok": false,
+    "why": "Glycogen stores are depleted by fasting."
+   },
+   {
+    "t": "A high NADH/NAD+ ratio inhibiting gluconeogenesis",
+    "ok": true,
+    "why": "Ethanol oxidation diverts pyruvate and oxaloacetate away from glucose synthesis once glycogen is exhausted."
+   },
+   {
+    "t": "Increased insulin secretion from an islet tumour",
+    "ok": false,
+    "why": "Nothing suggests insulinoma."
+   }
+  ],
+  "flip": "Alcohol hypoglycaemia: empty glycogen stores plus blocked gluconeogenesis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Hypoglycaemia Unrelated to Diabetes",
+  "stem": "A 48-year-old woman has sweating and confusion about 2 hours after meals, 3 years after Roux-en-Y gastric bypass. Fasting glucose is normal. What is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "Exaggerated GLP-1 and insulin release after rapid nutrient delivery",
+    "ok": true,
+    "why": "Fast delivery to the distal small bowel provokes an excessive incretin-driven insulin surge."
+   },
+   {
+    "t": "Adrenal insufficiency",
+    "ok": false,
+    "why": "Would not be confined to the postprandial period."
+   },
+   {
+    "t": "Depleted hepatic glycogen",
+    "ok": false,
+    "why": "Affects fasting rather than early postprandial glucose."
+   },
+   {
+    "t": "Insulin-like growth factor II secretion",
+    "ok": false,
+    "why": "Occurs with large tumours and causes fasting hypoglycaemia."
+   },
+   {
+    "t": "Autonomous fasting insulin secretion",
+    "ok": false,
+    "why": "Insulinoma typically causes fasting symptoms."
+   }
+  ],
+  "flip": "Post-bypass postprandial hypoglycaemia: first advise small meals low in rapidly absorbed carbohydrate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "A patient with phaeochromocytoma is given phenoxybenzamine, which binds covalently to alpha adrenoceptors. How does this alter the log dose-response curve for noradrenaline once spare receptors are used up?",
+  "opts": [
+   {
+    "t": "Maximum response is reduced",
+    "ok": true,
+    "why": "Irreversible blockade removes receptors that extra agonist cannot recover."
+   },
+   {
+    "t": "No change at any dose",
+    "ok": false,
+    "why": "Loss of receptors must eventually affect the response."
+   },
+   {
+    "t": "Leftward shift with the same maximum",
+    "ok": false,
+    "why": "This would mean increased potency."
+   },
+   {
+    "t": "Maximum response is increased",
+    "ok": false,
+    "why": "An antagonist cannot raise efficacy."
+   },
+   {
+    "t": "Parallel rightward shift with the same maximum",
+    "ok": false,
+    "why": "This is the pattern of a reversible competitive antagonist."
+   }
+  ],
+  "flip": "Irreversible antagonism is insurmountable, so catecholamine surges cannot overcome it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "A 30-year-old man is given intravenous lorazepam to terminate a seizure. What effect does this drug have at its target?",
+  "opts": [
+   {
+    "t": "Increases the frequency of GABA-A chloride channel opening",
+    "ok": true,
+    "why": "Benzodiazepines are positive allosteric modulators that need GABA to act."
+   },
+   {
+    "t": "Blocks voltage-gated sodium channels",
+    "ok": false,
+    "why": "This is the action of phenytoin."
+   },
+   {
+    "t": "Prolongs the duration of GABA-A channel opening",
+    "ok": false,
+    "why": "This is characteristic of barbiturates."
+   },
+   {
+    "t": "Blocks NMDA receptor cation channels",
+    "ok": false,
+    "why": "This is the action of ketamine or memantine."
+   },
+   {
+    "t": "Activates GABA-B potassium channel coupling",
+    "ok": false,
+    "why": "This is the action of baclofen."
+   }
+  ],
+  "flip": "Benzodiazepines raise opening frequency; barbiturates lengthen opening time.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "A 28-year-old woman has recurrent stroke-like episodes, sensorineural deafness and raised serum lactate. Her mother has diabetes and deafness. Which inheritance pattern best explains this family?",
+  "opts": [
+   {
+    "t": "Genomic imprinting",
+    "ok": false,
+    "why": "Not the mechanism of this syndrome."
+   },
+   {
+    "t": "Autosomal dominant",
+    "ok": false,
+    "why": "Would be transmitted by either parent and does not explain the phenotype."
+   },
+   {
+    "t": "Autosomal recessive",
+    "ok": false,
+    "why": "An affected parent and child would be unusual."
+   },
+   {
+    "t": "X-linked recessive",
+    "ok": false,
+    "why": "Affected females would be uncommon."
+   },
+   {
+    "t": "Mitochondrial inheritance",
+    "ok": true,
+    "why": "These features suggest MELAS, caused by mitochondrial DNA variants transmitted through the mother."
+   }
+  ],
+  "flip": "Maternal transmission with high lactate: think mitochondrial disease; severity varies with heteroplasmy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "A child with cystic fibrosis is homozygous for the Phe508del variant of CFTR. What is the main cellular consequence?",
+  "opts": [
+   {
+    "t": "Lysosomes cannot receive mannose 6-phosphate tags",
+    "ok": false,
+    "why": "This is I-cell disease."
+   },
+   {
+    "t": "Channel reaches the membrane but never opens",
+    "ok": false,
+    "why": "This describes gating variants such as Gly551Asp."
+   },
+   {
+    "t": "Misfolded protein is retained in the endoplasmic reticulum and degraded",
+    "ok": true,
+    "why": "Quality control targets the misfolded channel for proteasomal destruction before it reaches the membrane."
+   },
+   {
+    "t": "No protein is made because of a premature stop codon",
+    "ok": false,
+    "why": "This is a class I nonsense defect."
+   },
+   {
+    "t": "Protein is secreted outside the cell",
+    "ok": false,
+    "why": "CFTR is an integral membrane protein."
+   }
+  ],
+  "flip": "Phe508del is a trafficking defect, treated with correctors plus a potentiator.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Tumour Markers",
+  "stem": "Regarding serum tumour markers:",
+  "items": [
+   {
+    "t": "CA 125 can be raised in endometriosis",
+    "ok": true,
+    "why": "Peritoneal irritation of many causes raises it."
+   },
+   {
+    "t": "Alpha-fetoprotein is raised in pure testicular seminoma",
+    "ok": false,
+    "why": "A raised value indicates a non-seminomatous component."
+   },
+   {
+    "t": "Beta-hCG can be raised in seminoma",
+    "ok": true,
+    "why": "Syncytiotrophoblastic cells occur in a minority."
+   },
+   {
+    "t": "Carcinoembryonic antigen tends to be higher in smokers",
+    "ok": true,
+    "why": "Smoking modestly raises baseline levels."
+   },
+   {
+    "t": "A normal prostate-specific antigen excludes prostate cancer",
+    "ok": false,
+    "why": "Some cancers occur with PSA in the reference range."
+   }
+  ],
+  "flip": "Markers are mainly for monitoring; most lack the specificity for screening.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Local Invasion and Metastatic Disease",
+  "stem": "Regarding patterns and mechanisms of metastasis:",
+  "items": [
+   {
+    "t": "Renal cell carcinoma can spread along the renal vein into the inferior vena cava",
+    "ok": true,
+    "why": "Direct venous extension is characteristic."
+   },
+   {
+    "t": "Prostate cancer bone metastases are typically osteosclerotic",
+    "ok": true,
+    "why": "Tumour factors stimulate osteoblasts."
+   },
+   {
+    "t": "Myeloma bone lesions usually show intense uptake on isotope bone scan",
+    "ok": false,
+    "why": "Osteoblast activity is suppressed, so uptake is often poor."
+   },
+   {
+    "t": "Angiogenesis is needed for tumours to grow beyond a few millimetres",
+    "ok": true,
+    "why": "Diffusion alone cannot supply larger deposits."
+   },
+   {
+    "t": "Carcinomas characteristically spread first by the bloodstream, and sarcomas by lymphatics",
+    "ok": false,
+    "why": "The usual pattern is the reverse."
+   }
+  ],
+  "flip": "Site of spread reflects drainage anatomy and the fit between tumour cell and host tissue.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Overweight and Obesity",
+  "stem": "Regarding obesity and its management:",
+  "items": [
+   {
+    "t": "Waist-to-height ratio helps assess central adiposity",
+    "ok": true,
+    "why": "Keeping waist below half of height is advised."
+   },
+   {
+    "t": "Lower BMI thresholds for action apply to people of South Asian family background",
+    "ok": true,
+    "why": "Cardiometabolic risk arises at lower BMI."
+   },
+   {
+    "t": "Ghrelin is a satiety hormone released by adipose tissue",
+    "ok": false,
+    "why": "It is an appetite-stimulating hormone mainly from the stomach."
+   },
+   {
+    "t": "GLP-1 receptor agonists accelerate gastric emptying",
+    "ok": false,
+    "why": "They delay it."
+   },
+   {
+    "t": "Weight loss can improve obstructive sleep apnoea",
+    "ok": true,
+    "why": "Reduced upper airway and abdominal fat lessens obstruction."
+   }
+  ],
+  "flip": "Assess BMI together with central fat and comorbidity.",
+  "check": false
+ }
+]

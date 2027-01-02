@@ -1,0 +1,743 @@
+[
+ {
+  "id": "mrcp1g-genetics-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "A 30-year-old woman with no family history of cystic fibrosis asks about her chance of being a carrier. In her population the autosomal recessive condition affects 1 in 2500 live births. Assuming Hardy-Weinberg equilibrium, what is her approximate carrier probability?",
+  "opts": [
+   {
+    "t": "1 in 100",
+    "ok": false,
+    "why": "Halves q instead of doubling it."
+   },
+   {
+    "t": "2 in 3",
+    "ok": false,
+    "why": "Applies only to an unaffected sibling of an affected person."
+   },
+   {
+    "t": "1 in 1250",
+    "ok": false,
+    "why": "Doubles the disease frequency without taking the square root."
+   },
+   {
+    "t": "1 in 50",
+    "ok": false,
+    "why": "This is the allele frequency q, not the heterozygote frequency."
+   },
+   {
+    "t": "1 in 25",
+    "ok": true,
+    "why": "q is 1/50, so 2pq is about 2/50."
+   }
+  ],
+  "flip": "Recessive carrier frequency is about twice the square root of disease incidence.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "A 22-year-old man with cystic fibrosis has 2 days of colicky right iliac fossa pain and reduced stool frequency after missing several doses of pancreatic enzymes. There is a palpable mass in the right iliac fossa. He is not vomiting, and an abdominal radiograph shows faecal loading with a bubbly appearance in the right colon. What is the most appropriate initial treatment?",
+  "opts": [
+   {
+    "t": "Oral polyethylene glycol solution with rehydration",
+    "ok": true,
+    "why": "Incomplete distal intestinal obstruction syndrome is treated with osmotic agents and fluids."
+   },
+   {
+    "t": "Urgent right hemicolectomy",
+    "ok": false,
+    "why": "Surgery is reserved for failure of medical treatment or complications."
+   },
+   {
+    "t": "Oral loperamide",
+    "ok": false,
+    "why": "Slowing transit would worsen the obstruction."
+   },
+   {
+    "t": "Appendicectomy",
+    "ok": false,
+    "why": "The history and film point to inspissated intestinal contents, not appendicitis."
+   },
+   {
+    "t": "Intravenous infliximab",
+    "ok": false,
+    "why": "There is no evidence of Crohn's disease."
+   }
+  ],
+  "flip": "Distal intestinal obstruction syndrome in cystic fibrosis is treated medically first, with rehydration and osmotic laxatives.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Sickle Cell Anaemia",
+  "stem": "A 19-year-old man with HbSS is on day 2 of admission for a painful crisis. He develops pleuritic chest pain, temperature 38.4 °C and oxygen saturation 89% on air. Hb has fallen from 82 to 66 g/L (130-170) and the chest radiograph shows a new left basal infiltrate. Besides oxygen, analgesia and antibiotics, what is the most important intervention?",
+  "opts": [
+   {
+    "t": "Large-volume intravenous saline",
+    "ok": false,
+    "why": "Fluid overload can worsen lung injury."
+   },
+   {
+    "t": "High-dose oral prednisolone",
+    "ok": false,
+    "why": "Steroids are not routine and are linked with rebound pain."
+   },
+   {
+    "t": "Intravenous furosemide",
+    "ok": false,
+    "why": "There is no evidence of fluid overload."
+   },
+   {
+    "t": "Starting hydroxycarbamide",
+    "ok": false,
+    "why": "It prevents future episodes but does not treat the acute one."
+   },
+   {
+    "t": "Red cell transfusion",
+    "ok": true,
+    "why": "Acute chest syndrome with hypoxia and falling Hb needs transfusion to lower the proportion of HbS."
+   }
+  ],
+  "flip": "New infiltrate plus hypoxia in sickle disease is acute chest syndrome: transfuse early.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Haemophilia",
+  "stem": "A 14-year-old boy with severe haemophilia A has bleeds that no longer respond to his usual recombinant factor VIII. A Bethesda assay shows a high-titre factor VIII inhibitor. He is started on a subcutaneous prophylactic antibody. By which mechanism does this drug work?",
+  "opts": [
+   {
+    "t": "Lowering hepatic antithrombin synthesis",
+    "ok": false,
+    "why": "This describes an RNA interference therapy, not an antibody."
+   },
+   {
+    "t": "Blocking plasminogen binding to fibrin",
+    "ok": false,
+    "why": "This is how tranexamic acid, a small molecule, reduces fibrinolysis."
+   },
+   {
+    "t": "Depleting CD20-positive B cells",
+    "ok": false,
+    "why": "Rituximab does this and is not the prophylactic agent described."
+   },
+   {
+    "t": "Releasing stored von Willebrand factor",
+    "ok": false,
+    "why": "This is how desmopressin acts."
+   },
+   {
+    "t": "Bridging activated factor IX and factor X",
+    "ok": true,
+    "why": "Emicizumab is a bispecific antibody that mimics the cofactor function of factor VIIIa."
+   }
+  ],
+  "flip": "Emicizumab replaces factor VIIIa cofactor function and works despite inhibitors.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Hereditary Kidney Disease (inc PKD)",
+  "stem": "A 34-year-old woman with rapidly progressing autosomal dominant polycystic kidney disease is about to start tolvaptan. Her eGFR is 68 mL/min/1.73m² and serum sodium 140 mmol/L (135-145). Which blood test must be monitored monthly during the first 18 months specifically because of drug toxicity?",
+  "opts": [
+   {
+    "t": "Serum magnesium",
+    "ok": false,
+    "why": "Magnesium disturbance is not the concern."
+   },
+   {
+    "t": "Liver function tests",
+    "ok": true,
+    "why": "Tolvaptan can cause idiosyncratic hepatocellular injury."
+   },
+   {
+    "t": "Thyroid function tests",
+    "ok": false,
+    "why": "Thyroid dysfunction is not an adverse effect."
+   },
+   {
+    "t": "Creatine kinase",
+    "ok": false,
+    "why": "Tolvaptan does not cause myopathy."
+   },
+   {
+    "t": "Full blood count",
+    "ok": false,
+    "why": "Marrow toxicity is not a recognised problem."
+   }
+  ],
+  "flip": "Tolvaptan needs regular liver tests, plus attention to thirst, fluid intake and sodium.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Marfan Syndrome",
+  "stem": "An 18-year-old man is tall with long limbs, pectus carinatum and learning difficulties. His lenses are dislocated downwards and he recently had an unprovoked deep vein thrombosis. Aortic root dimensions are normal. Which investigation is most likely to establish the diagnosis?",
+  "opts": [
+   {
+    "t": "RET gene sequencing",
+    "ok": false,
+    "why": "MEN 2B is marfanoid but has mucosal neuromas and medullary thyroid cancer."
+   },
+   {
+    "t": "COL3A1 gene sequencing",
+    "ok": false,
+    "why": "Vascular Ehlers-Danlos does not cause this picture."
+   },
+   {
+    "t": "Karyotype",
+    "ok": false,
+    "why": "Klinefelter syndrome does not dislocate the lens."
+   },
+   {
+    "t": "FBN1 gene sequencing",
+    "ok": false,
+    "why": "Marfan syndrome usually causes upward lens dislocation and aortic dilatation, not thrombosis."
+   },
+   {
+    "t": "Plasma total homocysteine",
+    "ok": true,
+    "why": "Homocystinuria gives a marfanoid habitus, downward lens dislocation and thrombosis."
+   }
+  ],
+  "flip": "Marfanoid habitus with downward lens dislocation and thrombosis suggests homocystinuria.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Duchenne Muscular Dystrophy",
+  "stem": "A 38-year-old woman is a confirmed carrier of a pathogenic DMD variant. She has no weakness and no cardiac symptoms. Her creatine kinase is mildly raised. What is the most appropriate advice about her own health?",
+  "opts": [
+   {
+    "t": "Annual electromyography",
+    "ok": false,
+    "why": "It does not change management in an asymptomatic carrier."
+   },
+   {
+    "t": "Periodic cardiac imaging and ECG",
+    "ok": true,
+    "why": "Female carriers can develop dilated cardiomyopathy even without muscle weakness."
+   },
+   {
+    "t": "No follow-up unless weakness develops",
+    "ok": false,
+    "why": "Cardiac disease may occur independently of skeletal muscle symptoms."
+   },
+   {
+    "t": "Routine muscle biopsy",
+    "ok": false,
+    "why": "The genetic diagnosis is already established."
+   },
+   {
+    "t": "Long-term prednisolone",
+    "ok": false,
+    "why": "Steroids are not indicated for asymptomatic carriers."
+   }
+  ],
+  "flip": "DMD carriers need lifelong intermittent cardiac surveillance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Polycythaemia Vera",
+  "stem": "A 68-year-old woman with a 14-year history of polycythaemia vera has weight loss and an enlarging spleen. Hb is now 92 g/L (115-160). The blood film shows teardrop-shaped red cells, nucleated red cells and myelocytes. What is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Progression to myelofibrosis",
+    "ok": true,
+    "why": "Marrow fibrosis gives anaemia, splenomegaly and a leucoerythroblastic film with teardrop cells."
+   },
+   {
+    "t": "Iron deficiency from venesection",
+    "ok": false,
+    "why": "This causes microcytosis, not a leucoerythroblastic film."
+   },
+   {
+    "t": "Transformation to multiple myeloma",
+    "ok": false,
+    "why": "Myeloma causes rouleaux and is not a recognised transformation."
+   },
+   {
+    "t": "Autoimmune haemolytic anaemia",
+    "ok": false,
+    "why": "This gives spherocytes and polychromasia."
+   },
+   {
+    "t": "Transformation to chronic lymphocytic leukaemia",
+    "ok": false,
+    "why": "CLL causes lymphocytosis with smear cells."
+   }
+  ],
+  "flip": "Teardrop cells plus a leucoerythroblastic film in polycythaemia vera means myelofibrotic progression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Huntington’s Disease",
+  "stem": "The parents of a healthy 9-year-old girl ask for her to be tested for the familial Huntington's disease expansion, which affects her father, so that they can plan her education. What is the most appropriate response?",
+  "opts": [
+   {
+    "t": "Test only if her school requests it",
+    "ok": false,
+    "why": "Third parties have no role in deciding genetic testing."
+   },
+   {
+    "t": "Defer until she can choose for herself",
+    "ok": true,
+    "why": "Predictive testing for adult-onset untreatable disease is not offered to children."
+   },
+   {
+    "t": "Test now with both parents' consent",
+    "ok": false,
+    "why": "Parental consent does not justify removing the child's future choice."
+   },
+   {
+    "t": "Test now but withhold the result from her",
+    "ok": false,
+    "why": "This still removes her right not to know."
+   },
+   {
+    "t": "Arrange an MRI of the caudate nuclei",
+    "ok": false,
+    "why": "Imaging a well child is not a predictive test and has no benefit."
+   }
+  ],
+  "flip": "Do not predictively test children for adult-onset conditions with no childhood intervention.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Turner Syndrome",
+  "stem": "A 12-year-old girl with short stature has a karyotype showing 45,X/46,XY mosaicism. Pelvic ultrasound shows a small uterus and streak gonads. What is the most important reason to discuss removal of the gonads?",
+  "opts": [
+   {
+    "t": "To stop excess oestrogen secretion",
+    "ok": false,
+    "why": "Streak gonads secrete little or no oestrogen; replacement is usually needed."
+   },
+   {
+    "t": "To prevent aortic dissection",
+    "ok": false,
+    "why": "Aortic risk is unrelated to the gonads."
+   },
+   {
+    "t": "Risk of ovarian torsion",
+    "ok": false,
+    "why": "Streak gonads are small and unlikely to twist."
+   },
+   {
+    "t": "Risk of gonadoblastoma",
+    "ok": true,
+    "why": "Dysgenetic gonads containing Y material can undergo germ cell neoplasia."
+   },
+   {
+    "t": "To improve final adult height",
+    "ok": false,
+    "why": "Gonadectomy does not increase height; growth hormone is used."
+   }
+  ],
+  "flip": "Y chromosome material in Turner syndrome warrants gonadectomy because of gonadoblastoma risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Noonan Syndrome",
+  "stem": "A 16-year-old boy with Noonan syndrome is due to have orthodontic extractions. He bruises easily. Platelet count and PT are normal, but APTT is 48 s (26-36) and corrects on mixing with normal plasma. Which factor deficiency is most likely?",
+  "opts": [
+   {
+    "t": "Factor V",
+    "ok": false,
+    "why": "This prolongs both PT and APTT."
+   },
+   {
+    "t": "Factor XI",
+    "ok": true,
+    "why": "Factor XI deficiency is a recognised cause of bleeding in Noonan syndrome."
+   },
+   {
+    "t": "Fibrinogen",
+    "ok": false,
+    "why": "Significant deficiency would also affect PT."
+   },
+   {
+    "t": "Factor XIII",
+    "ok": false,
+    "why": "Both PT and APTT are normal."
+   },
+   {
+    "t": "Factor VII",
+    "ok": false,
+    "why": "This prolongs PT rather than APTT."
+   }
+  ],
+  "flip": "Screen coagulation before procedures in Noonan syndrome; factor XI deficiency is typical.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Fabry Disease",
+  "stem": "A 40-year-old woman whose father had Fabry disease has neuropathic pain and left ventricular hypertrophy. Leucocyte alpha-galactosidase A activity is within the reference range. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Reassure that Fabry disease is excluded",
+    "ok": false,
+    "why": "A normal enzyme level does not exclude it in women."
+   },
+   {
+    "t": "Karyotype analysis",
+    "ok": false,
+    "why": "Karyotyping cannot detect a single-gene variant."
+   },
+   {
+    "t": "GLA gene sequencing",
+    "ok": true,
+    "why": "Random X-inactivation means heterozygous women can have normal enzyme activity."
+   },
+   {
+    "t": "Measure leucocyte beta-glucocerebrosidase",
+    "ok": false,
+    "why": "This tests for Gaucher disease."
+   },
+   {
+    "t": "Repeat enzyme assay in one year",
+    "ok": false,
+    "why": "Repeating an insensitive test delays diagnosis."
+   }
+  ],
+  "flip": "In women, diagnose Fabry disease genetically, as enzyme activity may be normal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Alport Syndrome",
+  "stem": "A 13-year-old boy with genetically confirmed X-linked Alport syndrome has a urine albumin:creatinine ratio of 45 mg/mmol (<3), blood pressure 108/66 mmHg and normal eGFR. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Start cyclophosphamide",
+    "ok": false,
+    "why": "Immunosuppression has no role in a collagen gene disorder."
+   },
+   {
+    "t": "Arrange plasma exchange",
+    "ok": false,
+    "why": "This treats anti-GBM disease, not Alport syndrome itself."
+   },
+   {
+    "t": "Observe until eGFR falls",
+    "ok": false,
+    "why": "Waiting loses the chance to slow progression."
+   },
+   {
+    "t": "Start an ACE inhibitor",
+    "ok": true,
+    "why": "Renin-angiotensin blockade delays progression to kidney failure, even if normotensive."
+   },
+   {
+    "t": "Start high-dose prednisolone",
+    "ok": false,
+    "why": "This is not an immune-mediated nephritis."
+   }
+  ],
+  "flip": "Start renin-angiotensin blockade early in Alport syndrome with proteinuria.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Ehlers-Danlos Syndromes",
+  "stem": "A 21-year-old woman has soft, velvety, highly extensible skin, widened atrophic scars over her knees and recurrent shoulder dislocations. Her father is similarly affected. A defect in the synthesis of which protein is most likely?",
+  "opts": [
+   {
+    "t": "Type I collagen",
+    "ok": false,
+    "why": "Typical defects cause osteogenesis imperfecta."
+   },
+   {
+    "t": "Type V collagen",
+    "ok": true,
+    "why": "Classical Ehlers-Danlos syndrome is usually caused by COL5A1 or COL5A2 variants."
+   },
+   {
+    "t": "Type III collagen",
+    "ok": false,
+    "why": "Defects cause the vascular type with arterial and bowel rupture."
+   },
+   {
+    "t": "Fibrillin-1",
+    "ok": false,
+    "why": "This causes Marfan syndrome."
+   },
+   {
+    "t": "Elastin",
+    "ok": false,
+    "why": "Elastin defects cause cutis laxa or supravalvular aortic stenosis."
+   }
+  ],
+  "flip": "Classical EDS: stretchy skin and atrophic scars from type V collagen defects.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Myotonic Dystrophy",
+  "stem": "A 48-year-old woman has muscle pain, stiffness and difficulty rising from a chair. She had cataracts removed at 45. Examination shows mild proximal weakness and grip myotonia with little facial involvement. Testing for a CTG expansion in DMPK is normal. What is the most likely genetic abnormality?",
+  "opts": [
+   {
+    "t": "CGG repeat expansion in FMR1",
+    "ok": false,
+    "why": "This causes fragile X related disorders."
+   },
+   {
+    "t": "CCTG repeat expansion in CNBP",
+    "ok": true,
+    "why": "Myotonic dystrophy type 2 causes predominantly proximal weakness, pain and cataracts."
+   },
+   {
+    "t": "CLCN1 loss-of-function variant",
+    "ok": false,
+    "why": "Myotonia congenita does not cause early cataracts."
+   },
+   {
+    "t": "CAG repeat expansion in HTT",
+    "ok": false,
+    "why": "This causes Huntington's disease."
+   },
+   {
+    "t": "GAA repeat expansion in FXN",
+    "ok": false,
+    "why": "This causes Friedreich's ataxia."
+   }
+  ],
+  "flip": "Proximal myotonic myopathy with cataracts and normal DMPK suggests type 2 disease (CNBP).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Mitochondrial Disorders",
+  "stem": "A 19-year-old woman has refractory focal seizures, ataxia and migraine-like headaches. Genetic testing shows biallelic pathogenic POLG variants. Which antiseizure medicine is contraindicated?",
+  "opts": [
+   {
+    "t": "Levetiracetam",
+    "ok": false,
+    "why": "It is commonly used in mitochondrial epilepsy."
+   },
+   {
+    "t": "Lamotrigine",
+    "ok": false,
+    "why": "It is not associated with fulminant hepatic failure here."
+   },
+   {
+    "t": "Lacosamide",
+    "ok": false,
+    "why": "No specific mitochondrial hepatotoxicity."
+   },
+   {
+    "t": "Clobazam",
+    "ok": false,
+    "why": "No specific contraindication in POLG disease."
+   },
+   {
+    "t": "Sodium valproate",
+    "ok": true,
+    "why": "It can precipitate fatal liver failure in POLG-related disease."
+   }
+  ],
+  "flip": "Never give valproate in POLG-related mitochondrial disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Turner Syndrome",
+  "stem": "Regarding Turner syndrome:",
+  "items": [
+   {
+    "t": "Serum FSH is typically raised in adolescence",
+    "ok": true,
+    "why": "Gonadal dysgenesis removes negative feedback."
+   },
+   {
+    "t": "Most cases result from advanced maternal age",
+    "ok": false,
+    "why": "Risk of monosomy X does not rise with maternal age."
+   },
+   {
+    "t": "Autoimmune hypothyroidism is more frequent than in the general population",
+    "ok": true,
+    "why": "Thyroid function should be checked regularly."
+   },
+   {
+    "t": "A bicuspid aortic valve increases the risk of aortic dissection",
+    "ok": true,
+    "why": "It is a key risk factor with coarctation and hypertension."
+   },
+   {
+    "t": "Oestrogen replacement should be avoided because of breast cancer risk",
+    "ok": false,
+    "why": "It is needed for puberty, bone and cardiovascular health."
+   }
+  ],
+  "flip": "Turner syndrome needs oestrogen replacement and lifelong cardiac and autoimmune surveillance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Huntington’s Disease",
+  "stem": "Regarding Huntington's disease:",
+  "items": [
+   {
+    "t": "It is caused by an expanded CAG repeat encoding polyglutamine",
+    "ok": true,
+    "why": "The repeat lies in the HTT gene on chromosome 4."
+   },
+   {
+    "t": "Neuronal loss is most marked early in the caudate nucleus",
+    "ok": true,
+    "why": "Striatal medium spiny neurones are vulnerable."
+   },
+   {
+    "t": "Large repeat expansions are more likely after maternal transmission",
+    "ok": false,
+    "why": "Expansion is greater through spermatogenesis."
+   },
+   {
+    "t": "Longer repeat length is associated with later onset",
+    "ok": false,
+    "why": "Longer repeats cause earlier onset."
+   },
+   {
+    "t": "Tetrabenazine can worsen depression",
+    "ok": true,
+    "why": "Monoamine depletion may cause depression and suicidality."
+   }
+  ],
+  "flip": "CAG repeat length predicts earlier onset; paternal transmission drives anticipation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Hereditary Kidney Disease (inc PKD)",
+  "stem": "Regarding autosomal dominant polycystic kidney disease:",
+  "items": [
+   {
+    "t": "PKD2 disease usually progresses more slowly than PKD1 disease",
+    "ok": true,
+    "why": "Kidney failure occurs later with PKD2."
+   },
+   {
+    "t": "Liver cysts are the commonest extrarenal manifestation",
+    "ok": true,
+    "why": "They are very common and usually preserve liver function."
+   },
+   {
+    "t": "Anaemia tends to be more severe than in other kidney diseases of similar stage",
+    "ok": false,
+    "why": "Erythropoietin production is relatively preserved."
+   },
+   {
+    "t": "Mitral valve prolapse is an association",
+    "ok": true,
+    "why": "Valvular abnormalities occur more often."
+   },
+   {
+    "t": "A normal ultrasound at age 18 in an at-risk person excludes the disease",
+    "ok": false,
+    "why": "Cysts may not yet be visible at young ages."
+   }
+  ],
+  "flip": "PKD1 is more severe than PKD2; a young at-risk person's normal scan does not exclude disease.",
+  "check": false
+ }
+]

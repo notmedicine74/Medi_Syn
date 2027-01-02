@@ -26,8 +26,8 @@
 .qa-body ol>li::before{content:counter(q) ".";background:none;width:auto;height:auto;left:0;top:0;color:var(--rose);font-family:var(--ui);font-size:14px}
 .qa-body .qa-lbl{display:inline-block;font-family:var(--ui);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--plumt);margin-right:4px}
 .qa-body .tw{overflow-x:auto;margin:6px 0 10px;-webkit-overflow-scrolling:touch}
-.qa-body table{border-collapse:collapse;font-size:14px;line-height:1.4;min-width:100%}
-.qa-body th,.qa-body td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+.qa-body table{display:block;width:fit-content;max-width:100%;overflow-x:auto;border-collapse:collapse;font-size:14px;line-height:1.4}
+.qa-body th,.qa-body td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .qa-body th{background:var(--soft);color:var(--plumt);font-family:var(--ui);font-weight:500;letter-spacing:.04em}
 .qa-body tbody tr:nth-child(even) td{background:var(--cream)}
 .qa-more{background:none;border:1px solid var(--rose);color:var(--rose);border-radius:999px;font-family:var(--ui);font-size:13px;line-height:1;padding:8px 14px 10px;cursor:pointer;align-self:flex-start;margin:4px 0 6px;white-space:nowrap}

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A study follows 500 people for a disease. 400 are followed for the full 5 years without disease; the other 100 each contribute 2 years before developing it.\nWhat is the incidence rate per 1000 person-years?",
+  "opts": [
+   {
+    "t": "40.0",
+    "ok": false,
+    "why": "This divides by 2500 person-years, ignoring earlier exit of cases."
+   },
+   {
+    "t": "50.0",
+    "ok": false,
+    "why": "This divides by 2000 person-years, omitting time contributed by cases."
+   },
+   {
+    "t": "250",
+    "ok": false,
+    "why": "This divides cases by the 400 people who stayed disease-free."
+   },
+   {
+    "t": "200",
+    "ok": false,
+    "why": "This is the cumulative 5-year risk per 1000."
+   },
+   {
+    "t": "45.5",
+    "ok": true,
+    "why": "100 cases divided by 2200 person-years."
+   }
+  ],
+  "flip": "Incidence rate is new cases divided by total time at risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "In an unblinded randomised trial, recruiting doctors can read the next treatment allocation on a list before deciding whether to enrol each patient.\nWhich safeguard would most directly prevent the resulting bias?",
+  "opts": [
+   {
+    "t": "Increasing the sample size",
+    "ok": false,
+    "why": "Improves precision, not systematic error."
+   },
+   {
+    "t": "Central concealed allocation after enrolment",
+    "ok": true,
+    "why": "Recruiters cannot foresee the next group, preventing selection bias."
+   },
+   {
+    "t": "Intention-to-treat analysis",
+    "ok": false,
+    "why": "Preserves groups as allocated but cannot fix biased enrolment."
+   },
+   {
+    "t": "Blinding of the statistician",
+    "ok": false,
+    "why": "Acts at analysis and does not stop selective enrolment."
+   },
+   {
+    "t": "Using a placebo run-in period",
+    "ok": false,
+    "why": "Affects adherence, not foreknowledge of allocation."
+   }
+  ],
+  "flip": "Allocation concealment protects randomisation and is possible even without blinding.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Regression",
+  "stem": "A study uses multivariable logistic regression to examine falls. The adjusted odds ratio for sedative use is 2.4 (95% CI 1.6 to 3.6), adjusted for age and frailty.\nWhat is the best interpretation?",
+  "opts": [
+   {
+    "t": "All confounding has been removed",
+    "ok": false,
+    "why": "Only measured and modelled variables are adjusted for."
+   },
+   {
+    "t": "The association is not significant",
+    "ok": false,
+    "why": "The interval excludes 1."
+   },
+   {
+    "t": "Sedative users have higher odds of falling with age and frailty held constant",
+    "ok": true,
+    "why": "This is what an adjusted odds ratio expresses."
+   },
+   {
+    "t": "Sedative users have a 24% higher absolute risk of falling",
+    "ok": false,
+    "why": "An odds ratio is not an absolute risk difference."
+   },
+   {
+    "t": "Sedatives cause 2.4 additional falls per patient",
+    "ok": false,
+    "why": "Odds ratios do not count events per person."
+   }
+  ],
+  "flip": "Adjusted odds ratios hold the modelled covariates constant; residual confounding remains.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Regression",
+  "stem": "A linear regression of left ventricular mass on systolic blood pressure gives a coefficient of determination (R squared) of 0.36.\nWhat does this mean?",
+  "opts": [
+   {
+    "t": "36% of the variation in ventricular mass is explained by the model",
+    "ok": true,
+    "why": "R squared is the proportion of outcome variance accounted for."
+   },
+   {
+    "t": "There is a 36% probability the result is due to chance",
+    "ok": false,
+    "why": "This confuses it with a p value."
+   },
+   {
+    "t": "Mass rises by 0.36 units per mmHg",
+    "ok": false,
+    "why": "That would be the slope."
+   },
+   {
+    "t": "36% of patients lie on the regression line",
+    "ok": false,
+    "why": "It does not count points on the line."
+   },
+   {
+    "t": "The correlation coefficient is 0.36",
+    "ok": false,
+    "why": "For one predictor the magnitude of r is the square root, 0.6."
+   }
+  ],
+  "flip": "R squared describes explained variance, not slope or significance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A laboratory raises the threshold at which a biomarker is reported as positive; higher values indicate disease.\nWhat is the expected effect?",
+  "opts": [
+   {
+    "t": "Lower sensitivity and lower specificity",
+    "ok": false,
+    "why": "Specificity improves as false positives fall."
+   },
+   {
+    "t": "Higher sensitivity and higher specificity",
+    "ok": false,
+    "why": "A threshold change trades one against the other."
+   },
+   {
+    "t": "No change in either measure",
+    "ok": false,
+    "why": "Both depend on the chosen cut-off."
+   },
+   {
+    "t": "Higher sensitivity and lower specificity",
+    "ok": false,
+    "why": "This follows from lowering the threshold."
+   },
+   {
+    "t": "Lower sensitivity and higher specificity",
+    "ok": true,
+    "why": "Fewer diseased and fewer healthy people test positive."
+   }
+  ],
+  "flip": "Moving the cut-off slides along the ROC curve.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A trial with no true treatment effect analyses 20 independent outcomes, each at a significance level of 0.05, without correction.\nWhat is the approximate probability of at least one false-positive result?",
+  "opts": [
+   {
+    "t": "100%",
+    "ok": false,
+    "why": "A false positive is likely but not certain."
+   },
+   {
+    "t": "64%",
+    "ok": true,
+    "why": "This is 1 - 0.95 to the power of 20."
+   },
+   {
+    "t": "36%",
+    "ok": false,
+    "why": "This is the chance of no false positives."
+   },
+   {
+    "t": "20%",
+    "ok": false,
+    "why": "This does not follow from the error rate."
+   },
+   {
+    "t": "5%",
+    "ok": false,
+    "why": "This applies to a single test only."
+   }
+  ],
+  "flip": "Multiple testing inflates type I error; prespecify outcomes or correct.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A study finds that countries with higher average chocolate consumption have more Nobel laureates per head. A journalist concludes that eating chocolate makes individuals more likely to win a prize.\nWhich error does this conclusion illustrate?",
+  "opts": [
+   {
+    "t": "Regression to the mean",
+    "ok": false,
+    "why": "Concerns extreme values moving towards average on repetition."
+   },
+   {
+    "t": "Ecological fallacy",
+    "ok": true,
+    "why": "Group-level associations do not necessarily hold for individuals."
+   },
+   {
+    "t": "Lead-time bias",
+    "ok": false,
+    "why": "This concerns apparent survival gains from earlier diagnosis."
+   },
+   {
+    "t": "Hawthorne effect",
+    "ok": false,
+    "why": "Behaviour change from being observed is not involved."
+   },
+   {
+    "t": "Recall bias",
+    "ok": false,
+    "why": "No individual recall of exposure was collected."
+   }
+  ],
+  "flip": "Do not infer individual risk from population-level data.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "Regarding levels of disease prevention:",
+  "items": [
+   {
+    "t": "Childhood immunisation is primary prevention.",
+    "ok": true,
+    "why": "It prevents disease from occurring."
+   },
+   {
+    "t": "Cervical screening is secondary prevention.",
+    "ok": true,
+    "why": "It detects early or precancerous disease."
+   },
+   {
+    "t": "Cardiac rehabilitation after myocardial infarction is primary prevention.",
+    "ok": false,
+    "why": "It is tertiary prevention."
+   },
+   {
+    "t": "A tax on tobacco is primary prevention.",
+    "ok": true,
+    "why": "It reduces exposure to a cause."
+   },
+   {
+    "t": "Treating diabetic foot ulcers to avoid amputation is secondary prevention.",
+    "ok": false,
+    "why": "Limiting complications of established disease is tertiary."
+   }
+  ],
+  "flip": "Primary prevents onset, secondary detects early, tertiary limits harm.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Meta-analysis and Systematic Review",
+  "stem": "Regarding the conduct and interpretation of meta-analyses:",
+  "items": [
+   {
+    "t": "Using individual patient data gives greater statistical power than pooling only overall study results.",
+    "ok": true,
+    "why": "It also allows consistent definitions and more reliable subgroup analysis."
+   },
+   {
+    "t": "Omitting unpublished trials tends to exaggerate the apparent treatment benefit.",
+    "ok": true,
+    "why": "Trials with null or negative results are less likely to be published."
+   },
+   {
+    "t": "A pooled ratio whose diamond crosses 1 is statistically significant at the 5% level.",
+    "ok": false,
+    "why": "Crossing the null means it is not."
+   },
+   {
+    "t": "Registering the protocol in advance reduces selective reporting by reviewers.",
+    "ok": true,
+    "why": "Methods are fixed before results are seen."
+   },
+   {
+    "t": "Pooling biased trials removes their bias.",
+    "ok": false,
+    "why": "It can give a precise but wrong estimate."
+   }
+  ],
+  "flip": "A meta-analysis is only as good as the studies it pools.",
+  "check": false
+ }
+]

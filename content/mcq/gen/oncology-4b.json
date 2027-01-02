@@ -108,9 +108,9 @@
     "why": "They are typically sclerotic (osteoblastic)."
    },
    {
-    "t": "The Gleason score is derived from the two most prevalent histological patterns.",
+    "t": "The Gleason score is the sum of two histological pattern grades.",
     "ok": true,
-    "why": "Primary plus secondary pattern grades are summed."
+    "why": "On biopsy it is the most common pattern plus the highest-grade pattern; on prostatectomy it is the primary plus secondary pattern."
    }
   ],
   "flip": "Prostate bone metastases are sclerotic; cover LHRH agonist initiation with an anti-androgen.",

@@ -20,7 +20,7 @@
      "q": [
       "What are the common endocrine disorders?"
      ],
-     "a": "<p>Common endocrine disorders:</p>\n<ul><li>Diabetes mellitus (DM).</li><li>Hypothyroidism.</li><li>Thyrotoxicosis.</li><li>Cushing syndrome.</li><li>Addison's disease.</li></ul>\n<p>Viva</p>",
+     "a": "<p>Common endocrine disorders:</p>\n<ul><li>Diabetes mellitus (DM).</li><li>Hypothyroidism.</li><li>Thyrotoxicosis.</li><li>Cushing syndrome.</li><li>Addison's disease.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -29,7 +29,7 @@
      "q": [
       "What are the endocrine causes of hypertension (HTN)?"
      ],
-     "a": "<p>Endocrine cause of hypertension (HTN):</p>\n<ul><li><b>Growth hormone excess:</b> Acromegaly.</li><li>Hyperparathyroidism.</li><li><b>Thyroid dysfunction:</b> Hyper or hypothyroidism.</li><li><b>Catecholamine excess:</b> Phaeochromocytoma.</li><li><b>Mineralocorticoid excess:</b><ul><li>Conn's syndrome.</li><li>Cushing's syndrome.</li><li>Idiopathic adrenal hyperplasia.</li><li>Congenital adrenal hyperplasia.</li></ul></li><li><b>Excessive renin, and thus angiotensin-II production:</b><ul><li>Renal artery stenosis.</li><li>Other local renal disease.</li><li>Renin secreting tumor.</li></ul></li></ul>\n<p>Viva</p>",
+     "a": "<p>Endocrine cause of hypertension (HTN):</p>\n<ul><li><b>Growth hormone excess:</b> Acromegaly.</li><li>Hyperparathyroidism.</li><li><b>Thyroid dysfunction:</b> Hyper or hypothyroidism.</li><li><b>Catecholamine excess:</b> Phaeochromocytoma.</li><li><b>Mineralocorticoid excess:</b><ul><li>Conn's syndrome.</li><li>Cushing's syndrome.</li><li>Idiopathic adrenal hyperplasia.</li><li>Congenital adrenal hyperplasia.</li></ul></li><li><b>Excessive renin, and thus angiotensin-II production:</b><ul><li>Renal artery stenosis.</li><li>Other local renal disease.</li><li>Renin secreting tumor.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypertension"
@@ -50,7 +50,7 @@
       "What are the endocrine emergencies?",
       "Mention the common endocrine emergencies."
      ],
-     "a": "<p>Endocrine emergencies:</p>\n<ul><li><b>Diabetic emergencies:</b><ul><li>Diabetic ketoacidosis (DK).</li><li>Non Ketotic Hyperosmolar coma.</li><li>Hypoglycaemic coma.</li></ul></li><li>Thyrotoxicosis crisis.</li><li>Myxoedema coma.</li><li>Addisonian crisis.</li></ul>",
+     "a": "<p>Endocrine emergencies:</p>\n<ul><li><b>Diabetic emergencies:</b><ul><li>Diabetic ketoacidosis (DKA).</li><li>Non Ketotic Hyperosmolar coma.</li><li>Hypoglycaemic coma.</li></ul></li><li>Thyrotoxic crisis.</li><li>Myxoedema coma.</li><li>Addisonian crisis.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -59,7 +59,7 @@
      "q": [
       "What are the endocrine causes of weight loss and weight gain?"
      ],
-     "a": "<p>Endocrine causes of weight gain:</p>\n<ul><li>Hypothyroidism.</li><li>Cushing syndrome.</li><li>Acromegaly.</li></ul>\n<p><b>Endocrine causes of weight loss:</b></p>\n<ul><li>Type-1 diabetes mellitus.</li><li>Thyrotoxicosis.</li><li>Addison's diseases (adrenal insufficiency).</li></ul>\n<p><b>Note:</b></p>\n<p><b>Important auto-immune endocrine diseases are:</b></p>\n<ul><li>Grave's disease.</li><li>Addison's disease.</li><li>Type-1 diabetes mellitus.</li><li>Hashimoto's thyroiditis.</li></ul>",
+     "a": "<p>Endocrine causes of weight gain:</p>\n<ul><li>Hypothyroidism.</li><li>Cushing syndrome.</li><li>Acromegaly.</li></ul>\n<p><b>Endocrine causes of weight loss:</b></p>\n<ul><li>Type-1 diabetes mellitus.</li><li>Thyrotoxicosis.</li><li>Addison's disease (adrenal insufficiency).</li></ul>\n<p><b>Note:</b></p>\n<p><b>Important auto-immune endocrine diseases are:</b></p>\n<ul><li>Graves' disease.</li><li>Addison's disease.</li><li>Type-1 diabetes mellitus.</li><li>Hashimoto's thyroiditis.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -86,7 +86,7 @@
      "q": [
       "What are the hormones secreted by thyroid gland?"
      ],
-     "a": "<p>Hormones secreted by thyroid gland:</p>\n<ul><li><b>By follicular cells:</b> Thyroxin (T4) &amp; Triiodothyronin (T3).</li><li><b>By para-follicular cells:</b> Calcitonin.</li></ul>",
+     "a": "<p>Hormones secreted by thyroid gland:</p>\n<ul><li><b>By follicular cells:</b> Thyroxine (T4) &amp; Triiodothyronine (T3).</li><li><b>By para-follicular cells:</b> Calcitonin.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -104,7 +104,7 @@
      "q": [
       "Write down the classification of thyroid disease."
      ],
-     "a": "<p>Classification of thyroid disease:</p>\n<p>PrimarySecondary Hormone excess</p>\n<ul><li>Graves' disease</li><li>Multinodular goiter</li><li>Adenoma</li><li>Subacute thyroiditis</li><li>Pituitary TSHoma</li></ul>\n<p>Hormone deficiency</p>\n<ul><li>Hashimoto's thyroiditis</li><li>Atrophic hypothyroidism</li><li>Hypopituitarism</li></ul>\n<p>Hormone hypersensitivity - Hormone resistance</p>\n<ul><li>Thyroid hormone resistance syndrome</li><li>5'-monodeiodinase deficiency</li></ul>\n<p>Non-functioning tumours</p>\n<ul><li>Differentiated carcinoma</li><li>Medullary carcinoma</li><li>Lymphoma</li></ul>",
+     "a": "<p>Classification of thyroid disease:</p>\n<table><thead><tr><th></th><th>Primary</th><th>Secondary</th></tr></thead><tbody><tr><td><b>Hormone excess</b></td><td><ul><li>Graves' disease</li><li>Multinodular goiter</li><li>Adenoma</li><li>Subacute thyroiditis</li></ul></td><td>Pituitary TSHoma</td></tr><tr><td><b>Hormone deficiency</b></td><td><ul><li>Hashimoto's thyroiditis</li><li>Atrophic hypothyroidism</li></ul></td><td>Hypopituitarism</td></tr><tr><td><b>Hormone hypersensitivity</b></td><td>-</td><td></td></tr><tr><td><b>Hormone resistance</b></td><td><ul><li>Thyroid hormone resistance syndrome</li><li>5'-monodeiodinase deficiency</li></ul></td><td></td></tr><tr><td><b>Non-functioning tumours</b></td><td><ul><li>Differentiated carcinoma</li><li>Medullary carcinoma</li><li>Lymphoma</li></ul></td><td></td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -113,7 +113,7 @@
      "q": [
       "Name some auto-immune thyroid diseases."
      ],
-     "a": "<p>Auto-immune thyroid diseases:</p>\n<ul><li>Grave's disease.</li><li>Hashimoto thyroiditis.</li><li>Spontaneous atrophic thyroiditis.</li></ul>\n<p>Investigations of thyroid diseases</p>",
+     "a": "<p>Auto-immune thyroid diseases:</p>\n<ul><li>Graves' disease.</li><li>Hashimoto thyroiditis.</li><li>Spontaneous atrophic thyroiditis.</li></ul>\n<p>Investigations of thyroid diseases</p>",
      "tags": [],
      "topics": []
     },
@@ -122,7 +122,7 @@
      "q": [
       "Write down the investigations of thyroid disorders."
      ],
-     "a": "<p>Laboratory investigations for thyroid diseases / Thyroid function tests:</p>\n<p><b>Specific (or direct) tests:</b></p>\n<ul><li><b>Measurement of thyroid hormones &amp; TSH:</b><ul><li>Estimation of T3 and T4 levels (total &amp; free).</li><li>Estimation of TSH.</li></ul></li><li><b>Autoantibodies:</b> Antibodies against TSH receptor and thyroid peroxidase (TPO).</li><li>Radioiodine uptake test.</li><li>Thyroid scanning.</li><li>Thyroid ultrasound.</li></ul>\n<p><b>Non-specific (indirect tests):</b></p>\n<ul><li>Blood glucose level (increased in hyperthyroidism).</li><li>Fasting lipid profile (hypercholesterolaemia in hypothyroidism).</li><li>ECG.</li><li><b>Serum enzymes:</b> ALT, AST, gamma-glutamyl transferase, alkaline phosphatase, LDH, creatine kinease <i>etc.</i></li></ul>\n<p><b>[Note:</b> A thyroid function test panel typically includes thyroid-stimulating hormone (TSH, thyrotropin), thyroxine (T4) and triiodothyronine (T3) depending on local laboratory policy.]</p>",
+     "a": "<p>Laboratory investigations for thyroid diseases / Thyroid function tests:</p>\n<p><b>Specific (or direct) tests:</b></p>\n<ul><li><b>Measurement of thyroid hormones &amp; TSH:</b><ul><li>Estimation of T3 and T4 levels (total &amp; free).</li><li>Estimation of TSH.</li></ul></li><li><b>Autoantibodies:</b> Antibodies against TSH receptor and thyroid peroxidase (TPO).</li><li>Radioiodine uptake test.</li><li>Thyroid scanning.</li><li>Thyroid ultrasound.</li></ul>\n<p><b>Non-specific (indirect tests):</b></p>\n<ul><li>Blood glucose level (increased in hyperthyroidism).</li><li>Fasting lipid profile (hypercholesterolaemia in hypothyroidism).</li><li>ECG.</li><li><b>Serum enzymes:</b> ALT, AST, gamma-glutamyl transferase, alkaline phosphatase, LDH, creatine kinase <i>etc.</i></li></ul>\n<p><b>[Note:</b> A thyroid function test panel typically includes thyroid-stimulating hormone (TSH, thyrotropin), thyroxine (T4) and triiodothyronine (T3) depending on local laboratory policy.]</p>",
      "tags": [],
      "topics": []
     }
@@ -145,7 +145,7 @@
      "q": [
       "What are the causes of thyrotoxicosis?"
      ],
-     "a": "<p>Causes of thyrotoxicosis:</p>\n<ul><li>Graves' disease.</li><li>Multinodular goitre.</li><li>Solitary thyroid adenoma.</li><li><b>Thyroiditis:</b><ul><li><b>Subacute (de Quervain's):</b> Painful virus induced transient inflammation of the thyroid gland. ➢ Post-partum.</li></ul></li><li><b>Iodide-induced:</b><ul><li>Drugs (<i>e.g.</i> amiodarone).</li><li>Radiographic contrast media.</li><li>Iodine supplementation programme.</li></ul></li><li><b>Extrathyroidal source of thyroid hormone:</b><ul><li>Factitious hyperthyroidism ➢ Struma ovary</li></ul></li><li><b>TSH-induced:</b><ul><li>TSH-secreting pituitary adenoma ➢ Choriocarcinoma and hydatidiform mole ➢ Follicular carcinoma ± metastases.</li></ul></li></ul>",
+     "a": "<p>Causes of thyrotoxicosis:</p>\n<ul><li>Graves' disease.</li><li>Multinodular goitre.</li><li>Solitary thyroid adenoma.</li><li><b>Thyroiditis:</b><ul><li><b>Subacute (de Quervain's):</b> Painful virus induced transient inflammation of the thyroid gland.</li><li><b>Post-partum.</b></li></ul></li><li><b>Iodide-induced:</b><ul><li>Drugs (<i>e.g.</i> amiodarone).</li><li>Radiographic contrast media.</li><li>Iodine supplementation programme.</li></ul></li><li><b>Extrathyroidal source of thyroid hormone:</b><ul><li>Factitious hyperthyroidism</li><li>Struma ovarii</li></ul></li><li><b>TSH-induced:</b><ul><li>TSH-secreting pituitary adenoma</li><li>Choriocarcinoma and hydatidiform mole</li></ul></li><li>Follicular carcinoma ± metastases.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -164,7 +164,7 @@
       "What are the clinical features of hyperthyroidism?",
       "What are the clinical signs of thyrotoxicosis?"
      ],
-     "a": "<p>Clinical features of hyperthyroidism / thyrotoxicosis:</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Hyperactivity, irritability, dysphoria.</li><li>Heat intolerance and sweating.</li><li>Palpitations.</li><li>Fatigue &amp; weakness.</li><li>Weight loss with increased appetite.</li><li>Diarrhea.</li><li>Oligomenorrhea, loss of libido.</li><li>Muscle weakness.</li><li>Tremor.</li><li>Emotional liability.</li><li>Anxiety, psychosis.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Exophthalmos.</li><li>Lid retraction or lag.</li><li>Tachycardia; atrial fibrillation in the elderly.</li><li>Tremor.</li><li>Hypertension.</li><li>Goiter.</li><li>Warm, moist skin.</li><li>Muscle weakness, proximal myopathy.</li><li>Pretibial myxoedema.</li></ul>\n<p><b>Figure:</b> Exophthalmos.</p>\n<p><i>Ref: Harrison / 20th / 2703 (Table: 377-2) + Kumar &amp; Clark / 10th / 615</i></p>",
+     "a": "<p>Clinical features of hyperthyroidism / thyrotoxicosis:</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Hyperactivity, irritability, dysphoria.</li><li>Heat intolerance and sweating.</li><li>Palpitations.</li><li>Fatigue &amp; weakness.</li><li>Weight loss with increased appetite.</li><li>Diarrhea.</li><li>Oligomenorrhea, loss of libido.</li><li>Muscle weakness.</li><li>Tremor.</li><li>Emotional lability.</li><li>Anxiety, psychosis.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Exophthalmos.</li><li>Lid retraction or lag.</li><li>Tachycardia; atrial fibrillation in the elderly.</li><li>Tremor.</li><li>Hypertension.</li><li>Goiter.</li><li>Warm, moist skin.</li><li>Muscle weakness, proximal myopathy.</li><li>Pretibial myxoedema.</li></ul>\n<p><b>Figure:</b> Exophthalmos.</p>\n<p><i>Ref: Harrison / 20th / 2703 (Table: 377-2) + Kumar &amp; Clark / 10th / 615</i></p>",
      "tags": [
       "DU",
       "11J",
@@ -197,7 +197,7 @@
       "Write down the treatment of hyperthyroidism with hazards & pharmacological agents.",
       "What are the treatment options of thyrotoxicosis?"
      ],
-     "a": "<p>Treatment of thyrotoxicosis:</p>\n<ul><li><b>Anti thyroid drugs:</b><ul><li><b>Carbimazole:</b></li><li>40-60 mg daily in 3 divided doses.</li><li>There is subjective improvement within 10-14 days and the patient is usually clinically and biochemically euthyroid at 3-4 weeks, when the dose can be reduced.</li><li>Maintenance dose is determined by measurement of T4 and TSH.</li><li>Carbimazole can be continued for 12-18 months.</li><li><b>Propylthiouracil:</b></li><li>400-600 mg daily.</li><li>There is subjective improvement within 10-14 days and the patient is usually clinically and biochemically euthyroid at 3-4 weeks, when the dose can be reduced.</li><li>It is safe in pregnancy.</li></ul></li><li><b>Subtotal Thyroidectomy:</b><ul><li>Patients must be rendered euthyroid with anti thyroid drugs before operation.</li></ul></li><li>Potassium iodide 60 mg 8-hourly orally is often added for 2 weeks before surgery:<ul><li>To inhibit thyroid hormone release</li><li>Reduce the size and vascularity of the gland, making surgery technically easier.</li></ul></li><li><b>Radioactive iodine:</b><ul><li>131 I is administered orally as a single dose and is trapped and organified in the thyroid.</li></ul></li><li><b>Symptomatic treatment:</b> Non-selective β-blocker.<ul><li>Propranolol, 160 mg daily or nadolol 40 – 80 mg daily will alleviate but not abolish symptoms in most patients within 24 – 48 hours.</li><li>Verapamil may be used as an alternative to β-blockers (to reduce palpitation and arrhythmia), <i>e.g.</i> in patients with asthma.</li></ul></li></ul>",
+     "a": "<p>Treatment of thyrotoxicosis:</p>\n<ul><li><b>Anti thyroid drugs:</b><ul><li><b>Carbimazole:</b><ul><li>40-60 mg daily in 3 divided doses.</li><li>There is subjective improvement within 10-14 days and the patient is usually clinically and biochemically euthyroid at 3-4 weeks, when the dose can be reduced.</li><li>Maintenance dose is determined by measurement of T4 and TSH.</li><li>Carbimazole can be continued for 12-18 months.</li></ul></li><li><b>Propylthiouracil:</b><ul><li>400-600 mg daily.</li><li>There is subjective improvement within 10-14 days and the patient is usually clinically and biochemically euthyroid at 3-4 weeks, when the dose can be reduced.</li><li>It is safe in pregnancy.</li></ul></li></ul></li><li><b>Subtotal Thyroidectomy:</b><ul><li>Patients must be rendered euthyroid with anti thyroid drugs before operation.</li></ul></li><li>Potassium iodide 60 mg 8-hourly orally is often added for 2 weeks before surgery:<ul><li>To inhibit thyroid hormone release</li><li>Reduce the size and vascularity of the gland, making surgery technically easier.</li></ul></li><li><b>Radioactive iodine:</b><ul><li>¹³¹I is administered orally as a single dose and is trapped and organified in the thyroid.</li></ul></li><li><b>Symptomatic treatment:</b> Non-selective β-blocker.<ul><li>Propranolol, 160 mg daily or nadolol 40 – 80 mg daily will alleviate but not abolish symptoms in most patients within 24 – 48 hours.</li><li>Verapamil may be used as an alternative to β-blockers (to reduce palpitation and arrhythmia), <i>e.g.</i> in patients with asthma.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -207,7 +207,7 @@
       "What are the options for treatment of thyrotoxicosis with indications and contraindications of each?",
       "A 35 years old lady presents with thyrotoxicosis. Write in short the treatment options with indications & contraindications."
      ],
-     "a": "<p>Treatment options of thyrotoxicosis: Definitive treatment of thyrotoxicosis depends on the underlying cause and may include –</p>\n<ul><li>Anti-thyroid drugs.</li><li>Radioactive iodine.</li><li>Surgery.</li></ul>\n<p>Indications, contraindications and complications of different treatment modalities of thyrotoxicosis:</p>\n<p>Treatment modality Common indications Contraindications Complications Anti thyroid drugs (Carbimazole, propylthiouracil) ✓ First episode in patients &lt; 40 years. ✓ Breastfeeding (propylthiouracil suitable). ✓ Hypersensitivity.</p>\n<ul><li>Rash.</li><li>Agranulocytosis.</li></ul>\n<p>Treatment modality Common indications Contraindications Complications Subtotal Thyroidectomy</p>\n<ul><li>Large goitre.</li><li>Poor drug compliance, especially in young patients.</li><li>Recurrent thyrotoxicosis after course of anti thyroid drugs in young patients.</li><li>Previous thyroid surgery.</li><li>Dependence upon voice, <i>e.g.</i> opera singer, lecturer.</li><li>Hypothyroidism</li><li>Transient hypocalcaemia.</li><li>Permanent hypo parathyroidism.</li><li>Recurrent laryngeal nerve palsy.</li></ul>\n<p>Radio-iodine</p>\n<ul><li>Patients &gt; 40 years.</li><li>Recurrence following surgery irrespective of age.</li><li>Other serious co-morbidity.</li><li>Pregnancy or planned pregnancy within 6 months of treatment.</li><li>Active Grave's ophthalmopathy.</li><li>Men also advised against fathering children for 6 months.</li><li>Hypothyroidism</li><li>Exacerbation of ophthalmopathy.</li></ul>",
+     "a": "<p>Treatment options of thyrotoxicosis: Definitive treatment of thyrotoxicosis depends on the underlying cause and may include –</p>\n<ul><li>Anti-thyroid drugs.</li><li>Radioactive iodine.</li><li>Surgery.</li></ul>\n<p>Indications, contraindications and complications of different treatment modalities of thyrotoxicosis:</p>\n<table><thead><tr><th>Treatment modality</th><th>Common indications</th><th>Contraindications</th><th>Complications</th></tr></thead><tbody><tr><td><b>Anti thyroid drugs</b> (Carbimazole, propylthiouracil)</td><td>First episode in patients &lt; 40 years.</td><td><ul><li>Breastfeeding (propylthiouracil suitable).</li><li>Hypersensitivity.</li></ul></td><td><ul><li>Rash.</li><li>Agranulocytosis.</li></ul></td></tr><tr><td><b>Subtotal Thyroidectomy</b></td><td><ul><li>Large goitre.</li><li>Poor drug compliance, especially in young patients.</li><li>Recurrent thyrotoxicosis after course of anti thyroid drugs in young patients.</li></ul></td><td><ul><li>Previous thyroid surgery.</li><li>Dependence upon voice, <i>e.g.</i> opera singer, lecturer.</li></ul></td><td><ul><li>Hypothyroidism</li><li>Transient hypocalcaemia.</li><li>Permanent hypoparathyroidism.</li><li>Recurrent laryngeal nerve palsy.</li></ul></td></tr><tr><td><b>Radio-iodine</b></td><td><ul><li>Patients &gt; 40 years.</li><li>Recurrence following surgery irrespective of age.</li><li>Other serious co-morbidity.</li></ul></td><td><ul><li>Pregnancy or planned pregnancy within 6 months of treatment.</li><li>Active Graves' ophthalmopathy.</li><li>Men also advised against fathering children for 6 months.</li></ul></td><td><ul><li>Hypothyroidism</li><li>Exacerbation of ophthalmopathy.</li></ul></td></tr></tbody></table>",
      "tags": [
       "DU",
       "14J",
@@ -221,7 +221,7 @@
      "q": [
       "Mention modalities of treatment of hyperthyroidism along with advantage & disadvantage of each."
      ],
-     "a": "<p>Modalities of treatment of hyperthyroidism with advantage &amp; disadvantage:</p>\n<p>Treatment options Advantages Disadvantages Anti-thyroid drugs No surgery and no use of radioactive materials. Treatment is prolonged and the failure rate is at least 50%. The duration of treatment may be tailored to the severity of the toxicity, with milder cases being treated for only 6 months and severe cases for 2 years before stopping therapy.</p>\n<p>Surgery The goitre is removed, the cure is rapid and the cure rate is high if surgery has been adequate. Recurrence of thyrotoxicosis occurs in approximately 5% of cases if less than total thyroidectomy is carried out. There is a risk of permanent hypo-parathyroidism &amp; nerve injury. Young women tend to have a worse cosmetic result from the scar.</p>\n<p>Radioactive iodine No surgery and no prolonged drug therapy. Isotope facilities must be available.</p>\n<p>Viva</p>",
+     "a": "<p>Modalities of treatment of hyperthyroidism with advantage &amp; disadvantage:</p>\n<table><thead><tr><th>Treatment options</th><th>Advantages</th><th>Disadvantages</th></tr></thead><tbody><tr><td><b>Anti-thyroid drugs</b></td><td>No surgery and no use of radioactive materials.</td><td>Treatment is prolonged and the failure rate is at least 50%. The duration of treatment may be tailored to the severity of the toxicity, with milder cases being treated for only 6 months and severe cases for 2 years before stopping therapy.</td></tr><tr><td><b>Surgery</b></td><td>The goitre is removed, the cure is rapid and the cure rate is high if surgery has been adequate.</td><td>Recurrence of thyrotoxicosis occurs in approximately 5% of cases if less than total thyroidectomy is carried out. There is a risk of permanent hypo-parathyroidism &amp; nerve injury. Young women tend to have a worse cosmetic result from the scar.</td></tr><tr><td><b>Radioactive iodine</b></td><td>No surgery and no prolonged drug therapy.</td><td>Isotope facilities must be available.</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -230,7 +230,7 @@
      "q": [
       "How will you treat a pregnant lady with thyrotoxicosis?"
      ],
-     "a": "<p>Treatment of thyrotoxicosis in pregnancy:</p>\n<p><b>Drugs:</b></p>\n<ul><li>Antithyroid drug propylthiouracil, because Carbimazole can cross the placenta cause choanal atresia and aplasia cutis.</li></ul>\n<p>Propylthiouracil 150 mg per day.</p>\n<ul><li>Beta blocker.</li></ul>\n<p><b>Subtotal thyroidectomy:</b></p>\n<ul><li>If poor drug compliance.</li><li>If drug hypersensitivity.</li><li>Failure of medical treatment.</li><li>It is most safely performed in the second trimester.</li></ul>\n<p><b>Note:</b> Radioactive iodine is absolutely contraindicated in pregnancy as it invariably induces fetal hypothyroidism.</p>\n\n<p>Viva</p>",
+     "a": "<p>Treatment of thyrotoxicosis in pregnancy:</p>\n<p><b>Drugs:</b></p>\n<ul><li>Antithyroid drug propylthiouracil, because Carbimazole can cross the placenta and cause choanal atresia and aplasia cutis.</li></ul>\n<p>Propylthiouracil 150 mg per day.</p>\n<ul><li>Beta blocker.</li></ul>\n<p><b>Subtotal thyroidectomy:</b></p>\n<ul><li>If poor drug compliance.</li><li>If drug hypersensitivity.</li><li>Failure of medical treatment.</li><li>It is most safely performed in the second trimester.</li></ul>\n<p><b>Note:</b> Radioactive iodine is absolutely contraindicated in pregnancy as it invariably induces fetal hypothyroidism.</p>",
      "tags": [],
      "topics": []
     },
@@ -239,7 +239,7 @@
      "q": [
       "Tell some complications of thyrotoxicosis."
      ],
-     "a": "<p>Important complications of thyrotoxicosis:</p>\n<ul><li>Atrial fibrillation.</li><li>Heart failure.</li><li>Hypertension.</li><li>Thyrotoxic crisis.</li><li>Grave's ophthalmopathy.</li></ul>",
+     "a": "<p>Important complications of thyrotoxicosis:</p>\n<ul><li>Atrial fibrillation.</li><li>Heart failure.</li><li>Hypertension.</li><li>Thyrotoxic crisis.</li><li>Graves' ophthalmopathy.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -276,7 +276,7 @@
       "What may be the causes of this condition?",
       "What investigations will you do to reach your diagnosis?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis.</li><li><b>Causes:</b> <a data-see=\"p1-c10-0007\" href=\"#\">See the answer: A 50 year old lady presented with progressive weight gain for last 3 months. Wh…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0029\" href=\"#\">See the answer: A 35 year old woman presented with palpitation, sweating, restlessness, diarrho…</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis.</li><li><b>Causes:</b> <a data-see=\"p1-c10-0015\" href=\"#\">See the answer: What are the causes of thyrotoxicosis?</a></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0029\" href=\"#\">See the answer: A 35 year old woman presented with palpitation, sweating, restlessness, diarrho…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-tremor"
@@ -289,7 +289,7 @@
       "How will you investigate her?",
       "How will you counsel her about treatment options?"
      ],
-     "a": "<p>According to this clinical scenario, the most likely diagnosis is thyrotoxicosis.</p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0027\" href=\"#\">See the answer: A 25-years-old lady presented with palpitation and gradual weight loss for four…</a></li><li><b>Counselling about treatment:</b><ul><li>As the patient's age is 40 years, if family is complete, radio-iodine therapy will be the treatment of choice.</li><li>If family is not complete and there is large goiter, subtotal thyroidectomy will be the treatment of choice.</li></ul></li><li>If family is not complete and there is no or small goiter, anti-thyroid drug will be the treatment of choice.</li></ul>",
+     "a": "<p>According to this clinical scenario, the most likely diagnosis is thyrotoxicosis.</p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0027\" href=\"#\">See the answer: A 25-years-old lady presented with palpitation and gradual weight loss for four…</a></li><li><b>Counselling about treatment:</b><ul><li>As the patient's age is 40 years, if family is complete, radio-iodine therapy will be the treatment of choice.</li><li>If family is not complete and there is large goiter, subtotal thyroidectomy will be the treatment of choice.</li><li>If family is not complete and there is no or small goiter, anti-thyroid drug will be the treatment of choice.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -457,7 +457,7 @@
       "How you will investigate her?",
       "Mention treatment options for the patient."
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis with atrial fibrillation.</li></ul>\n<p><b>Justification:</b></p>\n<ul><li>Palpitation, tachycardia and irregular pulse goes in favour of atrial fibrillation (AF).</li><li>AF in presence of goiter in young female is most likely due to thyrotoxicosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0039\" href=\"#\">See the answer: A 42 years old lady presented with palpitation, weight loss and tremor for 7 mo…</a></li><li><b>Treatment options:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis with atrial fibrillation.</li></ul>\n<p><b>Justification:</b></p>\n<ul><li>Palpitation, tachycardia and irregular pulse go in favour of atrial fibrillation (AF).</li><li>AF in presence of goiter in young female is most likely due to thyrotoxicosis.</li></ul><ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0039\" href=\"#\">See the answer: A 42 years old lady presented with palpitation, weight loss and tremor for 7 mo…</a></li><li><b>Treatment options:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -481,7 +481,7 @@
       "Which investigations will you do to confirm the conditions?",
       "Mention principles of treatment of any one."
      ],
-     "a": "<ul><li><b>Two important causes:</b><ul><li>Grave's disease.</li><li>Toxic multinodular goiter.</li></ul></li></ul>\n<p><b>Differences:</b> Grave's disease Toxic multinodular goiter Traits</p>\n<ul><li>Surface of thyroid gland Smooth. Nodular.</li><li>Thyroid bruit Common. Uncommon.</li><li>Cardiac complications Less. More.</li><li>Age of the patient Usually in young age. Usually in the elderly.<ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0039\" href=\"#\">See the answer: A 42 years old lady presented with palpitation, weight loss and tremor for 7 mo…</a></li><li><b>Principles of treatment:</b> <a data-see=\"p1-c10-0042\" href=\"#\">See the answer: A 35 years female presented with weight loss, sweating and loose motion for 3 m…</a></li></ul></li></ul>",
+     "a": "<ul><li><b>Two important causes:</b><ul><li>Graves' disease.</li><li>Toxic multinodular goiter.</li></ul></li></ul>\n<p><b>Differences:</b></p><table><thead><tr><th>Traits</th><th>Graves' disease</th><th>Toxic multinodular goiter</th></tr></thead><tbody><tr><td>Surface of thyroid gland</td><td>Smooth.</td><td>Nodular.</td></tr><tr><td>Thyroid bruit</td><td>Common.</td><td>Uncommon.</td></tr><tr><td>Cardiac complications</td><td>Less.</td><td>More.</td></tr><tr><td>Age of the patient</td><td>Usually in young age.</td><td>Usually in the elderly.</td></tr></tbody></table><ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0039\" href=\"#\">See the answer: A 42 years old lady presented with palpitation, weight loss and tremor for 7 mo…</a></li><li><b>Principles of treatment:</b> <a data-see=\"p1-c10-0042\" href=\"#\">See the answer: A 35 years female presented with weight loss, sweating and loose motion for 3 m…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -501,7 +501,7 @@
      "q": [
       "A 25 year old male presents with history of weight loss, weakness, diarrhoea and palpitation. You are suspecting him as a case of hyperthyroidism.",
       "Make a checklist of clinical signs you will look in favour of your diagnosis.",
-      "Write down the investigations you will advice for him."
+      "Write down the investigations you will advise for him."
      ],
      "a": "<ul><li><b>Signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0043\" href=\"#\">See the answer: A 35 years old lady has presented with palpitation, excessive sweating, heat in…</a></li></ul>",
      "tags": [
@@ -583,7 +583,7 @@
       "Write down two important investigations and 3 complications of the disease.",
       "Write the principles of management of this patient."
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis.</li><li><b>Two important investigations:</b><ul><li>Serum T3, T4 and TSH levels.</li><li>Thyroid scan.</li></ul></li></ul>\n<p>3 complications:</p>\n<ul><li>Atrial fibrillation.</li><li>Heart failure.</li><li>Hypertension.</li><li><b>Principles of management:</b></li><li>Antithyroid drugs / radioiodine therapy / thyroidectomy.</li><li>Beta blocker.</li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis.</li><li><b>Two important investigations:</b><ul><li>Serum T3, T4 and TSH levels.</li><li>Thyroid scan.</li></ul></li><li><b>3 complications:</b><ul><li>Atrial fibrillation.</li><li>Heart failure.</li><li>Hypertension.</li></ul></li><li><b>Principles of management:</b><ul><li>Antithyroid drugs / radioiodine therapy / thyroidectomy.</li><li>Beta blocker.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -607,7 +607,7 @@
       "What is the most likely diagnosis? How will you investigate the patient to confirm the diagnosis?",
       "Discuss in short management of this patient."
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis. Investigation: <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c10-0051\" href=\"#\">See the answer: A 35 years old man presented with progressive weight loss, palpitation, chronic…</a></li></ul>\n<p>Grave’s disease</p>",
+     "a": "<ul><li><b>Diagnosis:</b> Thyrotoxicosis.</li><li><b>Investigation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c10-0051\" href=\"#\">See the answer: A 35 years old man presented with progressive weight loss, palpitation, chronic…</a></li></ul>\n<p>Graves’ disease</p>",
      "tags": [],
      "topics": [
       "P1-tremor"
@@ -616,27 +616,27 @@
     {
      "id": "p1-c10-0054",
      "q": [
-      "Discuss clinical features and management of Grave’s disease.",
-      "How will you treat a 45-year-old lady with Grave’s disease?",
-      "A patient presented with diffuse goiter. What are the other features of Grave’s disease?"
+      "Discuss clinical features and management of Graves’ disease.",
+      "How will you treat a 45-year-old lady with Graves’ disease?",
+      "A patient presented with diffuse goiter. What are the other features of Graves’ disease?"
      ],
-     "a": "<p>Grave’s disease:</p>\n<p>It is an auto immune disease characterised by hyper function of thyroid gland. The most common manifestation is thyrotoxicosis with or without a diffuse goitre.</p>\n<p><b>Pathophysiology:</b></p>\n<p>Production of IgG antibodies directed against the TSH receptor on the thyroid follicular cell. ↓ Stimulate thyroid hormone production.</p>\n<p>↓ Goitre formation</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Diffuse goitre with bruit.</li><li><b>Grave's ophthalmopathy:</b><ul><li>Chemosis.</li><li>Exophthalmos.</li><li>Periorbital oedema.</li><li>Corneal ulceration.</li><li>Ophthalmoplegia.</li><li>Papilloedema.</li></ul></li><li>Pretibial myxoedema (infiltrative dermopathy which takes the form of raised pink colour or purplish plaques on the anterior aspects of the leg which may be itchy, extending onto the dorsum of the foot).</li><li>Vitiligo.</li></ul>\n<p><b>Investigations:</b> Same as hyperthyroidism <span class=\"see-miss\">(covered earlier in this chapter)</span>.</p>\n<p><b>Treatment:</b> Same as hyperthyroidism <span class=\"see-miss\">(covered earlier in this chapter)</span>.</p>",
+     "a": "<p>Graves’ disease:</p>\n<p>It is an auto immune disease characterised by hyper function of thyroid gland. The most common manifestation is thyrotoxicosis with or without a diffuse goitre.</p>\n<p><b>Pathophysiology:</b></p>\n<p>Production of IgG antibodies directed against the TSH receptor on the thyroid follicular cell. ↓ Stimulate thyroid hormone production.</p>\n<p>↓ Goitre formation</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Diffuse goitre with bruit.</li><li><b>Graves' ophthalmopathy:</b><ul><li>Chemosis.</li><li>Exophthalmos.</li><li>Periorbital oedema.</li><li>Corneal ulceration.</li><li>Ophthalmoplegia.</li><li>Papilloedema.</li></ul></li><li>Pretibial myxoedema (infiltrative dermopathy which takes the form of raised pink colour or purplish plaques on the anterior aspects of the leg which may be itchy, extending onto the dorsum of the foot).</li><li>Vitiligo.</li></ul>\n<p><b>Investigations:</b> Same as hyperthyroidism <span class=\"see-miss\">(covered earlier in this chapter)</span>.</p>\n<p><b>Treatment:</b> Same as hyperthyroidism <span class=\"see-miss\">(covered earlier in this chapter)</span>.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c10-0055",
      "q": [
-      "What is the clinical triad of Grave's disease?"
+      "What is the clinical triad of Graves' disease?"
      ],
-     "a": "<p>Clinical triad of Grave's disease:</p>\n<ul><li>Goiter.</li><li>Exophthalmos.</li><li>Pretibial myxoedema.</li></ul>",
+     "a": "<p>Clinical triad of Graves' disease:</p>\n<ul><li>Goiter.</li><li>Exophthalmos.</li><li>Pretibial myxoedema.</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c10-0056",
      "q": [
-      "What is the cause of bruit in Grave's disease?"
+      "What is the cause of bruit in Graves' disease?"
      ],
      "a": "<p>It occurs due to increased vascularity probably due to autoimmune mechanism.</p>",
      "tags": [],
@@ -645,28 +645,28 @@
     {
      "id": "p1-c10-0057",
      "q": [
-      "What are the specific signs of Grave's disease?"
+      "What are the specific signs of Graves' disease?"
      ],
-     "a": "<p>Specific signs of Grave's disease:</p>\n<ul><li>Grave's ophthalmopathy.</li><li>Thyroid Acropachy (rare).</li></ul>",
+     "a": "<p>Specific signs of Graves' disease:</p>\n<ul><li>Graves' ophthalmopathy.</li><li>Thyroid Acropachy (rare).</li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c10-0058",
      "q": [
-      "Write short note on: Grave's ophthalmopathy.",
-      "Mention 2 important features of Grave's ophthalmopathy."
+      "Write short note on: Graves' ophthalmopathy.",
+      "Mention 2 important features of Graves' ophthalmopathy."
      ],
-     "a": "<p>Grave's ophthalmopathy:</p>\n<p>Grave's ophthalmopathy refers to clinical features of exophthalmos, and periorbital and conjunctival oedema, not simply the lid lag and lid retraction which can occur in all forms of thyrotoxicosis.</p>\n\n<p><b>Pathogenesis:</b></p>\n<p>This condition is immunologically mediated with the TSH receptor identified as the main autoantigen. Within the orbit (and the dermis) there is cytokine-mediated proliferation of fibroblasts that secrete hydrophilic glycosaminoglycans. The resulting increase in interstitial fluid content, combined with a chronic inflammatory cell infiltrate, causes marked swelling and ultimately fibrosis of the extraocular muscles and a rise in retrobulbar pressure. The eye is displaced forwards (proptosis, exophthalmos) and in severe cases there is optic nerve compression.</p>\n\n<p><b>Incidence:</b> Ophthalmopathy is more common in men and cigarette smokers.</p>\n<p><b>Clinical findings:</b></p>\n<ul><li><b>Inspection:</b></li></ul>\n<p>Periorbital oedema Conjunctival inflammation (chemosis) Corneal ulceration Proptosis (exophthalmos) Lid retraction</p>\n<ul><li><b>Range of eye movements:</b></li></ul>\n<p>Lid lag on descending gaze Diplopia on lateral gaze</p>\n<ul><li><b>Pupillary reflexes:</b></li></ul>\n<p>Afferent defect (pupils constrict further on swinging light to unaffected eye)</p>\n<ul><li><b>Vision:</b></li></ul>\n<p>Visual acuity impaired Loss of colour vision Visual field defects</p>\n<ul><li><b>Ophthalmoscopy:</b></li></ul>\n<p>Optic disc pallor Papilloedema</p>\n\n<ul><li>The majority of patients require no treatment other than reassurance.</li><li>Smoking cessation.</li><li>Methylcellulose eye drops and gel counter the gritty discomfort of dry eyes.</li><li>Tinted glasses or side shields attached to spectacle frames reduce the excessive lacrimation triggered by sun or wind.</li><li>In patients with mild Graves’ ophthalmopathy, oral selenium (100 µg twice daily for 6 months).</li><li>Moderate to severe ophthalmopathy is optimally managed by an expert multidisciplinary service.</li><li>More severe inflammatory episodes are treated with glucocorticoids (<i>e.g.</i> pulsed intravenous methylprednisolone) and sometimes orbital radiotherapy.</li><li>Immunosuppressive therapies (<i>e.g.</i> rituximab and tocilizumab) and the IGF-1 receptor inhibitor teprotumumab in moderate to severe ophthalmopathy.</li><li>Loss of visual acuity is an indication for urgent surgical decompression of the orbit.</li><li>In ‘burnt-out’ disease, surgery to the extraocular muscles, and later the eyelids, may improve diplopia, conjunctival exposure and cosmetic appearance.</li></ul>\n\n<ul><li>Grave’s disease has high incidence amongst smokers.</li><li>All causes of thyrotoxicosis can cause lid retraction and lid lag due to potentiation of sympathetic innervations of the levator palpebral muscles. But grave’s disease has other specific eye sign.</li><li><b>Thyroid Acropachy:</b> This is a periosteal hypertrophy which is indistinguishable from finger clubbing.</li><li><b>Types of THS receptor antibody:</b></li></ul>\n<p><b>TSH receptor stimulating antibody:</b> Found in grave’s disease.</p>\n<p><b>TSH receptor blocking antibody:</b> Found in Hashimoto’s thyroiditis.</p>\n<p>Viva</p>",
+     "a": "<p>Graves' ophthalmopathy:</p>\n<p>Graves' ophthalmopathy refers to clinical features of exophthalmos, and periorbital and conjunctival oedema, not simply the lid lag and lid retraction which can occur in all forms of thyrotoxicosis.</p>\n\n<p><b>Pathogenesis:</b></p>\n<p>This condition is immunologically mediated with the TSH receptor identified as the main autoantigen. Within the orbit (and the dermis) there is cytokine-mediated proliferation of fibroblasts that secrete hydrophilic glycosaminoglycans. The resulting increase in interstitial fluid content, combined with a chronic inflammatory cell infiltrate, causes marked swelling and ultimately fibrosis of the extraocular muscles and a rise in retrobulbar pressure. The eye is displaced forwards (proptosis, exophthalmos) and in severe cases there is optic nerve compression.</p>\n\n<p><b>Incidence:</b> Ophthalmopathy is more common in men and cigarette smokers.</p>\n<p><b>Clinical findings:</b></p>\n<ul><li><b>Inspection:</b><ul><li>Periorbital oedema</li><li>Conjunctival inflammation (chemosis)</li><li>Corneal ulceration</li><li>Proptosis (exophthalmos)</li><li>Lid retraction</li></ul></li><li><b>Range of eye movements:</b><ul><li>Lid lag on descending gaze</li><li>Diplopia on lateral gaze</li></ul></li><li><b>Pupillary reflexes:</b><ul><li>Afferent defect (pupils constrict further on swinging light to unaffected eye)</li></ul></li><li><b>Vision:</b><ul><li>Visual acuity impaired</li><li>Loss of colour vision</li><li>Visual field defects</li></ul></li><li><b>Ophthalmoscopy:</b><ul><li>Optic disc pallor</li><li>Papilloedema</li></ul></li></ul>\n\n<ul><li>The majority of patients require no treatment other than reassurance.</li><li>Smoking cessation.</li><li>Methylcellulose eye drops and gel counter the gritty discomfort of dry eyes.</li><li>Tinted glasses or side shields attached to spectacle frames reduce the excessive lacrimation triggered by sun or wind.</li><li>In patients with mild Graves’ ophthalmopathy, oral selenium (100 µg twice daily for 6 months).</li><li>Moderate to severe ophthalmopathy is optimally managed by an expert multidisciplinary service.</li><li>More severe inflammatory episodes are treated with glucocorticoids (<i>e.g.</i> pulsed intravenous methylprednisolone) and sometimes orbital radiotherapy.</li><li>Immunosuppressive therapies (<i>e.g.</i> rituximab and tocilizumab) and the IGF-1 receptor inhibitor teprotumumab in moderate to severe ophthalmopathy.</li><li>Loss of visual acuity is an indication for urgent surgical decompression of the orbit.</li><li>In ‘burnt-out’ disease, surgery to the extraocular muscles, and later the eyelids, may improve diplopia, conjunctival exposure and cosmetic appearance.</li></ul>\n\n<ul><li>Graves’ disease has high incidence amongst smokers.</li><li>All causes of thyrotoxicosis can cause lid retraction and lid lag due to potentiation of sympathetic innervations of the levator palpebrae muscles. But Graves’ disease has other specific eye signs.</li><li><b>Thyroid Acropachy:</b> This is a periosteal hypertrophy which is indistinguishable from finger clubbing.</li><li><b>Types of TSH receptor antibody:</b><ul><li><b>TSH receptor stimulating antibody:</b> Found in Graves’ disease.</li><li><b>TSH receptor blocking antibody:</b> Found in Hashimoto’s thyroiditis.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p1-c10-0059",
      "q": [
-      "What type of disease Grave's disease is (hypo / hyperthyroid condition)?"
+      "What type of disease Graves' disease is (hypo / hyperthyroid condition)?"
      ],
-     "a": "<p>Grave's disease may be -</p>\n<ul><li>Hyperthyroid condition</li></ul>\n<p>If antibody stimulate TSH receptor.</p>\n<ul><li>Hypothyroid condition</li></ul>\n<p>If antibody inhibit TSH receptor.</p>\n<ul><li>Euthyroid condition</li></ul>\n<p>Neither stimulate nor inhibit</p>",
+     "a": "<p>Graves' disease may be -</p>\n<ul><li><b>Hyperthyroid condition:</b> If antibody stimulates TSH receptor.</li><li><b>Hypothyroid condition:</b> If antibody inhibits TSH receptor.</li><li><b>Euthyroid condition:</b> Neither stimulates nor inhibits.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -678,7 +678,7 @@
       "What investigations will you do to reach your diagnosis?",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Grave's disease / thyrotoxicosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0051\" href=\"#\">See the answer: A 35 years old man presented with progressive weight loss, palpitation, chronic…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Graves' disease / thyrotoxicosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0051\" href=\"#\">See the answer: A 35 years old man presented with progressive weight loss, palpitation, chronic…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -692,7 +692,7 @@
       "What investigations will you do to reach your diagnosis?",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Grave's disease / thyrotoxicosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0060\" href=\"#\">See the answer: A 25-year-old lady presented with palpitation and gradual weight loss for 4 mon…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Graves' disease / thyrotoxicosis.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0060\" href=\"#\">See the answer: A 25-year-old lady presented with palpitation and gradual weight loss for 4 mon…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -706,7 +706,7 @@
       "What investigations you will do to reach your diagnosis?",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Grave's disease.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0061\" href=\"#\">See the answer: A 27-year-old lady presented with palpitation and gradual weight loss. She had…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Graves' disease.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0061\" href=\"#\">See the answer: A 27-year-old lady presented with palpitation and gradual weight loss. She had…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-tremor"
@@ -716,10 +716,10 @@
      "id": "p1-c10-0063",
      "q": [
       "A 40-year-old man presented with history of palpitation, excessive sweating, progressive weight loss in spite of good appetite. Examination revealed diffuse goiter and exophthalmos.",
-      "What is the most likely diagnosis? How will you investigate her?",
-      "How will you treat her?"
+      "What is the most likely diagnosis? How will you investigate him?",
+      "How will you treat him?"
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Grave's disease.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c10-0062\" href=\"#\">See the answer: A 30 years old lady presented with palpitation and gradual weight loss. She had…</a></p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Graves' disease.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p1-c10-0062\" href=\"#\">See the answer: A 30 years old lady presented with palpitation and gradual weight loss. She had…</a></p>\n<ul><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -728,7 +728,7 @@
      "q": [
       "A patient presents with palpitation and weight loss."
      ],
-     "a": "<ul><li>What features shall lead to a diagnosis of Grave's disease?</li><li>What are the investigations of Grave's disease?</li><li>What treatment modalities are available for treatment of thyrotoxicosis in different age groups? Answer</li><li><b>Features of Grave's disease:</b> <a data-see=\"p1-c10-0054\" href=\"#\">See the answer: Discuss clinical features and management of Grave’s disease.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0062\" href=\"#\">See the answer: A 30 years old lady presented with palpitation and gradual weight loss. She had…</a></li><li><b>Treatment modalities for different age groups:</b><ul><li><b>&lt; 40 years:</b> Antithyroid drugs.</li><li><b>&gt; 40 years:</b> Radio-iodine therapy.</li><li>Any age with large goiter, poor drug compliance &amp; recurrent thyrotoxicosis: Sub-total thyroidectomy.</li></ul></li></ul>\n<p>Thyrotoxic storm / Thyrotoxic crisis</p>",
+     "a": "<ul><li>What features shall lead to a diagnosis of Graves' disease?</li><li>What are the investigations of Graves' disease?</li><li>What treatment modalities are available for treatment of thyrotoxicosis in different age groups?</li></ul><ul><li><b>Features of Graves' disease:</b> <a data-see=\"p1-c10-0054\" href=\"#\">See the answer: Discuss clinical features and management of Graves’ disease.</a></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0062\" href=\"#\">See the answer: A 30 years old lady presented with palpitation and gradual weight loss. She had…</a></li><li><b>Treatment modalities for different age groups:</b><ul><li><b>&lt; 40 years:</b> Antithyroid drugs.</li><li><b>&gt; 40 years:</b> Radio-iodine therapy.</li><li>Any age with large goiter, poor drug compliance &amp; recurrent thyrotoxicosis: Sub-total thyroidectomy.</li></ul></li></ul>\n<p>Thyrotoxic storm / Thyrotoxic crisis</p>",
      "tags": [],
      "topics": []
     },
@@ -738,7 +738,7 @@
       "Write down the management of thyrotoxic crisis or thyrotoxic storm.",
       "Write short note on: Thyrotoxicosis storm or thyrotoxic crisis."
      ],
-     "a": "<p>Thyrotoxicosis storm / thyrotoxic crisis:</p>\n<p>It is a rare but life threatening complication of thyrotoxicosis.</p>\n<p><b>Precipitated by:</b></p>\n<ul><li>Infection in a patient with previously unrecognized or inadequately treated thyrotoxicosis.</li><li>Shortly after subtotal Thyroidectomy in an ill-prepared patient or within a few days of 131 I therapy when acute irradiation damage may lead to a transient rise in serum thyroid hormone levels.</li></ul>\n<p><b>Clinical feature:</b></p>\n<ul><li>Fever.</li><li>Agitation.</li><li>Confusion.</li><li>Tachycardia or Atrial fibrillation.</li><li>In the older patient, cardiac failure.</li><li>Dehydration.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Serum T3 and T4 increased.</li><li>Serum TSH is decreased or undetectable.</li><li><b>Thyroid autoantibody:</b></li><li>Antibody to thyroid peroxidase.</li><li>Antibody to Thyroglobulin.</li><li>Antibody to TSH receptor.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Patient should be rehydrated.</li><li><b>Propranolol:</b> Orally 80 mg 6-hourly or intravenously (1-5 mg 6-hourly).</li><li>Both glucocorticoids (hydrocortisone 100mg IV every 8 hours) and iodine are important in reducing the conversion of T4 to active T3.</li><li><b>Sodium ipodate:</b><ul><li>500 mg per day orally.</li><li>It will restore serum T3 levels to normal in 48-72 hours.</li><li>It inhibits the release of thyroid hormones.</li><li>Reduces the conversion of T4 to T3.</li></ul></li><li>Where sodium ipodate is not available, potassium iodide or Lugol's solution are reasonable alternatives.</li><li><b>Antithyroid drugs:</b> Oral propylthiouracil (PTU) (200mg every 4 hours) should be given to inhibit the synthesis of new thyroid hormone. PTU is preferred to carbimazole (20mg every 6 hours) as it also inhibits the conversion of T4 to T3.</li><li>If the patient is unconscious or uncooperative, PTU and propranolol can be administered by nasogastric tube. After 10-14 days the patient can usually be maintained on carbimazole alone. Anti-thyroid drugs</li></ul>",
+     "a": "<p>Thyrotoxicosis storm / thyrotoxic crisis:</p>\n<p>It is a rare but life threatening complication of thyrotoxicosis.</p>\n<p><b>Precipitated by:</b></p>\n<ul><li>Infection in a patient with previously unrecognized or inadequately treated thyrotoxicosis.</li><li>Shortly after subtotal Thyroidectomy in an ill-prepared patient or within a few days of ¹³¹I therapy when acute irradiation damage may lead to a transient rise in serum thyroid hormone levels.</li></ul>\n<p><b>Clinical feature:</b></p>\n<ul><li>Fever.</li><li>Agitation.</li><li>Confusion.</li><li>Tachycardia or Atrial fibrillation.</li><li>In the older patient, cardiac failure.</li><li>Dehydration.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Serum T3 and T4 increased.</li><li>Serum TSH is decreased or undetectable.</li><li><b>Thyroid autoantibody:</b><ul><li>Antibody to thyroid peroxidase.</li><li>Antibody to Thyroglobulin.</li><li>Antibody to TSH receptor.</li></ul></li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Patient should be rehydrated.</li><li><b>Propranolol:</b> Orally 80 mg 6-hourly or intravenously (1-5 mg 6-hourly).</li><li>Both glucocorticoids (hydrocortisone 100mg IV every 8 hours) and iodine are important in reducing the conversion of T4 to active T3.</li><li><b>Sodium ipodate:</b><ul><li>500 mg per day orally.</li><li>It will restore serum T3 levels to normal in 48-72 hours.</li><li>It inhibits the release of thyroid hormones.</li><li>Reduces the conversion of T4 to T3.</li></ul></li><li>Where sodium ipodate is not available, potassium iodide or Lugol's solution are reasonable alternatives.</li><li><b>Antithyroid drugs:</b> Oral propylthiouracil (PTU) (200mg every 4 hours) should be given to inhibit the synthesis of new thyroid hormone. PTU is preferred to carbimazole (20mg every 6 hours) as it also inhibits the conversion of T4 to T3.</li><li>If the patient is unconscious or uncooperative, PTU and propranolol can be administered by nasogastric tube. After 10-14 days the patient can usually be maintained on carbimazole alone.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -747,7 +747,7 @@
      "q": [
       "What are the anti-thyroid drugs?"
      ],
-     "a": "<p>Anti-thyroid drugs:</p>\n<ul><li>Carbimazole &gt; Methimazole &gt; Propylthiouracil Carbimazole &amp; Propylthiouracil</li></ul>",
+     "a": "<p>Anti-thyroid drugs:</p>\n<ul><li>Carbimazole</li><li>Methimazole</li><li>Propylthiouracil</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -765,7 +765,7 @@
      "q": [
       "Write the mechanism of action of carbimazole."
      ],
-     "a": "<p>Mechanism of action of carbimazole: It decreases the level of thyroid hormones by –</p>\n<ul><li>Inhibition of organification of I-.</li><li>Inhibition of iodination of tyrosine &amp; couple reaction to form T3 &amp; T4.</li></ul>",
+     "a": "<p>Mechanism of action of carbimazole: It decreases the level of thyroid hormones by –</p>\n<ul><li>Inhibition of organification of I⁻.</li><li>Inhibition of iodination of tyrosine &amp; coupling reaction to form T3 &amp; T4.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -774,7 +774,7 @@
      "q": [
       "What are the adverse effects of Carbimazole?"
      ],
-     "a": "<p>Adverse effects of Carbimazole / anti-thyroid drugs: (incidence is about 3-12%)</p>\n<ul><li><b>GIT:</b> Nausea &amp; gastrointestinal distress.</li><li>Agranulocytosis (carbimazole).</li><li>An altered sense of taste or smell (with methimazole).</li><li>The most common adverse effect is a maculo-papular pruritic rash (4-6%).</li><li>Fever (associated with maculo-papular rash).</li><li><b>Rare adverse effects:</b><ul><li>Urticarial rash.</li><li>Vasculitis.</li><li>Lymphadenopathy.</li><li>Hypoprothrombinaemia.</li><li>Exfoliative dermatitis.</li><li>Polyserositis.</li><li>Acute arthralgia.</li></ul></li><li>Hepatitis (more common with propylthiouracil) and Cholestatic jaundice (more common with methimazole) can be fatal.</li></ul>\n<p>For more curiosity 1) Hypersensitivity → rash.</p>\n<ul><li>Agranulocytosis.</li></ul>\n<p>Most common adverse effects of carbimazole A patient receiving carbimazole comes with sore throat. What is the diagnosis? Diagnosis: Patient develops agranulocytosis.</p>\n<p><b>Treatment:</b> Stop the drug &amp; Give antibiotic.</p>\n<p><b>Contraindications of carbimazole:</b> 1) Pregnancy.</p>\n<ul><li>Lactation.</li></ul>\n<p><b>Anti-thyroid drug &amp; pregnancy:</b></p>\n<p>Anti-thyroid drug used in pregnancy Propylthiouracil (the drug should be stopped 4 weeks before EDD → to prevent neonatal hypothyroidism).</p>\n<p>Teratogenic effect of Carbimazole Aplasia cutis.</p>",
+     "a": "<p>Adverse effects of Carbimazole / anti-thyroid drugs: (incidence is about 3-12%)</p>\n<ul><li><b>GIT:</b> Nausea &amp; gastrointestinal distress.</li><li>Agranulocytosis (carbimazole).</li><li>An altered sense of taste or smell (with methimazole).</li><li>The most common adverse effect is a maculo-papular pruritic rash (4-6%).</li><li>Fever (associated with maculo-papular rash).</li><li><b>Rare adverse effects:</b><ul><li>Urticarial rash.</li><li>Vasculitis.</li><li>Lymphadenopathy.</li><li>Hypoprothrombinaemia.</li><li>Exfoliative dermatitis.</li><li>Polyserositis.</li><li>Acute arthralgia.</li></ul></li><li>Hepatitis (more common with propylthiouracil) and Cholestatic jaundice (more common with methimazole) can be fatal.</li></ul>\n<p>For more curiosity</p><p><b>Most common adverse effects of carbimazole:</b></p><ul><li>Hypersensitivity → rash.</li><li>Agranulocytosis.</li></ul><p>A patient receiving carbimazole comes with sore throat. What is the diagnosis?</p><p><b>Diagnosis:</b> Patient develops agranulocytosis.</p>\n<p><b>Treatment:</b> Stop the drug &amp; Give antibiotic.</p>\n<p><b>Contraindications of carbimazole:</b></p><ul><li>Pregnancy.</li><li>Lactation.</li></ul>\n<p><b>Anti-thyroid drug &amp; pregnancy:</b></p>\n<p>Anti-thyroid drug used in pregnancy: Propylthiouracil (the drug should be stopped 4 weeks before EDD → to prevent neonatal hypothyroidism).</p>\n<p>Teratogenic effect of Carbimazole: Aplasia cutis.</p>",
      "tags": [],
      "topics": []
     },
@@ -783,7 +783,7 @@
      "q": [
       "What are the causes of hypothyroidism?"
      ],
-     "a": "<p>Causes of hypothyroidism:</p>\n<ul><li><b>Autoimmune:</b><ul><li>Hashimoto's thyroiditis.</li><li>Spontaneous atrophic hypothyroidism.</li><li>Graves' disease with TSH receptor-blocking antibodies.</li></ul></li><li><b>Iatrogenic:</b><ul><li>Radioactive iodine ablation ➢ Thyroidectomy ➢ Drugs</li><li>Carbimazole, methimazole, propylthiouracil</li><li>Amiodarone</li><li>Lithium</li></ul></li><li><b>Transient thyroiditis:</b><ul><li>Subacute (de Quervain's) thyroiditis.</li><li>Post-partum thyroiditis.</li></ul></li><li><b>Iodine deficiency:</b> In mountainous regions.</li><li><b>Congenital:</b><ul><li>Dyshormonogenesis.</li><li>Thyroid aplasia.</li></ul></li><li><b>Infiltrative:</b> Amyloidosis, Riedel's thyroiditis, sarcoidosis <i>etc.</i></li><li><b>Secondary hypothyroidism:</b> TSH deficiency.</li></ul>",
+     "a": "<p>Causes of hypothyroidism:</p>\n<ul><li><b>Autoimmune:</b><ul><li>Hashimoto's thyroiditis.</li><li>Spontaneous atrophic hypothyroidism.</li><li>Graves' disease with TSH receptor-blocking antibodies.</li></ul></li><li><b>Iatrogenic:</b><ul><li>Radioactive iodine ablation</li><li>Thyroidectomy</li><li><b>Drugs:</b><ul><li>Carbimazole, methimazole, propylthiouracil</li><li>Amiodarone</li><li>Lithium</li></ul></li></ul></li><li><b>Transient thyroiditis:</b><ul><li>Subacute (de Quervain's) thyroiditis.</li><li>Post-partum thyroiditis.</li></ul></li><li><b>Iodine deficiency:</b> In mountainous regions.</li><li><b>Congenital:</b><ul><li>Dyshormonogenesis.</li><li>Thyroid aplasia.</li></ul></li><li><b>Infiltrative:</b> Amyloidosis, Riedel's thyroiditis, sarcoidosis <i>etc.</i></li><li><b>Secondary hypothyroidism:</b> TSH deficiency.</li></ul>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -792,7 +792,7 @@
     {
      "id": "p1-c10-0071",
      "q": [
-      "Name some cause of goitrous hypothyroidism."
+      "Name some causes of goitrous hypothyroidism."
      ],
      "a": "<p>Causes of goitrous hypothyroidism:</p>\n<ul><li>Iodine deficiency.</li><li>Hashimoto thyroiditis.</li><li>Infiltrative <i>e.g.</i> amyloidosis, Riedel's thyroiditis, sarcoidosis <i>etc.</i></li></ul>",
      "tags": [],
@@ -822,9 +822,9 @@
     {
      "id": "p1-c10-0073",
      "q": [
-      "A 25 years old woman attends to outpatient department with history of weight gain, weakness and constipation. You are suspecting her as a case of hypothyroidism. Make a checklist of clinical signs you would look in favour of your diagnosis. Mention the investigations you would advice for her with reasons."
+      "A 25 years old woman attends to outpatient department with history of weight gain, weakness and constipation. You are suspecting her as a case of hypothyroidism. Make a checklist of clinical signs you would look in favour of your diagnosis. Mention the investigations you would advise for her with reasons."
      ],
-     "a": "<p>Management of hypothyroidism:</p>\n<p><b>Clinical features of hypothyroidism:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Tiredness, weakness</li><li>Somnolence</li><li>Cold intolerance</li><li>Weight gain with poor appetite</li><li>Hoarse voice</li><li>Constipation</li><li>Hair loss</li><li>Difficulty concentrating and poor memory</li><li>Menorrhagia (later oligomenorrhea or amenorrhea)</li><li>Paraesthesia</li><li>Impaired hearing</li><li>Poor memory</li><li>Poor libido</li><li>Puffy eyes</li><li>Arthralgia, myalgia &amp; muscle weakness / stiffness</li><li>Psychosis</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Dry coarse skin; cool peripheral extremities</li><li>Puffy face, hands, and feet (myxoedema)</li><li>Diffuse alopecia</li><li>Loss of eyebrows</li><li>Bradycardia</li><li>Hypertension</li><li>Peripheral edema (non-pitting)</li><li>Delayed relaxation of ankle jerk (diagnostic)</li><li>Serous cavity effusions</li><li>Ataxia and poverty of movement</li><li>Deafness</li><li>Hypothermia – cold peripheries</li><li>Heart failure</li><li>Carpal tunnel syndrome</li><li><b>Carotenaemia:</b> Lemon yellow tint in the skin.</li></ul>\n<p><i>Ref: Harrison / 20th / 2699 (Table: 376-3) + Kumar &amp; Clark / 10th / 612 (Fig: 21.22)] Investigations:</i></p>\n<ul><li><b>Specific investigation:</b></li></ul>\n<p><b>Serum free T3, T4 &amp; TSH levels:</b></p>\n<ul><li><b>Low T3, &amp; T4, elevated THS:</b> Primary hypothyroidism.</li><li><b>Low T3, &amp; T4, THS-may be low or normal:</b> Secondary hypothyroidism.</li><li>Thyroid peroxidase antibody.</li><li><b>Non-specific investigations:</b></li><li><b>ECG findings:</b> Sinus bradycardia, low voltage ECG.</li><li><b>Serum enzymes:</b></li><li>Raised creatine kinase (CK) ➢ Raised aspartate aminotransferase (AST) ➢ Raised lactate dehydrogenase (LDH)</li><li><b>Plasma lipid profile:</b> Hypercholesterolaemia.</li><li><b>Hb% and PBF:</b> Normochromic normocytic or macrocytic anaemia.</li><li><b>Serum electrolytes:</b> Hyponatraemia</li><li>Ultrasonogram of the thyroid gland.</li></ul>\n<p><b>Treatment:</b> Levothyroxine.</p>\n<ul><li>1.6 µg/kg/day (around 100 µg/day in a 70 kg adult).</li><li>In older individuals and those with a history of cardiovascular disease, 50 µg per day should be given for 3 weeks, before increasing to estimated full dose.</li></ul>\n<p><b>Follow up:</b></p>\n<ul><li>At least 10 weeks should pass before repeating thyroid function tests (as TSH takes several weeks to reach a steady state) and adjusting the dose. Patients feel better within 2–3 weeks.</li><li>It is important to measure thyroid function every 1–2 years once the dose of levothyroxine is stabilised.</li></ul>",
+     "a": "<p>Management of hypothyroidism:</p>\n<p><b>Clinical features of hypothyroidism:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Tiredness, weakness</li><li>Somnolence</li><li>Cold intolerance</li><li>Weight gain with poor appetite</li><li>Hoarse voice</li><li>Constipation</li><li>Hair loss</li><li>Difficulty concentrating and poor memory</li><li>Menorrhagia (later oligomenorrhea or amenorrhea)</li><li>Paraesthesia</li><li>Impaired hearing</li><li>Poor memory</li><li>Poor libido</li><li>Puffy eyes</li><li>Arthralgia, myalgia &amp; muscle weakness / stiffness</li><li>Psychosis</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Dry coarse skin; cool peripheral extremities</li><li>Puffy face, hands, and feet (myxoedema)</li><li>Diffuse alopecia</li><li>Loss of eyebrows</li><li>Bradycardia</li><li>Hypertension</li><li>Peripheral edema (non-pitting)</li><li>Delayed relaxation of ankle jerk (diagnostic)</li><li>Serous cavity effusions</li><li>Ataxia and poverty of movement</li><li>Deafness</li><li>Hypothermia – cold peripheries</li><li>Heart failure</li><li>Carpal tunnel syndrome</li><li><b>Carotenaemia:</b> Lemon yellow tint in the skin.</li></ul>\n<p><i>Ref: Harrison / 20th / 2699 (Table: 376-3) + Kumar &amp; Clark / 10th / 612 (Fig: 21.22)</i></p><p><b>Investigations:</b></p>\n<ul><li><b>Specific investigation:</b><ul><li><b>Serum free T3, T4 &amp; TSH levels:</b><ul><li><b>Low T3 &amp; T4, elevated TSH:</b> Primary hypothyroidism.</li><li><b>Low T3 &amp; T4, TSH may be low or normal:</b> Secondary hypothyroidism.</li></ul></li><li>Thyroid peroxidase antibody.</li></ul></li><li><b>Non-specific investigations:</b><ul><li><b>ECG findings:</b> Sinus bradycardia, low voltage ECG.</li><li><b>Serum enzymes:</b><ul><li>Raised creatine kinase (CK)</li><li>Raised aspartate aminotransferase (AST)</li><li>Raised lactate dehydrogenase (LDH)</li></ul></li><li><b>Plasma lipid profile:</b> Hypercholesterolaemia.</li><li><b>Hb% and PBF:</b> Normochromic normocytic or macrocytic anaemia.</li><li><b>Serum electrolytes:</b> Hyponatraemia</li><li>Ultrasonogram of the thyroid gland.</li></ul></li></ul>\n<p><b>Treatment:</b> Levothyroxine.</p>\n<ul><li>1.6 µg/kg/day (around 100 µg/day in a 70 kg adult).</li><li>In older individuals and those with a history of cardiovascular disease, 50 µg per day should be given for 3 weeks, before increasing to estimated full dose.</li></ul>\n<p><b>Follow up:</b></p>\n<ul><li>At least 10 weeks should pass before repeating thyroid function tests (as TSH takes several weeks to reach a steady state) and adjusting the dose. Patients feel better within 2–3 weeks.</li><li>It is important to measure thyroid function every 1–2 years once the dose of levothyroxine is stabilised.</li></ul>",
      "tags": [
       "DU",
       "19N"
@@ -849,7 +849,7 @@
      "q": [
       "What are the consequences of prolonged hypothyroidism?"
      ],
-     "a": "<p>Consequences of prolonged hypothyroidism:</p>\n<p>The infiltration of many body tissues by the mucopolysaccharides, hyaluronic acid and chondroitin sulphate resulting in –</p>\n<ul><li>A low-pitched voice.</li><li>Poor hearing.</li><li>Slurred speech due to a large tongue.</li><li>Compression of the median nerve at the wrist (carpal tunnel syndrome).</li><li>Non-pitting oedema (<i>i.e.</i> myxoedema).</li></ul>\n<p>Viva</p>",
+     "a": "<p>Consequences of prolonged hypothyroidism:</p>\n<p>The infiltration of many body tissues by the mucopolysaccharides, hyaluronic acid and chondroitin sulphate resulting in –</p>\n<ul><li>A low-pitched voice.</li><li>Poor hearing.</li><li>Slurred speech due to a large tongue.</li><li>Compression of the median nerve at the wrist (carpal tunnel syndrome).</li><li>Non-pitting oedema (<i>i.e.</i> myxoedema).</li></ul>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -858,20 +858,21 @@
     {
      "id": "p1-c10-0076",
      "q": [
-      "If you are telling to do 1 investigation in a suspected case of hypothyroidism, which investigation will you do?"
+      "If you are told to do 1 investigation in a suspected case of hypothyroidism, which investigation will you do?"
      ],
-     "a": "<p>Viva</p>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c10-0077",
      "q": [
       "Name the single most important investigation in hypothyroidism."
      ],
-     "a": "<p>TSH level.</p>\n<p>Viva</p>",
+     "a": "<p>TSH level.</p>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -882,7 +883,7 @@
      "q": [
       "Name 3 signs you will look for in patient with suspected hypothyroidism?"
      ],
-     "a": "<p>3 signs of hypothyroidism:</p>\n<ul><li><b>Speech:</b> Husky voice.</li><li><b>Pulse:</b> Bradycardia.</li><li><b>Jerk:</b> Delayed relaxation of ankle jerk.</li></ul>\n<p>Viva</p>",
+     "a": "<p>3 signs of hypothyroidism:</p>\n<ul><li><b>Speech:</b> Husky voice.</li><li><b>Pulse:</b> Bradycardia.</li><li><b>Jerk:</b> Delayed relaxation of ankle jerk.</li></ul>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -893,7 +894,7 @@
      "q": [
       "Name a disease which can be diagnosed by telephone."
      ],
-     "a": "<p>Hypothyroidism (husky voice).</p>\n<p>Viva</p>",
+     "a": "<p>Hypothyroidism (husky voice).</p>",
      "tags": [],
      "topics": []
     },
@@ -902,18 +903,19 @@
      "q": [
       "What important bed side examination you can do in hypothyroidism?"
      ],
-     "a": "<p>Viva</p>",
+     "a": "",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
-     ]
+     ],
+     "noAnswer": true
     },
     {
      "id": "p1-c10-0081",
      "q": [
       "By which clinical exam / bed side test we can confirm hypothyroidism?"
      ],
-     "a": "<p>Important bed side examination for hypothyroidism:</p>\n<p><b>Ø Ankle jerk:</b> Delayed relaxation of ankle jerk.</p>\n<p>Viva</p>",
+     "a": "<p>Important bed side examination for hypothyroidism:</p>\n<p><b>Ankle jerk:</b> Delayed relaxation of ankle jerk.</p>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -933,7 +935,7 @@
      "q": [
       "How will you differentiate myxoedema from simple obesity?"
      ],
-     "a": "<p>Differences between myxoedema and simple obesity:</p>\n<p>Traits Myxoedema Simple obesity</p>\n<ul><li>Hoarseness of voice Present Absent</li><li>Cold intolerance Present Absent</li><li>Peri-orbital oedema Present Absent</li><li>Central obesity Absent Present</li><li>Goitre Present Absent</li><li>Delayed relaxation of tendon reflex Present Absent</li></ul>",
+     "a": "<p>Differences between myxoedema and simple obesity:</p>\n<table><thead><tr><th>Traits</th><th>Myxoedema</th><th>Simple obesity</th></tr></thead><tbody><tr><td>Hoarseness of voice</td><td>Present</td><td>Absent</td></tr><tr><td>Cold intolerance</td><td>Present</td><td>Absent</td></tr><tr><td>Peri-orbital oedema</td><td>Present</td><td>Absent</td></tr><tr><td>Central obesity</td><td>Absent</td><td>Present</td></tr><tr><td>Goitre</td><td>Present</td><td>Absent</td></tr><tr><td>Delayed relaxation of tendon reflex</td><td>Present</td><td>Absent</td></tr></tbody></table>",
      "tags": [],
      "topics": [
       "P1-oedema",
@@ -963,7 +965,7 @@
       "Name some important clinical features of this patient.",
       "How will you manage this patient?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>Important clinical features:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c10-0054\" href=\"#\">See the answer: Discuss clinical features and management of Grave’s disease.</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>Important clinical features:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -973,7 +975,7 @@
       "A 30 year old woman presents with cold intolerance, fatigability and weight gain for last 6 months. a) Write down other signs you will search to find out the causes.",
       "How will you investigate the case with expected findings?"
      ],
-     "a": "<ul><li><b>Other signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigation:</b> <a data-see=\"p1-c10-0043\" href=\"#\">See the answer: A 35 years old lady has presented with palpitation, excessive sweating, heat in…</a></li></ul>",
+     "a": "<ul><li><b>Other signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [
       "DU",
       "22N"
@@ -985,7 +987,7 @@
      "q": [
       "A 25 years old female presented with the complaints of progressive weight gain, menorrhagia & change of voice for six months. On examination, patient is pale, weight 70 kg, pulse- 60 beats/min, BP- 160/110 mmHg & croaky voice.",
       "What is your working diagnosis?",
-      "Write down the investigations with their interpretation needful for him.",
+      "Write down the investigations with their interpretation needful for her.",
       "How will you treat and follow up this patient?"
      ],
      "a": "<ul><li><b>Working diagnosis:</b> Hypothyroidism.</li><li><b>Investigations with interpretation:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment &amp; follow up:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
@@ -1000,7 +1002,7 @@
       "Mention lab tests to confirm the diagnosis.",
       "How will you treat the case?"
      ],
-     "a": "<ul><li><b>Most probable diagnosis:</b> Hypothyroidism.</li><li><b>Lab tests:</b> <a data-see=\"p1-c10-0124\" href=\"#\">See the answer: Write down three important tests for diagnosis of Cushing syndrome.</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Most probable diagnosis:</b> Hypothyroidism.</li><li><b>Lab tests:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -1011,7 +1013,7 @@
      "q": [
       "You are dealing with a case of hypothyroidism in the OPD."
      ],
-     "a": "<ul><li>Describe the treatment of this patient.</li><li>How will you manage hypothyroidism in a patient with ischaemic heart disease?</li></ul>\n\n<ul><li><b>Treatment of hypothyroidism:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment of hypothyroidism in ischaemic heart disease:</b><ul><li>Thyroxine should be started with low dose (25 µgm per day), as it can precipitate angina.</li><li>Appropriate management of IHD <i>e.g.</i> lifestyle modification, antiplatelet, lipid lowering drugs, antianginal drugs, coronary reperfusion.</li></ul></li></ul>",
+     "a": "<ul><li>Describe the treatment of this patient.</li><li>How will you manage hypothyroidism in a patient with ischaemic heart disease?</li></ul>\n\n<ul><li><b>Treatment of hypothyroidism:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment of hypothyroidism in ischaemic heart disease:</b><ul><li>Thyroxine should be started with low dose (25 µg per day), as it can precipitate angina.</li><li>Appropriate management of IHD <i>e.g.</i> lifestyle modification, antiplatelet, lipid lowering drugs, antianginal drugs, coronary reperfusion.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -1050,7 +1052,7 @@
       "Write one single investigation for confirming the diagnosis with probable result.",
       "Mention the specific drug that you will prescribe with time schedule and duration."
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>3 CVS findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Single investigation:</b> Serum TSH level → Will be raised in primary hypothyroidism.</li><li><b>Specific drug with dose and duration:</b> <a data-see=\"p1-c10-0067\" href=\"#\">See the answer: Name the commonest drug used to treat thyrotoxicosis.</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>3 CVS findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Single investigation:</b> Serum TSH level → Will be raised in primary hypothyroidism.</li><li><b>Specific drug with dose and duration:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1062,7 +1064,7 @@
       "What are the other clinical findings you will look for?",
       "Write down the management of the patient."
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>Other clinical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <a data-see=\"p1-c10-0065\" href=\"#\">See the answer: Write down the management of thyrotoxic crisis or thyrotoxic storm.</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>Other clinical findings:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1081,12 +1083,12 @@
     {
      "id": "p1-c10-0095",
      "q": [
-      "A 40 year old lady presents with lethargy, gradual weight gain, constipation and somnolence for 3 years. Her pulse rate is 50/min with regular rhythm and blood pressure is 150/95 mmHg with coarse skin. She has a history of radioiodine ablation of thyroid gland for Grave's disease four years back.",
+      "A 40 year old lady presents with lethargy, gradual weight gain, constipation and somnolence for 3 years. Her pulse rate is 50/min with regular rhythm and blood pressure is 150/95 mmHg with coarse skin. She has a history of radioiodine ablation of thyroid gland for Graves' disease four years back.",
       "What is the most likely diagnosis?",
       "How would you investigate her?",
       "How would you treat her?"
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Hypothyroidism.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0087\" href=\"#\">See the answer: A 25 years old female presented with the complaints of progressive weight gain,…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Hypothyroidism.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0087\" href=\"#\">See the answer: A 25 years old female presented with the complaints of progressive weight gain,…</a></li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1095,7 +1097,7 @@
      "q": [
       "A 25 year old female presents to outpatient department with history of fatigue, weakness, weight gain and constipation. You are suspecting as a case of hypothyroidism.",
       "Make a checklist of clinical signs to support your diagnosis.",
-      "Mention the investigations you will advice for her."
+      "Mention the investigations you will advise for her."
      ],
      "a": "<ul><li><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0087\" href=\"#\">See the answer: A 25 years old female presented with the complaints of progressive weight gain,…</a></li></ul>",
      "tags": [
@@ -1115,7 +1117,7 @@
       "Mention four important investigations and expected findings in favour of your diagnosis.",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>Four investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li><li><b>Four investigations:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1126,7 +1128,7 @@
       "What is your diagnosis? What other clinical signs you will look for?",
       "How will you investigate & treat her?"
      ],
-     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li></ul>\n<p><b>Other clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0097\" href=\"#\">See the answer: A 35 years old lady presented with gradually increasing weakness, loss of appet…</a></li></ul>\n<p><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></p>",
+     "a": "<ul><li><b>Diagnosis:</b> Hypothyroidism.</li></ul>\n<p><b>Other clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Investigations:</b> <a data-see=\"p1-c10-0097\" href=\"#\">See the answer: A 35 years old lady presented with gradually increasing weakness, loss of appet…</a></li></ul>\n<p><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": []
     },
@@ -1174,7 +1176,7 @@
       "Write down relevant investigations for her along with expected findings.",
       "How would you treat her?"
      ],
-     "a": "<ul><li><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0100\" href=\"#\">See the answer: A 25 year old female student presents to outpatient department with recurrent s…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Clinical signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0100\" href=\"#\">See the answer: A 25 year old female student presents to outpatient department with recurrent s…</a></li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1186,7 +1188,7 @@
       "Mention important investigations.",
       "Give the treatment outline of your diagnosis."
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Hypothyroidism.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0102\" href=\"#\">See the answer: A 35 year old lady presented with gradual weight gain, constipation, cold intol…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0048\" href=\"#\">See the answer: A 40 years old lady presented with palpitation, excess sweating and heat intole…</a></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Hypothyroidism.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0102\" href=\"#\">See the answer: A 35 year old lady presented with gradual weight gain, constipation, cold intol…</a></li><li><b>Treatment:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1231,7 +1233,7 @@
      "q": [
       "Write short note on: Subclinical hypothyroidism."
      ],
-     "a": "<p>Subclinical hypothyroidism:</p>\n<p>It is a condition in which serum TSH is raised and serum T3 and T4 concentrations are at the lower end of the reference range.</p>\n<p><b>Progression:</b></p>\n<p>This may persist for many years, although there is a risk of progression to overt thyroid failure, particularly if antibodies to thyroid peroxidase are present or if the TSH rises above 10 mIU/L. Importance: Increased risk of –</p>\n<ul><li>Cardiovascular disease.</li><li>Neuropsychiatric disorders.</li><li>Neuromuscular disorders.</li></ul>\n<p><b>Treatment:</b> With Levothyroxine.</p>\n<p><b>Indications:</b></p>\n<ul><li>In patients with non-specific symptoms.</li><li>In those with positive anti-TPO antibody.</li><li>A TSH greater than 10 mIU/L.</li><li>Patients with dyslipidaemia, pregnancy, infertility.</li></ul>\n<p>Myxoedema coma</p>",
+     "a": "<p>Subclinical hypothyroidism:</p>\n<p>It is a condition in which serum TSH is raised and serum T3 and T4 concentrations are at the lower end of the reference range.</p>\n<p><b>Progression:</b></p>\n<p>This may persist for many years, although there is a risk of progression to overt thyroid failure, particularly if antibodies to thyroid peroxidase are present or if the TSH rises above 10 mIU/L.</p><p><b>Importance:</b> Increased risk of –</p>\n<ul><li>Cardiovascular disease.</li><li>Neuropsychiatric disorders.</li><li>Neuromuscular disorders.</li></ul>\n<p><b>Treatment:</b> With Levothyroxine.</p>\n<p><b>Indications:</b></p>\n<ul><li>In patients with non-specific symptoms.</li><li>In those with positive anti-TPO antibody.</li><li>A TSH greater than 10 mIU/L.</li><li>Patients with dyslipidaemia, pregnancy, infertility.</li></ul>\n<p>Myxoedema coma</p>",
      "tags": [],
      "topics": [
       "P1-hypothyroidism"
@@ -1288,7 +1290,7 @@
      "q": [
       "What are the common causes of goitre?"
      ],
-     "a": "<p>Common causes of goitre:</p>\n<ul><li>Simple goitre.</li><li>Multinodular goitre.</li><li>Grave's disease.</li><li>Toxic adenoma.</li><li>Hashimoto thyroiditis.</li></ul>",
+     "a": "<p>Common causes of goitre:</p>\n<ul><li>Simple goitre.</li><li>Multinodular goitre.</li><li>Graves' disease.</li><li>Toxic adenoma.</li><li>Hashimoto thyroiditis.</li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -1327,7 +1329,7 @@
       "How will you clinically evaluate her?",
       "How will you investigate her?"
      ],
-     "a": "<ul><li><b>Clinical evaluation of goiter:</b><ul><li><b>History:</b></li></ul></li></ul>\n<p><b>For hyperthyroidism:</b></p>\n<ul><li>Weight loss</li><li>Heat intolerance</li><li>Palpitation</li><li><b>Tremor For hypothyroidism:</b></li><li>Weight gain</li><li>Cold intolerance</li><li>Somnolence</li><li>Lethargy</li><li>Hoarseness voice</li><li>Menorrhagia (in female)</li><li><b>D r u g s:</b> A n tit h y r oid d r u g s, a mio d a r o n e, lit hiu m.</li><li><b>General &amp; systemic examination:</b></li></ul>\n<p><b>For hyperthyroidism:</b></p>\n<ul><li><b>Pulse:</b> Tachycardia, irregularly irregular pulse (if atrial fibrillation)</li><li><b>BP:</b> May be raised.</li><li>Pretibial myxedema.</li><li>Exophthalmos.</li><li>Lead lag &amp; lead retraction.</li></ul>\n<p><b>For hypothyroidism:</b></p>\n<ul><li><b>Pulse:</b> Bradycardia.</li><li><b>BP:</b> May be raised.</li><li>Generalized oedema (non-pitting).</li><li>Ascites, pleural effusion.</li><li>Delayed relaxation of ankle jerk.</li><li><b>Examination of thyroid gland:</b></li><li><b>Investigations:</b> Please see in the \"Thyroid function tests\" portion.</li></ul>",
+     "a": "<ul><li><b>Clinical evaluation of goiter:</b><ul><li><b>History:</b><ul><li><b>For hyperthyroidism:</b><ul><li>Weight loss</li><li>Heat intolerance</li><li>Palpitation</li><li>Tremor</li></ul></li><li><b>For hypothyroidism:</b><ul><li>Weight gain</li><li>Cold intolerance</li><li>Somnolence</li><li>Lethargy</li><li>Hoarseness of voice</li><li>Menorrhagia (in female)</li></ul></li><li><b>Drugs:</b> Antithyroid drugs, amiodarone, lithium.</li></ul></li><li><b>General &amp; systemic examination:</b><ul><li><b>For hyperthyroidism:</b><ul><li><b>Pulse:</b> Tachycardia, irregularly irregular pulse (if atrial fibrillation)</li><li><b>BP:</b> May be raised.</li><li>Pretibial myxoedema.</li><li>Exophthalmos.</li><li>Lid lag &amp; lid retraction.</li></ul></li><li><b>For hypothyroidism:</b><ul><li><b>Pulse:</b> Bradycardia.</li><li><b>BP:</b> May be raised.</li><li>Generalized oedema (non-pitting).</li><li>Ascites, pleural effusion.</li><li>Delayed relaxation of ankle jerk.</li></ul></li></ul></li><li><b>Examination of thyroid gland</b></li></ul></li><li><b>Investigations:</b> Please see in the \"Thyroid function tests\" portion.</li></ul>",
      "tags": [
       "DU",
       "15J"
@@ -1343,7 +1345,7 @@
       "How will you assess thyroid status clinically and biochemically?",
       "What are the treatment options of this patient? Mention the indications and contraindications."
      ],
-     "a": "<ul><li><b>clinical &amp; biochemical assessment (investigations):</b> Please see previous question.</li><li><b>Treatment options with indications and contraindications:</b> Please see in \"Grave's disease\" portion.</li></ul>",
+     "a": "<ul><li><b>Clinical &amp; biochemical assessment (investigations):</b> Please see previous question.</li><li><b>Treatment options with indications and contraindications:</b> Please see in \"Graves' disease\" portion.</li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -1354,7 +1356,7 @@
      "q": [
       "How will you diagnose and treat simple goiter?"
      ],
-     "a": "<p>Diagnosis:</p>\n<p><b>History:</b> History of endemic area.</p>\n<p><b>Physical examination:</b></p>\n<p><b>Diffuse goiter:</b> Examination of thyroid gland reveals –</p>\n<ul><li>Symmetrical enlargement.</li><li>Non-tender.</li><li>Consistencysoft.</li><li>No lymphadenopathy.</li><li>No bruit.</li><li>Surface smooth.</li></ul>\n<p><b>Multinodular goiter:</b> Examination of thyroid gland reveals –</p>\n<ul><li>Variable size and shape.</li><li>Non-tender.</li><li>Consistencyfirm.</li><li>Surface nodular or multilobulated.</li></ul>\n<p><b>Investigations:</b></p>\n<p><b>Diffuse goiter:</b></p>\n<ul><li><b>T3 and T4:</b> Normal</li><li><b>TSH:</b> Normal</li></ul>\n<p><b>Multinodular goiter:</b></p>\n<ul><li><b>T3 and T4:</b> Normal or raised.</li><li><b>TSH:</b> Normal or undetectable.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Diffuse goiter:</b><ul><li>Usually treatment is not required.</li><li>In most cases goiter regresses.</li></ul></li><li><b>Multinodular goiter:</b><ul><li>If small, then treatment is not necessary.</li><li>If there is a progression to toxic multinodular goiter, then partial thyroidectomy.</li></ul></li></ul>",
+     "a": "<p>Diagnosis:</p>\n<p><b>History:</b> History of endemic area.</p>\n<p><b>Physical examination:</b></p>\n<p><b>Diffuse goiter:</b> Examination of thyroid gland reveals –</p>\n<ul><li>Symmetrical enlargement.</li><li>Non-tender.</li><li>Consistency soft.</li><li>No lymphadenopathy.</li><li>No bruit.</li><li>Surface smooth.</li></ul>\n<p><b>Multinodular goiter:</b> Examination of thyroid gland reveals –</p>\n<ul><li>Variable size and shape.</li><li>Non-tender.</li><li>Consistency firm.</li><li>Surface nodular or multilobulated.</li></ul>\n<p><b>Investigations:</b></p>\n<p><b>Diffuse goiter:</b></p>\n<ul><li><b>T3 and T4:</b> Normal</li><li><b>TSH:</b> Normal</li></ul>\n<p><b>Multinodular goiter:</b></p>\n<ul><li><b>T3 and T4:</b> Normal or raised.</li><li><b>TSH:</b> Normal or undetectable.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Diffuse goiter:</b><ul><li>Usually treatment is not required.</li><li>In most cases goiter regresses.</li></ul></li><li><b>Multinodular goiter:</b><ul><li>If small, then treatment is not necessary.</li><li>If there is a progression to toxic multinodular goiter, then partial thyroidectomy.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -1365,7 +1367,7 @@
      "q": [
       "What are the findings of retro-sternal extension of goiter?"
      ],
-     "a": "<p>Findings of retro-sternal extension of goiter:</p>\n<ul><li><b>Symptoms:</b> Features of compression —<ul><li>Dysphagia</li><li>Dyspnoea</li></ul></li><li><b>Examination:</b><ul><li>Get below the swelling is not possible.</li><li>Dull percussion note over the manubrium sterni.</li><li><b>Pemberton's sign:</b> The patient elevate both arms until they touch the sides of the face, then following signs will be present – ✓ Face: Suffusion or congestion, cyanosis.</li><li>Respiratory distress (stridor).</li><li>Engorged neck vein.</li></ul></li></ul>",
+     "a": "<p>Findings of retro-sternal extension of goiter:</p>\n<ul><li><b>Symptoms:</b> Features of compression —<ul><li>Dysphagia</li><li>Dyspnoea</li></ul></li><li><b>Examination:</b><ul><li>Getting below the swelling is not possible.</li><li>Dull percussion note over the manubrium sterni.</li><li><b>Pemberton's sign:</b> The patient elevates both arms until they touch the sides of the face, then following signs will be present –<ul><li><b>Face:</b> Suffusion or congestion, cyanosis.</li><li>Respiratory distress (stridor).</li><li>Engorged neck vein.</li></ul></li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -1389,7 +1391,7 @@
      "q": [
       "Write short note on: Hyperparathyroidism."
      ],
-     "a": "<p>Causes &amp; types of hyperparathyroidism:</p>\n<p>Types with causes of hyperparathyroidism Serum Ca ++ PTH</p>\n<ul><li>Primary › Single adenoma (90%).<ul><li>Multiple adenomas (4%).</li><li>Nodular hyperplasia (5%).</li><li>Carcinoma (1%). Raised. Not suppressed.</li></ul></li><li>Secondary • Chronic renal failure.<ul><li>Malabsorption.</li><li>Osteomalacia and rickets. Low. Raised.</li></ul></li><li>Tertiary Raised. Not suppressed.</li></ul>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Features of hypercalcaemia:</b> Please see in the 'Chapter-06' for the features.</li><li><b>Sever symptoms / complication:</b> Peptic ulcer disease, renal stone, renal impairment, osteoporosis.</li><li><b>Osteitis fibrosa:</b> Bone pain, tenderness, fracture &amp; deformity.</li><li><b>Chondrocalcinosis:</b> Secondary degenerative arthritis, predisposition of acute pseudogout.</li><li><b>Parathyroid bone disease:</b> Now rare due to earlier diagnosis &amp; treatment. 419</li><li><b>In nephrocalcinosis:</b> Scattered opacities may be visible within the renal outline. There may be soft tissue calcification in arterial walls, soft tissues of the hands and the cornea.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Serum Ca ++:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>in the box.</li><li><b>PTH:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span>in the box.</li><li><b>X-ray skull (lateral view):</b> A 'pepper-pot' appearance may be seen on lateral X-rays of the skull.</li><li><b>Bone mineral density (BMD) by DEXA:</b> Reduced BMD, resulting in either osteopenia or osteoporosis, is now the most common skeletal manifestation of hyperparathyroidism. DEXA (dual energy X-ray absorptiometry) is usually performed at the lumbar spine &amp; hip.</li><li><b>Parathyroid scanning:</b> By 99mTc-sestamibi scintigraphy or ultrasound examination can be performed prior to surgery, in an attempt to localize an adenoma and allow a targeted resection. However, negative imaging does not exclude the diagnosis.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Correction of hypercalcaemia (please see in the 'Chapter-06').</li><li>Surgery (treatment of choice in primary hyperparathyroidism with significant symptoms &amp;/or complication).</li></ul>",
+     "a": "<p>Causes &amp; types of hyperparathyroidism:</p>\n<table><thead><tr><th>Types with causes of hyperparathyroidism</th><th>Serum Ca⁺⁺</th><th>PTH</th></tr></thead><tbody><tr><td><b>Primary</b><ul><li>Single adenoma (90%).</li><li>Multiple adenomas (4%).</li><li>Nodular hyperplasia (5%).</li><li>Carcinoma (1%).</li></ul></td><td>Raised.</td><td>Not suppressed.</td></tr><tr><td><b>Secondary</b><ul><li>Chronic renal failure.</li><li>Malabsorption.</li><li>Osteomalacia and rickets.</li></ul></td><td>Low.</td><td>Raised.</td></tr><tr><td><b>Tertiary</b></td><td>Raised.</td><td>Not suppressed.</td></tr></tbody></table>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Features of hypercalcaemia:</b> Please see in the 'Chapter-06' for the features.</li><li><b>Severe symptoms / complication:</b> Peptic ulcer disease, renal stone, renal impairment, osteoporosis.</li><li><b>Osteitis fibrosa:</b> Bone pain, tenderness, fracture &amp; deformity.</li><li><b>Chondrocalcinosis:</b> Secondary degenerative arthritis, predisposition of acute pseudogout.</li><li><b>Parathyroid bone disease:</b> Now rare due to earlier diagnosis &amp; treatment.</li><li><b>In nephrocalcinosis:</b> Scattered opacities may be visible within the renal outline. There may be soft tissue calcification in arterial walls, soft tissues of the hands and the cornea.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Serum Ca⁺⁺:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span> in the box.</li><li><b>PTH:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span> in the box.</li><li><b>X-ray skull (lateral view):</b> A 'pepper-pot' appearance may be seen on lateral X-rays of the skull.</li><li><b>Bone mineral density (BMD) by DEXA:</b> Reduced BMD, resulting in either osteopenia or osteoporosis, is now the most common skeletal manifestation of hyperparathyroidism. DEXA (dual energy X-ray absorptiometry) is usually performed at the lumbar spine &amp; hip.</li><li><b>Parathyroid scanning:</b> ⁹⁹ᵐTc-sestamibi scintigraphy or ultrasound examination can be performed prior to surgery, in an attempt to localize an adenoma and allow a targeted resection. However, negative imaging does not exclude the diagnosis.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Correction of hypercalcaemia (please see in the 'Chapter-06').</li><li>Surgery (treatment of choice in primary hyperparathyroidism with significant symptoms &amp;/or complication).</li></ul>",
      "tags": [],
      "topics": [
       "P1-goitre"
@@ -1405,7 +1407,7 @@
      "q": [
       "Write short note on: Cushing's syndrome."
      ],
-     "a": "<p>Cushing's syndrome: It is a clinical syndrome is caused by excessive action of glucocorticoid hormones.</p>\n<p><b>Causes of Cushing's syndrome:</b></p>\n<ul><li><b>ACTH-dependent:</b> (80%) &gt; Pituitary adenoma secreting ACTH (<i>i.e.</i> Cushing's disease).<ul><li>Ectopic ACTH syndrome (<i>e.g.</i> bronchial carcinoid, small-cell lung carcinoma, pancreatic neuro-endocrine tumour).</li><li>Iatrogenic (ACTH therapy).</li></ul></li><li><b>Non-ACTH-dependent:</b> (20%) &gt; Iatrogenic (chronic Glucocorticoid therapy, <i>e.g.</i> for asthma).<ul><li>Adrenal adenoma.</li><li>Adrenal carcinoma.</li></ul></li><li><b>Pseudo-Cushing's syndrome:</b> Hypercortisolism due to other causes.<ul><li>Alcohol excess (biochemical and clinical features).</li><li>Major depressive illness (biochemical features only, some clinical overlap). &gt; Primary obesity (mild biochemical features, some clinical overlap).</li></ul></li></ul>",
+     "a": "<p>Cushing's syndrome: It is a clinical syndrome caused by excessive action of glucocorticoid hormones.</p>\n<p><b>Causes of Cushing's syndrome:</b></p>\n<ul><li><b>ACTH-dependent:</b> (80%)<ul><li>Pituitary adenoma secreting ACTH (<i>i.e.</i> Cushing's disease).</li><li>Ectopic ACTH syndrome (<i>e.g.</i> bronchial carcinoid, small-cell lung carcinoma, pancreatic neuro-endocrine tumour).</li><li>Iatrogenic (ACTH therapy).</li></ul></li><li><b>Non-ACTH-dependent:</b> (20%)<ul><li>Iatrogenic (chronic Glucocorticoid therapy, <i>e.g.</i> for asthma).</li><li>Adrenal adenoma.</li><li>Adrenal carcinoma.</li></ul></li><li><b>Pseudo-Cushing's syndrome:</b> Hypercortisolism due to other causes.<ul><li>Alcohol excess (biochemical and clinical features).</li><li>Major depressive illness (biochemical features only, some clinical overlap).</li><li>Primary obesity (mild biochemical features, some clinical overlap).</li></ul></li></ul>",
      "tags": [],
      "topics": [],
      "see": "p1-c10-0121"
@@ -1416,7 +1418,7 @@
       "What is Cushing's syndrome?",
       "Write 2 important causes of Cushing's syndrome."
      ],
-     "a": "<p>Cushing's syndrome: It is a clinical syndrome is caused by excessive action of glucocorticoid hormones.</p>\n<p><b>Causes of Cushing's syndrome:</b></p>\n<ul><li><b>ACTH-dependent:</b> (80%) &gt; Pituitary adenoma secreting ACTH (<i>i.e.</i> Cushing's disease).<ul><li>Ectopic ACTH syndrome (<i>e.g.</i> bronchial carcinoid, small-cell lung carcinoma, pancreatic neuro-endocrine tumour).</li><li>Iatrogenic (ACTH therapy).</li></ul></li><li><b>Non-ACTH-dependent:</b> (20%) &gt; Iatrogenic (chronic Glucocorticoid therapy, <i>e.g.</i> for asthma).<ul><li>Adrenal adenoma.</li><li>Adrenal carcinoma.</li></ul></li><li><b>Pseudo-Cushing's syndrome:</b> Hypercortisolism due to other causes.<ul><li>Alcohol excess (biochemical and clinical features).</li><li>Major depressive illness (biochemical features only, some clinical overlap). &gt; Primary obesity (mild biochemical features, some clinical overlap).</li></ul></li></ul>",
+     "a": "<p>Cushing's syndrome: It is a clinical syndrome caused by excessive action of glucocorticoid hormones.</p>\n<p><b>Causes of Cushing's syndrome:</b></p>\n<ul><li><b>ACTH-dependent:</b> (80%)<ul><li>Pituitary adenoma secreting ACTH (<i>i.e.</i> Cushing's disease).</li><li>Ectopic ACTH syndrome (<i>e.g.</i> bronchial carcinoid, small-cell lung carcinoma, pancreatic neuro-endocrine tumour).</li><li>Iatrogenic (ACTH therapy).</li></ul></li><li><b>Non-ACTH-dependent:</b> (20%)<ul><li>Iatrogenic (chronic Glucocorticoid therapy, <i>e.g.</i> for asthma).</li><li>Adrenal adenoma.</li><li>Adrenal carcinoma.</li></ul></li><li><b>Pseudo-Cushing's syndrome:</b> Hypercortisolism due to other causes.<ul><li>Alcohol excess (biochemical and clinical features).</li><li>Major depressive illness (biochemical features only, some clinical overlap).</li><li>Primary obesity (mild biochemical features, some clinical overlap).</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1427,7 +1429,7 @@
       "Enumerate 5 important features of steroid excess state.",
       "A young female took steroid for long term for her disease condition. What are the clinical features you will search for in this patient?"
      ],
-     "a": "<p>Clinical features:</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Weight gain.</li><li>Mood change (depression, lethargy, irritability).</li><li>Proximal weakness.</li><li>Menstrual disturbance.</li><li>Impotence.</li><li>Acne.</li><li>Hirsutism.</li><li>Decreased vision (due to cataract).</li><li>Abdominal pain (due to peptic ulcer).</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Moon face (due to deposition of fat in the face).</li><li>Plethoric face.</li><li>Thinning of hair, hirsutism.</li><li>Decreased visual acuity (due to cataract).</li><li>Mild exophthalmos.</li><li>Buffalo hump (due to deposition of fat in the back of neck).</li><li>Hypertension.</li><li>Decreased skin thickness.</li><li>Bruising.</li><li>Pendulous abdomen (due to deposition of fat in the abdomen).</li><li>Reddish purple abdominal striae.</li><li>Wasting and weakness of proximal thigh muscles.</li><li>Loss of height and back pain due to compression fracture due to osteoporosis. &gt; Poor wound healing.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Overnight low dose dexamethasone suppression test.</li><li>24 hours urinary free cortisol.</li><li>24 hours low dose or high dose dexamethasone suppression test.</li><li>Circadian plasma cortisol.</li><li>Insulin tolerance test.</li><li><b>Adrenal imaging:</b> CT scan, radio-cholesterol scan.</li><li><b>Pituitary imaging:</b> MRI.</li><li><b>For ectopic source:</b> Chest X-ray and abdomen, tumour markers.</li><li>Plasma glucose level.</li><li>Serum electrolytes.</li></ul>\n<p><b>Confirmation of diagnosis:</b> Cushing's syndrome is confirmed by using two of three main tests: ✓ Failure to suppress serum cortisol with low doses of oral dexamethasone.</p>\n<ul><li>Loss of the normal circadian rhythm of cortisol, with inappropriately elevated late night serum or salivary cortisol.</li><li>Increased 24 hours urine free cortisol.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Iatrogenic Cushing's syndrome:</b><ul><li>Gradually taper the receiving steroid and ultimately stop if possible.</li></ul></li><li><b>Cushing's disease:</b><ul><li>Trans-sphenoidal surgery with selective removal of the adenoma.</li><li>If the operation is unsuccessful then bilateral adrenalectomy is an alternative.</li><li>Pituitary radiotherapy is effective in children.</li></ul></li><li><b>Adrenal adenoma or carcinoma:</b><ul><li><b>Drug:</b> Mitotane.</li><li><b>Surgery:</b> Adrenal adenomas are removed via laparoscopy or a loin incision.</li></ul></li><li><b>Ectopic ACTH syndrome:</b><ul><li>Localized tumours causing this syndrome (<i>e.g.</i> bronchial carcinoid) should be removed.</li></ul></li><li><b>Medical therapy:</b><ul><li>Metyrapone &gt; Aminoglutethimide &gt; Ketoconazole</li></ul></li></ul>",
+     "a": "<p>Clinical features:</p>\n<p><b>Symptoms:</b></p>\n<ul><li>Weight gain.</li><li>Mood change (depression, lethargy, irritability).</li><li>Proximal weakness.</li><li>Menstrual disturbance.</li><li>Impotence.</li><li>Acne.</li><li>Hirsutism.</li><li>Decreased vision (due to cataract).</li><li>Abdominal pain (due to peptic ulcer).</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Moon face (due to deposition of fat in the face).</li><li>Plethoric face.</li><li>Thinning of hair, hirsutism.</li><li>Decreased visual acuity (due to cataract).</li><li>Mild exophthalmos.</li><li>Buffalo hump (due to deposition of fat in the back of neck).</li><li>Hypertension.</li><li>Decreased skin thickness.</li><li>Bruising.</li><li>Pendulous abdomen (due to deposition of fat in the abdomen).</li><li>Reddish purple abdominal striae.</li><li>Wasting and weakness of proximal thigh muscles.</li><li>Loss of height and back pain due to compression fracture due to osteoporosis.</li><li>Poor wound healing.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Overnight low dose dexamethasone suppression test.</li><li>24 hours urinary free cortisol.</li><li>24 hours low dose or high dose dexamethasone suppression test.</li><li>Circadian plasma cortisol.</li><li>Insulin tolerance test.</li><li><b>Adrenal imaging:</b> CT scan, radio-cholesterol scan.</li><li><b>Pituitary imaging:</b> MRI.</li><li><b>For ectopic source:</b> Chest X-ray and abdomen, tumour markers.</li><li>Plasma glucose level.</li><li>Serum electrolytes.</li></ul>\n<p><b>Confirmation of diagnosis:</b> Cushing's syndrome is confirmed by using two of three main tests:</p><ul><li>Failure to suppress serum cortisol with low doses of oral dexamethasone.</li><li>Loss of the normal circadian rhythm of cortisol, with inappropriately elevated late night serum or salivary cortisol.</li><li>Increased 24 hours urine free cortisol.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Iatrogenic Cushing's syndrome:</b><ul><li>Gradually taper the receiving steroid and ultimately stop if possible.</li></ul></li><li><b>Cushing's disease:</b><ul><li>Trans-sphenoidal surgery with selective removal of the adenoma.</li><li>If the operation is unsuccessful then bilateral adrenalectomy is an alternative.</li><li>Pituitary radiotherapy is effective in children.</li></ul></li><li><b>Adrenal adenoma or carcinoma:</b><ul><li><b>Drug:</b> Mitotane.</li><li><b>Surgery:</b> Adrenal adenomas are removed via laparoscopy or a loin incision.</li></ul></li><li><b>Ectopic ACTH syndrome:</b><ul><li>Localized tumours causing this syndrome (<i>e.g.</i> bronchial carcinoid) should be removed.</li></ul></li><li><b>Medical therapy:</b><ul><li>Metyrapone</li><li>Aminoglutethimide</li><li>Ketoconazole</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1436,10 +1438,10 @@
      "q": [
       "A 27-year-old man presented with truncal obesity with lean and thin limbs. On examination there is proximal muscular weakness of lower limbs and there are purplish striae at different parts of his body.",
       "What is your provisional diagnosis?",
-      "What are the point you would look during history and examination of this patient?",
+      "What are the points you would look for during history and examination of this patient?",
       "How will you investigate the patient?"
      ],
-     "a": "<ul><li><b>Provisional diagnosis:</b></li></ul>\n<p>Cushing syndrome.</p>\n<ul><li><b>History and examination:</b><ul><li><b>History:</b></li><li>Chronic steroid exposure.</li><li>Features of ICSOL.</li><li>Features of abdominal discomfort.</li><li>History of weight gain, impotency, dimness of vision.</li><li>History of diabetes, hypertension.</li><li><b>Examination:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0106\" href=\"#\">See the answer: A 37 years female presented with progressive weight gain, cold intolerance and…</a></li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Cushing syndrome.</li><li><b>History and examination:</b><ul><li><b>History:</b><ul><li>Chronic steroid exposure.</li><li>Features of ICSOL.</li><li>Features of abdominal discomfort.</li><li>History of weight gain, impotency, dimness of vision.</li><li>History of diabetes, hypertension.</li></ul></li><li><b>Examination:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0124\" href=\"#\">See the answer: Write down three important tests for diagnosis of Cushing syndrome.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-obesity"
@@ -1459,7 +1461,7 @@
      "q": [
       "What is Cushing's disease?"
      ],
-     "a": "<p>Cushing's disease: Pituitary-dependent cortisol excess by convention is called Cushing's disease.</p>\n<p>The pituitary tumour is usually a micro adenoma (&lt; 10 mm in diameter), so features of a pituitary macro-adenoma (such as hypopituitarism, visual failure, hyperprolactinaemia) are rare.</p>\n<p><b>For more curiosity Nelson's syndrome:</b> If bilateral adrenalectomy is used in patients with pituitary-dependent Cushing's syndrome this can result in Nelson's syndrome.</p>\n<p><b>Pathogenesis:</b> Bilateral adrenalectomy → absence of the negative feedback suppression, previously provided by elevated cortisol levels → increase ACTH causing pigmentation → Nelson's syndrome.</p>\n<p><b>Clinical feature:</b> Excessive pigmentation in:</p>\n<ul><li>Sun-exposed areas.</li><li><b>Pressure areas:</b></li></ul>\n<p>Elbows Knees Palmar creases Knuckles</p>\n<ul><li>Mucous membranes</li><li>Conjunctiva</li><li>Recent scars</li></ul>\n<p><b>Treatment:</b> Pituitary irradiation.</p>",
+     "a": "<p>Cushing's disease: Pituitary-dependent cortisol excess by convention is called Cushing's disease.</p>\n<p>The pituitary tumour is usually a micro adenoma (&lt; 10 mm in diameter), so features of a pituitary macro-adenoma (such as hypopituitarism, visual failure, hyperprolactinaemia) are rare.</p>\n<p><b>For more curiosity: Nelson's syndrome:</b> If bilateral adrenalectomy is used in patients with pituitary-dependent Cushing's syndrome this can result in Nelson's syndrome.</p>\n<p><b>Pathogenesis:</b> Bilateral adrenalectomy → absence of the negative feedback suppression, previously provided by elevated cortisol levels → increased ACTH causing pigmentation → Nelson's syndrome.</p>\n<p><b>Clinical feature:</b> Excessive pigmentation in:</p>\n<ul><li>Sun-exposed areas.</li><li><b>Pressure areas:</b><ul><li>Elbows</li><li>Knees</li><li>Palmar creases</li><li>Knuckles</li></ul></li><li>Mucous membranes</li><li>Conjunctiva</li><li>Recent scars</li></ul>\n<p><b>Treatment:</b> Pituitary irradiation.</p>",
      "tags": [],
      "topics": []
     },
@@ -1468,7 +1470,7 @@
      "q": [
       "How will you differentiate Cushing's syndrome from myxoedema clinically?"
      ],
-     "a": "<p>Difference between Cushing's syndrome &amp; myxoedema clinically:</p>\n<p>Traits Cushing's syndrome Myxoedema</p>\n<ul><li>Cause Hypersecretion of glucocorticoids. Hypothyroidism in adult.</li><li>Face Moon face. Puffy / edematous face.</li><li>Voice Normal. Husky &amp; slow.</li><li>Hair Thinning. Coarse &amp; sparse, hair loss.</li><li>Buffalo hump Develops. Does not develop.</li><li>Pendulous abdomen Develops. Does not develop.</li><li>Osteoporosis Develops. Does not develop.</li><li>Blood level of hormones Increased plasma cortisol. Increased plasma T3 &amp; T4.</li><li>Treatment Removal of adrenal tumor. Oral thyroid hormone replacement.</li></ul>",
+     "a": "<p>Difference between Cushing's syndrome &amp; myxoedema clinically:</p>\n<table><thead><tr><th>Traits</th><th>Cushing's syndrome</th><th>Myxoedema</th></tr></thead><tbody><tr><td>Cause</td><td>Hypersecretion of glucocorticoids.</td><td>Hypothyroidism in adult.</td></tr><tr><td>Face</td><td>Moon face.</td><td>Puffy / edematous face.</td></tr><tr><td>Voice</td><td>Normal.</td><td>Husky &amp; slow.</td></tr><tr><td>Hair</td><td>Thinning.</td><td>Coarse &amp; sparse, hair loss.</td></tr><tr><td>Buffalo hump</td><td>Develops.</td><td>Does not develop.</td></tr><tr><td>Pendulous abdomen</td><td>Develops.</td><td>Does not develop.</td></tr><tr><td>Osteoporosis</td><td>Develops.</td><td>Does not develop.</td></tr><tr><td>Blood level of hormones</td><td>Increased plasma cortisol.</td><td>Decreased plasma T3 &amp; T4.</td></tr><tr><td>Treatment</td><td>Removal of adrenal tumor.</td><td>Oral thyroid hormone replacement.</td></tr></tbody></table>",
      "tags": [
       "DU",
       "12J"
@@ -1494,9 +1496,9 @@
     {
      "id": "p1-c10-0128",
      "q": [
-      "Write short note on: Addison's disease.]"
+      "Write short note on: Addison's disease."
      ],
-     "a": "<p>Causes of adrenal insufficiency (Addison's disease):</p>\n<ul><li><b>Primary adrenal insufficiency (↑ ACTH):</b><ul><li><b>Addison's disease:</b><ul><li><b>Common causes:</b></li><li><b>Autoimmune:</b><ul><li>Sporadic.</li></ul></li><li>Polyglandular syndromes (APS types 1 &amp; 2).</li><li>Tuberculosis.</li><li>Metastatic carcinoma.</li><li>HIV/AIDS.</li><li>Bilateral adrenalectomy.<ul><li><b>Rare causes:</b></li><li>Lymphoma.</li><li>Intra-adrenal haemorrhage (Waterhouse-Friedrichsen syndrome following meningococcal septicaemia).</li><li>Amyloidosis.</li><li>Haemochromatosis.</li></ul></li></ul></li><li><b>Corticosteroid biosynthetic enzyme defect:</b><ul><li>Congenital adrenal hyperplasia.</li><li><b>Drugs:</b> Metyrapone, Ketoconazole, Etomidate.</li></ul></li></ul></li><li><b>Secondary adrenal insufficiency (↓ ACTH):</b><ul><li>Withdrawal of suppressive Glucocorticoid therapy.<ul><li>Hypothalamic or pituitary disease.</li></ul></li></ul></li></ul>",
+     "a": "<p>Causes of adrenal insufficiency (Addison's disease):</p>\n<ul><li><b>Primary adrenal insufficiency (↑ ACTH):</b><ul><li><b>Addison's disease:</b><ul><li><b>Common causes:</b><ul><li><b>Autoimmune:</b><ul><li>Sporadic.</li><li>Polyglandular syndromes (APS types 1 &amp; 2).</li></ul></li><li>Tuberculosis.</li><li>Metastatic carcinoma.</li><li>HIV/AIDS.</li><li>Bilateral adrenalectomy.</li></ul></li><li><b>Rare causes:</b><ul><li>Lymphoma.</li><li>Intra-adrenal haemorrhage (Waterhouse-Friderichsen syndrome following meningococcal septicaemia).</li><li>Amyloidosis.</li><li>Haemochromatosis.</li></ul></li></ul></li><li><b>Corticosteroid biosynthetic enzyme defect:</b><ul><li>Congenital adrenal hyperplasia.</li><li><b>Drugs:</b> Metyrapone, Ketoconazole, Etomidate.</li></ul></li></ul></li><li><b>Secondary adrenal insufficiency (↓ ACTH):</b><ul><li>Withdrawal of suppressive Glucocorticoid therapy.</li><li>Hypothalamic or pituitary disease.</li></ul></li></ul>",
      "tags": [],
      "topics": [],
      "see": "p1-c10-0130"
@@ -1517,7 +1519,7 @@
       "What are the causes of adrenal insufficiency?",
       "Write down the important causes of Addison's disease."
      ],
-     "a": "<p>Causes of adrenal insufficiency (Addison's disease):</p>\n<ul><li><b>Primary adrenal insufficiency (↑ ACTH):</b><ul><li><b>Addison's disease:</b><ul><li><b>Common causes:</b></li><li><b>Autoimmune:</b><ul><li>Sporadic.</li></ul></li><li>Polyglandular syndromes (APS types 1 &amp; 2).</li><li>Tuberculosis.</li><li>Metastatic carcinoma.</li><li>HIV/AIDS.</li><li>Bilateral adrenalectomy.<ul><li><b>Rare causes:</b></li><li>Lymphoma.</li><li>Intra-adrenal haemorrhage (Waterhouse-Friedrichsen syndrome following meningococcal septicaemia).</li><li>Amyloidosis.</li><li>Haemochromatosis.</li></ul></li></ul></li><li><b>Corticosteroid biosynthetic enzyme defect:</b><ul><li>Congenital adrenal hyperplasia.</li><li><b>Drugs:</b> Metyrapone, Ketoconazole, Etomidate.</li></ul></li></ul></li><li><b>Secondary adrenal insufficiency (↓ ACTH):</b><ul><li>Withdrawal of suppressive Glucocorticoid therapy.<ul><li>Hypothalamic or pituitary disease.</li></ul></li></ul></li></ul>",
+     "a": "<p>Causes of adrenal insufficiency (Addison's disease):</p>\n<ul><li><b>Primary adrenal insufficiency (↑ ACTH):</b><ul><li><b>Addison's disease:</b><ul><li><b>Common causes:</b><ul><li><b>Autoimmune:</b><ul><li>Sporadic.</li><li>Polyglandular syndromes (APS types 1 &amp; 2).</li></ul></li><li>Tuberculosis.</li><li>Metastatic carcinoma.</li><li>HIV/AIDS.</li><li>Bilateral adrenalectomy.</li></ul></li><li><b>Rare causes:</b><ul><li>Lymphoma.</li><li>Intra-adrenal haemorrhage (Waterhouse-Friderichsen syndrome following meningococcal septicaemia).</li><li>Amyloidosis.</li><li>Haemochromatosis.</li></ul></li></ul></li><li><b>Corticosteroid biosynthetic enzyme defect:</b><ul><li>Congenital adrenal hyperplasia.</li><li><b>Drugs:</b> Metyrapone, Ketoconazole, Etomidate.</li></ul></li></ul></li><li><b>Secondary adrenal insufficiency (↓ ACTH):</b><ul><li>Withdrawal of suppressive Glucocorticoid therapy.</li><li>Hypothalamic or pituitary disease.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1540,7 +1542,7 @@
       "Write down the management guidelines of Addisonian crisis.",
       "How would you manage a case of adrenal crisis?"
      ],
-     "a": "<p><b>Management of Addison’s disease / adrenal insufficiency:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Glucocorticoid insufficiency:</b></li><li>Weight loss</li><li>Malaise, weakness</li><li>Anorexia, nausea, vomiting</li><li>Diarrhea</li><li>Postural hypotension</li><li>Shock</li><li>Hypoglycaemia</li><li>Hyponatraemia (dilutional)</li><li><b>Hypercalcaemia ❖ Mineralocorticoid insufficiency:</b></li><li>Hypotension</li><li>Shock</li><li>Hyponatraemia (depletional)</li><li><b>Hyperkalaemia ❖ ACTH excess:</b> Excessive pigmentation in:</li><li>Sun-exposed areas.</li><li><b>Pressure areas:</b></li><li>Elbows ➢ Knees ➢ Palmar creases ➢ Knuckles ➢ Mucous membranes ➢ Conjunctiva ➢ Recent scars ❖ Adrenal androgen insufficiency:</li><li>Decreased body hair</li><li>Loss of libido, especially in female Investigations of adrenal insufficiency / Addison’s disease:</li><li><b>Assessment of glucocorticoids:</b> ACTH stimulation test (also called the tetracosactide or short Synacthen test).</li><li><b>Assessment of mineralocorticoids:</b> Plasma electrolyte measurements – Hyponatraemia, hyperkalaemia.</li><li><b>Other tests to establish the cause:</b></li><li>Thyroid function tests</li><li>Full blood count (to screen for pernicious anaemia)</li><li>Plasma calcium, glucose</li><li>Tests of gonadal function should be performed.</li><li>Other causes of adrenocortical disease are usually obvious clinically.</li><li>CT scan or MRI to identify malignancy.</li></ul>\n<p><b>Treatment of adrenal insufficiency / adrenal crisis:</b></p>\n<ul><li><b>Correction of volume depletion:</b><ul><li>I/V saline as required to normalise BP and pulse.</li></ul></li><li>Glucocorticoid replacement.</li><li>Mineralocorticoid replacement.</li><li>Androgen replacement.</li><li><b>Correction of other metabolic abnormality:</b><ul><li><b>Acute hypoglycaemia:</b> I/V 10% glucose.</li><li><b>Hyperkalaemia:</b> Should respond to volume replacement, but occasionally requires specific therapy.</li></ul></li><li><b>Identification &amp; treatment of underlying cause:</b></li></ul>",
+     "a": "<p><b>Management of Addison’s disease / adrenal insufficiency:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Glucocorticoid insufficiency:</b><ul><li>Weight loss</li><li>Malaise, weakness</li><li>Anorexia, nausea, vomiting</li><li>Diarrhea</li><li>Postural hypotension</li><li>Shock</li><li>Hypoglycaemia</li><li>Hyponatraemia (dilutional)</li><li>Hypercalcaemia</li></ul></li><li><b>Mineralocorticoid insufficiency:</b><ul><li>Hypotension</li><li>Shock</li><li>Hyponatraemia (depletional)</li><li>Hyperkalaemia</li></ul></li><li><b>ACTH excess:</b> Excessive pigmentation in:<ul><li>Sun-exposed areas.</li><li><b>Pressure areas:</b><ul><li>Elbows</li><li>Knees</li><li>Palmar creases</li><li>Knuckles</li></ul></li><li>Mucous membranes</li><li>Conjunctiva</li><li>Recent scars</li></ul></li><li><b>Adrenal androgen insufficiency:</b><ul><li>Decreased body hair</li><li>Loss of libido, especially in female</li></ul></li></ul><p><b>Investigations of adrenal insufficiency / Addison’s disease:</b></p><ul><li><b>Assessment of glucocorticoids:</b> ACTH stimulation test (also called the tetracosactide or short Synacthen test).</li><li><b>Assessment of mineralocorticoids:</b> Plasma electrolyte measurements – Hyponatraemia, hyperkalaemia.</li><li><b>Other tests to establish the cause:</b><ul><li>Thyroid function tests</li><li>Full blood count (to screen for pernicious anaemia)</li><li>Plasma calcium, glucose</li><li>Tests of gonadal function should be performed.</li><li>Other causes of adrenocortical disease are usually obvious clinically.</li><li>CT scan or MRI to identify malignancy.</li></ul></li></ul>\n<p><b>Treatment of adrenal insufficiency / adrenal crisis:</b></p>\n<ul><li><b>Correction of volume depletion:</b><ul><li>I/V saline as required to normalise BP and pulse.</li></ul></li><li>Glucocorticoid replacement.</li><li>Mineralocorticoid replacement.</li><li>Androgen replacement.</li><li><b>Correction of other metabolic abnormality:</b><ul><li><b>Acute hypoglycaemia:</b> I/V 10% glucose.</li><li><b>Hyperkalaemia:</b> Should respond to volume replacement, but occasionally requires specific therapy.</li></ul></li><li><b>Identification &amp; treatment of underlying cause.</b></li></ul>",
      "tags": [
       "DU",
       "23N",
@@ -1553,7 +1555,7 @@
      "q": [
       "Explain the cause of hypotension and skin pigmentation in Addison’s disease."
      ],
-     "a": "<p>Hypotension: Hypotension is due to hypovolaemia and sodium loss which results from mineralocorticoid deficiency.</p>\n<p><b>Skin pigmentation:</b> Skin pigmentation is due to excess ACTH that stimulates melanocytes causing excessive melanin synthesis.</p>\n<p><b>For more curiosity Equivalent doses of glucocorticoids:</b></p>\n<ul><li><b>Hydrocortisone:</b> 20 mg</li><li><b>Cortisone acetate:</b> 25 mg</li><li><b>Prednisolone:</b> 5 mg</li><li><b>Dexamethasone:</b> 0.5 mg</li></ul>",
+     "a": "<p>Hypotension: Hypotension is due to hypovolaemia and sodium loss which results from mineralocorticoid deficiency.</p>\n<p><b>Skin pigmentation:</b> Skin pigmentation is due to excess ACTH that stimulates melanocytes causing excessive melanin synthesis.</p>\n<p><b>For more curiosity: Equivalent doses of glucocorticoids:</b></p>\n<ul><li><b>Hydrocortisone:</b> 20 mg</li><li><b>Cortisone acetate:</b> 25 mg</li><li><b>Prednisolone:</b> 5 mg</li><li><b>Dexamethasone:</b> 0.5 mg</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1565,7 +1567,7 @@
       "What history and clinical findings will you search for?",
       "How will you manage this patient?"
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Addison’s disease.</li><li><b>History and clinical findings:</b> <a data-see=\"p1-c10-0039\" href=\"#\">See the answer: A 42 years old lady presented with palpitation, weight loss and tremor for 7 mo…</a></li><li><b>Management:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's disease.</a></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Addison’s disease.</li><li><b>History and clinical findings:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's di…</a></li><li><b>Management:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's disease.</a></li></ul>",
      "tags": [],
      "topics": [
       "P1-hypoglycaemia"
@@ -1580,7 +1582,7 @@
       "How will you investigate her?",
       "Write about immediate management for her."
      ],
-     "a": "<ul><li><b>Clinical diagnosis:</b> Addison’s disease.</li><li><b>Other clinical features:</b> <a data-see=\"p1-c10-0134\" href=\"#\">See the answer: A 35-years-old nondiabetic female having H/O recurrent hospitalization for conf…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0106\" href=\"#\">See the answer: A 37 years female presented with progressive weight gain, cold intolerance and…</a></li><li><b>Immediate management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
+     "a": "<ul><li><b>Clinical diagnosis:</b> Addison’s disease.</li><li><b>Other clinical features:</b> <a data-see=\"p1-c10-0134\" href=\"#\">See the answer: A 35-years-old nondiabetic female having H/O recurrent hospitalization for conf…</a></li><li><b>Investigations:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's di…</a></li><li><b>Immediate management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1592,7 +1594,7 @@
       "Write down the relevant investigations to reach your diagnosis.",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Provisional diagnosis:</b> Addison’s disease.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0106\" href=\"#\">See the answer: A 37 years female presented with progressive weight gain, cold intolerance and…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's disease.</a></li></ul>",
+     "a": "<ul><li><b>Provisional diagnosis:</b> Addison’s disease.</li><li><b>Investigations:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's di…</a></li><li><b>Treatment:</b> <a data-see=\"p1-c10-0132\" href=\"#\">See the answer: Mention the clinical features, diagnosis and treatment of Addison's disease.</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1651,7 +1653,7 @@
     {
      "id": "p1-c10-0141",
      "q": [
-      "A 35 year old male presents with fatigue, generalized weakness and weight loss for 2 years. On physical examination, patient is wasted, his pulse rate is 86/min, blood pressure is 80/50 mmHg and has generalized pigmentation, more marked in mucus membrane of mouth and palmar creases.",
+      "A 35 year old male presents with fatigue, generalized weakness and weight loss for 2 years. On physical examination, patient is wasted, his pulse rate is 86/min, blood pressure is 80/50 mmHg and has generalized pigmentation, more marked in mucous membrane of mouth and palmar creases.",
       "What is the most likely diagnosis?",
       "Write down the investigations to establish diagnosis.",
       "How would you manage him?"
@@ -1731,7 +1733,7 @@
      "q": [
       "Write short note on: Phaeochromocytoma."
      ],
-     "a": "<p>Phaeochromocytoma: This is a rare tumour of chromaffin tissue that secretes catecholamines. Rule of ten:</p>\n<ul><li>~ 10% are malignant.</li><li>~ 10% are extra-adrenal (<i>i.e.</i> elsewhere in the sympathetic chain).</li><li>~ 10% are familial.</li></ul>\n<p><b>Clinical features:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Anxiety or panic attacks.</li><li>Palpitations.</li><li>Tremor.</li><li>Sweating.</li><li>Headache.</li><li>Flushing.</li><li>Nausea and/or vomiting.</li><li>Weight loss.</li><li>Constipation or diarrhoea.</li><li>Raynaud’s phenomenon.</li><li>Chest pain.</li><li>Polyuria / nocturia.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Hypertension (usually paroxysmal; often postural drop of blood pressure).</li><li>Tachycardia / arrhythmias.</li><li>Orthostatic hypotension.</li><li>Pallor or flushing.</li><li>Fever.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Measuring the catecholamines in plasma:</b><ul><li>Adrenaline / epinephrine.</li><li>Nor-adrenaline / nor-epinephrine.</li><li>Dopamine.</li></ul></li><li><b>Measuring the metabolites of catecholamines in urine:</b><ul><li>Vanillyl-mandelic acid (VMA).</li><li>Conjugated metanephrine and normetanephrine.</li></ul></li><li><b>Localization of tumour:</b><ul><li>Abdominal CT or MRI.</li></ul></li></ul>\n<p><b>Interpretation:</b></p>\n<p>Increased urinary catecholamine excretion occurs in stressed patients (<i>e.g.</i> after myocardial infarction or major surgery) and is induced by some drugs (notably β-blockers and antidepressants).</p>\n<p>↓ Suppression test.</p>\n<p>↓ Adrenomedullary secretion is suppressed by administration of drugs (clonidine or pentolonium tartrate) which interfere with sympathetic outflow.</p>\n<p>↓ If these drugs do not suppress plasma catecholamines ↓ Phaeochromocytoma</p>\n<p><b>Management:</b></p>\n<ul><li><b>Surgical:</b><ul><li>Medical therapy is required to prepare the patient for surgery for a minimum of 6 weeks to allow restoration of normal plasma volume.</li><li>The most useful drug is the α-blocker phenoxybenzamine (10-20 mg orally 6-8-hourly) because it is a non-competitive antagonist, unlike prazosin or doxazosin.</li><li>If α-blockade produces a marked tachycardia, then a β-blocker (<i>e.g.</i> Propranolol) or combined α- and β-antagonist (<i>e.g.</i> labetolol) can be added.</li></ul></li><li>During surgery sodium nitroprusside and the short-acting α-antagonist phentolamine are useful in controlling hypertension.</li><li>Post-operative hypotension may occur and require volume expansion and, very occasionally, nor adrenaline (nor epinephrine) infusion.</li></ul>",
+     "a": "<p>Phaeochromocytoma: This is a rare tumour of chromaffin tissue that secretes catecholamines.</p><p><b>Rule of ten:</b></p>\n<ul><li>~ 10% are malignant.</li><li>~ 10% are extra-adrenal (<i>i.e.</i> elsewhere in the sympathetic chain).</li><li>~ 10% are familial.</li></ul>\n<p><b>Clinical features:</b></p>\n<p><b>Symptoms:</b></p>\n<ul><li>Anxiety or panic attacks.</li><li>Palpitations.</li><li>Tremor.</li><li>Sweating.</li><li>Headache.</li><li>Flushing.</li><li>Nausea and/or vomiting.</li><li>Weight loss.</li><li>Constipation or diarrhoea.</li><li>Raynaud’s phenomenon.</li><li>Chest pain.</li><li>Polyuria / nocturia.</li></ul>\n<p><b>Signs:</b></p>\n<ul><li>Hypertension (usually paroxysmal; often postural drop of blood pressure).</li><li>Tachycardia / arrhythmias.</li><li>Orthostatic hypotension.</li><li>Pallor or flushing.</li><li>Fever.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>Measuring the catecholamines in plasma:</b><ul><li>Adrenaline / epinephrine.</li><li>Nor-adrenaline / nor-epinephrine.</li><li>Dopamine.</li></ul></li><li><b>Measuring the metabolites of catecholamines in urine:</b><ul><li>Vanillyl-mandelic acid (VMA).</li><li>Conjugated metanephrine and normetanephrine.</li></ul></li><li><b>Localization of tumour:</b><ul><li>Abdominal CT or MRI.</li></ul></li></ul>\n<p><b>Interpretation:</b></p>\n<p>Increased urinary catecholamine excretion occurs in stressed patients (<i>e.g.</i> after myocardial infarction or major surgery) and is induced by some drugs (notably β-blockers and antidepressants).</p>\n<p>↓ Suppression test.</p>\n<p>↓ Adrenomedullary secretion is suppressed by administration of drugs (clonidine or pentolonium tartrate) which interfere with sympathetic outflow.</p>\n<p>↓ If these drugs do not suppress plasma catecholamines ↓ Phaeochromocytoma</p>\n<p><b>Management:</b></p>\n<ul><li><b>Surgical:</b><ul><li>Medical therapy is required to prepare the patient for surgery for a minimum of 6 weeks to allow restoration of normal plasma volume.</li><li>The most useful drug is the α-blocker phenoxybenzamine (10-20 mg orally 6-8-hourly) because it is a non-competitive antagonist, unlike prazosin or doxazosin.</li><li>If α-blockade produces a marked tachycardia, then a β-blocker (<i>e.g.</i> Propranolol) or combined α- and β-antagonist (<i>e.g.</i> labetalol) can be added.</li></ul></li><li>During surgery sodium nitroprusside and the short-acting α-antagonist phentolamine are useful in controlling hypertension.</li><li>Post-operative hypotension may occur and require volume expansion and, very occasionally, noradrenaline (norepinephrine) infusion.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1764,7 +1766,7 @@
      "q": [
       "When slow withdrawal of glucocorticoid is necessary?"
      ],
-     "a": "<p>Slow withdrawal of glucocorticoid is necessary in:</p>\n<ul><li>If glucocorticoids have been administered orally or systemically for longer than 3 weeks.</li><li>If repeated courses have been prescribed within the previous year.</li><li>If the dose is higher than the equivalent of 40 mg prednisolone per day.</li></ul>\n<p>Pituitary Gland Disorders DIABETES INSIPIDUS</p>",
+     "a": "<p>Slow withdrawal of glucocorticoid is necessary:</p>\n<ul><li>If glucocorticoids have been administered orally or systemically for longer than 3 weeks.</li><li>If repeated courses have been prescribed within the previous year.</li><li>If the dose is higher than the equivalent of 40 mg prednisolone per day.</li></ul>\n<p>Pituitary Gland Disorders DIABETES INSIPIDUS</p>",
      "tags": [],
      "topics": []
     },
@@ -1773,7 +1775,7 @@
      "q": [
       "Write short note on: Diabetes insipidus."
      ],
-     "a": "<p>Diabetes insipidus: This uncommon disorder is characterized by the persistent excretion of excessive quantities of dilute urine, and by thirst.</p>\n<p><b>Classification:</b> It can be classified as:</p>\n<ul><li><b>Cranial diabetes insipidus:</b> Due to deficient production of ADH by the hypothalamus, and</li><li><b>Nephrogenic diabetes insipidus:</b> In which, the renal tubules are unresponsive to ADH. Causes of diabetes insipidus:</li></ul>\n<p>Cranial diabetes insipidus:</p>\n<ul><li>Idiopathic.</li><li><b>Structural hypothalamic or high stalk lesion:</b><ul><li><b>Structural:</b><ul><li><b>Primary pituitary tumour:</b></li><li>Adenoma.</li><li>Carcinoma (exceptionally rare).</li><li>Secondary tumour (including leukaemia and lymphoma).</li><li>Craniopharyngioma.</li><li>Meningioma.</li></ul></li><li><b>Inflammatory / infiltrative:</b><ul><li>Sarcoidosis.</li><li>Lymphocytic hypophysitis.</li><li>Infections; <i>e.g.</i> pituitary abscess, TB, syphilis, encephalitis.</li><li>Haemochromatosis.</li></ul></li><li>Congenital deficiencies.</li></ul></li><li><b>Genetic defect:</b><ul><li>Dominant</li></ul></li><li>Recessive (DIDMOAD syndrome-association of diabetes insipidus with diabetes mellitus, optic atrophy, deafness)</li></ul>\n<p>Nephrogenic diabetes insipidus:</p>\n<ul><li>Genetic defect.</li><li>Metabolic abnormality.<ul><li>Hypokalaemia ✔ Hypercalcaemia</li></ul></li><li><b>Drug therapy:</b> Lithium</li><li>Poisoning</li><li><b>Chronic kidney disease Clinical features:</b><ul><li><b>Polyuria:</b> 5-20 litres or more urine in 24 hours. Urine has low specific gravity and osmolality. ➢ Polydypsia.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Water deprivation test.</li><li>Urine osmolality and specific gravity.</li><li>Plasma electrolyte and calcium level in nephrogenic DI.</li></ul>\n<p><b>Treatment:</b></p>\n<p><b>✦ Cranial diabetes insipidus:</b> Des-amino-des-aspartate-arginine vasopressin (DDAVP), an analogue of ADH with a longer half-life. DDAVP is usually administered via the mucous membrane.</p>\n<p>Nephrogenic diabetes insipidus:</p>\n<ul><li>Thiazide diuretics (<i>e.g.</i> bendroflumethiazide 2.5-5 mg/day).</li><li>Amiloride (5-10 mg/day).</li><li>NSAIDs (<i>e.g.</i> indometacin 15 mg 8-hourly).</li></ul>",
+     "a": "<p>Diabetes insipidus: This uncommon disorder is characterized by the persistent excretion of excessive quantities of dilute urine, and by thirst.</p>\n<p><b>Classification:</b> It can be classified as:</p>\n<ul><li><b>Cranial diabetes insipidus:</b> Due to deficient production of ADH by the hypothalamus, and</li><li><b>Nephrogenic diabetes insipidus:</b> In which, the renal tubules are unresponsive to ADH.</li></ul><p><b>Causes of diabetes insipidus:</b></p><p><b>Cranial diabetes insipidus:</b></p>\n<ul><li>Idiopathic.</li><li><b>Structural hypothalamic or high stalk lesion:</b><ul><li><b>Structural:</b><ul><li><b>Primary pituitary tumour:</b><ul><li>Adenoma.</li><li>Carcinoma (exceptionally rare).</li></ul></li><li>Secondary tumour (including leukaemia and lymphoma).</li><li>Craniopharyngioma.</li><li>Meningioma.</li></ul></li><li><b>Inflammatory / infiltrative:</b><ul><li>Sarcoidosis.</li><li>Lymphocytic hypophysitis.</li><li>Infections; <i>e.g.</i> pituitary abscess, TB, syphilis, encephalitis.</li><li>Haemochromatosis.</li></ul></li><li>Congenital deficiencies.</li></ul></li><li><b>Genetic defect:</b><ul><li>Dominant</li><li>Recessive (DIDMOAD syndrome-association of diabetes insipidus with diabetes mellitus, optic atrophy, deafness)</li></ul></li></ul>\n<p>Nephrogenic diabetes insipidus:</p>\n<ul><li>Genetic defect.</li><li>Metabolic abnormality.<ul><li>Hypokalaemia</li><li>Hypercalcaemia</li></ul></li><li><b>Drug therapy:</b> Lithium</li><li>Poisoning</li><li>Chronic kidney disease</li></ul><p><b>Clinical features:</b></p><ul><li><b>Polyuria:</b> 5-20 litres or more urine in 24 hours. Urine has low specific gravity and osmolality.</li><li>Polydipsia.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Water deprivation test.</li><li>Urine osmolality and specific gravity.</li><li>Plasma electrolyte and calcium level in nephrogenic DI.</li></ul>\n<p><b>Treatment:</b></p>\n<p><b>Cranial diabetes insipidus:</b> Des-amino-des-aspartate-arginine vasopressin (DDAVP), an analogue of ADH with a longer half-life. DDAVP is usually administered via the mucous membrane.</p>\n<p>Nephrogenic diabetes insipidus:</p>\n<ul><li>Thiazide diuretics (<i>e.g.</i> bendroflumethiazide 2.5-5 mg/day).</li><li>Amiloride (5-10 mg/day).</li><li>NSAIDs (<i>e.g.</i> indometacin 15 mg 8-hourly).</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1782,7 +1784,7 @@
      "q": [
       "Write short note on: Water deprivation test."
      ],
-     "a": "<p>Water deprivation test:</p>\n<p><b>✦ Use:</b> To establish a diagnosis of diabetes insipidus, and differentiate cranial from nephrogenic causes.</p>\n<p>Protocol:</p>\n<ul><li>No coffee, tea or smoking on the test day.</li><li>Free fluids until 07:30 hrs on the morning of the test, but discourage patients from 'stocking up' with extra fluid in anticipation of fluid deprivation.</li><li>No fluids from 07:30 hrs.</li><li>Attend at 08:30 hrs for body weight, plasma and urine osmolality.</li><li>Record body weight, urine volume, urine and plasma osmolality and thirst score on a visual analogue scale every 2 hours for up to 8 hours.</li><li>Stop the test if the patient loses 3% of body weight.</li><li>If plasma osmolality reaches &gt; 300 mOsm/kg and urine osmolality &lt; 600 mOsm/kg, then administer DDAVP 2 μg i.m.</li></ul>\n<p>Interpretation:</p>\n<ul><li>Diabetes insipidus is confirmed by a plasma osmolality &gt; 300 mOsm/kg with a urine osmolality &lt; 600 mOsm/kg.</li><li>Cranial diabetes insipidus is confirmed if urine osmolality rises by at least 50% after DDAVP. ➢ Nephrogenic diabetes insipidus is confirmed if DDAVP does not concentrate the urine. ➢ Primary polydipsia is suggested by low plasma osmolality at the start of the test.</li></ul>",
+     "a": "<p>Water deprivation test:</p>\n<p><b>Use:</b> To establish a diagnosis of diabetes insipidus, and differentiate cranial from nephrogenic causes.</p>\n<p>Protocol:</p>\n<ul><li>No coffee, tea or smoking on the test day.</li><li>Free fluids until 07:30 hrs on the morning of the test, but discourage patients from 'stocking up' with extra fluid in anticipation of fluid deprivation.</li><li>No fluids from 07:30 hrs.</li><li>Attend at 08:30 hrs for body weight, plasma and urine osmolality.</li><li>Record body weight, urine volume, urine and plasma osmolality and thirst score on a visual analogue scale every 2 hours for up to 8 hours.</li><li>Stop the test if the patient loses 3% of body weight.</li><li>If plasma osmolality reaches &gt; 300 mOsm/kg and urine osmolality &lt; 600 mOsm/kg, then administer DDAVP 2 μg i.m.</li></ul>\n<p>Interpretation:</p>\n<ul><li>Diabetes insipidus is confirmed by a plasma osmolality &gt; 300 mOsm/kg with a urine osmolality &lt; 600 mOsm/kg.</li><li>Cranial diabetes insipidus is confirmed if urine osmolality rises by at least 50% after DDAVP.</li><li>Nephrogenic diabetes insipidus is confirmed if DDAVP does not concentrate the urine.</li><li>Primary polydipsia is suggested by low plasma osmolality at the start of the test.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1796,7 +1798,7 @@
      "q": [
       "Write short note on: Acromegaly."
      ],
-     "a": "<p>Acromegaly:</p>\n<p>Acromegaly is caused by excessive growth hormone (GH) secretion from a pituitary tumour, usually a macro adenoma.</p>\n<ul><li>Headache</li><li>Enlargement of lips, nose and tongue</li><li>Cardiomyopathy, Cardiovascular disease (2-3 x ↑)</li><li>Hypertension</li><li>Enlargement of liver</li><li>Enlargement of hands, Arthropathy, Carpal tunnel syndrome</li><li>Skull growth – prominent supraorbital ridges with large frontal sinuses</li><li>Prognathism (growth of lower jaw)</li><li>Increased sweating</li><li>Thickened skin</li><li>IGT (25%)/type 2 diabetes (10%)</li><li>Colonic cancer (2-3 x ↑)</li><li>Myopathy</li><li>Enlargement of feet, Increased heel pad thickness</li></ul>\n<p><i>Figure: Clinical features of acromegaly.</i></p>\n<p><b>Clinical features of acromegaly:</b></p>\n<ul><li>Headache.</li><li>Prominent supraorbital ridges.</li><li>Frontal bossing.</li><li>Enlargement of lips, nose and tongue.</li><li>Increased hand and foot size.</li><li>Mandibular enlargement with prognathism.</li><li>Widened space between the lower incisor teeth.</li><li>Soft tissue swelling results in increased heel pad thickness, increased shoe or glove size, ring tightening, characteristic coarse facial features, and a large fleshy nose.</li><li>Increased sweating (Hyperhidrosis).</li><li>Deep and hollow-sounding voice.</li><li>Oily and thickened skin.</li><li>Arthropathy.</li><li>Kyphosis.</li><li>Carpal tunnel syndrome.</li><li>Proximal muscle weakness and fatigue (myopathy).</li><li>Acanthosis nigricans.</li><li>Skin tags.</li><li>Generalized visceromegaly occurs, including cardiomegaly, thyroid gland enlargement, hepatomegaly.</li><li>Cardiomyopathy and cardiac arrhythmia.</li><li>Hypertension.</li><li>Upper airway obstruction with sleep apnea.</li><li>Diabetes mellitus.</li></ul>\n<p><i>Ref: Harrison / 20th / 2677] Investigations:</i></p>\n<ul><li>Growth hormone levels.</li><li>Glucose tolerance test.</li><li>IGF-1 lvels – are almost always raised in acromegaly.</li><li>Visual field examination – defects are common <i>e.g.</i> bitemporal hemianopia.</li><li>MRI scan of pituitary – if above tests are normal.</li><li>Pituitary function.</li><li>Prolactin level – Mild to moderate hyperprolactinaemia occurs in 30% of patients. Treatment:</li></ul>\n<p><i>Ref: Kumar &amp; Clark / 10th / 637, 638</i></p>\n<ul><li><b>Surgery:</b> Trans-sphenoidal surgery is usually the first line of treatment.</li><li><b>Medical:</b> To lower GH levels.<ul><li>Somatostatin analogues (<i>e.g.</i> octreotide or lanreotide).</li><li>A peptide GH receptor antagonist (pegvisomant) if GH concentrations fail to suppress following somatostatin analogue therapy.</li></ul></li><li><b>Radiotherapy:</b> External radiotherapy is increasingly employed as third-line treatment if acromegaly persists after surgery, to stop tumour growth and lower GH levels. However, GH levels fall slowly (over many years) and there is a risk of hypopituitarism.</li></ul>",
+     "a": "<p>Acromegaly:</p>\n<p>Acromegaly is caused by excessive growth hormone (GH) secretion from a pituitary tumour, usually a macro adenoma.</p>\n<ul><li>Headache</li><li>Enlargement of lips, nose and tongue</li><li>Cardiomyopathy, Cardiovascular disease (2-3 x ↑)</li><li>Hypertension</li><li>Enlargement of liver</li><li>Enlargement of hands, Arthropathy, Carpal tunnel syndrome</li><li>Skull growth – prominent supraorbital ridges with large frontal sinuses</li><li>Prognathism (growth of lower jaw)</li><li>Increased sweating</li><li>Thickened skin</li><li>IGT (25%)/type 2 diabetes (10%)</li><li>Colonic cancer (2-3 x ↑)</li><li>Myopathy</li><li>Enlargement of feet, Increased heel pad thickness</li></ul>\n<p><i>Figure: Clinical features of acromegaly.</i></p>\n<p><b>Clinical features of acromegaly:</b></p>\n<ul><li>Headache.</li><li>Prominent supraorbital ridges.</li><li>Frontal bossing.</li><li>Enlargement of lips, nose and tongue.</li><li>Increased hand and foot size.</li><li>Mandibular enlargement with prognathism.</li><li>Widened space between the lower incisor teeth.</li><li>Soft tissue swelling results in increased heel pad thickness, increased shoe or glove size, ring tightening, characteristic coarse facial features, and a large fleshy nose.</li><li>Increased sweating (Hyperhidrosis).</li><li>Deep and hollow-sounding voice.</li><li>Oily and thickened skin.</li><li>Arthropathy.</li><li>Kyphosis.</li><li>Carpal tunnel syndrome.</li><li>Proximal muscle weakness and fatigue (myopathy).</li><li>Acanthosis nigricans.</li><li>Skin tags.</li><li>Generalized visceromegaly occurs, including cardiomegaly, thyroid gland enlargement, hepatomegaly.</li><li>Cardiomyopathy and cardiac arrhythmia.</li><li>Hypertension.</li><li>Upper airway obstruction with sleep apnea.</li><li>Diabetes mellitus.</li></ul>\n<p><i>Ref: Harrison / 20th / 2677</i></p><p><b>Investigations:</b></p>\n<ul><li>Growth hormone levels.</li><li>Glucose tolerance test.</li><li>IGF-1 levels – are almost always raised in acromegaly.</li><li>Visual field examination – defects are common <i>e.g.</i> bitemporal hemianopia.</li><li>MRI scan of pituitary – if above tests are abnormal.</li><li>Pituitary function.</li><li>Prolactin level – Mild to moderate hyperprolactinaemia occurs in 30% of patients.</li></ul><p><b>Treatment:</b></p>\n<p><i>Ref: Kumar &amp; Clark / 10th / 637, 638</i></p>\n<ul><li><b>Surgery:</b> Trans-sphenoidal surgery is usually the first line of treatment.</li><li><b>Medical:</b> To lower GH levels.<ul><li>Somatostatin analogues (<i>e.g.</i> octreotide or lanreotide).</li><li>A peptide GH receptor antagonist (pegvisomant) if GH concentrations fail to suppress following somatostatin analogue therapy.</li></ul></li><li><b>Radiotherapy:</b> External radiotherapy is increasingly employed as third-line treatment if acromegaly persists after surgery, to stop tumour growth and lower GH levels. However, GH levels fall slowly (over many years) and there is a risk of hypopituitarism.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1805,7 +1807,7 @@
      "q": [
       "Differentiate between gigantism and acromegaly."
      ],
-     "a": "<p>Differences between gigantism and acromegaly:</p>\n<p>Traits Acromegaly Gigantism</p>\n<ul><li>Cause Hypersecretion of growth hormone after fusion of epiphysis with diaphysis. Hypersecretion of growth hormone before fusion of epiphysis with diaphysis.</li><li>Height Not increased. Increased (may be 7-8 feet).</li><li>Enlargement of hands &amp; feet Occurs. Does not occur.</li><li>Protrusion of the lower jaw Occurs. Does not occur.</li><li>Kyphosis Develops. Does not develop.</li><li>Organomegaly Enlargement of the thyroid gland, heart and liver. Enlargement of all glands concerned with metabolism.</li></ul>",
+     "a": "<p>Differences between gigantism and acromegaly:</p>\n<table><thead><tr><th>Traits</th><th>Acromegaly</th><th>Gigantism</th></tr></thead><tbody><tr><td>Cause</td><td>Hypersecretion of growth hormone after fusion of epiphysis with diaphysis.</td><td>Hypersecretion of growth hormone before fusion of epiphysis with diaphysis.</td></tr><tr><td>Height</td><td>Not increased.</td><td>Increased (may be 7-8 feet).</td></tr><tr><td>Enlargement of hands &amp; feet</td><td>Occurs.</td><td>Does not occur.</td></tr><tr><td>Protrusion of the lower jaw</td><td>Occurs.</td><td>Does not occur.</td></tr><tr><td>Kyphosis</td><td>Develops.</td><td>Does not develop.</td></tr><tr><td>Organomegaly</td><td>Enlargement of the thyroid gland, heart and liver.</td><td>Enlargement of all glands concerned with metabolism.</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -1814,7 +1816,7 @@
      "q": [
       "What are the causes of short stature?"
      ],
-     "a": "<p>Causes of short stature:</p>\n<ul><li>Familial.</li><li>Constitutional.</li><li><b>Cromosomal:</b> Down syndrome, Turner's syndrome.</li><li><b>Endocrine cause:</b><ul><li>Hypopituitarism (pituitary dwarf).</li><li>Cretinism (hypothyroidism).</li></ul></li><li>Severe childhood illness.</li><li>Childhood gastrointestinal disease that leads to malabsorption.</li></ul>",
+     "a": "<p>Causes of short stature:</p>\n<ul><li>Familial.</li><li>Constitutional.</li><li><b>Chromosomal:</b> Down syndrome, Turner's syndrome.</li><li><b>Endocrine cause:</b><ul><li>Hypopituitarism (pituitary dwarf).</li><li>Cretinism (hypothyroidism).</li></ul></li><li>Severe childhood illness.</li><li>Childhood gastrointestinal disease that leads to malabsorption.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1823,7 +1825,7 @@
      "q": [
       "What are the causes of tall stature?"
      ],
-     "a": "<p>Causes of tall stature:</p>\n<ul><li>Familial.</li><li>Constitutional.</li><li>Marphan's syndrome.</li><li>Hypogonadism.</li><li>Gigantism (pituitary).</li><li><b>Chromosomal:</b> Klinefelter's syndrome.</li></ul>\n<p>Disorders affecting multiple endocrine glands</p>",
+     "a": "<p>Causes of tall stature:</p>\n<ul><li>Familial.</li><li>Constitutional.</li><li>Marfan's syndrome.</li><li>Hypogonadism.</li><li>Gigantism (pituitary).</li><li><b>Chromosomal:</b> Klinefelter's syndrome.</li></ul>\n<p>Disorders affecting multiple endocrine glands</p>",
      "tags": [],
      "topics": []
     }
@@ -1839,7 +1841,7 @@
       "What are the causes of this condition?",
       "How will you manage him?"
      ],
-     "a": "<ul><li><b>Causes of erectile dysfunction:</b><ul><li><b>With reduced libido:</b></li></ul></li></ul>\n<p>Hypogonadism Depression</p>\n<ul><li><b>With intact libido:</b></li><li>Psychological problems, including anxiety</li><li>Vascular insufficiency (atheroma)</li><li>Neuropathic causes (diabetes mellitus, alcohol excess, multiple sclerosis)</li><li>Drugs (β-blockers, thiazide diuretics)</li><li><b>Management of erectile dysfunction:</b></li><li>First-line therapy is usually with oral phosphodiesterase type-5 inhibitors, such as sildenafil.</li></ul>\n<p>Other treatments for impotence include-</p>\n<ul><li>Self-administered intracavernosal injection or urethral administration of prostaglandin E1.</li><li>Vacuum devices that achieve an erection maintained by a tourniquet around the base of the penis.</li><li>Prosthetic implants, either of a fixed rod or an inflatable reservoir.</li><li>Psychotherapy involving the patient and sexual partner may be helpful for psychological problems.</li><li>Erectile dysfunction associated with peripheral neuropathy and vascular disease is difficult to treat.</li><li>If hypogonadism is detected, it should be managed.</li></ul>",
+     "a": "<ul><li><b>Causes of erectile dysfunction:</b><ul><li><b>With reduced libido:</b><ul><li>Hypogonadism</li><li>Depression</li></ul></li><li><b>With intact libido:</b><ul><li>Psychological problems, including anxiety</li><li>Vascular insufficiency (atheroma)</li><li>Neuropathic causes (diabetes mellitus, alcohol excess, multiple sclerosis)</li><li>Drugs (β-blockers, thiazide diuretics)</li></ul></li></ul></li><li><b>Management of erectile dysfunction:</b><ul><li>First-line therapy is usually with oral phosphodiesterase type-5 inhibitors, such as sildenafil.</li><li>Other treatments for impotence include-<ul><li>Self-administered intracavernosal injection or urethral administration of prostaglandin E1.</li><li>Vacuum devices that achieve an erection maintained by a tourniquet around the base of the penis.</li><li>Prosthetic implants, either of a fixed rod or an inflatable reservoir.</li></ul></li><li>Psychotherapy involving the patient and sexual partner may be helpful for psychological problems.</li><li>Erectile dysfunction associated with peripheral neuropathy and vascular disease is difficult to treat.</li><li>If hypogonadism is detected, it should be managed.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -1850,7 +1852,7 @@
       "How will you proceed to reach a diagnosis?",
       "How will you treat her?"
      ],
-     "a": "<ul><li><b>Way to reach diagnosis:</b></li></ul>\n<p><b>Common possibilities:</b></p>\n<ul><li>Polycystic ovarian syndrome (PCOS).</li><li>Hypothyroidism.</li><li>Hypogonadism.</li></ul>\n<p><b>Clinical assessment:</b></p>\n<ul><li>Hirsutism, acne → PCOS.</li><li>Somnolence, oedema, constipation, hoarseness of voice, lethargy → Hypothhyroidism.</li><li>Loss of libido, small breast, loss of secondary sexual hairs → Hypogonadism.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>USG of ovary, serum testosterone level.</li><li>TSH, FT3, FT4 levels.</li><li>Serum estrogen, progesterone, LH and FSH levels.</li><li><b>Treatment:</b></li><li>PCOS → Clomifene.</li><li>Hypothyroidism → Thyroxine supplementation.</li><li>Hypogonadism → Direct stimulation of the ovary by daily injection of FSH and an injection of hCG to induce follicular rupture at the appropriate time.</li></ul>",
+     "a": "<ul><li><b>Way to reach diagnosis:</b></li></ul>\n<p><b>Common possibilities:</b></p>\n<ul><li>Polycystic ovarian syndrome (PCOS).</li><li>Hypothyroidism.</li><li>Hypogonadism.</li></ul>\n<p><b>Clinical assessment:</b></p>\n<ul><li>Hirsutism, acne → PCOS.</li><li>Somnolence, oedema, constipation, hoarseness of voice, lethargy → Hypothyroidism.</li><li>Loss of libido, small breast, loss of secondary sexual hairs → Hypogonadism.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>USG of ovary, serum testosterone level.</li><li>TSH, FT3, FT4 levels.</li><li>Serum estrogen, progesterone, LH and FSH levels.</li></ul><p><b>Treatment:</b></p><ul><li>PCOS → Clomifene.</li><li>Hypothyroidism → Thyroxine supplementation.</li><li>Hypogonadism → Direct stimulation of the ovary by daily injection of FSH and an injection of hCG to induce follicular rupture at the appropriate time.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1864,7 +1866,7 @@
      "q": [
       "Write short note on: Gynaecomastia."
      ],
-     "a": "<p>Gynaecomastia:</p>\n<p>Gynaecomastia is the presence of glandular breast tissue in males.</p>\n<p><b>Pathogenesis:</b></p>\n<p>Gynaecomastia results from an imbalance between androgen and oestrogen activity, which may reflect androgen deficiency or oestrogen excess.</p>\n<p><b>Causes:</b></p>\n<ul><li>Idiopathic.</li><li><b>Physiological:</b><ul><li>In the newborn baby (due to maternal and placental oestrogens).</li><li>In pubertal boys (in whom oestradiol concentrations reach adult levels before testosterone).</li><li>In elderly men (due to decreasing testosterone concentrations).</li></ul></li><li><b>Drug-induced:</b><ul><li>Digoxin</li><li>Anti-androgens; <i>e.g.</i> cyproterone acetate, spironolactone <i>etc.</i></li><li>Cimetidine</li><li>Some exogenous anabolic steroids, <i>e.g.</i> diethylstilbestrol.</li><li>Cannabis.</li></ul></li><li>Hypogonadism.</li><li>Androgen resistance syndromes.</li><li><b>Oestrogen excess:</b><ul><li>Liver failure (impaired steroid metabolism)</li><li>Oestrogen-secreting tumour, <i>e.g.</i> of testis</li><li>HCG-secreting tumour, <i>e.g.</i> of testis or lung</li></ul></li></ul>\n<p><b>Clinical assessment:</b></p>\n<ul><li>A drug history is important.</li><li>Gynaecomastia is often asymmetrical and palpation may allow breast tissue to be distinguished from the prominent adipose tissue around the nipple that is often observed in obesity.</li><li>Features of hypogonadism should be sought <span class=\"see-miss\">(covered earlier in this chapter)</span> and the testes examined for evidence of cryptorchidism, atrophy or a tumour.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Clinical distinction between gynaecomastia and adipose tissue.</li><li>If not possible clinically then ultrasonography or mammography is required.</li><li><b>In blood hormone assay:</b> Testosterone level, LH level, FSH level, oestradiol level, prolactin and HCG level.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Adolescent with Gynaecomastia who is progressing normally through puberty may be reassured that the gynaecomastia will usually resolve once development is complete.</li><li>Surgical excision may be justified for cosmetic reasons.</li><li>Androgen replacement will usually improve gynaecomastia in hypogonadal males.</li></ul>",
+     "a": "<p>Gynaecomastia:</p>\n<p>Gynaecomastia is the presence of glandular breast tissue in males.</p>\n<p><b>Pathogenesis:</b></p>\n<p>Gynaecomastia results from an imbalance between androgen and oestrogen activity, which may reflect androgen deficiency or oestrogen excess.</p>\n<p><b>Causes:</b></p>\n<ul><li>Idiopathic.</li><li><b>Physiological:</b><ul><li>In the newborn baby (due to maternal and placental oestrogens).</li><li>In pubertal boys (in whom oestradiol concentrations reach adult levels before testosterone).</li><li>In elderly men (due to decreasing testosterone concentrations).</li></ul></li><li><b>Drug-induced:</b><ul><li>Digoxin</li><li>Anti-androgens; <i>e.g.</i> cyproterone acetate, spironolactone <i>etc.</i></li><li>Cimetidine</li><li>Some exogenous anabolic steroids, and oestrogens <i>e.g.</i> diethylstilbestrol.</li><li>Cannabis.</li></ul></li><li>Hypogonadism.</li><li>Androgen resistance syndromes.</li><li><b>Oestrogen excess:</b><ul><li>Liver failure (impaired steroid metabolism)</li><li>Oestrogen-secreting tumour, <i>e.g.</i> of testis</li><li>HCG-secreting tumour, <i>e.g.</i> of testis or lung</li></ul></li></ul>\n<p><b>Clinical assessment:</b></p>\n<ul><li>A drug history is important.</li><li>Gynaecomastia is often asymmetrical and palpation may allow breast tissue to be distinguished from the prominent adipose tissue around the nipple that is often observed in obesity.</li><li>Features of hypogonadism should be sought <span class=\"see-miss\">(covered earlier in this chapter)</span> and the testes examined for evidence of cryptorchidism, atrophy or a tumour.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Clinical distinction between gynaecomastia and adipose tissue.</li><li>If not possible clinically then ultrasonography or mammography is required.</li><li><b>In blood hormone assay:</b> Testosterone level, LH level, FSH level, oestradiol level, prolactin and HCG level.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Adolescent with Gynaecomastia who is progressing normally through puberty may be reassured that the gynaecomastia will usually resolve once development is complete.</li><li>Surgical excision may be justified for cosmetic reasons.</li><li>Androgen replacement will usually improve gynaecomastia in hypogonadal males.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -1878,7 +1880,7 @@
      "q": [
       "Write short note on: Hirsutism."
      ],
-     "a": "<p>Hirsutism:</p>\n<p>Hirsutism refers to the excessive growth of thick terminal hair in an androgen-dependent distribution in women (upper lip, chin, chest, back, lower abdomen, thigh, forearm) and is one of the most common presentations of endocrine disease.</p>\n<p>It should be distinguished from hypertrichosis, which is generalized excessive growth of vellus hair.</p>\n<p>Causes, clinical features, investigation &amp; treatment of hirsutism:</p>\n<p>CauseClinical features Investigation findings Treatment Idiopathic</p>\n<ul><li>Often familial.</li><li>Mediterranean or Asian background.</li></ul>\n<p>Normal</p>\n<ul><li>Cosmetic measures.</li><li>Anti-androgens.</li></ul>\n<p>Polycystic ovarian syndrome (95% 21-hydroxylase deficiency)</p>\n<ul><li>Obesity.</li><li>Oligomenorrhoea or secondary amenorrhoea.</li><li>Infertility.</li><li>LH:FSH ratio &gt; 2.5:1</li><li>Minor elevation of androgens*.</li><li>Mild hyperprolactinaemia.</li><li>Weight loss.</li><li>Cosmetic measures.</li><li>Anti-androgens (Metformin, glitazones may be useful).</li></ul>\n<p>Congenital adrenal hyperplasia</p>\n<ul><li>Pigmentation.</li><li>History of salt-wasting in childhood, ambiguous genitalia, or adrenal crisis when stressed.</li><li>Jewish background.</li><li>Elevated androgens* which suppress with dexamethasone.</li><li>Abnormal rise in 17OH-progesterone with ACTH.</li></ul>\n<p>Glucocorticoid replacement administered in reverse rhythm to suppress early morning ACTH.</p>\n<p>Exogenous androgen administration</p>\n<ul><li>Athletes.</li><li>Virilization.</li><li>Low LH and FSH.</li><li>Analysis of urinary androgens may detect drug of misuse.</li></ul>\n<p>Stop steroid misuse.</p>\n<p>Androgen-secreting tumour of ovary or adrenal cortex Rapid onset Virilization:</p>\n<ul><li>Clitoromegaly,</li><li>Deep voice,</li><li>Balding,</li><li>Breast atrophy</li><li>High androgens* which do not suppress with dexamethasone or oestrogen.</li><li>Low LH and FSH.</li><li>CT or MRI usually demonstrates a tumour.</li></ul>\n<p>Surgical excision.</p>\n<p>Cushing's syndrome <a data-see=\"p1-c10-0126\" href=\"#\">See the answer: How will you differentiate Cushing's syndrome from myxoedema clinically?</a> <a data-see=\"p1-c10-0126\" href=\"#\">See the answer: How will you differentiate Cushing's syndrome from myxoedema clinically?</a> <a data-see=\"p1-c10-0126\" href=\"#\">See the answer: How will you differentiate Cushing's syndrome from myxoedema clinically?</a></p>\n<p><b>Note:</b> *<i>e.g.</i> Serum testosterone levels in women: &lt; 2 nmol/L (&lt; 58 ng/dL) is normal; 2-5 nmol/L (58-144 ng/dL) is minor elevation; &gt; 5 nmol/L (&gt; 144 ng/dL) is high and requires further investigation.</p>",
+     "a": "<p>Hirsutism:</p>\n<p>Hirsutism refers to the excessive growth of thick terminal hair in an androgen-dependent distribution in women (upper lip, chin, chest, back, lower abdomen, thigh, forearm) and is one of the most common presentations of endocrine disease.</p>\n<p>It should be distinguished from hypertrichosis, which is generalized excessive growth of vellus hair.</p>\n<p>Causes, clinical features, investigation &amp; treatment of hirsutism:</p>\n<table><thead><tr><th>Cause</th><th>Clinical features</th><th>Investigation findings</th><th>Treatment</th></tr></thead><tbody><tr><td><b>Idiopathic</b></td><td><ul><li>Often familial.</li><li>Mediterranean or Asian background.</li></ul></td><td>Normal</td><td><ul><li>Cosmetic measures.</li><li>Anti-androgens.</li></ul></td></tr><tr><td><b>Polycystic ovarian syndrome</b></td><td><ul><li>Obesity.</li><li>Oligomenorrhoea or secondary amenorrhoea.</li><li>Infertility.</li></ul></td><td><ul><li>LH:FSH ratio &gt; 2.5:1</li><li>Minor elevation of androgens*.</li><li>Mild hyperprolactinaemia.</li></ul></td><td><ul><li>Weight loss.</li><li>Cosmetic measures.</li><li>Anti-androgens (Metformin, glitazones may be useful).</li></ul></td></tr><tr><td><b>Congenital adrenal hyperplasia (95% 21-hydroxylase deficiency)</b></td><td><ul><li>Pigmentation.</li><li>History of salt-wasting in childhood, ambiguous genitalia, or adrenal crisis when stressed.</li><li>Jewish background.</li></ul></td><td><ul><li>Elevated androgens* which suppress with dexamethasone.</li><li>Abnormal rise in 17OH-progesterone with ACTH.</li></ul></td><td>Glucocorticoid replacement administered in reverse rhythm to suppress early morning ACTH.</td></tr><tr><td><b>Exogenous androgen administration</b></td><td><ul><li>Athletes.</li><li>Virilization.</li></ul></td><td><ul><li>Low LH and FSH.</li><li>Analysis of urinary androgens may detect drug of misuse.</li></ul></td><td>Stop steroid misuse.</td></tr><tr><td><b>Androgen-secreting tumour of ovary or adrenal cortex</b></td><td><ul><li>Rapid onset</li><li>Virilization: Clitoromegaly, Deep voice, Balding, Breast atrophy</li></ul></td><td><ul><li>High androgens* which do not suppress with dexamethasone or oestrogen.</li><li>Low LH and FSH.</li><li>CT or MRI usually demonstrates a tumour.</li></ul></td><td>Surgical excision.</td></tr><tr><td><b>Cushing's syndrome</b></td><td><a data-see=\"p1-c10-0126\" href=\"#\">See the answer: How will you differentiate Cushing's syndrome from myxoedema clinically?</a></td><td><a data-see=\"p1-c10-0126\" href=\"#\">See the answer: How will you differentiate Cushing's syndrome from myxoedema clinically?</a></td><td><a data-see=\"p1-c10-0126\" href=\"#\">See the answer: How will you differentiate Cushing's syndrome from myxoedema clinically?</a></td></tr></tbody></table>\n<p><b>Note:</b> *<i>e.g.</i> Serum testosterone levels in women: &lt; 2 nmol/L (&lt; 58 ng/dL) is normal; 2-5 nmol/L (58-144 ng/dL) is minor elevation; &gt; 5 nmol/L (&gt; 144 ng/dL) is high and requires further investigation.</p>",
      "tags": [],
      "topics": []
     }

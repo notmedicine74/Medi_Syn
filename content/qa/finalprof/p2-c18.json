@@ -19,9 +19,9 @@
      "id": "p2-c18-0002",
      "q": [
       "What are the routes of exposure / absorption of poisons?",
-      "How poisons gets into the body?"
+      "How poisons get into the body?"
      ],
-     "a": "<p>Routes of exposure / absorption of poisons:</p>\n<ul><li><b>Ingestion:</b> Through the mouth by swallowing.</li><li><b>Inhalation:</b> Through the lungs by breathing into the mouth or nose.</li><li>Through the skin by contact with liquids, sprays or mists.</li><li>By injection through the skin.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Routes of exposure / absorption of poisons:</p>\n<ul><li><b>Ingestion:</b> Through the mouth by swallowing.</li><li><b>Inhalation:</b> Through the lungs by breathing in through the mouth or nose.</li><li>Through the skin by contact with liquids, sprays or mists.</li><li>By injection through the skin.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": []
     },
@@ -42,7 +42,7 @@
       "What are the common poisonings of Bangladesh?",
       "Name some common poisoning in Bangladesh."
      ],
-     "a": "<p>Common causes of poisoning in Bangladesh:</p>\n<ul><li>Organophosphorus (OPC) and carbamate insecticides.</li><li>Benzodiazepine / diazepam poisoning.</li><li>Street poisoning / comuter poisoning (mainly by high dose of sedatives).</li><li>Snake venom poisoning.</li><li>Amitriptyline poisoning.</li><li>Poisoning by household products <i>e.g.</i> herpic, savlon <i>etc.</i></li></ul>",
+     "a": "<p>Common causes of poisoning in Bangladesh:</p>\n<ul><li>Organophosphorus (OPC) and carbamate insecticides.</li><li>Benzodiazepine / diazepam poisoning.</li><li>Street poisoning / commuter poisoning (mainly by high dose of sedatives).</li><li>Snake venom poisoning.</li><li>Amitriptyline poisoning.</li><li>Poisoning by household products <i>e.g.</i> herpic, savlon <i>etc.</i></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -51,7 +51,7 @@
      "q": [
       "What are the common causes of poisoning in children?"
      ],
-     "a": "<p>Common poisoning in children:</p>\n<ul><li>Household cleaners such as bleach, detergent and disinfectant.</li><li>Kerosene and paraffin used as household fuels.</li><li>Cosmetics.</li><li>Medicines.</li><li>Paint and products of household repairs.</li><li>Household pesticides (<i>e.g.</i> OPC).</li></ul>\n<p><i>Ref: National guideline of poisoning] For more curiosity Symptoms and signs of common poisoning:</i></p>\n<table><thead><tr><th>Poisons</th><th>Symptoms and signs</th></tr></thead><tbody><tr><td>Atropine, Amitriptyline, Antihistamines, Daturastramonium, Atropa belladonna, some kinds of Mushrooms</td><td>Dry &amp; hot skin, fever, thirst, dry mouth, large pupils, fast pulse, difficulty in passing urine, hallucinations, fits, shallow breathing, unconsciousness.</td></tr><tr><td>Organophosphorus and Carbamate insecticides, some kinds of Mushrooms</td><td>Small pupils, wet mouth, sweating, wet eyes, vomiting, slow pulse, diarrhoea, fits, unconsciousness.</td></tr></tbody></table>\n<p>Opiates Small pupils, slow breathing, unconsciousness, weak pulse, low temperature, vomiting.</p>\n<table><thead><tr><th>Poisons</th><th>Symptoms and signs</th></tr></thead><tbody><tr><td>Amphetamines, cocaine, theophylline</td><td>Large pupils, fever, fast pulse, hallucinations, fits, anxiety, sweating, flushed skin, over-activity, confusion.</td></tr></tbody></table>\n<table><thead><tr><th>Poisons</th><th>Symptoms and signs</th></tr></thead><tbody><tr><td>Barbiturates, Diazepam and similar drugs, Meprobamate, Drug withdrawal</td><td>Unconsciousness, low blood pressure, shallow breathing, low temperature, diarrhoea, goose flesh, fast pulse, watering eyes, yawning, cramps, hallucinations, restlessness, shaking.</td></tr></tbody></table>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Common poisoning in children:</p>\n<ul><li>Household cleaners such as bleach, detergent and disinfectant.</li><li>Kerosene and paraffin used as household fuels.</li><li>Cosmetics.</li><li>Medicines.</li><li>Paint and products of household repairs.</li><li>Household pesticides (<i>e.g.</i> OPC).</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p><p>For more curiosity</p><p><b>Symptoms and signs of common poisoning:</b></p>\n<table><thead><tr><th>Poisons</th><th>Symptoms and signs</th></tr></thead><tbody><tr><td>Atropine, Amitriptyline, Antihistamines, Datura stramonium, Atropa belladonna, some kinds of Mushrooms</td><td>Dry &amp; hot skin, fever, thirst, dry mouth, large pupils, fast pulse, difficulty in passing urine, hallucinations, fits, shallow breathing, unconsciousness.</td></tr><tr><td>Organophosphorus and Carbamate insecticides, some kinds of Mushrooms</td><td>Small pupils, wet mouth, sweating, wet eyes, vomiting, slow pulse, diarrhoea, fits, unconsciousness.</td></tr><tr><td>Opiates</td><td>Small pupils, slow breathing, unconsciousness, weak pulse, low temperature, vomiting.</td></tr><tr><td>Amphetamines, cocaine, theophylline</td><td>Large pupils, fever, fast pulse, hallucinations, fits, anxiety, sweating, flushed skin, over-activity, confusion.</td></tr><tr><td>Barbiturates, Diazepam and similar drugs, Meprobamate</td><td>Unconsciousness, low blood pressure, shallow breathing, low temperature.</td></tr><tr><td>Drug withdrawal</td><td>Diarrhoea, goose flesh, fast pulse, watering eyes, yawning, cramps, hallucinations, restlessness, shaking.</td></tr></tbody></table>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": []
     },
@@ -69,7 +69,7 @@
      "q": [
       "How will you prevent accidental poisoning in the community?"
      ],
-     "a": "<p>Drug and medications:</p>\n<ul><li>Only take prescribe medications that are prescribed by healthcare professional.</li><li>Never take longer or more frequent doses of your medications.</li><li>Never share or shell your prescribe drugs.</li><li>Follow direction on the lebel when you give or take medications.</li><li>Turn on a light when you give or take medication.</li><li>Keep the medicine in original bottle or container.</li><li>Monitor the use of medication prescribed for children and teenagers.</li></ul>\n<p><b>Household chemicals:</b></p>\n<ul><li>Always read the lebel before using a product that may be poisonous.</li><li>Keep the chemocal product in their original bottle or container.</li><li>Never mix household products togher.</li><li>Wear protective clothing (gloves, long sleeves, long pants, socks, shoes) if you spray pesticides or other chemicals.</li><li>Keep the chemical away from children (in a locked room or in a higher places)</li></ul>\n<p><i>Ref: CDC guideline</i></p>",
+     "a": "<p>Drug and medications:</p>\n<ul><li>Only take medications that are prescribed by healthcare professional.</li><li>Never take larger or more frequent doses of your medications.</li><li>Never share or sell your prescribed drugs.</li><li>Follow direction on the label when you give or take medications.</li><li>Turn on a light when you give or take medication.</li><li>Keep the medicine in original bottle or container.</li><li>Monitor the use of medication prescribed for children and teenagers.</li></ul>\n<p><b>Household chemicals:</b></p>\n<ul><li>Always read the label before using a product that may be poisonous.</li><li>Keep the chemical products in their original bottle or container.</li><li>Never mix household products together.</li><li>Wear protective clothing (gloves, long sleeves, long pants, socks, shoes) if you spray pesticides or other chemicals.</li><li>Keep the chemical away from children (in a locked room or in a higher place)</li></ul>\n<p><i>Ref: CDC guideline</i></p>",
      "tags": [],
      "topics": []
     },
@@ -78,7 +78,7 @@
      "q": [
       "Write short note on: Antidotes."
      ],
-     "a": "<p>Antidotes:</p>\n<p>Antidotes are substances that prevent the action of the poison or neutralize the poison or produce signs and symptoms opposite to those produced by the poison. Beneficial effects of antidotes:</p>\n<ul><li>Forming an inert complex with the poison.</li><li>Accelerating the detoxification of poison.</li><li>Reducing the rate of conversion of the poison to a more toxic compound.</li><li>Competing with toxic substances for essential receptor sites.</li><li>Blocking essential receptors through which the toxic effects are mediated (<i>e.g.</i> atropine).</li><li>Bypassing the effect of the poison.</li></ul>\n<p><b>Some important specific antidotes:</b></p>\n<table><thead><tr><th>Poison</th><th>Antidote</th></tr></thead><tbody><tr><td>Organophosphorus compounds (OPC)</td><td>Atropine, pralidoxime</td></tr><tr><td>Benzodiazepines</td><td>Flumazenil</td></tr><tr><td>Opioids</td><td>Naloxone</td></tr><tr><td>Copper</td><td>Dimercaprol, D-penicillamine, DMPS</td></tr><tr><td>Mercury (inorganic)</td><td>DMPS (2,3-dimercapto-l-propane sulphonate)</td></tr><tr><td>Iron salts</td><td>Desferrioxamine</td></tr></tbody></table>\n<table><thead><tr><th>Poison</th><th>Antidote</th></tr></thead><tbody><tr><td>Paracetamol</td><td>N-acetylcysteine, Methionine</td></tr><tr><td>Warfarin and other anticoagulants</td><td>Vitamin K1</td></tr><tr><td>Methanol</td><td>Fomepizole, Ethanol</td></tr><tr><td>Arsenic</td><td>Dimercaprol (BAL), DMSA</td></tr><tr><td>Cyanide</td><td>Oxygen, dicobaltedetate, hydroxycobalamin, sodium thiosulphate</td></tr><tr><td>Digoxin and digitoxin</td><td>Digoxin-specific antibody fragments</td></tr></tbody></table>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Antidotes:</p>\n<p>Antidotes are substances that prevent the action of the poison or neutralize the poison or produce signs and symptoms opposite to those produced by the poison.</p><p><b>Beneficial effects of antidotes:</b></p>\n<ul><li>Forming an inert complex with the poison.</li><li>Accelerating the detoxification of poison.</li><li>Reducing the rate of conversion of the poison to a more toxic compound.</li><li>Competing with toxic substances for essential receptor sites.</li><li>Blocking essential receptors through which the toxic effects are mediated (<i>e.g.</i> atropine).</li><li>Bypassing the effect of the poison.</li></ul>\n<p><b>Some important specific antidotes:</b></p>\n<table><thead><tr><th>Poison</th><th>Antidote</th></tr></thead><tbody><tr><td>Organophosphorus compounds (OPC)</td><td>Atropine, pralidoxime</td></tr><tr><td>Benzodiazepines</td><td>Flumazenil</td></tr><tr><td>Opioids</td><td>Naloxone</td></tr><tr><td>Copper</td><td>Dimercaprol, D-penicillamine, DMPS</td></tr><tr><td>Mercury (inorganic)</td><td>DMPS (2,3-dimercapto-1-propane sulphonate)</td></tr><tr><td>Iron salts</td><td>Desferrioxamine</td></tr></tbody></table>\n<table><thead><tr><th>Poison</th><th>Antidote</th></tr></thead><tbody><tr><td>Paracetamol</td><td>N-acetylcysteine, Methionine</td></tr><tr><td>Warfarin and other anticoagulants</td><td>Vitamin K1</td></tr><tr><td>Methanol</td><td>Fomepizole, Ethanol</td></tr><tr><td>Arsenic</td><td>Dimercaprol (BAL), DMSA</td></tr><tr><td>Cyanide</td><td>Oxygen, dicobalt edetate, hydroxocobalamin, sodium thiosulphate</td></tr><tr><td>Digoxin and digitoxin</td><td>Digoxin-specific antibody fragments</td></tr></tbody></table>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": []
     },
@@ -99,7 +99,7 @@
       "Write down the general principles of management of a poisoning case.",
       "Outline the basic principles of treatment of poisoning."
      ],
-     "a": "<p>General approach of management of poisoning case:</p>\n<ul><li><b>Rapid assessment:</b></li></ul>\n<p>History:</p>\n<ul><li>From patient, relative, friend or paramedics.</li><li>Circumstantial evidence of an overdose.</li><li>Circumstances in which the patient has been found or any suicide note.</li></ul>\n<p>Examination:</p>\n<ul><li>Level of consciousness – by Glasgow coma scale.</li><li>Pulse and blood pressure.</li><li>Patency of airway.</li><li>Breathing.</li><li>Lungs – Crepitations.</li><li>Eye – pupils, diplopia, lacrimation.</li><li>Mouth – Dry mouth, excessive salivation.</li><li>Skin – Temperature, cyanosis, flushing, sweating, piloerection, needle tracks.</li><li>Abdomen – Hepatic or epigastric tenderness.</li><li>Movement and muscles – Tone, fasciculation, myoclonus, tremor, paralysis, ataxia.</li><li><b>Resuscitation:</b></li><li><b>Airway:</b></li><li>Pull the tongue forward, clear the airway of vomitus or debris.</li><li>Extend the neck and raise the chin.</li><li>Turn the patient semiprone.</li><li>Insert an airway tube.</li><li><b>Breathing:</b></li><li>Give oxygen &amp; assisted ventilation by mouth to mouth breathing, ambo bag, or do intubation.</li><li>Give mechanical ventilation if PaO2 &lt; 8.0 KPa or PaCO2 &gt; 6.6 KPa or rising.</li><li><b>Circulation:</b></li><li>Open intravenous channel.</li><li>Adequate fluid and electrolyte therapy.</li><li><b>Prevention of further absorption:</b></li><li>The patient should be removed from the toxic atmosphere.</li><li>Soiled clothing should be removed.</li><li>Contaminated skin is thoroughly cleansed.</li><li>Activated charcoal.</li><li>Gastric lavage, emesis or purgation where indicated.</li><li><b>Increased elimination:</b></li><li>Diuresis.</li><li>Dialysis.</li><li>Haemoperfusion.</li><li><b>Specific treatment:</b></li><li>Specific antidote for a specific poison.</li><li><b>Management of specific situation:</b></li><li>Convulsion – Anticonvulsant.</li><li>Cardiac arrhythmia – Anti-arrhythmic therapy.</li><li>Treatment of hypothermia or hyperthermia.</li><li>Treatment of acid-base and electrolyte disturbance.</li><li>Bladder and bowel care.</li><li>Adequate calorie and fluid intake.</li></ul>",
+     "a": "<p>General approach of management of poisoning case:</p>\n<p><b>Rapid assessment:</b></p>\n<p>History:</p>\n<ul><li>From patient, relative, friend or paramedics.</li><li>Circumstantial evidence of an overdose.</li><li>Circumstances in which the patient has been found or any suicide note.</li></ul>\n<p>Examination:</p>\n<ul><li>Level of consciousness – by Glasgow coma scale.</li><li>Pulse and blood pressure.</li><li>Patency of airway.</li><li>Breathing.</li><li>Lungs – Crepitations.</li><li>Eye – pupils, diplopia, lacrimation.</li><li>Mouth – Dry mouth, excessive salivation.</li><li>Skin – Temperature, cyanosis, flushing, sweating, piloerection, needle tracks.</li><li>Abdomen – Hepatic or epigastric tenderness.</li><li>Movement and muscles – Tone, fasciculation, myoclonus, tremor, paralysis, ataxia.</li></ul><p><b>Resuscitation:</b></p><ul><li><b>Airway:</b><ul><li>Pull the tongue forward, clear the airway of vomitus or debris.</li><li>Extend the neck and raise the chin.</li><li>Turn the patient semiprone.</li><li>Insert an airway tube.</li></ul></li><li><b>Breathing:</b><ul><li>Give oxygen &amp; assisted ventilation by mouth to mouth breathing, Ambu bag, or do intubation.</li><li>Give mechanical ventilation if PaO2 &lt; 8.0 kPa or PaCO2 &gt; 6.6 kPa or rising.</li></ul></li><li><b>Circulation:</b><ul><li>Open intravenous channel.</li><li>Adequate fluid and electrolyte therapy.</li></ul></li></ul><p><b>Prevention of further absorption:</b></p><ul><li>The patient should be removed from the toxic atmosphere.</li><li>Soiled clothing should be removed.</li><li>Contaminated skin is thoroughly cleansed.</li><li>Activated charcoal.</li><li>Gastric lavage, emesis or purgation where indicated.</li></ul><p><b>Increased elimination:</b></p><ul><li>Diuresis.</li><li>Dialysis.</li><li>Haemoperfusion.</li></ul><p><b>Specific treatment:</b></p><ul><li>Specific antidote for a specific poison.</li></ul><p><b>Management of specific situation:</b></p><ul><li>Convulsion – Anticonvulsant.</li><li>Cardiac arrhythmia – Anti-arrhythmic therapy.</li><li>Treatment of hypothermia or hyperthermia.</li><li>Treatment of acid-base and electrolyte disturbance.</li><li>Bladder and bowel care.</li><li>Adequate calorie and fluid intake.</li></ul>",
      "tags": [
       "DU",
       "16Ju"
@@ -137,7 +137,7 @@
       "A 40 year man presented at night with acute poisoning.",
       "Discuss the role of physical examination in the diagnosis of acute poisoning."
      ],
-     "a": "<p>Physical examination in poisoning:</p>\n<ul><li><b>Pupil size:</b><ul><li><b>Constricted pupil / Pinpoint pupil:</b><ul><li>Organophosphorus compounds (OPC)</li><li>Opioids</li><li>Clonidine</li></ul></li><li><b>Dilated pupil / large pupil:</b><ul><li>Tricyclic antidepressants</li><li>Amphetamines</li><li>Cocaine</li><li>Datura poisoning</li></ul></li></ul></li><li><b>Cyanosis:</b> CNS depressant drug.</li><li><b>Cerebellar signs:</b> some convulsants, alcohol.</li><li>Extrapyramidal signs:phenothiazines, haloperidol, metoclopramide.</li><li><b>Respiratory rate:</b><ul><li><b>Reduced:</b> opioids, benzodiazepines<ul><li><b>Increased:</b> salicylates</li></ul></li></ul></li><li><b>Blood pressure:</b><ul><li><b>Hypotension:</b> Tricyclic antidepressant, haloperidol.<ul><li><b>Hypertension:</b> cocaine, α-receptor agonists.</li></ul></li></ul></li><li><b>Pulse:</b><ul><li><b>Tachycardia or tachyarrythmias:</b> tricyclic antidepressants, theophylline, digoxin, antihistamine.<ul><li><b>Bradycardia or bradyarrythmias:</b> digoxin, β-blocker, calcium channel blockers, opioids.</li></ul></li></ul></li><li><b>Body temperature:</b><ul><li><b>Hyperthermia and sweating:</b> ecstasy, serotonin reuptake inhibitors, salicylates.<ul><li><b>Hypothermia:</b> any CNS depressant drug; opioids, chlorpromazine.</li></ul></li></ul></li><li><b>Right upper quadrant / renal angle tenderness:</b> paracetamol hepatotoxicity.</li><li><b>Epigastric tenderness:</b> NSAIDs, salicylates.</li></ul>",
+     "a": "<p>Physical examination in poisoning:</p>\n<ul><li><b>Pupil size:</b><ul><li><b>Constricted pupil / Pinpoint pupil:</b><ul><li>Organophosphorus compounds (OPC)</li><li>Opioids</li><li>Clonidine</li></ul></li><li><b>Dilated pupil / large pupil:</b><ul><li>Tricyclic antidepressants</li><li>Amphetamines</li><li>Cocaine</li><li>Datura poisoning</li></ul></li></ul></li><li><b>Cyanosis:</b> CNS depressant drug.</li><li><b>Cerebellar signs:</b> some anticonvulsants, alcohol.</li><li><b>Extrapyramidal signs:</b> phenothiazines, haloperidol, metoclopramide.</li><li><b>Respiratory rate:</b><ul><li><b>Reduced:</b> opioids, benzodiazepines</li><li><b>Increased:</b> salicylates</li></ul></li><li><b>Blood pressure:</b><ul><li><b>Hypotension:</b> Tricyclic antidepressant, haloperidol.</li><li><b>Hypertension:</b> cocaine, α-receptor agonists.</li></ul></li><li><b>Pulse:</b><ul><li><b>Tachycardia or tachyarrhythmias:</b> tricyclic antidepressants, theophylline, digoxin, antihistamine.</li><li><b>Bradycardia or bradyarrhythmias:</b> digoxin, β-blocker, calcium channel blockers, opioids.</li></ul></li><li><b>Body temperature:</b><ul><li><b>Hyperthermia and sweating:</b> ecstasy, serotonin reuptake inhibitors, salicylates.</li><li><b>Hypothermia:</b> any CNS depressant drug; opioids, chlorpromazine.</li></ul></li><li><b>Right upper quadrant / renal angle tenderness:</b> paracetamol hepatotoxicity.</li><li><b>Epigastric tenderness:</b> NSAIDs, salicylates.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -162,7 +162,7 @@
      "q": [
       "Write short note on: Activated charcoal."
      ],
-     "a": "<p>Activated charcoal:</p>\n<p>It is one of the procedures of gastrointestinal decontamination of poisons. Mechanism of action:</p>\n<p>Activated charcoal absorbs toxins in the bowel as a result of its large surface area. If given sufficiently early, it can prevent absorption of an important proportion of the ingested dose of toxin.</p>\n<p><b>Time of administration:</b></p>\n<p>Should be used within 1 hour of intake of poison.</p>\n<p>Longer interval may be reasonable when a delayed-release preparation has been taken or when gastric emptying may be delayed.</p>\n<p><b>Method of administration:</b></p>\n<p>By nasogastric (NG) tube.</p>\n<p><b>Dose:</b></p>\n<p>50 gm single dose, or 50 gm 4 hourly multiple doses in severe poisoning. Contraindication:</p>\n<p>Toxins to which charcoal does not bind, such as -</p>\n<ul><li>Iron</li><li>Lithium</li><li>Acids</li><li>Alkalis</li><li>Ethanol</li><li>Ethylene glycol</li><li>Mercury</li><li>Methanol</li><li>Petroleum distillates</li></ul>",
+     "a": "<p>Activated charcoal:</p>\n<p>It is one of the procedures of gastrointestinal decontamination of poisons.</p><p><b>Mechanism of action:</b></p>\n<p>Activated charcoal adsorbs toxins in the bowel as a result of its large surface area. If given sufficiently early, it can prevent absorption of an important proportion of the ingested dose of toxin.</p>\n<p><b>Time of administration:</b></p>\n<p>Should be used within 1 hour of intake of poison.</p>\n<p>Longer interval may be reasonable when a delayed-release preparation has been taken or when gastric emptying may be delayed.</p>\n<p><b>Method of administration:</b></p>\n<p>By nasogastric (NG) tube.</p>\n<p><b>Dose:</b></p>\n<p>50 gm single dose, or 50 gm 4 hourly multiple doses in severe poisoning.</p><p><b>Contraindication:</b></p>\n<p>Toxins to which charcoal does not bind, such as -</p>\n<ul><li>Iron</li><li>Lithium</li><li>Acids</li><li>Alkalis</li><li>Ethanol</li><li>Ethylene glycol</li><li>Mercury</li><li>Methanol</li><li>Petroleum distillates</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -207,7 +207,7 @@
       "How will you diagnose organophosphorus poisoning?",
       "Enumerate the cholinergic features of acute organophosphorus compound poisoning."
      ],
-     "a": "<p>OPC poisoning:</p>\n<p>OPC poisoning causes –</p>\n<ul><li>An acute cholinergic phase, which may occasionally followed by</li><li>The intermediate syndrome or</li><li>OPC-induced delayed polyneuropathy (OPIDN).</li></ul>\n<p><b>Clinical features of acute cholinergic syndrome:</b></p>\n<p><b>Muscarinic effects:</b></p>\n<ul><li><b>Gastrointestinal:</b> Nausea, vomiting, abdominal cramps, diarrhoea, faecal incontinence.</li><li><b>Respiratory:</b> Bronchorrhoea (pulmonary oedema), bronchoconstriction.</li><li><b>Cardiovascular:</b> Bradycardia, hypotension.</li><li><b>Eyes:</b> Diplopia, miosis, blurring of vision, lacrimation.</li><li><b>Urinary:</b> Frequency, incontinence.</li><li><b>Mouth:</b> Salivation.</li><li><b>Skin:</b> Increased sweating.</li></ul>\n<p><b>Nicotinic effects:</b></p>\n<ul><li><b>Skeletal muscle:</b> Muscle twitching, fasciculation, cramps, weakness including respiratory muscles.</li><li><b>Sympathetic ganglion:</b> Pallor, tachycardia, hypertension.</li></ul>\n<p><b>CNS:</b></p>\n<ul><li>Giddiness.</li><li>Tension, anxiety.</li><li>Restlessness.</li><li>Difficulty in concentration, confusion.</li><li>Slurred speech.</li><li>Insomnia, headache.</li><li>Tremor.</li><li>Apathy, depression, drowsiness.</li><li>Nightmares.</li><li>Ataxia.</li><li>Generalized weakness.</li><li>Convulsion.</li><li>Coma.</li><li>Cheyne-Stokes respiration.</li><li>Depression of respiratory and circulatory centres.</li><li>Further exposure should be prevented.</li><li>Contaminated clothing and contact lenses should be removed.</li><li>The skin washed with soap and water, and the eyes irrigated.</li><li>The airway should be cleared of excessive secretions and high-flow oxygen administered.</li><li>Intravenous access should be obtained.</li><li>Gastric lavage or activated charcoal may be considered within 1 hour of ingestion.</li><li><b>Atropine:</b> Muscarinic antagonist.</li><li>2 mg IV.</li><li>Doubled every 5 – 10 minutes until clinical improvement occurs.</li><li>Signs of clinical improvementsecretions are controlled, skin is dry, blood pressure adequate, heart rate &gt;80.</li><li>Maintenance dose is 10 to 30% of the total atropinization dose hourly upto 48 to 72 hours.</li><li>The dose should be titrated based on clinical criteria.</li><li><b>Pralidoxime:</b> Specific antidote, which activates acetylcholinesterase.</li><li>2 gm IV over 4 minutes.</li><li>Repeated 4 – 6 times daily.</li><li>Ventilatory support.</li><li>Treatment of convulsions and fasciculations – by benzodiazepines (diazepam 10 – 20 mg, lorazepam 2 – 4 mg).</li></ul>",
+     "a": "<p>OPC poisoning:</p>\n<p>OPC poisoning causes –</p>\n<ul><li>An acute cholinergic phase, which may occasionally be followed by</li><li>The intermediate syndrome or</li><li>OPC-induced delayed polyneuropathy (OPIDN).</li></ul>\n<p><b>Clinical features of acute cholinergic syndrome:</b></p>\n<p><b>Muscarinic effects:</b></p>\n<ul><li><b>Gastrointestinal:</b> Nausea, vomiting, abdominal cramps, diarrhoea, faecal incontinence.</li><li><b>Respiratory:</b> Bronchorrhoea (pulmonary oedema), bronchoconstriction.</li><li><b>Cardiovascular:</b> Bradycardia, hypotension.</li><li><b>Eyes:</b> Diplopia, miosis, blurring of vision, lacrimation.</li><li><b>Urinary:</b> Frequency, incontinence.</li><li><b>Mouth:</b> Salivation.</li><li><b>Skin:</b> Increased sweating.</li></ul>\n<p><b>Nicotinic effects:</b></p>\n<ul><li><b>Skeletal muscle:</b> Muscle twitching, fasciculation, cramps, weakness including respiratory muscles.</li><li><b>Sympathetic ganglion:</b> Pallor, tachycardia, hypertension.</li></ul>\n<p><b>CNS:</b></p>\n<ul><li>Giddiness.</li><li>Tension, anxiety.</li><li>Restlessness.</li><li>Difficulty in concentration, confusion.</li><li>Slurred speech.</li><li>Insomnia, headache.</li><li>Tremor.</li><li>Apathy, depression, drowsiness.</li><li>Nightmares.</li><li>Ataxia.</li><li>Generalized weakness.</li><li>Convulsion.</li><li>Coma.</li><li>Cheyne-Stokes respiration.</li><li>Depression of respiratory and circulatory centres.</li></ul><p><b>Management:</b></p><ul><li>Further exposure should be prevented.</li><li>Contaminated clothing and contact lenses should be removed.</li><li>The skin washed with soap and water, and the eyes irrigated.</li><li>The airway should be cleared of excessive secretions and high-flow oxygen administered.</li><li>Intravenous access should be obtained.</li><li>Gastric lavage or activated charcoal may be considered within 1 hour of ingestion.</li><li><b>Atropine:</b> Muscarinic antagonist.<ul><li>2 mg IV.</li><li>Doubled every 5 – 10 minutes until clinical improvement occurs.</li><li>Signs of clinical improvement: secretions are controlled, skin is dry, blood pressure adequate, heart rate &gt;80.</li><li>Maintenance dose is 10 to 30% of the total atropinization dose hourly up to 48 to 72 hours.</li><li>The dose should be titrated based on clinical criteria.</li></ul></li><li><b>Pralidoxime:</b> Specific antidote, which reactivates acetylcholinesterase.<ul><li>2 gm IV over 4 minutes.</li><li>Repeated 4 – 6 times daily.</li></ul></li><li>Ventilatory support.</li><li>Treatment of convulsions and fasciculations – by benzodiazepines (diazepam 10 – 20 mg, lorazepam 2 – 4 mg).</li></ul>",
      "tags": [
       "DU",
       "22M",
@@ -236,7 +236,7 @@
      "q": [
       "What is acute cholinergic syndrome?"
      ],
-     "a": "<p>Acute cholinergic syndrome:</p>\n<p>This usually starts within a few minutes of exposure and nicotinic or muscarinic features may be present (mentioned above). Subsequently, generalised faccid paralysis may develop and affect respiratory and ocular muscles, resulting in respiratory failure. Ataxia, coma, convulsions, cardiac repolarisation abnormalities and torsades de pointes may occur.</p>",
+     "a": "<p>Acute cholinergic syndrome:</p>\n<p>This usually starts within a few minutes of exposure and nicotinic or muscarinic features may be present (mentioned above). Subsequently, generalised flaccid paralysis may develop and affect respiratory and ocular muscles, resulting in respiratory failure. Ataxia, coma, convulsions, cardiac repolarisation abnormalities and torsades de pointes may occur.</p>",
      "tags": [],
      "topics": []
     },
@@ -274,7 +274,7 @@
      "q": [
       "How would you know that treatment is not optimal in OPC poisoning?"
      ],
-     "a": "<p>If the treatment is not optimal in OPC poisoning, following features will be persisted –</p>\n<ul><li><b>Inadequate atropinization (muscarinic effects):</b><ul><li>Salivation.</li><li>Sweating.</li><li>Crepitations in lungs.</li></ul></li><li><b>Nicotinic manifestations:</b><ul><li>Muscle weakness.</li><li>Fasciculation.</li><li>Hyper-reflexia.</li></ul></li><li><b>Persistence of CNS manifestations:</b><ul><li>Restlessness.</li><li>Drowsiness.</li><li>Headache.</li><li>Tremor.</li><li>Confusion.</li><li>Coma.</li><li>Convulsion.</li><li>Central respiratory depression.</li></ul></li></ul>",
+     "a": "<p>If the treatment is not optimal in OPC poisoning, following features will persist –</p>\n<ul><li><b>Inadequate atropinization (muscarinic effects):</b><ul><li>Salivation.</li><li>Sweating.</li><li>Crepitations in lungs.</li></ul></li><li><b>Nicotinic manifestations:</b><ul><li>Muscle weakness.</li><li>Fasciculation.</li><li>Hyper-reflexia.</li></ul></li><li><b>Persistence of CNS manifestations:</b><ul><li>Restlessness.</li><li>Drowsiness.</li><li>Headache.</li><li>Tremor.</li><li>Confusion.</li><li>Coma.</li><li>Convulsion.</li><li>Central respiratory depression.</li></ul></li></ul>",
      "tags": [],
      "topics": [
       "P2-opc-organophosphorus-poisoning"
@@ -285,7 +285,7 @@
      "q": [
       "Write down the complications of OPC poisoning."
      ],
-     "a": "<p>Complications of OPC poisoning:</p>\n<ul><li>Arrhythmia</li><li>Rhabdomyolysis</li><li>Renal failure</li><li>Convulsion</li><li>Delayed complications such as, intermediate syndrome, opc induced delayed polyneuropathy.</li></ul>",
+     "a": "<p>Complications of OPC poisoning:</p>\n<ul><li>Arrhythmia</li><li>Rhabdomyolysis</li><li>Renal failure</li><li>Convulsion</li><li>Delayed complications such as intermediate syndrome, OPC induced delayed polyneuropathy.</li></ul>",
      "tags": [
       "DU",
       "22M",
@@ -301,7 +301,7 @@
       "What are the signs of atropinization?",
       "Write down the features of atropinization & atropine toxicity during treatment of a patient of organophosphorus poisoning."
      ],
-     "a": "<p>Signs of atropinization:</p>\n<ul><li>Mydriasis</li><li>Tachycardia</li><li>Flushing</li><li>Dry mouth and nose</li><li>Anhydrosis (absence of sweating)</li><li>Bronchodilation</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Signs of atropinization:</p>\n<ul><li>Mydriasis</li><li>Tachycardia</li><li>Flushing</li><li>Dry mouth and nose</li><li>Anhidrosis (absence of sweating)</li><li>Bronchodilation</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [
       "DU",
       "19N",
@@ -320,7 +320,7 @@
       "How would you manage the patient?",
       "Mention clinical points that you need to assess in this patient."
      ],
-     "a": "<p>Clinical signs: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a></p>\n<p><b>Clinical points:</b> <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a>features of atropinization.</p>",
+     "a": "<p>Clinical signs: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<p><b>Management:</b> <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a></p>\n<p><b>Clinical points:</b> <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a> features of atropinization.</p>",
      "tags": [
       "DU",
       "24M"
@@ -330,7 +330,7 @@
     {
      "id": "p2-c18-0027",
      "q": [
-      "A 17 year old girl was brought to emergency department with history of ingestion of OPC three hours back with a suicidal intension. She was treated with atropine and pralidoxime and was improved 48 hours of hospitalization.",
+      "A 17 year old girl was brought to emergency department with history of ingestion of OPC three hours back with a suicidal intention. She was treated with atropine and pralidoxime and improved after 48 hours of hospitalization.",
       "Mention cholinergic and nicotinic features of this poisoning.",
       "Enumerate signs of atropinization.",
       "Write toxicities of atropine poisoning."
@@ -350,7 +350,7 @@
       "What other physical findings you will search?",
       "Name one early and one late complication of the diagnosis."
      ],
-     "a": "<ul><li><b>Emergency management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Other physical findings:</b> <a data-see=\"p2-c18-0099\" href=\"#\">See the answer: A 25 years old farmer was brought to the emergency department from paddy land w…</a></li><li><b>One early and late complication:</b><ul><li><b>Early complication:</b> Flaccid paralysis.</li><li><b>Late complication:</b> Organophosphate-induced delayed polyneuropathy.</li></ul></li></ul>",
+     "a": "<ul><li><b>Emergency management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Other physical findings:</b> <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a></li><li><b>One early and late complication:</b><ul><li><b>Early complication:</b> Flaccid paralysis.</li><li><b>Late complication:</b> Organophosphate-induced delayed polyneuropathy.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -412,14 +412,14 @@
       "Outline the principle of management.",
       "Write down the complications of the poisoning."
      ],
-     "a": "<p>Possible diagnosis: Organophosphorus compound poisoning.</p>\n<p><b>Four other signs:</b></p>\n<ul><li>Bronchoconstriction</li><li>Bronchorrhoea</li><li>Sweating</li><li><b>Vomiting and diarrhea Principle of management:</b> <a data-see=\"p2-c18-0029\" href=\"#\">See the answer: A 25 year old lady presented at the emergency department with vomiting and pin…</a></li></ul>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Possible diagnosis: Organophosphorus compound poisoning.</p>\n<p><b>Four other signs:</b></p>\n<ul><li>Bronchoconstriction</li><li>Bronchorrhoea</li><li>Sweating</li><li>Vomiting and diarrhoea</li></ul><ul><li><b>Principle of management:</b> <a data-see=\"p2-c18-0029\" href=\"#\">See the answer: A 25 year old lady presented at the emergency department with vomiting and pin…</a></li></ul>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
     {
      "id": "p2-c18-0034",
      "q": [
-      "A 25 years old man admitted in emergency department with the history of poisoning 3 hours back. He is profusely sweating, restlessness and frothing from mouth. On examination his pulse is 50 beats/min, BP-100/60 mmHg and pupils are bilaterally constricted.",
+      "A 25 years old man admitted in emergency department with the history of poisoning 3 hours back. He is profusely sweating, restless and frothing from mouth. On examination his pulse is 50 beats/min, BP-100/60 mmHg and pupils are bilaterally constricted.",
       "What is your clinical diagnosis?",
       "How will you treat the patient?",
       "What complications may arise in this patient?"
@@ -432,10 +432,10 @@
     {
      "id": "p2-c18-0035",
      "q": [
-      "A 25 years old lady presented with agitation, restlessness, frothing and sweating after ingestion of unknown substance uses for agriculture 4 hours ago.",
+      "A 25 years old lady presented with agitation, restlessness, frothing and sweating after ingestion of unknown substance used for agriculture 4 hours ago.",
       "What quick assessment will you do for this patient? What is your diagnosis?",
       "How will you treat the patient?",
-      "What complication may arise if no treated?"
+      "What complication may arise if not treated?"
      ],
      "a": "",
      "tags": [],
@@ -451,7 +451,7 @@
       "Outline the principle of management.",
       "Write the complications of this poisoning."
      ],
-     "a": "<p>Probable diagnosis:</p>\n<p>OPC poisoning.</p>\n<p><b>Four other signs:</b></p>\n<ul><li>Sweating ➤ Lung auscultation – wheeze and ronchi ➤ Disorientation and confusion ➤ Hypotension</li></ul>\n<p><b>Principle of management:</b></p>\n<p>Please see above.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
+     "a": "<p>Probable diagnosis:</p>\n<p>OPC poisoning.</p>\n<p><b>Four other signs:</b></p>\n<ul><li>Sweating</li><li>Lung auscultation – wheeze and rhonchi</li><li>Disorientation and confusion</li><li>Hypotension</li></ul>\n<p><b>Principle of management:</b></p>\n<p>Please see above.</p>\n<p><b>Complications:</b></p>\n<p>Please see above.</p>",
      "tags": [],
      "topics": []
     },
@@ -460,10 +460,10 @@
      "q": [
       "A 28 year old lady presents with ingestion of insecticide four hours back. On examination her pupils are found pin pointed and there is smell of OPC from her body.",
       "What are the other clinical features she may develop?",
-      "Name the antidote and describe how will you tritate the dose during treatment.",
+      "Name the antidote and describe how will you titrate the dose during treatment.",
       "What are the points you will look at follow up during treatment?"
      ],
-     "a": "<p>Other clinical features: <a data-see=\"p2-c18-0027\" href=\"#\">See the answer: A 17 year old girl was brought to emergency department with history of ingestio…</a></p>\n<p><b>Antidote and dose tritation:</b> Atropine, <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a>dose tritationof atropine.</p>\n<p><b>Follow up during treatment:</b> Please see signs of atropinization.</p>",
+     "a": "<p>Other clinical features: <a data-see=\"p2-c18-0027\" href=\"#\">See the answer: A 17 year old girl was brought to emergency department with history of ingestio…</a></p>\n<p><b>Antidote and dose titration:</b> Atropine, <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a> dose titration of atropine.</p>\n<p><b>Follow up during treatment:</b> Please see signs of atropinization.</p>",
      "tags": [],
      "topics": []
     },
@@ -475,7 +475,7 @@
       "What immediate management you will give to the patient?",
       "What will be the complication of this patient?"
      ],
-     "a": "<p>Clinical diagnosis: OPC poisoning.</p>\n<p><b>Immediate management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>II FOR WRITTEN (SAQ, MCV, SBA) &amp; VIVA Complications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
+     "a": "<p>Clinical diagnosis: OPC poisoning.</p>\n<p><b>Immediate management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>\n<ul><li><b>Complications:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -486,7 +486,7 @@
       "Write what emergency measure will you take in this patient.",
       "Mention treatment and complication of this patient."
      ],
-     "a": "<p>Emmergency measure: <a data-see=\"p2-c18-0090\" href=\"#\">See the answer: A man of 40 years presented to you with rain drop pigmentation on his back and…</a>(treatment of OPC poisoning).</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c18-0037\" href=\"#\">See the answer: A 28 year old lady presents with ingestion of insecticide four hours back. On e…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c18-0036\" href=\"#\">See the answer: A 30 years man is admitted in medicine department with the history of poisoning…</a></p>",
+     "a": "<p>Emergency measure: <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a>(treatment of OPC poisoning).</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c18-0037\" href=\"#\">See the answer: A 28 year old lady presents with ingestion of insecticide four hours back. On e…</a></p>\n<p><b>Complications:</b> <a data-see=\"p2-c18-0036\" href=\"#\">See the answer: A 30 years man is admitted in medicine department with the history of poisoning…</a></p>",
      "tags": [],
      "topics": []
     },
@@ -568,7 +568,7 @@
       "How will you immediately manage the patient?",
       "What are the common motives behind self poisoning?"
      ],
-     "a": "<ul><li><b>Establish the diagnosis:</b> From history and clinical finding <a data-see=\"p2-c18-0072\" href=\"#\">See the answer: What is the typical ECG finding in tricyclic anti-depressant poisoning?</a></li><li><b>Immediate management:</b> <a data-see=\"p2-c18-0038\" href=\"#\">See the answer: A 23 years lady brought to emergency by the attendants with profuse sweating, r…</a></li><li><b>Common motives behind self poisoning:</b><ul><li>Gain relief from intolerable state of mind</li><li>Escape from intolerable situation</li><li>To make other people understand how desperate the person was feeling</li><li>To influence other</li><li>To seek help</li><li>To make other people feel sorry for them</li></ul></li></ul>",
+     "a": "<ul><li><b>Establish the diagnosis:</b> From history and clinical finding <a data-see=\"p2-c18-0018\" href=\"#\">See the answer: Write short note on: OPC poisoning.</a></li><li><b>Immediate management:</b> <a data-see=\"p2-c18-0038\" href=\"#\">See the answer: A 23 years lady brought to emergency by the attendants with profuse sweating, r…</a></li><li><b>Common motives behind self poisoning:</b><ul><li>Gain relief from intolerable state of mind</li><li>Escape from intolerable situation</li><li>To make other people understand how desperate the person was feeling</li><li>To influence others</li><li>To seek help</li><li>To make other people feel sorry for them</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -642,7 +642,7 @@
       "Write down clinical features and complications.",
       "How will you treat this patient?"
      ],
-     "a": "<ul><li><b>Possible poisoning:</b> OPC poisoning.</li><li><b>Clinical features and complications:</b> <a data-see=\"p2-c18-0051\" href=\"#\">See the answer: A 35 years old woman presented with OPC poisoning.</a></li><li><b>Treatment:</b> <a data-see=\"p2-c18-0039\" href=\"#\">See the answer: A 18 years girl brought to emergency department with history of insecticide poi…</a></li></ul>\n<p>Paraquat poisoning</p>",
+     "a": "<ul><li><b>Possible poisoning:</b> OPC poisoning.</li><li><b>Clinical features and complications:</b> <a data-see=\"p2-c18-0051\" href=\"#\">See the answer: A 35 years old woman presented with OPC poisoning.</a></li><li><b>Treatment:</b> <a data-see=\"p2-c18-0039\" href=\"#\">See the answer: A 18 years girl brought to emergency department with history of insecticide poi…</a></li></ul>\n",
      "tags": [],
      "topics": []
     },
@@ -661,7 +661,7 @@
       "How will you manage a case of benzodiazepine poisoning?",
       "Write down the management of a case of sedative poisoning."
      ],
-     "a": "<p>Management of benzodiazepine poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>CNS:</b> Confusion, hallucinations, slurred speech, sedation, coma.</li><li><b>Muscle:</b> Ataxia, reduced muscle tone.</li><li><b>Respiratory:</b> Respiratory depression – reduced respiratory rate and ventilation.</li><li><b>CVS:</b> Hypotension.</li><li><b>Temperature:</b> Hypothermia.</li><li><b>Eyes:</b> Diplopia, strabismus, nystagmus, normal pupil size.</li><li><b>Skin:</b> Blisters, pressure sores.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Activated charcoal within 1 hour.</li><li>Gastric lavage with saline or tap water is effective if performed with 4 – 6 hour of ingestion.</li><li>Monitoring of consciousness level and oxygen saturation for at least 6 hours.</li><li><b>Flumazenil:</b> Specific benzodiazepine antagonist. Dose: Adult – 0.1 to 0.2 mg IV in every 1 minute to a total dose of 1 mg; children – 0.002 to 0.02 mg/kg IV in every 1 minute.</li></ul>",
+     "a": "<p>Management of benzodiazepine poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>CNS:</b> Confusion, hallucinations, slurred speech, sedation, coma.</li><li><b>Muscle:</b> Ataxia, reduced muscle tone.</li><li><b>Respiratory:</b> Respiratory depression – reduced respiratory rate and ventilation.</li><li><b>CVS:</b> Hypotension.</li><li><b>Temperature:</b> Hypothermia.</li><li><b>Eyes:</b> Diplopia, strabismus, nystagmus, normal pupil size.</li><li><b>Skin:</b> Blisters, pressure sores.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Activated charcoal within 1 hour.</li><li>Gastric lavage with saline or tap water is effective if performed within 4 – 6 hour of ingestion.</li><li>Monitoring of consciousness level and oxygen saturation for at least 6 hours.</li><li><b>Flumazenil:</b> Specific benzodiazepine antagonist. Dose: Adult – 0.1 to 0.2 mg IV in every 1 minute to a total dose of 1 mg; children – 0.002 to 0.02 mg/kg IV in every 1 minute.</li></ul>",
      "tags": [
       "DU",
       "12J",
@@ -687,17 +687,17 @@
       "How will you assess and monitor the patient?",
       "How will you manage this patient?"
      ],
-     "a": "<ul><li><b>Possible poisoning:</b> OPC poisoning.</li><li><b>Clinical features and complications:</b> <a data-see=\"p2-c18-0052\" href=\"#\">See the answer: A 18 years girl brought to emergency department with H/O poisoning about 1 hour…</a></li><li><b>Treatment:</b> <a data-see=\"p2-c18-0039\" href=\"#\">See the answer: A 18 years girl brought to emergency department with history of insecticide poi…</a></li></ul>\n<p>Paraquat poisoning</p>",
+     "a": "<p>Management of benzodiazepine poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>CNS:</b> Confusion, hallucinations, slurred speech, sedation, coma.</li><li><b>Muscle:</b> Ataxia, reduced muscle tone.</li><li><b>Respiratory:</b> Respiratory depression – reduced respiratory rate and ventilation.</li><li><b>CVS:</b> Hypotension.</li><li><b>Temperature:</b> Hypothermia.</li><li><b>Eyes:</b> Diplopia, strabismus, nystagmus, normal pupil size.</li><li><b>Skin:</b> Blisters, pressure sores.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Activated charcoal within 1 hour.</li><li>Gastric lavage with saline or tap water is effective if performed within 4 – 6 hour of ingestion.</li><li>Monitoring of consciousness level and oxygen saturation for at least 6 hours.</li><li><b>Flumazenil:</b> Specific benzodiazepine antagonist. Dose: Adult – 0.1 to 0.2 mg IV in every 1 minute to a total dose of 1 mg; children – 0.002 to 0.02 mg/kg IV in every 1 minute.</li></ul>",
      "tags": [],
      "topics": [],
-     "see": "p2-c18-0052"
+     "see": "p2-c18-0054"
     },
     {
      "id": "p2-c18-0057",
      "q": [
       "A young man of 25 years old taking heroin for long time. He had stopped taking the drug for last 6 hours and developed restlessness. What others symptoms you would expect to find?"
      ],
-     "a": "<p>Features of heroin withdrawal symptoms:</p>\n<ul><li>Intense craving &gt; Rhinorrhoea &gt; Lacrimation &gt; Yawning &gt; Perspiration &gt; Shivering &gt; Piloerection &gt; Vomiting &gt; Diarrhea &gt; Abdominal cramp</li></ul>",
+     "a": "<p>Features of heroin withdrawal symptoms:</p>\n<ul><li>Intense craving</li><li>Rhinorrhoea</li><li>Lacrimation</li><li>Yawning</li><li>Perspiration</li><li>Shivering</li><li>Piloerection</li><li>Vomiting</li><li>Diarrhea</li><li>Abdominal cramp</li></ul>",
      "tags": [],
      "topics": [
       "P2-others-osteoporosis"
@@ -720,7 +720,7 @@
      "id": "p2-c18-0059",
      "q": [
       "A 20 years old woman is admitted to the medical ward following overdose of diazepam.",
-      "How will you assessed the suicidal risk?",
+      "How will you assess the suicidal risk?",
       "What is your action plan?"
      ],
      "a": "<p>Risk factor for suicide:</p>\n<ul><li>Psychiatric illness (depressive disorder, schizophrenia)</li><li>Older age</li><li>Male sex</li><li>Living alone</li><li>Unemployment</li><li>Recently bereaved, divorce, or separated</li><li>Chronic physical ill health</li><li>Drug or alcohol misuse</li><li>Suicide note written</li><li>History of previous attempt</li></ul>\n\n<p><b>Action plan:</b> <a data-see=\"p2-c18-0031\" href=\"#\">See the answer: A 21 year old man is admitted in medical ward with OPC poisoning.</a></p>",
@@ -737,7 +737,7 @@
      "q": [
       "Write short note on: Harpic poisoning."
      ],
-     "a": "<p>Harpic poisoning: Harpic is the brand name of a toilet bowl cleaner.</p>\n<p><b>Nature of poisoning:</b> Mainly suicidal in woman. May be accidental.</p>\n<p><b>Clinical effects:</b></p>\n<p>It is dangerous to ingest harpic. This can be poisonous and cause severe internal irritation such as chemical burns of the sensitive mucosal surfaces of the throat and esophagus.</p>\n<p><b>Management:</b></p>\n<ul><li>There is no specific management. Management is supportive.</li><li>Induced emesis and stomach wash are contraindicated.</li><li>Respiratory support.</li><li>Intravenous fluid for maintaining nutrition and electrolyte balance.</li><li>Surgical treatment may be considered if the patient has grade-II or grade-III oesophageal injury or perforation.</li><li>Analgesic to reduce pain.</li><li>Management of complication, if any.</li></ul>",
+     "a": "<p>Harpic poisoning: Harpic is the brand name of a toilet bowl cleaner.</p>\n<p><b>Nature of poisoning:</b> Mainly suicidal in women. May be accidental.</p>\n<p><b>Clinical effects:</b></p>\n<p>It is dangerous to ingest harpic. This can be poisonous and cause severe internal irritation such as chemical burns of the sensitive mucosal surfaces of the throat and esophagus.</p>\n<p><b>Management:</b></p>\n<ul><li>There is no specific management. Management is supportive.</li><li>Induced emesis and stomach wash are contraindicated.</li><li>Respiratory support.</li><li>Intravenous fluid for maintaining nutrition and electrolyte balance.</li><li>Surgical treatment may be considered if the patient has grade-II or grade-III oesophageal injury or perforation.</li><li>Analgesic to reduce pain.</li><li>Management of complication, if any.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -751,7 +751,7 @@
      "q": [
       "Write short note on: Opioid poisoning."
      ],
-     "a": "<p>Management of opioid poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Respiratory:</b> Respiratory depression – reduced respiratory rate and ventilation, non cardiogenic pulmonary oedema.</li><li><b>CVS:</b> Hypotension, relative bradycardia.</li><li><b>CNS:</b> Confusion, hallucinations, slurred speech, sedation, coma.</li><li><b>Muscle:</b> Ataxia, reduced muscle tone.</li><li><b>Temperature:</b> Hypothermia.</li><li><b>Eyes:</b> Miosis.</li><li><b>Abdomen:</b> Ileus.</li><li><b>Skin:</b> Needle tracks.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>The airway should be cleared.</li><li>If necessary, respiratory support and oxygen should be given.</li><li>Monitoring of oxygen saturation and measurement of arterial blood gas should be performed.</li><li><b>Naloxone:</b> Specific opioid antagonist, 0.4 – 2 mg i.v., repeated if necessary.</li><li>Patient should be monitored for at least 4 hours after the last naloxone dose.</li><li>Non cardiogenic pulmonary oedema doesn't respond to diuretic therapy and continuous positive airway pressure (CPAP) or positive end expiratory pressure (PEEP), ventilator support may required..</li><li>Treatment of complications.</li></ul>\n\n<ul><li>II FOR WRITTEN &amp; VIVA</li></ul>",
+     "a": "<p>Management of opioid poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Respiratory:</b> Respiratory depression – reduced respiratory rate and ventilation, non cardiogenic pulmonary oedema.</li><li><b>CVS:</b> Hypotension, relative bradycardia.</li><li><b>CNS:</b> Confusion, hallucinations, slurred speech, sedation, coma.</li><li><b>Muscle:</b> Ataxia, reduced muscle tone.</li><li><b>Temperature:</b> Hypothermia.</li><li><b>Eyes:</b> Miosis.</li><li><b>Abdomen:</b> Ileus.</li><li><b>Skin:</b> Needle tracks.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>The airway should be cleared.</li><li>If necessary, respiratory support and oxygen should be given.</li><li>Monitoring of oxygen saturation and measurement of arterial blood gas should be performed.</li><li><b>Naloxone:</b> Specific opioid antagonist, 0.4 – 2 mg i.v., repeated if necessary.</li><li>Patient should be monitored for at least 4 hours after the last naloxone dose.</li><li>Non cardiogenic pulmonary oedema doesn't respond to diuretic therapy; continuous positive airway pressure (CPAP) or positive end expiratory pressure (PEEP) ventilator support may be required.</li><li>Treatment of complications.</li></ul>\n\n",
      "tags": [],
      "topics": []
     }
@@ -765,7 +765,7 @@
      "q": [
       "Write short note on: Paracetamol poisoning.",
       "How will you manage a case of paracetamol poisoning?",
-      "Give & outline the effects & management of paracetamol overdose.",
+      "Give an outline of the effects & management of paracetamol overdose.",
       "Write down the antidote of paracetamol & methanol poisoning."
      ],
      "a": "<p>Paracetamol poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Phase-I (0 – 24 hours):</b><ul><li>May be asymptomatic.</li><li>Nausea, vomiting, abdominal pain.</li><li>Metabolic acidosis (if ingestion of &gt; 15 gm in adult or &gt; 10 gm in children).</li><li>Bradycardia or cardiac arrhythmia.</li></ul></li><li><b>Phase-II (24 – 72 hours):</b><ul><li>Hepatotoxicity.</li><li>Right upper quadrant abdominal pain.</li><li>Elevated liver enzymes.</li></ul></li><li><b>Phase-III (72 – 96 hours):</b><ul><li>Hepatic necrosis continues.</li><li>Bleeding manifestations.</li><li>Portal hypertension.</li><li>Hepatic encephalopathy.</li><li>Thrombocytopenia.</li><li>Hypoglycaemia.</li><li>DIC.</li><li>Hypokalaemia.</li><li>Pancreatitis.</li><li>Myocarditis.</li><li>Oliguric renal failure (due to renal tubular necrosis).</li><li>Coma and death (due to hepatic failure).</li></ul></li><li><b>Phase-IV (96 hours to 2 weeks):</b><ul><li>Hepatic failure and death.</li><li>There may be complete resolution of hepatic damage or recovery.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Liver function tests, including prothrombin time.</li><li>Full blood count.</li><li>Urine analysis.</li><li>Renal function tests.</li><li>Blood glucose.</li><li>Serum electrolytes.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Gastric lavage in adults.</li><li>Emesis in children.</li><li>Activated charcoal 50 – 100 gm in 200 ml of water.</li><li>N-Acetylcysteine (NAC) – 150 mg/kg IV in 200 ml of 5% dextrose over 15 minutes, followed by 50 mg/kg IV in 500 ml dextrose over 4 hours, followed by 100 mg/kg IV in 1000 ml 5% dextrose over 16 hours.</li><li>If intravenous NAC is not available – Give 140 mg/kg of oral NAC as a loading dose, followed 4 hours later with 70 mg/kg given every 4 hours for an additional 17 doses.</li><li>If NAC is not available – Give methionine 2.5 gm orally, followed by 3 doses of 2.5 gm, 4 hourly.</li><li>Treatment of complications – Such as fulminant hepatic failure, metabolic acidosis <i>etc.</i></li><li>Maintenance of fluid and electrolyte balance.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
@@ -788,7 +788,7 @@
       "What complication may arise in this patient?",
       "What investigation will you suggest to see the complications in subsequent days?"
      ],
-     "a": "<p>Specific measures: N-Acetylcysteine (NAC) – 150 mg/kg IV.</p>\n<p><b>Complications:</b> <a data-see=\"p2-c18-0052\" href=\"#\">See the answer: A 18 years girl brought to emergency department with H/O poisoning about 1 hour…</a></p>\n<p><b>Investigations:</b></p>\n<ul><li>Hepatic function test</li><li>Prothrombin time</li></ul>",
+     "a": "<p>Specific measures: N-Acetylcysteine (NAC) – 150 mg/kg IV.</p>\n<p><b>Complications:</b> <a data-see=\"p2-c18-0069\" href=\"#\">See the answer: A 23 years old female student is admitted in medicine ward with ingest…</a></p>\n<p><b>Investigations:</b></p>\n<ul><li>Hepatic function test</li><li>Prothrombin time</li></ul>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -802,7 +802,7 @@
       "Which investigations will you do to assess the patient?",
       "Write the treatment plan."
      ],
-     "a": "<p>Stage of paracetamol poisoning: <a data-see=\"p2-c18-0062\" href=\"#\">See the answer: Write short note on: Paracetamol poisoning.</a></p>\n<p><b>Investigations:</b> <a data-see=\"p2-c18-0069\" href=\"#\">See the answer: A 23 years old female student is admitted in medicine ward with ingestion of 50…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c18-0039\" href=\"#\">See the answer: A 18 years girl brought to emergency department with history of insecticide poi…</a></p>",
+     "a": "<p>Stage of paracetamol poisoning: <a data-see=\"p2-c18-0062\" href=\"#\">See the answer: Write short note on: Paracetamol poisoning.</a></p>\n<p><b>Investigations:</b> <a data-see=\"p2-c18-0069\" href=\"#\">See the answer: A 23 years old female student is admitted in medicine ward with ingestion of 50…</a></p>\n<p><b>Treatment:</b> <a data-see=\"p2-c18-0062\" href=\"#\">See the answer: Write short note on: Paracetamol poisoning.</a></p>",
      "tags": [],
      "topics": [
       "P2-depression",
@@ -816,7 +816,7 @@
       "What are the clinical features you look for?",
       "How will you manage such a case?"
      ],
-     "a": "<ul><li><b>Clinical features:</b> <a data-see=\"p2-c18-0052\" href=\"#\">See the answer: A 18 years girl brought to emergency department with H/O poisoning about 1 hour…</a></li><li><b>Management:</b> <a data-see=\"p2-c18-0062\" href=\"#\">See the answer: Write short note on: Paracetamol poisoning.</a></li></ul>",
+     "a": "<ul><li><b>Clinical features:</b> <a data-see=\"p2-c18-0062\" href=\"#\">See the answer: Write short note on: Paracetamol poisoning.</a></li><li><b>Management:</b> <a data-see=\"p2-c18-0062\" href=\"#\">See the answer: Write short note on: Paracetamol poisoning.</a></li></ul>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -885,7 +885,7 @@
       "Write short note on: Tricyclic antidepressant (TCA) poisoning / amitriptyline poisoning.",
       "Outline the management plan of tricyclic anti-depressant poisoning."
      ],
-     "a": "<p>TCA poisoning / amitriptyline poisoning:</p>\n<p><b>Clinical features:</b></p>\n<p>Clinical features develop from sodium channel-blocking, anticholinergic and α-adrenoceptor blocking effects. Anticholinergic effects are common.</p>\n<ul><li><b>Anticholinergic effects:</b><ul><li><b>Cardiovascular:</b> Tachycardia, hypertension.</li><li><b>CNS:</b> Confusion, hallucinations, sedation.</li><li><b>Muscle:</b> Myoclonus.</li><li><b>Temperature:</b> Raised.</li><li><b>Eyes:</b> Diplopia, mydriasis.</li><li><b>Abdomen:</b> Ileus, palpable bladder.</li><li><b>Mouth:</b> Dry.</li><li><b>Skin:</b> Flushing, hot, dry.</li></ul></li><li><b>Life-threatening complications:</b><ul><li>Convulsions.</li><li>Coma.</li><li>Arrhythmias (ventricular tachycardia, ventricular fibrillation, and less commonly heart block).</li><li>Hypotension.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>A 12 ECG.</li><li>Arterial blood gases should be measured in patients with suspected severe poisoning:</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Activated charcoal, if patient presents early.</li><li>Cardiac monitoring for at least 6 hours.</li><li>Treatment of acidosis by IV sodium bicarbonate, 50 ml of 8.4% solution, and repeated if necessary.</li><li>Correction of hypoxia and electrolyte abnormalities.</li><li>Anti-arrhythmic drugs should only be given on specialist advice.</li><li>Prolonged convulsions should be treated with IV benzodiazepines.</li></ul>",
+     "a": "<p>TCA poisoning / amitriptyline poisoning:</p>\n<p><b>Clinical features:</b></p>\n<p>Clinical features develop from sodium channel-blocking, anticholinergic and α-adrenoceptor blocking effects. Anticholinergic effects are common.</p>\n<ul><li><b>Anticholinergic effects:</b><ul><li><b>Cardiovascular:</b> Tachycardia, hypertension.</li><li><b>CNS:</b> Confusion, hallucinations, sedation.</li><li><b>Muscle:</b> Myoclonus.</li><li><b>Temperature:</b> Raised.</li><li><b>Eyes:</b> Diplopia, mydriasis.</li><li><b>Abdomen:</b> Ileus, palpable bladder.</li><li><b>Mouth:</b> Dry.</li><li><b>Skin:</b> Flushing, hot, dry.</li></ul></li><li><b>Life-threatening complications:</b><ul><li>Convulsions.</li><li>Coma.</li><li>Arrhythmias (ventricular tachycardia, ventricular fibrillation, and less commonly heart block).</li><li>Hypotension.</li></ul></li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>A 12-lead ECG.</li><li>Arterial blood gases should be measured in patients with suspected severe poisoning.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Activated charcoal, if patient presents early.</li><li>Cardiac monitoring for at least 6 hours.</li><li>Treatment of acidosis by IV sodium bicarbonate, 50 ml of 8.4% solution, and repeated if necessary.</li><li>Correction of hypoxia and electrolyte abnormalities.</li><li>Anti-arrhythmic drugs should only be given on specialist advice.</li><li>Prolonged convulsions should be treated with IV benzodiazepines.</li></ul>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -907,7 +907,7 @@
      "q": [
       "What is the typical ECG finding in tricyclic anti-depressant poisoning?"
      ],
-     "a": "<p>Typical ECG findings in TCA poisoning:</p>\n<ul><li>Ventricular tachycardia</li><li>Ventricular fibrillation</li><li>Less commonly heart block</li></ul>\n<p><b>Figure:</b> ECG in severe tricyclic antidepressant poisoning.</p>\n<p>This rhythm strip shows a broad QRS complex due to impaired conduction.</p>\n\n<ul><li>Hydrocarbon / kerosene poisoning</li></ul>",
+     "a": "<p>Typical ECG findings in TCA poisoning:</p>\n<ul><li>Ventricular tachycardia</li><li>Ventricular fibrillation</li><li>Less commonly heart block</li></ul>\n<p><b>Figure:</b> ECG in severe tricyclic antidepressant poisoning.</p>\n<p>This rhythm strip shows a broad QRS complex due to impaired conduction.</p>\n\n",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -919,7 +919,7 @@
       "Write short note on: Kerosene poisoning.",
       "How will you manage a case of kerosene poisoning?"
      ],
-     "a": "<p>Kerosene poisoning:</p>\n<p><b>Mode of poisoning:</b></p>\n<ul><li>More common accidental ingestion.</li></ul>\n<p><b>Fatal dose:</b> 30 ml.</p>\n<p><b>Fatal period:</b> 24 hours (usually).</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Asymptomatic when ingested in small amount.</li><li>Burning sensation in the mouth and pharynx.</li><li>Nausea, vomiting, abdominal pain and diarrhea by increasing peristalsis.</li><li>Kerosene odour in the breath and vomitus.</li><li>Fever.</li><li><b>Respiratory symptoms:</b> Cyanosis, tachypnoea, nasal flaring as well as supraclavicular, intercostal retraction and chest-indrawing. Features of bronchospasm, consolidation, crackles may be present.</li><li>Hypoxemia may be present and be assessed by pulse oximetry.</li><li>Encephalopathy may range from lethargy to convulsion and coma.</li><li>Rare cases may develop myocarditis.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>X-ray chest:</b> Radiological evidence of pneumonitis, consolidation and/or pleural effusion.</li><li><b>Pulse oximetry:</b> O₂ saturation.</li><li><b>Total count of WBC:</b> Leukocytosis.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>All patients should be hospitalized for at least 24 hours irrespective of severity.</li><li><b>Asymptomatic cases:</b> Admit for observation and discharge after 24 hours if no symptom develops.</li><li><b>Symptomatic cases:</b><ul><li>Emesis and gastric lavage (or stomach wash) are contraindicated for fear of aspiration.</li><li>Evaluation and maintenance of the ventilatory status.</li><li>Oxygen administration to all patients with respiratory symptoms.</li><li>Some patients (Respiratory failure) may require intubation and ventilatory support.</li><li>If the skin has been exposed to kerosene, remove all contaminated clothing and wash the skin with copious amounts of water.</li><li>The routine use of antibiotics is not recommended.</li><li><b>Other supportive treatment:</b> Nutritional support.</li></ul></li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Kerosene poisoning:</p>\n<p><b>Mode of poisoning:</b></p>\n<ul><li>More commonly accidental ingestion.</li></ul>\n<p><b>Fatal dose:</b> 30 ml.</p>\n<p><b>Fatal period:</b> 24 hours (usually).</p>\n<p><b>Clinical features:</b></p>\n<ul><li>Asymptomatic when ingested in small amount.</li><li>Burning sensation in the mouth and pharynx.</li><li>Nausea, vomiting, abdominal pain and diarrhea by increasing peristalsis.</li><li>Kerosene odour in the breath and vomitus.</li><li>Fever.</li><li><b>Respiratory symptoms:</b> Cyanosis, tachypnoea, nasal flaring as well as supraclavicular, intercostal retraction and chest-indrawing. Features of bronchospasm, consolidation, crackles may be present.</li><li>Hypoxemia may be present and be assessed by pulse oximetry.</li><li>Encephalopathy may range from lethargy to convulsion and coma.</li><li>Rare cases may develop myocarditis.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li><b>X-ray chest:</b> Radiological evidence of pneumonitis, consolidation and/or pleural effusion.</li><li><b>Pulse oximetry:</b> O₂ saturation.</li><li><b>Total count of WBC:</b> Leukocytosis.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>All patients should be hospitalized for at least 24 hours irrespective of severity.</li><li><b>Asymptomatic cases:</b> Admit for observation and discharge after 24 hours if no symptom develops.</li><li><b>Symptomatic cases:</b><ul><li>Emesis and gastric lavage (or stomach wash) are contraindicated for fear of aspiration.</li><li>Evaluation and maintenance of the ventilatory status.</li><li>Oxygen administration to all patients with respiratory symptoms.</li><li>Some patients (Respiratory failure) may require intubation and ventilatory support.</li><li>If the skin has been exposed to kerosene, remove all contaminated clothing and wash the skin with copious amounts of water.</li><li>The routine use of antibiotics is not recommended.</li><li><b>Other supportive treatment:</b> Nutritional support.</li></ul></li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [
       "DU",
       "17Ju",
@@ -936,7 +936,7 @@
      "q": [
       "Write down the complications of kerosene poisoning?"
      ],
-     "a": "<p><b>Complications of kerosene poisoning:</b></p>\n<ul><li>Chemical pneumonitis.</li><li>Atelectasis.</li><li>Pulmonary edema.</li><li>Respiratory acidosis.</li><li>CNS depression.</li></ul>\n<p><i>Ref: M R Khan / 3rd / 600</i></p>\n\n<p>Causes of death from kerosene poisoning:</p>\n<ul><li>The usual cause of death is respiratory failure.</li><li>Rarely by ventricular arrhythmia.</li></ul>\n<p><i>Ref: National guideline of poisoning] Datura poisoning (Atropine poisoning) They are of two common families:</i></p>\n<ul><li>Daturafastuosa - Datura alba, Daturanigra.</li><li>Dhaturastramonium.</li></ul>\n<p><b>Seeds of datura:</b></p>\n<p>The seeds of datura are kidney shaped, yellowish brown in colour&amp; having bitter taste but odorless, having similarity with capsicum seeds. Each fruit contain about 500 seeds. Alkaloids of datura and their medicinal use:</p>\n<p>All parts of the plant are poisonous but fruits and seeds are more toxic. The active toxic alkaloids include -</p>\n<ul><li>Hyoscine</li><li>Hyoscyamine and</li><li>Traces of atropine.</li></ul>\n<p>All of the alkaloids in therapeutic dose produce relaxation of smooth muscle and atropine produces mydriasis.</p>\n<p><b>Actions:</b></p>\n<p>The alkaloids block the acetylcholine by competitive antagonism and thus produce parasympatholytic or sympathomimetic actions.</p>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p><b>Complications of kerosene poisoning:</b></p>\n<ul><li>Chemical pneumonitis.</li><li>Atelectasis.</li><li>Pulmonary edema.</li><li>Respiratory acidosis.</li><li>CNS depression.</li></ul>\n<p><i>Ref: M R Khan / 3rd / 600</i></p>\n\n<p>Causes of death from kerosene poisoning:</p>\n<ul><li>The usual cause of death is respiratory failure.</li><li>Rarely by ventricular arrhythmia.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p><p><b>Datura poisoning (Atropine poisoning)</b></p><p>They are of two common families:</p>\n<ul><li>Datura fastuosa - Datura alba, Datura nigra.</li><li>Datura stramonium.</li></ul>\n<p><b>Seeds of datura:</b></p>\n<p>The seeds of datura are kidney shaped, yellowish brown in colour &amp; having bitter taste but odorless, having similarity with capsicum seeds. Each fruit contains about 500 seeds.</p><p><b>Alkaloids of datura and their medicinal use:</b></p>\n<p>All parts of the plant are poisonous but fruits and seeds are more toxic. The active toxic alkaloids include -</p>\n<ul><li>Hyoscine</li><li>Hyoscyamine and</li><li>Traces of atropine.</li></ul>\n<p>All of the alkaloids in therapeutic dose produce relaxation of smooth muscle and atropine produces mydriasis.</p>\n<p><b>Actions:</b></p>\n<p>The alkaloids block the acetylcholine by competitive antagonism and thus produce parasympatholytic or sympathomimetic actions.</p>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning",
@@ -949,7 +949,7 @@
       "Write short note on: Datura poisoning.",
       "Write down the clinical features and management of datura poisoning."
      ],
-     "a": "<p>Management of datura poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Local contact:</b> Produces allergic skin rash with itching &amp; dermatitis.</li><li><b>When taken orally:</b> Symptoms usually appear within half an hour.<ul><li>Bitter taste.</li><li>Dryness of the mouth.</li><li>Difficulty in deglutition (dysphagia) &amp; talking.</li><li>Vomiting due to gastric irritation.</li><li>Burning pain in the stomach and throat.</li><li>Voice becomes hoarse.</li><li>Giddiness.</li><li>Staggering gait.</li><li>Incoordination of muscles like a drunk, sometimes muscular spasm.</li><li>Peculiar flushed appearance of the face.</li><li>Dry hot skin with rise of temperature up to 108°F.</li><li>Photo hot with confused state with rise of laborious respiration.</li><li>Congested red conjunctiva.</li><li>Marked dilated pupils.</li><li>Loss of accommodation for near objects.</li><li>Drowsiness.</li><li>Scarlet rash or exfoliation of skin.</li><li>Pulse is full and bounding but in later stage it becomes weak, irregular and intermittent.</li><li>Delirium of peculiar character.</li><li>In fatal cases stage of excitement soon subside and followed by stupor, convulsion and sinks into deep sleep or coma within 1/2 - 1 1/2 hours.</li><li>Death occurs due to sudden respiratory failure within 24 hours.</li></ul></li></ul>\n<p><b>Note:</b></p>\n<p>For easy memorize- 10 \"D\" may be the symptoms of Datura poisoning:</p>\n<ul><li>Dryness of the mouth.</li><li>Dysphagia.</li><li>Dry hot skin.</li><li>Dysarthria.</li><li>Diplopia.</li><li>Drunken gait.</li><li>Dreadful hallucination.</li><li>Dilated pupil.</li><li>Delirium and</li><li>Drowsiness.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Stomach wash:</b> With plain water if patient presented within one hour of intoxication. ✓ If stomach is full, no forceful emesis should be tried.</li><li>Respiratory distress should be checked by repeated cleaning of the air way passage and managed as per the general management section.</li><li><b>Specific antidote:</b></li><li>Physostigmine 0.5 mg to 1 mg S/C to antagonize atropine in a single dose.</li><li>Prostigmine is more effective and less toxic than physostigmine in same dose.</li><li>Pilocarpine 5 mg S/C. though useful does not counteract the action of datura on brain, can be repeated 2 hourly at early stage of poisoning.</li><li>Delirium can be treated with short-acting barbiturate.</li><li>To control marked excitement chloral hydrate or paraldehyde in moderate dose may be given.</li><li><b>For hyper-pyrexia:</b> Cold sponging to be done and antipyrexic drugs like paracetamol can be given through rectal or oral route.</li><li>Repeated purgation is not recommended.</li><li>Forced diuresis is not encouraged.</li><li>Light diet, mainly liquid or semiliquid should be given if the condition is mild. ✓ Catheterization done for urinary retention.</li><li>Other symptomatic treatments.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Management of datura poisoning:</p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Local contact:</b> Produces allergic skin rash with itching &amp; dermatitis.</li><li><b>When taken orally:</b> Symptoms usually appear within half an hour.<ul><li>Bitter taste.</li><li>Dryness of the mouth.</li><li>Difficulty in deglutition (dysphagia) &amp; talking.</li><li>Vomiting due to gastric irritation.</li><li>Burning pain in the stomach and throat.</li><li>Voice becomes hoarse.</li><li>Giddiness.</li><li>Staggering gait.</li><li>Incoordination of muscles like a drunk, sometimes muscular spasm.</li><li>Peculiar flushed appearance of the face.</li><li>Dry hot skin with rise of temperature up to 108°F.</li><li>Photo hot with confused state with rise of laborious respiration.</li><li>Congested red conjunctiva.</li><li>Marked dilated pupils.</li><li>Loss of accommodation for near objects.</li><li>Drowsiness.</li><li>Scarlet rash or exfoliation of skin.</li><li>Pulse is full and bounding but in later stage it becomes weak, irregular and intermittent.</li><li>Delirium of peculiar character.</li><li>In fatal cases stage of excitement soon subsides and is followed by stupor, convulsion and sinks into deep sleep or coma within 1/2 - 1 1/2 hours.</li><li>Death occurs due to sudden respiratory failure within 24 hours.</li></ul></li></ul>\n<p><b>Note:</b></p>\n<p>For easy memorize- 10 \"D\" may be the symptoms of Datura poisoning:</p>\n<ul><li>Dryness of the mouth.</li><li>Dysphagia.</li><li>Dry hot skin.</li><li>Dysarthria.</li><li>Diplopia.</li><li>Drunken gait.</li><li>Dreadful hallucination.</li><li>Dilated pupil.</li><li>Delirium and</li><li>Drowsiness.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>Stomach wash:</b> With plain water if patient presented within one hour of intoxication.</li><li>If stomach is full, no forceful emesis should be tried.</li><li>Respiratory distress should be checked by repeated cleaning of the air way passage and managed as per the general management section.</li><li><b>Specific antidote:</b><ul><li>Physostigmine 0.5 mg to 1 mg S/C to antagonize atropine in a single dose.</li><li>Prostigmine is more effective and less toxic than physostigmine in same dose.</li><li>Pilocarpine 5 mg S/C, though useful does not counteract the action of datura on brain, can be repeated 2 hourly at early stage of poisoning.</li></ul></li><li>Delirium can be treated with short-acting barbiturate.</li><li>To control marked excitement chloral hydrate or paraldehyde in moderate dose may be given.</li><li><b>For hyper-pyrexia:</b> Cold sponging to be done and antipyretic drugs like paracetamol can be given through rectal or oral route.</li><li>Repeated purgation is not recommended.</li><li>Forced diuresis is not encouraged.</li><li>Light diet, mainly liquid or semiliquid should be given if the condition is mild.</li><li>Catheterization done for urinary retention.</li><li>Other symptomatic treatments.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -960,7 +960,7 @@
      "q": [
       "What are the medicolegal importances of datura poisoning?"
      ],
-     "a": "<p>Medicolegal importance of datura poisoning:</p>\n<ul><li>In most of the cases, crushed datura seeds are used by the road snatchers to stupefy the travelers to facilitate robbery, snatching and theft. These are mixed with sweet drinks, confectionaries, halmuries, steamer &amp; launch ghat, bus-stands &amp; terminals, mela and other places of public gathering.</li><li>By using crushed seeds with sweets to children for kidnapping them to collect ransom or other illegal purpose.</li><li>Accidental poisoning is common in children.</li><li>Use in female to stupefy them for rape.</li><li>To adults for making testamentary deeds.</li><li>Used sometimes as afrodyasic agent.</li><li>Injudicial and non-pharmacological use of datura seeds by kabirajs / Bayddahs / Hakims in their medicine.</li><li>Datura resists putrefaction for a longer period for about one week.</li><li>Datura can be detected from the dissolved, disintegrated, lignified visceral tissues even after two months.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Medicolegal importance of datura poisoning:</p>\n<ul><li>In most of the cases, crushed datura seeds are used by the road snatchers to stupefy the travelers to facilitate robbery, snatching and theft. These are mixed with sweet drinks, confectioneries, jhalmuri at steamer &amp; launch ghat, bus-stands &amp; terminals, mela and other places of public gathering.</li><li>By using crushed seeds with sweets to children for kidnapping them to collect ransom or other illegal purpose.</li><li>Accidental poisoning is common in children.</li><li>Use in female to stupefy them for rape.</li><li>To adults for making testamentary deeds.</li><li>Used sometimes as aphrodisiac agent.</li><li>Injudicious and non-pharmacological use of datura seeds by kabirajs / Bayddahs / Hakims in their medicine.</li><li>Datura resists putrefaction for a longer period for about one week.</li><li>Datura can be detected from the dissolved, disintegrated, liquefied visceral tissues even after two months.</li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -974,7 +974,7 @@
       "Name three stupefying agents.",
       "Mention four clinical features that will help you to diagnose this case as datura poisoning."
      ],
-     "a": "<ul><li><b>3 d/D:</b><ul><li>Street poisoning.</li><li>Metabolic coma (<i>e.g.</i> hypoglycaemic coma).</li><li>Head injury.</li></ul></li><li><b>3 stupefying agents:</b><ul><li>Cannabis indica<ul><li>Chloroform</li><li>Datura</li></ul></li></ul></li><li><b>Clinical features of daturapoisoning:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
+     "a": "<ul><li><b>3 D/D:</b><ul><li>Street poisoning.</li><li>Metabolic coma (<i>e.g.</i> hypoglycaemic coma).</li><li>Head injury.</li></ul></li><li><b>3 stupefying agents:</b><ul><li>Cannabis indica</li><li>Chloroform</li><li>Datura</li></ul></li><li><b>Clinical features of datura poisoning:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>",
      "tags": [],
      "topics": [
       "P2-paracetamol-poisoning"
@@ -1001,7 +1001,7 @@
      "q": [
       "Write down the clinical features of acute arsenic poisoning."
      ],
-     "a": "<p>Clinical features of acute arsenic poisoning:</p>\n<p><b>GIT:</b></p>\n<ul><li>Nausea, vomiting, diarrhoea.</li><li>Salivation.</li><li>Stomatitis.</li><li>Abdominal pain.</li><li>Epistaxis.</li><li>Hemorrhagic gastroenteritis.</li></ul>\n<p><b>Cardiac:</b></p>\n<ul><li>Ventricular tachycardia (VT).</li><li>Congestive cardiomyopathy.</li><li>Pulmonary edema.</li><li>Cardiogenic shock.</li></ul>\n<p><b>Neurological:</b></p>\n<ul><li>Delirium</li><li>Seizures</li><li>Cerebral edema</li><li>Encephalopathy</li><li><b>Coma Others:</b></li><li>Fever</li><li>Hemolytic anemia</li><li>Pancytopenia</li></ul>",
+     "a": "<p>Clinical features of acute arsenic poisoning:</p>\n<p><b>GIT:</b></p>\n<ul><li>Nausea, vomiting, diarrhoea.</li><li>Salivation.</li><li>Stomatitis.</li><li>Abdominal pain.</li><li>Epistaxis.</li><li>Hemorrhagic gastroenteritis.</li></ul>\n<p><b>Cardiac:</b></p>\n<ul><li>Ventricular tachycardia (VT).</li><li>Congestive cardiomyopathy.</li><li>Pulmonary edema.</li><li>Cardiogenic shock.</li></ul>\n<p><b>Neurological:</b></p>\n<ul><li>Delirium</li><li>Seizures</li><li>Cerebral edema</li><li>Encephalopathy</li><li>Coma</li></ul><p><b>Others:</b></p><ul><li>Fever</li><li>Hemolytic anemia</li><li>Pancytopenia</li></ul>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
@@ -1027,7 +1027,7 @@
       "Write down the management of chronic arsenicosis.",
       "Write short note on: Arsenicosis."
      ],
-     "a": "<p>Arsenicosis: Chronic arsenic poisoning for more than 6 months is called arsenicosis. Clinical features of chronic arsenic poisoning:</p>\n<p><b>GI tract:</b></p>\n<ul><li>Anorexia, nausea, vomiting, weight loss, diarrhoea.</li><li>Increased salivation and metallic taste in the mouth.</li></ul>\n<p><b>Neurological:</b></p>\n<ul><li>Peripheral neuropathy (sensory and motor) with muscle wasting and fasciculation.</li><li>Ataxia.</li></ul>\n<p><b>Skin:</b></p>\n<ul><li>Hyperpigmentation and 'raindrop' pigmentation.</li><li>Palmar and plantar keratosis.</li><li>Alopecia.</li><li>Multiple epitheliomas.</li></ul>\n<p><b>Nails:</b></p>\n<ul><li>Mee's lines (transverse white lines on finger nails).</li></ul>\n<p><b>Eyes:</b></p>\n<ul><li>Conjunctivitis.</li><li>Corneal necrosis and ulceration.</li></ul>\n<p><b>Bone marrow:</b></p>\n<ul><li>Aplastic anaemia.</li></ul>\n<p><b>Others:</b></p>\n<ul><li>Low-grade fever.</li><li>Vasospasm and gangrene.</li><li>Jaundice.</li><li>Hepatomegaly.</li><li>Splenomegaly.</li><li><b>Increased risk of malignancy:</b></li></ul>\n<p>Lung, liver, bladder, kidney, larynx and lymphoid system.</p>\n\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of arsenic levels in bone, hair and nails.</li><li>Measurement of arsenic level in the tube well water.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Specific treatments are of no benefit in chronic arsenic toxicity.</li><li>Recovery from the peripheral neuropathy may never be complete.</li><li>The emphasis should be on the prevention of exposure to arsenic in drinking water.</li></ul>",
+     "a": "<p>Arsenicosis: Chronic arsenic poisoning for more than 6 months is called arsenicosis.</p><p><b>Clinical features of chronic arsenic poisoning:</b></p>\n<p><b>GI tract:</b></p>\n<ul><li>Anorexia, nausea, vomiting, weight loss, diarrhoea.</li><li>Increased salivation and metallic taste in the mouth.</li></ul>\n<p><b>Neurological:</b></p>\n<ul><li>Peripheral neuropathy (sensory and motor) with muscle wasting and fasciculation.</li><li>Ataxia.</li></ul>\n<p><b>Skin:</b></p>\n<ul><li>Hyperpigmentation and 'raindrop' pigmentation.</li><li>Palmar and plantar keratosis.</li><li>Alopecia.</li><li>Multiple epitheliomas.</li></ul>\n<p><b>Nails:</b></p>\n<ul><li>Mees' lines (transverse white lines on finger nails).</li></ul>\n<p><b>Eyes:</b></p>\n<ul><li>Conjunctivitis.</li><li>Corneal necrosis and ulceration.</li></ul>\n<p><b>Bone marrow:</b></p>\n<ul><li>Aplastic anaemia.</li></ul>\n<p><b>Others:</b></p>\n<ul><li>Low-grade fever.</li><li>Vasospasm and gangrene.</li><li>Jaundice.</li><li>Hepatomegaly.</li><li>Splenomegaly.</li><li><b>Increased risk of malignancy:</b> Lung, liver, bladder, kidney, larynx and lymphoid system.</li></ul>\n\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of arsenic levels in bone, hair and nails.</li><li>Measurement of arsenic level in the tube well water.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Specific treatments are of no benefit in chronic arsenic toxicity.</li><li>Recovery from the peripheral neuropathy may never be complete.</li><li>The emphasis should be on the prevention of exposure to arsenic in drinking water.</li></ul>",
      "tags": [
       "DU",
       "24N",
@@ -1049,7 +1049,7 @@
      "q": [
       "Write down the cutaneous manifestation of arsenicosis?"
      ],
-     "a": "<p>Cutaneous manifestation of arsenicosis:</p>\n<ul><li>Hyperpigmentation.</li><li>Palmar and plantar keratosis.</li><li>Alopecia.</li><li>Multiple epitheliomas.</li><li>Mee's lines (transverse white lines on finger nails).</li></ul>",
+     "a": "<p>Cutaneous manifestation of arsenicosis:</p>\n<ul><li>Hyperpigmentation.</li><li>Palmar and plantar keratosis.</li><li>Alopecia.</li><li>Multiple epitheliomas.</li><li>Mees' lines (transverse white lines on finger nails).</li></ul>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
@@ -1086,12 +1086,12 @@
       "How will you confirm your diagnoses?",
       "What are the complications of the disease?"
      ],
-     "a": "<ul><li><b>Provisional diagnosis:</b> OPC poisoning.</li><li><b>Signs:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>Treatment:</b> <a data-see=\"p2-c18-0037\" href=\"#\">See the answer: A 28 year old lady presents with ingestion of insecticide four hours back. On e…</a></li></ul>",
+     "a": "<p>Arsenicosis: Chronic arsenic poisoning for more than 6 months is called arsenicosis.</p><p><b>Clinical features of chronic arsenic poisoning:</b></p>\n<p><b>GI tract:</b></p>\n<ul><li>Anorexia, nausea, vomiting, weight loss, diarrhoea.</li><li>Increased salivation and metallic taste in the mouth.</li></ul>\n<p><b>Neurological:</b></p>\n<ul><li>Peripheral neuropathy (sensory and motor) with muscle wasting and fasciculation.</li><li>Ataxia.</li></ul>\n<p><b>Skin:</b></p>\n<ul><li>Hyperpigmentation and 'raindrop' pigmentation.</li><li>Palmar and plantar keratosis.</li><li>Alopecia.</li><li>Multiple epitheliomas.</li></ul>\n<p><b>Nails:</b></p>\n<ul><li>Mees' lines (transverse white lines on finger nails).</li></ul>\n<p><b>Eyes:</b></p>\n<ul><li>Conjunctivitis.</li><li>Corneal necrosis and ulceration.</li></ul>\n<p><b>Bone marrow:</b></p>\n<ul><li>Aplastic anaemia.</li></ul>\n<p><b>Others:</b></p>\n<ul><li>Low-grade fever.</li><li>Vasospasm and gangrene.</li><li>Jaundice.</li><li>Hepatomegaly.</li><li>Splenomegaly.</li><li><b>Increased risk of malignancy:</b> Lung, liver, bladder, kidney, larynx and lymphoid system.</li></ul>\n\n<p><b>Investigations:</b></p>\n<ul><li>Measurement of arsenic levels in bone, hair and nails.</li><li>Measurement of arsenic level in the tube well water.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Specific treatments are of no benefit in chronic arsenic toxicity.</li><li>Recovery from the peripheral neuropathy may never be complete.</li><li>The emphasis should be on the prevention of exposure to arsenic in drinking water.</li></ul>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
      ],
-     "see": "p2-c18-0045"
+     "see": "p2-c18-0081"
     },
     {
      "id": "p2-c18-0086",
@@ -1101,7 +1101,7 @@
       "Mention two important differential diagnoses.",
       "Mention the outline of the treatment for this patient."
      ],
-     "a": "<p>Provisional diagnosis: Arsenicosis.</p>\n<p><b>Two D/Ds:</b> Psoriasis, acanthosis nigricans.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c18-0037\" href=\"#\">See the answer: A 28 year old lady presents with ingestion of insecticide four hours back. On e…</a></p>",
+     "a": "<p>Provisional diagnosis: Arsenicosis.</p>\n<p><b>Two D/Ds:</b> Psoriasis, acanthosis nigricans.</p>\n<p><b>Treatment:</b> <a data-see=\"p2-c18-0081\" href=\"#\">See the answer: Mention the clinical feature of chronic arsenic poisoning.</a></p>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
@@ -1137,12 +1137,12 @@
     {
      "id": "p2-c18-0089",
      "q": [
-      "A housewife of 30 years hailing from Noakhali presents to you with hypo and hyperpigmentated macular lesions over the trunk and extremities mimicking rain drop pigmentation and palmo plantar keratoderma since birth.",
+      "A housewife of 30 years hailing from Noakhali presents to you with hypo and hyperpigmentated macular lesions over the trunk and extremities mimicking rain drop pigmentation and palmoplantar keratoderma since birth.",
       "Is this a case of chronic arsenicosis?",
       "What investigations will you do for diagnosis?",
       "Write down the name of 2 topical keratolytic for this patient."
      ],
-     "a": "<p>Yes, it is a case of chronic arsenicosis.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c18-0069\" href=\"#\">See the answer: A 23 years old female student is admitted in medicine ward with ingestion of 50…</a></p>\n<p><b>Topical keratolytics:</b></p>\n<ul><li>Topical salicylic acid</li><li>Topical zinc pyrithione</li></ul>",
+     "a": "<p>Yes, it is a case of chronic arsenicosis.</p>\n<p><b>Investigations:</b> <a data-see=\"p2-c18-0081\" href=\"#\">See the answer: Mention the clinical feature of chronic arsenic poisoning.</a></p>\n<p><b>Topical keratolytics:</b></p>\n<ul><li>Topical salicylic acid</li><li>Topical zinc pyrithione</li></ul>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
@@ -1157,7 +1157,7 @@
       "What investigations you should do?",
       "What preventive measure must be taken?"
      ],
-     "a": "<p>Probable diagnosis: Arsenicosis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Haemochromatosis.</li><li>Pityriasis versicolor.</li><li>Amyloidosis.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c18-0089\" href=\"#\">See the answer: A housewife of 30 years hailing from Noakhali presents to you with hypo and hyp…</a></p>\n<p><b>Preventive measure:</b> Avoid arsenic containing drinking water.</p>\n<p>Snake venom poisoning</p>",
+     "a": "<p>Probable diagnosis: Arsenicosis.</p>\n<p><b>Differential diagnosis:</b></p>\n<ul><li>Haemochromatosis.</li><li>Pityriasis versicolor.</li><li>Amyloidosis.</li></ul>\n<p><b>Investigations:</b> <a data-see=\"p2-c18-0089\" href=\"#\">See the answer: A housewife of 30 years hailing from Noakhali presents to you with hypo and hyp…</a></p>\n<p><b>Preventive measure:</b> Avoid arsenic containing drinking water.</p>\n",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
@@ -1168,7 +1168,7 @@
      "q": [
       "What is venomous bite?"
      ],
-     "a": "<p>Venomous snakebite:</p>\n<p>A bite by a venomous snake which produces specific symptoms or a syndrome is considered as a venomous snakebite.</p>\n<p>It is important to note that a bite by venomous snake may not and do not always produce features of envenoming.</p>\n<p>A victim may develop some features due to anxiety or apprehension in case of bite by a venomous as well as non-venomous snake bite.</p>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p>Venomous snakebite:</p>\n<p>A bite by a venomous snake which produces specific symptoms or a syndrome is considered as a venomous snakebite.</p>\n<p>It is important to note that a bite by venomous snake may not and do not always produce features of envenoming.</p>\n<p>A victim may develop some features due to anxiety or apprehension in case of bite by a venomous as well as non-venomous snake.</p>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning"
@@ -1206,7 +1206,7 @@
      "q": [
       "Mention the differing points of poisonous from non-poisonous snake bite."
      ],
-     "a": "<p>Differences between poisonous and non-poisonous snake bite:</p>\n<p>Trait Poisonous snake bite Non-poisonous snake bite</p>\n<ul><li>Fangs (teeth) mark. 2 fangs marks. No fang mark.</li><li>Pain &amp; swelling at bite site. Present. Absent.</li></ul>\n<p>Trait Poisonous snake bite Non-poisonous snake bite</p>\n<ul><li>Bleeding, bruises, lacerations with or without gangrene. Present. Absent.</li><li>Oedema, large blister (cobra). Present. Absent.</li><li>Painful lymphadenopathy (viper, cobra). Present. Absent.</li><li>Neurological signs. Present. Absent.</li></ul>",
+     "a": "<p>Differences between poisonous and non-poisonous snake bite:</p>\n<table><thead><tr><th>Trait</th><th>Poisonous snake bite</th><th>Non-poisonous snake bite</th></tr></thead><tbody><tr><td>Fangs (teeth) mark</td><td>2 fangs marks</td><td>No fang mark</td></tr><tr><td>Pain &amp; swelling at bite site</td><td>Present</td><td>Absent</td></tr><tr><td>Bleeding, bruises, lacerations with or without gangrene</td><td>Present</td><td>Absent</td></tr><tr><td>Oedema, large blister (cobra)</td><td>Present</td><td>Absent</td></tr><tr><td>Painful lymphadenopathy (viper, cobra)</td><td>Present</td><td>Absent</td></tr><tr><td>Neurological signs</td><td>Present</td><td>Absent</td></tr></tbody></table>",
      "tags": [
       "DU",
       "21M"
@@ -1230,7 +1230,7 @@
       "Write the management options of a case of venomous snake bite.",
       "Write down the treatment of snake bite."
      ],
-     "a": "<p><b>Management of snake bite poisoning:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Local:</b></li></ul>\n<p>Fang marks.</p>\n<p>Bleeding, bruises, lacerations with or without gangrene.</p>\n<p>Pain &amp; swelling at bite site.</p>\n<p>Rapidly spreading edema &amp; large blister (cobra).</p>\n<p>Painful lymphadenopathy (viper, cobra).</p>\n<ul><li><b>Systemic:</b></li></ul>\n<p><b>Neurotoxic signs:</b></p>\n<ul><li>Ptosis (partial or complete).</li><li>Diplopia, external ophthalmoplegia.</li><li>Loss of gag reflex / palatal palsy (bulbar palsy).</li><li>Dysphonia / nasal voice.</li><li>Facial paralysis.</li><li>Inability to open the mouth and protrude the tongue.</li><li>Paralysis of chest muscles and diaphragm (shallow breathing).</li><li>'Broken neck sign', weak grip, diminished tendon reflexes.</li></ul>\n<p><b>Signs of haematological abnormalities:</b></p>\n<ul><li>Persistent bleeding from bite site, venepuncture site and/or inflicted wound if any.</li><li>Multiple bruise or large blood collection.</li><li>Haemorrhagic blisters.</li><li>Gum bleeding, haemoptysis, haematemesis, haematuria, epistaxis.</li></ul>\n<p><b>Signs of acute renal failure:</b></p>\n<ul><li>Scanty or no urine output.</li><li>Dark coloured urine.</li><li><b>Uraemic syndrome:</b> Nausea, vomiting, hiccup, fetor, drowsiness, coma, flapping tremor, muscle twitching, convulsions, pericardial friction rub.</li><li>Signs of fluid overload.</li></ul>\n<p><b>Signs of myotoxicity:</b></p>\n<ul><li>Muscle tenderness and weakness.</li><li>Respiratory failure.</li><li>Black urine (due to myoglobinuria).</li><li>Renal failure (due to myoglobinuria).</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Coagulation tests – 20 minutes whole blood clotting test.</li><li>ECG.</li><li>Complete blood count.</li><li>Blood grouping &amp; Rh typing.</li><li>Blood urea, serum creatinine.</li><li>Urine R/E.</li><li>Serum CPK.</li><li>Immunodiagnosis (by ELISA).</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>First aid treatment:</b><ul><li>Reassurance.</li><li>Immobilize the bitten limb with a splint or sling as practiced.</li><li><b>If the bite is in lower limb:</b> Do not walk.</li><li><b>If the bite is in upper limb:</b> Do not move the limb.</li><li><b>Pressure immobilization:</b> By simple crepe bandage or by any long strips of cloths. The bandage is wrapped firmly around the entire bitten limb.</li></ul></li></ul>\n<p>Should not very tight that occlude peripheral pulse.</p>\n<p>May apply torniquet proximal to bite to prevent absorption in case of cobra, sea snake bite &amp; finally removed after 1 hour.</p>\n<p>Should not be applied in viper bite including green snake.</p>\n<ul><li><b>Treatment in hospital:</b><ul><li><b>Rapid clinical assessment and resuscitation:</b> Airway, breathing, circulation.</li><li>Antibiotic.</li><li>Tetanus prophylaxis.</li><li>Observe for 24 hours if no sign of poisoning.</li><li><b>Antivenom (polyvalent antivenom):</b></li></ul></li></ul>\n<p>10 vials. Each vial is diluted with 10 ml of distilled water. 10 such vials (100 ml) is further diluted or mixed with 100 ml of fluid (dextrose water or normal saline). Then it is administered as intravenous infusion within 40 – 60 minutes (60 – 70 drops/minute). Repeat the dose after 1 – 2 hours as necessary.</p>\n<p>Give a loading dose of IV antihistamine.</p>\n<p>Keep adrenaline 0.3 ml and hydrocortisone in hand to treat anaphylactic reaction.</p>\n<ul><li><b>Additional treatment:</b></li></ul>\n<p><b>Neostigmine-Atropine combination:</b> Indicated for neurotoxic features only. Respiratory support.</p>\n<p><b>Fresh blood transfusion:</b> For patients with coagulopathy.</p>\n<p><i>Ref: National guideline of poisoning</i></p>",
+     "a": "<p><b>Management of snake bite poisoning:</b></p>\n<p><b>Clinical features:</b></p>\n<ul><li><b>Local:</b><ul><li>Fang marks.</li><li>Bleeding, bruises, lacerations with or without gangrene.</li><li>Pain &amp; swelling at bite site.</li><li>Rapidly spreading edema &amp; large blister (cobra).</li><li>Painful lymphadenopathy (viper, cobra).</li></ul></li></ul><p><b>Systemic:</b></p>\n<p><b>Neurotoxic signs:</b></p>\n<ul><li>Ptosis (partial or complete).</li><li>Diplopia, external ophthalmoplegia.</li><li>Loss of gag reflex / palatal palsy (bulbar palsy).</li><li>Dysphonia / nasal voice.</li><li>Facial paralysis.</li><li>Inability to open the mouth and protrude the tongue.</li><li>Paralysis of chest muscles and diaphragm (shallow breathing).</li><li>'Broken neck sign', weak grip, diminished tendon reflexes.</li></ul>\n<p><b>Signs of haematological abnormalities:</b></p>\n<ul><li>Persistent bleeding from bite site, venepuncture site and/or inflicted wound if any.</li><li>Multiple bruise or large blood collection.</li><li>Haemorrhagic blisters.</li><li>Gum bleeding, haemoptysis, haematemesis, haematuria, epistaxis.</li></ul>\n<p><b>Signs of acute renal failure:</b></p>\n<ul><li>Scanty or no urine output.</li><li>Dark coloured urine.</li><li><b>Uraemic syndrome:</b> Nausea, vomiting, hiccup, fetor, drowsiness, coma, flapping tremor, muscle twitching, convulsions, pericardial friction rub.</li><li>Signs of fluid overload.</li></ul>\n<p><b>Signs of myotoxicity:</b></p>\n<ul><li>Muscle tenderness and weakness.</li><li>Respiratory failure.</li><li>Black urine (due to myoglobinuria).</li><li>Renal failure (due to myoglobinuria).</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Coagulation tests – 20 minutes whole blood clotting test.</li><li>ECG.</li><li>Complete blood count.</li><li>Blood grouping &amp; Rh typing.</li><li>Blood urea, serum creatinine.</li><li>Urine R/E.</li><li>Serum CPK.</li><li>Immunodiagnosis (by ELISA).</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li><b>First aid treatment:</b><ul><li>Reassurance.</li><li>Immobilize the bitten limb with a splint or sling as practiced.</li><li><b>If the bite is in lower limb:</b> Do not walk.</li><li><b>If the bite is in upper limb:</b> Do not move the limb.</li><li><b>Pressure immobilization:</b> By simple crepe bandage or by any long strips of cloths. The bandage is wrapped firmly around the entire bitten limb.<ul><li>Should not be so tight as to occlude peripheral pulse.</li><li>May apply tourniquet proximal to bite to prevent absorption in case of cobra, sea snake bite &amp; finally removed after 1 hour.</li><li>Should not be applied in viper bite including green snake.</li></ul></li></ul></li><li><b>Treatment in hospital:</b><ul><li><b>Rapid clinical assessment and resuscitation:</b> Airway, breathing, circulation.</li><li>Antibiotic.</li><li>Tetanus prophylaxis.</li><li>Observe for 24 hours if no sign of poisoning.</li><li><b>Antivenom (polyvalent antivenom):</b><ul><li>10 vials. Each vial is diluted with 10 ml of distilled water. 10 such vials (100 ml) is further diluted or mixed with 100 ml of fluid (dextrose water or normal saline). Then it is administered as intravenous infusion within 40 – 60 minutes (60 – 70 drops/minute). Repeat the dose after 1 – 2 hours as necessary.</li><li>Give a loading dose of IV antihistamine.</li><li>Keep adrenaline 0.3 ml and hydrocortisone in hand to treat anaphylactic reaction.</li></ul></li></ul></li><li><b>Additional treatment:</b><ul><li><b>Neostigmine-Atropine combination:</b> Indicated for neurotoxic features only.</li><li>Respiratory support.</li><li><b>Fresh blood transfusion:</b> For patients with coagulopathy.</li></ul></li></ul>\n<p><i>Ref: National guideline of poisoning</i></p>",
      "tags": [
       "DU",
       "18Ju",
@@ -1254,7 +1254,7 @@
       "What are the indications / criteria for using polyvalent antivenom?",
       "Write down the indications of anti-snake venom therapy."
      ],
-     "a": "<p>Indications / criteria for using polyvalent antivenom:</p>\n<ul><li><b>General indications:</b><ul><li>Shock / cardiac collapse.</li><li>Respiratory compromise.</li><li>Rapidly increasing swelling of bitten limb.</li><li>Active bleeding.</li><li>Intractable non specific symptoms, including recurrent vomiting.</li></ul></li></ul>\n<p>Failed to generate content</p>\n<p>After, 2 hours she developed swelling of the affected limb and heaviness of eyelids.</p>\n<ul><li>What is your provisional diagnosis?</li><li>What other clinical findings you will get in this patient?</li><li>How will you manage this patient?</li></ul>\n\n<p>Provisional diagnosis: Snake bite poisoning.</p>\n<p><b>Others clinical findings:</b> <a data-see=\"p2-c18-0099\" href=\"#\">See the answer: A 25 years old farmer was brought to the emergency department from paddy land w…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c18-0095\" href=\"#\">See the answer: Write short note on: Snake bite poisoning.</a></p>",
+     "a": "<p>Indications / criteria for using polyvalent antivenom:</p>\n<ul><li><b>General indications:</b><ul><li>Shock / cardiac collapse.</li><li>Respiratory compromise.</li><li>Rapidly increasing swelling of bitten limb.</li><li>Active bleeding.</li><li>Intractable non specific symptoms, including recurrent vomiting.</li></ul></li></ul>\n\n<p>After, 2 hours she developed swelling of the affected limb and heaviness of eyelids.</p>\n<ul><li>What is your provisional diagnosis?</li><li>What other clinical findings you will get in this patient?</li><li>How will you manage this patient?</li></ul>\n\n<p>Provisional diagnosis: Snake bite poisoning.</p>\n<p><b>Others clinical findings:</b> <a data-see=\"p2-c18-0099\" href=\"#\">See the answer: A 25 years old farmer was brought to the emergency department from paddy land w…</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c18-0095\" href=\"#\">See the answer: Write short note on: Snake bite poisoning.</a></p>",
      "tags": [
       "DU",
       "24N",
@@ -1300,7 +1300,7 @@
       "Mention the first aid for snake envenoming.",
       "What are the risks of using anti-venom?"
      ],
-     "a": "<p>Clinical findings: <a data-see=\"p2-c18-0028\" href=\"#\">See the answer: A 25 years old female presented to emergency department with history of deliber…</a></p>\n<p><b>First aid:</b> <a data-see=\"p2-c18-0101\" href=\"#\">See the answer: A 30 year old man came to the emergency department with history of snake bite.</a></p>\n<p><b>Risk of using anti-venom:</b> Hypersensitivity reaction &amp; anaphylactic shock.</p>",
+     "a": "<p>Clinical findings: <a data-see=\"p2-c18-0095\" href=\"#\">See the answer: Write short note on: Snake bite poisoning.</a></p>\n<p><b>First aid:</b> <a data-see=\"p2-c18-0101\" href=\"#\">See the answer: A 30 year old man came to the emergency department with history of snake bite.</a></p>\n<p><b>Risk of using anti-venom:</b> Hypersensitivity reaction &amp; anaphylactic shock.</p>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning",
@@ -1314,7 +1314,7 @@
       "How will you evaluate to see the evidence of poisoning?",
       "How will you manage a case of poisonous snake bite?"
      ],
-     "a": "<p>Evaluation for evidence of poisoning: <span class=\"see-miss\">(covered earlier in this chapter)</span>(clinical features and investigations) Management: <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
+     "a": "<p>Evaluation for evidence of poisoning: <span class=\"see-miss\">(covered earlier in this chapter)</span> (clinical features and investigations)</p><p><b>Management:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning",
@@ -1328,7 +1328,7 @@
       "Write down the recommended first aid management of snake bite.",
       "Enumerate the neurological manifestations of snake bite."
      ],
-     "a": "<p>First aid management: <a data-see=\"p2-c18-0099\" href=\"#\">See the answer: A 25 years old farmer was brought to the emergency department from paddy land w…</a></p>\n<p><b>Neurological management:</b> <a data-see=\"p2-c18-0095\" href=\"#\">See the answer: Write short note on: Snake bite poisoning.</a></p>",
+     "a": "<p>First aid management: <a data-see=\"p2-c18-0099\" href=\"#\">See the answer: A 25 years old farmer was brought to the emergency department from paddy land w…</a></p>\n<p><b>Neurological manifestations:</b> <a data-see=\"p2-c18-0095\" href=\"#\">See the answer: Write short note on: Snake bite poisoning.</a></p>",
      "tags": [],
      "topics": [
       "P2-arsenic-poisoning",
@@ -1339,7 +1339,7 @@
      "id": "p2-c18-0102",
      "q": [
       "A 30 years old male was brought to the medicine ward who has a history of snake bite 6 hours back.",
-      "Write down the signs that will help you to differentiate venomous from nonvenomous bite at bed side.",
+      "Write down the signs that will help you to differentiate venomous from nonvenomous bite at bedside.",
       "How would you manage venomous snake bite?"
      ],
      "a": "<p>Features of venomous snake bite: <a data-see=\"p2-c18-0095\" href=\"#\">See the answer: Write short note on: Snake bite poisoning.</a></p>\n<p><b>Management:</b> <a data-see=\"p2-c18-0101\" href=\"#\">See the answer: A 30 year old man came to the emergency department with history of snake bite.</a></p>",
@@ -1359,7 +1359,7 @@
      "q": [
       "Features of organophosphorus poisoning:"
      ],
-     "a": "<ul><li>Moist tongue</li><li>Hyperthermia</li><li>Bradycardia</li><li>Pinpointed pupil</li><li>Dry skin</li></ul>\n<p>Ans. a) <b>F</b>, b) <b>F</b>, c) <b>T</b>, d) <b>T</b>, e) <b>F</b>.</p>",
+     "a": "<ul><li>Moist tongue</li><li>Hyperthermia</li><li>Bradycardia</li><li>Pinpointed pupil</li><li>Dry skin</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>T</b>, e) <b>F</b>.</p>",
      "tags": [
       "DU",
       "24N"
@@ -1391,7 +1391,7 @@
      "q": [
       "Chronic arsenicosis is:"
      ],
-     "a": "<ul><li>Characterized by raindrop pigmentation, palmo-plater keratosis</li><li>It is a contagious disease</li><li>Diagnosed by arsenic estimation in terminal hair</li><li>Squamous cell carcinoma is an important complication</li><li>Aplastic anemia may be a complication</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>T</b>, e) <b>T</b>.</p>",
+     "a": "<ul><li>Characterized by raindrop pigmentation, palmo-plantar keratosis</li><li>It is a contagious disease</li><li>Diagnosed by arsenic estimation in terminal hair</li><li>Squamous cell carcinoma is an important complication</li><li>Aplastic anemia may be a complication</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>T</b>, e) <b>T</b>.</p>",
      "tags": [],
      "topics": []
     },
@@ -1412,7 +1412,7 @@
      "q": [
       "In OPC poisoning:"
      ],
-     "a": "<ul><li>Dialted pupil in moderate poisoning</li><li>Vomiting and excessive salivation are common symptoms</li><li>Gastric lavage may be considered after 24 hours</li><li>Pralidoxime is specific antidotes</li><li>Intermediate syndrome generally occurs 1 to 4 days after exposure</li></ul>\n<p>Ans. a) <b>F</b>, b) <b>T</b>, c) <b>F</b>, d) <b>T</b>, e) <b>T</b>.</p>",
+     "a": "<ul><li>Dilated pupil in moderate poisoning</li><li>Vomiting and excessive salivation are common symptoms</li><li>Gastric lavage may be considered after 24 hours</li><li>Pralidoxime is specific antidotes</li><li>Intermediate syndrome generally occurs 1 to 4 days after exposure</li></ul>\n<p>Ans. a) <b>F</b>, b) <b>T</b>, c) <b>F</b>, d) <b>T</b>, e) <b>T</b>.</p>",
      "tags": [],
      "topics": [
       "P2-opc-organophosphorus-poisoning"

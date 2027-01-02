@@ -1,22 +1,782 @@
 [
-{"id":"mrcp1g-neurology-01","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Bell's Palsy","stem":"A 32-year-old woman presents 30 hours after noticing that she cannot close her right eye and that her mouth droops on the right. She cannot wrinkle her right forehead. There is no ear pain, no rash in or around the ear and hearing is normal. The rest of the neurological examination is normal. Blood pressure is 124/78 mmHg and capillary glucose 5.4 mmol/L. What is the most appropriate management?","opts":[{"t":"Oral prednisolone with eye protection","ok":true,"why":"Idiopathic LMN facial palsy within 72 hours: high-dose prednisolone plus lubrication/taping to protect the cornea."},{"t":"Oral aciclovir alone","ok":false,"why":"Antiviral monotherapy is not effective; antivirals are only considered as an add-on in severe/complete palsy."},{"t":"Intravenous methylprednisolone 1 g daily for 3 days","ok":false,"why":"Pulsed IV steroid is an MS relapse regimen, not Bell's palsy treatment."},{"t":"Urgent MRI brain before any treatment","ok":false,"why":"Forehead involvement indicates an LMN lesion; with no atypical features imaging is not needed and must not delay steroids."},{"t":"Referral for surgical facial nerve decompression","ok":false,"why":"Decompression is reserved for selected severe cases, not first-line management."}],"flip":"Bell's palsy: prednisolone within 72 h plus eye protection; forehead involvement = LMN lesion.","check":false},
-{"id":"mrcp1g-neurology-02","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Facial Nerve Ramsay Hunt Syndrome","stem":"A 71-year-old man presents with 3 days of severe left ear pain followed by weakness of the whole left side of his face. He reports reduced hearing and tinnitus in the left ear. Examination shows clusters of vesicles in the left external auditory canal and on the pinna, and a left lower motor neurone facial palsy. What is the most likely diagnosis?","opts":[{"t":"Bell's palsy","ok":false,"why":"Bell's palsy is idiopathic, without vesicles or hearing loss."},{"t":"Ramsay Hunt syndrome","ok":true,"why":"VZV reactivation in the geniculate ganglion: otalgia, auricular vesicles, LMN facial palsy and vestibulocochlear symptoms."},{"t":"Vestibular schwannoma","ok":false,"why":"Slowly progressive unilateral hearing loss; facial palsy is late and there are no vesicles."},{"t":"Necrotising (malignant) otitis externa","ok":false,"why":"Seen in diabetic/immunosuppressed patients with granulation tissue and discharge, not vesicles."},{"t":"Cholesteatoma","ok":false,"why":"Presents with chronic foul discharge and conductive hearing loss."}],"flip":"Ramsay Hunt = VZV of geniculate ganglion: ear vesicles + LMN VII palsy + hearing loss; treat with aciclovir plus prednisolone.","check":false},
-{"id":"mrcp1g-neurology-03","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Acoustic Neuroma","stem":"A 54-year-old woman reports gradually worsening hearing in her right ear over 18 months, with constant right-sided tinnitus and mild unsteadiness. Rinne's test is positive bilaterally and Weber's test lateralises to the left. The right corneal reflex is reduced. Pure tone audiometry confirms a right-sided sensorineural hearing loss. What is the most appropriate investigation to establish the diagnosis?","opts":[{"t":"Non-contrast CT head","ok":false,"why":"CT misses small cerebellopontine angle lesions."},{"t":"Gadolinium-enhanced MRI of the internal auditory meati","ok":true,"why":"Unilateral SNHL is a vestibular schwannoma until proven otherwise; contrast MRI of the IAMs/CPA is the investigation of choice."},{"t":"Dix-Hallpike manoeuvre","ok":false,"why":"Tests for BPPV, which causes brief positional vertigo without hearing loss."},{"t":"Caloric testing","ok":false,"why":"May show canal paresis but does not identify the lesion."},{"t":"Lumbar puncture","ok":false,"why":"Has no role in diagnosing a CPA tumour."}],"flip":"Unilateral sensorineural hearing loss + reduced corneal reflex = CPA lesion: MRI IAMs with gadolinium.","check":false},
-{"id":"mrcp1g-neurology-04","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Benign Paroxysmal Positional Vertigo","stem":"A 63-year-old woman has a 2-week history of intense spinning lasting about 20 seconds when she rolls onto her right side in bed or looks up to a high shelf. She has no hearing loss or tinnitus, and is well between episodes. The Dix-Hallpike manoeuvre with the head turned to the right provokes vertigo with upbeating torsional nystagmus after a latency of a few seconds. Neurological examination is otherwise normal. What is the most appropriate management?","opts":[{"t":"Betahistine","ok":false,"why":"Used in Meniere's disease; drugs are ineffective in BPPV."},{"t":"Prochlorperazine","ok":false,"why":"Vestibular sedatives do not treat the cause and delay compensation."},{"t":"Epley manoeuvre","ok":true,"why":"Particle repositioning is the mainstay of BPPV treatment and is more effective than home exercises."},{"t":"MRI brain","ok":false,"why":"Not needed with a typical positive Dix-Hallpike and normal examination."},{"t":"Brandt-Daroff exercises as first-line treatment","ok":false,"why":"A home alternative when Epley cannot be done, but less effective."}],"flip":"BPPV: Dix-Hallpike to diagnose, Epley manoeuvre to treat; medication is ineffective.","check":false},
-{"id":"mrcp1g-neurology-05","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Cluster Headache","stem":"A 36-year-old man who smokes has had excruciating left retro-orbital pain for 3 weeks. Attacks last about 45 minutes, wake him at roughly the same time each night and leave him pacing the room. During attacks his left eye waters and becomes red, and his left nostril runs. He had a similar 6-week period 2 years ago. Neurological examination between attacks is normal. Which is the most appropriate acute treatment for an attack?","opts":[{"t":"Oral co-codamol","ok":false,"why":"Oral analgesics act too slowly and are ineffective in cluster headache."},{"t":"Subcutaneous sumatriptan 6 mg","ok":true,"why":"Subcutaneous (or nasal) triptan, along with high-flow oxygen, is effective acute therapy."},{"t":"Oxygen 2 L/min via nasal cannulae","ok":false,"why":"Oxygen must be high-flow (100% at 12-15 L/min via non-rebreathe mask) to work."},{"t":"Verapamil","ok":false,"why":"This is the drug of choice for prevention, not acute attacks."},{"t":"Indometacin","ok":false,"why":"Indometacin is used in paroxysmal hemicrania and hemicrania continua."}],"flip":"Acute cluster headache: high-flow 100% oxygen or subcutaneous/nasal sumatriptan; prevent with verapamil.","check":false},
-{"id":"mrcp1g-neurology-06","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Cluster Headache","stem":"A 41-year-old man has episodic cluster headache with bouts lasting 8-10 weeks, each with up to three attacks a day. Subcutaneous sumatriptan helps but he is exceeding the maximum daily dose. He wants a preventive treatment for his current cluster period. Which drug is the treatment of choice?","opts":[{"t":"Propranolol","ok":false,"why":"First-line migraine prophylaxis, not effective in cluster headache."},{"t":"Amitriptyline","ok":false,"why":"Used for migraine and tension-type headache prophylaxis."},{"t":"Verapamil","ok":true,"why":"Verapamil is first-line cluster prophylaxis; it is titrated with ECG monitoring for heart block."},{"t":"Topiramate","ok":false,"why":"A second-line alternative when verapamil fails."},{"t":"Pizotifen","ok":false,"why":"A migraine prophylactic with no role in cluster headache."}],"flip":"Cluster prophylaxis = verapamil (check ECG for PR prolongation/heart block during titration).","check":false},
-{"id":"mrcp1g-neurology-07","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Cerebral Venous Sinus Thrombosis","stem":"A 27-year-old woman taking the combined oral contraceptive pill presents with a 5-day history of progressively worsening generalised headache, worse on lying down, and vomiting. This morning she had a generalised tonic-clonic seizure. She has bilateral papilloedema and no focal deficit. Non-contrast CT head is reported as normal. What is the most appropriate next investigation?","opts":[{"t":"Lumbar puncture with opening pressure","ok":false,"why":"LP before excluding venous thrombosis may miss the diagnosis; a raised pressure is non-specific."},{"t":"MRI brain with MR venography","ok":true,"why":"Investigation of choice for suspected CVST (CT venography if MRI unavailable); plain CT is often normal."},{"t":"CT angiography of the circle of Willis","ok":false,"why":"Arterial-phase imaging is for aneurysm/SAH and does not assess the venous sinuses."},{"t":"Electroencephalogram","ok":false,"why":"Does not identify the cause of a provoked seizure with raised ICP."},{"t":"Carotid duplex ultrasound","ok":false,"why":"Assesses extracranial arterial disease, irrelevant here."}],"flip":"Headache + raised ICP + seizure in a woman on the COCP/postpartum: MRI with MR venography for CVST.","check":false},
-{"id":"mrcp1g-neurology-08","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Cerebral Venous Sinus Thrombosis","stem":"A 34-year-old woman, 2 weeks postpartum, presents with headache and right arm weakness. MR venography confirms thrombosis of the superior sagittal sinus, and MRI shows a small haemorrhagic venous infarct in the left parietal lobe. Platelets are 245 x 10^9/L (150-400) and coagulation screen is normal. What is the most appropriate initial treatment?","opts":[{"t":"Withhold anticoagulation and repeat imaging in 1 week","ok":false,"why":"Haemorrhagic venous infarction is not a contraindication; withholding anticoagulation risks clot extension."},{"t":"Aspirin 300 mg daily","ok":false,"why":"Antiplatelets are not the treatment of venous thrombosis."},{"t":"Therapeutic-dose low molecular weight heparin","ok":true,"why":"Anticoagulate with LMWH/UFH even when intracranial haemorrhage is present, then switch to oral anticoagulation for 3-12 months."},{"t":"Systemic intravenous alteplase","ok":false,"why":"Thrombolysis is reserved for selected refractory cases, given endovascularly in specialist centres."},{"t":"Immediate decompressive craniectomy","ok":false,"why":"Only for life-threatening raised ICP or extensive infarction."}],"flip":"CVST: anticoagulate with heparin even if there is haemorrhagic venous infarction.","check":false},
-{"id":"mrcp1g-neurology-09","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Idiopathic Intracranial Hypertension","stem":"A 26-year-old woman with a BMI of 38 kg/m2 has had daily headaches for 2 months, with pulsatile 'whooshing' tinnitus and brief episodes of greying of vision on standing. She has bilateral papilloedema with enlarged blind spots, and visual acuity is 6/6 in both eyes. MRI brain with MR venography is normal. Lumbar puncture shows an opening pressure of 36 cmH2O with normal CSF constituents. In addition to weight loss, what is the most appropriate treatment?","opts":[{"t":"Acetazolamide","ok":true,"why":"A carbonic anhydrase inhibitor that lowers CSF production; first-line medical therapy alongside weight reduction."},{"t":"Ventriculoperitoneal shunt","ok":false,"why":"CSF diversion is reserved for refractory or recurrent disease with threatened vision."},{"t":"Nimodipine","ok":false,"why":"Used to prevent vasospasm after subarachnoid haemorrhage."},{"t":"Regular sumatriptan","ok":false,"why":"Does not lower intracranial pressure and risks medication overuse headache."},{"t":"Optic nerve sheath fenestration","ok":false,"why":"Only for significant threat to vision; acuity is normal here."}],"flip":"IIH: weight loss + acetazolamide; surgery (shunt/optic nerve sheath fenestration) if vision is threatened or treatment fails.","check":false},
-{"id":"mrcp1g-neurology-10","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Guillain-Barré Syndrome","stem":"A 42-year-old man is admitted with 4 days of progressive weakness that started in his feet and now affects his thighs and hands. Two weeks earlier he had bloody diarrhoea. He has flaccid weakness, absent reflexes throughout and mild distal sensory loss. Oxygen saturation is 97% on air and he denies breathlessness. Which bedside measurement is most important for monitoring his respiratory function?","opts":[{"t":"Peak expiratory flow rate","ok":false,"why":"Measures airway obstruction and does not reliably track neuromuscular weakness."},{"t":"Oxygen saturation","ok":false,"why":"Desaturation is a late sign of ventilatory failure."},{"t":"Arterial blood gas","ok":false,"why":"Hypercapnia appears late; it is not the serial bedside test of choice."},{"t":"Forced vital capacity","ok":true,"why":"Serial FVC detects neuromuscular ventilatory failure early and guides when to involve ICU."},{"t":"Respiratory rate","ok":false,"why":"Useful but insensitive compared with spirometric FVC."}],"flip":"GBS: monitor FVC serially (not PEFR or SpO2); falling FVC signals impending ventilatory failure.","check":false},
-{"id":"mrcp1g-neurology-11","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Guillain-Barré Syndrome","stem":"A 29-year-old woman presents with a 1-week history of ascending limb weakness and paraesthesia 3 weeks after an upper respiratory tract infection. She is areflexic. Lumbar puncture is performed on day 8 of symptoms. Which CSF result is most consistent with the likely diagnosis?","opts":[{"t":"White cells 210/mm3 (mainly lymphocytes), protein 0.9 g/L, glucose low","ok":false,"why":"Pleocytosis with low glucose suggests TB or fungal meningitis; a high cell count should prompt a search for alternatives to GBS."},{"t":"White cells 2/mm3, protein 1.6 g/L, glucose normal","ok":true,"why":"Albuminocytological dissociation: raised protein with a normal cell count and glucose."},{"t":"White cells 3/mm3, protein 0.3 g/L, glucose normal, unpaired oligoclonal bands","ok":false,"why":"Typical of multiple sclerosis (intrathecal IgG synthesis)."},{"t":"White cells 1500/mm3 (mainly neutrophils), protein 2.5 g/L, glucose low","ok":false,"why":"Bacterial meningitis picture."},{"t":"Xanthochromia with normal protein","ok":false,"why":"Indicates subarachnoid haemorrhage."}],"flip":"GBS CSF: high protein with normal white cell count (albuminocytological dissociation).","check":false},
-{"id":"mrcp1g-neurology-12","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Motor Neurone Disease","stem":"A 63-year-old man has 9 months of progressive weakness. He has wasting of the small muscles of both hands, fasciculations in the arms and tongue, brisk reflexes in all four limbs and extensor plantar responses. Sensation is normal throughout, eye movements are normal and there is no sphincter disturbance. What is the most likely diagnosis?","opts":[{"t":"Cervical spondylotic myelopathy","ok":false,"why":"Usually causes sensory signs and does not produce tongue fasciculation (bulbar involvement)."},{"t":"Amyotrophic lateral sclerosis","ok":true,"why":"Mixed UMN and LMN signs across bulbar and limb regions with no sensory loss is ALS, the commonest MND."},{"t":"Myasthenia gravis","ok":false,"why":"Fatigable weakness without wasting, fasciculation or UMN signs; eye movements often affected."},{"t":"Multifocal motor neuropathy with conduction block","ok":false,"why":"A pure LMN syndrome with reduced reflexes; no UMN signs."},{"t":"Inclusion body myositis","ok":false,"why":"A myopathy (finger flexor/quadriceps weakness) without fasciculation or UMN signs."}],"flip":"MND/ALS: mixed UMN + LMN signs, no sensory loss, eye movements and sphincters spared.","check":false},
-{"id":"mrcp1g-neurology-13","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Motor Neurone Disease","stem":"A 58-year-old woman with newly diagnosed amyotrophic lateral sclerosis is started on riluzole. Which statement about this drug is correct?","opts":[{"t":"It inhibits acetylcholinesterase and improves muscle strength","ok":false,"why":"That describes pyridostigmine, used in myasthenia gravis."},{"t":"It reverses established muscle wasting","ok":false,"why":"It has no effect on established weakness."},{"t":"It inhibits glutamate release and requires monitoring of liver function tests","ok":true,"why":"Riluzole reduces glutamate-mediated excitotoxicity, extends survival by a few months and can cause hepatotoxicity and neutropenia."},{"t":"It prolongs median survival by about 5 years","ok":false,"why":"Benefit is modest, roughly 2-4 months."},{"t":"It is a GABA-B agonist used for spasticity","ok":false,"why":"That is baclofen, used for symptom control."}],"flip":"Riluzole = glutamate-release inhibitor, the only drug shown to prolong survival in MND (by months); monitor LFTs and FBC.","check":false},
-{"id":"mrcp1g-neurology-14","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Multiple Sclerosis","stem":"A 31-year-old woman with relapsing-remitting multiple sclerosis presents with a 6-day history of new numbness and weakness of her left leg that is now affecting her walking. Urinalysis and CRP are normal. She is mobile with a stick and wishes to be managed at home. What is the most appropriate treatment for this relapse?","opts":[{"t":"Oral methylprednisolone 500 mg daily for 5 days","ok":true,"why":"Recommended regimen for a disabling relapse once infection is excluded; IV 1 g for 3 days is used if admission is needed."},{"t":"Oral prednisolone 10 mg daily for 3 months","ok":false,"why":"Low-dose prolonged steroid has no role and adds toxicity."},{"t":"Plasma exchange","ok":false,"why":"Reserved for severe steroid-refractory demyelination."},{"t":"Natalizumab infusion","ok":false,"why":"A disease-modifying drug that prevents relapses; it does not treat an acute one."},{"t":"Intravenous immunoglobulin","ok":false,"why":"Not effective for MS relapses."}],"flip":"MS relapse: exclude infection, then methylprednisolone 500 mg orally for 5 days (1 g IV for 3 days if admitted).","check":false},
-{"id":"mrcp1g-neurology-15","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Multiple Sclerosis","stem":"A 29-year-old woman with relapsing-remitting multiple sclerosis has had one relapse in the past 2 years. She is planning a pregnancy within the next year and asks about disease-modifying treatment. Which drug can be continued if she becomes pregnant?","opts":[{"t":"Fingolimod","ok":false,"why":"Teratogenic; must be stopped at least 2 months before conception."},{"t":"Teriflunomide","ok":false,"why":"Teratogenic, with a long half-life needing accelerated elimination."},{"t":"Cladribine","ok":false,"why":"Contraindicated in pregnancy; contraception is needed during and after treatment."},{"t":"Glatiramer acetate","ok":true,"why":"Glatiramer and interferon beta (and natalizumab up to 34 weeks) may be used in pregnancy."},{"t":"Alemtuzumab","ok":false,"why":"Pregnancy should be avoided for 4 months after a course."}],"flip":"DMTs compatible with pregnancy: interferon beta, glatiramer acetate, natalizumab (to 34 weeks).","check":false},
-{"id":"mrcp1g-neurology-16","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Epilepsy and Seizures","stem":"A 28-year-old woman with juvenile myoclonic epilepsy that is well controlled on lamotrigine monotherapy tells you she hopes to conceive in the next few months. Which is the most appropriate advice?","opts":[{"t":"Stop lamotrigine now and restart after the first trimester","ok":false,"why":"Stopping risks seizures, which are dangerous to mother and fetus; lamotrigine is one of the safer AEDs."},{"t":"Switch to sodium valproate for better seizure control","ok":false,"why":"Valproate is highly teratogenic and must be avoided in those who may conceive."},{"t":"Take folic acid 400 micrograms daily once pregnancy is confirmed","ok":false,"why":"Women taking AEDs need the high dose, started before conception."},{"t":"Take folic acid 5 mg daily before conception and through the first trimester","ok":true,"why":"High-dose folic acid is advised pre-conception and for the first 3 months for women with epilepsy on AEDs."},{"t":"Start vitamin K now and continue throughout pregnancy","ok":false,"why":"Maternal vitamin K is given from 36 weeks for enzyme-inducing AEDs such as phenytoin."}],"flip":"Epilepsy and pregnancy: folic acid 5 mg pre-conception to 12 weeks; avoid valproate; anomaly scan at 18-20 weeks.","check":false},
-{"id":"mrcp1g-neurology-17","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Epidural Haematoma","stem":"A 19-year-old man is hit on the side of the head by a cricket ball. He is briefly unconscious, then talks normally for 2 hours before becoming drowsy with a GCS of 9 and a dilated right pupil. CT head shows a right temporal biconvex hyperdense collection that does not cross suture lines. Which vessel is most likely to have been damaged?","opts":[{"t":"Bridging cortical veins","ok":false,"why":"Bridging vein tears cause subdural haematomas (crescent-shaped, cross sutures)."},{"t":"Middle meningeal artery","ok":true,"why":"Lies beneath the pterion; about 75% of extradural haematomas involve it."},{"t":"Middle cerebral artery","ok":false,"why":"Injury causes intracerebral or subarachnoid bleeding, not an extradural lens."},{"t":"Superior sagittal sinus","ok":false,"why":"A venous sinus injury is a less common cause, typically at the vertex."},{"t":"Anterior communicating artery","ok":false,"why":"Common aneurysm site causing spontaneous subarachnoid haemorrhage."}],"flip":"Extradural haematoma: pterion trauma, middle meningeal artery, lucid interval, biconvex lens that does not cross sutures.","check":false},
-{"id":"mrcp1g-neurology-18","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Holmes-Adie Syndrome","stem":"A 30-year-old woman notices in the mirror that her left pupil is larger than her right. The left pupil reacts minimally to light, both direct and consensual, but constricts slowly and sustainedly on near focusing. Eye movements and eyelids are normal. Ankle reflexes are absent bilaterally. Serum syphilis serology is negative. What is the most likely diagnosis?","opts":[{"t":"Argyll Robertson pupil","ok":false,"why":"Small, irregular, bilateral pupils that accommodate but do not react; associated with neurosyphilis."},{"t":"Compressive third nerve palsy","ok":false,"why":"Would cause ptosis and ophthalmoplegia, and the pupil would not react to near."},{"t":"Horner syndrome","ok":false,"why":"Causes a small (miotic) pupil with ptosis."},{"t":"Holmes-Adie syndrome","ok":true,"why":"Tonic pupil (light-near dissociation, slow near response) with areflexia, usually unilateral, in young women."},{"t":"Pharmacological mydriasis","ok":false,"why":"A pupil blocked by an anticholinergic does not react to either light or near."}],"flip":"Holmes-Adie: dilated tonic pupil with light-near dissociation + absent ankle reflexes; benign; pilocarpine/reading glasses.","check":false},
-{"id":"mrcp1g-neurology-19","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Trigeminal Neuralgia","stem":"A 64-year-old woman has a 3-month history of brief, electric-shock-like pains in her right cheek and upper lip, lasting a few seconds and set off by brushing her teeth or a cold wind. She is pain-free between attacks. Neurological examination, including facial sensation and corneal reflexes, is normal. What is the most appropriate first-line treatment?","opts":[{"t":"Gabapentin","ok":false,"why":"Used for other neuropathic pain; not first-line for trigeminal neuralgia."},{"t":"Amitriptyline","ok":false,"why":"Not effective for paroxysmal trigeminal neuralgia."},{"t":"Carbamazepine","ok":true,"why":"The drug of choice for classical trigeminal neuralgia."},{"t":"Modified-release morphine","ok":false,"why":"Opioids are ineffective in trigeminal neuralgia."},{"t":"Sumatriptan","ok":false,"why":"A migraine/cluster abortive agent."}],"flip":"Trigeminal neuralgia: carbamazepine first line; refer if atypical (sensory loss, age under 40, bilateral) to exclude MS/tumour.","check":false},
-{"id":"mrcp1g-neurology-20","type":"SBA","exam":["MRCP1"],"subject":"neurology","topic":"Essential Tremor","stem":"A 48-year-old man has a 5-year history of shaking of both hands, which is worst when he holds a cup or writes, and better after a glass of wine. His father had a similar tremor. Examination shows a symmetrical postural and action tremor of both upper limbs with no rigidity, bradykinesia or rest tremor. He has mild asthma requiring a salbutamol inhaler and a low-dose inhaled steroid. What is the most appropriate drug treatment?","opts":[{"t":"Propranolol","ok":false,"why":"First-line for essential tremor but contraindicated in asthma."},{"t":"Primidone","ok":true,"why":"Primidone is the alternative first-line drug for essential tremor and suits a patient who cannot take beta-blockers."},{"t":"Levodopa with carbidopa","ok":false,"why":"Treats Parkinson's disease; essential tremor does not respond."},{"t":"Benzhexol (trihexyphenidyl)","ok":false,"why":"An anticholinergic used for parkinsonian tremor/dystonia."},{"t":"Tetrabenazine","ok":false,"why":"Used for chorea (eg Huntington's disease)."}],"flip":"Essential tremor: symmetrical postural tremor, improves with alcohol, often autosomal dominant; propranolol or primidone.","check":false}
+ {
+  "id": "mrcp1g-neurology-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Bell's Palsy",
+  "stem": "A 32-year-old woman presents 30 hours after noticing that she cannot close her right eye and that her mouth droops on the right. She cannot wrinkle her right forehead. There is no ear pain, no rash in or around the ear and hearing is normal. The rest of the neurological examination is normal. Blood pressure is 124/78 mmHg and capillary glucose 5.4 mmol/L. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Oral prednisolone with eye protection",
+    "ok": true,
+    "why": "Idiopathic LMN facial palsy within 72 hours: high-dose prednisolone plus lubrication/taping to protect the cornea."
+   },
+   {
+    "t": "Oral aciclovir alone",
+    "ok": false,
+    "why": "Antiviral monotherapy is not effective; antivirals are only considered as an add-on in severe/complete palsy."
+   },
+   {
+    "t": "Intravenous methylprednisolone 1 g daily for 3 days",
+    "ok": false,
+    "why": "Pulsed IV steroid is an MS relapse regimen, not Bell's palsy treatment."
+   },
+   {
+    "t": "Urgent MRI brain before any treatment",
+    "ok": false,
+    "why": "Forehead involvement indicates an LMN lesion; with no atypical features imaging is not needed and must not delay steroids."
+   },
+   {
+    "t": "Referral for surgical facial nerve decompression",
+    "ok": false,
+    "why": "Decompression is reserved for selected severe cases, not first-line management."
+   }
+  ],
+  "flip": "Bell's palsy: prednisolone within 72 h plus eye protection; forehead involvement = LMN lesion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Facial Nerve Ramsay Hunt Syndrome",
+  "stem": "A 71-year-old man presents with 3 days of severe left ear pain followed by weakness of the whole left side of his face. He reports reduced hearing and tinnitus in the left ear. Examination shows clusters of vesicles in the left external auditory canal and on the pinna, and a left lower motor neurone facial palsy. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Bell's palsy",
+    "ok": false,
+    "why": "Bell's palsy is idiopathic, without vesicles or hearing loss."
+   },
+   {
+    "t": "Ramsay Hunt syndrome",
+    "ok": true,
+    "why": "VZV reactivation in the geniculate ganglion: otalgia, auricular vesicles, LMN facial palsy and vestibulocochlear symptoms."
+   },
+   {
+    "t": "Vestibular schwannoma",
+    "ok": false,
+    "why": "Slowly progressive unilateral hearing loss; facial palsy is late and there are no vesicles."
+   },
+   {
+    "t": "Necrotising (malignant) otitis externa",
+    "ok": false,
+    "why": "Seen in diabetic/immunosuppressed patients with granulation tissue and discharge, not vesicles."
+   },
+   {
+    "t": "Cholesteatoma",
+    "ok": false,
+    "why": "Presents with chronic foul discharge and conductive hearing loss."
+   }
+  ],
+  "flip": "Ramsay Hunt = VZV of geniculate ganglion: ear vesicles + LMN VII palsy + hearing loss; treat with aciclovir plus prednisolone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Acoustic Neuroma",
+  "stem": "A 54-year-old woman reports gradually worsening hearing in her right ear over 18 months, with constant right-sided tinnitus and mild unsteadiness. Rinne's test is positive bilaterally and Weber's test lateralises to the left. The right corneal reflex is reduced. Pure tone audiometry confirms a right-sided sensorineural hearing loss. What is the most appropriate investigation to establish the diagnosis?",
+  "opts": [
+   {
+    "t": "Non-contrast CT head",
+    "ok": false,
+    "why": "CT misses small cerebellopontine angle lesions."
+   },
+   {
+    "t": "Gadolinium-enhanced MRI of the internal auditory meati",
+    "ok": true,
+    "why": "Unilateral SNHL is a vestibular schwannoma until proven otherwise; contrast MRI of the IAMs/CPA is the investigation of choice."
+   },
+   {
+    "t": "Dix-Hallpike manoeuvre",
+    "ok": false,
+    "why": "Tests for BPPV, which causes brief positional vertigo without hearing loss."
+   },
+   {
+    "t": "Caloric testing",
+    "ok": false,
+    "why": "May show canal paresis but does not identify the lesion."
+   },
+   {
+    "t": "Lumbar puncture",
+    "ok": false,
+    "why": "Has no role in diagnosing a CPA tumour."
+   }
+  ],
+  "flip": "Unilateral sensorineural hearing loss + reduced corneal reflex = CPA lesion: MRI IAMs with gadolinium.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Benign Paroxysmal Positional Vertigo",
+  "stem": "A 63-year-old woman has a 2-week history of intense spinning lasting about 20 seconds when she rolls onto her right side in bed or looks up to a high shelf. She has no hearing loss or tinnitus, and is well between episodes. The Dix-Hallpike manoeuvre with the head turned to the right provokes vertigo with upbeating torsional nystagmus after a latency of a few seconds. Neurological examination is otherwise normal. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Betahistine",
+    "ok": false,
+    "why": "Used in Meniere's disease; drugs are ineffective in BPPV."
+   },
+   {
+    "t": "Prochlorperazine",
+    "ok": false,
+    "why": "Vestibular sedatives do not treat the cause and delay compensation."
+   },
+   {
+    "t": "Epley manoeuvre",
+    "ok": true,
+    "why": "Particle repositioning is the mainstay of BPPV treatment and is more effective than home exercises."
+   },
+   {
+    "t": "MRI brain",
+    "ok": false,
+    "why": "Not needed with a typical positive Dix-Hallpike and normal examination."
+   },
+   {
+    "t": "Brandt-Daroff exercises as first-line treatment",
+    "ok": false,
+    "why": "A home alternative when Epley cannot be done, but less effective."
+   }
+  ],
+  "flip": "BPPV: Dix-Hallpike to diagnose, Epley manoeuvre to treat; medication is ineffective.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cluster Headache",
+  "stem": "A 36-year-old man who smokes has had excruciating left retro-orbital pain for 3 weeks. Attacks last about 45 minutes, wake him at roughly the same time each night and leave him pacing the room. During attacks his left eye waters and becomes red, and his left nostril runs. He had a similar 6-week period 2 years ago. Neurological examination between attacks is normal. Which is the most appropriate acute treatment for an attack?",
+  "opts": [
+   {
+    "t": "Oral co-codamol",
+    "ok": false,
+    "why": "Oral analgesics act too slowly and are ineffective in cluster headache."
+   },
+   {
+    "t": "Subcutaneous sumatriptan 6 mg",
+    "ok": true,
+    "why": "Subcutaneous (or nasal) triptan, along with high-flow oxygen, is effective acute therapy."
+   },
+   {
+    "t": "Oxygen 2 L/min via nasal cannulae",
+    "ok": false,
+    "why": "Oxygen must be high-flow (100% at 12-15 L/min via non-rebreathe mask) to work."
+   },
+   {
+    "t": "Verapamil",
+    "ok": false,
+    "why": "This is the drug of choice for prevention, not acute attacks."
+   },
+   {
+    "t": "Indometacin",
+    "ok": false,
+    "why": "Indometacin is used in paroxysmal hemicrania and hemicrania continua."
+   }
+  ],
+  "flip": "Acute cluster headache: high-flow 100% oxygen or subcutaneous/nasal sumatriptan; prevent with verapamil.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cluster Headache",
+  "stem": "A 41-year-old man has episodic cluster headache with bouts lasting 8-10 weeks, each with up to three attacks a day. Subcutaneous sumatriptan helps but he is exceeding the maximum daily dose. He wants a preventive treatment for his current cluster period. Which drug is the treatment of choice?",
+  "opts": [
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "First-line migraine prophylaxis, not effective in cluster headache."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "Used for migraine and tension-type headache prophylaxis."
+   },
+   {
+    "t": "Verapamil",
+    "ok": true,
+    "why": "Verapamil is first-line cluster prophylaxis; it is titrated with ECG monitoring for heart block."
+   },
+   {
+    "t": "Topiramate",
+    "ok": false,
+    "why": "A second-line alternative when verapamil fails."
+   },
+   {
+    "t": "Pizotifen",
+    "ok": false,
+    "why": "A migraine prophylactic with no role in cluster headache."
+   }
+  ],
+  "flip": "Cluster prophylaxis = verapamil (check ECG for PR prolongation/heart block during titration).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cerebral Venous Sinus Thrombosis",
+  "stem": "A 27-year-old woman taking the combined oral contraceptive pill presents with a 5-day history of progressively worsening generalised headache, worse on lying down, and vomiting. This morning she had a generalised tonic-clonic seizure. She has bilateral papilloedema and no focal deficit. Non-contrast CT head is reported as normal. What is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "Lumbar puncture with opening pressure",
+    "ok": false,
+    "why": "LP before excluding venous thrombosis may miss the diagnosis; a raised pressure is non-specific."
+   },
+   {
+    "t": "MRI brain with MR venography",
+    "ok": true,
+    "why": "Investigation of choice for suspected CVST (CT venography if MRI unavailable); plain CT is often normal."
+   },
+   {
+    "t": "CT angiography of the circle of Willis",
+    "ok": false,
+    "why": "Arterial-phase imaging is for aneurysm/SAH and does not assess the venous sinuses."
+   },
+   {
+    "t": "Electroencephalogram",
+    "ok": false,
+    "why": "Does not identify the cause of a provoked seizure with raised ICP."
+   },
+   {
+    "t": "Carotid duplex ultrasound",
+    "ok": false,
+    "why": "Assesses extracranial arterial disease, irrelevant here."
+   }
+  ],
+  "flip": "Headache + raised ICP + seizure in a woman on the COCP/postpartum: MRI with MR venography for CVST.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cerebral Venous Sinus Thrombosis",
+  "stem": "A 34-year-old woman, 2 weeks postpartum, presents with headache and right arm weakness. MR venography confirms thrombosis of the superior sagittal sinus, and MRI shows a small haemorrhagic venous infarct in the left parietal lobe. Platelets are 245 x 10^9/L (150-400) and coagulation screen is normal. What is the most appropriate initial treatment?",
+  "opts": [
+   {
+    "t": "Withhold anticoagulation and repeat imaging in 1 week",
+    "ok": false,
+    "why": "Haemorrhagic venous infarction is not a contraindication; withholding anticoagulation risks clot extension."
+   },
+   {
+    "t": "Aspirin 300 mg daily",
+    "ok": false,
+    "why": "Antiplatelets are not the treatment of venous thrombosis."
+   },
+   {
+    "t": "Therapeutic-dose low molecular weight heparin",
+    "ok": true,
+    "why": "Anticoagulate with LMWH/UFH even when intracranial haemorrhage is present, then switch to oral anticoagulation for 3-12 months."
+   },
+   {
+    "t": "Systemic intravenous alteplase",
+    "ok": false,
+    "why": "Thrombolysis is reserved for selected refractory cases, given endovascularly in specialist centres."
+   },
+   {
+    "t": "Immediate decompressive craniectomy",
+    "ok": false,
+    "why": "Only for life-threatening raised ICP or extensive infarction."
+   }
+  ],
+  "flip": "CVST: anticoagulate with heparin even if there is haemorrhagic venous infarction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Idiopathic Intracranial Hypertension",
+  "stem": "A 26-year-old woman with a BMI of 38 kg/m2 has had daily headaches for 2 months, with pulsatile 'whooshing' tinnitus and brief episodes of greying of vision on standing. She has bilateral papilloedema with enlarged blind spots, and visual acuity is 6/6 in both eyes. MRI brain with MR venography is normal. Lumbar puncture shows an opening pressure of 36 cmH2O with normal CSF constituents. In addition to weight loss, what is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Acetazolamide",
+    "ok": true,
+    "why": "A carbonic anhydrase inhibitor that lowers CSF production; first-line medical therapy alongside weight reduction."
+   },
+   {
+    "t": "Ventriculoperitoneal shunt",
+    "ok": false,
+    "why": "CSF diversion is reserved for refractory or recurrent disease with threatened vision."
+   },
+   {
+    "t": "Nimodipine",
+    "ok": false,
+    "why": "Used to prevent vasospasm after subarachnoid haemorrhage."
+   },
+   {
+    "t": "Regular sumatriptan",
+    "ok": false,
+    "why": "Does not lower intracranial pressure and risks medication overuse headache."
+   },
+   {
+    "t": "Optic nerve sheath fenestration",
+    "ok": false,
+    "why": "Only for significant threat to vision; acuity is normal here."
+   }
+  ],
+  "flip": "IIH: weight loss + acetazolamide; surgery (shunt/optic nerve sheath fenestration) if vision is threatened or treatment fails.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Guillain-Barré Syndrome",
+  "stem": "A 42-year-old man is admitted with 4 days of progressive weakness that started in his feet and now affects his thighs and hands. Two weeks earlier he had bloody diarrhoea. He has flaccid weakness, absent reflexes throughout and mild distal sensory loss. Oxygen saturation is 97% on air and he denies breathlessness. Which bedside measurement is most important for monitoring his respiratory function?",
+  "opts": [
+   {
+    "t": "Peak expiratory flow rate",
+    "ok": false,
+    "why": "Measures airway obstruction and does not reliably track neuromuscular weakness."
+   },
+   {
+    "t": "Oxygen saturation",
+    "ok": false,
+    "why": "Desaturation is a late sign of ventilatory failure."
+   },
+   {
+    "t": "Arterial blood gas",
+    "ok": false,
+    "why": "Hypercapnia appears late; it is not the serial bedside test of choice."
+   },
+   {
+    "t": "Forced vital capacity",
+    "ok": true,
+    "why": "Serial FVC detects neuromuscular ventilatory failure early and guides when to involve ICU."
+   },
+   {
+    "t": "Respiratory rate",
+    "ok": false,
+    "why": "Useful but insensitive compared with spirometric FVC."
+   }
+  ],
+  "flip": "GBS: monitor FVC serially (not PEFR or SpO2); falling FVC signals impending ventilatory failure.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Guillain-Barré Syndrome",
+  "stem": "A 29-year-old woman presents with a 1-week history of ascending limb weakness and paraesthesia 3 weeks after an upper respiratory tract infection. She is areflexic. Lumbar puncture is performed on day 8 of symptoms. Which CSF result is most consistent with the likely diagnosis?",
+  "opts": [
+   {
+    "t": "White cells 210/mm3 (mainly lymphocytes), protein 0.9 g/L, glucose low",
+    "ok": false,
+    "why": "Pleocytosis with low glucose suggests TB or fungal meningitis; a high cell count should prompt a search for alternatives to GBS."
+   },
+   {
+    "t": "White cells 2/mm3, protein 1.6 g/L, glucose normal",
+    "ok": true,
+    "why": "Albuminocytological dissociation: raised protein with a normal cell count and glucose."
+   },
+   {
+    "t": "White cells 3/mm3, protein 0.3 g/L, glucose normal, unpaired oligoclonal bands",
+    "ok": false,
+    "why": "Typical of multiple sclerosis (intrathecal IgG synthesis)."
+   },
+   {
+    "t": "White cells 1500/mm3 (mainly neutrophils), protein 2.5 g/L, glucose low",
+    "ok": false,
+    "why": "Bacterial meningitis picture."
+   },
+   {
+    "t": "Xanthochromia with normal protein",
+    "ok": false,
+    "why": "Indicates subarachnoid haemorrhage."
+   }
+  ],
+  "flip": "GBS CSF: high protein with normal white cell count (albuminocytological dissociation).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 63-year-old man has 9 months of progressive weakness. He has wasting of the small muscles of both hands, fasciculations in the arms and tongue, brisk reflexes in all four limbs and extensor plantar responses. Sensation is normal throughout, eye movements are normal and there is no sphincter disturbance. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Cervical spondylotic myelopathy",
+    "ok": false,
+    "why": "Usually causes sensory signs and does not produce tongue fasciculation (bulbar involvement)."
+   },
+   {
+    "t": "Amyotrophic lateral sclerosis",
+    "ok": true,
+    "why": "Mixed UMN and LMN signs across bulbar and limb regions with no sensory loss is ALS, the commonest MND."
+   },
+   {
+    "t": "Myasthenia gravis",
+    "ok": false,
+    "why": "Fatigable weakness without wasting, fasciculation or UMN signs; eye movements often affected."
+   },
+   {
+    "t": "Multifocal motor neuropathy with conduction block",
+    "ok": false,
+    "why": "A pure LMN syndrome with reduced reflexes; no UMN signs."
+   },
+   {
+    "t": "Inclusion body myositis",
+    "ok": false,
+    "why": "A myopathy (finger flexor/quadriceps weakness) without fasciculation or UMN signs."
+   }
+  ],
+  "flip": "MND/ALS: mixed UMN + LMN signs, no sensory loss, eye movements and sphincters spared.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 58-year-old woman with newly diagnosed amyotrophic lateral sclerosis is started on riluzole. Which statement about this drug is correct?",
+  "opts": [
+   {
+    "t": "It inhibits acetylcholinesterase and improves muscle strength",
+    "ok": false,
+    "why": "That describes pyridostigmine, used in myasthenia gravis."
+   },
+   {
+    "t": "It reverses established muscle wasting",
+    "ok": false,
+    "why": "It has no effect on established weakness."
+   },
+   {
+    "t": "It inhibits glutamate release and requires monitoring of liver function tests",
+    "ok": true,
+    "why": "Riluzole reduces glutamate-mediated excitotoxicity, extends survival by a few months and can cause hepatotoxicity and neutropenia."
+   },
+   {
+    "t": "It prolongs median survival by about 5 years",
+    "ok": false,
+    "why": "Benefit is modest, roughly 2-4 months."
+   },
+   {
+    "t": "It is a GABA-B agonist used for spasticity",
+    "ok": false,
+    "why": "That is baclofen, used for symptom control."
+   }
+  ],
+  "flip": "Riluzole = glutamate-release inhibitor, the only drug shown to prolong survival in MND (by months); monitor LFTs and FBC.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Multiple Sclerosis",
+  "stem": "A 31-year-old woman with relapsing-remitting multiple sclerosis presents with a 6-day history of new numbness and weakness of her left leg that is now affecting her walking. Urinalysis and CRP are normal. She is mobile with a stick and wishes to be managed at home. What is the most appropriate treatment for this relapse?",
+  "opts": [
+   {
+    "t": "Oral methylprednisolone 500 mg daily for 5 days",
+    "ok": true,
+    "why": "Recommended regimen for a disabling relapse once infection is excluded; IV 1 g for 3 days is used if admission is needed."
+   },
+   {
+    "t": "Oral prednisolone 10 mg daily for 3 months",
+    "ok": false,
+    "why": "Low-dose prolonged steroid has no role and adds toxicity."
+   },
+   {
+    "t": "Plasma exchange",
+    "ok": false,
+    "why": "Reserved for severe steroid-refractory demyelination."
+   },
+   {
+    "t": "Natalizumab infusion",
+    "ok": false,
+    "why": "A disease-modifying drug that prevents relapses; it does not treat an acute one."
+   },
+   {
+    "t": "Intravenous immunoglobulin",
+    "ok": false,
+    "why": "Not effective for MS relapses."
+   }
+  ],
+  "flip": "MS relapse: exclude infection, then methylprednisolone 500 mg orally for 5 days (1 g IV for 3 days if admitted).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Multiple Sclerosis",
+  "stem": "A 29-year-old woman with relapsing-remitting multiple sclerosis has had one relapse in the past 2 years. She is planning a pregnancy within the next year and asks about disease-modifying treatment. Which drug can be continued if she becomes pregnant?",
+  "opts": [
+   {
+    "t": "Fingolimod",
+    "ok": false,
+    "why": "Teratogenic; must be stopped at least 2 months before conception."
+   },
+   {
+    "t": "Teriflunomide",
+    "ok": false,
+    "why": "Teratogenic, with a long half-life needing accelerated elimination."
+   },
+   {
+    "t": "Cladribine",
+    "ok": false,
+    "why": "Contraindicated in pregnancy; contraception is needed during and after treatment."
+   },
+   {
+    "t": "Glatiramer acetate",
+    "ok": true,
+    "why": "Glatiramer and interferon beta (and natalizumab up to 34 weeks) may be used in pregnancy."
+   },
+   {
+    "t": "Alemtuzumab",
+    "ok": false,
+    "why": "Pregnancy should be avoided for 4 months after a course."
+   }
+  ],
+  "flip": "DMTs compatible with pregnancy: interferon beta, glatiramer acetate, natalizumab (to 34 weeks).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Epilepsy and Seizures",
+  "stem": "A 28-year-old woman with juvenile myoclonic epilepsy that is well controlled on lamotrigine monotherapy tells you she hopes to conceive in the next few months. Which is the most appropriate advice?",
+  "opts": [
+   {
+    "t": "Stop lamotrigine now and restart after the first trimester",
+    "ok": false,
+    "why": "Stopping risks seizures, which are dangerous to mother and fetus; lamotrigine is one of the safer AEDs."
+   },
+   {
+    "t": "Switch to sodium valproate for better seizure control",
+    "ok": false,
+    "why": "Valproate is highly teratogenic and must be avoided in those who may conceive."
+   },
+   {
+    "t": "Take folic acid 400 micrograms daily once pregnancy is confirmed",
+    "ok": false,
+    "why": "Women taking AEDs need the high dose, started before conception."
+   },
+   {
+    "t": "Take folic acid 5 mg daily before conception and through the first trimester",
+    "ok": true,
+    "why": "High-dose folic acid is advised pre-conception and for the first 3 months for women with epilepsy on AEDs."
+   },
+   {
+    "t": "Start vitamin K now and continue throughout pregnancy",
+    "ok": false,
+    "why": "Maternal vitamin K is given from 36 weeks for enzyme-inducing AEDs such as phenytoin."
+   }
+  ],
+  "flip": "Epilepsy and pregnancy: folic acid 5 mg pre-conception to 12 weeks; avoid valproate; anomaly scan at 18-20 weeks.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Epidural Haematoma",
+  "stem": "A 19-year-old man is hit on the side of the head by a cricket ball. He is briefly unconscious, then talks normally for 2 hours before becoming drowsy with a GCS of 9 and a dilated right pupil. CT head shows a right temporal biconvex hyperdense collection that does not cross suture lines. Which vessel is most likely to have been damaged?",
+  "opts": [
+   {
+    "t": "Bridging cortical veins",
+    "ok": false,
+    "why": "Bridging vein tears cause subdural haematomas (crescent-shaped, cross sutures)."
+   },
+   {
+    "t": "Middle meningeal artery",
+    "ok": true,
+    "why": "Lies beneath the pterion; about 75% of extradural haematomas involve it."
+   },
+   {
+    "t": "Middle cerebral artery",
+    "ok": false,
+    "why": "Injury causes intracerebral or subarachnoid bleeding, not an extradural lens."
+   },
+   {
+    "t": "Superior sagittal sinus",
+    "ok": false,
+    "why": "A venous sinus injury is a less common cause, typically at the vertex."
+   },
+   {
+    "t": "Anterior communicating artery",
+    "ok": false,
+    "why": "Common aneurysm site causing spontaneous subarachnoid haemorrhage."
+   }
+  ],
+  "flip": "Extradural haematoma: pterion trauma, middle meningeal artery, lucid interval, biconvex lens that does not cross sutures.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Holmes-Adie Syndrome",
+  "stem": "A 30-year-old woman notices in the mirror that her left pupil is larger than her right. The left pupil reacts minimally to light, both direct and consensual, but constricts slowly and sustainedly on near focusing. Eye movements and eyelids are normal. Ankle reflexes are absent bilaterally. Serum syphilis serology is negative. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Argyll Robertson pupil",
+    "ok": false,
+    "why": "Small, irregular, bilateral pupils that accommodate but do not react; associated with neurosyphilis."
+   },
+   {
+    "t": "Compressive third nerve palsy",
+    "ok": false,
+    "why": "Would cause ptosis and ophthalmoplegia, and the pupil would not react to near."
+   },
+   {
+    "t": "Horner syndrome",
+    "ok": false,
+    "why": "Causes a small (miotic) pupil with ptosis."
+   },
+   {
+    "t": "Holmes-Adie syndrome",
+    "ok": true,
+    "why": "Tonic pupil (light-near dissociation, slow near response) with areflexia, usually unilateral, in young women."
+   },
+   {
+    "t": "Pharmacological mydriasis",
+    "ok": false,
+    "why": "A pupil blocked by an anticholinergic does not react to either light or near."
+   }
+  ],
+  "flip": "Holmes-Adie: dilated tonic pupil with light-near dissociation + absent ankle reflexes; benign; pilocarpine/reading glasses.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Trigeminal Neuralgia",
+  "stem": "A 64-year-old woman has a 3-month history of brief, electric-shock-like pains in her right cheek and upper lip, lasting a few seconds and set off by brushing her teeth or a cold wind. She is pain-free between attacks. Neurological examination, including facial sensation and corneal reflexes, is normal. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Gabapentin",
+    "ok": false,
+    "why": "Used for other neuropathic pain; not first-line for trigeminal neuralgia."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "Not effective for paroxysmal trigeminal neuralgia."
+   },
+   {
+    "t": "Carbamazepine",
+    "ok": true,
+    "why": "The drug of choice for classical trigeminal neuralgia."
+   },
+   {
+    "t": "Modified-release morphine",
+    "ok": false,
+    "why": "Opioids are ineffective in trigeminal neuralgia."
+   },
+   {
+    "t": "Sumatriptan",
+    "ok": false,
+    "why": "A migraine/cluster abortive agent."
+   }
+  ],
+  "flip": "Trigeminal neuralgia: carbamazepine first line; refer if atypical (sensory loss, age under 40, bilateral) to exclude MS/tumour.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Essential Tremor",
+  "stem": "A 48-year-old man has a 5-year history of shaking of both hands, which is worst when he holds a cup or writes, and better after a glass of wine. His father had a similar tremor. Examination shows a symmetrical postural and action tremor of both upper limbs with no rigidity, bradykinesia or rest tremor. He has mild asthma requiring a salbutamol inhaler and a low-dose inhaled steroid. What is the most appropriate drug treatment?",
+  "opts": [
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "First-line for essential tremor but contraindicated in asthma."
+   },
+   {
+    "t": "Primidone",
+    "ok": true,
+    "why": "Primidone is the alternative first-line drug for essential tremor and suits a patient who cannot take beta-blockers."
+   },
+   {
+    "t": "Levodopa with carbidopa",
+    "ok": false,
+    "why": "Treats Parkinson's disease; essential tremor does not respond."
+   },
+   {
+    "t": "Benzhexol (trihexyphenidyl)",
+    "ok": false,
+    "why": "An anticholinergic used for parkinsonian tremor/dystonia."
+   },
+   {
+    "t": "Tetrabenazine",
+    "ok": false,
+    "why": "Used for chorea (eg Huntington's disease)."
+   }
+  ],
+  "flip": "Essential tremor: symmetrical postural tremor, improves with alcohol, often autosomal dominant; propranolol or primidone.",
+  "check": false
+ }
 ]

@@ -1,0 +1,743 @@
+[
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "E. coli Infection",
+  "stem": "A 6-day history of cramps and bloody diarrhoea in a 68-year-old woman follows a farm visit. She is now pale and oliguric. Hb 82 g/L (115-165), platelets 48 x10^9/L (150-400), creatinine 310 µmol/L (45-90), LDH raised, clotting normal. Blood film shows red cell fragments.\nWhich is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Routine platelet transfusion",
+    "ok": false,
+    "why": "Platelets are reserved for bleeding or procedures as they may fuel microthrombi."
+   },
+   {
+    "t": "Supportive care with careful fluid balance and renal replacement if needed",
+    "ok": true,
+    "why": "This is haemolytic uraemic syndrome from Shiga toxin-producing E. coli; treatment is supportive."
+   },
+   {
+    "t": "Oral ciprofloxacin",
+    "ok": false,
+    "why": "Antibiotics are generally avoided as they may increase toxin release."
+   },
+   {
+    "t": "Loperamide",
+    "ok": false,
+    "why": "Antimotility drugs prolong toxin exposure."
+   },
+   {
+    "t": "Intravenous unfractionated heparin",
+    "ok": false,
+    "why": "Anticoagulation does not help and increases bleeding."
+   }
+  ],
+  "flip": "STEC haemolytic uraemic syndrome: supportive care; avoid antibiotics and antimotility drugs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Gastrointestinal Tropical Sprue",
+  "stem": "A 38-year-old man who lived in southern India for 2 years has 4 months of diarrhoea, weight loss and glossitis. Folate and vitamin B12 are low. Coeliac serology and stool tests for parasites are negative. Duodenal biopsies show partial villous atrophy.\nWhich is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Lifelong gluten-free diet",
+    "ok": false,
+    "why": "Negative serology and the travel history argue against coeliac disease."
+   },
+   {
+    "t": "Short course of oral prednisolone",
+    "ok": false,
+    "why": "It is not an inflammatory disease treated with steroids."
+   },
+   {
+    "t": "Pancreatic enzyme replacement",
+    "ok": false,
+    "why": "The biopsy shows mucosal rather than pancreatic malabsorption."
+   },
+   {
+    "t": "Prolonged course of doxycycline with folic acid",
+    "ok": true,
+    "why": "Tropical sprue is treated with a tetracycline for months plus folate, and B12 if deficient."
+   },
+   {
+    "t": "Single dose of albendazole",
+    "ok": false,
+    "why": "No helminth has been identified."
+   }
+  ],
+  "flip": "Malabsorption with folate and B12 deficiency after tropical residence: tetracycline plus folic acid.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "HELLP Syndrome",
+  "stem": "A 31-year-old woman at 35 weeks' gestation has epigastric pain and nausea. BP 168/110 mmHg, urine protein 3+. Platelets 62 x10^9/L (150-400), ALT 240 U/L (5-40), LDH 980 U/L (120-250), glucose 5.1 mmol/L.\nAfter magnesium sulfate and blood pressure control, what is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Expedite delivery",
+    "ok": true,
+    "why": "HELLP at this gestation is treated definitively by delivery once the mother is stable."
+   },
+   {
+    "t": "Give ursodeoxycholic acid",
+    "ok": false,
+    "why": "This is for intrahepatic cholestasis of pregnancy."
+   },
+   {
+    "t": "Manage expectantly until 39 weeks",
+    "ok": false,
+    "why": "This risks haemorrhage, hepatic rupture and fetal death."
+   },
+   {
+    "t": "Perform liver biopsy",
+    "ok": false,
+    "why": "It is unnecessary and hazardous with thrombocytopenia."
+   },
+   {
+    "t": "Start plasma exchange",
+    "ok": false,
+    "why": "This is reserved for other microangiopathies or failure to recover after birth."
+   }
+  ],
+  "flip": "HELLP beyond 34 weeks: stabilise, then deliver.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Pregnancy-related Liver Disease",
+  "stem": "A 28-year-old woman at 36 weeks' gestation with twins has vomiting, thirst and jaundice and is becoming confused. Glucose 2.4 mmol/L, bilirubin 110 µmol/L (<21), ALT 320 U/L (5-40), INR 2.3, creatinine 170 µmol/L (45-90), platelets 140 x10^9/L.\nWhich is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Hyperemesis gravidarum",
+    "ok": false,
+    "why": "It presents in early pregnancy."
+   },
+   {
+    "t": "HELLP syndrome",
+    "ok": false,
+    "why": "Marked thrombocytopenia and haemolysis dominate, and hypoglycaemia is unusual."
+   },
+   {
+    "t": "Intrahepatic cholestasis of pregnancy",
+    "ok": false,
+    "why": "It causes itching without liver failure."
+   },
+   {
+    "t": "Acute fatty liver of pregnancy",
+    "ok": true,
+    "why": "Hypoglycaemia, coagulopathy, encephalopathy and kidney injury indicate liver failure from microvesicular fat."
+   },
+   {
+    "t": "Gilbert syndrome",
+    "ok": false,
+    "why": "It causes only mild unconjugated hyperbilirubinaemia."
+   }
+  ],
+  "flip": "Hypoglycaemia and coagulopathy in late pregnancy point to acute fatty liver: deliver urgently.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Haemorrhoids",
+  "stem": "A 46-year-old man has painless bright red bleeding and prolapse that reduces spontaneously after defecation. Sigmoidoscopy confirms second-degree haemorrhoids. Symptoms persist despite 3 months of fibre and fluids.\nWhich is the most appropriate next treatment?",
+  "opts": [
+   {
+    "t": "Long-term topical corticosteroid",
+    "ok": false,
+    "why": "Prolonged use damages perianal skin and does not treat prolapse."
+   },
+   {
+    "t": "Excisional haemorrhoidectomy",
+    "ok": false,
+    "why": "Surgery is kept for large or refractory disease."
+   },
+   {
+    "t": "Lateral internal sphincterotomy",
+    "ok": false,
+    "why": "This is an operation for chronic fissure."
+   },
+   {
+    "t": "Rubber band ligation",
+    "ok": true,
+    "why": "It is the usual outpatient procedure for persistent first to third degree haemorrhoids."
+   },
+   {
+    "t": "Topical glyceryl trinitrate",
+    "ok": false,
+    "why": "This treats anal fissure."
+   }
+  ],
+  "flip": "Persistent second-degree haemorrhoids: band above the dentate line.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Food Allergy and Intolerance",
+  "stem": "A 24-year-old man of East Asian origin has bloating, flatulence and watery stools within hours of drinking milk. Weight is stable and blood tests, including coeliac serology, are normal.\nWhich mechanism best explains his diarrhoea?",
+  "opts": [
+   {
+    "t": "Failure of bile acid reabsorption in the ileum",
+    "ok": false,
+    "why": "This is unrelated to milk ingestion."
+   },
+   {
+    "t": "Toxin activation of enterocyte adenylate cyclase",
+    "ok": false,
+    "why": "This causes infective secretory diarrhoea."
+   },
+   {
+    "t": "IgE-mediated mast cell degranulation to casein",
+    "ok": false,
+    "why": "Milk allergy causes urticaria, wheeze or anaphylaxis quickly."
+   },
+   {
+    "t": "Osmotic load and bacterial fermentation of undigested lactose",
+    "ok": true,
+    "why": "Low lactase activity leaves lactose in the gut, drawing water and producing gas."
+   },
+   {
+    "t": "T-cell mediated villous atrophy",
+    "ok": false,
+    "why": "Serology and clinical picture do not suggest enteropathy."
+   }
+  ],
+  "flip": "Lactose intolerance causes osmotic diarrhoea and gas, not an immune reaction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Vascular Lesions of the Colon",
+  "stem": "A 79-year-old woman has recurrent iron deficiency anaemia from caecal angiodysplasia. She has an ejection systolic murmur radiating to the carotids.\nWhich haemostatic abnormality is most likely to contribute to her bleeding?",
+  "opts": [
+   {
+    "t": "Excess systemic fibrinolysis from plasmin activation",
+    "ok": false,
+    "why": "This is not the recognised link."
+   },
+   {
+    "t": "Immune destruction of platelets",
+    "ok": false,
+    "why": "This is unrelated to aortic stenosis."
+   },
+   {
+    "t": "Loss of high-molecular-weight von Willebrand factor multimers",
+    "ok": true,
+    "why": "Shear stress across a stenotic aortic valve promotes their cleavage (Heyde syndrome)."
+   },
+   {
+    "t": "Inhibitory antibodies against factor VIII",
+    "ok": false,
+    "why": "Acquired haemophilia causes large soft-tissue bleeds and is not linked to the valve."
+   },
+   {
+    "t": "Vitamin K-dependent clotting factor deficiency",
+    "ok": false,
+    "why": "Nothing suggests malnutrition, liver disease or anticoagulation."
+   }
+  ],
+  "flip": "Aortic stenosis plus angiodysplasia: acquired von Willebrand syndrome; valve replacement can help.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Parasitic Infections",
+  "stem": "A 55-year-old man born in Jamaica is about to start high-dose prednisolone. He has intermittent diarrhoea and eosinophils 1.4 x10^9/L (<0.4). Strongyloides serology is positive.\nWhich is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Diethylcarbamazine",
+    "ok": false,
+    "why": "This treats filarial infection."
+   },
+   {
+    "t": "Ivermectin",
+    "ok": true,
+    "why": "It is first line; treatment prevents steroid-induced hyperinfection."
+   },
+   {
+    "t": "Nitazoxanide",
+    "ok": false,
+    "why": "This is used for cryptosporidium and giardia."
+   },
+   {
+    "t": "Metronidazole",
+    "ok": false,
+    "why": "This treats protozoa such as Giardia and amoebae."
+   },
+   {
+    "t": "Praziquantel",
+    "ok": false,
+    "why": "This treats schistosomes and tapeworms."
+   }
+  ],
+  "flip": "Treat Strongyloides with ivermectin before immunosuppression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Bowel Obstruction",
+  "stem": "A 74-year-old man 4 days after hip surgery has marked painless abdominal distension. CT shows a caecum of 12.5 cm without a mechanical cause. Electrolytes are corrected, opioids stopped and conservative measures have failed over 48 hours.\nWhich is the most appropriate next treatment?",
+  "opts": [
+   {
+    "t": "Oral lactulose",
+    "ok": false,
+    "why": "Fermentation adds gas and distension."
+   },
+   {
+    "t": "Barium follow-through",
+    "ok": false,
+    "why": "This is not a treatment and is unhelpful here."
+   },
+   {
+    "t": "Intravenous neostigmine with cardiac monitoring",
+    "ok": true,
+    "why": "Acetylcholinesterase inhibition decompresses acute colonic pseudo-obstruction; bradycardia is the key risk."
+   },
+   {
+    "t": "Right hemicolectomy",
+    "ok": false,
+    "why": "Surgery is reserved for perforation, ischaemia or failure of decompression."
+   },
+   {
+    "t": "Oral loperamide",
+    "ok": false,
+    "why": "Antimotility drugs worsen it."
+   }
+  ],
+  "flip": "Acute colonic pseudo-obstruction failing conservative care: neostigmine or colonoscopic decompression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Portal Hypertension",
+  "stem": "A 57-year-old man with cirrhosis and ascites has creatinine rising from 80 to 210 µmol/L. Diuretics have been stopped and albumin given for 2 days without improvement. Urine sodium is 6 mmol/L, urinalysis is bland, renal ultrasound is normal and there is no infection or shock.\nWhich is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Naproxen",
+    "ok": false,
+    "why": "NSAIDs precipitate kidney injury in cirrhosis."
+   },
+   {
+    "t": "Terlipressin with intravenous albumin",
+    "ok": true,
+    "why": "This is hepatorenal syndrome; splanchnic vasoconstriction restores effective circulating volume."
+   },
+   {
+    "t": "Large volume 0.9% sodium chloride",
+    "ok": false,
+    "why": "Saline mainly accumulates as ascites."
+   },
+   {
+    "t": "Propranolol at an increased dose",
+    "ok": false,
+    "why": "It may lower arterial pressure and worsen kidney function."
+   },
+   {
+    "t": "Furosemide infusion",
+    "ok": false,
+    "why": "Diuretics worsen renal hypoperfusion."
+   }
+  ],
+  "flip": "Hepatorenal syndrome: terlipressin plus albumin, and assess for transplant.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Gallstones and Gallbladder Disease",
+  "stem": "A 72-year-old woman has right upper quadrant pain, rigors and jaundice. Temperature 39.1°C, BP 94/58 mmHg. Bilirubin 96 µmol/L (<21), ALP 420 U/L (30-130). Ultrasound shows a dilated common bile duct with a stone. Fluids and intravenous antibiotics are started.\nWhat is the most appropriate next intervention?",
+  "opts": [
+   {
+    "t": "Elective cholecystectomy in 6 weeks",
+    "ok": false,
+    "why": "This does not drain the obstructed duct."
+   },
+   {
+    "t": "Percutaneous cholecystostomy",
+    "ok": false,
+    "why": "This drains the gallbladder, not a blocked common bile duct reliably."
+   },
+   {
+    "t": "Oral ursodeoxycholic acid",
+    "ok": false,
+    "why": "It has no role in acute obstruction."
+   },
+   {
+    "t": "Magnetic resonance cholangiopancreatography in 1 week",
+    "ok": false,
+    "why": "The stone is already shown and delay is dangerous."
+   },
+   {
+    "t": "Urgent endoscopic retrograde cholangiopancreatography",
+    "ok": true,
+    "why": "Acute cholangitis with obstruction needs prompt biliary drainage."
+   }
+  ],
+  "flip": "Cholangitis: antibiotics plus urgent biliary drainage by ERCP.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Systemic Sclerosis",
+  "stem": "A 49-year-old woman with Raynaud phenomenon, tight skin over her fingers and telangiectasia has worsening heartburn and dysphagia.\nWhich finding is most likely on oesophageal manometry?",
+  "opts": [
+   {
+    "t": "Absent peristalsis with failure of lower sphincter relaxation",
+    "ok": false,
+    "why": "This is achalasia."
+   },
+   {
+    "t": "Premature distal contractions with normal sphincter relaxation",
+    "ok": false,
+    "why": "This describes distal oesophageal spasm."
+   },
+   {
+    "t": "Very high-amplitude peristaltic contractions",
+    "ok": false,
+    "why": "This is a hypercontractile oesophagus."
+   },
+   {
+    "t": "Weak or absent distal peristalsis with a low lower sphincter pressure",
+    "ok": true,
+    "why": "Smooth muscle atrophy and fibrosis affect the lower oesophagus."
+   },
+   {
+    "t": "Isolated weakness of pharyngeal and upper sphincter muscle",
+    "ok": false,
+    "why": "Striated muscle disease such as myositis does this."
+   }
+  ],
+  "flip": "Systemic sclerosis: hypotensive lower sphincter and poor peristalsis cause severe reflux.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Hepatobiliary Tumours",
+  "stem": "A 66-year-old man with hepatitis B cirrhosis has a new 3 cm liver lesion on surveillance. Multiphase CT shows arterial phase hyperenhancement with washout in the portal venous phase. AFP is 18 kU/L (<10).\nWhich is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Repeat ultrasound in 6 months",
+    "ok": false,
+    "why": "Delay would allow a treatable tumour to progress."
+   },
+   {
+    "t": "Refer to the liver multidisciplinary team for treatment of hepatocellular carcinoma",
+    "ok": true,
+    "why": "Typical vascular features in cirrhosis are diagnostic without biopsy."
+   },
+   {
+    "t": "Percutaneous biopsy to confirm the diagnosis before referral",
+    "ok": false,
+    "why": "Biopsy is unnecessary with typical imaging and risks seeding."
+   },
+   {
+    "t": "Treat empirically for liver abscess",
+    "ok": false,
+    "why": "The enhancement pattern and absence of fever do not fit."
+   },
+   {
+    "t": "Exclude malignancy because AFP is below 400 kU/L",
+    "ok": false,
+    "why": "Many hepatocellular carcinomas have low AFP."
+   }
+  ],
+  "flip": "In cirrhosis, arterial enhancement with washout diagnoses hepatocellular carcinoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Viral Hepatitis",
+  "stem": "A 29-year-old woman at 12 weeks' gestation is HBsAg positive, HBeAg positive, with HBV DNA 8.0 x10^7 IU/mL (high) and normal ALT.\nWhich plan best reduces transmission to her baby?",
+  "opts": [
+   {
+    "t": "Infant vaccination at 8 weeks only",
+    "ok": false,
+    "why": "Vaccine must start at birth."
+   },
+   {
+    "t": "Maternal hepatitis B vaccination",
+    "ok": false,
+    "why": "She is already infected."
+   },
+   {
+    "t": "Elective caesarean section without infant prophylaxis",
+    "ok": false,
+    "why": "Caesarean section does not replace immunoprophylaxis."
+   },
+   {
+    "t": "Peginterferon alfa from now until delivery",
+    "ok": false,
+    "why": "Interferon is contraindicated in pregnancy."
+   },
+   {
+    "t": "Tenofovir in the third trimester, with infant vaccine and immunoglobulin at birth",
+    "ok": true,
+    "why": "High viral load needs maternal antiviral therapy in addition to infant immunoprophylaxis."
+   }
+  ],
+  "flip": "High maternal HBV DNA: tenofovir in late pregnancy plus birth-dose vaccine and immunoglobulin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Pancreas Regional Anatomy",
+  "stem": "A 61-year-old man with a mass in the uncinate process of the pancreas is assessed for resection.\nWhich vessels pass directly in front of the uncinate process?",
+  "opts": [
+   {
+    "t": "Right renal artery and vein",
+    "ok": false,
+    "why": "These lie behind the head, not in front of the uncinate process."
+   },
+   {
+    "t": "Splenic artery and vein",
+    "ok": false,
+    "why": "These relate to the body and tail."
+   },
+   {
+    "t": "Coeliac trunk and left gastric artery",
+    "ok": false,
+    "why": "These lie above the neck of the pancreas."
+   },
+   {
+    "t": "Inferior mesenteric artery and vein",
+    "ok": false,
+    "why": "The artery arises lower and does not cross it."
+   },
+   {
+    "t": "Superior mesenteric artery and vein",
+    "ok": true,
+    "why": "The uncinate process hooks behind these vessels."
+   }
+  ],
+  "flip": "The uncinate process lies behind the superior mesenteric vessels.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Portal Hypertension",
+  "stem": "A 53-year-old woman with compensated cirrhosis has medium-sized oesophageal varices that have never bled. Pulse 82/min, BP 124/78 mmHg.\nWhich drug is most appropriate for primary prophylaxis?",
+  "opts": [
+   {
+    "t": "Isosorbide mononitrate alone",
+    "ok": false,
+    "why": "It is not recommended as monotherapy."
+   },
+   {
+    "t": "Bisoprolol",
+    "ok": false,
+    "why": "Selective beta-1 blockade does not cause splanchnic vasoconstriction."
+   },
+   {
+    "t": "Carvedilol",
+    "ok": true,
+    "why": "Non-selective beta blockade with alpha-1 blockade lowers portal pressure."
+   },
+   {
+    "t": "Terlipressin",
+    "ok": false,
+    "why": "This is an intravenous drug for acute bleeding and hepatorenal syndrome."
+   },
+   {
+    "t": "Omeprazole",
+    "ok": false,
+    "why": "Acid suppression does not lower portal pressure."
+   }
+  ],
+  "flip": "Primary prophylaxis: a non-selective beta blocker such as carvedilol, or band ligation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Viral Hepatitis",
+  "stem": "Regarding viral hepatitis:",
+  "items": [
+   {
+    "t": "Hepatitis D requires hepatitis B surface antigen to produce infectious virions",
+    "ok": true,
+    "why": "It is a defective virus using the HBsAg envelope."
+   },
+   {
+    "t": "Hepatitis E carries a high maternal mortality in late pregnancy",
+    "ok": true,
+    "why": "This is notably so with genotype 1."
+   },
+   {
+    "t": "Hepatitis A commonly causes chronic liver disease",
+    "ok": false,
+    "why": "It causes acute, self-limiting infection."
+   },
+   {
+    "t": "Anti-HCV antibody positivity proves current infection",
+    "ok": false,
+    "why": "HCV RNA is needed; antibody persists after clearance."
+   },
+   {
+    "t": "Hepatitis B is a DNA virus",
+    "ok": true,
+    "why": "It replicates through an RNA intermediate using reverse transcriptase."
+   }
+  ],
+  "flip": "Confirm active hepatitis C with RNA; hepatitis D needs hepatitis B.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Colonic Polyps",
+  "stem": "Regarding colonic polyps:",
+  "items": [
+   {
+    "t": "Larger adenomas have a higher risk of malignancy",
+    "ok": true,
+    "why": "Size is a major predictor."
+   },
+   {
+    "t": "Villous histology carries a lower risk than tubular histology",
+    "ok": false,
+    "why": "Villous adenomas carry a higher risk."
+   },
+   {
+    "t": "A large villous adenoma can cause hypokalaemia",
+    "ok": true,
+    "why": "It can secrete potassium-rich mucus."
+   },
+   {
+    "t": "Serrated lesions have no malignant potential",
+    "ok": false,
+    "why": "Sessile serrated lesions can progress via the serrated pathway."
+   },
+   {
+    "t": "Lynch syndrome is caused by DNA mismatch repair gene variants",
+    "ok": true,
+    "why": "It leads to microsatellite instability with few polyps."
+   }
+  ],
+  "flip": "Polyp risk rises with size, villous architecture and dysplasia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-gastroenterology-and-hepatology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "gastroenterology-and-hepatology",
+  "topic": "Hepatobiliary Tumours",
+  "stem": "Regarding liver and biliary tumours:",
+  "items": [
+   {
+    "t": "Primary sclerosing cholangitis predisposes to cholangiocarcinoma",
+    "ok": true,
+    "why": "Chronic biliary inflammation drives it."
+   },
+   {
+    "t": "Liver haemangiomas usually require resection",
+    "ok": false,
+    "why": "Most are asymptomatic and need no treatment."
+   },
+   {
+    "t": "Hepatic adenomas are associated with oestrogen-containing contraceptives",
+    "ok": true,
+    "why": "Stopping oestrogen is advised."
+   },
+   {
+    "t": "Focal nodular hyperplasia frequently undergoes malignant change",
+    "ok": false,
+    "why": "It is benign without meaningful malignant potential."
+   },
+   {
+    "t": "Liver fluke infection is a risk factor for cholangiocarcinoma",
+    "ok": true,
+    "why": "Opisthorchis and Clonorchis are implicated."
+   }
+  ],
+  "flip": "Most benign liver lesions are left alone; adenomas need oestrogen withdrawal and assessment.",
+  "check": false
+ }
+]

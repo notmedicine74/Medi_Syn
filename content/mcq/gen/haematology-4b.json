@@ -93,9 +93,9 @@
     "why": "Oxidised Fe3+ cannot bind oxygen."
    },
    {
-    "t": "Pulse oximetry typically reads around 85% regardless of arterial PaO2.",
+    "t": "At high methaemoglobin levels, pulse oximetry tends to plateau at around 85%.",
     "ok": true,
-    "why": "Characteristic saturation gap with SpO2 ~85%."
+    "why": "Methaemoglobin absorbs both wavelengths similarly, so the reading drifts towards 85% whatever the true saturation."
    },
    {
     "t": "Dapsone and topical local anaesthetics such as benzocaine are recognised causes.",
@@ -114,7 +114,7 @@
    }
   ],
   "flip": "MetHb: chocolate blood, SpO2 ~85% with normal PaO2; methylene blue unless G6PD deficient.",
-  "check": true
+  "check": false
  },
  {
   "id": "mrcp1g-haematology-4b-04",
@@ -227,7 +227,7 @@
    {
     "t": "It is most common in young children.",
     "ok": true,
-    "why": "Commonest cause of AKI in children."
+    "why": "Most cases occur in children under 5 years."
    }
   ],
   "flip": "HUS: post-bloody diarrhoea, MAHA + low platelets + AKI, DAT negative, supportive care.",

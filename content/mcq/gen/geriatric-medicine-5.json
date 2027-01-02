@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-geriatric-medicine-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Bipolar Disorder",
+  "stem": "A 76-year-old woman on long-term lithium has 5 days of coarse tremor, unsteadiness and confusion. She recently started a new tablet. Serum lithium is 2.1 mmol/L (0.4-0.8) and creatinine 138 µmol/L (45-90). Which new drug is most likely responsible?",
+  "opts": [
+   {
+    "t": "Salbutamol",
+    "ok": false,
+    "why": "It does not reduce renal lithium clearance."
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false,
+    "why": "It has little effect on lithium clearance."
+   },
+   {
+    "t": "Paracetamol",
+    "ok": false,
+    "why": "It does not alter lithium excretion."
+   },
+   {
+    "t": "Bendroflumethiazide",
+    "ok": true,
+    "why": "Thiazides cause sodium loss and increased proximal lithium reabsorption."
+   },
+   {
+    "t": "Lansoprazole",
+    "ok": false,
+    "why": "It is not a usual cause of lithium accumulation."
+   }
+  ],
+  "flip": "Thiazides, ACE inhibitors and NSAIDs raise lithium levels.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Nausea and Vomiting",
+  "stem": "An 81-year-old man with Parkinson's disease has nausea after an increase in co-careldopa. ECG shows a QTc of 430 ms and he has no cardiac disease. Which antiemetic is most appropriate for short-term use?",
+  "opts": [
+   {
+    "t": "Levomepromazine",
+    "ok": false,
+    "why": "Its antidopaminergic action worsens parkinsonism."
+   },
+   {
+    "t": "Haloperidol",
+    "ok": false,
+    "why": "It can cause severe motor deterioration."
+   },
+   {
+    "t": "Domperidone",
+    "ok": true,
+    "why": "It blocks peripheral dopamine receptors and crosses the blood-brain barrier poorly."
+   },
+   {
+    "t": "Prochlorperazine",
+    "ok": false,
+    "why": "This phenothiazine blocks striatal dopamine receptors."
+   },
+   {
+    "t": "Metoclopramide",
+    "ok": false,
+    "why": "It crosses into the brain and worsens parkinsonism."
+   }
+  ],
+  "flip": "In Parkinson's disease use domperidone with cardiac caution; avoid central dopamine antagonists.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Antimicrobial Resistance and Stewardship",
+  "stem": "An 86-year-old woman in a care home has cloudy, strong-smelling urine. She is afebrile, eating normally and at her cognitive baseline, with no urinary symptoms. A urine dipstick taken by staff is positive for nitrites and leucocytes. What is the most appropriate action?",
+  "opts": [
+   {
+    "t": "Start co-amoxiclav for 5 days",
+    "ok": false,
+    "why": "Broad-spectrum use increases C. difficile risk."
+   },
+   {
+    "t": "Start trimethoprim for 7 days",
+    "ok": false,
+    "why": "Dipstick results alone do not justify antibiotics."
+   },
+   {
+    "t": "Send urine culture and treat any growth",
+    "ok": false,
+    "why": "Growth is expected and does not indicate infection."
+   },
+   {
+    "t": "No antibiotic; monitor and encourage fluids",
+    "ok": true,
+    "why": "Asymptomatic bacteriuria is common in older people and should not be treated."
+   },
+   {
+    "t": "Start nitrofurantoin for 3 days",
+    "ok": false,
+    "why": "Treatment without symptoms brings harm and resistance."
+   }
+  ],
+  "flip": "Do not dipstick or treat asymptomatic older people for urine infection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Antimicrobial Resistance and Stewardship",
+  "stem": "An 83-year-old man develops six watery stools a day after a course of co-amoxiclav. Stool is positive for Clostridioides difficile toxin. Temperature is 37.6 °C, WCC 12 x 10^9/L (4-11), and creatinine is at baseline. This is his first episode. What is the recommended first-line treatment?",
+  "opts": [
+   {
+    "t": "Oral vancomycin",
+    "ok": true,
+    "why": "It is the first-line agent for a first episode in UK guidance."
+   },
+   {
+    "t": "Intravenous vancomycin",
+    "ok": false,
+    "why": "It does not reach adequate concentrations in the bowel lumen."
+   },
+   {
+    "t": "Oral ciprofloxacin",
+    "ok": false,
+    "why": "Fluoroquinolones promote C. difficile infection."
+   },
+   {
+    "t": "Oral loperamide",
+    "ok": false,
+    "why": "Antimotility drugs can precipitate toxic megacolon."
+   },
+   {
+    "t": "Faecal microbiota transplant",
+    "ok": false,
+    "why": "This is for recurrent disease."
+   }
+  ],
+  "flip": "First C. difficile episode: stop the culprit antibiotic and give oral vancomycin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Hearing Loss",
+  "stem": "A 72-year-old man woke yesterday with muffled hearing in his right ear and tinnitus. Otoscopy is normal. With a 512 Hz tuning fork, Weber lateralises to the left and air conduction is louder than bone conduction on the right. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Same-day ENT referral for audiometry and steroids",
+    "ok": true,
+    "why": "Sudden sensorineural loss is an emergency where early corticosteroids may help recovery."
+   },
+   {
+    "t": "Olive oil drops and review in 2 weeks",
+    "ok": false,
+    "why": "The ear canal is clear."
+   },
+   {
+    "t": "Amoxicillin for 5 days",
+    "ok": false,
+    "why": "There are no signs of infection."
+   },
+   {
+    "t": "Routine audiology referral for hearing aid",
+    "ok": false,
+    "why": "Delay risks permanent loss."
+   },
+   {
+    "t": "Reassurance that this is presbycusis",
+    "ok": false,
+    "why": "Presbycusis is gradual and symmetrical."
+   }
+  ],
+  "flip": "Sudden unilateral sensorineural deafness needs urgent ENT assessment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Hearing Loss",
+  "stem": "A 70-year-old woman reports reduced hearing in her left ear. With a 512 Hz tuning fork, bone conduction is louder than air conduction on the left and Weber lateralises to the left. Which is the most likely cause?",
+  "opts": [
+   {
+    "t": "Impacted cerumen",
+    "ok": true,
+    "why": "Bone conduction louder than air, with Weber to the affected side, indicates conductive loss, which occluding wax causes."
+   },
+   {
+    "t": "Ménière's disease",
+    "ok": false,
+    "why": "It causes sensorineural loss."
+   },
+   {
+    "t": "Aminoglycoside ototoxicity",
+    "ok": false,
+    "why": "It causes bilateral sensorineural loss."
+   },
+   {
+    "t": "Presbycusis",
+    "ok": false,
+    "why": "This is bilateral sensorineural loss."
+   },
+   {
+    "t": "Vestibular schwannoma",
+    "ok": false,
+    "why": "This causes sensorineural loss with Weber to the other side."
+   }
+  ],
+  "flip": "Conductive loss: bone beats air and Weber goes to the bad ear.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Intracranial Haemorrhage",
+  "stem": "An 80-year-old woman taking dabigatran for atrial fibrillation presents 90 minutes after sudden hemiparesis. CT shows an intracerebral haemorrhage. Her last dose was 4 hours ago. Which agent is most appropriate to reverse anticoagulation?",
+  "opts": [
+   {
+    "t": "Protamine sulfate",
+    "ok": false,
+    "why": "It reverses heparin."
+   },
+   {
+    "t": "Vitamin K",
+    "ok": false,
+    "why": "It reverses warfarin only."
+   },
+   {
+    "t": "Tranexamic acid alone",
+    "ok": false,
+    "why": "It does not neutralise the anticoagulant."
+   },
+   {
+    "t": "Idarucizumab",
+    "ok": true,
+    "why": "This monoclonal antibody fragment binds dabigatran specifically."
+   },
+   {
+    "t": "Andexanet alfa",
+    "ok": false,
+    "why": "This targets factor Xa inhibitors."
+   }
+  ],
+  "flip": "Dabigatran is reversed with idarucizumab.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Intracranial Haemorrhage",
+  "stem": "A 79-year-old man with mild memory impairment and no hypertension has a second right parietal lobar haemorrhage. Susceptibility-weighted MRI shows multiple microbleeds confined to cortical and subcortical regions. What is the most likely underlying cause?",
+  "opts": [
+   {
+    "t": "Cerebral amyloid angiopathy",
+    "ok": true,
+    "why": "Recurrent lobar bleeds with cortical microbleeds in older people are typical."
+   },
+   {
+    "t": "Arteriovenous malformation",
+    "ok": false,
+    "why": "It does not produce numerous microbleeds."
+   },
+   {
+    "t": "Ruptured berry aneurysm",
+    "ok": false,
+    "why": "This causes subarachnoid haemorrhage."
+   },
+   {
+    "t": "Hypertensive arteriopathy",
+    "ok": false,
+    "why": "Bleeds are usually in basal ganglia, thalamus or pons."
+   },
+   {
+    "t": "Cerebral venous sinus thrombosis",
+    "ok": false,
+    "why": "It does not explain widespread cortical microbleeds."
+   }
+  ],
+  "flip": "Recurrent lobar haemorrhage in the elderly suggests amyloid angiopathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Subarachnoid Haemorrhage",
+  "stem": "A 69-year-old woman is 5 days after coiling of a ruptured aneurysm. Na is 124 mmol/L (135-145). She is thirsty, has postural hypotension and a negative fluid balance. Urine sodium is 80 mmol/L and urine osmolality 520 mOsm/kg. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Oral tolvaptan",
+    "ok": false,
+    "why": "Aquaresis would worsen hypovolaemia."
+   },
+   {
+    "t": "Fluid restriction to 750 mL a day",
+    "ok": false,
+    "why": "Restriction risks cerebral ischaemia when volume depleted."
+   },
+   {
+    "t": "Oral demeclocycline",
+    "ok": false,
+    "why": "It is for chronic SIADH, not salt wasting."
+   },
+   {
+    "t": "Intravenous furosemide",
+    "ok": false,
+    "why": "This increases sodium and water loss."
+   },
+   {
+    "t": "Intravenous sodium chloride",
+    "ok": true,
+    "why": "Cerebral salt wasting causes hypovolaemia and needs salt and volume."
+   }
+  ],
+  "flip": "Hyponatraemia with hypovolaemia after SAH is salt wasting: replace salt and water.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Dementia",
+  "stem": "A 78-year-old man with hypertension and previous stroke has cognitive decline that has progressed in sudden steps. He has prominent slowing and poor planning, with relatively preserved memory, and brisk reflexes on the left. What is the most important management to slow progression?",
+  "opts": [
+   {
+    "t": "Start risperidone",
+    "ok": false,
+    "why": "It increases stroke risk in dementia."
+   },
+   {
+    "t": "Start levodopa",
+    "ok": false,
+    "why": "There is no evidence of dopaminergic deficiency."
+   },
+   {
+    "t": "Start memantine",
+    "ok": false,
+    "why": "It is not recommended for pure vascular dementia."
+   },
+   {
+    "t": "Start donepezil",
+    "ok": false,
+    "why": "Cholinesterase inhibitors are not recommended for pure vascular dementia."
+   },
+   {
+    "t": "Treat vascular risk factors",
+    "ok": true,
+    "why": "Vascular dementia management centres on preventing further infarcts."
+   }
+  ],
+  "flip": "Pure vascular dementia: control vascular risk; no cholinesterase inhibitor or memantine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Depression",
+  "stem": "An 82-year-old man has 3 months of low mood, early waking, poor appetite and weight loss. He takes warfarin, and had a gastrointestinal bleed last year. Which antidepressant is most suitable?",
+  "opts": [
+   {
+    "t": "Citalopram",
+    "ok": false,
+    "why": "SSRIs impair platelet serotonin and add bleeding risk."
+   },
+   {
+    "t": "Mirtazapine",
+    "ok": true,
+    "why": "It helps sleep and appetite and has less bleeding risk than SSRIs."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "Anticholinergic and cardiac effects make it unsuitable."
+   },
+   {
+    "t": "Sertraline",
+    "ok": false,
+    "why": "SSRIs increase bleeding risk with anticoagulants."
+   },
+   {
+    "t": "Venlafaxine",
+    "ok": false,
+    "why": "It also inhibits serotonin reuptake and raises bleeding risk."
+   }
+  ],
+  "flip": "Mirtazapine is useful in older people with insomnia, weight loss or bleeding risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Restless Leg Syndrome",
+  "stem": "A 74-year-old woman took ropinirole for restless legs with initial benefit. Over 6 months, symptoms have begun in the early afternoon, are more intense and now involve her arms, despite dose increases. Serum ferritin is 140 micrograms/L. What is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Peripheral neuropathy",
+    "ok": false,
+    "why": "It would not follow this treatment-related pattern."
+   },
+   {
+    "t": "Dopaminergic augmentation",
+    "ok": true,
+    "why": "Earlier onset, greater intensity and spread during treatment define augmentation."
+   },
+   {
+    "t": "Akathisia from dopamine blockade",
+    "ok": false,
+    "why": "Ropinirole is an agonist, not a blocker."
+   },
+   {
+    "t": "Iron deficiency",
+    "ok": false,
+    "why": "Ferritin is replete."
+   },
+   {
+    "t": "Drug-induced parkinsonism",
+    "ok": false,
+    "why": "Dopamine agonists do not cause parkinsonism."
+   }
+  ],
+  "flip": "Worsening, earlier and spreading restless legs on a dopaminergic drug is augmentation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Venous Leg Ulcer",
+  "stem": "A 79-year-old woman with diabetes has a gaiter-area ulcer with varicose eczema. Foot pulses are hard to feel. Ankle-brachial pressure index is 1.5 in the affected leg. What is the most appropriate next step before compression?",
+  "opts": [
+   {
+    "t": "Apply reduced compression and repeat index in 6 months",
+    "ok": false,
+    "why": "A falsely high index cannot guide any compression safely."
+   },
+   {
+    "t": "Start oral flucloxacillin",
+    "ok": false,
+    "why": "There are no signs of infection."
+   },
+   {
+    "t": "Apply high compression bandaging",
+    "ok": false,
+    "why": "Arterial disease has not been excluded."
+   },
+   {
+    "t": "Toe pressures or arterial duplex",
+    "ok": true,
+    "why": "An index above 1.3 suggests calcified, incompressible arteries and is unreliable."
+   },
+   {
+    "t": "Arrange a skin graft",
+    "ok": false,
+    "why": "Arterial and venous assessment comes first."
+   }
+  ],
+  "flip": "A high ankle-brachial index is falsely reassuring; check toe pressures or duplex.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Acute Limb Ischaemia",
+  "stem": "An 81-year-old man has an embolectomy after 7 hours of leg ischaemia. Two hours later the calf is tense and very painful, especially on passive toe movement. Foot pulses are palpable. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Catheter-directed thrombolysis",
+    "ok": false,
+    "why": "There is no residual thrombosis to treat."
+   },
+   {
+    "t": "Elevation and increased analgesia",
+    "ok": false,
+    "why": "Delay risks muscle necrosis."
+   },
+   {
+    "t": "Repeat embolectomy",
+    "ok": false,
+    "why": "Palpable pulses argue against re-occlusion."
+   },
+   {
+    "t": "Urgent fasciotomy",
+    "ok": true,
+    "why": "Reperfusion oedema has caused compartment syndrome, and pulses may persist."
+   },
+   {
+    "t": "Compression bandaging",
+    "ok": false,
+    "why": "This raises compartment pressure further."
+   }
+  ],
+  "flip": "Pain on passive stretch after revascularisation means compartment syndrome, even with pulses.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Pneumonia",
+  "stem": "An 84-year-old woman with a previous stroke and dysphagia coughs during meals. Two days later she has fever and right lower lobe consolidation. In which position was the aspiration most likely to have occurred to affect the posterior basal segment?",
+  "opts": [
+   {
+    "t": "Lying prone",
+    "ok": false,
+    "why": "This favours anterior segments such as the middle lobe."
+   },
+   {
+    "t": "Lying on the right side",
+    "ok": false,
+    "why": "This favours the right upper lobe posterior segment."
+   },
+   {
+    "t": "Lying on the left side",
+    "ok": false,
+    "why": "This favours dependent segments of the left lung."
+   },
+   {
+    "t": "Lying supine",
+    "ok": false,
+    "why": "This favours the posterior upper lobe and apical lower lobe segments."
+   },
+   {
+    "t": "Sitting upright",
+    "ok": true,
+    "why": "Gravity carries material to the basal segments, more often on the right."
+   }
+  ],
+  "flip": "Upright aspiration goes to basal segments; supine to posterior upper and apical lower.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Giant Cell Arteritis",
+  "stem": "A 75-year-old woman starts prednisolone 40 mg daily for giant cell arteritis. She had a wrist fracture after a simple fall 2 years ago. Calcium and vitamin D levels are normal. What is the most appropriate bone protection?",
+  "opts": [
+   {
+    "t": "Wait until the steroid course ends",
+    "ok": false,
+    "why": "The highest risk is during treatment."
+   },
+   {
+    "t": "Start raloxifene",
+    "ok": false,
+    "why": "It is not first-line for steroid-induced osteoporosis."
+   },
+   {
+    "t": "DXA scan after 1 year of treatment",
+    "ok": false,
+    "why": "Bone loss and fracture risk rise early."
+   },
+   {
+    "t": "Calcium and vitamin D alone",
+    "ok": false,
+    "why": "This is insufficient at high risk."
+   },
+   {
+    "t": "Start a bisphosphonate now",
+    "ok": true,
+    "why": "Age over 70, prior fragility fracture and high-dose steroids justify immediate treatment."
+   }
+  ],
+  "flip": "High-risk older patients starting steroids need immediate bisphosphonate protection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Neutropenia",
+  "stem": "A 72-year-old woman with Graves' disease started carbimazole 5 weeks ago. She has a sore throat and fever of 38.6 °C. Neutrophil count is 0.2 x 10^9/L (2.0-7.5). What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Stop carbimazole; give intravenous antibiotics",
+    "ok": true,
+    "why": "Drug-induced agranulocytosis with fever is treated as neutropenic sepsis."
+   },
+   {
+    "t": "Oral penicillin and review in a week",
+    "ok": false,
+    "why": "This is a medical emergency."
+   },
+   {
+    "t": "Change to propylthiouracil",
+    "ok": false,
+    "why": "Cross-reactivity means another thionamide is contraindicated."
+   },
+   {
+    "t": "Continue carbimazole and add prednisolone",
+    "ok": false,
+    "why": "The culprit drug must be stopped."
+   },
+   {
+    "t": "Halve the carbimazole dose",
+    "ok": false,
+    "why": "Continued exposure can be fatal."
+   }
+  ],
+  "flip": "Sore throat on carbimazole: stop it and check the neutrophil count urgently.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Vaccination and Immunisation",
+  "stem": "Regarding immunisation of older adults:",
+  "items": [
+   {
+    "t": "Inactivated influenza vaccine is offered annually from age 65 in the UK",
+    "ok": true,
+    "why": "It is part of the routine programme."
+   },
+   {
+    "t": "The pneumococcal polysaccharide vaccine produces strong T-cell memory",
+    "ok": false,
+    "why": "Polysaccharide antigens give a largely T-independent response."
+   },
+   {
+    "t": "The recombinant shingles vaccine can be given to immunosuppressed people",
+    "ok": true,
+    "why": "It is not live."
+   },
+   {
+    "t": "A mild cold without fever is a reason to postpone vaccination",
+    "ok": false,
+    "why": "Only significant acute febrile illness warrants delay."
+   },
+   {
+    "t": "Conjugating polysaccharide to a carrier protein improves immunological memory",
+    "ok": true,
+    "why": "It recruits T-cell help."
+   }
+  ],
+  "flip": "Conjugate and inactivated vaccines differ from live ones in memory and safety.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Depression",
+  "stem": "Regarding depression in older adults:",
+  "items": [
+   {
+    "t": "It can present with cognitive impairment that improves with treatment",
+    "ok": true,
+    "why": "This is often called pseudodementia."
+   },
+   {
+    "t": "SSRIs can cause hyponatraemia",
+    "ok": true,
+    "why": "They can provoke inappropriate ADH secretion."
+   },
+   {
+    "t": "Electroconvulsive therapy is contraindicated over the age of 75",
+    "ok": false,
+    "why": "Age alone is no barrier and it can be very effective."
+   },
+   {
+    "t": "Older men are at particularly high risk of completed suicide after self-harm",
+    "ok": true,
+    "why": "Suicidal intent and completion after self-harm are higher in older people, especially men."
+   },
+   {
+    "t": "Tricyclic antidepressants are preferred in people with heart block",
+    "ok": false,
+    "why": "They prolong conduction and are dangerous."
+   }
+  ],
+  "flip": "Treat late-life depression actively, watching sodium, falls and suicide risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-geriatric-medicine-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "geriatric-medicine",
+  "topic": "Intracranial Haemorrhage",
+  "stem": "Regarding subdural haematoma:",
+  "items": [
+   {
+    "t": "It usually results from tearing of bridging veins",
+    "ok": true,
+    "why": "Brain atrophy stretches these veins."
+   },
+   {
+    "t": "Chronic collections appear hypodense compared with brain on CT",
+    "ok": true,
+    "why": "Blood breaks down over weeks."
+   },
+   {
+    "t": "It typically appears as a biconvex collection limited by skull sutures",
+    "ok": false,
+    "why": "That describes extradural haematoma."
+   },
+   {
+    "t": "Long-term alcohol excess increases the risk",
+    "ok": true,
+    "why": "Atrophy, falls and coagulopathy contribute."
+   },
+   {
+    "t": "A fluctuating conscious level can occur",
+    "ok": true,
+    "why": "It is a recognised feature, especially in chronic cases."
+   }
+  ],
+  "flip": "Crescentic collection in an older faller with fluctuating consciousness suggests subdural haematoma.",
+  "check": false
+ }
+]

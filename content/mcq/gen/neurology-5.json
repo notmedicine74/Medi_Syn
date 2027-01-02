@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-neurology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Myelopathy",
+  "stem": "A 66-year-old man with prostate cancer has 2 weeks of worsening thoracic back pain and 1 day of leg weakness. He has a sensory level at T8 and brisk knee reflexes.\nWhat is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Lumbar puncture for cytology",
+    "ok": false,
+    "why": "This does not diagnose compression and may worsen it."
+   },
+   {
+    "t": "Isotope bone scan as an outpatient",
+    "ok": false,
+    "why": "This delays diagnosis and does not show the cord."
+   },
+   {
+    "t": "MRI of the lumbar spine within 2 weeks",
+    "ok": false,
+    "why": "The level is thoracic and the timescale is far too slow."
+   },
+   {
+    "t": "Plain thoracic spine radiograph and analgesia",
+    "ok": false,
+    "why": "A radiograph cannot exclude compression."
+   },
+   {
+    "t": "Dexamethasone and MRI of the whole spine within 24 hours",
+    "ok": true,
+    "why": "Suspected metastatic cord compression needs steroid, urgent whole-spine imaging and definitive treatment."
+   }
+  ],
+  "flip": "New neurology with cancer and back pain: steroids and urgent whole-spine MRI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Spinal Cord Lesions",
+  "stem": "A 71-year-old man wakes after repair of a thoracoabdominal aortic aneurysm unable to move his legs. Pain and temperature sensation are lost below T10, but joint position and vibration sense are preserved.\nWhich is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Posterior spinal artery infarction",
+    "ok": false,
+    "why": "This would impair vibration and position sense."
+   },
+   {
+    "t": "Brown-Sequard syndrome",
+    "ok": false,
+    "why": "Hemisection gives asymmetric, crossed findings."
+   },
+   {
+    "t": "Anterior spinal artery infarction",
+    "ok": true,
+    "why": "The anterior two-thirds of the cord is affected while the dorsal columns are spared."
+   },
+   {
+    "t": "Guillain-Barré syndrome",
+    "ok": false,
+    "why": "A sharp sensory level and dissociated loss indicate a cord lesion."
+   },
+   {
+    "t": "Central cord syndrome",
+    "ok": false,
+    "why": "This typically affects the arms more than the legs."
+   }
+  ],
+  "flip": "Paraplegia with spinothalamic loss but intact dorsal columns is an anterior cord syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Spinal Cord Lesions",
+  "stem": "A 34-year-old woman has painless burns on her fingers. Pain and temperature sensation are lost over both shoulders and arms in a cape distribution, while light touch and proprioception are preserved.\nDamage to which structure explains the sensory loss?",
+  "opts": [
+   {
+    "t": "Ventral horn cells",
+    "ok": false,
+    "why": "These are lower motor neurones and cause weakness and wasting."
+   },
+   {
+    "t": "Dorsal root ganglia",
+    "ok": false,
+    "why": "All sensory modalities would be affected."
+   },
+   {
+    "t": "Dorsal columns",
+    "ok": false,
+    "why": "Damage would affect proprioception and vibration."
+   },
+   {
+    "t": "Lateral corticospinal tracts",
+    "ok": false,
+    "why": "These carry motor rather than sensory signals."
+   },
+   {
+    "t": "Decussating fibres in the ventral white commissure",
+    "ok": true,
+    "why": "A central syrinx interrupts crossing spinothalamic fibres at the affected levels."
+   }
+  ],
+  "flip": "Cape-like dissociated sensory loss suggests syringomyelia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Neuroanatomy",
+  "stem": "A 59-year-old man has difficulty seeing the upper left part of his visual field. Perimetry confirms a left superior homonymous quadrantanopia.\nWhere is the lesion most likely to be?",
+  "opts": [
+   {
+    "t": "Right temporal lobe",
+    "ok": true,
+    "why": "Fibres of Meyer's loop carry the contralateral superior field through the temporal lobe."
+   },
+   {
+    "t": "Right optic nerve",
+    "ok": false,
+    "why": "This causes a defect in one eye only."
+   },
+   {
+    "t": "Right parietal lobe",
+    "ok": false,
+    "why": "This gives a left inferior quadrantanopia."
+   },
+   {
+    "t": "Optic chiasm",
+    "ok": false,
+    "why": "This gives a bitemporal defect."
+   },
+   {
+    "t": "Left temporal lobe",
+    "ok": false,
+    "why": "This affects the right visual field."
+   }
+  ],
+  "flip": "Temporal lesions affect the contralateral upper quadrant; parietal lesions the lower.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Cerebellum Neuroanatomy",
+  "stem": "A 52-year-old man with alcohol dependence has a broad-based gait and cannot sit or stand steadily. Finger-nose testing is almost normal and there is no nystagmus.\nWhich part of the cerebellum is most affected?",
+  "opts": [
+   {
+    "t": "Anterior superior vermis",
+    "ok": true,
+    "why": "Midline damage causes truncal and gait ataxia with relative sparing of the arms."
+   },
+   {
+    "t": "Lateral cerebellar hemisphere",
+    "ok": false,
+    "why": "This causes ipsilateral limb incoordination."
+   },
+   {
+    "t": "Flocculonodular lobe",
+    "ok": false,
+    "why": "Damage causes prominent nystagmus and vestibular features."
+   },
+   {
+    "t": "Cerebellar tonsils",
+    "ok": false,
+    "why": "Herniation causes headache and brainstem signs."
+   },
+   {
+    "t": "Dentate nucleus",
+    "ok": false,
+    "why": "This typically produces limb intention tremor."
+   }
+  ],
+  "flip": "Vermis lesions give truncal ataxia; hemisphere lesions give ipsilateral limb ataxia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Guillain-Barré Syndrome",
+  "stem": "A 44-year-old man develops double vision and unsteadiness a week after a sore throat. He has bilateral ophthalmoplegia, limb ataxia and absent reflexes, with normal power.\nWhich antibody is most likely to be present?",
+  "opts": [
+   {
+    "t": "Anti-GQ1b",
+    "ok": true,
+    "why": "Ophthalmoplegia, ataxia and areflexia form Miller Fisher syndrome."
+   },
+   {
+    "t": "Anti-aquaporin-4",
+    "ok": false,
+    "why": "This causes optic neuritis and myelitis."
+   },
+   {
+    "t": "Anti-Hu",
+    "ok": false,
+    "why": "This paraneoplastic antibody causes a sensory neuronopathy."
+   },
+   {
+    "t": "Anti-acetylcholine receptor",
+    "ok": false,
+    "why": "Myasthenia does not cause ataxia or areflexia."
+   },
+   {
+    "t": "Anti-GM1",
+    "ok": false,
+    "why": "This is linked to motor variants and multifocal motor neuropathy."
+   }
+  ],
+  "flip": "Miller Fisher syndrome is strongly associated with anti-GQ1b.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Multiple Sclerosis",
+  "stem": "A 36-year-old woman with highly active multiple sclerosis has received natalizumab for 3 years. Over 6 weeks she develops progressive right-sided weakness and language difficulty. MRI shows a large, non-enhancing subcortical white matter lesion without mass effect.\nWhich is the most likely cause?",
+  "opts": [
+   {
+    "t": "Glioblastoma",
+    "ok": false,
+    "why": "This usually enhances and exerts mass effect."
+   },
+   {
+    "t": "JC virus reactivation",
+    "ok": true,
+    "why": "Natalizumab limits immune cell entry to the brain, predisposing to progressive multifocal leukoencephalopathy."
+   },
+   {
+    "t": "Cerebral toxoplasmosis",
+    "ok": false,
+    "why": "Lesions are usually ring-enhancing with oedema."
+   },
+   {
+    "t": "Herpes simplex encephalitis",
+    "ok": false,
+    "why": "This is acute with fever and mainly temporal lobe change."
+   },
+   {
+    "t": "Typical multiple sclerosis relapse",
+    "ok": false,
+    "why": "Steady progression over weeks with this appearance is atypical."
+   }
+  ],
+  "flip": "Natalizumab plus subacute progressive deficit: think PML and check JC virus in CSF.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Headache-Primary and Secondary",
+  "stem": "A 29-year-old woman has migraine with four attacks a month despite acute treatment. She has mild asthma requiring inhalers, has a BMI of 31 kg/m2 and may wish to conceive within a year.\nWhich preventive drug is most appropriate?",
+  "opts": [
+   {
+    "t": "Sodium valproate",
+    "ok": false,
+    "why": "It is highly teratogenic and should not be used for this."
+   },
+   {
+    "t": "Sumatriptan daily",
+    "ok": false,
+    "why": "Triptans are for acute use and daily use causes medication-overuse headache."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": true,
+    "why": "It is an option when beta-blockers are contraindicated and pregnancy limits other agents."
+   },
+   {
+    "t": "Topiramate",
+    "ok": false,
+    "why": "It is teratogenic and requires a pregnancy prevention programme."
+   },
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "Beta-blockers should be avoided in asthma."
+   }
+  ],
+  "flip": "Choose migraine prophylaxis around comorbidity and pregnancy plans.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Headache-Primary and Secondary",
+  "stem": "A 38-year-old woman has 15 attacks a day of severe right periorbital pain, each lasting about 10 minutes, with lacrimation and nasal congestion. MRI of the brain is normal.\nWhich drug is most likely to abolish the attacks?",
+  "opts": [
+   {
+    "t": "Carbamazepine",
+    "ok": false,
+    "why": "This is first line for trigeminal neuralgia."
+   },
+   {
+    "t": "Indometacin",
+    "ok": true,
+    "why": "Frequent short side-locked autonomic attacks suggest paroxysmal hemicrania, which responds completely to indometacin."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "It is used for migraine and tension-type headache."
+   },
+   {
+    "t": "Verapamil",
+    "ok": false,
+    "why": "This is the main preventive for cluster headache."
+   },
+   {
+    "t": "Sumatriptan",
+    "ok": false,
+    "why": "It is effective in cluster headache but not characteristically here."
+   }
+  ],
+  "flip": "Many short cluster-like attacks: trial indometacin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Trigeminal Neuralgia",
+  "stem": "A 70-year-old woman started carbamazepine 5 weeks ago for trigeminal neuralgia. Her pain has resolved but she is now drowsy and unsteady. She is clinically euvolaemic with blood pressure 138/78 mmHg. Sodium is 119 mmol/L (133-146), potassium 4.2 mmol/L (3.5-5.3), serum osmolality is low, urine osmolality is 520 mOsm/kg and urine sodium is 58 mmol/L.\nWhat is the most likely mechanism of the hyponatraemia?",
+  "opts": [
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Urine would be maximally dilute."
+   },
+   {
+    "t": "Inappropriate antidiuretic effect",
+    "ok": true,
+    "why": "Carbamazepine increases ADH activity, causing water retention with concentrated urine."
+   },
+   {
+    "t": "Nephrogenic diabetes insipidus",
+    "ok": false,
+    "why": "This causes water loss and tends to raise sodium."
+   },
+   {
+    "t": "Mineralocorticoid deficiency",
+    "ok": false,
+    "why": "Hypovolaemia, low blood pressure and a raised potassium would be expected."
+   },
+   {
+    "t": "Salt loss from diarrhoea",
+    "ok": false,
+    "why": "This would cause hypovolaemia with a low urine sodium."
+   }
+  ],
+  "flip": "Carbamazepine and oxcarbazepine can cause SIADH-type hyponatraemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Epilepsy and Seizures",
+  "stem": "A 32-year-old office worker, who holds only a car driving licence, has had a single unprovoked generalised seizure. Neurological examination, MRI and EEG are normal.\nWhat should he be told about driving his car in the UK?",
+  "opts": [
+   {
+    "t": "He need not inform the DVLA as tests are normal",
+    "ok": false,
+    "why": "The duty to notify applies regardless of test results."
+   },
+   {
+    "t": "He must stop, notify the DVLA and usually wait 6 months",
+    "ok": true,
+    "why": "A first unprovoked seizure with low recurrence risk usually means 6 months off for a car licence."
+   },
+   {
+    "t": "He must surrender his licence permanently",
+    "ok": false,
+    "why": "Relicensing is possible."
+   },
+   {
+    "t": "He must stop for 5 years",
+    "ok": false,
+    "why": "A 5-year period applies to bus and lorry licences after a first seizure."
+   },
+   {
+    "t": "He may continue if seizure-free for 1 week",
+    "ok": false,
+    "why": "This is far shorter than the required period."
+   }
+  ],
+  "flip": "Car licence after a first unprovoked seizure: usually 6 months; vocational licence: 5 years.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Periodic Paralysis",
+  "stem": "A 12-year-old boy has brief episodes of limb weakness when resting after football or after eating bananas. His father is similarly affected. During an attack potassium is 5.8 mmol/L (3.5-5.3).\nA mutation affecting which channel is most likely?",
+  "opts": [
+   {
+    "t": "Ryanodine receptor",
+    "ok": false,
+    "why": "Mutations predispose to malignant hyperthermia."
+   },
+   {
+    "t": "Neuronal potassium channel",
+    "ok": false,
+    "why": "These are linked to episodic ataxia type 1 and some epilepsies."
+   },
+   {
+    "t": "Skeletal muscle sodium channel",
+    "ok": true,
+    "why": "Hyperkalaemic periodic paralysis is usually due to SCN4A mutations."
+   },
+   {
+    "t": "Neuronal calcium channel",
+    "ok": false,
+    "why": "CACNA1A mutations cause episodic ataxia type 2 and hemiplegic migraine."
+   },
+   {
+    "t": "Skeletal muscle chloride channel",
+    "ok": false,
+    "why": "CLCN1 mutations cause myotonia congenita."
+   }
+  ],
+  "flip": "Hyperkalaemic periodic paralysis: SCN4A, triggered by rest after exercise and potassium.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "CNS Tumours",
+  "stem": "A 45-year-old woman has headaches. Visual field testing shows a bitemporal defect that is denser in the lower quadrants. Imaging shows a calcified cystic suprasellar mass.\nWhich is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Pituitary macroadenoma",
+    "ok": false,
+    "why": "This compresses from below, affecting upper quadrants first, and rarely calcifies."
+   },
+   {
+    "t": "Vestibular schwannoma",
+    "ok": false,
+    "why": "This arises at the cerebellopontine angle."
+   },
+   {
+    "t": "Craniopharyngioma",
+    "ok": true,
+    "why": "A calcified cystic suprasellar mass compressing the chiasm from above is typical."
+   },
+   {
+    "t": "Medulloblastoma",
+    "ok": false,
+    "why": "This is a cerebellar tumour, mainly of childhood."
+   },
+   {
+    "t": "Primary central nervous system lymphoma",
+    "ok": false,
+    "why": "It is usually a solid periventricular lesion without calcification."
+   }
+  ],
+  "flip": "Lower bitemporal loss suggests compression of the chiasm from above.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Dizziness and Vertigo",
+  "stem": "A 49-year-old woman has recurrent attacks of spinning lasting 1-3 hours with roaring tinnitus and fullness in the left ear. Audiometry shows left low-frequency sensorineural hearing loss.\nWhat is the underlying abnormality?",
+  "opts": [
+   {
+    "t": "Endolymphatic hydrops",
+    "ok": true,
+    "why": "Excess endolymph pressure underlies Ménière disease."
+   },
+   {
+    "t": "Inflammation of the vestibular nerve",
+    "ok": false,
+    "why": "This causes a prolonged single episode without hearing loss."
+   },
+   {
+    "t": "Fixation of the stapes",
+    "ok": false,
+    "why": "This causes conductive hearing loss."
+   },
+   {
+    "t": "Tumour of the vestibular nerve",
+    "ok": false,
+    "why": "Loss is usually progressive and high frequency."
+   },
+   {
+    "t": "Otoconia within the posterior semicircular canal",
+    "ok": false,
+    "why": "This causes positional vertigo lasting seconds without hearing loss."
+   }
+  ],
+  "flip": "Episodic vertigo, tinnitus, fullness and low-frequency loss: Ménière disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Unconsciousness and Coma",
+  "stem": "A 67-year-old man with atrial fibrillation suddenly becomes quadriplegic and unable to speak. He opens his eyes and can answer questions by looking up and down, but cannot move his eyes horizontally.\nOcclusion of which vessel is most likely?",
+  "opts": [
+   {
+    "t": "Anterior cerebral artery",
+    "ok": false,
+    "why": "This mainly causes contralateral leg weakness."
+   },
+   {
+    "t": "Posterior cerebral artery",
+    "ok": false,
+    "why": "This mainly causes a homonymous visual field defect."
+   },
+   {
+    "t": "Basilar artery",
+    "ok": true,
+    "why": "Ventral pontine infarction causes locked-in syndrome with preserved consciousness and vertical gaze."
+   },
+   {
+    "t": "Posterior inferior cerebellar artery",
+    "ok": false,
+    "why": "This causes the lateral medullary syndrome without quadriplegia."
+   },
+   {
+    "t": "Left middle cerebral artery",
+    "ok": false,
+    "why": "This causes right hemiparesis and aphasia, not quadriplegia."
+   }
+  ],
+  "flip": "Locked-in syndrome: ventral pons, usually basilar occlusion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Subdural Haematoma",
+  "stem": "A 74-year-old man taking warfarin is drowsy 6 hours after a fall. CT shows an acute crescent-shaped collection over the right hemisphere with midline shift. INR is 3.4 (0.8-1.2).\nWhich is the most appropriate immediate treatment of the coagulopathy?",
+  "opts": [
+   {
+    "t": "Fresh frozen plasma alone",
+    "ok": false,
+    "why": "It is slower, needs large volumes and is not preferred."
+   },
+   {
+    "t": "Oral vitamin K alone",
+    "ok": false,
+    "why": "The onset is much too slow for intracranial bleeding."
+   },
+   {
+    "t": "Withhold warfarin and repeat INR tomorrow",
+    "ok": false,
+    "why": "This leaves the bleed free to expand."
+   },
+   {
+    "t": "Andexanet alfa",
+    "ok": false,
+    "why": "This is for certain factor Xa inhibitors, not warfarin."
+   },
+   {
+    "t": "Prothrombin complex concentrate and intravenous vitamin K",
+    "ok": true,
+    "why": "This gives rapid reversal and vitamin K sustains the effect."
+   }
+  ],
+  "flip": "Warfarin-associated intracranial bleeding: PCC plus IV vitamin K at once.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Epidural Haematoma",
+  "stem": "A 23-year-old man with an expanding right-sided extradural haematoma becomes less responsive. His right pupil is now dilated and unreactive.\nWhich event best explains the pupil sign?",
+  "opts": [
+   {
+    "t": "Subfalcine herniation of the cingulate gyrus",
+    "ok": false,
+    "why": "This may compress the anterior cerebral artery."
+   },
+   {
+    "t": "Uncal herniation compressing the oculomotor nerve",
+    "ok": true,
+    "why": "Superficial parasympathetic fibres of the third nerve are compressed early by the medial temporal lobe."
+   },
+   {
+    "t": "Tonsillar herniation compressing the medulla",
+    "ok": false,
+    "why": "This causes cardiorespiratory compromise rather than a unilateral dilated pupil."
+   },
+   {
+    "t": "Infarction of the occipital cortex",
+    "ok": false,
+    "why": "Cortical visual loss does not change the pupil."
+   },
+   {
+    "t": "Interruption of the sympathetic chain",
+    "ok": false,
+    "why": "This would make the pupil small."
+   }
+  ],
+  "flip": "A unilateral fixed dilated pupil after head injury signals uncal herniation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Epilepsy and Seizures",
+  "stem": "Regarding antiseizure medicines:",
+  "items": [
+   {
+    "t": "Phenytoin can show saturable (zero-order) elimination.",
+    "ok": true,
+    "why": "Small dose increases can produce large rises in concentration."
+   },
+   {
+    "t": "Sodium valproate increases lamotrigine concentrations.",
+    "ok": true,
+    "why": "It inhibits glucuronidation, raising the risk of rash."
+   },
+   {
+    "t": "Carbamazepine reduces the efficacy of combined oral contraceptives.",
+    "ok": true,
+    "why": "It induces hepatic enzymes."
+   },
+   {
+    "t": "Levetiracetam is a potent inducer of cytochrome P450.",
+    "ok": false,
+    "why": "It has few clinically important enzyme interactions."
+   },
+   {
+    "t": "Carbamazepine is a suitable drug for typical absence seizures.",
+    "ok": false,
+    "why": "It can worsen absence and myoclonic seizures."
+   }
+  ],
+  "flip": "Check interactions and seizure type before choosing an antiseizure medicine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Motor Neurone Disease",
+  "stem": "Regarding motor neurone disease:",
+  "items": [
+   {
+    "t": "Upper and lower motor neurone signs may coexist in the same limb.",
+    "ok": true,
+    "why": "This combination is characteristic of amyotrophic lateral sclerosis."
+   },
+   {
+    "t": "Extraocular muscles are usually affected early.",
+    "ok": false,
+    "why": "Eye movements are typically spared until late."
+   },
+   {
+    "t": "Prominent sensory loss is a typical feature.",
+    "ok": false,
+    "why": "Objective sensory loss suggests another diagnosis."
+   },
+   {
+    "t": "Non-invasive ventilation can prolong survival.",
+    "ok": true,
+    "why": "It helps respiratory failure and improves quality of life."
+   },
+   {
+    "t": "Some patients have associated frontotemporal dementia.",
+    "ok": true,
+    "why": "The conditions share genetic causes such as C9orf72 expansion."
+   }
+  ],
+  "flip": "Mixed motor signs with spared sensation and eye movements.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-neurology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "neurology",
+  "topic": "Headache-Primary and Secondary",
+  "stem": "Regarding acute treatment of migraine:",
+  "items": [
+   {
+    "t": "Triptans are agonists at 5-HT1B/1D receptors.",
+    "ok": true,
+    "why": "This causes cranial vasoconstriction and reduces neuropeptide release."
+   },
+   {
+    "t": "Triptans are suitable in established ischaemic heart disease.",
+    "ok": false,
+    "why": "Their vasoconstrictor effect makes them contraindicated."
+   },
+   {
+    "t": "Combining a triptan with an NSAID or paracetamol is recommended.",
+    "ok": true,
+    "why": "NICE advises combination therapy for acute attacks."
+   },
+   {
+    "t": "Opioids are recommended first-line treatment.",
+    "ok": false,
+    "why": "They are not advised and promote medication-overuse headache."
+   },
+   {
+    "t": "Gepants act by blocking the CGRP receptor.",
+    "ok": true,
+    "why": "They do so without causing vasoconstriction."
+   }
+  ],
+  "flip": "Triptan plus NSAID or paracetamol; avoid opioids.",
+  "check": false
+ }
+]

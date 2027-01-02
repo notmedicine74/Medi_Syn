@@ -1,782 +1,743 @@
 [
-  {
-    "id": "mrcp1g-genetics-4a-01",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Cystic Fibrosis",
-    "stem": "A healthy 28-year-old woman's brother has cystic fibrosis (autosomal recessive). Her parents are unaffected. She has not been tested. What is the probability that she is a carrier?",
-    "opts": [
-      {
-        "t": "1/4",
-        "ok": false,
-        "why": "This is the risk that any child of two carriers is affected, not the carrier risk of an unaffected sib."
-      },
-      {
-        "t": "1/2",
-        "ok": false,
-        "why": "Ignores the knowledge that she is unaffected."
-      },
-      {
-        "t": "2/3",
-        "ok": true,
-        "why": "Of the three unaffected genotypes (AA, Aa, aA), two are carriers."
-      },
-      {
-        "t": "3/4",
-        "ok": false,
-        "why": "This is the chance a child of two carriers is unaffected."
-      },
-      {
-        "t": "1/25",
-        "ok": false,
-        "why": "Approximate general UK population carrier frequency, not relevant with an affected sib."
-      }
-    ],
-    "flip": "Unaffected sib of an AR-affected child: carrier risk 2/3.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-02",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Cystic Fibrosis",
-    "stem": "The woman in a family with cystic fibrosis has a 2/3 chance of being a carrier. Her partner is unrelated, of northern European descent and has no family history; assume a population carrier frequency of 1/25. What is the risk that their first child will have cystic fibrosis?",
-    "opts": [
-      {
-        "t": "1/50",
-        "ok": false,
-        "why": "Omits the 1/4 risk per pregnancy when both are carriers."
-      },
-      {
-        "t": "1/75",
-        "ok": false,
-        "why": "Omits the 1/4 factor applied to 2/3 x 1/25."
-      },
-      {
-        "t": "1/100",
-        "ok": false,
-        "why": "Uses carrier probability 1 for the woman."
-      },
-      {
-        "t": "1/150",
-        "ok": true,
-        "why": "2/3 x 1/25 x 1/4 = 2/300 = 1/150."
-      },
-      {
-        "t": "1/2500",
-        "ok": false,
-        "why": "Approximate population birth incidence of CF, ignoring the family history."
-      }
-    ],
-    "flip": "Offspring risk = P(mother carrier) x P(father carrier) x 1/4.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-03",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Duchenne Muscular Dystrophy",
-    "stem": "A woman whose son has Duchenne muscular dystrophy is shown by DMD gene testing to be a carrier of the familial deletion. She is pregnant again with a male fetus by the same partner. What is the probability that this boy will be affected?",
-    "opts": [
-      {
-        "t": "1/4",
-        "ok": false,
-        "why": "This is the risk for a pregnancy of unknown sex."
-      },
-      {
-        "t": "1/2",
-        "ok": true,
-        "why": "A carrier mother passes the mutant X to half her sons, all of whom are affected."
-      },
-      {
-        "t": "2/3",
-        "ok": false,
-        "why": "Carrier risk of an unaffected sib in AR disease."
-      },
-      {
-        "t": "1",
-        "ok": false,
-        "why": "Only half her sons inherit the mutant X."
-      },
-      {
-        "t": "0",
-        "ok": false,
-        "why": "Sons inherit their X from the mother, so are at risk."
-      }
-    ],
-    "flip": "X-linked recessive carrier mother: 50% of sons affected, 50% of daughters carriers.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-04",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Haemophilia",
-    "stem": "A man with severe haemophilia A and his unaffected, non-carrier wife ask about the risk to their children. Which statement is correct?",
-    "opts": [
-      {
-        "t": "All of their daughters will be obligate carriers",
-        "ok": true,
-        "why": "Every daughter inherits his only X chromosome, carrying the F8 variant."
-      },
-      {
-        "t": "Half of their sons will be affected",
-        "ok": false,
-        "why": "Sons inherit his Y, not his X; none are affected."
-      },
-      {
-        "t": "Half of their daughters will be carriers",
-        "ok": false,
-        "why": "All daughters receive the paternal X."
-      },
-      {
-        "t": "All of their sons will be carriers",
-        "ok": false,
-        "why": "Male-to-male transmission does not occur in X-linked disease."
-      },
-      {
-        "t": "Each child has a 1 in 4 risk of being affected",
-        "ok": false,
-        "why": "No children are affected when the mother is a non-carrier."
-      }
-    ],
-    "flip": "Affected X-linked male: all daughters carriers, no sons affected.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-05",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Huntington’s Disease",
-    "stem": "A 30-year-old asymptomatic man's father has genetically confirmed Huntington's disease. His paternal grandfather developed chorea at 55, his father at 42. Which phenomenon best explains the earlier onset in successive generations?",
-    "opts": [
-      {
-        "t": "Anticipation due to CAG repeat expansion, especially on paternal transmission",
-        "ok": true,
-        "why": "Unstable CAG repeats in HTT tend to expand in spermatogenesis, giving earlier onset."
-      },
-      {
-        "t": "Genomic imprinting",
-        "ok": false,
-        "why": "Parent-of-origin silencing does not cause progressive earlier onset."
-      },
-      {
-        "t": "Germline mosaicism",
-        "ok": false,
-        "why": "Explains recurrence in sibs of unaffected parents, not earlier onset."
-      },
-      {
-        "t": "Incomplete penetrance",
-        "ok": false,
-        "why": "Describes carriers who never manifest, not age shift."
-      },
-      {
-        "t": "Mitochondrial heteroplasmy",
-        "ok": false,
-        "why": "HD is autosomal dominant nuclear, not mitochondrial."
-      }
-    ],
-    "flip": "HD = AD CAG expansion; anticipation is greatest with paternal transmission.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-06",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Turner Syndrome",
-    "stem": "A 16-year-old girl has short stature, primary amenorrhoea and a webbed neck. Karyotype is 45,X. Which cardiovascular abnormality is most commonly associated?",
-    "opts": [
-      {
-        "t": "Bicuspid aortic valve",
-        "ok": true,
-        "why": "Most common congenital cardiac lesion in Turner syndrome."
-      },
-      {
-        "t": "Pulmonary stenosis",
-        "ok": false,
-        "why": "Typical of Noonan syndrome."
-      },
-      {
-        "t": "Atrial septal defect",
-        "ok": false,
-        "why": "Classically Down/Holt-Oram, not Turner."
-      },
-      {
-        "t": "Tetralogy of Fallot",
-        "ok": false,
-        "why": "Associated with 22q11 deletion."
-      },
-      {
-        "t": "Mitral valve prolapse",
-        "ok": false,
-        "why": "More typical of Marfan syndrome."
-      }
-    ],
-    "flip": "Turner: bicuspid aortic valve and coarctation; Noonan: pulmonary stenosis.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-07",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Fragile X Syndrome",
-    "stem": "A 7-year-old boy has learning disability, a long face, large ears and macro-orchidism is noted later. Which mechanism underlies his condition?",
-    "opts": [
-      {
-        "t": "CGG trinucleotide repeat expansion in FMR1 with methylation",
-        "ok": true,
-        "why": ">200 CGG repeats silence FMR1."
-      },
-      {
-        "t": "CAG repeat expansion in HTT",
-        "ok": false,
-        "why": "Huntington's disease."
-      },
-      {
-        "t": "CTG repeat expansion in DMPK",
-        "ok": false,
-        "why": "Myotonic dystrophy type 1."
-      },
-      {
-        "t": "GAA repeat expansion in FXN",
-        "ok": false,
-        "why": "Friedreich's ataxia."
-      },
-      {
-        "t": "Deletion of paternal 15q11-13",
-        "ok": false,
-        "why": "Prader-Willi syndrome."
-      }
-    ],
-    "flip": "Fragile X = X-linked CGG expansion in FMR1 (full mutation >200).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-08",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Myotonic Dystrophy",
-    "stem": "A 35-year-old woman with myotonic dystrophy type 1 gives birth to a floppy baby with respiratory failure. Which feature best explains the severe congenital form?",
-    "opts": [
-      {
-        "t": "Maternal transmission of an expanded CTG repeat",
-        "ok": true,
-        "why": "Congenital DM1 almost always follows maternal transmission."
-      },
-      {
-        "t": "Paternal transmission of a CAG repeat",
-        "ok": false,
-        "why": "Paternal bias is a feature of Huntington's."
-      },
-      {
-        "t": "Uniparental disomy",
-        "ok": false,
-        "why": "Not the mechanism in DM1."
-      },
-      {
-        "t": "Mitochondrial heteroplasmy",
-        "ok": false,
-        "why": "DM1 is autosomal dominant nuclear."
-      },
-      {
-        "t": "Imprinting of the DMPK gene",
-        "ok": false,
-        "why": "DMPK is not imprinted."
-      }
-    ],
-    "flip": "Congenital myotonic dystrophy: maternal CTG expansion.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-09",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Mitochondrial Disorders",
-    "stem": "A man with a confirmed mitochondrial DNA disorder asks about risk to his children. What is correct?",
-    "opts": [
-      {
-        "t": "His children will not inherit his mitochondrial DNA variant",
-        "ok": true,
-        "why": "mtDNA is maternally inherited; paternal mtDNA is not transmitted."
-      },
-      {
-        "t": "50% of his children will be affected",
-        "ok": false,
-        "why": "That is autosomal dominant inheritance."
-      },
-      {
-        "t": "All his daughters will be carriers",
-        "ok": false,
-        "why": "That is X-linked inheritance from an affected male."
-      },
-      {
-        "t": "All his children will be affected",
-        "ok": false,
-        "why": "Applies to maternal transmission (variably due to heteroplasmy)."
-      },
-      {
-        "t": "Only his sons are at risk",
-        "ok": false,
-        "why": "No sex limitation; there is no paternal transmission."
-      }
-    ],
-    "flip": "Mitochondrial DNA: maternal inheritance only; affected men do not transmit.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-10",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Hereditary Kidney Disease (inc PKD)",
-    "stem": "A 40-year-old man has autosomal dominant polycystic kidney disease due to a PKD1 variant. His wife is unaffected. What is the risk that each child inherits the condition?",
-    "opts": [
-      {
-        "t": "1/2",
-        "ok": true,
-        "why": "AD: each child has 50% risk of inheriting the variant."
-      },
-      {
-        "t": "1/4",
-        "ok": false,
-        "why": "AR risk for carrier parents."
-      },
-      {
-        "t": "2/3",
-        "ok": false,
-        "why": "Carrier risk of an unaffected AR sib."
-      },
-      {
-        "t": "1/3",
-        "ok": false,
-        "why": "No standard Mendelian basis here."
-      },
-      {
-        "t": "Nearly 0, as most cases are de novo",
-        "ok": false,
-        "why": "Most ADPKD is inherited; offspring risk is 50%."
-      }
-    ],
-    "flip": "AD conditions: 50% risk per child.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-11",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Marfan Syndrome",
-    "stem": "A tall 19-year-old man has upward lens dislocation and aortic root dilatation. Which gene is most likely mutated?",
-    "opts": [
-      {
-        "t": "FBN1",
-        "ok": true,
-        "why": "Fibrillin-1 on chromosome 15, AD."
-      },
-      {
-        "t": "COL3A1",
-        "ok": false,
-        "why": "Vascular Ehlers-Danlos syndrome."
-      },
-      {
-        "t": "CBS",
-        "ok": false,
-        "why": "Homocystinuria: downward lens dislocation."
-      },
-      {
-        "t": "COL4A5",
-        "ok": false,
-        "why": "X-linked Alport syndrome."
-      },
-      {
-        "t": "PTPN11",
-        "ok": false,
-        "why": "Noonan syndrome."
-      }
-    ],
-    "flip": "Marfan = FBN1, upward lens dislocation; homocystinuria = downward.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-12",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Alport Syndrome",
-    "stem": "A 12-year-old boy has haematuria, bilateral sensorineural deafness and anterior lenticonus. His maternal uncle needed dialysis at 30. Which is the most likely mode of inheritance?",
-    "opts": [
-      {
-        "t": "X-linked",
-        "ok": true,
-        "why": "COL4A5 mutation accounts for most Alport syndrome."
-      },
-      {
-        "t": "Autosomal dominant",
-        "ok": false,
-        "why": "Less common form (COL4A3/4)."
-      },
-      {
-        "t": "Autosomal recessive",
-        "ok": false,
-        "why": "Accounts for a minority (COL4A3/4)."
-      },
-      {
-        "t": "Mitochondrial",
-        "ok": false,
-        "why": "Mitochondrial disease is not passed through males and does not fit an X-linked pattern."
-      },
-      {
-        "t": "Y-linked",
-        "ok": false,
-        "why": "Maternal uncle affected implies X-linked transmission via mother."
-      }
-    ],
-    "flip": "Alport: mostly X-linked COL4A5; haematuria, deafness, lenticonus.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-13",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Hereditary Spherocytosis",
-    "stem": "A 10-year-old girl has jaundice, splenomegaly and spherocytes on the blood film; there is no family history and the direct antiglobulin test is negative. Which test is preferred to confirm the diagnosis?",
-    "opts": [
-      {
-        "t": "EMA binding test by flow cytometry",
-        "ok": true,
-        "why": "Reduced eosin-5-maleimide binding confirms HS."
-      },
-      {
-        "t": "Direct antiglobulin test",
-        "ok": false,
-        "why": "Already negative; used to exclude autoimmune haemolysis, not confirm HS."
-      },
-      {
-        "t": "Haemoglobin electrophoresis",
-        "ok": false,
-        "why": "For haemoglobinopathies."
-      },
-      {
-        "t": "G6PD assay",
-        "ok": false,
-        "why": "For G6PD deficiency."
-      },
-      {
-        "t": "Bone marrow biopsy",
-        "ok": false,
-        "why": "Not required."
-      }
-    ],
-    "flip": "HS: AD, spherocytes, DAT negative; confirm with EMA binding.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-14",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Sickle Cell Anaemia",
-    "stem": "Two partners each have sickle cell trait (HbAS). What is the probability that their child will have sickle cell anaemia (HbSS)?",
-    "opts": [
-      {
-        "t": "1/4",
-        "ok": true,
-        "why": "AR: both carriers give 25% affected."
-      },
-      {
-        "t": "1/2",
-        "ok": false,
-        "why": "Probability child has trait."
-      },
-      {
-        "t": "3/4",
-        "ok": false,
-        "why": "Probability child is not affected."
-      },
-      {
-        "t": "2/3",
-        "ok": false,
-        "why": "Carrier risk of unaffected sib."
-      },
-      {
-        "t": "0",
-        "ok": false,
-        "why": "Two carriers can have an affected child."
-      }
-    ],
-    "flip": "Two carriers: 1/4 affected, 1/2 carriers, 1/4 unaffected non-carriers.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-15",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Noonan Syndrome",
-    "stem": "A boy has short stature, webbed neck, low-set ears and pulmonary valve stenosis. Karyotype is 46,XY. Which gene is most often implicated?",
-    "opts": [
-      {
-        "t": "PTPN11",
-        "ok": true,
-        "why": "About half of Noonan syndrome cases; RAS-MAPK pathway."
-      },
-      {
-        "t": "FBN1",
-        "ok": false,
-        "why": "Marfan syndrome."
-      },
-      {
-        "t": "SHOX",
-        "ok": false,
-        "why": "Short stature in Turner/Leri-Weill."
-      },
-      {
-        "t": "NF1",
-        "ok": false,
-        "why": "Neurofibromatosis type 1."
-      },
-      {
-        "t": "FMR1",
-        "ok": false,
-        "why": "Fragile X syndrome."
-      }
-    ],
-    "flip": "Noonan: normal karyotype, PTPN11, pulmonary stenosis.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-16",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Fabry Disease",
-    "stem": "A 30-year-old man has acroparaesthesia, angiokeratomas, proteinuria and hypohidrosis. Which enzyme is deficient?",
-    "opts": [
-      {
-        "t": "Alpha-galactosidase A",
-        "ok": true,
-        "why": "X-linked lysosomal storage disorder (GLA)."
-      },
-      {
-        "t": "Glucocerebrosidase",
-        "ok": false,
-        "why": "Gaucher disease."
-      },
-      {
-        "t": "Hexosaminidase A",
-        "ok": false,
-        "why": "Tay-Sachs disease."
-      },
-      {
-        "t": "Sphingomyelinase",
-        "ok": false,
-        "why": "Niemann-Pick disease."
-      },
-      {
-        "t": "Alpha-glucosidase",
-        "ok": false,
-        "why": "Pompe disease."
-      }
-    ],
-    "flip": "Fabry: X-linked alpha-galactosidase A deficiency; treat with ERT.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-17",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Ehlers-Danlos Syndromes",
-    "stem": "A 25-year-old woman with thin translucent skin and easy bruising has spontaneous sigmoid perforation; her mother died of an arterial rupture. Which type is most likely?",
-    "opts": [
-      {
-        "t": "Vascular EDS (COL3A1)",
-        "ok": true,
-        "why": "Arterial, bowel and uterine rupture."
-      },
-      {
-        "t": "Hypermobile EDS",
-        "ok": false,
-        "why": "Joint hypermobility, no major vessel rupture."
-      },
-      {
-        "t": "Classical EDS (COL5A1)",
-        "ok": false,
-        "why": "Skin hyperextensibility and atrophic scars."
-      },
-      {
-        "t": "Kyphoscoliotic EDS",
-        "ok": false,
-        "why": "Hypotonia and kyphoscoliosis."
-      },
-      {
-        "t": "Marfan syndrome",
-        "ok": false,
-        "why": "FBN1, aortic root dilatation, not bowel rupture."
-      }
-    ],
-    "flip": "Vascular EDS = COL3A1, arterial/bowel/uterine rupture.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-18",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Huntington’s Disease",
-    "stem": "A 25-year-old woman's mother has Huntington's disease. She is asymptomatic and untested. What is her risk of carrying the expanded allele?",
-    "opts": [
-      {
-        "t": "1/2",
-        "ok": true,
-        "why": "AD: each child of a heterozygote has 50% risk."
-      },
-      {
-        "t": "1/4",
-        "ok": false,
-        "why": "Would be the risk for her own child."
-      },
-      {
-        "t": "2/3",
-        "ok": false,
-        "why": "AR unaffected sib carrier risk."
-      },
-      {
-        "t": "1",
-        "ok": false,
-        "why": "Not all children inherit it."
-      },
-      {
-        "t": "1/3",
-        "ok": false,
-        "why": "No Mendelian basis."
-      }
-    ],
-    "flip": "Child of an AD-affected parent: 50% risk; grandchild: 25%.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-19",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Duchenne Muscular Dystrophy",
-    "stem": "A boy is the only affected member of his family with Duchenne muscular dystrophy. His mother tests negative for the deletion in blood. Why is recurrence risk in future sons still not negligible?",
-    "opts": [
-      {
-        "t": "Germline (gonadal) mosaicism in the mother",
-        "ok": true,
-        "why": "Mutation may be present in her oocytes but not blood."
-      },
-      {
-        "t": "Anticipation",
-        "ok": false,
-        "why": "Not a feature of DMD."
-      },
-      {
-        "t": "Imprinting",
-        "ok": false,
-        "why": "Not relevant to DMD."
-      },
-      {
-        "t": "Incomplete penetrance in males",
-        "ok": false,
-        "why": "Males with the deletion are affected."
-      },
-      {
-        "t": "Paternal transmission",
-        "ok": false,
-        "why": "Sons inherit X from the mother."
-      }
-    ],
-    "flip": "Negative carrier test does not exclude gonadal mosaicism; offer prenatal testing.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-genetics-4a-20",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "genetics",
-    "topic": "Polycythaemia Vera",
-    "stem": "A 60-year-old man has haemoglobin 195 g/L, aquagenic pruritus and splenomegaly. Which mutation is most likely?",
-    "opts": [
-      {
-        "t": "JAK2 V617F",
-        "ok": true,
-        "why": "Present in about 95% of polycythaemia vera."
-      },
-      {
-        "t": "BCR-ABL1",
-        "ok": false,
-        "why": "Chronic myeloid leukaemia."
-      },
-      {
-        "t": "CALR exon 9",
-        "ok": false,
-        "why": "ET/myelofibrosis, JAK2-negative."
-      },
-      {
-        "t": "MPL W515",
-        "ok": false,
-        "why": "ET/myelofibrosis."
-      },
-      {
-        "t": "FLT3-ITD",
-        "ok": false,
-        "why": "Acute myeloid leukaemia."
-      }
-    ],
-    "flip": "PV: JAK2 V617F ~95%; exon 12 in most of the rest.",
-    "check": false
-  }
+ {
+  "id": "mrcp1g-genetics-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "A healthy 28-year-old woman's brother has cystic fibrosis (autosomal recessive). Her parents are unaffected. She has not been tested. What is the probability that she is a carrier?",
+  "opts": [
+   {
+    "t": "1/4",
+    "ok": false,
+    "why": "This is the risk that any child of two carriers is affected, not the carrier risk of an unaffected sib."
+   },
+   {
+    "t": "1/2",
+    "ok": false,
+    "why": "Ignores the knowledge that she is unaffected."
+   },
+   {
+    "t": "2/3",
+    "ok": true,
+    "why": "Of the three unaffected genotypes (AA, Aa, aA), two are carriers."
+   },
+   {
+    "t": "3/4",
+    "ok": false,
+    "why": "This is the chance a child of two carriers is unaffected."
+   },
+   {
+    "t": "1/25",
+    "ok": false,
+    "why": "Approximate general UK population carrier frequency, not relevant with an affected sib."
+   }
+  ],
+  "flip": "Unaffected sib of an AR-affected child: carrier risk 2/3.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Cystic Fibrosis",
+  "stem": "The woman in a family with cystic fibrosis has a 2/3 chance of being a carrier. Her partner is unrelated, of northern European descent and has no family history; assume a population carrier frequency of 1/25. What is the risk that their first child will have cystic fibrosis?",
+  "opts": [
+   {
+    "t": "1/50",
+    "ok": false,
+    "why": "Assumes she is definitely a carrier and uses 1/2 instead of 1/4 for an affected child."
+   },
+   {
+    "t": "1/75",
+    "ok": false,
+    "why": "Uses 1/2 instead of 1/4 for the chance that two carriers have an affected child."
+   },
+   {
+    "t": "1/100",
+    "ok": false,
+    "why": "Uses carrier probability 1 for the woman."
+   },
+   {
+    "t": "1/150",
+    "ok": true,
+    "why": "2/3 x 1/25 x 1/4 = 2/300 = 1/150."
+   },
+   {
+    "t": "1/2500",
+    "ok": false,
+    "why": "Approximate population birth incidence of CF, ignoring the family history."
+   }
+  ],
+  "flip": "Offspring risk = P(mother carrier) x P(father carrier) x 1/4.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Duchenne Muscular Dystrophy",
+  "stem": "A woman whose son has Duchenne muscular dystrophy is shown by DMD gene testing to be a carrier of the familial deletion. She is pregnant again with a male fetus by the same partner. What is the probability that this boy will be affected?",
+  "opts": [
+   {
+    "t": "1/4",
+    "ok": false,
+    "why": "This is the risk for a pregnancy of unknown sex."
+   },
+   {
+    "t": "1/2",
+    "ok": true,
+    "why": "A carrier mother passes the mutant X to half her sons, all of whom are affected."
+   },
+   {
+    "t": "2/3",
+    "ok": false,
+    "why": "Carrier risk of an unaffected sib in AR disease."
+   },
+   {
+    "t": "1",
+    "ok": false,
+    "why": "Only half her sons inherit the mutant X."
+   },
+   {
+    "t": "0",
+    "ok": false,
+    "why": "Sons inherit their X from the mother, so are at risk."
+   }
+  ],
+  "flip": "X-linked recessive carrier mother: 50% of sons affected, 50% of daughters carriers.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Haemophilia",
+  "stem": "A man with severe haemophilia A and his unaffected, non-carrier wife ask about the risk to their children. Which statement is correct?",
+  "opts": [
+   {
+    "t": "All of their daughters will be obligate carriers",
+    "ok": true,
+    "why": "Every daughter inherits his only X chromosome, carrying the F8 variant."
+   },
+   {
+    "t": "Half of their sons will be affected",
+    "ok": false,
+    "why": "Sons inherit his Y, not his X; none are affected."
+   },
+   {
+    "t": "Half of their daughters will be carriers",
+    "ok": false,
+    "why": "All daughters receive the paternal X."
+   },
+   {
+    "t": "All of their sons will be carriers",
+    "ok": false,
+    "why": "Male-to-male transmission does not occur in X-linked disease."
+   },
+   {
+    "t": "Each child has a 1 in 4 risk of being affected",
+    "ok": false,
+    "why": "No children are affected when the mother is a non-carrier."
+   }
+  ],
+  "flip": "Affected X-linked male: all daughters carriers, no sons affected.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Huntington’s Disease",
+  "stem": "A 30-year-old asymptomatic man's father has genetically confirmed Huntington's disease. His paternal grandfather developed chorea at 55, his father at 42. Which phenomenon best explains the earlier onset in successive generations?",
+  "opts": [
+   {
+    "t": "Anticipation due to CAG repeat expansion, especially on paternal transmission",
+    "ok": true,
+    "why": "Unstable CAG repeats in HTT tend to expand in spermatogenesis, giving earlier onset."
+   },
+   {
+    "t": "Genomic imprinting",
+    "ok": false,
+    "why": "Parent-of-origin silencing does not cause progressive earlier onset."
+   },
+   {
+    "t": "Germline mosaicism",
+    "ok": false,
+    "why": "Explains recurrence in sibs of unaffected parents, not earlier onset."
+   },
+   {
+    "t": "Incomplete penetrance",
+    "ok": false,
+    "why": "Describes carriers who never manifest, not age shift."
+   },
+   {
+    "t": "Mitochondrial heteroplasmy",
+    "ok": false,
+    "why": "HD is autosomal dominant nuclear, not mitochondrial."
+   }
+  ],
+  "flip": "HD = AD CAG expansion; anticipation is greatest with paternal transmission.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Turner Syndrome",
+  "stem": "A 16-year-old girl has short stature, primary amenorrhoea and a webbed neck. Karyotype is 45,X. Which cardiovascular abnormality is most commonly associated?",
+  "opts": [
+   {
+    "t": "Bicuspid aortic valve",
+    "ok": true,
+    "why": "Most common congenital cardiac lesion in Turner syndrome."
+   },
+   {
+    "t": "Pulmonary stenosis",
+    "ok": false,
+    "why": "Typical of Noonan syndrome."
+   },
+   {
+    "t": "Atrial septal defect",
+    "ok": false,
+    "why": "Classically Down/Holt-Oram, not Turner."
+   },
+   {
+    "t": "Tetralogy of Fallot",
+    "ok": false,
+    "why": "Associated with 22q11 deletion."
+   },
+   {
+    "t": "Mitral valve prolapse",
+    "ok": false,
+    "why": "More typical of Marfan syndrome."
+   }
+  ],
+  "flip": "Turner: bicuspid aortic valve and coarctation; Noonan: pulmonary stenosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Fragile X Syndrome",
+  "stem": "A 15-year-old boy has learning disability, a long face, large ears and macro-orchidism. Which mechanism underlies his condition?",
+  "opts": [
+   {
+    "t": "CGG trinucleotide repeat expansion in FMR1 with methylation",
+    "ok": true,
+    "why": ">200 CGG repeats silence FMR1."
+   },
+   {
+    "t": "CAG repeat expansion in HTT",
+    "ok": false,
+    "why": "Huntington's disease."
+   },
+   {
+    "t": "CTG repeat expansion in DMPK",
+    "ok": false,
+    "why": "Myotonic dystrophy type 1."
+   },
+   {
+    "t": "GAA repeat expansion in FXN",
+    "ok": false,
+    "why": "Friedreich's ataxia."
+   },
+   {
+    "t": "Deletion of paternal 15q11-13",
+    "ok": false,
+    "why": "Prader-Willi syndrome."
+   }
+  ],
+  "flip": "Fragile X = X-linked CGG expansion in FMR1 (full mutation >200).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Myotonic Dystrophy",
+  "stem": "A 35-year-old woman with myotonic dystrophy type 1 gives birth to a floppy baby with respiratory failure. Which feature best explains the severe congenital form?",
+  "opts": [
+   {
+    "t": "Maternal transmission of an expanded CTG repeat",
+    "ok": true,
+    "why": "Congenital DM1 almost always follows maternal transmission."
+   },
+   {
+    "t": "Paternal transmission of a CAG repeat",
+    "ok": false,
+    "why": "Paternal bias is a feature of Huntington's."
+   },
+   {
+    "t": "Uniparental disomy",
+    "ok": false,
+    "why": "Not the mechanism in DM1."
+   },
+   {
+    "t": "Mitochondrial heteroplasmy",
+    "ok": false,
+    "why": "DM1 is autosomal dominant nuclear."
+   },
+   {
+    "t": "Imprinting of the DMPK gene",
+    "ok": false,
+    "why": "DMPK is not imprinted."
+   }
+  ],
+  "flip": "Congenital myotonic dystrophy: maternal CTG expansion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Mitochondrial Disorders",
+  "stem": "A man with a confirmed mitochondrial DNA disorder asks about risk to his children. What is correct?",
+  "opts": [
+   {
+    "t": "His children will not inherit his mitochondrial DNA variant",
+    "ok": true,
+    "why": "mtDNA is maternally inherited; paternal mtDNA is not transmitted."
+   },
+   {
+    "t": "50% of his children will be affected",
+    "ok": false,
+    "why": "That is autosomal dominant inheritance."
+   },
+   {
+    "t": "All his daughters will be carriers",
+    "ok": false,
+    "why": "That is X-linked inheritance from an affected male."
+   },
+   {
+    "t": "All his children will be affected",
+    "ok": false,
+    "why": "Applies to maternal transmission (variably due to heteroplasmy)."
+   },
+   {
+    "t": "Only his sons are at risk",
+    "ok": false,
+    "why": "No sex limitation; there is no paternal transmission."
+   }
+  ],
+  "flip": "Mitochondrial DNA: maternal inheritance only; affected men do not transmit.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Marfan Syndrome",
+  "stem": "A tall 19-year-old man has upward lens dislocation and aortic root dilatation. Which gene is most likely mutated?",
+  "opts": [
+   {
+    "t": "FBN1",
+    "ok": true,
+    "why": "Fibrillin-1 on chromosome 15, AD."
+   },
+   {
+    "t": "COL3A1",
+    "ok": false,
+    "why": "Vascular Ehlers-Danlos syndrome."
+   },
+   {
+    "t": "CBS",
+    "ok": false,
+    "why": "Homocystinuria: downward lens dislocation."
+   },
+   {
+    "t": "COL4A5",
+    "ok": false,
+    "why": "X-linked Alport syndrome."
+   },
+   {
+    "t": "PTPN11",
+    "ok": false,
+    "why": "Noonan syndrome."
+   }
+  ],
+  "flip": "Marfan = FBN1, upward lens dislocation; homocystinuria = downward.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Alport Syndrome",
+  "stem": "A 12-year-old boy has haematuria, bilateral sensorineural deafness and anterior lenticonus. His maternal uncle needed dialysis at 30. Which is the most likely mode of inheritance?",
+  "opts": [
+   {
+    "t": "X-linked",
+    "ok": true,
+    "why": "COL4A5 mutation accounts for most Alport syndrome."
+   },
+   {
+    "t": "Autosomal dominant",
+    "ok": false,
+    "why": "Less common form (COL4A3/4)."
+   },
+   {
+    "t": "Autosomal recessive",
+    "ok": false,
+    "why": "Accounts for a minority (COL4A3/4)."
+   },
+   {
+    "t": "Mitochondrial",
+    "ok": false,
+    "why": "Mitochondrial disease is not passed through males and does not fit an X-linked pattern."
+   },
+   {
+    "t": "Y-linked",
+    "ok": false,
+    "why": "Maternal uncle affected implies X-linked transmission via mother."
+   }
+  ],
+  "flip": "Alport: mostly X-linked COL4A5; haematuria, deafness, lenticonus.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Hereditary Spherocytosis",
+  "stem": "A 10-year-old girl has jaundice, splenomegaly and spherocytes on the blood film; there is no family history and the direct antiglobulin test is negative. Which test is preferred to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "EMA binding test by flow cytometry",
+    "ok": true,
+    "why": "Reduced eosin-5-maleimide binding confirms HS."
+   },
+   {
+    "t": "Serum haptoglobin",
+    "ok": false,
+    "why": "Low in haemolysis of any cause, so it does not confirm hereditary spherocytosis."
+   },
+   {
+    "t": "Haemoglobin electrophoresis",
+    "ok": false,
+    "why": "For haemoglobinopathies."
+   },
+   {
+    "t": "G6PD assay",
+    "ok": false,
+    "why": "For G6PD deficiency."
+   },
+   {
+    "t": "Bone marrow biopsy",
+    "ok": false,
+    "why": "Not required."
+   }
+  ],
+  "flip": "HS: AD, spherocytes, DAT negative; confirm with EMA binding.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Sickle Cell Anaemia",
+  "stem": "Two partners each have sickle cell trait (HbAS). What is the probability that their child will have sickle cell anaemia (HbSS)?",
+  "opts": [
+   {
+    "t": "1/4",
+    "ok": true,
+    "why": "AR: both carriers give 25% affected."
+   },
+   {
+    "t": "1/2",
+    "ok": false,
+    "why": "Probability child has trait."
+   },
+   {
+    "t": "3/4",
+    "ok": false,
+    "why": "Probability child is not affected."
+   },
+   {
+    "t": "2/3",
+    "ok": false,
+    "why": "Carrier risk of unaffected sib."
+   },
+   {
+    "t": "0",
+    "ok": false,
+    "why": "Two carriers can have an affected child."
+   }
+  ],
+  "flip": "Two carriers: 1/4 affected, 1/2 carriers, 1/4 unaffected non-carriers.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Noonan Syndrome",
+  "stem": "A boy has short stature, webbed neck, low-set ears and pulmonary valve stenosis. Karyotype is 46,XY. Which gene is most often implicated?",
+  "opts": [
+   {
+    "t": "PTPN11",
+    "ok": true,
+    "why": "About half of Noonan syndrome cases; RAS-MAPK pathway."
+   },
+   {
+    "t": "FBN1",
+    "ok": false,
+    "why": "Marfan syndrome."
+   },
+   {
+    "t": "SHOX",
+    "ok": false,
+    "why": "Short stature in Turner/Leri-Weill."
+   },
+   {
+    "t": "NF1",
+    "ok": false,
+    "why": "Neurofibromatosis type 1."
+   },
+   {
+    "t": "FMR1",
+    "ok": false,
+    "why": "Fragile X syndrome."
+   }
+  ],
+  "flip": "Noonan: normal karyotype, PTPN11, pulmonary stenosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Fabry Disease",
+  "stem": "A 30-year-old man has acroparaesthesia, angiokeratomas, proteinuria and hypohidrosis. Which enzyme is deficient?",
+  "opts": [
+   {
+    "t": "Alpha-galactosidase A",
+    "ok": true,
+    "why": "X-linked lysosomal storage disorder (GLA)."
+   },
+   {
+    "t": "Glucocerebrosidase",
+    "ok": false,
+    "why": "Gaucher disease."
+   },
+   {
+    "t": "Hexosaminidase A",
+    "ok": false,
+    "why": "Tay-Sachs disease."
+   },
+   {
+    "t": "Sphingomyelinase",
+    "ok": false,
+    "why": "Niemann-Pick disease."
+   },
+   {
+    "t": "Alpha-glucosidase",
+    "ok": false,
+    "why": "Pompe disease."
+   }
+  ],
+  "flip": "Fabry: X-linked alpha-galactosidase A deficiency; treat with ERT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Ehlers-Danlos Syndromes",
+  "stem": "A 25-year-old woman with thin translucent skin and easy bruising has spontaneous sigmoid perforation; her mother died of an arterial rupture. Which type is most likely?",
+  "opts": [
+   {
+    "t": "Vascular EDS (COL3A1)",
+    "ok": true,
+    "why": "Arterial, bowel and uterine rupture."
+   },
+   {
+    "t": "Hypermobile EDS",
+    "ok": false,
+    "why": "Joint hypermobility, no major vessel rupture."
+   },
+   {
+    "t": "Classical EDS (COL5A1)",
+    "ok": false,
+    "why": "Skin hyperextensibility and atrophic scars."
+   },
+   {
+    "t": "Kyphoscoliotic EDS",
+    "ok": false,
+    "why": "Hypotonia and kyphoscoliosis."
+   },
+   {
+    "t": "Marfan syndrome",
+    "ok": false,
+    "why": "FBN1, aortic root dilatation, not bowel rupture."
+   }
+  ],
+  "flip": "Vascular EDS = COL3A1, arterial/bowel/uterine rupture.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Huntington’s Disease",
+  "stem": "A 25-year-old woman's mother has Huntington's disease. She is asymptomatic and untested. What is her risk of carrying the expanded allele?",
+  "opts": [
+   {
+    "t": "1/2",
+    "ok": true,
+    "why": "AD: each child of a heterozygote has 50% risk."
+   },
+   {
+    "t": "1/4",
+    "ok": false,
+    "why": "Would be the risk for her own child."
+   },
+   {
+    "t": "2/3",
+    "ok": false,
+    "why": "AR unaffected sib carrier risk."
+   },
+   {
+    "t": "1",
+    "ok": false,
+    "why": "Not all children inherit it."
+   },
+   {
+    "t": "1/3",
+    "ok": false,
+    "why": "No Mendelian basis."
+   }
+  ],
+  "flip": "Child of an AD-affected parent: 50% risk; grandchild: 25%.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Duchenne Muscular Dystrophy",
+  "stem": "A boy is the only affected member of his family with Duchenne muscular dystrophy. His mother tests negative for the deletion in blood. Why is recurrence risk in future sons still not negligible?",
+  "opts": [
+   {
+    "t": "Germline (gonadal) mosaicism in the mother",
+    "ok": true,
+    "why": "Mutation may be present in her oocytes but not blood."
+   },
+   {
+    "t": "Anticipation",
+    "ok": false,
+    "why": "Not a feature of DMD."
+   },
+   {
+    "t": "Imprinting",
+    "ok": false,
+    "why": "Not relevant to DMD."
+   },
+   {
+    "t": "Incomplete penetrance in males",
+    "ok": false,
+    "why": "Males with the deletion are affected."
+   },
+   {
+    "t": "Paternal transmission",
+    "ok": false,
+    "why": "Sons inherit X from the mother."
+   }
+  ],
+  "flip": "Negative carrier test does not exclude gonadal mosaicism; offer prenatal testing.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-genetics-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "genetics",
+  "topic": "Polycythaemia Vera",
+  "stem": "A 60-year-old man has haemoglobin 195 g/L, aquagenic pruritus and splenomegaly. Which mutation is most likely?",
+  "opts": [
+   {
+    "t": "JAK2 V617F",
+    "ok": true,
+    "why": "Present in about 95% of polycythaemia vera."
+   },
+   {
+    "t": "BCR-ABL1",
+    "ok": false,
+    "why": "Chronic myeloid leukaemia."
+   },
+   {
+    "t": "CALR exon 9",
+    "ok": false,
+    "why": "ET/myelofibrosis, JAK2-negative."
+   },
+   {
+    "t": "MPL W515",
+    "ok": false,
+    "why": "ET/myelofibrosis."
+   },
+   {
+    "t": "FLT3-ITD",
+    "ok": false,
+    "why": "Acute myeloid leukaemia."
+   }
+  ],
+  "flip": "PV: JAK2 V617F ~95%; exon 12 in most of the rest.",
+  "check": false
+ }
 ]

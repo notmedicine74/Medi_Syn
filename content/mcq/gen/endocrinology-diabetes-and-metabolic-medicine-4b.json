@@ -1,620 +1,620 @@
 [
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-01",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Acromegaly",
-    "stem": "Regarding acromegaly:",
-    "items": [
-      {
-        "t": "Failure of GH to suppress below 1 microgram/L after a 75 g oral glucose load supports the diagnosis",
-        "ok": true,
-        "why": "OGTT GH suppression is the confirmatory test."
-      },
-      {
-        "t": "A normal serum IGF-1 makes active acromegaly very unlikely",
-        "ok": true,
-        "why": "IGF-1 is the best screening test and is raised in active disease."
-      },
-      {
-        "t": "Most cases are caused by ectopic GHRH secretion",
-        "ok": false,
-        "why": ">95% are due to a pituitary somatotroph adenoma."
-      },
-      {
-        "t": "Octreotide is a somatostatin analogue used to lower GH",
-        "ok": true,
-        "why": "Somatostatin analogues are first-line medical therapy."
-      },
-      {
-        "t": "Hypoglycaemia is a common metabolic complication",
-        "ok": false,
-        "why": "GH is anti-insulin; impaired glucose tolerance/diabetes occur."
-      }
-    ],
-    "flip": "Screen with IGF-1, confirm with failure of GH suppression on OGTT.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-02",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Hyperaldosteronism",
-    "stem": "Regarding primary hyperaldosteronism:",
-    "items": [
-      {
-        "t": "The aldosterone-to-renin ratio is the recommended screening test",
-        "ok": true,
-        "why": "High aldosterone with suppressed renin gives a raised ARR."
-      },
-      {
-        "t": "Bilateral adrenal hyperplasia is best treated by bilateral adrenalectomy",
-        "ok": false,
-        "why": "Bilateral hyperplasia is treated medically with mineralocorticoid antagonists."
-      },
-      {
-        "t": "Hypokalaemia is present in all patients",
-        "ok": false,
-        "why": "Many patients are normokalaemic."
-      },
-      {
-        "t": "Adrenal vein sampling helps distinguish unilateral from bilateral disease",
-        "ok": true,
-        "why": "AVS lateralises aldosterone excess before surgery."
-      },
-      {
-        "t": "Spironolactone may cause gynaecomastia",
-        "ok": true,
-        "why": "Anti-androgenic effect; eplerenone avoids this."
-      }
-    ],
-    "flip": "ARR to screen, AVS to lateralise; adenoma = surgery, hyperplasia = spironolactone.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-03",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Klinefelter Syndrome",
-    "stem": "Regarding Klinefelter syndrome (47,XXY):",
-    "items": [
-      {
-        "t": "Serum FSH and LH are typically raised",
-        "ok": true,
-        "why": "Primary testicular failure gives hypergonadotrophic hypogonadism."
-      },
-      {
-        "t": "Testes are typically small and firm",
-        "ok": true,
-        "why": "Seminiferous tubule hyalinisation causes small firm testes."
-      },
-      {
-        "t": "Affected men are usually of short stature",
-        "ok": false,
-        "why": "Tall stature with long legs is typical."
-      },
-      {
-        "t": "There is an increased risk of male breast cancer",
-        "ok": true,
-        "why": "Risk is substantially increased compared with 46,XY men."
-      },
-      {
-        "t": "Diagnosis is confirmed by karyotype",
-        "ok": true,
-        "why": "Peripheral blood karyotype shows 47,XXY."
-      }
-    ],
-    "flip": "Tall, small firm testes, gynaecomastia, high FSH/LH, low testosterone.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-04",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Multiple Endocrine Neoplasia",
-    "stem": "Regarding multiple endocrine neoplasia (MEN):",
-    "items": [
-      {
-        "t": "MEN1 is caused by mutation of the menin gene",
-        "ok": true,
-        "why": "MEN1 tumour suppressor gene on chromosome 11."
-      },
-      {
-        "t": "Primary hyperparathyroidism is the commonest feature of MEN1",
-        "ok": true,
-        "why": "Seen in >90% of MEN1 patients."
-      },
-      {
-        "t": "MEN2A is associated with RET proto-oncogene mutations",
-        "ok": true,
-        "why": "Activating RET mutations cause MEN2A and 2B."
-      },
-      {
-        "t": "Marfanoid habitus and mucosal neuromas are features of MEN2A",
-        "ok": false,
-        "why": "These are features of MEN2B."
-      },
-      {
-        "t": "MEN syndromes are inherited in an autosomal recessive pattern",
-        "ok": false,
-        "why": "They are autosomal dominant."
-      }
-    ],
-    "flip": "MEN1 = 3 Ps (menin); MEN2 = RET, medullary thyroid cancer, phaeo.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-05",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Diabetic Ketoacidosis",
-    "stem": "Regarding diabetic ketoacidosis (DKA) in adults:",
-    "items": [
-      {
-        "t": "Fixed-rate IV insulin is given at 0.1 units/kg/hour",
-        "ok": true,
-        "why": "Standard JBDS fixed-rate infusion."
-      },
-      {
-        "t": "Long-acting basal insulin should usually be continued",
-        "ok": true,
-        "why": "Continuing basal insulin prevents rebound ketosis."
-      },
-      {
-        "t": "Intravenous bicarbonate is routinely given if pH is below 7.2",
-        "ok": false,
-        "why": "Bicarbonate is not routinely recommended."
-      },
-      {
-        "t": "Total body potassium is usually depleted even if serum potassium is normal",
-        "ok": true,
-        "why": "Insulin will shift potassium intracellularly, unmasking depletion."
-      },
-      {
-        "t": "Cerebral oedema is a particular risk in children and young adults",
-        "ok": true,
-        "why": "Associated with rapid fluid shifts."
-      }
-    ],
-    "flip": "FRIII 0.1 u/kg/h, continue basal insulin, replace potassium, no routine bicarbonate.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-06",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Pseudohypoparathyroidism",
-    "stem": "Regarding pseudohypoparathyroidism type 1a:",
-    "items": [
-      {
-        "t": "Serum PTH is raised",
-        "ok": true,
-        "why": "End-organ resistance to PTH causes high PTH."
-      },
-      {
-        "t": "Serum calcium is typically low and phosphate high",
-        "ok": true,
-        "why": "Biochemistry mimics hypoparathyroidism."
-      },
-      {
-        "t": "Shortened fourth and fifth metacarpals are a recognised feature",
-        "ok": true,
-        "why": "Part of Albright hereditary osteodystrophy."
-      },
-      {
-        "t": "Urinary cAMP rises normally after PTH infusion",
-        "ok": false,
-        "why": "Type 1 shows a blunted cAMP response to PTH."
-      },
-      {
-        "t": "It is caused by a mutation in GNAS encoding the Gs alpha subunit",
-        "ok": true,
-        "why": "Loss-of-function GNAS mutation (maternally inherited in 1a)."
-      }
-    ],
-    "flip": "High PTH, low Ca, high phosphate, AHO phenotype, GNAS.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-07",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Hyperprolactinaemia and Prolactinoma",
-    "stem": "Regarding hyperprolactinaemia:",
-    "items": [
-      {
-        "t": "Dopamine-antagonist antipsychotics such as risperidone are a common cause",
-        "ok": true,
-        "why": "Dopamine inhibits prolactin release."
-      },
-      {
-        "t": "Cabergoline is first-line treatment for a macroprolactinoma",
-        "ok": true,
-        "why": "Dopamine agonists shrink most prolactinomas."
-      },
-      {
-        "t": "Primary hypothyroidism can raise prolactin",
-        "ok": true,
-        "why": "Raised TRH stimulates lactotrophs."
-      },
-      {
-        "t": "Trans-sphenoidal surgery is first-line for most macroprolactinomas with visual field loss",
-        "ok": false,
-        "why": "Dopamine agonists are first-line even with field defects."
-      },
-      {
-        "t": "Macroprolactin is a biologically highly active form of prolactin",
-        "ok": false,
-        "why": "Macroprolactin is largely inactive and causes spurious hyperprolactinaemia."
-      }
-    ],
-    "flip": "Exclude drugs, hypothyroidism and macroprolactin; treat prolactinoma with cabergoline.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-08",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Hypothyroidism",
-    "stem": "Regarding primary hypothyroidism:",
-    "items": [
-      {
-        "t": "Hashimoto's thyroiditis is the commonest cause in iodine-replete areas",
-        "ok": true,
-        "why": "Autoimmune thyroiditis predominates in the UK."
-      },
-      {
-        "t": "Anti-TPO antibodies are usually positive in Hashimoto's thyroiditis",
-        "ok": true,
-        "why": "Present in >90%."
-      },
-      {
-        "t": "In elderly patients with ischaemic heart disease levothyroxine should be started at a low dose",
-        "ok": true,
-        "why": "Start low (e.g. 25 micrograms) to avoid angina."
-      },
-      {
-        "t": "Levothyroxine requirements usually fall in pregnancy",
-        "ok": false,
-        "why": "Requirements increase; dose is raised early in pregnancy."
-      },
-      {
-        "t": "Iron and calcium supplements can reduce levothyroxine absorption",
-        "ok": true,
-        "why": "Separate doses by at least 4 hours."
-      }
-    ],
-    "flip": "Hashimoto's = anti-TPO; increase levothyroxine in pregnancy.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-09",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Wilson’s Disease",
-    "stem": "Regarding Wilson's disease:",
-    "items": [
-      {
-        "t": "It is inherited in an autosomal recessive pattern",
-        "ok": true,
-        "why": "ATP7B mutation on chromosome 13."
-      },
-      {
-        "t": "Serum caeruloplasmin is typically low",
-        "ok": true,
-        "why": "Impaired copper incorporation into caeruloplasmin."
-      },
-      {
-        "t": "24-hour urinary copper excretion is reduced",
-        "ok": false,
-        "why": "Urinary copper is raised."
-      },
-      {
-        "t": "Kayser-Fleischer rings are almost always present in neurological disease",
-        "ok": true,
-        "why": "Present in >95% with neuropsychiatric involvement."
-      },
-      {
-        "t": "Penicillamine acts by increasing biliary copper excretion",
-        "ok": false,
-        "why": "Penicillamine chelates copper, increasing urinary excretion."
-      }
-    ],
-    "flip": "ATP7B, low caeruloplasmin, high urinary copper, KF rings; chelate.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-10",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Thyroid Cancer",
-    "stem": "Regarding thyroid cancer:",
-    "items": [
-      {
-        "t": "Papillary carcinoma is the commonest type",
-        "ok": true,
-        "why": "Around 80% of thyroid cancers."
-      },
-      {
-        "t": "Follicular carcinoma typically spreads via the lymphatics",
-        "ok": false,
-        "why": "Follicular spreads haematogenously; papillary spreads via lymphatics."
-      },
-      {
-        "t": "Medullary carcinoma arises from parafollicular C cells",
-        "ok": true,
-        "why": "Secretes calcitonin."
-      },
-      {
-        "t": "Calcitonin is a useful tumour marker for medullary carcinoma",
-        "ok": true,
-        "why": "Used with CEA in follow-up."
-      },
-      {
-        "t": "Anaplastic carcinoma has a good prognosis",
-        "ok": false,
-        "why": "Very aggressive with poor survival."
-      }
-    ],
-    "flip": "Papillary = lymphatic; follicular = blood; medullary = C cells/calcitonin.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-11",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Von Hippel–Lindau Disease",
-    "stem": "Regarding von Hippel-Lindau disease:",
-    "items": [
-      {
-        "t": "It is inherited in an autosomal dominant pattern",
-        "ok": true,
-        "why": "VHL tumour suppressor gene on chromosome 3p."
-      },
-      {
-        "t": "Cerebellar haemangioblastoma is a recognised feature",
-        "ok": true,
-        "why": "CNS haemangioblastomas are characteristic."
-      },
-      {
-        "t": "Clear cell renal cell carcinoma is a major cause of death",
-        "ok": true,
-        "why": "RCC is a leading cause of mortality."
-      },
-      {
-        "t": "Phaeochromocytoma does not occur in VHL",
-        "ok": false,
-        "why": "Phaeochromocytoma occurs, especially in type 2 VHL."
-      },
-      {
-        "t": "Retinal haemangioblastomas are a recognised feature",
-        "ok": true,
-        "why": "Retinal angiomas are often the earliest manifestation."
-      }
-    ],
-    "flip": "VHL (3p): haemangioblastomas, clear cell RCC, phaeo, pancreatic cysts.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-12",
-    "type": "MTF",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Homocystinuria",
-    "stem": "Regarding classical homocystinuria:",
-    "items": [
-      {
-        "t": "It is usually due to cystathionine beta-synthase deficiency",
-        "ok": true,
-        "why": "CBS deficiency is the classical form."
-      },
-      {
-        "t": "Lens dislocation is typically upward and outward",
-        "ok": false,
-        "why": "Typically downward (inferonasal); upward is Marfan's."
-      },
-      {
-        "t": "There is an increased risk of venous and arterial thrombosis",
-        "ok": true,
-        "why": "Thromboembolism is a major cause of morbidity."
-      },
-      {
-        "t": "Some patients respond to pyridoxine (vitamin B6)",
-        "ok": true,
-        "why": "B6 is a CBS cofactor."
-      },
-      {
-        "t": "It is inherited in an autosomal dominant pattern",
-        "ok": false,
-        "why": "Autosomal recessive."
-      }
-    ],
-    "flip": "CBS deficiency: Marfanoid, downward lens dislocation, thrombosis, try B6.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-13",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Pituitary Apoplexy",
-    "stem": "A 55-year-old man presents with sudden severe headache, vomiting and bitemporal visual loss. CT shows haemorrhage into an enlarged pituitary. BP 88/50 mmHg, Na 128 mmol/L.\n(a) What is the most likely diagnosis?\n(b) What is the most urgent drug treatment and why?\n(c) Name two indications for neurosurgical decompression.",
-    "answer": "- (a) Pituitary apoplexy (haemorrhage/infarction of a pituitary adenoma)\n- (b) IV hydrocortisone (e.g. 100 mg) immediately: acute ACTH deficiency causes adrenal crisis (hypotension, hyponatraemia)\n- (c) Severely reduced visual acuity, persistent/deteriorating visual field defect, reduced consciousness",
-    "points": [
-      "Pituitary apoplexy",
-      "IV hydrocortisone urgently",
-      "Treats secondary adrenal insufficiency/adrenal crisis",
-      "Surgery for deteriorating vision or field defect",
-      "Surgery for reduced consciousness"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-14",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Sheehan Syndrome",
-    "stem": "A 30-year-old woman had a major postpartum haemorrhage requiring transfusion 6 weeks ago. She has been unable to breastfeed and now reports fatigue and dizziness.\n(a) What is the likely diagnosis?\n(b) What is the earliest clinical sign?\n(c) Which hormone must be replaced first, and why before thyroxine?",
-    "answer": "- (a) Sheehan syndrome (postpartum pituitary necrosis)\n- (b) Failure of lactation (prolactin deficiency)\n- (c) Glucocorticoid (hydrocortisone) first: starting levothyroxine before steroid can precipitate adrenal crisis by increasing cortisol metabolism",
-    "points": [
-      "Sheehan syndrome",
-      "Failure to lactate is earliest sign",
-      "Replace hydrocortisone first",
-      "Thyroxine first may precipitate adrenal crisis"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-15",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Diabetes in Pregnancy",
-    "stem": "A 32-year-old woman at 26 weeks' gestation has a 75 g OGTT: fasting glucose 5.9 mmol/L, 2-hour glucose 8.1 mmol/L.\n(a) What is the diagnosis (state the NICE thresholds)?\n(b) Outline first-line management.\n(c) Name two fetal complications.",
-    "answer": "- (a) Gestational diabetes: NICE fasting >=5.6 mmol/L or 2-hour >=7.8 mmol/L\n- (b) Fasting <7.0: diet and exercise; add metformin if targets not met in 1-2 weeks; insulin if fasting >=7.0 at diagnosis or targets not met\n- (c) Macrosomia, shoulder dystocia, neonatal hypoglycaemia, polyhydramnios, stillbirth",
-    "points": [
-      "Gestational diabetes",
-      "Thresholds 5.6 fasting / 7.8 two-hour",
-      "Diet and exercise first",
-      "Metformin then insulin",
-      "Macrosomia / neonatal hypoglycaemia"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-16",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Diabetic Ketoacidosis",
-    "stem": "A 19-year-old with type 1 diabetes presents with vomiting. Glucose 28 mmol/L, pH 7.08, bicarbonate 8 mmol/L, blood ketones 5.2 mmol/L, K 5.6 mmol/L.\n(a) State the diagnostic criteria for DKA.\n(b) Outline the initial fluid and insulin regimen.\n(c) When should potassium be added to IV fluids?",
-    "answer": "- (a) Ketonaemia >=3.0 mmol/L (or ketonuria 2+), glucose >11.0 mmol/L or known diabetes, bicarbonate <15 mmol/L and/or venous pH <7.3\n- (b) 0.9% sodium chloride (e.g. 1 L over 1 hour if SBP >90), fixed-rate IV insulin 0.1 units/kg/hour, continue basal insulin; add 10% glucose when glucose <14 mmol/L\n- (c) Add 40 mmol/L KCl when K is 3.5-5.5 mmol/L; none if >5.5; senior review if <3.5",
-    "points": [
-      "Ketones >=3, glucose >11, pH <7.3 or bicarbonate <15",
-      "0.9% saline",
-      "FRIII 0.1 units/kg/hour",
-      "Add glucose when <14 mmol/L",
-      "Potassium added if 3.5-5.5 mmol/L"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-17",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Hyperaldosteronism",
-    "stem": "A 42-year-old woman has resistant hypertension on three drugs. K 3.1 mmol/L, Na 143 mmol/L. Aldosterone raised, renin suppressed.\n(a) What is the likely diagnosis?\n(b) Name two further investigations to establish the cause.\n(c) How does management differ between the two commonest causes?",
-    "answer": "- (a) Primary hyperaldosteronism\n- (b) Confirmatory test (saline infusion suppression test), adrenal CT, adrenal vein sampling\n- (c) Unilateral aldosterone-producing adenoma (Conn's): laparoscopic adrenalectomy; bilateral adrenal hyperplasia: spironolactone or eplerenone",
-    "points": [
-      "Primary hyperaldosteronism",
-      "Saline suppression test",
-      "Adrenal CT",
-      "Adrenal vein sampling",
-      "Adenoma = adrenalectomy; hyperplasia = MR antagonist"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-18",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Thyroid Eye Disease",
-    "stem": "A 38-year-old smoker with Graves' disease reports gritty eyes, proptosis and new double vision.\n(a) Name two modifiable risk factors for progression.\n(b) Which antithyroid treatment may worsen eye disease, and how can this be mitigated?\n(c) Name two features requiring urgent ophthalmology referral.",
-    "answer": "- (a) Smoking, uncontrolled thyroid status (hyper- or hypothyroidism)\n- (b) Radioiodine; give prophylactic oral steroid cover (prednisolone)\n- (c) Reduced visual acuity or colour vision (optic neuropathy), corneal exposure/ulceration, globe subluxation",
-    "points": [
-      "Stop smoking",
-      "Maintain euthyroidism",
-      "Radioiodine worsens eye disease",
-      "Steroid cover",
-      "Optic neuropathy / corneal exposure = urgent"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-19",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Neuroendocrine Tumours",
-    "stem": "A 60-year-old man has episodic flushing, diarrhoea and wheeze. CT shows multiple liver lesions and a small ileal mass.\n(a) What is the likely diagnosis?\n(b) What is the key urinary investigation?\n(c) Name one drug used for symptom control and one cardiac complication.",
-    "answer": "- (a) Carcinoid syndrome (small bowel neuroendocrine tumour with liver metastases)\n- (b) 24-hour urinary 5-HIAA\n- (c) Octreotide (somatostatin analogue); right-sided heart valve disease (tricuspid regurgitation, pulmonary stenosis)",
-    "points": [
-      "Carcinoid syndrome with liver metastases",
-      "Urinary 5-HIAA",
-      "Octreotide",
-      "Right-sided valve disease"
-    ],
-    "check": false
-  },
-  {
-    "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-20",
-    "type": "SAQ",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "endocrinology-diabetes-and-metabolic-medicine",
-    "topic": "Menopause and Hormone Replacement Therapy",
-    "stem": "A 51-year-old woman with an intact uterus has troublesome vasomotor symptoms. Her last period was 14 months ago.\n(a) What HRT regimen is appropriate and why?\n(b) Name two risks of combined HRT.\n(c) Which route minimises VTE risk?",
-    "answer": "- (a) Continuous combined oestrogen plus progestogen (>12 months amenorrhoea); progestogen protects against endometrial hyperplasia/cancer\n- (b) Breast cancer, VTE, stroke (oral)\n- (c) Transdermal oestrogen: no increased VTE risk above baseline",
-    "points": [
-      "Continuous combined HRT after 12 months amenorrhoea",
-      "Progestogen protects endometrium",
-      "Breast cancer risk",
-      "VTE/stroke risk",
-      "Transdermal route for lower VTE risk"
-    ],
-    "check": false
-  }
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Acromegaly",
+  "stem": "Regarding acromegaly:",
+  "items": [
+   {
+    "t": "Failure of GH to suppress below 1 microgram/L after a 75 g oral glucose load supports the diagnosis",
+    "ok": true,
+    "why": "OGTT GH suppression is the confirmatory test."
+   },
+   {
+    "t": "A normal serum IGF-1 makes active acromegaly very unlikely",
+    "ok": true,
+    "why": "IGF-1 is the best screening test and is raised in active disease."
+   },
+   {
+    "t": "Most cases are caused by ectopic GHRH secretion",
+    "ok": false,
+    "why": ">95% are due to a pituitary somatotroph adenoma."
+   },
+   {
+    "t": "Octreotide is a somatostatin analogue used to lower GH",
+    "ok": true,
+    "why": "Somatostatin analogues are first-line medical therapy."
+   },
+   {
+    "t": "Hypoglycaemia is a common metabolic complication",
+    "ok": false,
+    "why": "GH is anti-insulin; impaired glucose tolerance/diabetes occur."
+   }
+  ],
+  "flip": "Screen with IGF-1, confirm with failure of GH suppression on OGTT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperaldosteronism",
+  "stem": "Regarding primary hyperaldosteronism:",
+  "items": [
+   {
+    "t": "The aldosterone-to-renin ratio is the recommended screening test",
+    "ok": true,
+    "why": "High aldosterone with suppressed renin gives a raised ARR."
+   },
+   {
+    "t": "Bilateral adrenal hyperplasia is best treated by bilateral adrenalectomy",
+    "ok": false,
+    "why": "Bilateral hyperplasia is treated medically with mineralocorticoid antagonists."
+   },
+   {
+    "t": "Hypokalaemia is present in all patients",
+    "ok": false,
+    "why": "Many patients are normokalaemic."
+   },
+   {
+    "t": "Adrenal vein sampling helps distinguish unilateral from bilateral disease",
+    "ok": true,
+    "why": "AVS lateralises aldosterone excess before surgery."
+   },
+   {
+    "t": "Spironolactone may cause gynaecomastia",
+    "ok": true,
+    "why": "Anti-androgenic effect; eplerenone avoids this."
+   }
+  ],
+  "flip": "ARR to screen, AVS to lateralise; adenoma = surgery, hyperplasia = spironolactone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Klinefelter Syndrome",
+  "stem": "Regarding Klinefelter syndrome (47,XXY):",
+  "items": [
+   {
+    "t": "Serum FSH and LH are typically raised",
+    "ok": true,
+    "why": "Primary testicular failure gives hypergonadotrophic hypogonadism."
+   },
+   {
+    "t": "Testes are typically small and firm",
+    "ok": true,
+    "why": "Seminiferous tubule hyalinisation causes small firm testes."
+   },
+   {
+    "t": "Affected men are usually of short stature",
+    "ok": false,
+    "why": "Tall stature with long legs is typical."
+   },
+   {
+    "t": "There is an increased risk of male breast cancer",
+    "ok": true,
+    "why": "Risk is substantially increased compared with 46,XY men."
+   },
+   {
+    "t": "Diagnosis is confirmed by karyotype",
+    "ok": true,
+    "why": "Peripheral blood karyotype shows 47,XXY."
+   }
+  ],
+  "flip": "Tall, small firm testes, gynaecomastia, high FSH/LH, low testosterone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Multiple Endocrine Neoplasia",
+  "stem": "Regarding multiple endocrine neoplasia (MEN):",
+  "items": [
+   {
+    "t": "MEN1 is caused by mutation of the menin gene",
+    "ok": true,
+    "why": "MEN1 tumour suppressor gene on chromosome 11."
+   },
+   {
+    "t": "Primary hyperparathyroidism is the commonest feature of MEN1",
+    "ok": true,
+    "why": "Seen in >90% of MEN1 patients."
+   },
+   {
+    "t": "MEN2A is associated with RET proto-oncogene mutations",
+    "ok": true,
+    "why": "Activating RET mutations cause MEN2A and 2B."
+   },
+   {
+    "t": "Marfanoid habitus and mucosal neuromas are features of MEN2A",
+    "ok": false,
+    "why": "These are features of MEN2B."
+   },
+   {
+    "t": "MEN syndromes are inherited in an autosomal recessive pattern",
+    "ok": false,
+    "why": "They are autosomal dominant."
+   }
+  ],
+  "flip": "MEN1 = 3 Ps (menin); MEN2 = RET, medullary thyroid cancer, phaeo.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetic Ketoacidosis",
+  "stem": "Regarding diabetic ketoacidosis (DKA) in adults:",
+  "items": [
+   {
+    "t": "Fixed-rate IV insulin is given at 0.1 units/kg/hour",
+    "ok": true,
+    "why": "Standard JBDS fixed-rate infusion."
+   },
+   {
+    "t": "Long-acting basal insulin should usually be continued",
+    "ok": true,
+    "why": "Continuing basal insulin prevents rebound ketosis."
+   },
+   {
+    "t": "Intravenous bicarbonate is routinely given if pH is below 7.2",
+    "ok": false,
+    "why": "Bicarbonate is not routinely recommended."
+   },
+   {
+    "t": "Total body potassium is usually depleted even if serum potassium is normal",
+    "ok": true,
+    "why": "Insulin will shift potassium intracellularly, unmasking depletion."
+   },
+   {
+    "t": "Cerebral oedema is a particular risk in children and young adults",
+    "ok": true,
+    "why": "Associated with rapid fluid shifts."
+   }
+  ],
+  "flip": "FRIII 0.1 u/kg/h, continue basal insulin, replace potassium, no routine bicarbonate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-06",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Pseudohypoparathyroidism",
+  "stem": "Regarding pseudohypoparathyroidism type 1a:",
+  "items": [
+   {
+    "t": "Serum PTH is raised",
+    "ok": true,
+    "why": "End-organ resistance to PTH causes high PTH."
+   },
+   {
+    "t": "Serum calcium is typically low and phosphate high",
+    "ok": true,
+    "why": "Biochemistry mimics hypoparathyroidism."
+   },
+   {
+    "t": "Shortened fourth and fifth metacarpals are a recognised feature",
+    "ok": true,
+    "why": "Part of Albright hereditary osteodystrophy."
+   },
+   {
+    "t": "Urinary cAMP rises normally after PTH infusion",
+    "ok": false,
+    "why": "Type 1 shows a blunted cAMP response to PTH."
+   },
+   {
+    "t": "It is caused by a mutation in GNAS encoding the Gs alpha subunit",
+    "ok": true,
+    "why": "Loss-of-function GNAS mutation (maternally inherited in 1a)."
+   }
+  ],
+  "flip": "High PTH, low Ca, high phosphate, AHO phenotype, GNAS.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-07",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperprolactinaemia and Prolactinoma",
+  "stem": "Regarding hyperprolactinaemia:",
+  "items": [
+   {
+    "t": "Dopamine-antagonist antipsychotics such as risperidone are a common cause",
+    "ok": true,
+    "why": "Dopamine inhibits prolactin release."
+   },
+   {
+    "t": "Cabergoline is first-line treatment for a macroprolactinoma",
+    "ok": true,
+    "why": "Dopamine agonists shrink most prolactinomas."
+   },
+   {
+    "t": "Primary hypothyroidism can raise prolactin",
+    "ok": true,
+    "why": "Raised TRH stimulates lactotrophs."
+   },
+   {
+    "t": "Trans-sphenoidal surgery is first-line for most macroprolactinomas with visual field loss",
+    "ok": false,
+    "why": "Dopamine agonists are first-line even with field defects."
+   },
+   {
+    "t": "Macroprolactin is a biologically highly active form of prolactin",
+    "ok": false,
+    "why": "Macroprolactin is largely inactive and causes spurious hyperprolactinaemia."
+   }
+  ],
+  "flip": "Exclude drugs, hypothyroidism and macroprolactin; treat prolactinoma with cabergoline.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-08",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hypothyroidism",
+  "stem": "Regarding primary hypothyroidism:",
+  "items": [
+   {
+    "t": "Hashimoto's thyroiditis is the commonest cause in iodine-replete areas",
+    "ok": true,
+    "why": "Autoimmune thyroiditis predominates in the UK."
+   },
+   {
+    "t": "Anti-TPO antibodies are usually positive in Hashimoto's thyroiditis",
+    "ok": true,
+    "why": "Present in >90%."
+   },
+   {
+    "t": "In elderly patients with ischaemic heart disease levothyroxine should be started at a low dose",
+    "ok": true,
+    "why": "Start low (e.g. 25 micrograms) to avoid angina."
+   },
+   {
+    "t": "Levothyroxine requirements usually fall in pregnancy",
+    "ok": false,
+    "why": "Requirements increase; dose is raised early in pregnancy."
+   },
+   {
+    "t": "Iron and calcium supplements can reduce levothyroxine absorption",
+    "ok": true,
+    "why": "Separate doses by at least 4 hours."
+   }
+  ],
+  "flip": "Hashimoto's = anti-TPO; increase levothyroxine in pregnancy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-09",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Wilson’s Disease",
+  "stem": "Regarding Wilson's disease:",
+  "items": [
+   {
+    "t": "It is inherited in an autosomal recessive pattern",
+    "ok": true,
+    "why": "ATP7B mutation on chromosome 13."
+   },
+   {
+    "t": "Serum caeruloplasmin is typically low",
+    "ok": true,
+    "why": "Impaired copper incorporation into caeruloplasmin."
+   },
+   {
+    "t": "24-hour urinary copper excretion is reduced",
+    "ok": false,
+    "why": "Urinary copper is raised."
+   },
+   {
+    "t": "Kayser-Fleischer rings are almost always present in neurological disease",
+    "ok": true,
+    "why": "Present in >95% with neuropsychiatric involvement."
+   },
+   {
+    "t": "Penicillamine acts by increasing biliary copper excretion",
+    "ok": false,
+    "why": "Penicillamine chelates copper, increasing urinary excretion."
+   }
+  ],
+  "flip": "ATP7B, low caeruloplasmin, high urinary copper, KF rings; chelate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-10",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Thyroid Cancer",
+  "stem": "Regarding thyroid cancer:",
+  "items": [
+   {
+    "t": "Papillary carcinoma is the commonest type",
+    "ok": true,
+    "why": "Around 80% of thyroid cancers."
+   },
+   {
+    "t": "Follicular carcinoma typically spreads via the lymphatics",
+    "ok": false,
+    "why": "Follicular spreads haematogenously; papillary spreads via lymphatics."
+   },
+   {
+    "t": "Medullary carcinoma arises from parafollicular C cells",
+    "ok": true,
+    "why": "Secretes calcitonin."
+   },
+   {
+    "t": "Calcitonin is a useful tumour marker for medullary carcinoma",
+    "ok": true,
+    "why": "Used with CEA in follow-up."
+   },
+   {
+    "t": "Anaplastic carcinoma has a good prognosis",
+    "ok": false,
+    "why": "Very aggressive with poor survival."
+   }
+  ],
+  "flip": "Papillary = lymphatic; follicular = blood; medullary = C cells/calcitonin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Von Hippel–Lindau Disease",
+  "stem": "Regarding von Hippel-Lindau disease:",
+  "items": [
+   {
+    "t": "It is inherited in an autosomal dominant pattern",
+    "ok": true,
+    "why": "VHL tumour suppressor gene on chromosome 3p."
+   },
+   {
+    "t": "Cerebellar haemangioblastoma is a recognised feature",
+    "ok": true,
+    "why": "CNS haemangioblastomas are characteristic."
+   },
+   {
+    "t": "Clear cell renal cell carcinoma is a major cause of death",
+    "ok": true,
+    "why": "RCC is a leading cause of mortality."
+   },
+   {
+    "t": "Phaeochromocytoma does not occur in VHL",
+    "ok": false,
+    "why": "Phaeochromocytoma occurs, especially in type 2 VHL."
+   },
+   {
+    "t": "Retinal haemangioblastomas are a recognised feature",
+    "ok": true,
+    "why": "Retinal angiomas are often the earliest manifestation."
+   }
+  ],
+  "flip": "VHL (3p): haemangioblastomas, clear cell RCC, phaeo, pancreatic cysts.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Homocystinuria",
+  "stem": "Regarding classical homocystinuria:",
+  "items": [
+   {
+    "t": "It is usually due to cystathionine beta-synthase deficiency",
+    "ok": true,
+    "why": "CBS deficiency is the classical form."
+   },
+   {
+    "t": "Lens dislocation is typically upward and outward",
+    "ok": false,
+    "why": "Typically downward (inferonasal); upward is Marfan's."
+   },
+   {
+    "t": "There is an increased risk of venous and arterial thrombosis",
+    "ok": true,
+    "why": "Thromboembolism is a major cause of morbidity."
+   },
+   {
+    "t": "Some patients respond to pyridoxine (vitamin B6)",
+    "ok": true,
+    "why": "B6 is a CBS cofactor."
+   },
+   {
+    "t": "It is inherited in an autosomal dominant pattern",
+    "ok": false,
+    "why": "Autosomal recessive."
+   }
+  ],
+  "flip": "CBS deficiency: Marfanoid, downward lens dislocation, thrombosis, try B6.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Pituitary Apoplexy",
+  "stem": "A 55-year-old man presents with sudden severe headache, vomiting and bitemporal visual loss. CT shows haemorrhage into an enlarged pituitary. BP 88/50 mmHg, Na 128 mmol/L.\n(a) What is the most likely diagnosis?\n(b) What is the most urgent drug treatment and why?\n(c) Name two indications for neurosurgical decompression.",
+  "answer": "- (a) Pituitary apoplexy (haemorrhage/infarction of a pituitary adenoma)\n- (b) IV hydrocortisone (e.g. 100 mg) immediately: acute ACTH deficiency causes adrenal crisis (hypotension, hyponatraemia)\n- (c) Severely reduced visual acuity, persistent/deteriorating visual field defect, reduced consciousness",
+  "points": [
+   "Pituitary apoplexy",
+   "IV hydrocortisone urgently",
+   "Treats secondary adrenal insufficiency/adrenal crisis",
+   "Surgery for deteriorating vision or field defect",
+   "Surgery for reduced consciousness"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Sheehan Syndrome",
+  "stem": "A 30-year-old woman had a major postpartum haemorrhage requiring transfusion 6 weeks ago. She has been unable to breastfeed and now reports fatigue and dizziness.\n(a) What is the likely diagnosis?\n(b) What is the earliest clinical sign?\n(c) Which hormone must be replaced first, and why before thyroxine?",
+  "answer": "- (a) Sheehan syndrome (postpartum pituitary necrosis)\n- (b) Failure of lactation (prolactin deficiency)\n- (c) Glucocorticoid (hydrocortisone) first: starting levothyroxine before steroid can precipitate adrenal crisis by increasing cortisol metabolism",
+  "points": [
+   "Sheehan syndrome",
+   "Failure to lactate is earliest sign",
+   "Replace hydrocortisone first",
+   "Thyroxine first may precipitate adrenal crisis"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-15",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetes in Pregnancy",
+  "stem": "A 32-year-old woman at 26 weeks' gestation has a 75 g OGTT: fasting glucose 5.9 mmol/L, 2-hour glucose 8.1 mmol/L.\n(a) What is the diagnosis (state the NICE thresholds)?\n(b) Outline first-line management.\n(c) Name two fetal complications.",
+  "answer": "- (a) Gestational diabetes: NICE fasting >=5.6 mmol/L or 2-hour >=7.8 mmol/L\n- (b) Fasting <7.0: diet and exercise; add metformin if targets not met in 1-2 weeks; insulin if fasting >=7.0 at diagnosis or targets not met\n- (c) Macrosomia, shoulder dystocia, neonatal hypoglycaemia, polyhydramnios, stillbirth",
+  "points": [
+   "Gestational diabetes",
+   "Thresholds 5.6 fasting / 7.8 two-hour",
+   "Diet and exercise first",
+   "Metformin then insulin",
+   "Macrosomia / neonatal hypoglycaemia"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-16",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Diabetic Ketoacidosis",
+  "stem": "A 19-year-old with type 1 diabetes presents with vomiting. Glucose 28 mmol/L, pH 7.08, bicarbonate 8 mmol/L, blood ketones 5.2 mmol/L, K 5.6 mmol/L.\n(a) State the diagnostic criteria for DKA.\n(b) Outline the initial fluid and insulin regimen.\n(c) When should potassium be added to IV fluids?",
+  "answer": "- (a) Ketonaemia >=3.0 mmol/L (or ketonuria 2+), glucose >11.0 mmol/L or known diabetes, bicarbonate <15 mmol/L and/or venous pH <7.3\n- (b) 0.9% sodium chloride (e.g. 1 L over 1 hour if SBP >90), fixed-rate IV insulin 0.1 units/kg/hour, continue basal insulin; add 10% glucose when glucose <14 mmol/L\n- (c) Add 40 mmol/L KCl when K is 3.5-5.5 mmol/L; none if >5.5; senior review if <3.5",
+  "points": [
+   "Ketones >=3, glucose >11, pH <7.3 or bicarbonate <15",
+   "0.9% saline",
+   "FRIII 0.1 units/kg/hour",
+   "Add glucose when <14 mmol/L",
+   "Potassium added if 3.5-5.5 mmol/L"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-17",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Hyperaldosteronism",
+  "stem": "A 42-year-old woman has resistant hypertension on three drugs. K 3.1 mmol/L, Na 143 mmol/L. Aldosterone raised, renin suppressed.\n(a) What is the likely diagnosis?\n(b) Name two further investigations to establish the cause.\n(c) How does management differ between the two commonest causes?",
+  "answer": "- (a) Primary hyperaldosteronism\n- (b) Confirmatory test (saline infusion suppression test), adrenal CT, adrenal vein sampling\n- (c) Unilateral aldosterone-producing adenoma (Conn's): laparoscopic adrenalectomy; bilateral adrenal hyperplasia: spironolactone or eplerenone",
+  "points": [
+   "Primary hyperaldosteronism",
+   "Saline suppression test",
+   "Adrenal CT",
+   "Adrenal vein sampling",
+   "Adenoma = adrenalectomy; hyperplasia = MR antagonist"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-18",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Thyroid Eye Disease",
+  "stem": "A 38-year-old smoker with Graves' disease reports gritty eyes, proptosis and new double vision.\n(a) Name two modifiable risk factors for progression.\n(b) Which antithyroid treatment may worsen eye disease, and how can this be mitigated?\n(c) Name two features requiring urgent ophthalmology referral.",
+  "answer": "- (a) Smoking, uncontrolled thyroid status (hyper- or hypothyroidism)\n- (b) Radioiodine; give prophylactic oral steroid cover (prednisolone)\n- (c) Reduced visual acuity or colour vision (optic neuropathy), corneal exposure/ulceration, globe subluxation",
+  "points": [
+   "Stop smoking",
+   "Maintain euthyroidism",
+   "Radioiodine worsens eye disease",
+   "Steroid cover",
+   "Optic neuropathy / corneal exposure = urgent"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-19",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Neuroendocrine Tumours",
+  "stem": "A 60-year-old man has episodic flushing, diarrhoea and wheeze. CT shows multiple liver lesions and a small ileal mass.\n(a) What is the likely diagnosis?\n(b) What is the key urinary investigation?\n(c) Name one drug used for symptom control and one cardiac complication.",
+  "answer": "- (a) Carcinoid syndrome (small bowel neuroendocrine tumour with liver metastases)\n- (b) 24-hour urinary 5-HIAA\n- (c) Octreotide (somatostatin analogue); right-sided heart valve disease (tricuspid regurgitation, pulmonary stenosis)",
+  "points": [
+   "Carcinoid syndrome with liver metastases",
+   "Urinary 5-HIAA",
+   "Octreotide",
+   "Right-sided valve disease"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-endocrinology-diabetes-and-metabolic-medicine-4b-20",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "endocrinology-diabetes-and-metabolic-medicine",
+  "topic": "Menopause and Hormone Replacement Therapy",
+  "stem": "A 51-year-old woman with an intact uterus has troublesome vasomotor symptoms. Her last period was 14 months ago.\n(a) What HRT regimen is appropriate and why?\n(b) Name two risks of combined HRT.\n(c) Which route minimises VTE risk?",
+  "answer": "- (a) Continuous combined oestrogen plus progestogen (>12 months amenorrhoea); progestogen protects against endometrial hyperplasia/cancer\n- (b) Breast cancer, VTE, stroke (oral)\n- (c) Transdermal oestrogen: no increased VTE risk above baseline",
+  "points": [
+   "Continuous combined HRT after 12 months amenorrhoea",
+   "Progestogen protects endometrium",
+   "Breast cancer risk",
+   "VTE/stroke risk",
+   "Transdermal route for lower VTE risk"
+  ],
+  "check": false
+ }
 ]

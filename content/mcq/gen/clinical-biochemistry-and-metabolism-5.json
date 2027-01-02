@@ -1,0 +1,704 @@
+[
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "A 49-year-old man with type 1 diabetes has missed insulin for 2 days. Na+ 128 mmol/L (135-145), glucose 48 mmol/L, measured serum osmolality 318 mOsm/kg (275-295).\nWhat best explains the sodium concentration?",
+  "opts": [
+   {
+    "t": "Inappropriate secretion of antidiuretic hormone",
+    "ok": false,
+    "why": "This gives low, not high, serum osmolality."
+   },
+   {
+    "t": "Excess free water intake from thirst alone",
+    "ok": false,
+    "why": "This would lower serum osmolality."
+   },
+   {
+    "t": "Laboratory artefact from a reduced plasma water fraction",
+    "ok": false,
+    "why": "This occurs with severe lipaemia or paraproteins and leaves osmolality normal."
+   },
+   {
+    "t": "Movement of sodium into cells in exchange for potassium",
+    "ok": false,
+    "why": "Sodium shift into cells is not the main mechanism."
+   },
+   {
+    "t": "Movement of water from cells into the extracellular fluid",
+    "ok": true,
+    "why": "Glucose raises extracellular tonicity, drawing water out of cells and diluting sodium."
+   }
+  ],
+  "flip": "Hyperglycaemia causes hypertonic (translocational) hyponatraemia; sodium rises as glucose falls.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "An 81-year-old woman from a care home is drowsy after a week of poor oral intake. BP 118/72 mmHg, Na+ 166 mmol/L (135-145), urea 14 mmol/L (2.5-7.8), glucose 6.1 mmol/L. She is not shocked and cannot drink safely. The hypernatraemia is thought to have developed over several days.\nWhat is the most appropriate maximum rate of sodium correction?",
+  "opts": [
+   {
+    "t": "Full correction within 12 hours",
+    "ok": false,
+    "why": "Very rapid correction risks cerebral oedema and seizures."
+   },
+   {
+    "t": "About 20 mmol/L in the first 24 hours",
+    "ok": false,
+    "why": "This rate risks water moving rapidly into adapted brain cells."
+   },
+   {
+    "t": "About 10 mmol/L in 24 hours",
+    "ok": true,
+    "why": "Gradual correction of chronic hypernatraemia limits the risk of cerebral oedema."
+   },
+   {
+    "t": "No more than 2 mmol/L in 24 hours",
+    "ok": false,
+    "why": "This is unnecessarily slow and prolongs exposure to hypertonicity."
+   },
+   {
+    "t": "About 1 mmol/L every hour until normal",
+    "ok": false,
+    "why": "This amounts to about 24 mmol/L a day, which is too fast for chronic hypernatraemia."
+   }
+  ],
+  "flip": "Correct chronic hypernatraemia slowly, at no more than about 10-12 mmol/L per day.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "A 46-year-old woman with intense thirst is investigated for polyuria of 5 L/day. After 8 hours of water deprivation, urine osmolality is 240 mOsm/kg and serum osmolality 301 mOsm/kg. After subcutaneous desmopressin, urine osmolality rises to 680 mOsm/kg.\nWhat is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Nephrogenic diabetes insipidus",
+    "ok": false,
+    "why": "The kidneys would fail to concentrate urine even after desmopressin."
+   },
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Urine would concentrate adequately during water deprivation and serum osmolality would not rise high."
+   },
+   {
+    "t": "Syndrome of inappropriate antidiuresis",
+    "ok": false,
+    "why": "This causes concentrated urine with low serum osmolality, not polyuria."
+   },
+   {
+    "t": "Osmotic diuresis",
+    "ok": false,
+    "why": "Urine osmolality would be near or above that of plasma, without a large desmopressin response."
+   },
+   {
+    "t": "Cranial diabetes insipidus",
+    "ok": true,
+    "why": "Failure to concentrate with a marked response to desmopressin shows ADH deficiency."
+   }
+  ],
+  "flip": "Dilute urine despite dehydration that concentrates after desmopressin indicates cranial diabetes insipidus.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Laboratory Markers of Liver, Pancreas and Gut Dysfunction",
+  "stem": "A 44-year-old man with alcohol-related chronic pancreatitis has pale, bulky stools and has lost 7 kg. A formed stool sample is sent for a test of exocrine pancreatic function.\nWhich result would best support pancreatic exocrine insufficiency?",
+  "opts": [
+   {
+    "t": "Positive tissue transglutaminase antibody",
+    "ok": false,
+    "why": "This suggests coeliac disease rather than pancreatic insufficiency."
+   },
+   {
+    "t": "Raised serum amylase",
+    "ok": false,
+    "why": "Amylase measures acute injury and is often normal in chronic pancreatitis."
+   },
+   {
+    "t": "Positive faecal immunochemical test",
+    "ok": false,
+    "why": "This detects human haemoglobin from lower gastrointestinal bleeding."
+   },
+   {
+    "t": "Low faecal elastase-1",
+    "ok": true,
+    "why": "Elastase-1 is stable in transit, and a low level indicates reduced pancreatic enzyme output."
+   },
+   {
+    "t": "Raised faecal calprotectin",
+    "ok": false,
+    "why": "This reflects neutrophilic intestinal inflammation, not pancreatic function."
+   }
+  ],
+  "flip": "Faecal elastase-1 is the usual non-invasive test for pancreatic exocrine insufficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Small Bowel Physiology",
+  "stem": "A 29-year-old man with coeliac disease affecting mainly the proximal small intestine reports fatigue. He has no ileal involvement.\nDeficiency of which nutrient is most expected from damage at this site?",
+  "opts": [
+   {
+    "t": "Vitamin K of bacterial origin",
+    "ok": false,
+    "why": "Bacterially produced menaquinones are absorbed mainly from the distal bowel."
+   },
+   {
+    "t": "Short-chain fatty acids",
+    "ok": false,
+    "why": "These are produced and absorbed in the colon."
+   },
+   {
+    "t": "Bile salts",
+    "ok": false,
+    "why": "Active reabsorption occurs in the terminal ileum."
+   },
+   {
+    "t": "Vitamin B12",
+    "ok": false,
+    "why": "The intrinsic factor complex is absorbed in the terminal ileum."
+   },
+   {
+    "t": "Iron",
+    "ok": true,
+    "why": "Iron is absorbed mainly in the duodenum and proximal jejunum."
+   }
+  ],
+  "flip": "Proximal small bowel disease typically causes iron deficiency; ileal disease causes B12 and bile salt malabsorption.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Small Bowel Physiology",
+  "stem": "A 40-year-old woman with acute diarrhoea is advised to use an oral rehydration solution containing both glucose and sodium.\nWhich enterocyte transport process accounts for the benefit of adding glucose?",
+  "opts": [
+   {
+    "t": "Sodium-potassium exchange by an apical ATPase pump",
+    "ok": false,
+    "why": "The sodium-potassium ATPase is basolateral."
+   },
+   {
+    "t": "Sodium-glucose cotransport by SGLT1 at the apical membrane",
+    "ok": true,
+    "why": "SGLT1 carries sodium with glucose, and water follows; it remains intact in secretory diarrhoea."
+   },
+   {
+    "t": "Chloride secretion through the CFTR channel",
+    "ok": false,
+    "why": "This drives fluid into the lumen and is upregulated in cholera."
+   },
+   {
+    "t": "Sodium-glucose cotransport by SGLT2 at the apical membrane",
+    "ok": false,
+    "why": "SGLT2 acts mainly in the renal proximal tubule."
+   },
+   {
+    "t": "Facilitated glucose uptake by GLUT5 at the apical membrane",
+    "ok": false,
+    "why": "GLUT5 transports fructose and is not sodium-coupled."
+   }
+  ],
+  "flip": "Oral rehydration works because SGLT1 couples sodium and water absorption to glucose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Chronic Kidney Disease",
+  "stem": "A 55-year-old man with type 2 diabetes and CKD has eGFR 38 mL/min/1.73m2 and urine albumin:creatinine ratio 65 mg/mmol. He takes the maximum tolerated dose of losartan and metformin. BP 128/76 mmHg, K+ 4.6 mmol/L.\nWhich addition will best slow progression of kidney disease?",
+  "opts": [
+   {
+    "t": "Amlodipine",
+    "ok": false,
+    "why": "Blood pressure is controlled and this has no specific antiproteinuric benefit."
+   },
+   {
+    "t": "Ramipril",
+    "ok": false,
+    "why": "Combining an ACE inhibitor with an ARB raises hyperkalaemia and kidney injury risk."
+   },
+   {
+    "t": "Dapagliflozin",
+    "ok": true,
+    "why": "SGLT2 inhibitors reduce intraglomerular pressure and slow CKD progression on top of renin-angiotensin blockade."
+   },
+   {
+    "t": "Aliskiren",
+    "ok": false,
+    "why": "Direct renin inhibitors with an ARB cause harm in diabetes."
+   },
+   {
+    "t": "Doxazosin",
+    "ok": false,
+    "why": "An alpha-blocker lowers pressure but does not specifically protect the kidney."
+   }
+  ],
+  "flip": "Add an SGLT2 inhibitor to maximal ARB or ACE inhibitor therapy in proteinuric diabetic CKD.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hypertriglyceridaemia",
+  "stem": "A 31-year-old man has recurrent abdominal pain and eruptive xanthomata on his buttocks. Fasting triglycerides are 28 mmol/L (<1.7) and cholesterol 7.2 mmol/L. Symptoms began in childhood and he does not drink alcohol.\nDeficiency of which protein is most likely?",
+  "opts": [
+   {
+    "t": "LDL receptor",
+    "ok": false,
+    "why": "Deficiency raises LDL cholesterol, with tendon xanthomata rather than extreme triglycerides."
+   },
+   {
+    "t": "Cholesteryl ester transfer protein",
+    "ok": false,
+    "why": "Deficiency raises HDL cholesterol."
+   },
+   {
+    "t": "ABCA1 cholesterol transporter",
+    "ok": false,
+    "why": "Deficiency causes very low HDL (Tangier disease)."
+   },
+   {
+    "t": "Microsomal triglyceride transfer protein",
+    "ok": false,
+    "why": "Deficiency causes very low lipids (abetalipoproteinaemia)."
+   },
+   {
+    "t": "Lipoprotein lipase",
+    "ok": true,
+    "why": "Without it chylomicron triglyceride cannot be hydrolysed, causing severe hypertriglyceridaemia and pancreatitis."
+   }
+  ],
+  "flip": "Childhood-onset chylomicronaemia with eruptive xanthomata suggests lipoprotein lipase (or apo C-II) deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hypertriglyceridaemia",
+  "stem": "A 57-year-old woman has mixed hyperlipidaemia: cholesterol 9.1 mmol/L and triglycerides 7.8 mmol/L. She has orange-yellow discolouration of the palmar creases and tuberous xanthomata on her elbows.\nWhich genotype is most characteristically associated with this disorder?",
+  "opts": [
+   {
+    "t": "Apolipoprotein E2/E2",
+    "ok": true,
+    "why": "E2 binds hepatic receptors poorly, causing remnant accumulation (type III hyperlipidaemia)."
+   },
+   {
+    "t": "Heterozygous apolipoprotein B-100 mutation",
+    "ok": false,
+    "why": "This mimics familial hypercholesterolaemia with raised LDL."
+   },
+   {
+    "t": "Apolipoprotein E4/E4",
+    "ok": false,
+    "why": "This is linked to Alzheimer disease and modestly raised LDL."
+   },
+   {
+    "t": "Homozygous apolipoprotein A-I mutation",
+    "ok": false,
+    "why": "This causes very low HDL cholesterol."
+   },
+   {
+    "t": "Heterozygous PCSK9 gain of function",
+    "ok": false,
+    "why": "This causes isolated high LDL cholesterol."
+   }
+  ],
+  "flip": "Palmar crease xanthomata point to remnant (type III) hyperlipidaemia, associated with apo E2/E2.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+  "stem": "A 36-year-old woman has breathlessness, erythema nodosum and bilateral hilar lymphadenopathy. Adjusted calcium 2.86 mmol/L (2.20-2.60), PTH 0.6 pmol/L (1.6-6.9).\nWhat is the main mechanism of her hypercalcaemia?",
+  "opts": [
+   {
+    "t": "Inactivating mutation of the calcium-sensing receptor",
+    "ok": false,
+    "why": "This causes lifelong mild hypercalcaemia with non-suppressed PTH."
+   },
+   {
+    "t": "Reduced activity of 24-hydroxylase from a gene mutation",
+    "ok": false,
+    "why": "This rare inherited cause does not explain the granulomatous disease."
+   },
+   {
+    "t": "Secretion of PTH-related peptide",
+    "ok": false,
+    "why": "This is typical of some malignancies, especially squamous tumours."
+   },
+   {
+    "t": "Lytic destruction of bone by metastases",
+    "ok": false,
+    "why": "Nothing suggests skeletal metastases."
+   },
+   {
+    "t": "Extrarenal 1-alpha-hydroxylation by macrophages",
+    "ok": true,
+    "why": "Granuloma macrophages make calcitriol independently of PTH, increasing gut calcium absorption."
+   }
+  ],
+  "flip": "Sarcoid hypercalcaemia is calcitriol-mediated with suppressed PTH and usually responds to glucocorticoids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Osteoporosis and Osteoporotic Fractures",
+  "stem": "A 74-year-old woman with osteoporosis and a vertebral fracture is to start zoledronic acid. She has no dental problems. Adjusted calcium 2.34 mmol/L.\nWhich finding would most clearly make this treatment inappropriate?",
+  "opts": [
+   {
+    "t": "Treated hypothyroidism",
+    "ok": false,
+    "why": "This is not a contraindication."
+   },
+   {
+    "t": "Serum 25-hydroxyvitamin D of 70 nmol/L",
+    "ok": false,
+    "why": "This is adequate vitamin D status."
+   },
+   {
+    "t": "Creatinine clearance of 25 mL/min",
+    "ok": true,
+    "why": "Zoledronic acid is contraindicated below 35 mL/min because of nephrotoxicity."
+   },
+   {
+    "t": "Previous oesophageal stricture",
+    "ok": false,
+    "why": "This limits oral bisphosphonates but not intravenous treatment."
+   },
+   {
+    "t": "Previous distal radius fracture",
+    "ok": false,
+    "why": "A fragility fracture strengthens the indication for treatment."
+   }
+  ],
+  "flip": "Check renal function and calcium before zoledronic acid; avoid it if creatinine clearance is below 35 mL/min.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Cushing Syndrome",
+  "stem": "A 48-year-old woman with weight gain and proximal weakness has two raised late-night salivary cortisol results and failure to suppress on a 1 mg overnight dexamethasone test. Morning plasma ACTH is less than 5 ng/L (7-63). She takes no glucocorticoids.\nWhat is the most appropriate next investigation?",
+  "opts": [
+   {
+    "t": "MRI of the pituitary gland",
+    "ok": false,
+    "why": "Appropriate for ACTH-dependent disease."
+   },
+   {
+    "t": "Corticotrophin-releasing hormone test",
+    "ok": false,
+    "why": "This helps classify ACTH-dependent disease."
+   },
+   {
+    "t": "CT of the adrenal glands",
+    "ok": true,
+    "why": "Suppressed ACTH indicates an adrenal source, so adrenal imaging is next."
+   },
+   {
+    "t": "Inferior petrosal sinus sampling",
+    "ok": false,
+    "why": "This distinguishes pituitary from ectopic ACTH secretion."
+   },
+   {
+    "t": "CT of the chest for an occult tumour",
+    "ok": false,
+    "why": "This seeks ectopic ACTH, which is excluded by the low ACTH."
+   }
+  ],
+  "flip": "Confirm hypercortisolism first, then use ACTH to direct imaging: suppressed ACTH means adrenal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Porphyria Cutanea Tarda",
+  "stem": "A 49-year-old man has blisters and milia on the backs of his hands. Urine porphyrins are raised with a predominance of uroporphyrin. Ferritin is 780 µg/L (20-300) and ALT 86 U/L (<40).\nWhich additional investigations are most important?",
+  "opts": [
+   {
+    "t": "Urinary metanephrines and plasma renin",
+    "ok": false,
+    "why": "These investigate secondary hypertension."
+   },
+   {
+    "t": "Anti-mitochondrial antibody and serum IgM",
+    "ok": false,
+    "why": "These test for primary biliary cholangitis, not a typical association."
+   },
+   {
+    "t": "Red cell porphobilinogen deaminase activity",
+    "ok": false,
+    "why": "This relates to acute intermittent porphyria, which has no skin lesions."
+   },
+   {
+    "t": "Hepatitis C serology and HFE genotyping",
+    "ok": true,
+    "why": "Both are common, treatable associations that drive hepatic uroporphyrinogen decarboxylase inhibition."
+   },
+   {
+    "t": "Serum caeruloplasmin and slit-lamp examination",
+    "ok": false,
+    "why": "These test for Wilson disease, which is not a typical association."
+   }
+  ],
+  "flip": "In porphyria cutanea tarda, look for hepatitis C, HIV, iron overload, alcohol and oestrogens.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Multiple Myeloma",
+  "stem": "A 69-year-old woman with myeloma has adjusted calcium 2.98 mmol/L (2.20-2.60), suppressed PTH and a normal ALP despite widespread lytic lesions.\nWhich mechanism best explains the normal ALP?",
+  "opts": [
+   {
+    "t": "Reduced hepatic synthesis of the bone isoenzyme",
+    "ok": false,
+    "why": "Bone ALP is made by osteoblasts, not the liver."
+   },
+   {
+    "t": "Suppression of osteoclast activity",
+    "ok": false,
+    "why": "Osteoclast activity is increased in myeloma."
+   },
+   {
+    "t": "Loss of ALP in the urine with light chains",
+    "ok": false,
+    "why": "ALP is too large to be lost in this way to a meaningful extent."
+   },
+   {
+    "t": "Suppression of osteoblast activity",
+    "ok": true,
+    "why": "Myeloma cells stimulate osteoclasts and inhibit osteoblasts, so there is little new bone formation."
+   },
+   {
+    "t": "Excess calcitriol from plasma cells",
+    "ok": false,
+    "why": "This is not the usual mechanism and would not determine ALP."
+   }
+  ],
+  "flip": "Purely lytic myeloma lesions give a normal ALP and may be missed on isotope bone scan.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Jaundice",
+  "stem": "A 22-year-old woman has mild intermittent jaundice. Bilirubin 62 µmol/L (<21), of which conjugated 40 µmol/L. ALT, ALP and GGT are normal. A liver biopsy done previously showed dark pigment in centrilobular hepatocytes.\nWhich defect is most likely?",
+  "opts": [
+   {
+    "t": "Autoimmune destruction of small bile ducts",
+    "ok": false,
+    "why": "This would raise ALP and GGT."
+   },
+   {
+    "t": "Increased red cell breakdown",
+    "ok": false,
+    "why": "Haemolysis raises unconjugated bilirubin."
+   },
+   {
+    "t": "Reduced UGT1A1 glucuronidation activity",
+    "ok": false,
+    "why": "This causes unconjugated hyperbilirubinaemia, as in Gilbert syndrome."
+   },
+   {
+    "t": "Impaired canalicular export of conjugated bilirubin by MRP2",
+    "ok": true,
+    "why": "This is Dubin-Johnson syndrome, a benign disorder with a pigmented liver."
+   },
+   {
+    "t": "Deficiency of the copper transporter ATP7B",
+    "ok": false,
+    "why": "Wilson disease causes liver injury rather than isolated conjugated jaundice."
+   }
+  ],
+  "flip": "Isolated conjugated hyperbilirubinaemia with a pigmented liver suggests Dubin-Johnson syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Small Bowel Physiology",
+  "stem": "Regarding absorption in the small intestine:",
+  "items": [
+   {
+    "t": "Fructose enters enterocytes mainly by sodium-dependent cotransport",
+    "ok": false,
+    "why": "Fructose uses GLUT5 facilitated diffusion, independent of sodium."
+   },
+   {
+    "t": "Di- and tripeptides can be absorbed intact by a proton-coupled transporter",
+    "ok": true,
+    "why": "PEPT1 carries small peptides with hydrogen ions."
+   },
+   {
+    "t": "Medium-chain fatty acids pass mainly into the portal vein",
+    "ok": true,
+    "why": "They are water soluble enough to bypass chylomicron assembly."
+   },
+   {
+    "t": "Bile salts are reabsorbed actively mainly in the duodenum",
+    "ok": false,
+    "why": "Active reabsorption is in the terminal ileum."
+   },
+   {
+    "t": "Folate is absorbed mainly in the jejunum",
+    "ok": true,
+    "why": "The proximal small bowel, including jejunum, is the main site."
+   }
+  ],
+  "flip": "Site and transporter predict the deficiency: proximal for iron and folate, terminal ileum for B12 and bile salts.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "Regarding sodium and water handling:",
+  "items": [
+   {
+    "t": "Most filtered sodium is reabsorbed in the proximal convoluted tubule",
+    "ok": true,
+    "why": "About two thirds is reclaimed there."
+   },
+   {
+    "t": "The thick ascending limb of the loop of Henle is highly permeable to water",
+    "ok": false,
+    "why": "It reabsorbs solute but is impermeable to water, diluting the urine."
+   },
+   {
+    "t": "Vasopressin acts on V2 receptors to insert aquaporin-2 channels",
+    "ok": true,
+    "why": "This raises water permeability of the collecting duct."
+   },
+   {
+    "t": "Aldosterone increases epithelial sodium channel activity in the distal nephron",
+    "ok": true,
+    "why": "It promotes sodium retention and potassium secretion."
+   },
+   {
+    "t": "Atrial natriuretic peptide stimulates renin release",
+    "ok": false,
+    "why": "ANP suppresses renin and aldosterone and promotes natriuresis."
+   }
+  ],
+  "flip": "Proximal tubule does the bulk; vasopressin controls water and aldosterone fine-tunes sodium.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Laboratory Markers of Liver, Pancreas and Gut Dysfunction",
+  "stem": "Regarding laboratory markers of liver disease:",
+  "items": [
+   {
+    "t": "An AST:ALT ratio above 2 supports alcohol-related liver disease",
+    "ok": true,
+    "why": "This pattern is typical, though not diagnostic."
+   },
+   {
+    "t": "Serum albumin falls within hours of acute liver failure",
+    "ok": false,
+    "why": "Its half-life is about three weeks."
+   },
+   {
+    "t": "Prothrombin time is a sensitive marker of acute synthetic failure",
+    "ok": true,
+    "why": "Factor VII has a half-life of only hours."
+   },
+   {
+    "t": "A raised GGT helps confirm a hepatic source of raised ALP",
+    "ok": true,
+    "why": "GGT is not raised by bone disease."
+   },
+   {
+    "t": "A normal alpha-fetoprotein excludes hepatocellular carcinoma",
+    "ok": false,
+    "why": "A substantial proportion of tumours do not secrete it."
+   }
+  ],
+  "flip": "Prothrombin time reflects acute function; albumin reflects longer-term synthesis.",
+  "check": false
+ }
+]

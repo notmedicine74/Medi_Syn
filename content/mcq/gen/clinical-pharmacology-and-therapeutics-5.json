@@ -1,0 +1,743 @@
+[
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Neutropenic Sepsis",
+  "stem": "A 58-year-old woman had chemotherapy 10 days ago. Temperature 38.6 C, pulse 112/min, BP 104/66 mmHg. She has a tunnelled line with a clean exit site. She has no drug allergies. Blood results are awaited.\nWhat is the most appropriate immediate management after taking blood cultures?",
+  "opts": [
+   {
+    "t": "Intravenous vancomycin alone",
+    "ok": false,
+    "why": "This lacks Gram-negative cover."
+   },
+   {
+    "t": "Granulocyte colony-stimulating factor alone",
+    "ok": false,
+    "why": "This does not treat infection."
+   },
+   {
+    "t": "Wait for the neutrophil count before antibiotics",
+    "ok": false,
+    "why": "Delay increases mortality; treat on suspicion."
+   },
+   {
+    "t": "Intravenous piperacillin with tazobactam",
+    "ok": true,
+    "why": "Suspected neutropenic sepsis needs immediate broad-spectrum beta-lactam monotherapy."
+   },
+   {
+    "t": "Oral co-amoxiclav and discharge",
+    "ok": false,
+    "why": "She is tachycardic and needs intravenous inpatient treatment."
+   }
+  ],
+  "flip": "Give piperacillin with tazobactam within an hour when neutropenic sepsis is suspected.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Excretion",
+  "stem": "A 23-year-old man has taken a large overdose of a drug that is a weak acid, excreted partly unchanged in urine. Intravenous sodium bicarbonate is given.\nWhy does this increase elimination of the drug?",
+  "opts": [
+   {
+    "t": "Unionised drug is favoured in the tubular lumen",
+    "ok": false,
+    "why": "Unionised drug is more readily reabsorbed, the opposite effect."
+   },
+   {
+    "t": "Hepatic cytochrome P450 activity rises in alkalaemia",
+    "ok": false,
+    "why": "Urinary alkalinisation does not act through hepatic enzymes."
+   },
+   {
+    "t": "Ionised drug in alkaline urine is poorly reabsorbed",
+    "ok": true,
+    "why": "Raising urine pH ionises a weak acid, trapping it in the tubule."
+   },
+   {
+    "t": "Increased plasma protein binding raises glomerular filtration",
+    "ok": false,
+    "why": "Only unbound drug is filtered, so more binding would reduce filtration."
+   },
+   {
+    "t": "Active tubular secretion is switched on by bicarbonate",
+    "ok": false,
+    "why": "The effect depends on passive reabsorption, not stimulated secretion."
+   }
+  ],
+  "flip": "Urinary alkalinisation traps weak acids such as salicylate in their ionised form.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Drugs Requiring Therapeutic Monitoring",
+  "stem": "A 70-year-old woman on once-daily intravenous gentamicin for Gram-negative sepsis has a trough concentration well above target. Creatinine has risen from 80 to 150 µmol/L.\nIf further gentamicin is essential, what is the most appropriate change?",
+  "opts": [
+   {
+    "t": "Change to three divided doses daily",
+    "ok": false,
+    "why": "More frequent dosing sustains trough levels and increases toxicity."
+   },
+   {
+    "t": "Lengthen the dosing interval once levels have fallen",
+    "ok": true,
+    "why": "High trough reflects reduced clearance; waiting preserves the peak while limiting accumulation."
+   },
+   {
+    "t": "Halve each dose and keep the same interval",
+    "ok": false,
+    "why": "This lowers peak concentration, reducing concentration-dependent killing, and accumulation may continue."
+   },
+   {
+    "t": "Continue unchanged and repeat levels in 3 days",
+    "ok": false,
+    "why": "Continued exposure risks further nephrotoxicity and ototoxicity."
+   },
+   {
+    "t": "Add furosemide to increase drug excretion",
+    "ok": false,
+    "why": "Loop diuretics worsen ototoxicity and volume depletion."
+   }
+  ],
+  "flip": "With aminoglycosides, a high trough means extend the interval and check levels before the next dose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Excretion",
+  "stem": "A 32-year-old man on phenytoin 300 mg daily has a level just below the target range. His dose is increased to 400 mg daily, and 3 weeks later he is ataxic with a level far above the range.\nWhich pharmacokinetic property explains this?",
+  "opts": [
+   {
+    "t": "Autoinduction of metabolism",
+    "ok": false,
+    "why": "This lowers levels and is typical of carbamazepine."
+   },
+   {
+    "t": "Saturable renal tubular secretion",
+    "ok": false,
+    "why": "Phenytoin is cleared mainly by hepatic metabolism."
+   },
+   {
+    "t": "A very small volume of distribution",
+    "ok": false,
+    "why": "This does not cause a disproportionate rise with dose."
+   },
+   {
+    "t": "First-order elimination",
+    "ok": false,
+    "why": "Levels would then rise in proportion to dose."
+   },
+   {
+    "t": "Saturable metabolism",
+    "ok": true,
+    "why": "Hepatic enzymes saturate near therapeutic levels, so small dose rises give disproportionate level rises."
+   }
+  ],
+  "flip": "Phenytoin shows zero-order kinetics at therapeutic levels, so change doses in small steps.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Drug-Induced Liver Injury",
+  "stem": "A 66-year-old man develops jaundice and pruritus 3 weeks after finishing a course of an antibiotic for an infected leg ulcer. ALP 520 U/L (30-130), ALT 70 U/L (<40), bilirubin 96 µmol/L. Ultrasound shows no duct dilatation.\nWhich antibiotic is the most likely cause?",
+  "opts": [
+   {
+    "t": "Flucloxacillin",
+    "ok": true,
+    "why": "It classically causes delayed cholestatic hepatitis, especially in older people and with longer courses."
+   },
+   {
+    "t": "Metronidazole",
+    "ok": false,
+    "why": "Cholestatic injury is uncommon."
+   },
+   {
+    "t": "Doxycycline",
+    "ok": false,
+    "why": "It is not a typical cause of delayed cholestasis."
+   },
+   {
+    "t": "Phenoxymethylpenicillin",
+    "ok": false,
+    "why": "Significant liver injury is very rare."
+   },
+   {
+    "t": "Clindamycin",
+    "ok": false,
+    "why": "Its characteristic risk is Clostridioides difficile infection."
+   }
+  ],
+  "flip": "Flucloxacillin cholestasis can appear weeks after the course ends.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Drug-Induced Peripheral Neuropathy",
+  "stem": "A 24-year-old man receiving chemotherapy for Hodgkin lymphoma develops tingling fingers, absent ankle reflexes and severe constipation.\nWhat is the mechanism of action of the drug most likely responsible?",
+  "opts": [
+   {
+    "t": "DNA strand breaks from free radical formation",
+    "ok": false,
+    "why": "This is bleomycin, which mainly injures lung and skin."
+   },
+   {
+    "t": "Inhibition of dihydrofolate reductase",
+    "ok": false,
+    "why": "This is methotrexate action."
+   },
+   {
+    "t": "Alkylation of DNA after hepatic activation",
+    "ok": false,
+    "why": "This is typical of agents such as dacarbazine or cyclophosphamide, not a usual cause of this picture."
+   },
+   {
+    "t": "Intercalation of DNA and topoisomerase II inhibition",
+    "ok": false,
+    "why": "This is anthracycline action, which is mainly cardiotoxic."
+   },
+   {
+    "t": "Inhibition of microtubule assembly",
+    "ok": true,
+    "why": "Vinca alkaloids block tubulin polymerisation, disrupting axonal transport."
+   }
+  ],
+  "flip": "Vincristine and related vinca alkaloids cause sensory and autonomic neuropathy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Urinary Incontinence (Female)",
+  "stem": "A 76-year-old woman with urgency incontinence has not improved with bladder training. She has mild cognitive impairment and chronic constipation. BP is 132/78 mmHg.\nWhich drug is most appropriate?",
+  "opts": [
+   {
+    "t": "Desmopressin",
+    "ok": false,
+    "why": "There is a risk of hyponatraemia at this age."
+   },
+   {
+    "t": "Oxybutynin",
+    "ok": false,
+    "why": "Its antimuscarinic effects worsen cognition and constipation, and immediate release is avoided in frail older women."
+   },
+   {
+    "t": "Duloxetine",
+    "ok": false,
+    "why": "This is used for stress incontinence."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "Strong antimuscarinic activity makes it unsuitable."
+   },
+   {
+    "t": "Mirabegron",
+    "ok": true,
+    "why": "A beta-3 agonist relaxes the detrusor without antimuscarinic cognitive or bowel effects."
+   }
+  ],
+  "flip": "Mirabegron avoids antimuscarinic harm but is contraindicated in severe uncontrolled hypertension.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Gout",
+  "stem": "A 55-year-old man has an acute painful first metatarsophalangeal joint. He has CKD stage 4 (eGFR 22 mL/min/1.73m2), takes apixaban for atrial fibrillation and clarithromycin for a chest infection.\nWhich is the most appropriate treatment for the flare?",
+  "opts": [
+   {
+    "t": "Allopurinol alone",
+    "ok": false,
+    "why": "Urate-lowering therapy does not treat the acute flare."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": true,
+    "why": "Avoids the NSAID bleeding and renal risks and the colchicine interaction."
+   },
+   {
+    "t": "Naproxen",
+    "ok": false,
+    "why": "NSAIDs are unsafe with advanced CKD and anticoagulation."
+   },
+   {
+    "t": "Colchicine",
+    "ok": false,
+    "why": "Clarithromycin with renal impairment makes severe colchicine toxicity likely."
+   },
+   {
+    "t": "Indometacin",
+    "ok": false,
+    "why": "The same renal and bleeding concerns apply as with other NSAIDs."
+   }
+  ],
+  "flip": "When NSAIDs and colchicine are unsafe, use a glucocorticoid for a gout flare.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Analgesia",
+  "stem": "A man of 72 with advanced cancer and normal renal function takes modified-release oral morphine 60 mg twice daily. He can no longer swallow and needs a continuous subcutaneous infusion. His pain is controlled.\nWhat is the most appropriate 24-hour subcutaneous morphine dose?",
+  "opts": [
+   {
+    "t": "240 mg",
+    "ok": false,
+    "why": "This multiplies instead of dividing and risks opioid toxicity."
+   },
+   {
+    "t": "120 mg",
+    "ok": false,
+    "why": "This ignores the higher bioavailability by the subcutaneous route and doubles exposure."
+   },
+   {
+    "t": "30 mg",
+    "ok": false,
+    "why": "This halves only one of the two daily doses and would underdose him."
+   },
+   {
+    "t": "90 mg",
+    "ok": false,
+    "why": "This does not follow the usual conversion ratio."
+   },
+   {
+    "t": "60 mg",
+    "ok": true,
+    "why": "Oral to subcutaneous morphine is about 2:1, so 120 mg daily orally becomes 60 mg."
+   }
+  ],
+  "flip": "Halve the total daily oral morphine dose for a subcutaneous infusion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Immunosuppressive Drugs",
+  "stem": "A 50-year-old kidney transplant recipient on tacrolimus develops oral candidiasis and is given fluconazole. A week later he has tremor and creatinine has risen from 110 to 190 µmol/L.\nWhat is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "Direct additive bone marrow suppression",
+    "ok": false,
+    "why": "This would not explain tremor and raised creatinine."
+   },
+   {
+    "t": "Inhibition of CYP3A4 raising tacrolimus levels",
+    "ok": true,
+    "why": "Azoles inhibit CYP3A4, causing calcineurin inhibitor nephrotoxicity and neurotoxicity."
+   },
+   {
+    "t": "Induction of CYP3A4 causing acute rejection",
+    "ok": false,
+    "why": "Induction would lower levels and not cause tremor."
+   },
+   {
+    "t": "Displacement of tacrolimus from renal transporters",
+    "ok": false,
+    "why": "This is not the principal interaction."
+   },
+   {
+    "t": "Reduced gastrointestinal absorption of tacrolimus",
+    "ok": false,
+    "why": "This would lower levels."
+   }
+  ],
+  "flip": "Check calcineurin inhibitor levels whenever a CYP3A4 inhibitor is started.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Cerebrovascular Disease and Stroke",
+  "stem": "A 66-year-old man has a second ischaemic stroke despite taking clopidogrel as prescribed. Genetic testing shows two loss-of-function alleles affecting drug activation.\nWhich enzyme is affected?",
+  "opts": [
+   {
+    "t": "CYP2C9",
+    "ok": false,
+    "why": "This metabolises S-warfarin."
+   },
+   {
+    "t": "CYP2D6",
+    "ok": false,
+    "why": "This activates codeine and tamoxifen."
+   },
+   {
+    "t": "Thiopurine methyltransferase",
+    "ok": false,
+    "why": "This inactivates thiopurines."
+   },
+   {
+    "t": "CYP2C19",
+    "ok": true,
+    "why": "Clopidogrel is a prodrug that needs this enzyme to form its active metabolite."
+   },
+   {
+    "t": "N-acetyltransferase 2",
+    "ok": false,
+    "why": "This determines acetylator status for isoniazid and hydralazine."
+   }
+  ],
+  "flip": "CYP2C19 poor metabolisers respond poorly to clopidogrel.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Mode of Action of Endocrinological Drugs",
+  "stem": "A 61-year-old man with type 2 diabetes and obesity starts a weekly subcutaneous semaglutide injection.\nWhich action contributes to its glucose-lowering effect?",
+  "opts": [
+   {
+    "t": "Inhibition of dipeptidyl peptidase-4",
+    "ok": false,
+    "why": "This is the gliptin mechanism."
+   },
+   {
+    "t": "Activation of PPAR-gamma in adipose tissue",
+    "ok": false,
+    "why": "This is how pioglitazone works."
+   },
+   {
+    "t": "Closure of ATP-sensitive potassium channels regardless of glucose",
+    "ok": false,
+    "why": "This is the sulfonylurea action, with higher hypoglycaemia risk."
+   },
+   {
+    "t": "Blockade of glucose reabsorption in the proximal tubule",
+    "ok": false,
+    "why": "This is the SGLT2 inhibitor mechanism."
+   },
+   {
+    "t": "Glucose-dependent stimulation of insulin secretion",
+    "ok": true,
+    "why": "GLP-1 receptor agonists raise insulin when glucose is high, suppress glucagon and slow gastric emptying."
+   }
+  ],
+  "flip": "GLP-1 receptor agonists act in a glucose-dependent way, so hypoglycaemia is uncommon alone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Mode of Action of Respiratory Drugs",
+  "stem": "A 24-year-old woman with asthma remains symptomatic on an inhaled corticosteroid and has exercise symptoms and allergic rhinitis. A daily oral tablet is added; she is warned about sleep disturbance and mood changes.\nWhich target does this drug act on?",
+  "opts": [
+   {
+    "t": "Histamine H1 receptor",
+    "ok": false,
+    "why": "Antihistamines treat rhinitis but are not asthma add-on therapy."
+   },
+   {
+    "t": "Phosphodiesterase-4 enzyme",
+    "ok": false,
+    "why": "Roflumilast is used in severe COPD."
+   },
+   {
+    "t": "5-lipoxygenase enzyme",
+    "ok": false,
+    "why": "Zileuton acts here and is not the usual UK option."
+   },
+   {
+    "t": "Cysteinyl leukotriene 1 receptor",
+    "ok": true,
+    "why": "Montelukast blocks this receptor and carries a neuropsychiatric warning."
+   },
+   {
+    "t": "Muscarinic M3 receptor",
+    "ok": false,
+    "why": "Antimuscarinics used in asthma are inhaled."
+   }
+  ],
+  "flip": "Montelukast is a leukotriene receptor antagonist; counsel about neuropsychiatric effects.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Prescribing Safely (Breastfeeding and Pregnancy)",
+  "stem": "A 28-year-old woman at 10 weeks' gestation takes warfarin for a proximal leg DVT diagnosed last month.\nWhat is the most appropriate anticoagulant management?",
+  "opts": [
+   {
+    "t": "Change to apixaban",
+    "ok": false,
+    "why": "Direct oral anticoagulants are avoided in pregnancy."
+   },
+   {
+    "t": "Stop anticoagulation until delivery",
+    "ok": false,
+    "why": "This leaves a recent thrombosis untreated during a prothrombotic state."
+   },
+   {
+    "t": "Change to treatment-dose low-molecular-weight heparin",
+    "ok": true,
+    "why": "It does not cross the placenta and is the anticoagulant of choice for VTE in pregnancy."
+   },
+   {
+    "t": "Change to aspirin",
+    "ok": false,
+    "why": "Aspirin is inadequate treatment for DVT."
+   },
+   {
+    "t": "Continue warfarin until 36 weeks",
+    "ok": false,
+    "why": "Warfarin is teratogenic and can cause fetal bleeding."
+   }
+  ],
+  "flip": "Use low-molecular-weight heparin for venous thromboembolism in pregnancy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Psychiatric Prescribing",
+  "stem": "A 34-year-old man with treatment-resistant schizophrenia has taken clozapine for 2 years. He has 4 days of constipation, abdominal pain, distension and vomiting.\nWhat is the most appropriate action?",
+  "opts": [
+   {
+    "t": "Same-day hospital assessment for bowel obstruction or ileus",
+    "ok": true,
+    "why": "Severe gastrointestinal hypomotility can cause obstruction, perforation and death."
+   },
+   {
+    "t": "Prescribe a bulk-forming laxative and review in a week",
+    "ok": false,
+    "why": "Bulk laxatives can worsen obstruction and delay is dangerous."
+   },
+   {
+    "t": "Start loperamide for the abdominal pain",
+    "ok": false,
+    "why": "Antimotility drugs are harmful here."
+   },
+   {
+    "t": "Give metoclopramide and arrange routine outpatient review",
+    "ok": false,
+    "why": "A prokinetic is unsafe in possible obstruction, and routine review delays care of a potentially fatal complication."
+   },
+   {
+    "t": "Add hyoscine butylbromide for colicky pain",
+    "ok": false,
+    "why": "An antimuscarinic would further reduce gut motility."
+   }
+  ],
+  "flip": "Treat constipation on clozapine as potentially serious; vomiting and distension need emergency assessment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Randomised Control Trials",
+  "stem": "In a trial, stroke occurred in 4% of patients on a new drug and 6% on placebo over 3 years.\nWhat is the number needed to treat for 3 years to prevent one stroke?",
+  "opts": [
+   {
+    "t": "25",
+    "ok": false,
+    "why": "This is the reciprocal of the treatment event rate."
+   },
+   {
+    "t": "17",
+    "ok": false,
+    "why": "This is approximately the reciprocal of the control event rate."
+   },
+   {
+    "t": "3",
+    "ok": false,
+    "why": "This confuses relative effect with the number needed to treat."
+   },
+   {
+    "t": "33",
+    "ok": false,
+    "why": "This is the relative risk reduction expressed as a percentage."
+   },
+   {
+    "t": "50",
+    "ok": true,
+    "why": "Absolute risk reduction is 2%, and 1/0.02 is 50."
+   }
+  ],
+  "flip": "Number needed to treat is the reciprocal of the absolute risk reduction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Drug-Induced Liver Injury",
+  "stem": "Regarding drug-induced liver injury:",
+  "items": [
+   {
+    "t": "Co-amoxiclav typically causes cholestatic injury that may be delayed",
+    "ok": true,
+    "why": "Onset can be weeks after stopping, largely attributed to clavulanate."
+   },
+   {
+    "t": "Sodium valproate can cause fatal hepatotoxicity, particularly in young children",
+    "ok": true,
+    "why": "Risk is higher with mitochondrial disease."
+   },
+   {
+    "t": "Amiodarone can cause a steatohepatitis-like injury",
+    "ok": true,
+    "why": "It accumulates in the liver and can progress to fibrosis."
+   },
+   {
+    "t": "Hy's law predicts a benign course when ALT and bilirubin are both markedly raised",
+    "ok": false,
+    "why": "Hepatocellular injury with jaundice predicts serious risk of liver failure."
+   },
+   {
+    "t": "Statins should be stopped for any rise in ALT above normal",
+    "ok": false,
+    "why": "They are stopped if transaminases persist above three times the upper limit."
+   }
+  ],
+  "flip": "Jaundice with hepatocellular drug injury is a danger sign.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Drugs Requiring Therapeutic Monitoring",
+  "stem": "Regarding therapeutic drug monitoring:",
+  "items": [
+   {
+    "t": "Lithium levels are usually taken 12 hours after the last dose",
+    "ok": true,
+    "why": "This standard timing allows comparison with the target range."
+   },
+   {
+    "t": "Digoxin levels should be taken within 1 hour of an oral dose",
+    "ok": false,
+    "why": "Sample at least 6 hours after the dose, once distribution is complete."
+   },
+   {
+    "t": "Ciclosporin monitoring commonly uses whole blood rather than serum",
+    "ok": true,
+    "why": "Much of the drug is bound within red cells."
+   },
+   {
+    "t": "A steady state is reached after about one half-life",
+    "ok": false,
+    "why": "It takes about four to five half-lives."
+   },
+   {
+    "t": "Vancomycin dosing is guided by trough level or area under the curve",
+    "ok": true,
+    "why": "Both approaches are used to balance efficacy and nephrotoxicity."
+   }
+  ],
+  "flip": "Interpret drug levels only with correct sampling time and steady state in mind.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-pharmacology-and-therapeutics-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-pharmacology-and-therapeutics",
+  "topic": "Prescribing Safely (Breastfeeding and Pregnancy)",
+  "stem": "Regarding prescribing in pregnancy and breastfeeding:",
+  "items": [
+   {
+    "t": "Sodium valproate carries a high risk of neurodevelopmental disorder in exposed children",
+    "ok": true,
+    "why": "It also causes major malformations and needs a pregnancy prevention programme."
+   },
+   {
+    "t": "Labetalol is a suitable first-line antihypertensive in pregnancy",
+    "ok": true,
+    "why": "It is the usual first choice in UK guidance."
+   },
+   {
+    "t": "Trimethoprim is best avoided in the first trimester",
+    "ok": true,
+    "why": "It is a folate antagonist."
+   },
+   {
+    "t": "Lithium is a preferred mood stabiliser during breastfeeding",
+    "ok": false,
+    "why": "Significant amounts enter milk and breastfeeding is generally discouraged."
+   },
+   {
+    "t": "Doxycycline is the preferred antibiotic in the third trimester",
+    "ok": false,
+    "why": "Tetracyclines affect fetal teeth and bone."
+   }
+  ],
+  "flip": "Check teratogenicity and milk transfer before prescribing to women who are pregnant or feeding.",
+  "check": false
+ }
+]

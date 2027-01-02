@@ -1,392 +1,392 @@
 [
-  {
-    "id": "mrcp1g-cardiology-3-01",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Mitral Stenosis",
-    "stem": "A 38-year-old woman who grew up in Bangladesh presents with progressive exertional breathlessness and palpitations. Examination shows an irregularly irregular pulse, malar flush, a tapping apex beat and a low-pitched mid-diastolic rumble at the apex heard best in the left lateral position with the bell. Which additional auscultatory finding indicates more severe disease?",
-    "opts": [
-      {
-        "t": "A shorter interval between the second heart sound and the opening snap",
-        "ok": true,
-        "why": "Higher left atrial pressure opens the mitral valve earlier, so a short S2-OS interval (and a longer murmur) indicates severe stenosis."
-      },
-      {
-        "t": "A louder first heart sound",
-        "ok": false,
-        "why": "A loud S1 reflects mobile leaflets; it softens as the valve calcifies, so loudness does not grade severity."
-      },
-      {
-        "t": "Presystolic accentuation of the murmur",
-        "ok": false,
-        "why": "Presystolic accentuation needs atrial contraction and is lost in AF; it does not mark severity."
-      },
-      {
-        "t": "A soft early diastolic murmur at the left sternal edge",
-        "ok": false,
-        "why": "This suggests coexisting aortic regurgitation or a Graham Steell murmur, not a direct severity marker of MS."
-      },
-      {
-        "t": "A shorter duration of the diastolic murmur",
-        "ok": false,
-        "why": "Murmur length increases, not decreases, with severity."
-      }
-    ],
-    "flip": "Mitral stenosis severity: short S2-OS interval and long diastolic murmur; most cases are rheumatic.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-02",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Brugada Syndrome",
-    "stem": "A 34-year-old man of South-East Asian origin is brought in after a witnessed syncopal episode at night while asleep. His brother died suddenly aged 40. Resting ECG shows coved ST elevation of 3 mm in V1-V2 with T-wave inversion; QTc is 420 ms. Which gene is most commonly implicated in this condition?",
-    "opts": [
-      {
-        "t": "SCN5A",
-        "ok": true,
-        "why": "Brugada syndrome is classically due to loss-of-function mutations in the cardiac sodium channel gene SCN5A (autosomal dominant)."
-      },
-      {
-        "t": "KCNQ1",
-        "ok": false,
-        "why": "KCNQ1 causes long QT type 1; QTc here is normal."
-      },
-      {
-        "t": "KCNH2",
-        "ok": false,
-        "why": "KCNH2 (hERG) causes long QT type 2."
-      },
-      {
-        "t": "MYH7",
-        "ok": false,
-        "why": "MYH7 (beta-myosin heavy chain) is a common cause of hypertrophic cardiomyopathy."
-      },
-      {
-        "t": "RYR2",
-        "ok": false,
-        "why": "RYR2 mutations cause catecholaminergic polymorphic VT, triggered by exercise rather than sleep."
-      }
-    ],
-    "flip": "Brugada: SCN5A, coved ST elevation V1-V3, unmasked by flecainide/ajmaline, ICD if arrhythmic syncope.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-03",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Wolff-Parkinson-White Syndrome",
-    "stem": "A 24-year-old man presents with palpitations. He is alert, BP 118/72 mmHg. ECG shows an irregularly irregular broad complex tachycardia at 230/min with varying QRS morphology. A previous ECG showed a short PR interval and delta waves. Which drug should be avoided?",
-    "opts": [
-      {
-        "t": "Verapamil",
-        "ok": true,
-        "why": "AV nodal blockers (verapamil, adenosine, digoxin, beta-blockers) in pre-excited AF can increase conduction down the accessory pathway and precipitate VF."
-      },
-      {
-        "t": "Flecainide",
-        "ok": false,
-        "why": "Flecainide slows accessory pathway conduction and is an accepted option in haemodynamically stable pre-excited AF."
-      },
-      {
-        "t": "Procainamide",
-        "ok": false,
-        "why": "Procainamide is a recognised treatment for stable pre-excited AF."
-      },
-      {
-        "t": "Synchronised DC cardioversion",
-        "ok": false,
-        "why": "Cardioversion is appropriate and is mandatory if unstable."
-      },
-      {
-        "t": "Ibutilide",
-        "ok": false,
-        "why": "Ibutilide prolongs accessory pathway refractoriness and is acceptable in pre-excited AF."
-      }
-    ],
-    "flip": "Pre-excited AF (WPW): avoid AV nodal blockers; use flecainide/procainamide or DC cardioversion; definitive treatment is ablation.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-04",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Hypertrophic Cardiomyopathy",
-    "stem": "A 19-year-old footballer has an ejection systolic murmur at the left sternal edge. Echocardiography shows asymmetric septal hypertrophy and systolic anterior motion of the mitral valve. Which manoeuvre would be expected to increase the intensity of the murmur?",
-    "opts": [
-      {
-        "t": "Standing from a squatting position",
-        "ok": true,
-        "why": "Standing reduces venous return and LV cavity size, increasing LVOT obstruction and the murmur."
-      },
-      {
-        "t": "Squatting",
-        "ok": false,
-        "why": "Squatting increases preload and afterload, enlarging the LV and softening the murmur."
-      },
-      {
-        "t": "Passive leg raising",
-        "ok": false,
-        "why": "Increases preload and reduces obstruction."
-      },
-      {
-        "t": "Sustained handgrip",
-        "ok": false,
-        "why": "Handgrip increases afterload, reducing the gradient and murmur."
-      },
-      {
-        "t": "Intravenous phenylephrine",
-        "ok": false,
-        "why": "Raising afterload reduces the outflow gradient."
-      }
-    ],
-    "flip": "HOCM murmur increases with Valsalva/standing (less preload) and decreases with squatting/handgrip.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-05",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Patent Ductus Arteriosus",
-    "stem": "A 3-week-old infant born at 28 weeks' gestation has bounding pulses, a wide pulse pressure and a continuous murmur below the left clavicle. Echocardiography confirms a haemodynamically significant duct. Which is the most appropriate medical treatment to close it?",
-    "opts": [
-      {
-        "t": "Ibuprofen",
-        "ok": true,
-        "why": "Cyclo-oxygenase inhibitors (ibuprofen or indometacin) reduce prostaglandin E2 and promote ductal closure."
-      },
-      {
-        "t": "Alprostadil",
-        "ok": false,
-        "why": "Prostaglandin E1 keeps the duct open in duct-dependent lesions."
-      },
-      {
-        "t": "Digoxin",
-        "ok": false,
-        "why": "Digoxin does not close the duct."
-      },
-      {
-        "t": "Furosemide alone",
-        "ok": false,
-        "why": "May relieve fluid overload but does not close the duct (and can impair closure)."
-      },
-      {
-        "t": "Propranolol",
-        "ok": false,
-        "why": "No role in PDA closure."
-      }
-    ],
-    "flip": "PDA: continuous machinery murmur; close with NSAID (indometacin/ibuprofen); keep open with prostaglandin E1.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-06",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Eisenmenger syndrome",
-    "stem": "A 32-year-old woman with an unrepaired ventricular septal defect presents with exertional dyspnoea and central cyanosis. Her previous pansystolic murmur has become quieter; P2 is loud. Haemoglobin is 205 g/L. Which of the following should she be advised against?",
-    "opts": [
-      {
-        "t": "Pregnancy",
-        "ok": true,
-        "why": "Pregnancy in Eisenmenger syndrome carries a very high maternal mortality and is contraindicated."
-      },
-      {
-        "t": "Annual influenza vaccination",
-        "ok": false,
-        "why": "Vaccination is recommended."
-      },
-      {
-        "t": "Endothelin receptor antagonist therapy",
-        "ok": false,
-        "why": "Bosentan improves exercise capacity in Eisenmenger syndrome."
-      },
-      {
-        "t": "Specialist adult congenital heart disease follow-up",
-        "ok": false,
-        "why": "All patients should be under specialist care."
-      },
-      {
-        "t": "Antibiotic prophylaxis discussion before dental procedures",
-        "ok": false,
-        "why": "Prophylaxis may be considered in cyanotic congenital disease; it is not harmful advice."
-      }
-    ],
-    "flip": "Eisenmenger: reversal of L-to-R shunt with pulmonary hypertension; murmur softens; pregnancy contraindicated; definitive therapy heart-lung transplant.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-07",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Takotsubo Cardiomyopathy",
-    "stem": "A 68-year-old woman develops chest pain shortly after her husband's funeral. ECG shows anterior ST elevation and troponin is raised. Emergency coronary angiography shows unobstructed coronary arteries. Left ventriculography shows apical ballooning with basal hyperkinesis. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Takotsubo cardiomyopathy",
-        "ok": true,
-        "why": "Stress-induced apical ballooning with normal coronaries in a post-menopausal woman after emotional stress is typical; LV function usually recovers."
-      },
-      {
-        "t": "Acute myocarditis",
-        "ok": false,
-        "why": "Myocarditis usually follows a viral illness and gives global or patchy dysfunction, not classic apical ballooning."
-      },
-      {
-        "t": "Prinzmetal angina",
-        "ok": false,
-        "why": "Vasospasm causes transient ST elevation but not this wall motion pattern with persistent dysfunction."
-      },
-      {
-        "t": "Spontaneous coronary artery dissection",
-        "ok": false,
-        "why": "SCAD would be visible on angiography and typically affects younger women."
-      },
-      {
-        "t": "Left ventricular non-compaction",
-        "ok": false,
-        "why": "A congenital trabeculation disorder, not an acute stress-triggered event."
-      }
-    ],
-    "flip": "Takotsubo: emotional stress, apical ballooning, unobstructed coronaries, usually recovers in weeks.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-08",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Constrictive Pericarditis",
-    "stem": "A 55-year-old man treated for pulmonary tuberculosis 2 years ago presents with ascites and leg oedema. JVP is raised and rises further on inspiration. There is a high-pitched early diastolic sound. Chest X-ray shows pericardial calcification. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Constrictive pericarditis",
-        "ok": true,
-        "why": "Kussmaul sign, pericardial knock and pericardial calcification after TB are characteristic."
-      },
-      {
-        "t": "Cardiac tamponade",
-        "ok": false,
-        "why": "Tamponade features pulsus paradoxus and absent y descent, without calcification or a knock."
-      },
-      {
-        "t": "Restrictive cardiomyopathy",
-        "ok": false,
-        "why": "Can mimic constriction but pericardial calcification and a knock favour constriction."
-      },
-      {
-        "t": "Tricuspid stenosis",
-        "ok": false,
-        "why": "Causes a giant a wave and diastolic murmur, not pericardial calcification."
-      },
-      {
-        "t": "Cirrhosis with portal hypertension",
-        "ok": false,
-        "why": "Would not cause a raised JVP with Kussmaul sign."
-      }
-    ],
-    "flip": "Constriction: Kussmaul sign, pericardial knock, prominent x and y descents, calcified pericardium; treat with pericardiectomy.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-09",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Acute Coronary Syndrome and Myocardial Infarction",
-    "stem": "A 61-year-old man with STEMI undergoes primary PCI with a drug-eluting stent. He takes no anticoagulant and has no high bleeding risk. He was loaded with aspirin. Per NICE guidance, which P2Y12 inhibitor should be offered for ongoing dual antiplatelet therapy after PCI?",
-    "opts": [
-      {
-        "t": "Prasugrel",
-        "ok": true,
-        "why": "NICE NG185 recommends prasugrel as the preferred P2Y12 inhibitor with aspirin for patients with STEMI undergoing PCI who are not on an oral anticoagulant."
-      },
-      {
-        "t": "Ticagrelor",
-        "ok": false,
-        "why": "NICE NG185 offers prasugrel first for primary PCI without an anticoagulant; ticagrelor (or clopidogrel) is an alternative if prasugrel's bleeding risk outweighs benefit (e.g. aged 75 or over), and ticagrelor is used in medically managed NSTEMI."
-      },
-      {
-        "t": "Clopidogrel",
-        "ok": false,
-        "why": "Clopidogrel is offered with aspirin if the patient is already on an oral anticoagulant, or as an alternative when prasugrel's bleeding risk is too high."
-      },
-      {
-        "t": "Dipyridamole",
-        "ok": false,
-        "why": "Not used for DAPT after ACS."
-      },
-      {
-        "t": "Rivaroxaban 2.5 mg twice daily",
-        "ok": false,
-        "why": "Low-dose rivaroxaban is an anticoagulant add-on in selected patients, not the standard second agent for DAPT."
-      }
-    ],
-    "flip": "NICE NG185 STEMI primary PCI: no OAC -> aspirin + prasugrel (ticagrelor/clopidogrel if aged 75+ and bleeding risk outweighs benefit); on OAC -> clopidogrel.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-cardiology-3-10",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "cardiology",
-    "topic": "Mitral Valve Prolapse",
-    "stem": "A 27-year-old tall woman with arachnodactyly is noted to have a mid-systolic click followed by a late systolic murmur at the apex. Which manoeuvre moves the click earlier in systole?",
-    "opts": [
-      {
-        "t": "Valsalva manoeuvre",
-        "ok": true,
-        "why": "Reducing LV volume (Valsalva, standing) makes the leaflets prolapse earlier, so the click and murmur occur earlier."
-      },
-      {
-        "t": "Squatting",
-        "ok": false,
-        "why": "Increasing LV volume delays the click."
-      },
-      {
-        "t": "Passive leg raising",
-        "ok": false,
-        "why": "Increased preload delays prolapse."
-      },
-      {
-        "t": "Sustained handgrip",
-        "ok": false,
-        "why": "Increased afterload enlarges LV volume, delaying the click."
-      },
-      {
-        "t": "Lying supine from standing",
-        "ok": false,
-        "why": "Increases venous return and delays the click."
-      }
-    ],
-    "flip": "Mitral valve prolapse: mid-systolic click + late systolic murmur; earlier with Valsalva/standing; associated with Marfan syndrome.",
-    "check": false
-  }
+ {
+  "id": "mrcp1g-cardiology-3-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Mitral Stenosis",
+  "stem": "A 38-year-old woman who grew up in Bangladesh presents with progressive exertional breathlessness and palpitations. Examination shows an irregularly irregular pulse, malar flush, a tapping apex beat and a low-pitched mid-diastolic rumble at the apex heard best in the left lateral position with the bell. Which additional auscultatory finding indicates more severe disease?",
+  "opts": [
+   {
+    "t": "A shorter interval between the second heart sound and the opening snap",
+    "ok": true,
+    "why": "Higher left atrial pressure opens the mitral valve earlier, so a short S2-OS interval (and a longer murmur) indicates severe stenosis."
+   },
+   {
+    "t": "A louder first heart sound",
+    "ok": false,
+    "why": "A loud S1 reflects mobile leaflets; it softens as the valve calcifies, so loudness does not grade severity."
+   },
+   {
+    "t": "Presystolic accentuation of the murmur",
+    "ok": false,
+    "why": "Presystolic accentuation needs atrial contraction and is lost in AF; it does not mark severity."
+   },
+   {
+    "t": "A soft early diastolic murmur at the left sternal edge",
+    "ok": false,
+    "why": "This suggests coexisting aortic regurgitation or a Graham Steell murmur, not a direct severity marker of MS."
+   },
+   {
+    "t": "A shorter duration of the diastolic murmur",
+    "ok": false,
+    "why": "Murmur length increases, not decreases, with severity."
+   }
+  ],
+  "flip": "Mitral stenosis severity: short S2-OS interval and long diastolic murmur; most cases are rheumatic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Brugada Syndrome",
+  "stem": "A 34-year-old man of South-East Asian origin is brought in after a witnessed syncopal episode at night while asleep. His brother died suddenly aged 40. Resting ECG shows coved ST elevation of 3 mm in V1-V2 with T-wave inversion; QTc is 420 ms. Which gene is most commonly implicated in this condition?",
+  "opts": [
+   {
+    "t": "SCN5A",
+    "ok": true,
+    "why": "Brugada syndrome is classically due to loss-of-function mutations in the cardiac sodium channel gene SCN5A (autosomal dominant)."
+   },
+   {
+    "t": "KCNQ1",
+    "ok": false,
+    "why": "KCNQ1 causes long QT type 1; QTc here is normal."
+   },
+   {
+    "t": "KCNH2",
+    "ok": false,
+    "why": "KCNH2 (hERG) causes long QT type 2."
+   },
+   {
+    "t": "MYH7",
+    "ok": false,
+    "why": "MYH7 (beta-myosin heavy chain) is a common cause of hypertrophic cardiomyopathy."
+   },
+   {
+    "t": "RYR2",
+    "ok": false,
+    "why": "RYR2 mutations cause catecholaminergic polymorphic VT, triggered by exercise rather than sleep."
+   }
+  ],
+  "flip": "Brugada: SCN5A, coved ST elevation V1-V3, unmasked by flecainide/ajmaline, ICD if arrhythmic syncope.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Wolff-Parkinson-White Syndrome",
+  "stem": "A 24-year-old man presents with palpitations. He is alert, BP 118/72 mmHg. ECG shows an irregularly irregular broad complex tachycardia at 230/min with varying QRS morphology. A previous ECG showed a short PR interval and delta waves. Which drug should be avoided?",
+  "opts": [
+   {
+    "t": "Verapamil",
+    "ok": true,
+    "why": "AV nodal blockers (verapamil, adenosine, digoxin, beta-blockers) in pre-excited AF can increase conduction down the accessory pathway and precipitate VF."
+   },
+   {
+    "t": "Flecainide",
+    "ok": false,
+    "why": "Flecainide slows accessory pathway conduction and is an accepted option in haemodynamically stable pre-excited AF."
+   },
+   {
+    "t": "Procainamide",
+    "ok": false,
+    "why": "Procainamide is a recognised treatment for stable pre-excited AF."
+   },
+   {
+    "t": "Synchronised DC cardioversion",
+    "ok": false,
+    "why": "Cardioversion is appropriate and is mandatory if unstable."
+   },
+   {
+    "t": "Ibutilide",
+    "ok": false,
+    "why": "Ibutilide prolongs accessory pathway refractoriness and is acceptable in pre-excited AF."
+   }
+  ],
+  "flip": "Pre-excited AF (WPW): avoid AV nodal blockers; use flecainide/procainamide or DC cardioversion; definitive treatment is ablation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Hypertrophic Cardiomyopathy",
+  "stem": "A 19-year-old footballer has an ejection systolic murmur at the left sternal edge. Echocardiography shows asymmetric septal hypertrophy and systolic anterior motion of the mitral valve. Which manoeuvre would be expected to increase the intensity of the murmur?",
+  "opts": [
+   {
+    "t": "Standing from a squatting position",
+    "ok": true,
+    "why": "Standing reduces venous return and LV cavity size, increasing LVOT obstruction and the murmur."
+   },
+   {
+    "t": "Squatting",
+    "ok": false,
+    "why": "Squatting increases preload and afterload, enlarging the LV and softening the murmur."
+   },
+   {
+    "t": "Passive leg raising",
+    "ok": false,
+    "why": "Increases preload and reduces obstruction."
+   },
+   {
+    "t": "Sustained handgrip",
+    "ok": false,
+    "why": "Handgrip increases afterload, reducing the gradient and murmur."
+   },
+   {
+    "t": "Intravenous phenylephrine",
+    "ok": false,
+    "why": "Raising afterload reduces the outflow gradient."
+   }
+  ],
+  "flip": "HOCM murmur increases with Valsalva/standing (less preload) and decreases with squatting/handgrip.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Patent Ductus Arteriosus",
+  "stem": "A 3-week-old infant born at 28 weeks' gestation has bounding pulses, a wide pulse pressure and a continuous murmur below the left clavicle. Echocardiography confirms a haemodynamically significant duct. Which is the most appropriate medical treatment to close it?",
+  "opts": [
+   {
+    "t": "Ibuprofen",
+    "ok": true,
+    "why": "Cyclo-oxygenase inhibitors (ibuprofen or indometacin) reduce prostaglandin E2 and promote ductal closure."
+   },
+   {
+    "t": "Alprostadil",
+    "ok": false,
+    "why": "Prostaglandin E1 keeps the duct open in duct-dependent lesions."
+   },
+   {
+    "t": "Digoxin",
+    "ok": false,
+    "why": "Digoxin does not close the duct."
+   },
+   {
+    "t": "Furosemide alone",
+    "ok": false,
+    "why": "May relieve fluid overload but does not close the duct (and can impair closure)."
+   },
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "No role in PDA closure."
+   }
+  ],
+  "flip": "PDA: continuous machinery murmur; close with NSAID (indometacin/ibuprofen); keep open with prostaglandin E1.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Eisenmenger syndrome",
+  "stem": "A 32-year-old woman with an unrepaired ventricular septal defect presents with exertional dyspnoea and central cyanosis. Her previous pansystolic murmur has become quieter; P2 is loud. Haemoglobin is 205 g/L. Which of the following should she be advised against?",
+  "opts": [
+   {
+    "t": "Pregnancy",
+    "ok": true,
+    "why": "Pregnancy in Eisenmenger syndrome carries a very high maternal mortality and is contraindicated."
+   },
+   {
+    "t": "Annual influenza vaccination",
+    "ok": false,
+    "why": "Vaccination is recommended."
+   },
+   {
+    "t": "Endothelin receptor antagonist therapy",
+    "ok": false,
+    "why": "Bosentan improves exercise capacity in Eisenmenger syndrome."
+   },
+   {
+    "t": "Specialist adult congenital heart disease follow-up",
+    "ok": false,
+    "why": "All patients should be under specialist care."
+   },
+   {
+    "t": "Antibiotic prophylaxis discussion before dental procedures",
+    "ok": false,
+    "why": "Prophylaxis may be considered in cyanotic congenital disease; it is not harmful advice."
+   }
+  ],
+  "flip": "Eisenmenger: reversal of L-to-R shunt with pulmonary hypertension; murmur softens; pregnancy contraindicated; definitive therapy heart-lung transplant.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Takotsubo Cardiomyopathy",
+  "stem": "A 68-year-old woman develops chest pain shortly after her husband's funeral. ECG shows anterior ST elevation and troponin is raised. Emergency coronary angiography shows unobstructed coronary arteries. Left ventriculography shows apical ballooning with basal hyperkinesis. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Takotsubo cardiomyopathy",
+    "ok": true,
+    "why": "Stress-induced apical ballooning with normal coronaries in a post-menopausal woman after emotional stress is typical; LV function usually recovers."
+   },
+   {
+    "t": "Acute myocarditis",
+    "ok": false,
+    "why": "Myocarditis usually follows a viral illness and gives global or patchy dysfunction, not classic apical ballooning."
+   },
+   {
+    "t": "Prinzmetal angina",
+    "ok": false,
+    "why": "Vasospasm causes transient ST elevation but not this wall motion pattern with persistent dysfunction."
+   },
+   {
+    "t": "Spontaneous coronary artery dissection",
+    "ok": false,
+    "why": "SCAD would be visible on angiography and typically affects younger women."
+   },
+   {
+    "t": "Left ventricular non-compaction",
+    "ok": false,
+    "why": "A congenital trabeculation disorder, not an acute stress-triggered event."
+   }
+  ],
+  "flip": "Takotsubo: emotional stress, apical ballooning, unobstructed coronaries, usually recovers in weeks.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Constrictive Pericarditis",
+  "stem": "A 55-year-old man treated for pulmonary tuberculosis 2 years ago presents with ascites and leg oedema. JVP is raised and rises further on inspiration. There is a high-pitched early diastolic sound. Chest X-ray shows pericardial calcification. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Constrictive pericarditis",
+    "ok": true,
+    "why": "Kussmaul sign, pericardial knock and pericardial calcification after TB are characteristic."
+   },
+   {
+    "t": "Cardiac tamponade",
+    "ok": false,
+    "why": "Tamponade features pulsus paradoxus and absent y descent, without calcification or a knock."
+   },
+   {
+    "t": "Restrictive cardiomyopathy",
+    "ok": false,
+    "why": "Can mimic constriction but pericardial calcification and a knock favour constriction."
+   },
+   {
+    "t": "Tricuspid stenosis",
+    "ok": false,
+    "why": "Causes a giant a wave and diastolic murmur, not pericardial calcification."
+   },
+   {
+    "t": "Cirrhosis with portal hypertension",
+    "ok": false,
+    "why": "Would not cause a raised JVP with Kussmaul sign."
+   }
+  ],
+  "flip": "Constriction: Kussmaul sign, pericardial knock, prominent x and y descents, calcified pericardium; treat with pericardiectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Acute Coronary Syndrome and Myocardial Infarction",
+  "stem": "A 61-year-old man with STEMI undergoes primary PCI with a drug-eluting stent. He takes no anticoagulant and has no high bleeding risk. He was loaded with aspirin. Per NICE guidance, which P2Y12 inhibitor should be offered for ongoing dual antiplatelet therapy after PCI?",
+  "opts": [
+   {
+    "t": "Prasugrel",
+    "ok": true,
+    "why": "NICE NG185 recommends prasugrel as the preferred P2Y12 inhibitor with aspirin for patients with STEMI undergoing PCI who are not on an oral anticoagulant."
+   },
+   {
+    "t": "Ticagrelor",
+    "ok": false,
+    "why": "NICE NG185 offers prasugrel first for primary PCI without an anticoagulant; ticagrelor (or clopidogrel) is an alternative if prasugrel's bleeding risk outweighs benefit (e.g. aged 75 or over), and ticagrelor is used in medically managed NSTEMI."
+   },
+   {
+    "t": "Clopidogrel",
+    "ok": false,
+    "why": "Clopidogrel is offered with aspirin if the patient is already on an oral anticoagulant, or as an alternative when prasugrel's bleeding risk is too high."
+   },
+   {
+    "t": "Dipyridamole",
+    "ok": false,
+    "why": "Not used for DAPT after ACS."
+   },
+   {
+    "t": "Rivaroxaban 2.5 mg twice daily",
+    "ok": false,
+    "why": "Low-dose rivaroxaban is an anticoagulant add-on in selected patients, not the standard second agent for DAPT."
+   }
+  ],
+  "flip": "NICE NG185 STEMI primary PCI: no OAC -> aspirin + prasugrel (ticagrelor/clopidogrel if aged 75+ and bleeding risk outweighs benefit); on OAC -> clopidogrel.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-3-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Mitral Valve Prolapse",
+  "stem": "A 27-year-old tall woman with arachnodactyly is noted to have a mid-systolic click followed by a late systolic murmur at the apex. Which manoeuvre moves the click earlier in systole?",
+  "opts": [
+   {
+    "t": "Valsalva manoeuvre",
+    "ok": true,
+    "why": "Reducing LV volume (Valsalva, standing) makes the leaflets prolapse earlier, so the click and murmur occur earlier."
+   },
+   {
+    "t": "Squatting",
+    "ok": false,
+    "why": "Increasing LV volume delays the click."
+   },
+   {
+    "t": "Passive leg raising",
+    "ok": false,
+    "why": "Increased preload delays prolapse."
+   },
+   {
+    "t": "Sustained handgrip",
+    "ok": false,
+    "why": "Increased afterload enlarges LV volume, delaying the click."
+   },
+   {
+    "t": "Lying supine from standing",
+    "ok": false,
+    "why": "Increases venous return and delays the click."
+   }
+  ],
+  "flip": "Mitral valve prolapse: mid-systolic click + late systolic murmur; earlier with Valsalva/standing; associated with Marfan syndrome.",
+  "check": false
+ }
 ]

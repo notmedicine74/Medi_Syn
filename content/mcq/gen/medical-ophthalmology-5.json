@@ -1,0 +1,743 @@
+[
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Strabismus",
+  "stem": "A 3-year-old girl has had an intermittent inward turn of either eye for 2 months, most obvious when she looks at picture books. Vision is equal, eye movements are full and fundi are normal. Cycloplegic refraction shows +5.00 dioptres in both eyes.\nWhat is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Review at 7 years without treatment",
+    "ok": false,
+    "why": "Delay risks amblyopia and loss of binocular vision."
+   },
+   {
+    "t": "Alternate-day patching of each eye",
+    "ok": false,
+    "why": "Patching treats amblyopia, and vision here is equal."
+   },
+   {
+    "t": "Early surgery to both medial rectus muscles",
+    "ok": false,
+    "why": "Surgery is reserved for the deviation left after optical correction."
+   },
+   {
+    "t": "Botulinum toxin to one medial rectus",
+    "ok": false,
+    "why": "This does not address the refractive cause."
+   },
+   {
+    "t": "Full-time spectacles correcting the hypermetropia",
+    "ok": true,
+    "why": "Correcting hypermetropia removes the accommodative drive that causes the convergence."
+   }
+  ],
+  "flip": "Childhood esotropia with marked hypermetropia is accommodative: prescribe glasses first.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Strabismus",
+  "stem": "A 10-month-old boy is brought in because his left eye has turned inwards constantly for 3 weeks. His mother has noticed a pale reflection from the left pupil in flash photographs.\nWhat is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Routine orthoptic referral within 6 months",
+    "ok": false,
+    "why": "Routine timescales risk delaying treatment of a malignant tumour."
+   },
+   {
+    "t": "Prescription of reading spectacles",
+    "ok": false,
+    "why": "Spectacles would not explain or treat an abnormal red reflex."
+   },
+   {
+    "t": "Urgent ophthalmology referral, to be seen within 2 weeks",
+    "ok": true,
+    "why": "A new squint with leukocoria may be the presentation of retinoblastoma."
+   },
+   {
+    "t": "Patching of the right eye for 2 hours daily",
+    "ok": false,
+    "why": "The cause of poor vision must be identified before amblyopia treatment."
+   },
+   {
+    "t": "Reassurance that infantile squint usually resolves",
+    "ok": false,
+    "why": "A constant squint at this age is not normal."
+   }
+  ],
+  "flip": "Squint plus an abnormal red reflex needs urgent referral.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Cranial Nerve Palsy",
+  "stem": "A 42-year-old woman has 4 months of intermittent double vision and drooping of either upper lid, worse in the evening. Today there is limited elevation of the right eye and weak eye closure on both sides. Pupils are equal and react normally.\nWhich investigation is most likely to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Fasting plasma glucose",
+    "ok": false,
+    "why": "Microvascular palsy is painful or abrupt and does not fluctuate daily."
+   },
+   {
+    "t": "Serum acetylcholine receptor antibodies",
+    "ok": true,
+    "why": "Fatigable ptosis and diplopia with normal pupils indicate myasthenia gravis."
+   },
+   {
+    "t": "MRI of the midbrain",
+    "ok": false,
+    "why": "A nuclear lesion would not produce fluctuating fatigable weakness."
+   },
+   {
+    "t": "CT angiography of the circle of Willis",
+    "ok": false,
+    "why": "Variable bilateral signs with weak orbicularis do not fit an aneurysm."
+   },
+   {
+    "t": "Lumbar puncture with opening pressure",
+    "ok": false,
+    "why": "Raised pressure typically causes sixth nerve palsy, not fatigable ptosis."
+   }
+  ],
+  "flip": "Fluctuating ptosis and ophthalmoparesis with spared pupils suggests myasthenia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Cranial Nerve Palsy",
+  "stem": "A 27-year-old woman has horizontal double vision on looking to the right. On right gaze the left eye fails to adduct and the right eye shows abducting nystagmus. Convergence is preserved. A year ago she had an episode of leg numbness lasting 3 weeks.\nWhere is the lesion?",
+  "opts": [
+   {
+    "t": "Left paramedian pontine reticular formation",
+    "ok": false,
+    "why": "This causes a left horizontal gaze palsy."
+   },
+   {
+    "t": "Right abducens nerve",
+    "ok": false,
+    "why": "This would impair abduction of the right eye."
+   },
+   {
+    "t": "Left oculomotor nerve",
+    "ok": false,
+    "why": "A nerve palsy would also impair convergence and often the lid or pupil."
+   },
+   {
+    "t": "Right medial longitudinal fasciculus",
+    "ok": false,
+    "why": "This would impair adduction of the right eye on left gaze."
+   },
+   {
+    "t": "Left medial longitudinal fasciculus",
+    "ok": true,
+    "why": "Internuclear ophthalmoplegia is named for the side that fails to adduct."
+   }
+  ],
+  "flip": "Failed adduction with contralateral abducting nystagmus localises to the MLF on the adducting side.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "An 81-year-old man with glaucoma is started on an eye drop in both eyes. Two weeks later he has fatigue and two near-faints. His pulse is 42 beats/min. He also takes verapamil for angina.\nWhich eye drop is the most likely cause?",
+  "opts": [
+   {
+    "t": "Timolol",
+    "ok": true,
+    "why": "Systemically absorbed beta-blocker adds to verapamil's suppression of nodal conduction."
+   },
+   {
+    "t": "Latanoprost",
+    "ok": false,
+    "why": "Prostaglandin analogues mainly cause local effects such as iris pigmentation."
+   },
+   {
+    "t": "Pilocarpine",
+    "ok": false,
+    "why": "Systemic cholinergic effects are possible but uncommon at usual doses."
+   },
+   {
+    "t": "Brimonidine",
+    "ok": false,
+    "why": "It can cause dry mouth, drowsiness and allergy but is a much less likely cause of this."
+   },
+   {
+    "t": "Dorzolamide",
+    "ok": false,
+    "why": "Topical carbonic anhydrase inhibitors cause stinging and bitter taste, not bradycardia."
+   }
+  ],
+  "flip": "Topical beta-blockers have systemic effects; avoid with bradycardia, heart block or asthma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 58-year-old man has newly diagnosed chronic open-angle glaucoma in both eyes with an intraocular pressure of 27 mmHg (10-21). He has no previous eye treatment and no other ocular disease.\nAccording to current NICE guidance, which first-line treatment should be offered?",
+  "opts": [
+   {
+    "t": "Trabeculectomy with mitomycin C",
+    "ok": false,
+    "why": "Surgery is considered first mainly for advanced disease."
+   },
+   {
+    "t": "Laser peripheral iridotomy",
+    "ok": false,
+    "why": "Iridotomy treats angle closure, not an open angle."
+   },
+   {
+    "t": "Topical pilocarpine",
+    "ok": false,
+    "why": "Miotics are poorly tolerated and not first line."
+   },
+   {
+    "t": "360-degree selective laser trabeculoplasty",
+    "ok": true,
+    "why": "NICE recommends SLT first line for suitable newly diagnosed open-angle glaucoma."
+   },
+   {
+    "t": "Oral acetazolamide",
+    "ok": false,
+    "why": "Systemic therapy is not suitable for long-term first-line use."
+   }
+  ],
+  "flip": "NICE (NG81, 2022): offer SLT first line; use a prostaglandin analogue if SLT is declined or unsuitable.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Glaucoma",
+  "stem": "A 31-year-old woman started a new preventive drug for migraine 10 days ago. She now has blurred distance vision and aching in both eyes. Both anterior chambers are shallow and intraocular pressures are 44 mmHg (10-21).\nWhich drug is the most likely cause?",
+  "opts": [
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "Beta-blockade tends to lower intraocular pressure."
+   },
+   {
+    "t": "Riboflavin",
+    "ok": false,
+    "why": "It does not affect the drainage angle."
+   },
+   {
+    "t": "Topiramate",
+    "ok": true,
+    "why": "It causes ciliochoroidal effusion that pushes the lens-iris diaphragm forward, with acute myopia."
+   },
+   {
+    "t": "Flunarizine",
+    "ok": false,
+    "why": "Its typical adverse effects are sedation, weight gain and parkinsonism."
+   },
+   {
+    "t": "Candesartan",
+    "ok": false,
+    "why": "It is not associated with angle closure."
+   }
+  ],
+  "flip": "Bilateral acute angle closure with new myopia suggests topiramate; stop it, and iridotomy does not help.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Corneal Ulcers and Keratitis",
+  "stem": "A 72-year-old woman has 3 days of burning pain over the right forehead and a vesicular rash that extends to the tip of her nose. The right eye is red and watering.\nWhat is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Oral aciclovir and same-day ophthalmology review",
+    "ok": true,
+    "why": "Nasal tip involvement signals nasociliary nerve disease with a high risk of ocular complications."
+   },
+   {
+    "t": "Topical dexamethasone drops alone",
+    "ok": false,
+    "why": "Steroid without antiviral and slit-lamp assessment is unsafe."
+   },
+   {
+    "t": "Oral flucloxacillin and review in 1 week",
+    "ok": false,
+    "why": "The dermatomal vesicles indicate a viral cause."
+   },
+   {
+    "t": "Topical aciclovir cream to the rash",
+    "ok": false,
+    "why": "Topical skin treatment does not treat ophthalmic zoster."
+   },
+   {
+    "t": "Amitriptyline and review if vision falls",
+    "ok": false,
+    "why": "Pain relief alone misses the need for urgent antiviral therapy."
+   }
+  ],
+  "flip": "Hutchinson sign in herpes zoster ophthalmicus: systemic antiviral and urgent eye assessment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Episcleritis and Scleritis",
+  "stem": "A 47-year-old man has severe pain and redness of the left eye that wakes him at night. He has had nasal crusting and epistaxis for 3 months. Urinalysis shows blood 3+ and protein 2+; creatinine is 168 µmol/L (60-110).\nWhich antibody is most likely to be positive?",
+  "opts": [
+   {
+    "t": "Anti-Ro",
+    "ok": false,
+    "why": "This is associated with Sjogren syndrome and lupus."
+   },
+   {
+    "t": "Anti-cyclic citrullinated peptide",
+    "ok": false,
+    "why": "This indicates rheumatoid arthritis, which does not explain the nasal and renal findings."
+   },
+   {
+    "t": "Anti-glomerular basement membrane",
+    "ok": false,
+    "why": "It causes pulmonary-renal disease without scleritis or nasal crusting."
+   },
+   {
+    "t": "Anti-proteinase 3",
+    "ok": true,
+    "why": "Scleritis with upper airway and renal disease indicates granulomatosis with polyangiitis."
+   },
+   {
+    "t": "Anti-double-stranded DNA",
+    "ok": false,
+    "why": "Lupus rarely causes destructive nasal disease."
+   }
+  ],
+  "flip": "Scleritis can be the presenting feature of ANCA-associated vasculitis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Rheumatoid Arthritis",
+  "stem": "A 63-year-old woman with seropositive rheumatoid arthritis has a painful red right eye. There is a crescent-shaped area of corneal thinning and ulceration next to the limbus, with adjacent scleral inflammation.\nWhich is the most important element of management?",
+  "opts": [
+   {
+    "t": "Preservative-free lubricants alone",
+    "ok": false,
+    "why": "Lubricants do not halt immune-mediated corneal melt."
+   },
+   {
+    "t": "Urgent systemic immunosuppression with corticosteroid and a second agent",
+    "ok": true,
+    "why": "Peripheral ulcerative keratitis reflects active vasculitis that threatens the eye and life."
+   },
+   {
+    "t": "Increased dose of oral NSAID",
+    "ok": false,
+    "why": "NSAIDs are inadequate for necrotising disease."
+   },
+   {
+    "t": "Bandage contact lens and review in a month",
+    "ok": false,
+    "why": "Delay risks perforation."
+   },
+   {
+    "t": "Topical antiviral ointment",
+    "ok": false,
+    "why": "The pattern is not that of herpetic keratitis."
+   }
+  ],
+  "flip": "Peripheral ulcerative keratitis in RA needs urgent systemic immunosuppression.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Iritis",
+  "stem": "A 4-year-old girl was diagnosed with oligoarticular juvenile idiopathic arthritis last month. Her antinuclear antibody is positive. Her eyes are white and she reports no visual symptoms.\nWhat is the most appropriate advice about her eyes?",
+  "opts": [
+   {
+    "t": "Examination only if an eye becomes red or painful",
+    "ok": false,
+    "why": "The uveitis is typically asymptomatic and white-eyed."
+   },
+   {
+    "t": "Prophylactic topical corticosteroid drops",
+    "ok": false,
+    "why": "Steroids without inflammation risk cataract and raised pressure."
+   },
+   {
+    "t": "Annual visual acuity check at school",
+    "ok": false,
+    "why": "Acuity falls only after damage has occurred."
+   },
+   {
+    "t": "Regular slit-lamp screening despite the absence of symptoms",
+    "ok": true,
+    "why": "Uveitis in this group is usually silent and can cause cataract and glaucoma."
+   },
+   {
+    "t": "A single eye examination with discharge if normal",
+    "ok": false,
+    "why": "Risk persists for years, so repeated screening is needed."
+   }
+  ],
+  "flip": "ANA-positive oligoarticular JIA carries a high risk of silent chronic anterior uveitis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinal Detachment",
+  "stem": "A 55-year-old man had vitrectomy with intraocular gas tamponade for a retinal detachment 10 days ago. He asks about a forthcoming holiday.\nWhich advice is most important while the gas remains in the eye?",
+  "opts": [
+   {
+    "t": "He must not use a computer screen",
+    "ok": false,
+    "why": "Screen use does not affect the repair."
+   },
+   {
+    "t": "He must stop any antiplatelet drug",
+    "ok": false,
+    "why": "Antiplatelet therapy is not affected by the presence of gas."
+   },
+   {
+    "t": "He must avoid MRI of any type",
+    "ok": false,
+    "why": "Intraocular gas is not a contraindication to MRI."
+   },
+   {
+    "t": "He must avoid swimming goggles for a year",
+    "ok": false,
+    "why": "Goggle pressure is not the key hazard of intraocular gas."
+   },
+   {
+    "t": "He must not travel by air",
+    "ok": true,
+    "why": "Gas expands as cabin pressure falls, which can cause a severe pressure rise and visual loss."
+   }
+  ],
+  "flip": "Intraocular gas: no flying, and no nitrous oxide anaesthesia, until it has been absorbed.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Age-related Macular Degeneration",
+  "stem": "A 77-year-old woman had an intravitreal aflibercept injection 3 days ago. She now has increasing pain and marked loss of vision in that eye, with a hypopyon and no view of the fundus.\nWhat is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Oral antibiotic and review in 1 week",
+    "ok": false,
+    "why": "Oral therapy alone is inadequate."
+   },
+   {
+    "t": "Oral acetazolamide and topical timolol",
+    "ok": false,
+    "why": "The picture is infection, not primarily raised pressure."
+   },
+   {
+    "t": "A further aflibercept injection",
+    "ok": false,
+    "why": "Another injection does not treat infection."
+   },
+   {
+    "t": "Topical corticosteroid and review in 48 hours",
+    "ok": false,
+    "why": "Treating as simple inflammation delays therapy for infection."
+   },
+   {
+    "t": "Emergency vitreous sampling and intravitreal antibiotics",
+    "ok": true,
+    "why": "This is post-injection endophthalmitis, which needs treatment within hours."
+   }
+  ],
+  "flip": "Pain and falling vision after intravitreal injection is endophthalmitis until proven otherwise.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Optic Neuritis",
+  "stem": "A 38-year-old woman has severe visual loss in both eyes over 3 days. Two months ago she had intractable hiccups and vomiting for a week. MRI shows optic nerve enhancement extending to the chiasm and a normal-appearing cerebral white matter.\nWhich antibody is most likely to be positive?",
+  "opts": [
+   {
+    "t": "Anti-aquaporin-4",
+    "ok": true,
+    "why": "Bilateral severe optic neuritis with an area postrema syndrome indicates neuromyelitis optica spectrum disorder."
+   },
+   {
+    "t": "Anti-GQ1b",
+    "ok": false,
+    "why": "This is linked to ophthalmoplegia and ataxia."
+   },
+   {
+    "t": "Anti-Yo",
+    "ok": false,
+    "why": "This paraneoplastic antibody causes cerebellar degeneration."
+   },
+   {
+    "t": "Anti-voltage-gated calcium channel",
+    "ok": false,
+    "why": "This causes Lambert-Eaton syndrome."
+   },
+   {
+    "t": "Anti-acetylcholine receptor",
+    "ok": false,
+    "why": "This causes fatigable weakness and does not affect the optic nerve."
+   }
+  ],
+  "flip": "Severe or bilateral optic neuritis with intractable hiccups: test for aquaporin-4 antibody.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Optic Neuritis",
+  "stem": "A 69-year-old man has gradual blurring of vision in both eyes and difficulty telling red from green. He has been treated for Mycobacterium avium infection for 7 months. eGFR is 34 mL/min/1.73 m2 (>90). Both eyes have central scotomas.\nWhich drug is the most likely cause?",
+  "opts": [
+   {
+    "t": "Clarithromycin",
+    "ok": false,
+    "why": "It causes QT prolongation and enzyme inhibition rather than this optic neuropathy."
+   },
+   {
+    "t": "Azithromycin",
+    "ok": false,
+    "why": "Optic neuropathy is not a characteristic effect."
+   },
+   {
+    "t": "Amikacin",
+    "ok": false,
+    "why": "Aminoglycosides are mainly ototoxic and nephrotoxic."
+   },
+   {
+    "t": "Rifampicin",
+    "ok": false,
+    "why": "It discolours secretions orange but does not typically damage the optic nerve."
+   },
+   {
+    "t": "Ethambutol",
+    "ok": true,
+    "why": "It causes a dose-related optic neuropathy, with higher risk in renal impairment."
+   }
+  ],
+  "flip": "Ethambutol: check acuity and colour vision, and take care in renal impairment.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Retinitis Pigmentosa",
+  "stem": "A 29-year-old man has night blindness and constricted visual fields with pigmentary retinopathy. He also has anosmia, a sensorimotor neuropathy, ataxia and dry scaly skin.\nAccumulation of which substance is most likely?",
+  "opts": [
+   {
+    "t": "Copper",
+    "ok": false,
+    "why": "Wilson disease causes Kayser-Fleischer rings, not this retinopathy."
+   },
+   {
+    "t": "Galactocerebroside",
+    "ok": false,
+    "why": "This accumulates in Krabbe disease."
+   },
+   {
+    "t": "Very long chain fatty acids only",
+    "ok": false,
+    "why": "Their accumulation characterises adrenoleukodystrophy."
+   },
+   {
+    "t": "Homocysteine",
+    "ok": false,
+    "why": "This causes lens dislocation and thrombosis."
+   },
+   {
+    "t": "Phytanic acid",
+    "ok": true,
+    "why": "These features are typical of Refsum disease, which is treated with dietary restriction."
+   }
+  ],
+  "flip": "Retinitis pigmentosa with anosmia, neuropathy and ichthyosis suggests Refsum disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Sudden Loss of Vision",
+  "stem": "A 61-year-old man wakes with painless loss of the lower half of vision in his right eye. He has hypertension and obstructive sleep apnoea. The right optic disc is swollen with a splinter haemorrhage; the left disc is small and crowded. ESR is 8 mm/h and CRP 3 mg/L (<5).\nWhat is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Papilloedema",
+    "ok": false,
+    "why": "It is usually bilateral with preserved vision early on."
+   },
+   {
+    "t": "Non-arteritic anterior ischaemic optic neuropathy",
+    "ok": true,
+    "why": "Altitudinal loss with disc swelling, a crowded fellow disc and vascular risks is typical."
+   },
+   {
+    "t": "Arteritic anterior ischaemic optic neuropathy",
+    "ok": false,
+    "why": "Normal inflammatory markers and no systemic symptoms make this less likely."
+   },
+   {
+    "t": "Optic neuritis",
+    "ok": false,
+    "why": "This usually affects younger people and is painful on eye movement."
+   },
+   {
+    "t": "Branch retinal artery occlusion",
+    "ok": false,
+    "why": "This causes retinal whitening rather than disc swelling."
+   }
+  ],
+  "flip": "Painless altitudinal loss on waking with a crowded fellow disc suggests NAION.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Strabismus",
+  "stem": "Regarding strabismus and amblyopia:",
+  "items": [
+   {
+    "t": "Amblyopia can result from a constant squint in early childhood.",
+    "ok": true,
+    "why": "The brain suppresses the image from the deviating eye."
+   },
+   {
+    "t": "A corneal light reflex displaced temporally indicates an esotropia.",
+    "ok": true,
+    "why": "An inturned eye reflects light from a point temporal to the pupil centre."
+   },
+   {
+    "t": "Amblyopia treatment is equally effective when started in adulthood.",
+    "ok": false,
+    "why": "Response is greatest in early childhood during visual plasticity."
+   },
+   {
+    "t": "Atropine drops in the better eye are an alternative to patching.",
+    "ok": true,
+    "why": "Blurring the better eye encourages use of the amblyopic eye."
+   },
+   {
+    "t": "A new incomitant squint in an adult suggests a paralytic or restrictive cause.",
+    "ok": true,
+    "why": "Deviation that varies with gaze direction points to an acquired problem."
+   }
+  ],
+  "flip": "Treat amblyopia early; investigate new incomitant squint.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-medical-ophthalmology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "medical-ophthalmology",
+  "topic": "Sudden Loss of Vision",
+  "stem": "Regarding diabetic eye disease:",
+  "items": [
+   {
+    "t": "Cotton wool spots represent microinfarcts of the nerve fibre layer.",
+    "ok": true,
+    "why": "They reflect local ischaemia with interrupted axoplasmic flow."
+   },
+   {
+    "t": "New vessels at the optic disc indicate proliferative retinopathy.",
+    "ok": true,
+    "why": "Neovascularisation, at the disc or elsewhere in the retina, is the defining feature."
+   },
+   {
+    "t": "Rapid improvement in glycaemic control can transiently worsen retinopathy.",
+    "ok": true,
+    "why": "Early worsening is recognised, particularly with pre-existing disease."
+   },
+   {
+    "t": "Panretinal laser photocoagulation typically improves peripheral vision.",
+    "ok": false,
+    "why": "It can reduce peripheral and night vision while protecting central sight."
+   },
+   {
+    "t": "Centre-involving macular oedema can be treated with intravitreal anti-VEGF.",
+    "ok": true,
+    "why": "Anti-VEGF reduces leakage and can improve acuity."
+   }
+  ],
+  "flip": "Proliferative disease threatens sight through bleeding and traction; maculopathy through leakage.",
+  "check": false
+ }
+]

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "mrcp1g-psychiatry-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychogenic Polydipsia",
+  "stem": "An 81-year-old woman started citalopram 3 weeks ago and is now unsteady and mildly confused. She is euvolaemic. Serum sodium 121 mmol/L (133-146), serum osmolality 254 mOsm/kg (275-295), urine osmolality 480 mOsm/kg, urine sodium 58 mmol/L. Thyroid function and 9 am cortisol are normal.\n\nWhich mechanism best explains the hyponatraemia?",
+  "opts": [
+   {
+    "t": "Low dietary solute intake limiting water excretion",
+    "ok": false,
+    "why": "Urine osmolality and urine sodium would both be low."
+   },
+   {
+    "t": "Renal salt loss from mineralocorticoid deficiency",
+    "ok": false,
+    "why": "This causes hypovolaemia and usually hyperkalaemia."
+   },
+   {
+    "t": "Nephrogenic resistance to antidiuretic hormone",
+    "ok": false,
+    "why": "This causes dilute urine and a tendency to hypernatraemia."
+   },
+   {
+    "t": "Excessive water intake overwhelming renal excretion",
+    "ok": false,
+    "why": "Primary polydipsia produces very dilute urine, usually below 100 mOsm/kg."
+   },
+   {
+    "t": "Inappropriate secretion of antidiuretic hormone",
+    "ok": true,
+    "why": "Concentrated urine with natriuresis in a euvolaemic patient is SIADH, a recognised SSRI effect in older people."
+   }
+  ],
+  "flip": "New hyponatraemia with concentrated urine after starting an SSRI in an older patient = SIADH; stop the drug.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Phobic Disorders",
+  "stem": "A 23-year-old student nurse has fainted three times when watching venepuncture and now avoids clinical placements. Her ECG and examination are normal. She is offered graded exposure therapy.\n\nWhich additional technique is most appropriate?",
+  "opts": [
+   {
+    "t": "Propranolol taken before each exposure session",
+    "ok": false,
+    "why": "Beta-blockade can worsen bradycardia and syncope."
+   },
+   {
+    "t": "Slow diaphragmatic breathing with muscle relaxation",
+    "ok": false,
+    "why": "Relaxation can lower blood pressure further and encourage fainting."
+   },
+   {
+    "t": "Voluntary hyperventilation before each exposure",
+    "ok": false,
+    "why": "Hyperventilation promotes light-headedness."
+   },
+   {
+    "t": "Applied tension of limb and trunk muscles",
+    "ok": true,
+    "why": "Blood-injection-injury phobia causes a biphasic response with a fall in blood pressure; tensing muscles counteracts it."
+   },
+   {
+    "t": "Lorazepam taken before each exposure session",
+    "ok": false,
+    "why": "Sedation interferes with extinction learning and does not prevent the faint."
+   }
+  ],
+  "flip": "Blood-injection-injury phobia can cause vasovagal syncope: use applied tension with exposure.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Phobic Disorders",
+  "stem": "A 22-year-old man avoids seminars and eating with others because he fears he will blush and be judged. This has persisted for 3 years and he may leave university. He is not depressed.\n\nWhich is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Low-dose quetiapine taken at night",
+    "ok": false,
+    "why": "Antipsychotics are not recommended."
+   },
+   {
+    "t": "Individual cognitive behavioural therapy",
+    "ok": true,
+    "why": "NICE recommends disorder-specific individual CBT first line for adults."
+   },
+   {
+    "t": "Group mindfulness-based cognitive therapy",
+    "ok": false,
+    "why": "NICE does not recommend routine mindfulness-based therapy for social anxiety disorder."
+   },
+   {
+    "t": "Regular propranolol before social situations",
+    "ok": false,
+    "why": "This is not a recommended treatment for generalised social anxiety disorder."
+   },
+   {
+    "t": "Regular diazepam during the academic term",
+    "ok": false,
+    "why": "Benzodiazepines risk dependence and are not recommended."
+   }
+  ],
+  "flip": "Social anxiety disorder: individual CBT first; an SSRI (escitalopram or sertraline) if CBT is declined.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Anorexia Nervosa",
+  "stem": "A 22-year-old woman with anorexia nervosa has BMI 11.8 kg/m², heart rate 34/min and hypoglycaemia. She refuses all feeding. A psychiatrist judges that she lacks capacity regarding nutrition and that her life is at risk. She is in hospital in England.\n\nWhich framework most appropriately authorises nasogastric feeding over a prolonged period?",
+  "opts": [
+   {
+    "t": "Mental Health Act 1983 detention for treatment",
+    "ok": true,
+    "why": "Refeeding is regarded as treatment for the mental disorder itself, so it can be given under detention."
+   },
+   {
+    "t": "Section 136 of the Mental Health Act",
+    "ok": false,
+    "why": "This is a police power to remove someone to a place of safety."
+   },
+   {
+    "t": "A holding power under section 5(2) of the Mental Health Act",
+    "ok": false,
+    "why": "This permits brief detention for assessment and does not authorise treatment."
+   },
+   {
+    "t": "Common law duty of care for the whole admission",
+    "ok": false,
+    "why": "Common law covers only immediate emergencies, not a planned course of treatment."
+   },
+   {
+    "t": "Consent given on her behalf by her next of kin",
+    "ok": false,
+    "why": "Relatives cannot consent for an adult without a relevant legal authority."
+   }
+  ],
+  "flip": "In anorexia nervosa, compulsory refeeding can be given under the Mental Health Act as treatment of the mental disorder.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Bulimia Nervosa",
+  "stem": "A 27-year-old woman wants help to stop smoking. She has bulimia nervosa with vomiting several times a week. Her potassium is 3.2 mmol/L (3.5-5.3).\n\nWhich smoking cessation treatment is contraindicated?",
+  "opts": [
+   {
+    "t": "Varenicline",
+    "ok": false,
+    "why": "Eating disorder is not a contraindication."
+   },
+   {
+    "t": "Nicotine oral spray",
+    "ok": false,
+    "why": "This is safe in eating disorders."
+   },
+   {
+    "t": "Nicotine lozenge",
+    "ok": false,
+    "why": "This is safe in eating disorders."
+   },
+   {
+    "t": "Nicotine transdermal patch",
+    "ok": false,
+    "why": "This is safe in eating disorders."
+   },
+   {
+    "t": "Bupropion",
+    "ok": true,
+    "why": "It lowers the seizure threshold and is contraindicated with a current or previous eating disorder."
+   }
+  ],
+  "flip": "Bupropion is contraindicated in bulimia and anorexia nervosa because of seizure risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Suicide",
+  "stem": "A 44-year-old man with moderate depression is to start an antidepressant. He took an overdose last year and has had intermittent suicidal thoughts this month. He has no other illness and takes no medicines.\n\nWhich drug is most appropriate?",
+  "opts": [
+   {
+    "t": "Dosulepin",
+    "ok": false,
+    "why": "This tricyclic is highly cardiotoxic and should not be started."
+   },
+   {
+    "t": "Lofepramine",
+    "ok": false,
+    "why": "Although safer than other tricyclics, it is not a first-line choice over an SSRI."
+   },
+   {
+    "t": "Venlafaxine",
+    "ok": false,
+    "why": "It carries a higher risk of death in overdose than SSRIs."
+   },
+   {
+    "t": "Sertraline",
+    "ok": true,
+    "why": "SSRIs are relatively safe in overdose and first line."
+   },
+   {
+    "t": "Amitriptyline",
+    "ok": false,
+    "why": "Tricyclics cause arrhythmia, seizures and death in overdose."
+   }
+  ],
+  "flip": "With suicide risk choose an SSRI, limit supplies and review early, within about a week.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Post-Traumatic Stress Disorder",
+  "stem": "A 45-year-old paramedic has had flashbacks, nightmares, avoidance and hypervigilance for 8 months. She understands the options but declines any trauma-focused psychological therapy and asks for medication. She takes no other drugs.\n\nWhich is the most appropriate choice?",
+  "opts": [
+   {
+    "t": "Diazepam",
+    "ok": false,
+    "why": "Benzodiazepines are not recommended and may worsen outcomes."
+   },
+   {
+    "t": "Venlafaxine",
+    "ok": true,
+    "why": "NICE supports venlafaxine or an SSRI such as sertraline for adults who prefer drug treatment."
+   },
+   {
+    "t": "Lithium carbonate",
+    "ok": false,
+    "why": "It has no role in uncomplicated PTSD."
+   },
+   {
+    "t": "Zopiclone",
+    "ok": false,
+    "why": "A hypnotic does not treat the core disorder."
+   },
+   {
+    "t": "Propranolol",
+    "ok": false,
+    "why": "There is no good evidence that it treats established PTSD."
+   }
+  ],
+  "flip": "PTSD drug options when therapy is declined: venlafaxine or an SSRI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Attention Deficit Hyperactivity Disorder",
+  "stem": "A 29-year-old man with ADHD started atomoxetine 6 weeks ago. He now has nausea, right upper quadrant discomfort, dark urine and jaundice. ALT is 640 U/L (<40) and bilirubin 78 µmol/L (<21). Viral serology is negative.\n\nWhat is the most appropriate action?",
+  "opts": [
+   {
+    "t": "Stop it and restart once ALT has normalised",
+    "ok": false,
+    "why": "Rechallenge is unsafe after jaundice."
+   },
+   {
+    "t": "Continue and add ursodeoxycholic acid",
+    "ok": false,
+    "why": "This does not address a hepatocellular drug reaction."
+   },
+   {
+    "t": "Stop atomoxetine permanently",
+    "ok": true,
+    "why": "Atomoxetine can cause severe liver injury; it should be withdrawn and not restarted if jaundice or significant injury occurs."
+   },
+   {
+    "t": "Continue if the ultrasound scan is normal",
+    "ok": false,
+    "why": "A normal scan does not exclude drug-induced hepatitis."
+   },
+   {
+    "t": "Halve the dose and repeat tests in a month",
+    "ok": false,
+    "why": "Continuing risks progression to liver failure."
+   }
+  ],
+  "flip": "Atomoxetine: warn about liver injury and suicidal thoughts; stop permanently if jaundiced.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Generalised Anxiety Disorder",
+  "stem": "Regarding adverse effects and properties of antidepressants:",
+  "items": [
+   {
+    "t": "Clomipramine overdose can prolong the QRS duration",
+    "ok": true,
+    "why": "Tricyclics block cardiac sodium channels, so overdose can cause broad-complex arrhythmias."
+   },
+   {
+    "t": "SSRIs may increase suicidal thoughts early in treatment in young adults",
+    "ok": true,
+    "why": "Closer early review is advised under 25 years."
+   },
+   {
+    "t": "Venlafaxine can cause a dose-related rise in blood pressure",
+    "ok": true,
+    "why": "Noradrenaline reuptake inhibition; monitor blood pressure."
+   },
+   {
+    "t": "Paroxetine is more likely than fluoxetine to cause discontinuation symptoms",
+    "ok": true,
+    "why": "Paroxetine has a short half-life and no active metabolite, whereas fluoxetine and norfluoxetine are cleared slowly."
+   },
+   {
+    "t": "Fluoxetine is a potent inducer of CYP2D6",
+    "ok": false,
+    "why": "It is a strong CYP2D6 inhibitor."
+   }
+  ],
+  "flip": "Clomipramine: QRS widening in overdose. Venlafaxine: dose-related hypertension. Paroxetine: discontinuation symptoms. Fluoxetine: CYP2D6 inhibition.",
+  "check": false
+ }
+]

@@ -1,0 +1,704 @@
+[
+ {
+  "id": "mrcp1g-immunology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "A 6-year-old boy of consanguineous parents has disseminated BCG infection after vaccination and later non-typhoidal Salmonella osteomyelitis. Immunoglobulins and neutrophil oxidative burst are normal.\nA defect in which pathway is most likely?",
+  "opts": [
+   {
+    "t": "Leucocyte integrin adhesion",
+    "ok": false,
+    "why": "Causes poor pus formation and bacterial infections"
+   },
+   {
+    "t": "Interleukin-12 and interferon-gamma signalling",
+    "ok": true,
+    "why": "Needed for macrophages to kill intracellular organisms"
+   },
+   {
+    "t": "Terminal complement activation",
+    "ok": false,
+    "why": "Predisposes to Neisseria infection"
+   },
+   {
+    "t": "Interleukin-5 signalling",
+    "ok": false,
+    "why": "Supports eosinophils"
+   },
+   {
+    "t": "Bruton tyrosine kinase signalling",
+    "ok": false,
+    "why": "Causes antibody deficiency"
+   }
+  ],
+  "flip": "Weak mycobacteria and Salmonella causing severe disease suggests an IL-12/interferon-gamma axis defect.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A male infant has delayed separation of the umbilical cord and recurrent skin infections without pus. Blood neutrophil count is 38 x10^9/L (1.5-8.0).\nWhich molecule is most likely to be deficient?",
+  "opts": [
+   {
+    "t": "NADPH oxidase",
+    "ok": false,
+    "why": "Neutrophils migrate normally but fail to kill"
+   },
+   {
+    "t": "CD40 ligand",
+    "ok": false,
+    "why": "Impairs class switching"
+   },
+   {
+    "t": "Complement component C9",
+    "ok": false,
+    "why": "Predisposes to Neisseria only"
+   },
+   {
+    "t": "Myeloperoxidase",
+    "ok": false,
+    "why": "Usually mild and does not stop pus formation"
+   },
+   {
+    "t": "CD18, the beta-2 integrin chain",
+    "ok": true,
+    "why": "Neutrophils cannot adhere firmly and leave the circulation"
+   }
+  ],
+  "flip": "Late cord separation, no pus and marked neutrophilia indicate leucocyte adhesion deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 70-year-old man develops hypotension from Escherichia coli urosepsis.\nWhich macrophage receptor is principally responsible for recognising the lipopolysaccharide that drives this response?",
+  "opts": [
+   {
+    "t": "Toll-like receptor 2",
+    "ok": false,
+    "why": "Mainly recognises bacterial lipoproteins and Gram-positive components"
+   },
+   {
+    "t": "Toll-like receptor 4",
+    "ok": true,
+    "why": "Recognises lipopolysaccharide with CD14 and MD-2"
+   },
+   {
+    "t": "Toll-like receptor 5",
+    "ok": false,
+    "why": "Recognises flagellin"
+   },
+   {
+    "t": "Toll-like receptor 9",
+    "ok": false,
+    "why": "Recognises unmethylated CpG DNA"
+   },
+   {
+    "t": "Toll-like receptor 3",
+    "ok": false,
+    "why": "Recognises double-stranded RNA"
+   }
+  ],
+  "flip": "LPS signals through TLR4.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "A 14-year-old girl has proteinuria, haematuria and loss of fat from her face and arms. C3 is 0.2 g/L (0.75-1.65) and C4 is normal.\nWhich autoantibody is most likely?",
+  "opts": [
+   {
+    "t": "Anti-phospholipase A2 receptor antibody",
+    "ok": false,
+    "why": "Causes membranous nephropathy with normal complement"
+   },
+   {
+    "t": "Anti-glomerular basement membrane antibody",
+    "ok": false,
+    "why": "Complement levels are normal"
+   },
+   {
+    "t": "C3 nephritic factor",
+    "ok": true,
+    "why": "Stabilises the alternative pathway C3 convertase"
+   },
+   {
+    "t": "Anti-C1 inhibitor antibody",
+    "ok": false,
+    "why": "Causes acquired angioedema with low C4"
+   },
+   {
+    "t": "Anti-C1q antibody",
+    "ok": false,
+    "why": "Associated with lupus nephritis and low C4"
+   }
+  ],
+  "flip": "Low C3 with normal C4 and partial lipodystrophy suggests C3 nephritic factor.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypersensitivity Reactions",
+  "stem": "A 35-year-old man develops fever, rash, vomiting and cough 9 days after starting abacavir-containing antiretroviral therapy.\nWhich genetic marker should have been tested beforehand?",
+  "opts": [
+   {
+    "t": "Thiopurine methyltransferase genotype",
+    "ok": false,
+    "why": "Relevant to azathioprine toxicity"
+   },
+   {
+    "t": "HLA-B*58:01",
+    "ok": false,
+    "why": "Predicts severe allopurinol reactions"
+   },
+   {
+    "t": "HLA-B*57:01",
+    "ok": true,
+    "why": "Strongly predicts abacavir hypersensitivity"
+   },
+   {
+    "t": "HLA-B*15:02",
+    "ok": false,
+    "why": "Predicts carbamazepine SJS/TEN in some Asian populations"
+   },
+   {
+    "t": "HLA-B27",
+    "ok": false,
+    "why": "Associated with spondyloarthritis"
+   }
+  ],
+  "flip": "Test HLA-B*57:01 before abacavir and never rechallenge after a reaction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 37-year-old man with CD4 count 30 cells/mm3 started antiretroviral therapy 4 weeks ago. He now has fever and enlarging painful neck nodes. Viral load has fallen 100-fold; node aspirate shows acid-fast bacilli.\nWhat is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Primary Burkitt lymphoma",
+    "ok": false,
+    "why": "Aspirate would show malignant B cells"
+   },
+   {
+    "t": "Failure of antiretroviral therapy",
+    "ok": false,
+    "why": "Viral load has fallen markedly"
+   },
+   {
+    "t": "Kaposi sarcoma",
+    "ok": false,
+    "why": "Does not contain acid-fast bacilli"
+   },
+   {
+    "t": "Drug hypersensitivity reaction",
+    "ok": false,
+    "why": "Would not explain focal nodes with organisms"
+   },
+   {
+    "t": "Immune reconstitution inflammatory syndrome",
+    "ok": true,
+    "why": "Recovering immunity reacts to existing mycobacteria"
+   }
+  ],
+  "flip": "Worsening of an opportunistic infection as viral load falls suggests IRIS; usually continue ART.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 44-year-old man on darunavir boosted with ritonavir develops central weight gain, striae and proximal weakness. He recently started an inhaler for asthma. Morning cortisol is very low.\nWhich inhaled drug is the most likely contributor?",
+  "opts": [
+   {
+    "t": "Salbutamol",
+    "ok": false,
+    "why": "Has no glucocorticoid activity"
+   },
+   {
+    "t": "Ipratropium",
+    "ok": false,
+    "why": "Has no glucocorticoid activity"
+   },
+   {
+    "t": "Tiotropium",
+    "ok": false,
+    "why": "An antimuscarinic with no adrenal effect"
+   },
+   {
+    "t": "Formoterol",
+    "ok": false,
+    "why": "A beta-agonist that cannot suppress cortisol"
+   },
+   {
+    "t": "Fluticasone",
+    "ok": true,
+    "why": "CYP3A4 inhibition raises exposure, causing Cushing syndrome with adrenal suppression"
+   }
+  ],
+  "flip": "Ritonavir or cobicistat with fluticasone can cause iatrogenic Cushing syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 50-year-old woman on long-term tenofovir disoproxil has bone pain. Phosphate 0.52 mmol/L (0.8-1.5), bicarbonate 18 mmol/L, glucose 4.8 mmol/L; urine dipstick shows glucose and protein.\nWhat is the most likely lesion?",
+  "opts": [
+   {
+    "t": "HIV-associated collapsing glomerulosclerosis",
+    "ok": false,
+    "why": "Causes heavy proteinuria without this tubular pattern"
+   },
+   {
+    "t": "Crystal nephropathy",
+    "ok": false,
+    "why": "Typical of older protease inhibitors such as indinavir"
+   },
+   {
+    "t": "Distal renal tubular acidosis",
+    "ok": false,
+    "why": "Does not cause glycosuria"
+   },
+   {
+    "t": "Proximal renal tubulopathy",
+    "ok": true,
+    "why": "Phosphate, bicarbonate and glucose are all wasted"
+   },
+   {
+    "t": "Nephrogenic diabetes insipidus",
+    "ok": false,
+    "why": "Causes polyuria, not phosphate wasting"
+   }
+  ],
+  "flip": "Tenofovir disoproxil can cause Fanconi syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "HIV and AIDS",
+  "stem": "A 42-year-old man with CD4 count 40 cells/mm3 has progressive hemiparesis and visual field loss over 6 weeks. MRI shows asymmetrical white matter lesions without mass effect or enhancement.\nWhat is the most likely cause?",
+  "opts": [
+   {
+    "t": "Cryptococcus neoformans",
+    "ok": false,
+    "why": "Mainly causes meningitis"
+   },
+   {
+    "t": "Primary CNS lymphoma",
+    "ok": false,
+    "why": "Gives an enhancing mass"
+   },
+   {
+    "t": "JC polyomavirus",
+    "ok": true,
+    "why": "Causes progressive multifocal leukoencephalopathy"
+   },
+   {
+    "t": "Toxoplasma gondii",
+    "ok": false,
+    "why": "Gives ring-enhancing lesions with oedema"
+   },
+   {
+    "t": "Cytomegalovirus",
+    "ok": false,
+    "why": "Typically causes retinitis or ventriculoencephalitis"
+   }
+  ],
+  "flip": "Non-enhancing white matter lesions without mass effect in advanced HIV suggest PML.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Encephalitis",
+  "stem": "A 67-year-old man has 6 weeks of memory loss and many brief daily jerks of one arm and the same side of the face. Sodium is 124 mmol/L (133-146). CSF is nearly normal.\nWhich antibody is most likely?",
+  "opts": [
+   {
+    "t": "Anti-NMDA receptor",
+    "ok": false,
+    "why": "Typically younger patients with psychosis and dyskinesias"
+   },
+   {
+    "t": "Anti-aquaporin-4",
+    "ok": false,
+    "why": "Causes optic neuritis and myelitis"
+   },
+   {
+    "t": "Anti-LGI1",
+    "ok": true,
+    "why": "Faciobrachial dystonic seizures and hyponatraemia are characteristic"
+   },
+   {
+    "t": "Anti-Yo",
+    "ok": false,
+    "why": "Causes cerebellar degeneration"
+   },
+   {
+    "t": "Anti-acetylcholine receptor",
+    "ok": false,
+    "why": "Causes myasthenia without encephalopathy"
+   }
+  ],
+  "flip": "Faciobrachial dystonic seizures with low sodium point to LGI1 encephalitis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Sjögren Syndrome",
+  "stem": "A 45-year-old woman with dry eyes and mouth has an episode of profound weakness. Potassium 2.1 mmol/L, bicarbonate 13 mmol/L, chloride 118 mmol/L, urine pH 6.8.\nWhat is the underlying renal abnormality?",
+  "opts": [
+   {
+    "t": "Loss of distal convoluted tubule sodium-chloride transport",
+    "ok": false,
+    "why": "Causes alkalosis"
+   },
+   {
+    "t": "Loss of thick ascending limb sodium-potassium-chloride transport",
+    "ok": false,
+    "why": "Causes alkalosis"
+   },
+   {
+    "t": "Aldosterone deficiency",
+    "ok": false,
+    "why": "Causes hyperkalaemia"
+   },
+   {
+    "t": "Impaired distal hydrogen ion secretion",
+    "ok": true,
+    "why": "Distal renal tubular acidosis from interstitial nephritis"
+   },
+   {
+    "t": "Impaired proximal bicarbonate reabsorption",
+    "ok": false,
+    "why": "Urine can usually be acidified once plasma bicarbonate is low"
+   }
+  ],
+  "flip": "Sjogren syndrome can cause distal RTA with severe hypokalaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Anaphylaxis",
+  "stem": "A 68-year-old man taking bisoprolol has anaphylaxis during an antibiotic infusion. He remains hypotensive and bradycardic despite repeated IM adrenaline and IV fluid boluses. The critical care team has been called.\nWhich additional drug is most useful for the beta-blockade?",
+  "opts": [
+   {
+    "t": "Nebulised salbutamol",
+    "ok": false,
+    "why": "Helps bronchospasm only and needs beta receptors"
+   },
+   {
+    "t": "IV calcium gluconate",
+    "ok": false,
+    "why": "Not a treatment for anaphylaxis"
+   },
+   {
+    "t": "IV chlorphenamine",
+    "ok": false,
+    "why": "Antihistamines do not reverse shock"
+   },
+   {
+    "t": "IV hydrocortisone",
+    "ok": false,
+    "why": "Slow acting and not a treatment for shock"
+   },
+   {
+    "t": "IV glucagon",
+    "ok": true,
+    "why": "Raises cardiac cyclic AMP without using beta receptors"
+   }
+  ],
+  "flip": "Glucagon may help refractory anaphylaxis in patients on beta-blockers.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Allograft Reactions (Including Histocompatibility)",
+  "stem": "A renal transplant recipient has acute rejection in which host T cells recognise intact donor HLA molecules on donor dendritic cells.\nWhat is this process called?",
+  "opts": [
+   {
+    "t": "Direct allorecognition",
+    "ok": true,
+    "why": "Recipient T cells see intact donor MHC"
+   },
+   {
+    "t": "Antibody-dependent cellular cytotoxicity",
+    "ok": false,
+    "why": "Effector cells recognise antibody-coated targets"
+   },
+   {
+    "t": "Central tolerance",
+    "ok": false,
+    "why": "Deletion of self-reactive cells in the thymus"
+   },
+   {
+    "t": "Indirect allorecognition",
+    "ok": false,
+    "why": "Donor peptides are presented by recipient antigen-presenting cells"
+   },
+   {
+    "t": "Cross-presentation",
+    "ok": false,
+    "why": "Exogenous antigen is loaded onto self class I molecules"
+   }
+  ],
+  "flip": "Direct recognition of donor MHC drives early rejection; the indirect route matters more in chronic rejection.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Hypersensitivity Reactions",
+  "stem": "A 52-year-old farmer has fever, cough and breathlessness 6 hours after handling mouldy hay. There are fine crackles without wheeze and the eosinophil count is normal.\nWhich mechanism chiefly explains this acute episode?",
+  "opts": [
+   {
+    "t": "IgE-mediated mast cell degranulation",
+    "ok": false,
+    "why": "Would cause immediate wheeze"
+   },
+   {
+    "t": "Eosinophilic infiltration",
+    "ok": false,
+    "why": "Eosinophils are not a feature"
+   },
+   {
+    "t": "Immune complex deposition",
+    "ok": true,
+    "why": "IgG to inhaled antigen forms complexes; T-cell injury dominates chronic disease"
+   },
+   {
+    "t": "Direct bacterial invasion of alveoli",
+    "ok": false,
+    "why": "This is a hypersensitivity, not an infection"
+   },
+   {
+    "t": "Antibody against pulmonary basement membrane",
+    "ok": false,
+    "why": "Causes haemorrhage"
+   }
+  ],
+  "flip": "Acute hypersensitivity pneumonitis appears hours after exposure and is largely type III.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Chlamydia",
+  "stem": "A 33-year-old man who has sex with men has rectal pain, bloody discharge and tenesmus. Rectal NAAT is positive for Chlamydia trachomatis, genotype L2.\nWhat is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Doxycycline 100 mg twice daily for 21 days",
+    "ok": true,
+    "why": "Lymphogranuloma venereum needs a prolonged course"
+   },
+   {
+    "t": "Azithromycin 1 g as a single dose",
+    "ok": false,
+    "why": "Inadequate for invasive disease"
+   },
+   {
+    "t": "Doxycycline 100 mg twice daily for 7 days",
+    "ok": false,
+    "why": "Enough for uncomplicated infection only"
+   },
+   {
+    "t": "Benzathine penicillin 2.4 million units IM",
+    "ok": false,
+    "why": "Treats syphilis"
+   },
+   {
+    "t": "Ceftriaxone 1 g IM as a single dose",
+    "ok": false,
+    "why": "Treats gonorrhoea, not chlamydia"
+   }
+  ],
+  "flip": "L serovars cause lymphogranuloma venereum: 21 days of doxycycline.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Innate Immune System",
+  "stem": "Regarding the complement system:",
+  "items": [
+   {
+    "t": "C3 cleavage is common to all activation pathways",
+    "ok": true,
+    "why": "Classical, lectin and alternative routes converge here"
+   },
+   {
+    "t": "The classical pathway is initiated by C1q binding antibody complexes",
+    "ok": true,
+    "why": "IgM and some IgG subclasses activate it"
+   },
+   {
+    "t": "Mannose-binding lectin requires antibody to activate complement",
+    "ok": false,
+    "why": "It binds microbial sugars directly"
+   },
+   {
+    "t": "C5a is a neutrophil chemoattractant",
+    "ok": true,
+    "why": "It is also an anaphylatoxin"
+   },
+   {
+    "t": "The membrane attack complex is built from C5b to C9",
+    "ok": true,
+    "why": "It forms a pore in target membranes"
+   }
+  ],
+  "flip": "All pathways meet at C3; C5a attracts and C5b-9 lyses.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "Regarding immunoglobulin isotypes:",
+  "items": [
+   {
+    "t": "IgG is the main class crossing the placenta",
+    "ok": true,
+    "why": "Transported by the neonatal Fc receptor"
+   },
+   {
+    "t": "IgM is usually secreted as a pentamer",
+    "ok": true,
+    "why": "Gives high avidity and strong complement activation"
+   },
+   {
+    "t": "Secretory IgA is mainly monomeric",
+    "ok": false,
+    "why": "It is a dimer with J chain and secretory component"
+   },
+   {
+    "t": "IgE binds high-affinity receptors on mast cells",
+    "ok": true,
+    "why": "Through FcepsilonRI"
+   },
+   {
+    "t": "A raised specific IgM in a newborn can indicate congenital infection",
+    "ok": true,
+    "why": "Maternal IgM does not cross the placenta"
+   }
+  ],
+  "flip": "IgG crosses the placenta; IgM does not; secretory IgA is dimeric.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-immunology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "immunology",
+  "topic": "Cells of the Immune System",
+  "stem": "Regarding T cells and antigen presentation:",
+  "items": [
+   {
+    "t": "CD8 T cells recognise antigen on MHC class I",
+    "ok": true,
+    "why": "Class I presents mainly cytosolic peptides"
+   },
+   {
+    "t": "MHC class II is expressed on all nucleated cells",
+    "ok": false,
+    "why": "It is largely restricted to professional antigen-presenting cells"
+   },
+   {
+    "t": "T cells without CD28 co-stimulation may become anergic",
+    "ok": true,
+    "why": "Signal one alone is insufficient"
+   },
+   {
+    "t": "Cytotoxic T cells kill using perforin and granzymes",
+    "ok": true,
+    "why": "These induce target apoptosis"
+   },
+   {
+    "t": "T helper 2 cells mainly secrete interferon-gamma",
+    "ok": false,
+    "why": "This is typical of T helper 1 cells; Th2 make IL-4, IL-5 and IL-13"
+   }
+  ],
+  "flip": "Class I with CD8, class II with CD4; co-stimulation prevents anergy.",
+  "check": false
+ }
+]

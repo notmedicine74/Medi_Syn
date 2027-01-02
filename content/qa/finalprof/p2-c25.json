@@ -11,10 +11,9 @@
      "q": [
       "What are the physiological changes of aging?"
      ],
-     "a": "<p>Investigations done in acute illness of a geriatric patient:</p>\n<ul><li>Full blood count.</li><li>Urea and electrolytes</li><li>Liver function tests.</li><li>Serum calcium.</li><li>Blood glucose.</li><li>Chest X-ray.</li><li>Electrocardiogram (ECG).</li><li>Urinalysis for leucocytes and nitrites; if positive, urine culture.</li><li><b>C-reactive protein:</b> useful marker for occult infection.</li><li><b>Procalcitonin:</b> inflammatory marker more to bacterial infection.</li><li><b>Lactate:</b> Non-specific marker of severe illness.</li><li>Blood cultures if pyrexial.</li></ul>",
+     "a": "<p><span class=\"see-miss\">(covered earlier in this chapter)</span></p>",
      "tags": [],
-     "topics": [],
-     "see": "p2-c25-0002"
+     "topics": []
     },
     {
      "id": "p2-c25-0002",
@@ -22,7 +21,7 @@
       "Mention the investigations done in acute illness of a geriatric patient.",
       "Write screening investigations for acute illness."
      ],
-     "a": "<p>Investigations done in acute illness of a geriatric patient:</p>\n<ul><li>Full blood count.</li><li>Urea and electrolytes</li><li>Liver function tests.</li><li>Serum calcium.</li><li>Blood glucose.</li><li>Chest X-ray.</li><li>Electrocardiogram (ECG).</li><li>Urinalysis for leucocytes and nitrites; if positive, urine culture.</li><li><b>C-reactive protein:</b> useful marker for occult infection.</li><li><b>Procalcitonin:</b> inflammatory marker more to bacterial infection.</li><li><b>Lactate:</b> Non-specific marker of severe illness.</li><li>Blood cultures if pyrexial.</li></ul>",
+     "a": "<p>Investigations done in acute illness of a geriatric patient:</p>\n<ul><li>Full blood count.</li><li>Urea and electrolytes</li><li>Liver function tests.</li><li>Serum calcium.</li><li>Blood glucose.</li><li>Chest X-ray.</li><li>Electrocardiogram (ECG).</li><li>Urinalysis for leucocytes and nitrites; if positive, urine culture.</li><li><b>C-reactive protein:</b> useful marker for occult infection.</li><li><b>Procalcitonin:</b> inflammatory marker more specific to bacterial infection.</li><li><b>Lactate:</b> Non-specific marker of severe illness.</li><li>Blood cultures if pyrexial.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -62,7 +61,7 @@
      "q": [
       "Mention the disease causing dizziness / vertigo in old age."
      ],
-     "a": "<p>Causes of dizziness or vertigo in old age:</p>\n<ul><li>Anxiety</li><li>Benign positional vertigo</li><li>Transient ischemic attack</li><li>Vertebro-basilar ischemia</li><li>Hypoglycemia</li><li>Postural hypotension</li><li>Vestibular neronitis</li><li>Visual disturbance</li><li>Joint disease such as osteoarthritis</li></ul>\n\n<p>Falls</p>",
+     "a": "<p>Causes of dizziness or vertigo in old age:</p>\n<ul><li>Anxiety</li><li>Benign positional vertigo</li><li>Transient ischemic attack</li><li>Vertebro-basilar ischemia</li><li>Hypoglycemia</li><li>Postural hypotension</li><li>Vestibular neuronitis</li><li>Visual disturbance</li><li>Joint disease such as osteoarthritis</li></ul>\n\n",
      "tags": [
       "DU",
       "12Ju"
@@ -96,7 +95,7 @@
      "q": [
       "What measure will you take to prevent fall in such patient?"
      ],
-     "a": "<p>Measurement to reduce the risk of falls and fracture:</p>\n<ul><li>Exercise include lower include components of lower limb strength and balance (training).</li><li>Calcium and vitamin D supplementation</li><li>Home enviroment assessment and modification</li><li>Medication review - Particularly medications with central actions such as hypnotics but also those with anticholinergic and hypotensive actions</li><li>Cataract surgery - if cataract</li><li>Anti - slip shoes</li><li>Cardiac pacemaker for carotid sinus hypersensitivity.</li></ul>",
+     "a": "<p>Measures to reduce the risk of falls and fracture:</p>\n<ul><li>Exercise including components of lower limb strength and balance training.</li><li>Calcium and vitamin D supplementation</li><li>Home environment assessment and modification</li><li>Medication review - Particularly medications with central actions such as hypnotics but also those with anticholinergic and hypotensive actions</li><li>Cataract surgery - if cataract</li><li>Anti - slip shoes</li><li>Cardiac pacemaker for carotid sinus hypersensitivity.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -133,7 +132,7 @@
       "Enumerate the causes of syncope.",
       "How will you differentiate between syncope and seizure bed side?"
      ],
-     "a": "<p>Common causes of fall: <a data-see=\"p2-c25-0008\" href=\"#\">See the answer: A 82-year-old nondiabetic man presents with recurrent attacks of fall for the l…</a>risk factors of fall.</p>\n<p><b>Syncope:</b> Transient loss of consciousness due to reduced cerebral perfusion is called syncope.</p>\n<p><b>Causes of syncope:</b></p>\n<ul><li><b>Cardiac:</b><ul><li><b>Ventricular outflow obstruction:</b> Aortic stenosis, hypertrophic obstructive cardiomyopathy.</li><li><b>Cardiac arrhythmia:</b> SVT, VT, AF, complete heart block.</li><li>Heart failure.</li></ul></li><li><b>Neurocardiogenic:</b> (also known as vasovagal or reflex syncope) ➢ Postural syncope.<ul><li>Cough syncope.</li><li>Micturition syncope.</li><li>Sudden painful stimuli.</li></ul></li><li><b>Postural hypotension:</b><ul><li>Autonomic neuropathy (as in DM).</li><li>Old age.</li><li>Drugs <i>e.g.</i> alpha blocker, diuretics, ACE inhibitor, direct vasodilator.</li></ul></li></ul>\n<p><b>Difference between syncope and seizure:</b> Please write from neurology chapter.</p>",
+     "a": "<p>Common causes of fall: <a data-see=\"p2-c25-0008\" href=\"#\">See the answer: A 82-year-old nondiabetic man presents with recurrent attacks of fall for the l…</a> (risk factors of fall).</p>\n<p><b>Syncope:</b> Transient loss of consciousness due to reduced cerebral perfusion is called syncope.</p>\n<p><b>Causes of syncope:</b></p>\n<ul><li><b>Cardiac:</b><ul><li><b>Ventricular outflow obstruction:</b> Aortic stenosis, hypertrophic obstructive cardiomyopathy.</li><li><b>Cardiac arrhythmia:</b> SVT, VT, AF, complete heart block.</li><li>Heart failure.</li></ul></li><li><b>Neurocardiogenic:</b> (also known as vasovagal or reflex syncope)<ul><li>Postural syncope.</li><li>Cough syncope.</li><li>Micturition syncope.</li><li>Sudden painful stimuli.</li></ul></li><li><b>Postural hypotension:</b><ul><li>Autonomic neuropathy (as in DM).</li><li>Old age.</li><li>Drugs <i>e.g.</i> alpha blocker, diuretics, ACE inhibitor, direct vasodilator.</li></ul></li></ul>\n<p><b>Difference between syncope and seizure:</b> Please write from neurology chapter.</p>",
      "tags": [],
      "topics": []
     },
@@ -170,7 +169,7 @@
      "q": [
       "How will you manage postural hypotension in an old patient?"
      ],
-     "a": "<p>Management of postural hypotension in an old patient:</p>\n<ul><li>Correction of dehydration.</li><li>Head-up tilt of the bed.</li><li>Support stockings (older patients may struggle to getthese on).</li><li>Non-steroidal anti-inflammatory drugs (NSAIDs; increasecirculating volume via salt and water retention; gastric andrenal side-effects limit use).</li><li>Fludrocortisone (causes salt and water retention; oftenpoorly tolerated due to fluid overload).</li><li>Midodrine (α -adrenergic agent).</li></ul>",
+     "a": "<p>Management of postural hypotension in an old patient:</p>\n<ul><li>Correction of dehydration.</li><li>Head-up tilt of the bed.</li><li>Support stockings (older patients may struggle to get these on).</li><li>Non-steroidal anti-inflammatory drugs (NSAIDs; increase circulating volume via salt and water retention; gastric and renal side-effects limit use).</li><li>Fludrocortisone (causes salt and water retention; often poorly tolerated due to fluid overload).</li><li>Midodrine (α-adrenergic agent).</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -189,7 +188,7 @@
       "How will you investigate the lady?",
       "What are the treatment options of this lady?"
      ],
-     "a": "<p>Causes of urinary incontinence in geriatric patients:</p>\n<ul><li>Urinary tract infection.</li><li>Severe constipation.</li><li>Diuretics</li><li>Hyperglycaemia.</li><li>Hypercalcaemia.</li><li>Restricted mobility.</li><li>Acute delirium.</li></ul>\n<p><b>Investigations of urinary incontinence:</b></p>\n<ul><li>Full blood count with inflammatory marker - look for any evidence of infection.</li><li>Urine for R/E - look for urinary tract infection</li><li>RBS - to exclude diabetes</li><li>Serum Calcium level - to exclude hypercalcaemia.</li><li>USG of kidney uterer and bladder with MCC (maximum cytometric capacity) post voidal residue.</li></ul>\n<p><b>Treatment:</b> Treatment depends on type of incontinence.</p>\n<ul><li>Urge incontinence - bladder retraining, antimuscarinic drugs (Solifenacin, tolterodine)</li><li>Stress incontinence - pelvic floor muscle training, if unsuccessful then surgical intervention.</li><li>Overflow incontinence - if obstruction - surgical relief, if no obstruction - intermittent catheterization.</li></ul>",
+     "a": "<p>Causes of urinary incontinence in geriatric patients:</p>\n<ul><li>Urinary tract infection.</li><li>Severe constipation.</li><li>Diuretics</li><li>Hyperglycaemia.</li><li>Hypercalcaemia.</li><li>Restricted mobility.</li><li>Acute delirium.</li></ul>\n<p><b>Investigations of urinary incontinence:</b></p>\n<ul><li>Full blood count with inflammatory marker - look for any evidence of infection.</li><li>Urine for R/E - look for urinary tract infection</li><li>RBS - to exclude diabetes</li><li>Serum Calcium level - to exclude hypercalcaemia.</li><li>USG of kidney, ureter and bladder with MCC (maximum cystometric capacity) and post voidal residue.</li></ul>\n<p><b>Treatment:</b> Treatment depends on type of incontinence.</p>\n<ul><li>Urge incontinence - bladder retraining, antimuscarinic drugs (Solifenacin, tolterodine)</li><li>Stress incontinence - pelvic floor muscle training, if unsuccessful then surgical intervention.</li><li>Overflow incontinence - if obstruction - surgical relief, if no obstruction - intermittent catheterization.</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -203,7 +202,7 @@
      "q": [
       "What are common adverse drug reactions in old age?"
      ],
-     "a": "<p>Common adverse drug reactions in old age:</p>\n<p>Drug class Adverse reaction NSAIDs</p>\n<ul><li>Gastrointestinal bleeding and peptic ulceration</li><li>Renal impairment</li></ul>\n<p>Diuretics</p>\n<ul><li>Renal impairment, electrolyte disturbance</li><li>Gout</li><li>Hypotension</li></ul>\n<p>Warfarin</p>\n<ul><li>Bleeding</li></ul>\n<p>ACE inhibitors</p>\n<ul><li>Renal impairment, electrolyte disturbance</li><li>Hypotension, postural hypotension</li><li>β-blockers</li><li>Bradycardia</li><li>Heart block</li><li>Hypotension, postural hypotension</li></ul>\n<p>Opiates</p>\n<ul><li>Constipation, vomiting</li><li>Delirium</li><li>Urinary retention</li></ul>\n<p>Antidepressants</p>\n<ul><li>Delirium</li><li>Hyponatraemia (SSRIs)</li><li>Hypotension, postural hypotension</li><li>Falls</li></ul>\n<p>Benzodiazepines</p>\n<ul><li>Delirium</li><li>Falls</li></ul>\n<p>Anticholinergics</p>\n<ul><li>Delirium</li><li>Urinary retention</li><li>Constipation</li></ul>",
+     "a": "<p>Common adverse drug reactions in old age:</p>\n<p>NSAIDs</p>\n<ul><li>Gastrointestinal bleeding and peptic ulceration</li><li>Renal impairment</li></ul>\n<p>Diuretics</p>\n<ul><li>Renal impairment, electrolyte disturbance</li><li>Gout</li><li>Hypotension</li></ul>\n<p>Warfarin</p>\n<ul><li>Bleeding</li></ul>\n<p>ACE inhibitors</p>\n<ul><li>Renal impairment, electrolyte disturbance</li><li>Hypotension, postural hypotension</li></ul><p>β-blockers</p><ul><li>Bradycardia</li><li>Heart block</li><li>Hypotension, postural hypotension</li></ul>\n<p>Opiates</p>\n<ul><li>Constipation, vomiting</li><li>Delirium</li><li>Urinary retention</li></ul>\n<p>Antidepressants</p>\n<ul><li>Delirium</li><li>Hyponatraemia (SSRIs)</li><li>Hypotension, postural hypotension</li><li>Falls</li></ul>\n<p>Benzodiazepines</p>\n<ul><li>Delirium</li><li>Falls</li></ul>\n<p>Anticholinergics</p>\n<ul><li>Delirium</li><li>Urinary retention</li><li>Constipation</li></ul>",
      "tags": [],
      "topics": []
     }
@@ -217,7 +216,7 @@
      "q": [
       "Write short notes on: Frozen shoulder."
      ],
-     "a": "<p>Frozen shoulder / adhesive capsulitis:</p>\n<p>It is characterized by pain and restricted movement of the shoulder, usually in absence of intrinsic shoulder disease. Frozen shoulder may follow bursitis or tendinitis of the shoulder or be associated with systemic disease chronic pulmonary disease, myocardial infarction, and diabetes mellitus. Prolonged immobility of the arm contributes to the development of adhesive capsulitis.</p>\n<p><b>Clinical feature:</b></p>\n<ul><li>Commonly in women after 50 years of age.</li><li>Pain and stiffness of the shoulder joint.</li><li>Night pain is common associated sleep disturbances.</li><li>Shoulder is tender on palpation with restricted both active and passive movement.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Xray of shoulder joint shows periarticular osteopenia.</li><li>Arthography to confirm the diagnosis.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Physiotherapy both passive and active.</li><li>Local glucocorticoid injection and NSAIDs.</li><li>Slow but forceful injection of contrast material into the joint may lyse adhesions and stretch the capsule, resulting in improvement of shoulder motion.</li><li>Manipulation under anesthesia may be helpful in some patients.</li></ul>",
+     "a": "<p>Frozen shoulder / adhesive capsulitis:</p>\n<p>It is characterized by pain and restricted movement of the shoulder, usually in absence of intrinsic shoulder disease. Frozen shoulder may follow bursitis or tendinitis of the shoulder or be associated with systemic disease such as chronic pulmonary disease, myocardial infarction, and diabetes mellitus. Prolonged immobility of the arm contributes to the development of adhesive capsulitis.</p>\n<p><b>Clinical feature:</b></p>\n<ul><li>Commonly in women after 50 years of age.</li><li>Pain and stiffness of the shoulder joint.</li><li>Night pain is common with associated sleep disturbances.</li><li>Shoulder is tender on palpation with restricted both active and passive movement.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Xray of shoulder joint shows periarticular osteopenia.</li><li>Arthrography to confirm the diagnosis.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Physiotherapy both passive and active.</li><li>Local glucocorticoid injection and NSAIDs.</li><li>Slow but forceful injection of contrast material into the joint may lyse adhesions and stretch the capsule, resulting in improvement of shoulder motion.</li><li>Manipulation under anesthesia may be helpful in some patients.</li></ul>",
      "tags": [
       "DU",
       "12Ju"

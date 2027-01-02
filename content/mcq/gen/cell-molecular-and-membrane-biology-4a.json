@@ -1,20 +1,704 @@
 [
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-01","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Angioedema","stem":"A 22-year-old woman has recurrent episodes of non-pruritic swelling of the lips and hands lasting 2-3 days, without urticaria. Her father had similar episodes. Antihistamines have not helped. Which investigation result is most likely between attacks?","opts":[{"t":"Low C4","ok":true,"why":"C1 esterase inhibitor deficiency allows ongoing C1 activation and C4 consumption, even between attacks."},{"t":"Low C3 with normal C4","ok":false,"why":"Suggests alternative pathway activation, not hereditary angioedema."},{"t":"Raised serum tryptase","ok":false,"why":"Marks mast-cell degranulation (anaphylaxis), not bradykinin-mediated swelling."},{"t":"Raised total IgE","ok":false,"why":"Hereditary angioedema is not IgE-mediated."},{"t":"Low C1q","ok":false,"why":"C1q is typically low in acquired, not hereditary, C1 inhibitor deficiency."}],"flip":"Hereditary angioedema: autosomal dominant C1 inhibitor deficiency, bradykinin-mediated, low C4 is the best screening test.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-02","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Angioedema","stem":"A 64-year-old man develops tongue swelling without urticaria 2 years after starting ramipril for hypertension. Which mediator is principally responsible?","opts":[{"t":"Bradykinin","ok":true,"why":"ACE (kininase II) normally degrades bradykinin; inhibition causes its accumulation."},{"t":"Histamine","ok":false,"why":"Histamine causes urticaria-associated angioedema, which responds to antihistamines."},{"t":"Leukotriene C4","ok":false,"why":"Linked to NSAID-exacerbated respiratory disease, not ACE inhibitor angioedema."},{"t":"Angiotensin II","ok":false,"why":"Its levels fall with ACE inhibition."},{"t":"Prostaglandin D2","ok":false,"why":"A mast-cell product, not the driver here."}],"flip":"ACE inhibitor angioedema is bradykinin-mediated and can occur years after starting; stop the drug permanently.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-03","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Cell Cycle","stem":"A 58-year-old woman with oestrogen receptor-positive metastatic breast cancer starts palbociclib with letrozole. At which point of the cell cycle does palbociclib act?","opts":[{"t":"G1 to S transition, by inhibiting CDK4/6 phosphorylation of Rb","ok":true,"why":"Hypophosphorylated Rb keeps E2F bound, arresting cells in G1."},{"t":"S phase, by inhibiting DNA polymerase","ok":false,"why":"Describes nucleoside analogues such as cytarabine."},{"t":"G2 to M transition, by inhibiting CDK1-cyclin B","ok":false,"why":"Palbociclib is selective for CDK4/6."},{"t":"M phase, by stabilising microtubules","ok":false,"why":"This is the action of taxanes."},{"t":"M phase, by inhibiting tubulin polymerisation","ok":false,"why":"This is the action of vinca alkaloids."}],"flip":"Cyclin D-CDK4/6 phosphorylates Rb to release E2F and drive G1 to S; palbociclib blocks this.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-04","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Alzheimer’s Disease","stem":"A 79-year-old man with moderate Alzheimer's disease stopped donepezil because of bradycardia and syncope. Which drug is most appropriate next, and what is its mechanism?","opts":[{"t":"Memantine, an NMDA receptor antagonist","ok":true,"why":"NICE recommends memantine when acetylcholinesterase inhibitors are not tolerated or contraindicated."},{"t":"Rivastigmine, a cholinesterase inhibitor","ok":false,"why":"Shares the cholinergic bradycardic effect of donepezil."},{"t":"Galantamine, a cholinesterase inhibitor","ok":false,"why":"Same class effect on heart rate as donepezil."},{"t":"Risperidone, a D2 antagonist","ok":false,"why":"Only for severe distressing behavioural symptoms, not cognition; raises stroke risk."},{"t":"Levodopa, a dopamine precursor","ok":false,"why":"Used for Parkinson's disease, not Alzheimer's disease."}],"flip":"Memantine = NMDA antagonist; use if AChE inhibitors are not tolerated, or in severe AD.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-05","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Human Cells: Structure and Function","stem":"An infant has coarse facies, gingival hyperplasia and restricted joint movement. Plasma lysosomal enzyme activities are markedly raised but intracellular levels are low. Failure of which process explains this?","opts":[{"t":"Addition of mannose-6-phosphate to enzymes in the Golgi apparatus","ok":true,"why":"I-cell disease: without the mannose-6-phosphate tag, enzymes are secreted rather than delivered to lysosomes."},{"t":"Translation of enzymes on rough endoplasmic reticulum","ok":false,"why":"Enzymes are made, as shown by high plasma levels."},{"t":"Peroxisomal oxidation of very long chain fatty acids","ok":false,"why":"Defective in Zellweger syndrome."},{"t":"Ubiquitin tagging for proteasomal degradation","ok":false,"why":"Not involved in lysosomal enzyme targeting."},{"t":"Mitochondrial oxidative phosphorylation","ok":false,"why":"Causes lactic acidosis and myopathy, not enzyme mis-sorting."}],"flip":"I-cell disease: Golgi fails to add mannose-6-phosphate, so lysosomal enzymes leak into plasma.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-06","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Hypoglycaemia Unrelated to Diabetes","stem":"A 31-year-old nurse without diabetes has recurrent confusion. During a witnessed episode: glucose 1.9 mmol/L, insulin markedly raised, C-peptide undetectable, sulfonylurea screen negative. What is the most likely cause?","opts":[{"t":"Exogenous insulin administration","ok":true,"why":"Injected insulin suppresses endogenous secretion, so C-peptide is low despite high insulin."},{"t":"Insulinoma","ok":false,"why":"Endogenous insulin excess raises both insulin and C-peptide."},{"t":"Sulfonylurea ingestion","ok":false,"why":"Raises insulin and C-peptide; screen is negative."},{"t":"Addison's disease","ok":false,"why":"Hypoglycaemia here has appropriately low insulin."},{"t":"Non-islet cell tumour hypoglycaemia","ok":false,"why":"IGF-2 mediated; insulin and C-peptide are suppressed."}],"flip":"High insulin + low C-peptide = exogenous insulin; high both = insulinoma or sulfonylurea.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-07","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Drug Receptors and Drug Action at Receptor and Intracellular Level","stem":"Naloxone reverses opioid toxicity. In the presence of a fixed dose of naloxone, how is the log dose-response curve for morphine altered?","opts":[{"t":"Shifted to the right with an unchanged maximal response","ok":true,"why":"Reversible competitive antagonism is surmountable by more agonist."},{"t":"Shifted to the right with a reduced maximal response","ok":false,"why":"Typical of irreversible or non-competitive antagonism."},{"t":"Shifted to the left with an unchanged maximal response","ok":false,"why":"Indicates increased potency, e.g. a positive allosteric modulator."},{"t":"Unchanged position with a reduced maximal response","ok":false,"why":"Typical of a non-competitive antagonist."},{"t":"Unchanged position with an increased maximal response","ok":false,"why":"Not produced by an antagonist."}],"flip":"Competitive antagonist: parallel rightward shift, same Emax (potency down, efficacy unchanged).","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-08","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Drug Receptors and Drug Action at Receptor and Intracellular Level","stem":"Which hormone acts mainly by binding a receptor with intrinsic tyrosine kinase activity?","opts":[{"t":"Insulin","ok":true,"why":"Insulin, a peptide, binds a receptor tyrosine kinase that autophosphorylates and signals via IRS/PI3K."},{"t":"Glucagon","ok":false,"why":"Acts via a G protein-coupled receptor raising cAMP."},{"t":"Cortisol","ok":false,"why":"Binds an intracellular nuclear receptor."},{"t":"Thyroxine","ok":false,"why":"Acts on nuclear thyroid hormone receptors."},{"t":"Growth hormone","ok":false,"why":"Its receptor lacks intrinsic kinase activity and uses associated JAK2."}],"flip":"Insulin, IGF-1 and growth factors (EGF, PDGF) use receptor tyrosine kinases; GH and cytokines use JAK-STAT.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-09","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Cell Cycle","stem":"A 28-year-old woman has breast cancer; her brother had an osteosarcoma and her mother an adrenocortical carcinoma. A germline mutation in which gene is most likely?","opts":[{"t":"TP53","ok":true,"why":"Li-Fraumeni syndrome: loss of the p53 tumour suppressor that halts the cell cycle at G1/S after DNA damage."},{"t":"RB1","ok":false,"why":"Causes retinoblastoma and osteosarcoma, not adrenocortical carcinoma or early breast cancer clusters."},{"t":"APC","ok":false,"why":"Causes familial adenomatous polyposis."},{"t":"MLH1","ok":false,"why":"Mismatch repair gene in Lynch syndrome (colorectal, endometrial)."},{"t":"RET","ok":false,"why":"Proto-oncogene in MEN2."}],"flip":"Li-Fraumeni = germline TP53: sarcoma, breast, brain, adrenocortical cancer, leukaemia at young age.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-10","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"DNA Structure and Function","stem":"In double-stranded DNA, which feature explains why regions rich in guanine and cytosine have a higher melting temperature?","opts":[{"t":"G-C pairs form three hydrogen bonds, whereas A-T pairs form two","ok":true,"why":"More hydrogen bonds (and stronger stacking) need more energy to separate strands."},{"t":"Guanine and cytosine are both purines","ok":false,"why":"Guanine is a purine; cytosine is a pyrimidine."},{"t":"G-C pairs are joined by covalent phosphodiester bonds","ok":false,"why":"Phosphodiester bonds link nucleotides within a strand, not across strands."},{"t":"Cytosine contains a methyl group absent from thymine","ok":false,"why":"Thymine, not cytosine, carries the methyl group."},{"t":"G-C rich regions are always wound as Z-DNA","ok":false,"why":"Z-DNA is uncommon and not the reason for higher melting temperature."}],"flip":"G-C = 3 hydrogen bonds, A-T = 2; GC-rich DNA melts at higher temperature.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-11","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Alzheimer’s Disease","stem":"A 79-year-old woman dies with Alzheimer's disease. Neurofibrillary tangles are seen on brain histology. What are they principally composed of?","opts":[{"t":"Hyperphosphorylated tau","ok":true,"why":"Tau detaches from microtubules and aggregates into intracellular tangles."},{"t":"Beta-amyloid","ok":false,"why":"Forms extracellular neuritic plaques."},{"t":"Alpha-synuclein","ok":false,"why":"Forms Lewy bodies."},{"t":"TDP-43","ok":false,"why":"Seen in frontotemporal dementia and motor neurone disease."},{"t":"Prion protein","ok":false,"why":"Seen in Creutzfeldt-Jakob disease."}],"flip":"Alzheimer's: extracellular beta-amyloid plaques + intracellular tau tangles.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-12","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Alzheimer’s Disease","stem":"A 46-year-old man has progressive memory loss. His father and paternal grandmother developed dementia in their 40s. Which gene is most commonly mutated in this pattern of disease?","opts":[{"t":"Presenilin 1 (PSEN1)","ok":true,"why":"Most common cause of autosomal dominant early-onset Alzheimer's disease."},{"t":"Apolipoprotein E4 (APOE)","ok":false,"why":"A susceptibility allele for late-onset disease, not a dominant cause."},{"t":"Huntingtin (HTT)","ok":false,"why":"Causes Huntington's disease with chorea."},{"t":"MAPT","ok":false,"why":"Associated with familial frontotemporal dementia."},{"t":"NOTCH3","ok":false,"why":"Causes CADASIL."}],"flip":"Early-onset familial AD: PSEN1 (most common), APP, PSEN2; APOE4 raises late-onset risk.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-13","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Drug Receptors and Drug Action at Receptor and Intracellular Level","stem":"Phenylephrine causes vasoconstriction by stimulating alpha-1 adrenoceptors. Which intracellular pathway mediates this?","opts":[{"t":"Gq activation of phospholipase C, generating IP3 and DAG","ok":true,"why":"IP3 releases calcium from sarcoplasmic reticulum, contracting vascular smooth muscle."},{"t":"Gs activation of adenylyl cyclase, raising cAMP","ok":false,"why":"Used by beta-adrenoceptors."},{"t":"Gi inhibition of adenylyl cyclase","ok":false,"why":"Used by alpha-2 adrenoceptors."},{"t":"Activation of soluble guanylyl cyclase","ok":false,"why":"Nitric oxide pathway causing vasodilation."},{"t":"Opening of a ligand-gated sodium channel","ok":false,"why":"Describes nicotinic acetylcholine receptors."}],"flip":"Alpha-1 = Gq (PLC, IP3, Ca2+); alpha-2 = Gi; beta = Gs.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-14","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Hypoglycaemia Unrelated to Diabetes","stem":"A 45-year-old man without diabetes has fasting episodes of sweating and confusion relieved by eating. An insulinoma is suspected. Which is the most appropriate diagnostic test?","opts":[{"t":"Supervised 72-hour fast with insulin and C-peptide at hypoglycaemia","ok":true,"why":"Gold standard for showing inappropriate endogenous insulin secretion."},{"t":"Oral glucose tolerance test","ok":false,"why":"Assesses diabetes, not fasting hypoglycaemia."},{"t":"HbA1c","ok":false,"why":"Insensitive and non-specific for insulinoma."},{"t":"Random serum insulin","ok":false,"why":"Uninterpretable without simultaneous hypoglycaemia."},{"t":"Short Synacthen test","ok":false,"why":"Tests adrenal insufficiency."}],"flip":"Insulinoma: prove Whipple's triad on a 72-hour fast, with raised insulin and C-peptide, then localise.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-15","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Angioedema","stem":"A 25-year-old man with known hereditary angioedema presents with an acute laryngeal attack. Which treatment acts directly on the mediator responsible?","opts":[{"t":"Icatibant","ok":true,"why":"Bradykinin B2 receptor antagonist licensed for acute HAE attacks."},{"t":"Intramuscular adrenaline","ok":false,"why":"Largely ineffective in bradykinin-mediated swelling."},{"t":"Intravenous chlorphenamine","ok":false,"why":"Histamine is not the mediator."},{"t":"Intravenous hydrocortisone","ok":false,"why":"Steroids do not abort HAE attacks."},{"t":"Danazol","ok":false,"why":"Used historically for long-term prophylaxis, not acute attacks."}],"flip":"Acute HAE: C1 inhibitor concentrate or icatibant; adrenaline, antihistamines and steroids do not work.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-16","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Human Cells: Structure and Function","stem":"Digoxin increases myocardial contractility by inhibiting which membrane transporter?","opts":[{"t":"Na+/K+ ATPase","ok":true,"why":"Raised intracellular sodium reduces Na+/Ca2+ exchange, increasing intracellular calcium."},{"t":"Na+/K+/2Cl- cotransporter","ok":false,"why":"Target of loop diuretics."},{"t":"Na+/Cl- cotransporter","ok":false,"why":"Target of thiazides."},{"t":"H+/K+ ATPase","ok":false,"why":"Target of proton pump inhibitors."},{"t":"L-type calcium channel","ok":false,"why":"Target of calcium channel blockers."}],"flip":"Digoxin blocks Na+/K+ ATPase (3 Na+ out, 2 K+ in); hypokalaemia enhances toxicity.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-17","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"DNA Structure and Function","stem":"A 41-year-old man has colorectal cancer; his mother had endometrial cancer at 48. Tumour testing shows microsatellite instability. Which DNA repair process is defective?","opts":[{"t":"Mismatch repair","ok":true,"why":"Lynch syndrome (MLH1, MSH2, MSH6, PMS2) causes microsatellite instability."},{"t":"Nucleotide excision repair","ok":false,"why":"Defective in xeroderma pigmentosum."},{"t":"Homologous recombination","ok":false,"why":"Defective with BRCA1/2 mutations."},{"t":"Base excision repair","ok":false,"why":"MUTYH-associated polyposis, not microsatellite instability."},{"t":"Telomere maintenance","ok":false,"why":"Not the cause of microsatellite instability."}],"flip":"Microsatellite instability = mismatch repair failure = Lynch syndrome.","check":false},
-{"id":"mrcp1g-cell-molecular-and-membrane-biology-4a-18","type":"SBA","exam":["MRCP1"],"subject":"cell-molecular-and-membrane-biology","topic":"Drug Receptors and Drug Action at Receptor and Intracellular Level","stem":"A man on high-dose methadone is given buprenorphine and develops opioid withdrawal. Which property of buprenorphine best explains this?","opts":[{"t":"Partial agonist with high affinity at the mu-opioid receptor","ok":true,"why":"It displaces the full agonist but produces a smaller maximal effect."},{"t":"Full agonist with low affinity","ok":false,"why":"Would not displace methadone or cause withdrawal."},{"t":"Competitive antagonist with no intrinsic activity","ok":false,"why":"Describes naloxone."},{"t":"Inverse agonist at kappa receptors","ok":false,"why":"Not the mechanism of precipitated withdrawal."},{"t":"Inhibitor of methadone metabolism","ok":false,"why":"Would increase, not reduce, opioid effect."}],"flip":"Partial agonist: high affinity, low intrinsic efficacy; can act as antagonist against a full agonist.","check":false}
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Angioedema",
+  "stem": "A 22-year-old woman has recurrent episodes of non-pruritic swelling of the lips and hands lasting 2-3 days, without urticaria. Her father had similar episodes. Antihistamines have not helped. Which investigation result is most likely between attacks?",
+  "opts": [
+   {
+    "t": "Low C4",
+    "ok": true,
+    "why": "C1 esterase inhibitor deficiency allows ongoing C1 activation and C4 consumption, even between attacks."
+   },
+   {
+    "t": "Low C3 with normal C4",
+    "ok": false,
+    "why": "Suggests alternative pathway activation, not hereditary angioedema."
+   },
+   {
+    "t": "Raised serum tryptase",
+    "ok": false,
+    "why": "Marks mast-cell degranulation (anaphylaxis), not bradykinin-mediated swelling."
+   },
+   {
+    "t": "Raised total IgE",
+    "ok": false,
+    "why": "Hereditary angioedema is not IgE-mediated."
+   },
+   {
+    "t": "Low C1q",
+    "ok": false,
+    "why": "C1q is typically low in acquired, not hereditary, C1 inhibitor deficiency."
+   }
+  ],
+  "flip": "Hereditary angioedema: autosomal dominant C1 inhibitor deficiency, bradykinin-mediated, low C4 is the best screening test.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Angioedema",
+  "stem": "A 64-year-old man develops tongue swelling without urticaria 2 years after starting ramipril for hypertension. Which mediator is principally responsible?",
+  "opts": [
+   {
+    "t": "Bradykinin",
+    "ok": true,
+    "why": "ACE (kininase II) normally degrades bradykinin; inhibition causes its accumulation."
+   },
+   {
+    "t": "Histamine",
+    "ok": false,
+    "why": "Histamine causes urticaria-associated angioedema, which responds to antihistamines."
+   },
+   {
+    "t": "Leukotriene C4",
+    "ok": false,
+    "why": "Linked to NSAID-exacerbated respiratory disease, not ACE inhibitor angioedema."
+   },
+   {
+    "t": "Angiotensin II",
+    "ok": false,
+    "why": "Its levels fall with ACE inhibition."
+   },
+   {
+    "t": "Prostaglandin D2",
+    "ok": false,
+    "why": "A mast-cell product, not the driver here."
+   }
+  ],
+  "flip": "ACE inhibitor angioedema is bradykinin-mediated and can occur years after starting; stop the drug permanently.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Cell Cycle",
+  "stem": "A 58-year-old woman with oestrogen receptor-positive metastatic breast cancer starts palbociclib with letrozole. At which point of the cell cycle does palbociclib act?",
+  "opts": [
+   {
+    "t": "G1 to S transition, by inhibiting CDK4/6 phosphorylation of Rb",
+    "ok": true,
+    "why": "Hypophosphorylated Rb keeps E2F bound, arresting cells in G1."
+   },
+   {
+    "t": "S phase, by inhibiting DNA polymerase",
+    "ok": false,
+    "why": "Describes nucleoside analogues such as cytarabine."
+   },
+   {
+    "t": "G2 to M transition, by inhibiting CDK1-cyclin B",
+    "ok": false,
+    "why": "Palbociclib is selective for CDK4/6."
+   },
+   {
+    "t": "M phase, by stabilising microtubules",
+    "ok": false,
+    "why": "This is the action of taxanes."
+   },
+   {
+    "t": "M phase, by inhibiting tubulin polymerisation",
+    "ok": false,
+    "why": "This is the action of vinca alkaloids."
+   }
+  ],
+  "flip": "Cyclin D-CDK4/6 phosphorylates Rb to release E2F and drive G1 to S; palbociclib blocks this.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Alzheimer’s Disease",
+  "stem": "A 79-year-old man with moderate Alzheimer's disease stopped donepezil because of bradycardia and syncope. Which drug is most appropriate next, and what is its mechanism?",
+  "opts": [
+   {
+    "t": "Memantine, an NMDA receptor antagonist",
+    "ok": true,
+    "why": "NICE recommends memantine when acetylcholinesterase inhibitors are not tolerated or contraindicated."
+   },
+   {
+    "t": "Rivastigmine, a cholinesterase inhibitor",
+    "ok": false,
+    "why": "Shares the cholinergic bradycardic effect of donepezil."
+   },
+   {
+    "t": "Galantamine, a cholinesterase inhibitor",
+    "ok": false,
+    "why": "Same class effect on heart rate as donepezil."
+   },
+   {
+    "t": "Risperidone, a D2 antagonist",
+    "ok": false,
+    "why": "Only for severe distressing behavioural symptoms, not cognition; raises stroke risk."
+   },
+   {
+    "t": "Levodopa, a dopamine precursor",
+    "ok": false,
+    "why": "Used for Parkinson's disease, not Alzheimer's disease."
+   }
+  ],
+  "flip": "Memantine = NMDA antagonist; use if AChE inhibitors are not tolerated, or in severe AD.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "An infant has coarse facies, gingival hyperplasia and restricted joint movement. Plasma lysosomal enzyme activities are markedly raised but intracellular levels are low. Failure of which process explains this?",
+  "opts": [
+   {
+    "t": "Addition of mannose-6-phosphate to enzymes in the Golgi apparatus",
+    "ok": true,
+    "why": "I-cell disease: without the mannose-6-phosphate tag, enzymes are secreted rather than delivered to lysosomes."
+   },
+   {
+    "t": "Translation of enzymes on rough endoplasmic reticulum",
+    "ok": false,
+    "why": "Enzymes are made, as shown by high plasma levels."
+   },
+   {
+    "t": "Peroxisomal oxidation of very long chain fatty acids",
+    "ok": false,
+    "why": "Defective in Zellweger syndrome."
+   },
+   {
+    "t": "Ubiquitin tagging for proteasomal degradation",
+    "ok": false,
+    "why": "Not involved in lysosomal enzyme targeting."
+   },
+   {
+    "t": "Mitochondrial oxidative phosphorylation",
+    "ok": false,
+    "why": "Causes lactic acidosis and myopathy, not enzyme mis-sorting."
+   }
+  ],
+  "flip": "I-cell disease: Golgi fails to add mannose-6-phosphate, so lysosomal enzymes leak into plasma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Hypoglycaemia Unrelated to Diabetes",
+  "stem": "A 31-year-old nurse without diabetes has recurrent confusion. During a witnessed episode: glucose 1.9 mmol/L, insulin markedly raised, C-peptide undetectable, sulfonylurea screen negative. What is the most likely cause?",
+  "opts": [
+   {
+    "t": "Exogenous insulin administration",
+    "ok": true,
+    "why": "Injected insulin suppresses endogenous secretion, so C-peptide is low despite high insulin."
+   },
+   {
+    "t": "Insulinoma",
+    "ok": false,
+    "why": "Endogenous insulin excess raises both insulin and C-peptide."
+   },
+   {
+    "t": "Sulfonylurea ingestion",
+    "ok": false,
+    "why": "Raises insulin and C-peptide; screen is negative."
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false,
+    "why": "Hypoglycaemia here has appropriately low insulin."
+   },
+   {
+    "t": "Non-islet cell tumour hypoglycaemia",
+    "ok": false,
+    "why": "IGF-2 mediated; insulin and C-peptide are suppressed."
+   }
+  ],
+  "flip": "High insulin + low C-peptide = exogenous insulin; high both = insulinoma or sulfonylurea.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "Naloxone reverses opioid toxicity. In the presence of a fixed dose of naloxone, how is the log dose-response curve for morphine altered?",
+  "opts": [
+   {
+    "t": "Shifted to the right with an unchanged maximal response",
+    "ok": true,
+    "why": "Reversible competitive antagonism is surmountable by more agonist."
+   },
+   {
+    "t": "Shifted to the right with a reduced maximal response",
+    "ok": false,
+    "why": "Typical of irreversible or non-competitive antagonism."
+   },
+   {
+    "t": "Shifted to the left with an unchanged maximal response",
+    "ok": false,
+    "why": "Indicates increased potency, e.g. a positive allosteric modulator."
+   },
+   {
+    "t": "Unchanged position with a reduced maximal response",
+    "ok": false,
+    "why": "Typical of a non-competitive antagonist."
+   },
+   {
+    "t": "Unchanged position with an increased maximal response",
+    "ok": false,
+    "why": "Not produced by an antagonist."
+   }
+  ],
+  "flip": "Competitive antagonist: parallel rightward shift, same Emax (potency down, efficacy unchanged).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "Which hormone acts mainly by binding a receptor with intrinsic tyrosine kinase activity?",
+  "opts": [
+   {
+    "t": "Insulin",
+    "ok": true,
+    "why": "Insulin, a peptide, binds a receptor tyrosine kinase that autophosphorylates and signals via IRS/PI3K."
+   },
+   {
+    "t": "Glucagon",
+    "ok": false,
+    "why": "Acts via a G protein-coupled receptor raising cAMP."
+   },
+   {
+    "t": "Cortisol",
+    "ok": false,
+    "why": "Binds an intracellular nuclear receptor."
+   },
+   {
+    "t": "Thyroxine",
+    "ok": false,
+    "why": "Acts on nuclear thyroid hormone receptors."
+   },
+   {
+    "t": "Growth hormone",
+    "ok": false,
+    "why": "Its receptor lacks intrinsic kinase activity and uses associated JAK2."
+   }
+  ],
+  "flip": "Insulin, IGF-1 and growth factors (EGF, PDGF) use receptor tyrosine kinases; GH and cytokines use JAK-STAT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Cell Cycle",
+  "stem": "A 28-year-old woman has breast cancer; her brother had an osteosarcoma and her mother an adrenocortical carcinoma. A germline mutation in which gene is most likely?",
+  "opts": [
+   {
+    "t": "TP53",
+    "ok": true,
+    "why": "Li-Fraumeni syndrome: loss of the p53 tumour suppressor that halts the cell cycle at G1/S after DNA damage."
+   },
+   {
+    "t": "RB1",
+    "ok": false,
+    "why": "Causes retinoblastoma and osteosarcoma, not adrenocortical carcinoma or early breast cancer clusters."
+   },
+   {
+    "t": "APC",
+    "ok": false,
+    "why": "Causes familial adenomatous polyposis."
+   },
+   {
+    "t": "MLH1",
+    "ok": false,
+    "why": "Mismatch repair gene in Lynch syndrome (colorectal, endometrial)."
+   },
+   {
+    "t": "RET",
+    "ok": false,
+    "why": "Proto-oncogene in MEN2."
+   }
+  ],
+  "flip": "Li-Fraumeni = germline TP53: sarcoma, breast, brain, adrenocortical cancer, leukaemia at young age.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "In double-stranded DNA, which feature explains why regions rich in guanine and cytosine have a higher melting temperature?",
+  "opts": [
+   {
+    "t": "G-C pairs form three hydrogen bonds, whereas A-T pairs form two",
+    "ok": true,
+    "why": "More hydrogen bonds (and stronger stacking) need more energy to separate strands."
+   },
+   {
+    "t": "Guanine and cytosine are both purines",
+    "ok": false,
+    "why": "Guanine is a purine; cytosine is a pyrimidine."
+   },
+   {
+    "t": "G-C pairs are joined by covalent phosphodiester bonds",
+    "ok": false,
+    "why": "Phosphodiester bonds link nucleotides within a strand, not across strands."
+   },
+   {
+    "t": "Cytosine contains a methyl group absent from thymine",
+    "ok": false,
+    "why": "Thymine, not cytosine, carries the methyl group."
+   },
+   {
+    "t": "G-C rich regions are always wound as Z-DNA",
+    "ok": false,
+    "why": "Z-DNA is uncommon and not the reason for higher melting temperature."
+   }
+  ],
+  "flip": "G-C = 3 hydrogen bonds, A-T = 2; GC-rich DNA melts at higher temperature.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Alzheimer’s Disease",
+  "stem": "A 79-year-old woman dies with Alzheimer's disease. Neurofibrillary tangles are seen on brain histology. What are they principally composed of?",
+  "opts": [
+   {
+    "t": "Hyperphosphorylated tau",
+    "ok": true,
+    "why": "Tau detaches from microtubules and aggregates into intracellular tangles."
+   },
+   {
+    "t": "Beta-amyloid",
+    "ok": false,
+    "why": "Forms extracellular neuritic plaques."
+   },
+   {
+    "t": "Alpha-synuclein",
+    "ok": false,
+    "why": "Forms Lewy bodies."
+   },
+   {
+    "t": "TDP-43",
+    "ok": false,
+    "why": "Seen in frontotemporal dementia and motor neurone disease."
+   },
+   {
+    "t": "Prion protein",
+    "ok": false,
+    "why": "Seen in Creutzfeldt-Jakob disease."
+   }
+  ],
+  "flip": "Alzheimer's: extracellular beta-amyloid plaques + intracellular tau tangles.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Alzheimer’s Disease",
+  "stem": "A 46-year-old man has progressive memory loss. His father and paternal grandmother developed dementia in their 40s. Which gene is most commonly mutated in this pattern of disease?",
+  "opts": [
+   {
+    "t": "Presenilin 1 (PSEN1)",
+    "ok": true,
+    "why": "Most common cause of autosomal dominant early-onset Alzheimer's disease."
+   },
+   {
+    "t": "Apolipoprotein E4 (APOE)",
+    "ok": false,
+    "why": "A susceptibility allele for late-onset disease, not a dominant cause."
+   },
+   {
+    "t": "Huntingtin (HTT)",
+    "ok": false,
+    "why": "Causes Huntington's disease with chorea."
+   },
+   {
+    "t": "MAPT",
+    "ok": false,
+    "why": "Associated with familial frontotemporal dementia."
+   },
+   {
+    "t": "NOTCH3",
+    "ok": false,
+    "why": "Causes CADASIL."
+   }
+  ],
+  "flip": "Early-onset familial AD: PSEN1 (most common), APP, PSEN2; APOE4 raises late-onset risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "Phenylephrine causes vasoconstriction by stimulating alpha-1 adrenoceptors. Which intracellular pathway mediates this?",
+  "opts": [
+   {
+    "t": "Gq activation of phospholipase C, generating IP3 and DAG",
+    "ok": true,
+    "why": "IP3 releases calcium from sarcoplasmic reticulum, contracting vascular smooth muscle."
+   },
+   {
+    "t": "Gs activation of adenylyl cyclase, raising cAMP",
+    "ok": false,
+    "why": "Used by beta-adrenoceptors."
+   },
+   {
+    "t": "Gi inhibition of adenylyl cyclase",
+    "ok": false,
+    "why": "Used by alpha-2 adrenoceptors."
+   },
+   {
+    "t": "Activation of soluble guanylyl cyclase",
+    "ok": false,
+    "why": "Nitric oxide pathway causing vasodilation."
+   },
+   {
+    "t": "Opening of a ligand-gated sodium channel",
+    "ok": false,
+    "why": "Describes nicotinic acetylcholine receptors."
+   }
+  ],
+  "flip": "Alpha-1 = Gq (PLC, IP3, Ca2+); alpha-2 = Gi; beta = Gs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Hypoglycaemia Unrelated to Diabetes",
+  "stem": "A 45-year-old man without diabetes has fasting episodes of sweating and confusion relieved by eating. An insulinoma is suspected. Which is the most appropriate diagnostic test?",
+  "opts": [
+   {
+    "t": "Supervised 72-hour fast with insulin and C-peptide at hypoglycaemia",
+    "ok": true,
+    "why": "Gold standard for showing inappropriate endogenous insulin secretion."
+   },
+   {
+    "t": "Oral glucose tolerance test",
+    "ok": false,
+    "why": "Assesses diabetes, not fasting hypoglycaemia."
+   },
+   {
+    "t": "HbA1c",
+    "ok": false,
+    "why": "Insensitive and non-specific for insulinoma."
+   },
+   {
+    "t": "Random serum insulin",
+    "ok": false,
+    "why": "Uninterpretable without simultaneous hypoglycaemia."
+   },
+   {
+    "t": "Short Synacthen test",
+    "ok": false,
+    "why": "Tests adrenal insufficiency."
+   }
+  ],
+  "flip": "Insulinoma: prove Whipple's triad on a 72-hour fast, with raised insulin and C-peptide, then localise.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Angioedema",
+  "stem": "A 25-year-old man with known hereditary angioedema presents with an acute laryngeal attack. Which treatment works by blocking the receptor for the mediator responsible?",
+  "opts": [
+   {
+    "t": "Icatibant",
+    "ok": true,
+    "why": "Bradykinin B2 receptor antagonist licensed for acute HAE attacks."
+   },
+   {
+    "t": "Intramuscular adrenaline",
+    "ok": false,
+    "why": "Largely ineffective in bradykinin-mediated swelling."
+   },
+   {
+    "t": "Intravenous chlorphenamine",
+    "ok": false,
+    "why": "Histamine is not the mediator."
+   },
+   {
+    "t": "Intravenous hydrocortisone",
+    "ok": false,
+    "why": "Steroids do not abort HAE attacks."
+   },
+   {
+    "t": "Danazol",
+    "ok": false,
+    "why": "Used historically for long-term prophylaxis, not acute attacks."
+   }
+  ],
+  "flip": "Acute HAE: C1 inhibitor concentrate or icatibant; adrenaline, antihistamines and steroids do not work.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Human Cells: Structure and Function",
+  "stem": "Digoxin increases myocardial contractility by inhibiting which membrane transporter?",
+  "opts": [
+   {
+    "t": "Na+/K+ ATPase",
+    "ok": true,
+    "why": "Raised intracellular sodium reduces Na+/Ca2+ exchange, increasing intracellular calcium."
+   },
+   {
+    "t": "Na+/K+/2Cl- cotransporter",
+    "ok": false,
+    "why": "Target of loop diuretics."
+   },
+   {
+    "t": "Na+/Cl- cotransporter",
+    "ok": false,
+    "why": "Target of thiazides."
+   },
+   {
+    "t": "H+/K+ ATPase",
+    "ok": false,
+    "why": "Target of proton pump inhibitors."
+   },
+   {
+    "t": "L-type calcium channel",
+    "ok": false,
+    "why": "Target of calcium channel blockers."
+   }
+  ],
+  "flip": "Digoxin blocks Na+/K+ ATPase (3 Na+ out, 2 K+ in); hypokalaemia enhances toxicity.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "DNA Structure and Function",
+  "stem": "A 41-year-old man has colorectal cancer; his mother had endometrial cancer at 48. Tumour testing shows microsatellite instability. Which DNA repair process is defective?",
+  "opts": [
+   {
+    "t": "Mismatch repair",
+    "ok": true,
+    "why": "Lynch syndrome (MLH1, MSH2, MSH6, PMS2) causes microsatellite instability."
+   },
+   {
+    "t": "Nucleotide excision repair",
+    "ok": false,
+    "why": "Defective in xeroderma pigmentosum."
+   },
+   {
+    "t": "Homologous recombination",
+    "ok": false,
+    "why": "Defective with BRCA1/2 mutations."
+   },
+   {
+    "t": "Base excision repair",
+    "ok": false,
+    "why": "MUTYH-associated polyposis, not microsatellite instability."
+   },
+   {
+    "t": "Telomere maintenance",
+    "ok": false,
+    "why": "Not the cause of microsatellite instability."
+   }
+  ],
+  "flip": "Microsatellite instability = mismatch repair failure = Lynch syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cell-molecular-and-membrane-biology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cell-molecular-and-membrane-biology",
+  "topic": "Drug Receptors and Drug Action at Receptor and Intracellular Level",
+  "stem": "A man on high-dose methadone is given buprenorphine and develops opioid withdrawal. Which property of buprenorphine best explains this?",
+  "opts": [
+   {
+    "t": "Partial agonist with high affinity at the mu-opioid receptor",
+    "ok": true,
+    "why": "It displaces the full agonist but produces a smaller maximal effect."
+   },
+   {
+    "t": "Full agonist with low affinity",
+    "ok": false,
+    "why": "Would not displace methadone or cause withdrawal."
+   },
+   {
+    "t": "Competitive antagonist with no intrinsic activity",
+    "ok": false,
+    "why": "Describes naloxone."
+   },
+   {
+    "t": "Inverse agonist at kappa receptors",
+    "ok": false,
+    "why": "Not the mechanism of precipitated withdrawal."
+   },
+   {
+    "t": "Inhibitor of methadone metabolism",
+    "ok": false,
+    "why": "Would increase, not reduce, opioid effect."
+   }
+  ],
+  "flip": "Partial agonist: high affinity, low intrinsic efficacy; can act as antagonist against a full agonist.",
+  "check": false
+ }
 ]

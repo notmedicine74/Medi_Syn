@@ -722,7 +722,7 @@
     "why": "First line for autoimmune hepatitis, which has a hepatitic picture and anti-smooth muscle antibodies."
    },
    {
-    "t": "Elafibranor alone as first line",
+    "t": "Elafibranor",
     "ok": false,
     "why": "A PPAR agonist used second line, added (or used alone if UDCA is not tolerated) when response to ursodeoxycholic acid is inadequate."
    },
@@ -738,7 +738,7 @@
    }
   ],
   "flip": "PBC: middle-aged woman, itch + fatigue, cholestatic LFTs, AMA-M2 positive; ursodeoxycholic acid first line, second-line add-on (e.g. elafibranor/seladelpar) if inadequate response; cholestyramine for itch.",
-  "check": true
+  "check": false
  },
  {
   "id": "mrcp1g-clinical-biochemistry-and-metabolism-20",

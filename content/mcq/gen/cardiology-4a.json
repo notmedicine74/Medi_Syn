@@ -1,22 +1,782 @@
 [
-{"id":"mrcp1g-cardiology-4a-01","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"An acute STEMI","stem":"A 64-year-old man presents with 1 hour of central chest pain and vomiting. BP 88/56 mmHg, HR 42/min. ECG shows ST elevation in leads II, III and aVF with ST depression in I and aVL; ST elevation in III exceeds that in II. Which coronary artery is most likely occluded?","opts":[{"t":"Right coronary artery","ok":true,"why":"Inferior STEMI with STE III > II, bradycardia and hypotension points to RCA (supplies SA/AV node in most)."},{"t":"Left anterior descending artery","ok":false,"why":"LAD occlusion gives anterior (V1-V4) ST elevation."},{"t":"Left circumflex artery","ok":false,"why":"Circumflex gives lateral/posterior changes; STE II >= III and STE in I/aVL favours circumflex."},{"t":"Left main stem","ok":false,"why":"Left main typically gives widespread ST depression with STE in aVR."},{"t":"First diagonal branch","ok":false,"why":"Diagonal occlusion gives high lateral changes (I, aVL)."}],"flip":"Inferior STEMI with STE III > II and reciprocal change in I/aVL = RCA; check V4R for RV infarction.","check":false},
-{"id":"mrcp1g-cardiology-4a-02","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Cardiac Tamponade","stem":"A 58-year-old woman with metastatic breast cancer becomes breathless. BP 84/60 mmHg, HR 118/min, JVP raised to the earlobe. ECG shows sinus tachycardia with small QRS complexes whose amplitude alternates from beat to beat. Which investigation finding would best confirm the diagnosis?","opts":[{"t":"Echo showing pericardial effusion with right ventricular diastolic collapse","ok":true,"why":"Electrical alternans + low voltage + shock + raised JVP = tamponade; echo confirms effusion with RV/RA diastolic collapse."},{"t":"CT pulmonary angiogram showing a saddle embolus","ok":false,"why":"PE does not cause electrical alternans."},{"t":"Chest X-ray showing upper lobe venous diversion","ok":false,"why":"This is a sign of left heart failure."},{"t":"Raised troponin with regional wall motion abnormality","ok":false,"why":"Suggests MI, not tamponade."},{"t":"Echo showing a thickened, calcified pericardium without effusion","ok":false,"why":"Suggests constrictive pericarditis."}],"flip":"Electrical alternans + small complexes + Beck's triad = tamponade; echo shows RV diastolic collapse.","check":false},
-{"id":"mrcp1g-cardiology-4a-03","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Digoxin Overdose","stem":"An 82-year-old woman taking digoxin and furosemide for AF and heart failure presents with nausea and yellow-tinged vision. Bloods: K+ 2.9 mmol/L, creatinine 168 micromol/L. ECG shows downsloping 'reverse tick' ST depression in V5-V6 and frequent ventricular ectopics, ventricular rate 48/min. Which factor has most likely precipitated her toxicity?","opts":[{"t":"Hypokalaemia","ok":true,"why":"Low K+ increases digoxin binding to Na+/K+-ATPase, potentiating toxicity; with renal impairment here too."},{"t":"Hyperkalaemia","ok":false,"why":"Her potassium is low; hyperkalaemia occurs in acute severe overdose."},{"t":"Hypermagnesaemia","ok":false,"why":"Hypomagnesaemia, not hyper, predisposes to toxicity."},{"t":"Hypocalcaemia","ok":false,"why":"Hypercalcaemia predisposes to digoxin toxicity."},{"t":"Hypernatraemia","ok":false,"why":"Sodium is not a recognised key precipitant."}],"flip":"Digoxin toxicity precipitants: hypokalaemia, hypomagnesaemia, hypercalcaemia, renal impairment, amiodarone/verapamil.","check":false},
-{"id":"mrcp1g-cardiology-4a-04","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Aortic Dissection","stem":"A 52-year-old hypertensive man has sudden tearing chest pain radiating to the back. BP right arm 182/100 mmHg, left arm 138/84 mmHg. CT aortogram shows an intimal flap confined to the descending thoracic aorta, distal to the left subclavian artery, with no end-organ malperfusion. What is the most appropriate initial management?","opts":[{"t":"IV labetalol to target systolic BP 100-120 mmHg and HR <60/min","ok":true,"why":"Uncomplicated Stanford B dissection is managed medically with IV beta-blockade first."},{"t":"Emergency open surgical repair","ok":false,"why":"Surgery is for type A dissection."},{"t":"Thrombolysis with alteplase","ok":false,"why":"Contraindicated in dissection."},{"t":"IV sodium nitroprusside alone","ok":false,"why":"Vasodilators alone cause reflex tachycardia; beta-blocker must be given first."},{"t":"Immediate primary PCI","ok":false,"why":"There is no coronary occlusion."}],"flip":"Stanford A (ascending) = surgery; uncomplicated Stanford B = IV beta-blocker BP/HR control.","check":false},
-{"id":"mrcp1g-cardiology-4a-05","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Atrial Flutter","stem":"A 70-year-old man has palpitations. ECG shows a regular narrow-complex tachycardia at 150/min with a sawtooth baseline best seen in II, III and aVF, and negative flutter waves in the inferior leads. What is the most likely mechanism?","opts":[{"t":"Counterclockwise macro-re-entry around the tricuspid annulus via the cavotricuspid isthmus with 2:1 block","ok":true,"why":"Typical flutter: atrial rate ~300/min, 2:1 AV block gives 150/min; negative inferior F waves."},{"t":"Re-entry using an accessory pathway","ok":false,"why":"That is AVRT."},{"t":"Multiple wavelets arising from the pulmonary veins","ok":false,"why":"That describes AF, which is irregular without F waves."},{"t":"Re-entry within the AV node","ok":false,"why":"AVNRT lacks a sawtooth baseline."},{"t":"Enhanced automaticity of a single atrial focus at 150/min","ok":false,"why":"Focal atrial tachycardia has discrete P waves with isoelectric baseline."}],"flip":"Regular tachycardia at 150/min: think flutter with 2:1 block; cure with cavotricuspid isthmus ablation.","check":false},
-{"id":"mrcp1g-cardiology-4a-06","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Aortic Stenosis","stem":"A 76-year-old man has exertional syncope. Echo shows a calcified trileaflet aortic valve, peak velocity 4.6 m/s, mean gradient 48 mmHg, valve area 0.7 cm2 and LVEF 60%. Which finding most strongly indicates the need for valve intervention?","opts":[{"t":"Symptoms (exertional syncope) with severe aortic stenosis","ok":true,"why":"Mean gradient >40 mmHg, Vmax >4 m/s, AVA <1 cm2 = severe; symptomatic severe AS warrants AVR/TAVI."},{"t":"Preserved LVEF of 60%","ok":false,"why":"Intervention in asymptomatic patients is driven by LVEF <50%, not preserved function."},{"t":"Trileaflet valve morphology","ok":false,"why":"Morphology does not determine timing."},{"t":"Patient age over 75","ok":false,"why":"Age influences TAVI vs SAVR choice, not indication."},{"t":"Presence of valve calcification alone","ok":false,"why":"Calcification alone is not an indication."}],"flip":"Severe AS: Vmax >4 m/s, mean gradient >40 mmHg, AVA <1 cm2; symptoms = intervene.","check":false},
-{"id":"mrcp1g-cardiology-4a-07","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Atrial Fibrillation","stem":"A 73-year-old woman with newly detected AF has hypertension and type 2 diabetes; no previous stroke, heart failure or vascular disease. eGFR 62 mL/min/1.73m2. What is her CHA2DS2-VASc score and the most appropriate action?","opts":[{"t":"Score 4; offer a DOAC","ok":true,"why":"Age 65-74 (1) + female (1) + hypertension (1) + diabetes (1) = 4; anticoagulate, DOAC first line."},{"t":"Score 3; offer aspirin","ok":false,"why":"Score miscounted; aspirin is not recommended for stroke prevention in AF."},{"t":"Score 2; no anticoagulation needed","ok":false,"why":"Score miscounted; 2 or more warrants anticoagulation."},{"t":"Score 5; offer warfarin only","ok":false,"why":"Score miscounted; DOACs are preferred."},{"t":"Score 4; offer dual antiplatelet therapy","ok":false,"why":"Antiplatelets are not a substitute for anticoagulation in AF."}],"flip":"CHA2DS2-VASc: CHF, HTN, Age >=75 (2), DM, Stroke/TIA (2), Vascular, Age 65-74, Sex female.","check":false},
-{"id":"mrcp1g-cardiology-4a-08","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Coarctation of the Aorta","stem":"A 19-year-old man has BP 168/92 mmHg in the right arm and weak, delayed femoral pulses. Chest X-ray shows inferior notching of the 4th-8th ribs bilaterally and a '3' sign at the aortic knuckle. What is the most likely diagnosis?","opts":[{"t":"Coarctation of the aorta","ok":true,"why":"Rib notching (intercostal collaterals) + '3' sign + radiofemoral delay = coarctation."},{"t":"Patent ductus arteriosus","ok":false,"why":"PDA gives a continuous murmur, no rib notching."},{"t":"Takayasu arteritis","ok":false,"why":"Possible but rib notching with '3' sign in a young man is classic coarctation."},{"t":"Primary hyperaldosteronism","ok":false,"why":"Does not cause radiofemoral delay or rib notching."},{"t":"Aortic dissection","ok":false,"why":"Acute presentation with pain; no rib notching."}],"flip":"Rib notching + '3' sign + radiofemoral delay = coarctation; associated with bicuspid AV and Turner's.","check":false},
-{"id":"mrcp1g-cardiology-4a-09","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Cardiomyopathy","stem":"A 22-year-old footballer collapses during training. ECG shows LVH voltage with deep T-wave inversion in V4-V6. Echo shows asymmetric septal hypertrophy (septum 24 mm), systolic anterior motion of the mitral valve and LVOT gradient 70 mmHg. Which drug should be avoided?","opts":[{"t":"Glyceryl trinitrate","ok":true,"why":"Nitrates reduce preload and worsen LVOT obstruction in HOCM."},{"t":"Bisoprolol","ok":false,"why":"Beta-blockers are first-line for symptomatic HOCM."},{"t":"Verapamil","ok":false,"why":"Used if beta-blockers not tolerated."},{"t":"Disopyramide","ok":false,"why":"Negative inotrope used to reduce LVOT gradient."},{"t":"Mavacamten","ok":false,"why":"Cardiac myosin inhibitor used for obstructive HCM."}],"flip":"HOCM: avoid nitrates, vasodilators and inotropes; ICD if high SCD risk.","check":false},
-{"id":"mrcp1g-cardiology-4a-10","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Atrial Septal Defect","stem":"A 34-year-old woman has a fixed split second heart sound and an ejection systolic murmur in the pulmonary area. ECG shows right axis deviation and incomplete right bundle branch block. Which type of defect is most likely?","opts":[{"t":"Ostium secundum atrial septal defect","ok":true,"why":"Secundum ASD: fixed split S2, RBBB with right axis deviation; commonest ASD."},{"t":"Ostium primum atrial septal defect","ok":false,"why":"Primum ASD gives RBBB with LEFT axis deviation."},{"t":"Perimembranous ventricular septal defect","ok":false,"why":"VSD causes pansystolic murmur at left sternal edge."},{"t":"Patent ductus arteriosus","ok":false,"why":"PDA gives continuous machinery murmur."},{"t":"Pulmonary stenosis","ok":false,"why":"Gives widely split, not fixed, S2."}],"flip":"ASD: secundum = RBBB + RAD; primum = RBBB + LAD (and first-degree block).","check":false},
-{"id":"mrcp1g-cardiology-4a-11","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Bradyarrhythmia","stem":"A 79-year-old man has dizzy spells. ECG shows regular P waves at 80/min and regular broad QRS complexes at 36/min with no relationship between them. BP 100/60 mmHg. What is the most appropriate definitive management?","opts":[{"t":"Permanent dual-chamber pacemaker","ok":true,"why":"Complete (third-degree) heart block with AV dissociation and broad escape: permanent pacing indicated."},{"t":"Oral theophylline","ok":false,"why":"Not definitive therapy for complete heart block."},{"t":"Observation with repeat ECG in 3 months","ok":false,"why":"Symptomatic CHB risks asystole."},{"t":"Oral bisoprolol","ok":false,"why":"Would worsen bradycardia."},{"t":"Catheter ablation of the AV node","ok":false,"why":"Ablation creates heart block; it does not treat it."}],"flip":"Complete heart block: P waves and QRS unrelated; broad escape = infranodal, needs permanent pacing.","check":false},
-{"id":"mrcp1g-cardiology-4a-12","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Cardiac Failure","stem":"A 71-year-old woman has progressive breathlessness. NT-proBNP 2400 ng/L. Chest X-ray shows cardiomegaly, upper lobe venous diversion, Kerley B lines and bilateral small pleural effusions. Echo LVEF 30%. She takes ramipril and bisoprolol at target doses. Which additional drug is most appropriate next?","opts":[{"t":"Spironolactone","ok":true,"why":"HFrEF symptomatic despite ACEi + beta-blocker: add mineralocorticoid receptor antagonist (SGLT2i also recommended)."},{"t":"Verapamil","ok":false,"why":"Negative inotrope; contraindicated in HFrEF."},{"t":"Amlodipine","ok":false,"why":"No prognostic benefit in HFrEF."},{"t":"Pioglitazone","ok":false,"why":"Causes fluid retention; avoid in heart failure."},{"t":"Flecainide","ok":false,"why":"Contraindicated in structural heart disease."}],"flip":"HFrEF CXR: ABCDE (alveolar oedema, Kerley B, cardiomegaly, diversion, effusions); add MRA/SGLT2i after ACEi + BB.","check":false},
-{"id":"mrcp1g-cardiology-4a-13","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Aortic Regurgitation","stem":"A 45-year-old man has a collapsing pulse and an early diastolic murmur at the left sternal edge, louder sitting forward in expiration. Echo shows severe aortic regurgitation with LV end-systolic diameter 52 mm and LVEF 48%. He is asymptomatic. What is the most appropriate management?","opts":[{"t":"Refer for aortic valve replacement","ok":true,"why":"Severe AR with LVEF <=50% or LVESD >50 mm warrants surgery even without symptoms."},{"t":"Annual echo surveillance only","ok":false,"why":"Thresholds for intervention are already met."},{"t":"Start bisoprolol","ok":false,"why":"Bradycardia prolongs diastole and worsens regurgitant volume."},{"t":"Percutaneous balloon valvuloplasty","ok":false,"why":"Used for mitral/pulmonary stenosis, not AR."},{"t":"Prophylactic antibiotics only","ok":false,"why":"Does not address LV dysfunction."}],"flip":"Severe AR: operate if symptomatic, LVEF <=50% or LVESD >50 mm.","check":false},
-{"id":"mrcp1g-cardiology-4a-14","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Cardiac enzymes","stem":"A 61-year-old man presents 2 hours after onset of chest pain. ECG shows 1 mm ST depression in V4-V6. High-sensitivity troponin T at 0 h is 18 ng/L and at 3 h is 96 ng/L (99th centile 14 ng/L). What is the diagnosis?","opts":[{"t":"NSTEMI","ok":true,"why":"Rise in troponin above 99th centile with ischaemic symptoms/ECG change and no ST elevation = NSTEMI."},{"t":"Unstable angina","ok":false,"why":"Unstable angina has no significant troponin rise."},{"t":"STEMI","ok":false,"why":"No ST elevation."},{"t":"Stable angina","ok":false,"why":"Pain at rest with troponin rise is ACS."},{"t":"Chronic myocardial injury","ok":false,"why":"Chronic injury shows stable, not dynamic, troponin."}],"flip":"Dynamic troponin rise + ischaemia without STE = NSTEMI; unstable angina has normal troponin.","check":false},
-{"id":"mrcp1g-cardiology-4a-15","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Heart block and pacing after MI","stem":"A 66-year-old man is 2 days post anterior STEMI. ECG shows a PR interval of 200 ms with intermittent non-conducted P waves without preceding PR prolongation, and new RBBB with left anterior fascicular block. Which rhythm is present?","opts":[{"t":"Mobitz type II second-degree AV block","ok":true,"why":"Dropped beats with constant PR + bifascicular block after anterior MI = Mobitz II; high risk of CHB, pacing indicated."},{"t":"Mobitz type I (Wenckebach) block","ok":false,"why":"Wenckebach shows progressive PR lengthening before the dropped beat."},{"t":"First-degree AV block","ok":false,"why":"First-degree has no dropped beats; PR >200 ms."},{"t":"Complete heart block","ok":false,"why":"Some P waves conduct with constant PR."},{"t":"Sinus arrest","ok":false,"why":"P waves are present but not conducted."}],"flip":"Anterior MI heart block is infranodal (Mobitz II/CHB) and needs pacing; inferior MI block is usually nodal and transient.","check":false},
-{"id":"mrcp1g-cardiology-4a-16","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Cardiovascular Physiology","stem":"A 16-year-old girl has syncope while swimming. Her ECG shows a broad-based T wave with QTc above 480 ms. Which ion channel is most likely affected?","opts":[{"t":"KCNQ1 (slow delayed rectifier potassium current, IKs)","ok":true,"why":"LQT1: broad-based T wave, long QTc, events triggered by exercise/swimming; KCNQ1 loss of function."},{"t":"KCNH2 (rapid delayed rectifier potassium current, IKr)","ok":false,"why":"LQT2: notched low-amplitude T waves, triggered by auditory stimuli/startle."},{"t":"SCN5A gain of function (late sodium current)","ok":false,"why":"LQT3: long isoelectric ST with late T wave, events at rest/sleep."},{"t":"L-type calcium channel loss of function","ok":false,"why":"Not a cause of LQT1."},{"t":"Ryanodine receptor RyR2","ok":false,"why":"Causes CPVT, with a normal resting QT."}],"flip":"LQT1 = KCNQ1, broad T wave, swimming/exercise trigger; LQT2 = KCNH2, notched T, auditory trigger; LQT3 = SCN5A, events in sleep.","check":false},
-{"id":"mrcp1g-cardiology-4a-17","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Other conditions that cause troponin leak","stem":"A 48-year-old woman develops chest pain the day after her husband's funeral. ECG shows ST elevation in V2-V5. Troponin is mildly raised. Coronary angiography shows unobstructed coronary arteries; left ventriculography shows apical ballooning with basal hypercontractility. What is the most likely diagnosis?","opts":[{"t":"Takotsubo cardiomyopathy","ok":true,"why":"Stress-triggered apical ballooning with normal coronaries; usually recovers over weeks."},{"t":"Anterior STEMI due to LAD occlusion","ok":false,"why":"Coronaries are unobstructed."},{"t":"Acute pericarditis","ok":false,"why":"Gives saddle-shaped widespread STE and PR depression, no apical ballooning."},{"t":"Hypertrophic cardiomyopathy","ok":false,"why":"Shows septal hypertrophy, not apical ballooning."},{"t":"Aortic dissection","ok":false,"why":"Not consistent with ventriculography findings."}],"flip":"Takotsubo: emotional stressor, postmenopausal women, apical ballooning, normal coronaries.","check":false},
-{"id":"mrcp1g-cardiology-4a-18","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Atrial Myxoma","stem":"A 42-year-old woman has dyspnoea, weight loss and fever. Raised ESR. Auscultation reveals a early diastolic 'tumour plop'. Echo shows a pedunculated mass attached to the interatrial septum at the fossa ovalis, prolapsing through the mitral valve in diastole. What is the most appropriate management?","opts":[{"t":"Surgical excision","ok":true,"why":"Left atrial myxoma: excise promptly due to embolism/obstruction risk."},{"t":"Long-term warfarin only","ok":false,"why":"Does not remove the tumour."},{"t":"Percutaneous mitral balloon valvotomy","ok":false,"why":"This is not rheumatic mitral stenosis."},{"t":"IV antibiotics for 6 weeks","ok":false,"why":"Mass on septum, not valve vegetation; no endocarditis criteria."},{"t":"Chemotherapy","ok":false,"why":"Myxoma is benign."}],"flip":"Atrial myxoma: LA septal pedunculated mass, tumour plop, constitutional symptoms; treat by excision.","check":false},
-{"id":"mrcp1g-cardiology-4a-19","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Atrial Fibrillation","stem":"A 28-year-old man has palpitations. ECG shows an irregularly irregular broad-complex tachycardia at 220/min with varying QRS morphology and delta waves on a sinus ECG. BP 118/72 mmHg. Which drug is most appropriate?","opts":[{"t":"Flecainide (or DC cardioversion if unstable)","ok":true,"why":"Pre-excited AF (WPW): use class Ic or procainamide; cardiovert if unstable."},{"t":"Adenosine","ok":false,"why":"AV nodal blockade can accelerate conduction via accessory pathway, causing VF."},{"t":"Verapamil","ok":false,"why":"AV nodal blocker contraindicated in pre-excited AF."},{"t":"Digoxin","ok":false,"why":"Shortens accessory pathway refractoriness; contraindicated."},{"t":"Bisoprolol","ok":false,"why":"AV nodal blocker; avoid in pre-excited AF."}],"flip":"Pre-excited AF: avoid AV nodal blockers (ABCD: adenosine, beta-blocker, CCB, digoxin); give flecainide or cardiovert.","check":true},
-{"id":"mrcp1g-cardiology-4a-20","type":"SBA","exam":["MRCP1"],"subject":"cardiology","topic":"Cardiac Arrest","stem":"A 55-year-old man collapses in a renal ward. Monitor shows broad bizarre complexes merging into a sine-wave pattern at 90/min with no palpable pulse. Serum K+ (pre-arrest) 8.1 mmol/L. Alongside CPR, which treatment is most urgent?","opts":[{"t":"10 mL 10% calcium chloride IV","ok":true,"why":"Hyperkalaemic PEA arrest: IV calcium stabilises the myocardium (plus insulin-dextrose, consider dialysis)."},{"t":"IV amiodarone 300 mg","ok":false,"why":"For shock-refractory VF/pVT."},{"t":"IV magnesium sulfate","ok":false,"why":"For torsades de pointes/hypomagnesaemia."},{"t":"Oral calcium resonium","ok":false,"why":"Too slow for arrest."},{"t":"IV atropine","ok":false,"why":"No longer recommended in PEA/asystole."}],"flip":"Hyperkalaemic arrest: IV calcium first, then insulin-dextrose, bicarbonate, consider dialysis.","check":false}
+ {
+  "id": "mrcp1g-cardiology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "An acute STEMI",
+  "stem": "A 64-year-old man presents with 1 hour of central chest pain and vomiting. BP 88/56 mmHg, HR 42/min. ECG shows ST elevation in leads II, III and aVF with ST depression in I and aVL; ST elevation in III exceeds that in II. Which coronary artery is most likely occluded?",
+  "opts": [
+   {
+    "t": "Right coronary artery",
+    "ok": true,
+    "why": "Inferior STEMI with STE III > II, bradycardia and hypotension points to RCA (supplies SA/AV node in most)."
+   },
+   {
+    "t": "Left anterior descending artery",
+    "ok": false,
+    "why": "LAD occlusion gives anterior (V1-V4) ST elevation."
+   },
+   {
+    "t": "Left circumflex artery",
+    "ok": false,
+    "why": "Circumflex gives lateral/posterior changes; STE II >= III and STE in I/aVL favours circumflex."
+   },
+   {
+    "t": "Left main stem",
+    "ok": false,
+    "why": "Left main typically gives widespread ST depression with STE in aVR."
+   },
+   {
+    "t": "First diagonal branch",
+    "ok": false,
+    "why": "Diagonal occlusion gives high lateral changes (I, aVL)."
+   }
+  ],
+  "flip": "Inferior STEMI with STE III > II and reciprocal change in I/aVL = RCA; check V4R for RV infarction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac Tamponade",
+  "stem": "A 58-year-old woman with metastatic breast cancer becomes breathless. BP 84/60 mmHg, HR 118/min, JVP raised to the earlobe. ECG shows sinus tachycardia with small QRS complexes whose amplitude alternates from beat to beat. Which investigation finding would best confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Echo showing pericardial effusion with right ventricular diastolic collapse",
+    "ok": true,
+    "why": "Electrical alternans + low voltage + shock + raised JVP = tamponade; echo confirms effusion with RV/RA diastolic collapse."
+   },
+   {
+    "t": "CT pulmonary angiogram showing a saddle embolus",
+    "ok": false,
+    "why": "PE does not cause electrical alternans."
+   },
+   {
+    "t": "Chest X-ray showing upper lobe venous diversion",
+    "ok": false,
+    "why": "This is a sign of left heart failure."
+   },
+   {
+    "t": "Raised troponin with regional wall motion abnormality",
+    "ok": false,
+    "why": "Suggests MI, not tamponade."
+   },
+   {
+    "t": "Echo showing a thickened, calcified pericardium without effusion",
+    "ok": false,
+    "why": "Suggests constrictive pericarditis."
+   }
+  ],
+  "flip": "Electrical alternans + small complexes + Beck's triad = tamponade; echo shows RV diastolic collapse.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Digoxin Overdose",
+  "stem": "An 82-year-old woman taking digoxin and furosemide for AF and heart failure presents with nausea and yellow-tinged vision. Bloods: K+ 2.9 mmol/L, creatinine 168 micromol/L. ECG shows downsloping 'reverse tick' ST depression in V5-V6 and frequent ventricular ectopics, ventricular rate 48/min. Which factor has most likely precipitated her toxicity?",
+  "opts": [
+   {
+    "t": "Hypokalaemia",
+    "ok": true,
+    "why": "Low K+ increases digoxin binding to Na+/K+-ATPase, potentiating toxicity; with renal impairment here too."
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Her potassium is low; hyperkalaemia occurs in acute severe overdose."
+   },
+   {
+    "t": "Hypermagnesaemia",
+    "ok": false,
+    "why": "Hypomagnesaemia, not hyper, predisposes to toxicity."
+   },
+   {
+    "t": "Hypocalcaemia",
+    "ok": false,
+    "why": "Hypercalcaemia predisposes to digoxin toxicity."
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Sodium is not a recognised key precipitant."
+   }
+  ],
+  "flip": "Digoxin toxicity precipitants: hypokalaemia, hypomagnesaemia, hypercalcaemia, renal impairment, amiodarone/verapamil.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Aortic Dissection",
+  "stem": "A 52-year-old hypertensive man has sudden tearing chest pain radiating to the back. BP right arm 182/100 mmHg, left arm 138/84 mmHg. CT aortogram shows an intimal flap confined to the descending thoracic aorta, distal to the left subclavian artery, with no end-organ malperfusion. What is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "IV labetalol to target systolic BP 100-120 mmHg and HR <60/min",
+    "ok": true,
+    "why": "Uncomplicated Stanford B dissection is managed medically with IV beta-blockade first."
+   },
+   {
+    "t": "Emergency open surgical repair",
+    "ok": false,
+    "why": "Surgery is for type A dissection."
+   },
+   {
+    "t": "Thrombolysis with alteplase",
+    "ok": false,
+    "why": "Contraindicated in dissection."
+   },
+   {
+    "t": "IV sodium nitroprusside alone",
+    "ok": false,
+    "why": "Vasodilators alone cause reflex tachycardia; beta-blocker must be given first."
+   },
+   {
+    "t": "Immediate primary PCI",
+    "ok": false,
+    "why": "There is no coronary occlusion."
+   }
+  ],
+  "flip": "Stanford A (ascending) = surgery; uncomplicated Stanford B = IV beta-blocker BP/HR control.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Flutter",
+  "stem": "A 70-year-old man has palpitations. ECG shows a regular narrow-complex tachycardia at 150/min with a sawtooth baseline best seen in II, III and aVF, and negative flutter waves in the inferior leads. What is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "Counterclockwise macro-re-entry around the tricuspid annulus via the cavotricuspid isthmus with 2:1 block",
+    "ok": true,
+    "why": "Typical flutter: atrial rate ~300/min, 2:1 AV block gives 150/min; negative inferior F waves."
+   },
+   {
+    "t": "Re-entry using an accessory pathway",
+    "ok": false,
+    "why": "That is AVRT."
+   },
+   {
+    "t": "Multiple wavelets arising from the pulmonary veins",
+    "ok": false,
+    "why": "That describes AF, which is irregular without F waves."
+   },
+   {
+    "t": "Re-entry within the AV node",
+    "ok": false,
+    "why": "AVNRT lacks a sawtooth baseline."
+   },
+   {
+    "t": "Enhanced automaticity of a single atrial focus at 150/min",
+    "ok": false,
+    "why": "Focal atrial tachycardia has discrete P waves with isoelectric baseline."
+   }
+  ],
+  "flip": "Regular tachycardia at 150/min: think flutter with 2:1 block; cure with cavotricuspid isthmus ablation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Aortic Stenosis",
+  "stem": "A 76-year-old man has exertional syncope. Echo shows a calcified trileaflet aortic valve, peak velocity 4.6 m/s, mean gradient 48 mmHg, valve area 0.7 cm2 and LVEF 60%. Which finding most strongly indicates the need for valve intervention?",
+  "opts": [
+   {
+    "t": "Symptoms (exertional syncope) with severe aortic stenosis",
+    "ok": true,
+    "why": "Mean gradient >40 mmHg, Vmax >4 m/s, AVA <1 cm2 = severe; symptomatic severe AS warrants AVR/TAVI."
+   },
+   {
+    "t": "Preserved LVEF of 60%",
+    "ok": false,
+    "why": "Intervention in asymptomatic patients is driven by LVEF <50%, not preserved function."
+   },
+   {
+    "t": "Trileaflet valve morphology",
+    "ok": false,
+    "why": "Morphology does not determine timing."
+   },
+   {
+    "t": "Patient age over 75",
+    "ok": false,
+    "why": "Age influences TAVI vs SAVR choice, not indication."
+   },
+   {
+    "t": "Presence of valve calcification alone",
+    "ok": false,
+    "why": "Calcification alone is not an indication."
+   }
+  ],
+  "flip": "Severe AS: Vmax >4 m/s, mean gradient >40 mmHg, AVA <1 cm2; symptoms = intervene.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Fibrillation",
+  "stem": "A 73-year-old woman with newly detected AF has hypertension and type 2 diabetes; no previous stroke, heart failure or vascular disease. eGFR 62 mL/min/1.73m2. What is her CHA2DS2-VASc score and the most appropriate action?",
+  "opts": [
+   {
+    "t": "Score 4; offer a DOAC",
+    "ok": true,
+    "why": "Age 65-74 (1) + female (1) + hypertension (1) + diabetes (1) = 4; anticoagulate, DOAC first line."
+   },
+   {
+    "t": "Score 3; offer aspirin",
+    "ok": false,
+    "why": "Score miscounted; aspirin is not recommended for stroke prevention in AF."
+   },
+   {
+    "t": "Score 2; no anticoagulation needed",
+    "ok": false,
+    "why": "Score miscounted; 2 or more warrants anticoagulation."
+   },
+   {
+    "t": "Score 5; offer warfarin only",
+    "ok": false,
+    "why": "Score miscounted; DOACs are preferred."
+   },
+   {
+    "t": "Score 4; offer dual antiplatelet therapy",
+    "ok": false,
+    "why": "Antiplatelets are not a substitute for anticoagulation in AF."
+   }
+  ],
+  "flip": "CHA2DS2-VASc: CHF, HTN, Age >=75 (2), DM, Stroke/TIA (2), Vascular, Age 65-74, Sex female.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Coarctation of the Aorta",
+  "stem": "A 19-year-old man has BP 168/92 mmHg in the right arm and weak, delayed femoral pulses. Chest X-ray shows inferior notching of the 4th-8th ribs bilaterally and a '3' sign at the aortic knuckle. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Coarctation of the aorta",
+    "ok": true,
+    "why": "Rib notching (intercostal collaterals) + '3' sign + radiofemoral delay = coarctation."
+   },
+   {
+    "t": "Patent ductus arteriosus",
+    "ok": false,
+    "why": "PDA gives a continuous murmur, no rib notching."
+   },
+   {
+    "t": "Takayasu arteritis",
+    "ok": false,
+    "why": "Possible but rib notching with '3' sign in a young man is classic coarctation."
+   },
+   {
+    "t": "Primary hyperaldosteronism",
+    "ok": false,
+    "why": "Does not cause radiofemoral delay or rib notching."
+   },
+   {
+    "t": "Aortic dissection",
+    "ok": false,
+    "why": "Acute presentation with pain; no rib notching."
+   }
+  ],
+  "flip": "Rib notching + '3' sign + radiofemoral delay = coarctation; associated with bicuspid AV and Turner's.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiomyopathy",
+  "stem": "A 22-year-old footballer collapses during training. ECG shows LVH voltage with deep T-wave inversion in V4-V6. Echo shows asymmetric septal hypertrophy (septum 24 mm), systolic anterior motion of the mitral valve and LVOT gradient 70 mmHg. Which drug should be avoided?",
+  "opts": [
+   {
+    "t": "Glyceryl trinitrate",
+    "ok": true,
+    "why": "Nitrates reduce preload and worsen LVOT obstruction in HOCM."
+   },
+   {
+    "t": "Bisoprolol",
+    "ok": false,
+    "why": "Beta-blockers are first-line for symptomatic HOCM."
+   },
+   {
+    "t": "Verapamil",
+    "ok": false,
+    "why": "Used if beta-blockers not tolerated."
+   },
+   {
+    "t": "Disopyramide",
+    "ok": false,
+    "why": "Negative inotrope used to reduce LVOT gradient."
+   },
+   {
+    "t": "Mavacamten",
+    "ok": false,
+    "why": "Cardiac myosin inhibitor used for obstructive HCM."
+   }
+  ],
+  "flip": "HOCM: avoid nitrates, vasodilators and inotropes; ICD if high SCD risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Septal Defect",
+  "stem": "A 34-year-old woman has a fixed split second heart sound and an ejection systolic murmur in the pulmonary area. ECG shows right axis deviation and incomplete right bundle branch block. Which type of defect is most likely?",
+  "opts": [
+   {
+    "t": "Ostium secundum atrial septal defect",
+    "ok": true,
+    "why": "Secundum ASD: fixed split S2, RBBB with right axis deviation; commonest ASD."
+   },
+   {
+    "t": "Ostium primum atrial septal defect",
+    "ok": false,
+    "why": "Primum ASD gives RBBB with LEFT axis deviation."
+   },
+   {
+    "t": "Perimembranous ventricular septal defect",
+    "ok": false,
+    "why": "VSD causes pansystolic murmur at left sternal edge."
+   },
+   {
+    "t": "Patent ductus arteriosus",
+    "ok": false,
+    "why": "PDA gives continuous machinery murmur."
+   },
+   {
+    "t": "Pulmonary stenosis",
+    "ok": false,
+    "why": "Gives widely split, not fixed, S2."
+   }
+  ],
+  "flip": "ASD: secundum = RBBB + RAD; primum = RBBB + LAD (and first-degree block).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Bradyarrhythmia",
+  "stem": "A 79-year-old man has dizzy spells. ECG shows regular P waves at 80/min and regular broad QRS complexes at 36/min with no relationship between them. BP 100/60 mmHg. What is the most appropriate definitive management?",
+  "opts": [
+   {
+    "t": "Permanent dual-chamber pacemaker",
+    "ok": true,
+    "why": "Complete (third-degree) heart block with AV dissociation and broad escape: permanent pacing indicated."
+   },
+   {
+    "t": "Oral theophylline",
+    "ok": false,
+    "why": "Not definitive therapy for complete heart block."
+   },
+   {
+    "t": "Observation with repeat ECG in 3 months",
+    "ok": false,
+    "why": "Symptomatic CHB risks asystole."
+   },
+   {
+    "t": "Oral bisoprolol",
+    "ok": false,
+    "why": "Would worsen bradycardia."
+   },
+   {
+    "t": "Catheter ablation of the AV node",
+    "ok": false,
+    "why": "Ablation creates heart block; it does not treat it."
+   }
+  ],
+  "flip": "Complete heart block: P waves and QRS unrelated; broad escape = infranodal, needs permanent pacing.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac Failure",
+  "stem": "A 71-year-old woman has progressive breathlessness. NT-proBNP 2400 ng/L. Chest X-ray shows cardiomegaly, upper lobe venous diversion, Kerley B lines and bilateral small pleural effusions. Echo shows LVEF 30%. K+ is 4.2 mmol/L and eGFR 68 mL/min/1.73 m2. She takes ramipril and bisoprolol at target doses. Which additional drug is most appropriate next?",
+  "opts": [
+   {
+    "t": "Spironolactone",
+    "ok": true,
+    "why": "HFrEF should be treated with an ACE inhibitor (or ARNI), beta-blocker, mineralocorticoid receptor antagonist and SGLT2 inhibitor; of those listed, only spironolactone improves prognosis."
+   },
+   {
+    "t": "Verapamil",
+    "ok": false,
+    "why": "Negative inotrope; contraindicated in HFrEF."
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false,
+    "why": "No prognostic benefit in HFrEF."
+   },
+   {
+    "t": "Pioglitazone",
+    "ok": false,
+    "why": "Causes fluid retention; avoid in heart failure."
+   },
+   {
+    "t": "Flecainide",
+    "ok": false,
+    "why": "Contraindicated in structural heart disease."
+   }
+  ],
+  "flip": "HFrEF four pillars: ACEi/ARNI, beta-blocker, MRA and SGLT2 inhibitor. CXR ABCDE: alveolar oedema, Kerley B, cardiomegaly, diversion, effusions.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Aortic Regurgitation",
+  "stem": "A 45-year-old man has a collapsing pulse and an early diastolic murmur at the left sternal edge, louder sitting forward in expiration. Echo shows severe aortic regurgitation with LV end-systolic diameter 52 mm and LVEF 48%. He is asymptomatic. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Refer for aortic valve replacement",
+    "ok": true,
+    "why": "Severe AR with LVEF <=50% or LVESD >50 mm warrants surgery even without symptoms."
+   },
+   {
+    "t": "Annual echo surveillance only",
+    "ok": false,
+    "why": "Thresholds for intervention are already met."
+   },
+   {
+    "t": "Start bisoprolol",
+    "ok": false,
+    "why": "Bradycardia prolongs diastole and worsens regurgitant volume."
+   },
+   {
+    "t": "Percutaneous balloon valvuloplasty",
+    "ok": false,
+    "why": "Used for mitral/pulmonary stenosis, not AR."
+   },
+   {
+    "t": "Prophylactic antibiotics only",
+    "ok": false,
+    "why": "Does not address LV dysfunction."
+   }
+  ],
+  "flip": "Severe AR: operate if symptomatic, LVEF <=50% or LVESD >50 mm.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac enzymes",
+  "stem": "A 61-year-old man presents 2 hours after onset of chest pain. ECG shows 1 mm ST depression in V4-V6. High-sensitivity troponin T at 0 h is 18 ng/L and at 3 h is 96 ng/L (99th centile 14 ng/L). What is the diagnosis?",
+  "opts": [
+   {
+    "t": "NSTEMI",
+    "ok": true,
+    "why": "Rise in troponin above 99th centile with ischaemic symptoms/ECG change and no ST elevation = NSTEMI."
+   },
+   {
+    "t": "Unstable angina",
+    "ok": false,
+    "why": "Unstable angina has no significant troponin rise."
+   },
+   {
+    "t": "STEMI",
+    "ok": false,
+    "why": "No ST elevation."
+   },
+   {
+    "t": "Stable angina",
+    "ok": false,
+    "why": "Pain at rest with troponin rise is ACS."
+   },
+   {
+    "t": "Chronic myocardial injury",
+    "ok": false,
+    "why": "Chronic injury shows stable, not dynamic, troponin."
+   }
+  ],
+  "flip": "Dynamic troponin rise + ischaemia without STE = NSTEMI; unstable angina has normal troponin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Heart block and pacing after MI",
+  "stem": "A 66-year-old man is 2 days post anterior STEMI. ECG shows a PR interval of 200 ms with intermittent non-conducted P waves without preceding PR prolongation, and new RBBB with left anterior fascicular block. Which rhythm is present?",
+  "opts": [
+   {
+    "t": "Mobitz type II second-degree AV block",
+    "ok": true,
+    "why": "Dropped beats with constant PR + bifascicular block after anterior MI = Mobitz II; high risk of CHB, pacing indicated."
+   },
+   {
+    "t": "Mobitz type I (Wenckebach) block",
+    "ok": false,
+    "why": "Wenckebach shows progressive PR lengthening before the dropped beat."
+   },
+   {
+    "t": "First-degree AV block",
+    "ok": false,
+    "why": "First-degree has no dropped beats; PR >200 ms."
+   },
+   {
+    "t": "Complete heart block",
+    "ok": false,
+    "why": "Some P waves conduct with constant PR."
+   },
+   {
+    "t": "Sinus arrest",
+    "ok": false,
+    "why": "P waves are present but not conducted."
+   }
+  ],
+  "flip": "Anterior MI heart block is infranodal (Mobitz II/CHB) and needs pacing; inferior MI block is usually nodal and transient.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiovascular Physiology",
+  "stem": "A 16-year-old girl has syncope while swimming. Her ECG shows a broad-based T wave with QTc above 480 ms. Which ion channel is most likely affected?",
+  "opts": [
+   {
+    "t": "KCNQ1 (slow delayed rectifier potassium current, IKs)",
+    "ok": true,
+    "why": "LQT1: broad-based T wave, long QTc, events triggered by exercise/swimming; KCNQ1 loss of function."
+   },
+   {
+    "t": "KCNH2 (rapid delayed rectifier potassium current, IKr)",
+    "ok": false,
+    "why": "LQT2: notched low-amplitude T waves, triggered by auditory stimuli/startle."
+   },
+   {
+    "t": "SCN5A gain of function (late sodium current)",
+    "ok": false,
+    "why": "LQT3: long isoelectric ST with late T wave, events at rest/sleep."
+   },
+   {
+    "t": "L-type calcium channel loss of function",
+    "ok": false,
+    "why": "Not a cause of LQT1."
+   },
+   {
+    "t": "Ryanodine receptor RyR2",
+    "ok": false,
+    "why": "Causes CPVT, with a normal resting QT."
+   }
+  ],
+  "flip": "LQT1 = KCNQ1, broad T wave, swimming/exercise trigger; LQT2 = KCNH2, notched T, auditory trigger; LQT3 = SCN5A, events in sleep.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Other conditions that cause troponin leak",
+  "stem": "A 48-year-old woman develops chest pain the day after her husband's funeral. ECG shows ST elevation in V2-V5. Troponin is mildly raised. Coronary angiography shows unobstructed coronary arteries; left ventriculography shows apical ballooning with basal hypercontractility. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Takotsubo cardiomyopathy",
+    "ok": true,
+    "why": "Stress-triggered apical ballooning with normal coronaries; usually recovers over weeks."
+   },
+   {
+    "t": "Anterior STEMI due to LAD occlusion",
+    "ok": false,
+    "why": "Coronaries are unobstructed."
+   },
+   {
+    "t": "Acute pericarditis",
+    "ok": false,
+    "why": "Gives saddle-shaped widespread STE and PR depression, no apical ballooning."
+   },
+   {
+    "t": "Hypertrophic cardiomyopathy",
+    "ok": false,
+    "why": "Shows septal hypertrophy, not apical ballooning."
+   },
+   {
+    "t": "Aortic dissection",
+    "ok": false,
+    "why": "Not consistent with ventriculography findings."
+   }
+  ],
+  "flip": "Takotsubo: emotional stressor, postmenopausal women, apical ballooning, normal coronaries.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Myxoma",
+  "stem": "A 42-year-old woman has dyspnoea, weight loss and fever. ESR is raised. Auscultation reveals an early diastolic 'tumour plop'. Echo shows a pedunculated mass attached to the interatrial septum at the fossa ovalis, prolapsing through the mitral valve in diastole. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Surgical excision",
+    "ok": true,
+    "why": "Left atrial myxoma: excise promptly due to embolism/obstruction risk."
+   },
+   {
+    "t": "Long-term warfarin only",
+    "ok": false,
+    "why": "Does not remove the tumour."
+   },
+   {
+    "t": "Percutaneous mitral balloon valvotomy",
+    "ok": false,
+    "why": "This is not rheumatic mitral stenosis."
+   },
+   {
+    "t": "IV antibiotics for 6 weeks",
+    "ok": false,
+    "why": "Mass on septum, not valve vegetation; no endocarditis criteria."
+   },
+   {
+    "t": "Chemotherapy",
+    "ok": false,
+    "why": "Myxoma is benign."
+   }
+  ],
+  "flip": "Atrial myxoma: LA septal pedunculated mass, tumour plop, constitutional symptoms; treat by excision.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Atrial Fibrillation",
+  "stem": "A 28-year-old man has palpitations. ECG shows an irregularly irregular broad-complex tachycardia at 220/min with varying QRS morphology. A previous ECG in sinus rhythm shows a short PR interval and delta waves. Echo is normal. BP is 118/72 mmHg and he has no chest pain or heart failure. Which intravenous drug is most appropriate?",
+  "opts": [
+   {
+    "t": "Flecainide",
+    "ok": true,
+    "why": "Pre-excited AF (WPW) with stable haemodynamics and a normal heart: flecainide slows accessory pathway conduction and can restore sinus rhythm; use DC cardioversion if unstable."
+   },
+   {
+    "t": "Adenosine",
+    "ok": false,
+    "why": "AV nodal blockade can accelerate conduction via accessory pathway, causing VF."
+   },
+   {
+    "t": "Verapamil",
+    "ok": false,
+    "why": "AV nodal blocker contraindicated in pre-excited AF."
+   },
+   {
+    "t": "Digoxin",
+    "ok": false,
+    "why": "Shortens accessory pathway refractoriness; contraindicated."
+   },
+   {
+    "t": "Metoprolol",
+    "ok": false,
+    "why": "AV nodal blocker; avoid in pre-excited AF."
+   }
+  ],
+  "flip": "Pre-excited AF: avoid AV nodal blockers (ABCD: adenosine, beta-blocker, CCB, digoxin); give flecainide or cardiovert.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac Arrest",
+  "stem": "A 55-year-old man collapses in a renal ward. Monitor shows broad bizarre complexes merging into a sine-wave pattern at 90/min with no palpable pulse. Serum K+ (pre-arrest) 8.1 mmol/L. Alongside CPR, which treatment is most urgent?",
+  "opts": [
+   {
+    "t": "10 mL 10% calcium chloride IV",
+    "ok": true,
+    "why": "Hyperkalaemic PEA arrest: IV calcium stabilises the myocardium (plus insulin-dextrose, consider dialysis)."
+   },
+   {
+    "t": "IV amiodarone 300 mg",
+    "ok": false,
+    "why": "For shock-refractory VF/pVT."
+   },
+   {
+    "t": "IV magnesium sulfate",
+    "ok": false,
+    "why": "For torsades de pointes/hypomagnesaemia."
+   },
+   {
+    "t": "Oral calcium resonium",
+    "ok": false,
+    "why": "Too slow for arrest."
+   },
+   {
+    "t": "IV atropine",
+    "ok": false,
+    "why": "No longer recommended in PEA/asystole."
+   }
+  ],
+  "flip": "Hyperkalaemic arrest: IV calcium first, then insulin-dextrose, bicarbonate, consider dialysis.",
+  "check": false
+ }
 ]

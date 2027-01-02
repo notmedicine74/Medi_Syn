@@ -1,58 +1,408 @@
 [
-{"id":"mrcp1g-renal-medicine-4b-01","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Tubular Necrosis","stem":"Regarding urinary findings in acute tubular necrosis (ATN) compared with pre-renal acute kidney injury:","items":[
-{"t":"Muddy brown granular casts are characteristic of ATN.","ok":true,"why":"Sloughed tubular epithelial cells form pigmented granular casts."},
-{"t":"A fractional excretion of sodium below 1% favours ATN.","ok":false,"why":"FENa <1% favours pre-renal AKI; ATN usually >2%."},
-{"t":"Urine osmolality above 500 mOsm/kg favours pre-renal AKI.","ok":true,"why":"Intact tubules concentrate urine in pre-renal states."},
-{"t":"Urine sodium is typically above 40 mmol/L in ATN.","ok":true,"why":"Damaged tubules cannot reabsorb sodium."},
-{"t":"Red cell casts are a typical finding in ATN.","ok":false,"why":"Red cell casts indicate glomerulonephritis."}],
-"flip":"ATN: muddy brown casts, FENa >2%, urine Na >40, osmolality <350; pre-renal is the opposite.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-02","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Chronic Kidney Disease Mineral and Bone Disorder","stem":"Regarding chronic kidney disease mineral and bone disorder (CKD-MBD):","items":[
-{"t":"FGF-23 levels rise early in CKD, before parathyroid hormone rises.","ok":true,"why":"FGF-23 increases early to promote phosphate excretion."},
-{"t":"Reduced renal 1-alpha-hydroxylase activity lowers calcitriol levels.","ok":true,"why":"Loss of renal mass reduces 1-alpha-hydroxylation of vitamin D."},
-{"t":"Secondary hyperparathyroidism is typically associated with high serum calcium.","ok":false,"why":"Calcium is low or normal in secondary; high calcium suggests tertiary."},
-{"t":"Cinacalcet acts by increasing the sensitivity of the calcium-sensing receptor on parathyroid cells.","ok":true,"why":"It is a calcimimetic that suppresses PTH secretion."},
-{"t":"Sevelamer is a calcium-containing phosphate binder.","ok":false,"why":"Sevelamer is a non-calcium, resin-based binder."}],
-"flip":"CKD-MBD: high phosphate and FGF-23, low calcitriol, raised PTH; tertiary disease shows hypercalcaemia.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-03","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Contrast-induced Nephropathy","stem":"Regarding contrast-induced nephropathy:","items":[
-{"t":"Serum creatinine typically peaks 3 to 5 days after contrast exposure.","ok":true,"why":"Creatinine rises within 24-72 h and usually peaks around day 3-5."},
-{"t":"Pre-existing CKD is the most important risk factor.","ok":true,"why":"Reduced baseline eGFR is the strongest predictor."},
-{"t":"Intravenous isotonic fluid is the main evidence-based preventive measure.","ok":true,"why":"IV 0.9% saline or isotonic bicarbonate volume expansion is recommended."},
-{"t":"Most patients need long-term dialysis.","ok":false,"why":"It is usually transient, with recovery within 1-3 weeks."},
-{"t":"Metformin causes contrast-induced nephropathy.","ok":false,"why":"Metformin is withheld because of lactic acidosis risk if AKI develops, not because it causes CIN."}],
-"flip":"CIN: creatinine rise within 72 h, peak day 3-5; prevent with IV isotonic fluids in high-risk patients.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-04","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Drug Nephrotoxicity","stem":"Regarding drug-induced kidney injury:","items":[
-{"t":"Aminoglycoside nephrotoxicity is mainly due to proximal tubular injury.","ok":true,"why":"Aminoglycosides accumulate in proximal tubular cells causing ATN."},
-{"t":"Aciclovir can cause AKI by crystal deposition in the tubules.","ok":true,"why":"Intravenous aciclovir can precipitate as intratubular crystals."},
-{"t":"NSAIDs reduce glomerular filtration by constricting the efferent arteriole.","ok":false,"why":"NSAIDs block prostaglandin-mediated afferent vasodilatation."},
-{"t":"ACE inhibitors reduce GFR by dilating the efferent arteriole.","ok":true,"why":"Loss of angiotensin II-mediated efferent tone lowers filtration pressure."},
-{"t":"Proton pump inhibitors are a recognised cause of acute interstitial nephritis.","ok":true,"why":"PPIs are a common cause of drug-induced AIN."}],
-"flip":"NSAIDs act on the afferent and ACE inhibitors on the efferent arteriole; aminoglycosides cause ATN, PPIs cause AIN.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-05","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Kidney Injury","stem":"Regarding the KDIGO definition and staging of acute kidney injury:","items":[
-{"t":"A rise in serum creatinine of 26.5 micromol/L or more within 48 hours meets the definition of AKI.","ok":true,"why":"KDIGO: rise of 0.3 mg/dL (26.5 micromol/L) within 48 h."},
-{"t":"A rise in creatinine to 1.5 times baseline within 7 days meets the definition of AKI.","ok":true,"why":"KDIGO: 1.5-fold rise known or presumed within the prior 7 days."},
-{"t":"Urine output below 0.5 mL/kg/h for 6 hours meets the definition of AKI.","ok":true,"why":"This is the KDIGO urine output criterion for stage 1."},
-{"t":"Initiation of renal replacement therapy classifies AKI as stage 2.","ok":false,"why":"Starting RRT classifies AKI as stage 3."},
-{"t":"A creatinine of 3 times baseline indicates stage 3 AKI.","ok":true,"why":"Stage 3 is creatinine 3.0 times baseline or more."}],
-"flip":"KDIGO AKI: rise of 26.5 micromol/L in 48 h, 1.5x in 7 days, or UO <0.5 mL/kg/h for 6 h; RRT = stage 3.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-06","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Kidney Injury","stem":"A 70-year-old man with AKI has a serum potassium of 7.1 mmol/L. ECG shows tall tented T waves and broadened QRS complexes. (a) What is the immediate first drug treatment? (b) Name two treatments that shift potassium into cells.","answer":"- (a) IV calcium gluconate 10% 30 mL (or calcium chloride) to stabilise the myocardium\n- (b) IV insulin with glucose (e.g. 10 units soluble insulin in 25 g glucose); nebulised salbutamol","points":["IV calcium gluconate first","Calcium stabilises cardiac membrane, does not lower potassium","Insulin-glucose","Nebulised salbutamol","Monitor glucose and repeat potassium"],"check":false},
-{"id":"mrcp1g-renal-medicine-4b-07","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Tubular Necrosis","stem":"A 55-year-old woman develops oliguric AKI 2 days after septic shock from pneumonia. Urine microscopy shows muddy brown granular casts. (a) What is the likely diagnosis? (b) Give two urinary biochemical findings supporting it. (c) Name the three clinical phases of recovery.","answer":"- (a) Ischaemic acute tubular necrosis\n- (b) Urine sodium >40 mmol/L; FENa >2%; urine osmolality <350 mOsm/kg\n- (c) Initiation, maintenance (oliguric) and recovery (polyuric) phases","points":["Ischaemic ATN","Urine Na >40 mmol/L","FENa >2%","Low urine osmolality","Polyuric recovery phase"],"check":false},
-{"id":"mrcp1g-renal-medicine-4b-08","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Chronic Kidney Disease Mineral and Bone Disorder","stem":"A 60-year-old man on haemodialysis has calcium 2.75 mmol/L, phosphate 2.1 mmol/L and a markedly raised PTH. He has been on dialysis for 9 years. (a) What is the diagnosis? (b) What is the definitive treatment if medical therapy fails?","answer":"- (a) Tertiary hyperparathyroidism (autonomous PTH secretion after long-standing secondary hyperparathyroidism)\n- (b) Parathyroidectomy; cinacalcet is the medical option","points":["Tertiary hyperparathyroidism","Hypercalcaemia with high PTH","Autonomous parathyroid hyperplasia","Parathyroidectomy","Cinacalcet as medical alternative"],"check":false},
-{"id":"mrcp1g-renal-medicine-4b-09","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Contrast-induced Nephropathy","stem":"A 68-year-old man with type 2 diabetes and eGFR 28 mL/min/1.73 m2 is booked for coronary angiography. (a) Give two risk factors he has for contrast-induced nephropathy. (b) Give two preventive measures.","answer":"- (a) CKD (eGFR <30); diabetes; older age\n- (b) IV isotonic fluids (0.9% saline) before and after; lowest dose of low/iso-osmolar contrast; withhold nephrotoxins (NSAIDs); check creatinine at 48-72 h","points":["Pre-existing CKD","Diabetes","IV isotonic fluid","Minimise contrast volume, low-osmolar agent","Stop nephrotoxins and recheck creatinine"],"check":false},
-{"id":"mrcp1g-renal-medicine-4b-10","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Drug Nephrotoxicity","stem":"A 45-year-old woman develops fever, a maculopapular rash and rising creatinine 10 days after starting omeprazole. Urinalysis shows sterile pyuria. (a) What is the likely diagnosis? (b) Name one urinary finding that supports it. (c) What is the first step in management?","answer":"- (a) Drug-induced acute interstitial nephritis\n- (b) Urinary white cell casts or eosinophiluria\n- (c) Stop the offending drug (omeprazole); corticosteroids if no prompt improvement","points":["Acute interstitial nephritis","PPI as cause","White cell casts or sterile pyuria","Stop the drug","Consider corticosteroids"],"check":false},
-{"id":"mrcp1g-renal-medicine-4b-11","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Kidney Injury","stem":"Regarding indications for urgent renal replacement therapy in AKI:","items":[
-{"t":"Refractory hyperkalaemia is an indication.","ok":true,"why":"Hyperkalaemia unresponsive to medical therapy needs RRT."},
-{"t":"Uraemic pericarditis is an indication.","ok":true,"why":"Uraemic pericarditis or encephalopathy mandates dialysis."},
-{"t":"A creatinine above 300 micromol/L alone is an absolute indication.","ok":false,"why":"No creatinine threshold alone mandates RRT; decisions are clinical."},
-{"t":"Pulmonary oedema refractory to diuretics is an indication.","ok":true,"why":"Diuretic-resistant fluid overload requires fluid removal by RRT."},
-{"t":"Severe metabolic acidosis refractory to treatment is an indication.","ok":true,"why":"Refractory acidosis (e.g. pH <7.15) is an indication."}],
-"flip":"Urgent RRT: refractory K+, acidosis, fluid overload, uraemic pericarditis/encephalopathy, dialysable toxins.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-12","type":"MTF","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Tubular Necrosis","stem":"Regarding acute tubular necrosis:","items":[
-{"t":"The proximal tubule and thick ascending limb are most vulnerable to ischaemia.","ok":true,"why":"High metabolic demand in a relatively hypoxic outer medulla."},
-{"t":"Rhabdomyolysis can cause ATN through myoglobin toxicity.","ok":true,"why":"Myoglobin causes direct tubular toxicity and cast obstruction."},
-{"t":"The tubular basement membrane is usually destroyed, preventing recovery.","ok":false,"why":"The basement membrane is usually preserved, allowing regeneration."},
-{"t":"A polyuric phase may occur during recovery.","ok":true,"why":"Regenerating tubules have impaired concentrating ability."},
-{"t":"Hypokalaemia is the typical electrolyte disturbance during the oliguric phase.","ok":false,"why":"Hyperkalaemia is typical in the oliguric phase."}],
-"flip":"ATN is usually reversible because the tubular basement membrane survives; watch for polyuria in recovery.","check":false},
-{"id":"mrcp1g-renal-medicine-4b-13","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Acute Kidney Injury","stem":"A 78-year-old man presents with AKI and a palpable, non-tender suprapubic mass. (a) What is the most likely cause of his AKI? (b) What is the first investigation? (c) What electrolyte complication may follow relief of the obstruction?","answer":"- (a) Post-renal AKI from bladder outflow obstruction (e.g. benign prostatic hyperplasia)\n- (b) Bladder scan then urinary catheterisation; renal tract ultrasound for hydronephrosis\n- (c) Post-obstructive diuresis with hypokalaemia, hyponatraemia and volume depletion","points":["Post-renal obstruction","Bladder outflow obstruction/BPH","Catheterise and ultrasound","Post-obstructive diuresis","Monitor fluid balance and electrolytes"],"check":false},
-{"id":"mrcp1g-renal-medicine-4b-14","type":"SAQ","exam":["MRCP1"],"subject":"renal-medicine","topic":"Chronic Kidney Disease Mineral and Bone Disorder","stem":"A 50-year-old woman with CKD stage 4 has phosphate 2.0 mmol/L, adjusted calcium 2.10 mmol/L and a raised PTH. (a) What is the diagnosis? (b) Give two first-line management steps.","answer":"- (a) Secondary hyperparathyroidism due to CKD-MBD\n- (b) Dietary phosphate restriction (dietitian review); phosphate binder with meals (calcium acetate first line or sevelamer); active vitamin D (alfacalcidol) if PTH stays high","points":["Secondary hyperparathyroidism","Low/normal calcium, high phosphate, high PTH","Dietary phosphate restriction","Phosphate binder with meals","Alfacalcidol or calcitriol"],"check":false}
+ {
+  "id": "mrcp1g-renal-medicine-4b-01",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Tubular Necrosis",
+  "stem": "Regarding urinary findings in acute tubular necrosis (ATN) compared with pre-renal acute kidney injury:",
+  "items": [
+   {
+    "t": "Muddy brown granular casts are characteristic of ATN.",
+    "ok": true,
+    "why": "Sloughed tubular epithelial cells form pigmented granular casts."
+   },
+   {
+    "t": "A fractional excretion of sodium below 1% favours ATN.",
+    "ok": false,
+    "why": "FENa <1% favours pre-renal AKI; ATN usually >2%."
+   },
+   {
+    "t": "Urine osmolality above 500 mOsm/kg favours pre-renal AKI.",
+    "ok": true,
+    "why": "Intact tubules concentrate urine in pre-renal states."
+   },
+   {
+    "t": "Urine sodium is typically above 40 mmol/L in ATN.",
+    "ok": true,
+    "why": "Damaged tubules cannot reabsorb sodium."
+   },
+   {
+    "t": "Red cell casts are a typical finding in ATN.",
+    "ok": false,
+    "why": "Red cell casts indicate glomerulonephritis."
+   }
+  ],
+  "flip": "ATN: muddy brown casts, FENa >2%, urine Na >40, osmolality <350; pre-renal is the opposite.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-02",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Chronic Kidney Disease Mineral and Bone Disorder",
+  "stem": "Regarding chronic kidney disease mineral and bone disorder (CKD-MBD):",
+  "items": [
+   {
+    "t": "FGF-23 levels rise early in CKD, before parathyroid hormone rises.",
+    "ok": true,
+    "why": "FGF-23 increases early to promote phosphate excretion."
+   },
+   {
+    "t": "Reduced renal 1-alpha-hydroxylase activity lowers calcitriol levels.",
+    "ok": true,
+    "why": "Loss of renal mass reduces 1-alpha-hydroxylation of vitamin D."
+   },
+   {
+    "t": "Secondary hyperparathyroidism is typically associated with high serum calcium.",
+    "ok": false,
+    "why": "Calcium is low or normal in secondary; high calcium suggests tertiary."
+   },
+   {
+    "t": "Cinacalcet acts by increasing the sensitivity of the calcium-sensing receptor on parathyroid cells.",
+    "ok": true,
+    "why": "It is a calcimimetic that suppresses PTH secretion."
+   },
+   {
+    "t": "Sevelamer is a calcium-containing phosphate binder.",
+    "ok": false,
+    "why": "Sevelamer is a non-calcium, resin-based binder."
+   }
+  ],
+  "flip": "CKD-MBD: high phosphate and FGF-23, low calcitriol, raised PTH; tertiary disease shows hypercalcaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-03",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Contrast-induced Nephropathy",
+  "stem": "Regarding contrast-induced nephropathy:",
+  "items": [
+   {
+    "t": "Serum creatinine typically peaks 3 to 5 days after contrast exposure.",
+    "ok": true,
+    "why": "Creatinine rises within 24-72 h and usually peaks around day 3-5."
+   },
+   {
+    "t": "Pre-existing CKD is the most important risk factor.",
+    "ok": true,
+    "why": "Reduced baseline eGFR is the strongest predictor."
+   },
+   {
+    "t": "Intravenous isotonic fluid is the main evidence-based preventive measure.",
+    "ok": true,
+    "why": "IV 0.9% saline or isotonic bicarbonate volume expansion is recommended."
+   },
+   {
+    "t": "Most patients need long-term dialysis.",
+    "ok": false,
+    "why": "It is usually transient, with recovery within 1-3 weeks."
+   },
+   {
+    "t": "Metformin causes contrast-induced nephropathy.",
+    "ok": false,
+    "why": "Metformin is withheld because of lactic acidosis risk if AKI develops, not because it causes CIN."
+   }
+  ],
+  "flip": "CIN: creatinine rise within 72 h, peak day 3-5; prevent with IV isotonic fluids in high-risk patients.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-04",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Drug Nephrotoxicity",
+  "stem": "Regarding drug-induced kidney injury:",
+  "items": [
+   {
+    "t": "Aminoglycoside nephrotoxicity is mainly due to proximal tubular injury.",
+    "ok": true,
+    "why": "Aminoglycosides accumulate in proximal tubular cells causing ATN."
+   },
+   {
+    "t": "Aciclovir can cause AKI by crystal deposition in the tubules.",
+    "ok": true,
+    "why": "Intravenous aciclovir can precipitate as intratubular crystals."
+   },
+   {
+    "t": "NSAIDs reduce glomerular filtration by constricting the efferent arteriole.",
+    "ok": false,
+    "why": "NSAIDs block prostaglandin-mediated afferent vasodilatation."
+   },
+   {
+    "t": "ACE inhibitors reduce GFR by dilating the efferent arteriole.",
+    "ok": true,
+    "why": "Loss of angiotensin II-mediated efferent tone lowers filtration pressure."
+   },
+   {
+    "t": "Proton pump inhibitors are a recognised cause of acute interstitial nephritis.",
+    "ok": true,
+    "why": "PPIs are a common cause of drug-induced AIN."
+   }
+  ],
+  "flip": "NSAIDs act on the afferent and ACE inhibitors on the efferent arteriole; aminoglycosides cause ATN, PPIs cause AIN.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-05",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "Regarding the KDIGO definition and staging of acute kidney injury:",
+  "items": [
+   {
+    "t": "A rise in serum creatinine of 26.5 micromol/L or more within 48 hours meets the definition of AKI.",
+    "ok": true,
+    "why": "KDIGO: rise of 0.3 mg/dL (26.5 micromol/L) within 48 h."
+   },
+   {
+    "t": "A rise in creatinine to 1.5 times baseline within 7 days meets the definition of AKI.",
+    "ok": true,
+    "why": "KDIGO: 1.5-fold rise known or presumed within the prior 7 days."
+   },
+   {
+    "t": "Urine output below 0.5 mL/kg/h for 6 hours meets the definition of AKI.",
+    "ok": true,
+    "why": "This is the KDIGO urine output criterion for stage 1."
+   },
+   {
+    "t": "Initiation of renal replacement therapy classifies AKI as stage 2.",
+    "ok": false,
+    "why": "Starting RRT classifies AKI as stage 3."
+   },
+   {
+    "t": "A creatinine of 3 times baseline indicates stage 3 AKI.",
+    "ok": true,
+    "why": "Stage 3 is creatinine 3.0 times baseline or more."
+   }
+  ],
+  "flip": "KDIGO AKI: rise of 26.5 micromol/L in 48 h, 1.5x in 7 days, or UO <0.5 mL/kg/h for 6 h; RRT = stage 3.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-06",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "A 70-year-old man with AKI has a serum potassium of 7.1 mmol/L. ECG shows tall tented T waves and broadened QRS complexes. (a) What is the immediate first drug treatment? (b) Name two treatments that shift potassium into cells.",
+  "answer": "- (a) IV calcium gluconate 10% 30 mL (or calcium chloride) to stabilise the myocardium\n- (b) IV insulin with glucose (e.g. 10 units soluble insulin in 25 g glucose); nebulised salbutamol",
+  "points": [
+   "IV calcium gluconate first",
+   "Calcium stabilises cardiac membrane, does not lower potassium",
+   "Insulin-glucose",
+   "Nebulised salbutamol",
+   "Monitor glucose and repeat potassium"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-07",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Tubular Necrosis",
+  "stem": "A 55-year-old woman develops oliguric AKI 2 days after septic shock from pneumonia. Urine microscopy shows muddy brown granular casts. (a) What is the likely diagnosis? (b) Give two urinary biochemical findings supporting it. (c) Name the three clinical phases of recovery.",
+  "answer": "- (a) Ischaemic acute tubular necrosis\n- (b) Urine sodium >40 mmol/L; FENa >2%; urine osmolality <350 mOsm/kg\n- (c) Initiation, maintenance (oliguric) and recovery (polyuric) phases",
+  "points": [
+   "Ischaemic ATN",
+   "Urine Na >40 mmol/L",
+   "FENa >2%",
+   "Low urine osmolality",
+   "Polyuric recovery phase"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-08",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Chronic Kidney Disease Mineral and Bone Disorder",
+  "stem": "A 60-year-old man on haemodialysis has calcium 2.75 mmol/L, phosphate 2.1 mmol/L and a markedly raised PTH. He has been on dialysis for 9 years. (a) What is the diagnosis? (b) What is the definitive treatment if medical therapy fails?",
+  "answer": "- (a) Tertiary hyperparathyroidism (autonomous PTH secretion after long-standing secondary hyperparathyroidism)\n- (b) Parathyroidectomy; cinacalcet is the medical option",
+  "points": [
+   "Tertiary hyperparathyroidism",
+   "Hypercalcaemia with high PTH",
+   "Autonomous parathyroid hyperplasia",
+   "Parathyroidectomy",
+   "Cinacalcet as medical alternative"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-09",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Contrast-induced Nephropathy",
+  "stem": "A 68-year-old man with type 2 diabetes and eGFR 28 mL/min/1.73 m2 is booked for coronary angiography. (a) Give two risk factors he has for contrast-induced nephropathy. (b) Give two preventive measures.",
+  "answer": "- (a) CKD (eGFR <30); diabetes; older age\n- (b) IV isotonic fluids (0.9% saline) before and after; lowest dose of low/iso-osmolar contrast; withhold nephrotoxins (NSAIDs); check creatinine at 48-72 h",
+  "points": [
+   "Pre-existing CKD",
+   "Diabetes",
+   "IV isotonic fluid",
+   "Minimise contrast volume, low-osmolar agent",
+   "Stop nephrotoxins and recheck creatinine"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-10",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Drug Nephrotoxicity",
+  "stem": "A 45-year-old woman develops fever, a maculopapular rash and rising creatinine 10 days after starting omeprazole. Urinalysis shows sterile pyuria. (a) What is the likely diagnosis? (b) Name one urinary finding that supports it. (c) What is the first step in management?",
+  "answer": "- (a) Drug-induced acute interstitial nephritis\n- (b) Urinary white cell casts or eosinophiluria\n- (c) Stop the offending drug (omeprazole); corticosteroids if no prompt improvement",
+  "points": [
+   "Acute interstitial nephritis",
+   "PPI as cause",
+   "White cell casts or sterile pyuria",
+   "Stop the drug",
+   "Consider corticosteroids"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-11",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "Regarding indications for urgent renal replacement therapy in AKI:",
+  "items": [
+   {
+    "t": "Refractory hyperkalaemia is an indication.",
+    "ok": true,
+    "why": "Hyperkalaemia unresponsive to medical therapy needs RRT."
+   },
+   {
+    "t": "Uraemic pericarditis is an indication.",
+    "ok": true,
+    "why": "Uraemic pericarditis or encephalopathy mandates dialysis."
+   },
+   {
+    "t": "A creatinine above 300 micromol/L alone is an absolute indication.",
+    "ok": false,
+    "why": "No creatinine threshold alone mandates RRT; decisions are clinical."
+   },
+   {
+    "t": "Pulmonary oedema refractory to diuretics is an indication.",
+    "ok": true,
+    "why": "Diuretic-resistant fluid overload requires fluid removal by RRT."
+   },
+   {
+    "t": "Severe metabolic acidosis refractory to treatment is an indication.",
+    "ok": true,
+    "why": "Refractory acidosis (e.g. pH <7.15) is an indication."
+   }
+  ],
+  "flip": "Urgent RRT: refractory K+, acidosis, fluid overload, uraemic pericarditis/encephalopathy, dialysable toxins.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-12",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Tubular Necrosis",
+  "stem": "Regarding acute tubular necrosis:",
+  "items": [
+   {
+    "t": "The proximal tubule and thick ascending limb are most vulnerable to ischaemia.",
+    "ok": true,
+    "why": "High metabolic demand in a relatively hypoxic outer medulla."
+   },
+   {
+    "t": "Rhabdomyolysis can cause ATN through myoglobin toxicity.",
+    "ok": true,
+    "why": "Myoglobin causes direct tubular toxicity and cast obstruction."
+   },
+   {
+    "t": "The tubular basement membrane is usually destroyed, preventing recovery.",
+    "ok": false,
+    "why": "The basement membrane is usually preserved, allowing regeneration."
+   },
+   {
+    "t": "A polyuric phase may occur during recovery.",
+    "ok": true,
+    "why": "Regenerating tubules have impaired concentrating ability."
+   },
+   {
+    "t": "Hypokalaemia is the typical electrolyte disturbance during the oliguric phase.",
+    "ok": false,
+    "why": "Hyperkalaemia is typical in the oliguric phase."
+   }
+  ],
+  "flip": "ATN is usually reversible because the tubular basement membrane survives; watch for polyuria in recovery.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-13",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Acute Kidney Injury",
+  "stem": "A 78-year-old man presents with AKI and a palpable, non-tender suprapubic mass. (a) What is the most likely cause of his AKI? (b) What is the first investigation? (c) What electrolyte complication may follow relief of the obstruction?",
+  "answer": "- (a) Post-renal AKI from bladder outflow obstruction (e.g. benign prostatic hyperplasia)\n- (b) Bladder scan then urinary catheterisation; renal tract ultrasound for hydronephrosis\n- (c) Post-obstructive diuresis with hypokalaemia, hyponatraemia and volume depletion",
+  "points": [
+   "Post-renal obstruction",
+   "Bladder outflow obstruction/BPH",
+   "Catheterise and ultrasound",
+   "Post-obstructive diuresis",
+   "Monitor fluid balance and electrolytes"
+  ],
+  "check": false
+ },
+ {
+  "id": "mrcp1g-renal-medicine-4b-14",
+  "type": "SAQ",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "renal-medicine",
+  "topic": "Chronic Kidney Disease Mineral and Bone Disorder",
+  "stem": "A 50-year-old woman with CKD stage 4 has phosphate 2.0 mmol/L, adjusted calcium 2.10 mmol/L and a raised PTH. (a) What is the diagnosis? (b) Give two first-line management steps.",
+  "answer": "- (a) Secondary hyperparathyroidism due to CKD-MBD\n- (b) Dietary phosphate restriction (dietitian review); phosphate binder with meals (calcium acetate first line or sevelamer); active vitamin D (alfacalcidol) if PTH stays high",
+  "points": [
+   "Secondary hyperparathyroidism",
+   "Low/normal calcium, high phosphate, high PTH",
+   "Dietary phosphate restriction",
+   "Phosphate binder with meals",
+   "Alfacalcidol or calcitriol"
+  ],
+  "check": false
+ }
 ]

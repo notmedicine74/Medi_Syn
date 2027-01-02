@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-cardiology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Orthostatic Hypotension",
+  "stem": "A 74-year-old man with Parkinson's disease and benign prostatic enlargement has light-headedness on getting out of bed. Supine BP is 148/86 mmHg and 3-minute standing BP 112/74 mmHg. He takes co-careldopa and tamsulosin. What is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Start fludrocortisone",
+    "ok": false,
+    "why": "A drug treatment considered only after reversible causes and non-drug measures."
+   },
+   {
+    "t": "Arrange a 24-hour ECG",
+    "ok": false,
+    "why": "The postural fall already explains the symptoms."
+   },
+   {
+    "t": "Review and withdraw tamsulosin if possible",
+    "ok": true,
+    "why": "Alpha-1 blockade prevents reflex vasoconstriction and is a reversible contributor, so it is addressed first."
+   },
+   {
+    "t": "Add amlodipine for supine BP",
+    "ok": false,
+    "why": "A vasodilator would deepen the postural fall."
+   },
+   {
+    "t": "Start midodrine",
+    "ok": false,
+    "why": "Reserved for persistent symptoms; it can also worsen urinary retention and supine hypertension."
+   }
+  ],
+  "flip": "Postural drop of 20/10 mmHg or more: remove culprit drugs before adding pressor therapy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Vasovagal Syncope",
+  "stem": "A 21-year-old woman faints after standing for 30 minutes in a warm crowded room. She felt nauseated and sweaty beforehand, had a few jerks of the arms, and recovered fully within a minute. Examination and 12-lead ECG are normal. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Tilt-table testing before any advice",
+    "ok": false,
+    "why": "Unnecessary when the history is diagnostic."
+   },
+   {
+    "t": "Explanation, trigger avoidance and counter-pressure manoeuvres",
+    "ok": true,
+    "why": "The history is typical of reflex syncope, which needs reassurance and physical measures."
+   },
+   {
+    "t": "Start a beta-blocker",
+    "ok": false,
+    "why": "Beta-blockers have not shown benefit in reflex syncope."
+   },
+   {
+    "t": "Implantable loop recorder",
+    "ok": false,
+    "why": "Reserved for recurrent unexplained or high-risk syncope."
+   },
+   {
+    "t": "Electroencephalography and neurology referral",
+    "ok": false,
+    "why": "Brief jerks are common in syncope and do not indicate epilepsy."
+   }
+  ],
+  "flip": "Posture, provocation and prodrome point to reflex syncope; a normal ECG means no further tests.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Prosthetic Valves",
+  "stem": "A 58-year-old man with a mechanical mitral valve wants to stop warfarin because of frequent INR checks. He is in sinus rhythm and has normal renal function (eGFR 88 mL/min/1.73 m2). What is the most appropriate advice?",
+  "opts": [
+   {
+    "t": "Continue warfarin with an individualised target INR",
+    "ok": true,
+    "why": "Vitamin K antagonists are the only oral anticoagulants suitable for mechanical valves."
+   },
+   {
+    "t": "Switch to aspirin and clopidogrel",
+    "ok": false,
+    "why": "Antiplatelets do not adequately prevent valve thrombosis."
+   },
+   {
+    "t": "Switch to dabigatran",
+    "ok": false,
+    "why": "Dabigatran caused excess thrombosis and bleeding with mechanical valves."
+   },
+   {
+    "t": "Switch to low-dose rivaroxaban",
+    "ok": false,
+    "why": "No direct oral anticoagulant dose protects a mechanical valve."
+   },
+   {
+    "t": "Switch to apixaban",
+    "ok": false,
+    "why": "Factor Xa inhibitors are not licensed or safe for mechanical valves."
+   }
+  ],
+  "flip": "Mechanical valve means warfarin; direct oral anticoagulants are contraindicated.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Prosthetic Valves",
+  "stem": "A 66-year-old woman with a mechanical aortic valve has worsening fatigue. Hb 92 g/L (115-165), reticulocytes raised, LDH 880 U/L (140-280), haptoglobin undetectable, direct antiglobulin test negative. She is afebrile with a new early diastolic murmur. Which is the most likely cause of the anaemia?",
+  "opts": [
+   {
+    "t": "Gastrointestinal bleeding on warfarin",
+    "ok": false,
+    "why": "This would not give a high LDH with absent haptoglobin."
+   },
+   {
+    "t": "Warfarin-induced marrow suppression",
+    "ok": false,
+    "why": "Warfarin does not suppress the marrow, and reticulocytes are raised."
+   },
+   {
+    "t": "Paravalvular leak causing red cell fragmentation",
+    "ok": true,
+    "why": "A new regurgitant murmur with non-immune haemolysis indicates high-shear flow around the prosthesis."
+   },
+   {
+    "t": "Warm autoimmune haemolytic anaemia",
+    "ok": false,
+    "why": "The direct antiglobulin test would usually be positive."
+   },
+   {
+    "t": "Anaemia of chronic disease",
+    "ok": false,
+    "why": "Reticulocytes would be low with no haemolytic markers."
+   }
+  ],
+  "flip": "New murmur plus haemolysis with a prosthetic valve: look for a paravalvular leak with echocardiography (and exclude endocarditis).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Cardiac Arrest",
+  "stem": "A 62-year-old man collapses on the coronary care unit. The monitor shows ventricular fibrillation. Despite good CPR, VF persists after the third shock. Which drugs should now be given?",
+  "opts": [
+   {
+    "t": "Adrenaline 10 mg and lidocaine 100 mg",
+    "ok": false,
+    "why": "The adrenaline dose is tenfold too high."
+   },
+   {
+    "t": "Adrenaline 1 mg and atropine 3 mg",
+    "ok": false,
+    "why": "Atropine has no place in the shockable arrest algorithm."
+   },
+   {
+    "t": "Amiodarone 150 mg only",
+    "ok": false,
+    "why": "The first amiodarone dose is 300 mg and adrenaline is also due."
+   },
+   {
+    "t": "Adrenaline 1 mg and amiodarone 300 mg",
+    "ok": true,
+    "why": "In shockable rhythms both are given intravenously after the third shock."
+   },
+   {
+    "t": "Magnesium 2 g and calcium chloride 10 mL",
+    "ok": false,
+    "why": "These are for specific causes such as torsades or hyperkalaemia."
+   }
+  ],
+  "flip": "Shockable rhythm: adrenaline 1 mg and amiodarone 300 mg after shock three; adrenaline then every 3-5 minutes.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Restrictive Cardiomyopathy",
+  "stem": "A 76-year-old man has breathlessness and a past history of bilateral carpal tunnel surgery. Echo shows thickened ventricles with preserved ejection fraction and apical sparing of strain; ECG voltages are low for the wall thickness. Serum free light chain ratio is normal, and serum and urine immunofixation show no monoclonal protein. Which investigation is most appropriate next?",
+  "opts": [
+   {
+    "t": "Rectal biopsy",
+    "ok": false,
+    "why": "Low sensitivity for cardiac transthyretin deposits."
+   },
+   {
+    "t": "DPD bone scintigraphy",
+    "ok": true,
+    "why": "Marked cardiac uptake without a monoclonal protein diagnoses transthyretin amyloidosis without biopsy."
+   },
+   {
+    "t": "Bone marrow biopsy",
+    "ok": false,
+    "why": "Used for a suspected plasma cell dyscrasia, which is not supported."
+   },
+   {
+    "t": "Serum ferritin and HFE genotyping",
+    "ok": false,
+    "why": "Iron overload does not typically cause apical sparing with these features."
+   },
+   {
+    "t": "Serum angiotensin-converting enzyme",
+    "ok": false,
+    "why": "Relates to sarcoidosis, which rarely gives this picture."
+   }
+  ],
+  "flip": "Thick walls, low voltage and carpal tunnel suggest amyloid; exclude light chains, then bone tracer scan for ATTR.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Neuroendocrine Tumours",
+  "stem": "A 61-year-old woman has months of flushing, diarrhoea and wheeze. The JVP shows giant v waves, there is a pansystolic murmur louder on inspiration, and the liver is pulsatile and nodular. Which investigation is most likely to confirm the underlying diagnosis?",
+  "opts": [
+   {
+    "t": "Blood cultures",
+    "ok": false,
+    "why": "The systemic features are not those of infection."
+   },
+   {
+    "t": "Serum gastrin",
+    "ok": false,
+    "why": "Gastrinoma causes ulcers and diarrhoea, not flushing with valve disease."
+   },
+   {
+    "t": "24-hour urinary metanephrines",
+    "ok": false,
+    "why": "Used for phaeochromocytoma, which does not cause tricuspid fibrosis."
+   },
+   {
+    "t": "24-hour urinary 5-hydroxyindoleacetic acid",
+    "ok": true,
+    "why": "Serotonin from a metastatic neuroendocrine tumour damages right-sided valves, and this is its metabolite."
+   },
+   {
+    "t": "Serum tryptase",
+    "ok": false,
+    "why": "Used for mast cell disorders and anaphylaxis."
+   }
+  ],
+  "flip": "Flushing plus tricuspid regurgitation means carcinoid heart disease with liver metastases.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pulmonary Hypertension",
+  "stem": "A 55-year-old man remains breathless 9 months after a pulmonary embolism despite adherence to apixaban. Echo suggests raised pulmonary artery pressure with a dilated right ventricle. Which is the most appropriate investigation to identify the likely cause?",
+  "opts": [
+   {
+    "t": "Ventilation-perfusion scan",
+    "ok": true,
+    "why": "It is the most sensitive screening test for chronic thromboembolic pulmonary hypertension."
+   },
+   {
+    "t": "D-dimer",
+    "ok": false,
+    "why": "Cannot detect organised chronic thrombus."
+   },
+   {
+    "t": "High-resolution CT of the chest",
+    "ok": false,
+    "why": "Assesses parenchymal lung disease, not chronic vascular obstruction."
+   },
+   {
+    "t": "Cardiac MRI",
+    "ok": false,
+    "why": "Quantifies ventricular function but does not screen for perfusion defects."
+   },
+   {
+    "t": "Spirometry",
+    "ok": false,
+    "why": "Does not identify thromboembolic disease."
+   }
+  ],
+  "flip": "Persistent breathlessness after PE: V/Q scan for CTEPH, which is potentially curable by endarterectomy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pulmonary Hypertension",
+  "stem": "A 34-year-old woman is diagnosed with idiopathic pulmonary arterial hypertension. At right heart catheterisation, inhaled nitric oxide produces a large fall in mean pulmonary artery pressure with preserved cardiac output. Which treatment is most appropriate?",
+  "opts": [
+   {
+    "t": "ACE inhibitor",
+    "ok": false,
+    "why": "No benefit in pulmonary arterial hypertension."
+   },
+   {
+    "t": "Beta-blocker",
+    "ok": false,
+    "why": "Reduces right ventricular output and is generally harmful."
+   },
+   {
+    "t": "Digoxin alone",
+    "ok": false,
+    "why": "Does not treat the pulmonary vascular disease."
+   },
+   {
+    "t": "Long-term inhaled nitric oxide",
+    "ok": false,
+    "why": "Used for testing rather than chronic therapy."
+   },
+   {
+    "t": "High-dose calcium channel blocker",
+    "ok": true,
+    "why": "The minority with a positive vasoreactivity test can respond durably to this class."
+   }
+  ],
+  "flip": "Vasoreactive idiopathic PAH is the setting for calcium channel blockers.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Myocarditis",
+  "stem": "A 23-year-old man has chest pain and breathlessness one week after a viral illness. Troponin T is 640 ng/L (<14), there is widespread ST change, echo shows mildly reduced LV function, and coronary CT is normal. Which investigation is most useful for confirming the diagnosis non-invasively?",
+  "opts": [
+   {
+    "t": "Repeat troponin in one week",
+    "ok": false,
+    "why": "Shows ongoing injury but not its cause."
+   },
+   {
+    "t": "Cardiac magnetic resonance imaging",
+    "ok": true,
+    "why": "It shows oedema and non-ischaemic late gadolinium enhancement typical of myocardial inflammation."
+   },
+   {
+    "t": "Myocardial perfusion scintigraphy",
+    "ok": false,
+    "why": "Assesses ischaemia rather than inflammation."
+   },
+   {
+    "t": "Viral serology",
+    "ok": false,
+    "why": "Rarely changes the diagnosis and does not prove cardiac involvement."
+   },
+   {
+    "t": "Exercise tolerance test",
+    "ok": false,
+    "why": "Exercise is contraindicated in acute myocarditis."
+   }
+  ],
+  "flip": "Young patient, raised troponin, normal coronaries: cardiac MRI; avoid exercise for several months.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Hyperlipidaemia",
+  "stem": "A 36-year-old man has total cholesterol 9.4 mmol/L, LDL cholesterol 7.1 mmol/L and triglycerides 1.3 mmol/L. He has tendon xanthomas and his father had a myocardial infarction at 44. Which defect is most likely responsible?",
+  "opts": [
+   {
+    "t": "Loss-of-function variant in PCSK9",
+    "ok": false,
+    "why": "This lowers LDL; gain of function raises it."
+   },
+   {
+    "t": "Loss-of-function variant in the LDL receptor",
+    "ok": true,
+    "why": "This is the commonest cause of familial hypercholesterolaemia and impairs hepatic LDL clearance."
+   },
+   {
+    "t": "Homozygosity for apolipoprotein E2",
+    "ok": false,
+    "why": "Causes mixed hyperlipidaemia with palmar xanthomas."
+   },
+   {
+    "t": "Deficiency of lipoprotein lipase",
+    "ok": false,
+    "why": "Causes severe hypertriglyceridaemia."
+   },
+   {
+    "t": "Deficiency of apolipoprotein C-II",
+    "ok": false,
+    "why": "Causes raised chylomicrons and triglycerides."
+   }
+  ],
+  "flip": "Tendon xanthomas with premature family coronary disease indicate familial hypercholesterolaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Liver Enzyme Inhibition",
+  "stem": "A 68-year-old man on simvastatin 40 mg is given an antibiotic for a chest infection. Five days later he has muscle pain and dark urine; creatine kinase is 12 000 U/L (40-320). Which antibiotic was most likely prescribed?",
+  "opts": [
+   {
+    "t": "Cefalexin",
+    "ok": false,
+    "why": "Renally excreted without relevant enzyme inhibition."
+   },
+   {
+    "t": "Amoxicillin",
+    "ok": false,
+    "why": "No clinically relevant effect on CYP3A4."
+   },
+   {
+    "t": "Co-amoxiclav",
+    "ok": false,
+    "why": "Does not raise statin concentrations."
+   },
+   {
+    "t": "Doxycycline",
+    "ok": false,
+    "why": "Not a significant CYP3A4 inhibitor."
+   },
+   {
+    "t": "Clarithromycin",
+    "ok": true,
+    "why": "Strong CYP3A4 inhibition raises simvastatin concentrations and causes rhabdomyolysis."
+   }
+  ],
+  "flip": "Stop simvastatin during a macrolide course of clarithromycin or erythromycin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Coronary Artery Bypass Grafts",
+  "stem": "A 59-year-old man with diabetes and three-vessel disease is listed for coronary artery bypass grafting. Which conduit to the left anterior descending artery gives the best long-term patency?",
+  "opts": [
+   {
+    "t": "Long saphenous vein",
+    "ok": false,
+    "why": "Vein grafts commonly develop intimal hyperplasia and atheroma."
+   },
+   {
+    "t": "Short saphenous vein",
+    "ok": false,
+    "why": "A fallback vein conduit with inferior patency."
+   },
+   {
+    "t": "Synthetic PTFE graft",
+    "ok": false,
+    "why": "Very poor patency in small coronary vessels."
+   },
+   {
+    "t": "Radial artery",
+    "ok": false,
+    "why": "A good second arterial conduit but more prone to spasm and competitive flow."
+   },
+   {
+    "t": "Left internal mammary artery",
+    "ok": true,
+    "why": "This in-situ arterial graft resists atherosclerosis and stays patent in most patients beyond 10 years."
+   }
+  ],
+  "flip": "LIMA to LAD is the graft that confers most of the survival benefit of bypass surgery.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Acute Coronary Syndrome and Myocardial Infarction",
+  "stem": "A 70-year-old man is reviewed 8 weeks after a large anterior myocardial infarction that presented late. He is breathless but pain-free. ECG shows Q waves and persistent ST elevation in V1-V4, unchanged from discharge. What is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Free wall rupture",
+    "ok": false,
+    "why": "Presents early with sudden collapse and tamponade."
+   },
+   {
+    "t": "Left ventricular aneurysm",
+    "ok": true,
+    "why": "A thinned dyskinetic scar causes persistent ST elevation and predisposes to failure, thrombus and arrhythmia."
+   },
+   {
+    "t": "Dressler syndrome",
+    "ok": false,
+    "why": "Gives pleuritic pain, fever and widespread concave ST elevation."
+   },
+   {
+    "t": "Early repolarisation",
+    "ok": false,
+    "why": "Does not cause Q waves after infarction."
+   },
+   {
+    "t": "Acute reinfarction",
+    "ok": false,
+    "why": "Would usually cause new symptoms and evolving changes."
+   }
+  ],
+  "flip": "ST elevation persisting weeks after an MI with Q waves suggests LV aneurysm; image for mural thrombus.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Ventricular Tachycardia – Monomorphic",
+  "stem": "A 67-year-old man with previous myocardial infarction has palpitations. ECG shows a regular tachycardia at 170/min with QRS 160 ms. Which additional ECG feature most specifically indicates a ventricular origin?",
+  "opts": [
+   {
+    "t": "Slowing with adenosine",
+    "ok": false,
+    "why": "Points towards an atrial or nodal mechanism."
+   },
+   {
+    "t": "Regular R-R intervals",
+    "ok": false,
+    "why": "Supraventricular tachycardia with aberrancy is also regular."
+   },
+   {
+    "t": "Rate above 160/min",
+    "ok": false,
+    "why": "Rate does not separate the two mechanisms."
+   },
+   {
+    "t": "Typical right bundle branch block pattern",
+    "ok": false,
+    "why": "A typical bundle pattern favours aberrant conduction."
+   },
+   {
+    "t": "Capture beats",
+    "ok": true,
+    "why": "A sinus impulse briefly conducting normally during the tachycardia shows independent atrial and ventricular activity."
+   }
+  ],
+  "flip": "AV dissociation, capture and fusion beats prove VT; treat broad regular tachycardia with structural disease as VT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Ventricular Tachycardia – Polymorphic",
+  "stem": "A 12-year-old boy has recurrent syncope during exercise and emotional stress. Resting ECG and echocardiogram are normal. During exercise testing he develops ventricular ectopics followed by bidirectional ventricular tachycardia. What is the most appropriate first-line drug?",
+  "opts": [
+   {
+    "t": "Amiodarone",
+    "ok": false,
+    "why": "Not effective first-line therapy in this condition."
+   },
+   {
+    "t": "Isoprenaline",
+    "ok": false,
+    "why": "Adrenergic stimulation triggers the arrhythmia."
+   },
+   {
+    "t": "Nadolol",
+    "ok": true,
+    "why": "This is catecholaminergic polymorphic VT, treated with a non-selective beta-blocker without intrinsic sympathomimetic activity."
+   },
+   {
+    "t": "Quinidine",
+    "ok": false,
+    "why": "Used in Brugada and short QT syndromes."
+   },
+   {
+    "t": "Digoxin",
+    "ok": false,
+    "why": "Promotes calcium overload and can provoke bidirectional VT."
+   }
+  ],
+  "flip": "Normal resting ECG plus exertional bidirectional VT equals CPVT: beta-blockade and exercise restriction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Heart Sounds",
+  "stem": "A 69-year-old woman has a second heart sound in which the split is heard in expiration and disappears in inspiration. Which finding would best explain this?",
+  "opts": [
+   {
+    "t": "Pulmonary stenosis",
+    "ok": false,
+    "why": "Delays pulmonary closure and widens the split."
+   },
+   {
+    "t": "Right bundle branch block",
+    "ok": false,
+    "why": "Delays pulmonary closure, widening the normal split."
+   },
+   {
+    "t": "Atrial septal defect",
+    "ok": false,
+    "why": "Causes wide, fixed splitting."
+   },
+   {
+    "t": "Left bundle branch block",
+    "ok": true,
+    "why": "Delayed left ventricular activation makes aortic closure follow pulmonary closure, reversing the split."
+   },
+   {
+    "t": "Severe mitral regurgitation",
+    "ok": false,
+    "why": "Early aortic closure widens rather than reverses the split."
+   }
+  ],
+  "flip": "Paradoxical splitting: late A2, as in LBBB or severe aortic stenosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Pulmonary Hypertension",
+  "stem": "Regarding pulmonary hypertension:",
+  "items": [
+   {
+    "t": "A mean pulmonary artery pressure above 20 mmHg at right heart catheterisation defines it",
+    "ok": true,
+    "why": "This is the current haemodynamic threshold."
+   },
+   {
+    "t": "A raised pulmonary capillary wedge pressure is typical of pulmonary arterial hypertension",
+    "ok": false,
+    "why": "Wedge pressure is 15 mmHg or less; a high value implies left heart disease."
+   },
+   {
+    "t": "Sildenafil acts by inhibiting phosphodiesterase type 5",
+    "ok": true,
+    "why": "It preserves cyclic GMP and causes pulmonary vasodilatation."
+   },
+   {
+    "t": "Bosentan requires monitoring of liver function",
+    "ok": true,
+    "why": "This endothelin receptor antagonist can be hepatotoxic."
+   },
+   {
+    "t": "Riociguat can safely be combined with sildenafil",
+    "ok": false,
+    "why": "The combination is contraindicated because of hypotension."
+   }
+  ],
+  "flip": "Confirm by catheter; PAH drugs target the endothelin, nitric oxide and prostacyclin pathways.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Infective Endocarditis",
+  "stem": "Regarding infective endocarditis:",
+  "items": [
+   {
+    "t": "Streptococcus gallolyticus bacteraemia should prompt colonoscopy",
+    "ok": true,
+    "why": "It is associated with colorectal neoplasia."
+   },
+   {
+    "t": "Coagulase-negative staphylococci are important in early prosthetic valve infection",
+    "ok": true,
+    "why": "Perioperative contamination with Staphylococcus epidermidis is typical."
+   },
+   {
+    "t": "New PR prolongation in aortic valve infection suggests an aortic root abscess",
+    "ok": true,
+    "why": "The abscess encroaches on the conducting system."
+   },
+   {
+    "t": "Roth spots are tender nodules in the finger pulps",
+    "ok": false,
+    "why": "Roth spots are retinal; tender pulp nodules are Osler nodes."
+   },
+   {
+    "t": "A single set of blood cultures is sufficient before antibiotics",
+    "ok": false,
+    "why": "At least three sets from separate venepunctures are advised where the patient is stable."
+   }
+  ],
+  "flip": "Lengthening PR interval in endocarditis is a surgical warning sign.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-cardiology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "cardiology",
+  "topic": "Hyperlipidaemia",
+  "stem": "Regarding lipid-lowering drugs:",
+  "items": [
+   {
+    "t": "Ezetimibe blocks intestinal cholesterol absorption via NPC1L1",
+    "ok": true,
+    "why": "It acts on this brush border transporter."
+   },
+   {
+    "t": "Fibrates act mainly through PPAR-alpha activation",
+    "ok": true,
+    "why": "This increases lipoprotein lipase activity and lowers triglycerides."
+   },
+   {
+    "t": "PCSK9 monoclonal antibodies increase degradation of LDL receptors",
+    "ok": false,
+    "why": "They prevent degradation, so more receptors recycle."
+   },
+   {
+    "t": "Inclisiran is a small interfering RNA that reduces hepatic PCSK9 synthesis",
+    "ok": true,
+    "why": "It silences PCSK9 messenger RNA and is dosed infrequently."
+   },
+   {
+    "t": "Bile acid sequestrants tend to lower serum triglycerides",
+    "ok": false,
+    "why": "They can raise triglycerides."
+   }
+  ],
+  "flip": "Most LDL-lowering therapy works by increasing hepatic LDL receptor numbers.",
+  "check": false
+ }
+]

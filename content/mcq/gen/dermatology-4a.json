@@ -1,790 +1,790 @@
 [
-  {
-    "id": "mrcp1g-dermatology-4a-01",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Bullous Pemphigoid",
-    "stem": "An 82-year-old woman has a 3-week history of intensely itchy, tense blisters on the flexor aspects of her thighs and forearms on an urticated erythematous base. Oral mucosa is spared. Which finding on perilesional skin biopsy is most consistent with the likely diagnosis?",
-    "opts": [
-      {
-        "t": "Linear IgG and C3 along the basement membrane zone on direct immunofluorescence",
-        "ok": true,
-        "why": "Bullous pemphigoid: autoantibodies to BP180/BP230 hemidesmosomal antigens give linear BMZ deposition."
-      },
-      {
-        "t": "Intercellular 'chicken-wire' IgG within the epidermis",
-        "ok": false,
-        "why": "Pattern of pemphigus vulgaris (desmoglein 3)."
-      },
-      {
-        "t": "Granular IgA in the dermal papillae",
-        "ok": false,
-        "why": "Dermatitis herpetiformis."
-      },
-      {
-        "t": "Suprabasal acantholysis",
-        "ok": false,
-        "why": "Pemphigus vulgaris; BP is subepidermal."
-      },
-      {
-        "t": "Full-thickness epidermal necrosis",
-        "ok": false,
-        "why": "SJS/TEN."
-      }
-    ],
-    "flip": "Elderly + tense itchy blisters, mucosa spared = BP: subepidermal split, linear IgG/C3 at BMZ.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-02",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Dermatitis Herpetiformis",
-    "stem": "A 28-year-old man has intensely itchy grouped vesicles and excoriations over his elbows, knees and buttocks. Anti-tissue transglutaminase IgA is markedly raised. What is the most appropriate first-line treatment for rapid relief of itch while other measures take effect?",
-    "opts": [
-      {
-        "t": "Dapsone",
-        "ok": true,
-        "why": "Gives rapid symptomatic control in DH; check G6PD first."
-      },
-      {
-        "t": "Oral prednisolone",
-        "ok": false,
-        "why": "Not the treatment of choice for DH."
-      },
-      {
-        "t": "Topical tacrolimus",
-        "ok": false,
-        "why": "Not first line for DH."
-      },
-      {
-        "t": "Methotrexate",
-        "ok": false,
-        "why": "No role in DH."
-      },
-      {
-        "t": "Oral aciclovir",
-        "ok": false,
-        "why": "DH is not viral despite its name."
-      }
-    ],
-    "flip": "DH: gluten-free diet is the long-term treatment; dapsone for rapid itch control (check G6PD).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-03",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Dermatomyositis",
-    "stem": "A 58-year-old woman presents with a violaceous rash over her upper eyelids, scaly papules over the knuckles and proximal muscle weakness. Creatine kinase is raised. Which investigation is most important next, given the association of this condition in her age group?",
-    "opts": [
-      {
-        "t": "Screening for underlying malignancy (e.g. CT chest/abdomen/pelvis)",
-        "ok": true,
-        "why": "Adult dermatomyositis is associated with malignancy, notably ovarian, lung, breast and GI."
-      },
-      {
-        "t": "Serum ACE",
-        "ok": false,
-        "why": "Sarcoidosis marker."
-      },
-      {
-        "t": "Anti-dsDNA antibodies",
-        "ok": false,
-        "why": "SLE-specific."
-      },
-      {
-        "t": "Thyroid function tests alone",
-        "ok": false,
-        "why": "Does not address the key association."
-      },
-      {
-        "t": "Nerve conduction studies",
-        "ok": false,
-        "why": "Myopathy, not neuropathy."
-      }
-    ],
-    "flip": "Heliotrope rash + Gottron papules + proximal weakness in an adult: screen for cancer.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-04",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Acne Vulgaris",
-    "stem": "A 19-year-old woman with moderate acne starts oral isotretinoin under dermatology supervision. Which of the following is mandatory before and during treatment?",
-    "opts": [
-      {
-        "t": "Enrolment in a pregnancy prevention programme with highly effective contraception",
-        "ok": true,
-        "why": "Isotretinoin is highly teratogenic."
-      },
-      {
-        "t": "Baseline audiometry",
-        "ok": false,
-        "why": "Not required."
-      },
-      {
-        "t": "Routine ECG",
-        "ok": false,
-        "why": "Not required."
-      },
-      {
-        "t": "Concurrent oral tetracycline",
-        "ok": false,
-        "why": "Contraindicated: risk of benign intracranial hypertension."
-      },
-      {
-        "t": "Annual chest X-ray",
-        "ok": false,
-        "why": "Not required."
-      }
-    ],
-    "flip": "Isotretinoin: teratogenic (pregnancy prevention), monitor lipids/LFTs and mood; avoid with tetracyclines.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-05",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Basal Cell Carcinoma",
-    "stem": "A 70-year-old man has a 6 mm pearly papule with rolled edges and telangiectasia at the medial canthus of his left eye. Biopsy confirms basal cell carcinoma. What is the most appropriate management?",
-    "opts": [
-      {
-        "t": "Mohs micrographic surgery",
-        "ok": true,
-        "why": "High-risk facial site where tissue sparing and margin control matter."
-      },
-      {
-        "t": "Topical imiquimod",
-        "ok": false,
-        "why": "For superficial BCC at low-risk sites."
-      },
-      {
-        "t": "Cryotherapy",
-        "ok": false,
-        "why": "Unsuitable for a high-risk periocular nodular BCC."
-      },
-      {
-        "t": "Observation only",
-        "ok": false,
-        "why": "BCC is locally destructive."
-      },
-      {
-        "t": "Oral vismodegib",
-        "ok": false,
-        "why": "Reserved for locally advanced/metastatic disease."
-      }
-    ],
-    "flip": "BCC at high-risk face sites (e.g. medial canthus): Mohs surgery.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-06",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Psoriasis",
-    "stem": "A 17-year-old girl develops the eruption shown on her back two weeks after a sore throat. The photograph shows numerous small, drop-like, salmon-pink scaly papules and plaques. What is the most likely diagnosis?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image45.webp",
-    "opts": [
-      {
-        "t": "Guttate psoriasis",
-        "ok": true,
-        "why": "Small drop-like scaly plaques on the trunk after streptococcal throat infection."
-      },
-      {
-        "t": "Pityriasis rosea",
-        "ok": false,
-        "why": "Herald patch and oval lesions along skin cleavage lines; collarette scale."
-      },
-      {
-        "t": "Secondary syphilis",
-        "ok": false,
-        "why": "Copper-coloured macules often involving palms and soles."
-      },
-      {
-        "t": "Tinea corporis",
-        "ok": false,
-        "why": "Few annular lesions with active scaly edge and central clearing."
-      },
-      {
-        "t": "Discoid eczema",
-        "ok": false,
-        "why": "Fewer, larger coin-shaped exudative plaques, often on limbs."
-      }
-    ],
-    "flip": "Guttate psoriasis: shower of drop-like plaques 2-4 weeks after streptococcal pharyngitis.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-07",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Psoriasis",
-    "stem": "A 35-year-old man has the lesion shown over his knee. The photograph shows a well-demarcated erythematous plaque on the extensor surface covered with thick silvery-white scale. Which nail finding would most support the diagnosis?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image90.webp",
-    "opts": [
-      {
-        "t": "Pitting and onycholysis",
-        "ok": true,
-        "why": "Classic psoriatic nail changes."
-      },
-      {
-        "t": "Koilonychia",
-        "ok": false,
-        "why": "Iron deficiency."
-      },
-      {
-        "t": "Beau's lines",
-        "ok": false,
-        "why": "Transient arrest of nail growth after systemic illness."
-      },
-      {
-        "t": "Splinter haemorrhages alone",
-        "ok": false,
-        "why": "Non-specific; trauma or endocarditis."
-      },
-      {
-        "t": "Pterygium of the nail",
-        "ok": false,
-        "why": "Lichen planus."
-      }
-    ],
-    "flip": "Chronic plaque psoriasis: extensor plaques with silvery scale; nails show pitting, onycholysis, oil spots.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-08",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Herpes Zoster",
-    "stem": "A 72-year-old man has a 3-day history of burning pain followed by the rash shown. The photograph shows clusters of vesicles on an erythematous base in a band across one side of the upper chest, not crossing the midline. Which is the most appropriate management?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image57.webp",
-    "opts": [
-      {
-        "t": "Oral aciclovir started within 72 hours of rash onset",
-        "ok": true,
-        "why": "Antivirals reduce acute pain and may reduce post-herpetic neuralgia, especially in older patients."
-      },
-      {
-        "t": "Topical corticosteroid",
-        "ok": false,
-        "why": "Not indicated and may worsen infection."
-      },
-      {
-        "t": "Oral flucloxacillin",
-        "ok": false,
-        "why": "Only if secondary bacterial infection."
-      },
-      {
-        "t": "Reassurance only, no treatment",
-        "ok": false,
-        "why": "Antivirals recommended for patients over 50."
-      },
-      {
-        "t": "Oral prednisolone alone",
-        "ok": false,
-        "why": "Steroid monotherapy is not recommended."
-      }
-    ],
-    "flip": "Shingles: unilateral dermatomal vesicles; start oral aciclovir/valaciclovir within 72 h, especially if over 50.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-09",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Rosacea",
-    "stem": "A 60-year-old man has had flushing for years and now has the facial appearance shown. The photograph shows marked bulbous, lobulated thickening of the nose with dilated pores and erythema of the cheeks. What is the most appropriate treatment for the nasal change?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image80.webp",
-    "opts": [
-      {
-        "t": "Referral for surgical or laser debulking",
-        "ok": true,
-        "why": "Rhinophyma is fibrotic tissue hypertrophy; it needs physical removal."
-      },
-      {
-        "t": "Topical metronidazole",
-        "ok": false,
-        "why": "Helps papulopustular rosacea, not established rhinophyma."
-      },
-      {
-        "t": "Topical brimonidine",
-        "ok": false,
-        "why": "Reduces transient erythema only."
-      },
-      {
-        "t": "Oral prednisolone",
-        "ok": false,
-        "why": "Steroids worsen rosacea."
-      },
-      {
-        "t": "Topical hydrocortisone",
-        "ok": false,
-        "why": "Steroids worsen rosacea."
-      }
-    ],
-    "flip": "Rhinophyma (phymatous rosacea): refer for surgery or ablative laser.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-10",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Rosacea",
-    "stem": "A 55-year-old woman has the facial rash shown. The photograph shows central facial erythema over the nose and cheeks with scattered papules and pustules, without comedones. What is the most appropriate first-line topical treatment for mild disease?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image38.webp",
-    "opts": [
-      {
-        "t": "Ivermectin cream",
-        "ok": true,
-        "why": "First-line topical for papulopustular rosacea (alternatives: azelaic acid, metronidazole)."
-      },
-      {
-        "t": "Topical clobetasol",
-        "ok": false,
-        "why": "Steroids worsen rosacea and can cause steroid rosacea."
-      },
-      {
-        "t": "Topical benzoyl peroxide with adapalene",
-        "ok": false,
-        "why": "Acne treatment; irritant in rosacea."
-      },
-      {
-        "t": "Oral isotretinoin as first line",
-        "ok": false,
-        "why": "Specialist option for refractory cases."
-      },
-      {
-        "t": "Topical tacrolimus",
-        "ok": false,
-        "why": "Not first line."
-      }
-    ],
-    "flip": "Rosacea: no comedones; mild papulopustular disease treated with topical ivermectin; avoid steroids.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-11",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Basal Cell Carcinoma",
-    "stem": "A 74-year-old retired farmer has the slowly enlarging lesion shown below his eye. The photograph shows a pink, shiny, pearly papule with a rolled edge and fine surface telangiectasia. What is the most likely diagnosis?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image108.webp",
-    "opts": [
-      {
-        "t": "Nodular basal cell carcinoma",
-        "ok": true,
-        "why": "Pearly papule with rolled edge and telangiectasia on sun-exposed face."
-      },
-      {
-        "t": "Seborrhoeic keratosis",
-        "ok": false,
-        "why": "Waxy, stuck-on, warty brown lesion."
-      },
-      {
-        "t": "Actinic keratosis",
-        "ok": false,
-        "why": "Rough scaly macule or papule, not pearly."
-      },
-      {
-        "t": "Amelanotic melanoma",
-        "ok": false,
-        "why": "Less likely; no rolled pearly edge, usually changes quickly."
-      },
-      {
-        "t": "Sebaceous hyperplasia",
-        "ok": false,
-        "why": "Small yellowish papules with central dell."
-      }
-    ],
-    "flip": "Nodular BCC: pearly papule, rolled edge, telangiectasia; locally invasive, rarely metastasises.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-12",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Leprosy",
-    "stem": "A 50-year-old man from India has the hand changes shown. The photograph shows shortening and resorption of several fingers with ulcers over the fingertips. He has glove-distribution loss of sensation and thickened ulnar nerves. Which treatment regimen is most appropriate for multibacillary disease?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image106.webp",
-    "opts": [
-      {
-        "t": "Rifampicin, dapsone and clofazimine",
-        "ok": true,
-        "why": "WHO multidrug therapy for multibacillary leprosy."
-      },
-      {
-        "t": "Rifampicin and isoniazid",
-        "ok": false,
-        "why": "Not a leprosy regimen."
-      },
-      {
-        "t": "Dapsone alone",
-        "ok": false,
-        "why": "Monotherapy leads to resistance."
-      },
-      {
-        "t": "Ciprofloxacin alone",
-        "ok": false,
-        "why": "Not used."
-      },
-      {
-        "t": "Intravenous benzylpenicillin",
-        "ok": false,
-        "why": "Treatment for syphilis."
-      }
-    ],
-    "flip": "Leprosy: anaesthesia leads to injury and digit resorption; MDT = rifampicin + dapsone + clofazimine.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-13",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Benign Skin Lesions",
-    "stem": "A 68-year-old man asks about the lesion shown on his back. The photograph shows a well-circumscribed, raised, greyish-brown lesion with a cracked, warty surface that looks 'stuck on' to the skin. What is the most likely diagnosis?",
-    "img": "./packs/notes/pashtaste1/img/dermatology/image61.webp",
-    "opts": [
-      {
-        "t": "Seborrhoeic keratosis",
-        "ok": true,
-        "why": "Benign stuck-on warty lesion common in older adults."
-      },
-      {
-        "t": "Nodular melanoma",
-        "ok": false,
-        "why": "Rapidly growing, smooth, often bleeding dark nodule."
-      },
-      {
-        "t": "Pigmented basal cell carcinoma",
-        "ok": false,
-        "why": "Pearly edge with telangiectasia."
-      },
-      {
-        "t": "Dermatofibroma",
-        "ok": false,
-        "why": "Firm papule that dimples on lateral pressure."
-      },
-      {
-        "t": "Actinic keratosis",
-        "ok": false,
-        "why": "Rough scaly lesion on sun-exposed skin, not stuck-on."
-      }
-    ],
-    "flip": "Seborrhoeic keratosis: benign, stuck-on, warty; sudden eruption of many = Leser-Trelat sign.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-14",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Acanthosis Nigricans and Palmaris",
-    "stem": "A 45-year-old woman with obesity and polycystic ovary syndrome has velvety, hyperpigmented thickening of the skin in her axillae and on the back of her neck. What is the most likely underlying mechanism?",
-    "opts": [
-      {
-        "t": "Insulin resistance with hyperinsulinaemia",
-        "ok": true,
-        "why": "High insulin stimulates IGF-1 receptors on keratinocytes and fibroblasts."
-      },
-      {
-        "t": "Excess ACTH",
-        "ok": false,
-        "why": "Causes generalised pigmentation, not velvety plaques."
-      },
-      {
-        "t": "Autoimmune melanocyte destruction",
-        "ok": false,
-        "why": "Vitiligo."
-      },
-      {
-        "t": "Iron deposition",
-        "ok": false,
-        "why": "Haemochromatosis gives bronze pigmentation."
-      },
-      {
-        "t": "Vitamin B3 deficiency",
-        "ok": false,
-        "why": "Pellagra gives photosensitive dermatitis."
-      }
-    ],
-    "flip": "Acanthosis nigricans: usually insulin resistance; sudden extensive onset suggests gastric adenocarcinoma.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-15",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Contact Dermatitis",
-    "stem": "A 30-year-old hairdresser develops itchy eczema on her hands. Patch testing is positive to paraphenylenediamine. Which type of hypersensitivity reaction is responsible?",
-    "opts": [
-      {
-        "t": "Type IV (delayed, T cell-mediated)",
-        "ok": true,
-        "why": "Allergic contact dermatitis is cell-mediated."
-      },
-      {
-        "t": "Type I (IgE-mediated)",
-        "ok": false,
-        "why": "Immediate urticaria/anaphylaxis."
-      },
-      {
-        "t": "Type II (antibody against cell-surface antigen)",
-        "ok": false,
-        "why": "E.g. pemphigus."
-      },
-      {
-        "t": "Type III (immune complex)",
-        "ok": false,
-        "why": "E.g. serum sickness."
-      },
-      {
-        "t": "Irritant, non-immune",
-        "ok": false,
-        "why": "Irritant dermatitis is not detected by patch testing."
-      }
-    ],
-    "flip": "Allergic contact dermatitis = type IV; diagnose with patch testing (prick testing is for type I).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-16",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Erythema Multiforme",
-    "stem": "A 24-year-old man develops target lesions with three concentric zones on his palms and the backs of his hands, with minimal mucosal involvement, a week after a cold sore. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Erythema multiforme minor",
-        "ok": true,
-        "why": "Typical targets on extremities; herpes simplex is the commonest trigger."
-      },
-      {
-        "t": "Stevens-Johnson syndrome",
-        "ok": false,
-        "why": "Atypical flat targets, marked mucosal involvement, usually drug-induced."
-      },
-      {
-        "t": "Urticaria",
-        "ok": false,
-        "why": "Wheals resolve within 24 hours."
-      },
-      {
-        "t": "Erythema nodosum",
-        "ok": false,
-        "why": "Tender nodules on the shins."
-      },
-      {
-        "t": "Bullous pemphigoid",
-        "ok": false,
-        "why": "Tense blisters in the elderly."
-      }
-    ],
-    "flip": "EM: typical targets on acral skin, commonest trigger HSV; recurrent EM can be prevented with aciclovir.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-17",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Drug-Induced Rashes",
-    "stem": "A 45-year-old woman develops fever, painful skin with flaccid blisters and erosions affecting 40% of her body surface area, with oral and conjunctival erosions, 2 weeks after starting carbamazepine. Nikolsky sign is positive. Which is the most important immediate step?",
-    "opts": [
-      {
-        "t": "Stop carbamazepine and transfer to a burns/intensive care unit",
-        "ok": true,
-        "why": "TEN (>30% BSA): withdraw the culprit and give supportive care in a specialist unit."
-      },
-      {
-        "t": "Start high-dose oral prednisolone and discharge",
-        "ok": false,
-        "why": "Needs specialist inpatient care."
-      },
-      {
-        "t": "Switch to phenytoin",
-        "ok": false,
-        "why": "Aromatic anticonvulsants may cross-react."
-      },
-      {
-        "t": "Oral antihistamine",
-        "ok": false,
-        "why": "Inadequate."
-      },
-      {
-        "t": "Prophylactic oral antibiotics",
-        "ok": false,
-        "why": "Not routine; treat proven infection."
-      }
-    ],
-    "flip": "TEN: >30% BSA detachment; stop drug, burns unit/ITU, SCORTEN for prognosis. HLA-B*1502 links carbamazepine with SJS/TEN.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-18",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Dermatitis Herpetiformis",
-    "stem": "Which HLA genotype is most strongly associated with dermatitis herpetiformis?",
-    "opts": [
-      {
-        "t": "HLA-DQ2",
-        "ok": true,
-        "why": "Shared with coeliac disease (also DQ8)."
-      },
-      {
-        "t": "HLA-B27",
-        "ok": false,
-        "why": "Spondyloarthropathies."
-      },
-      {
-        "t": "HLA-B51",
-        "ok": false,
-        "why": "Behcet disease."
-      },
-      {
-        "t": "HLA-DR4",
-        "ok": false,
-        "why": "Rheumatoid arthritis, pemphigus vulgaris."
-      },
-      {
-        "t": "HLA-Cw6",
-        "ok": false,
-        "why": "Psoriasis."
-      }
-    ],
-    "flip": "DH and coeliac disease: HLA-DQ2/DQ8.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-19",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Behçet Syndrome",
-    "stem": "A 30-year-old Turkish man has recurrent painful oral ulcers, genital ulcers and anterior uveitis. A sterile pustule develops 48 hours after a needle prick to his forearm. Which HLA allele is most associated with this condition?",
-    "opts": [
-      {
-        "t": "HLA-B51",
-        "ok": true,
-        "why": "Behcet syndrome; positive pathergy test."
-      },
-      {
-        "t": "HLA-B27",
-        "ok": false,
-        "why": "Reactive arthritis, ankylosing spondylitis."
-      },
-      {
-        "t": "HLA-DQ2",
-        "ok": false,
-        "why": "Coeliac disease."
-      },
-      {
-        "t": "HLA-DR3",
-        "ok": false,
-        "why": "SLE, type 1 diabetes."
-      },
-      {
-        "t": "HLA-B5801",
-        "ok": false,
-        "why": "Allopurinol hypersensitivity."
-      }
-    ],
-    "flip": "Behcet: oral + genital ulcers + uveitis, pathergy, HLA-B51; common along the Silk Road.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-dermatology-4a-20",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "dermatology",
-    "topic": "Arterial Ulcer",
-    "stem": "A 74-year-old smoker has a painful, punched-out ulcer over his lateral malleolus. The foot is cool and pale with absent pedal pulses, and pain is worse at night when the leg is elevated. Which investigation should be performed first?",
-    "opts": [
-      {
-        "t": "Ankle-brachial pressure index",
-        "ok": true,
-        "why": "ABPI <0.9 suggests peripheral arterial disease and guides management."
-      },
-      {
-        "t": "Wound swab for culture",
-        "ok": false,
-        "why": "Does not establish the cause."
-      },
-      {
-        "t": "Venous duplex for reflux",
-        "ok": false,
-        "why": "Venous ulcers are typically medial and less painful."
-      },
-      {
-        "t": "Skin biopsy",
-        "ok": false,
-        "why": "Only for atypical or non-healing ulcers."
-      },
-      {
-        "t": "Nerve conduction studies",
-        "ok": false,
-        "why": "Neuropathic ulcers are painless and on pressure points."
-      }
-    ],
-    "flip": "Arterial ulcer: painful, punched-out, lateral malleolus/toes; check ABPI. Never apply compression if ABPI is low.",
-    "check": false
-  }
+ {
+  "id": "mrcp1g-dermatology-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Bullous Pemphigoid",
+  "stem": "An 82-year-old woman has a 3-week history of intensely itchy, tense blisters on the flexor aspects of her thighs and forearms on an urticated erythematous base. Oral mucosa is spared. Which finding on perilesional skin biopsy is most consistent with the likely diagnosis?",
+  "opts": [
+   {
+    "t": "Linear IgG and C3 along the basement membrane zone on direct immunofluorescence",
+    "ok": true,
+    "why": "Bullous pemphigoid: autoantibodies to BP180/BP230 hemidesmosomal antigens give linear BMZ deposition."
+   },
+   {
+    "t": "Intercellular 'chicken-wire' IgG within the epidermis",
+    "ok": false,
+    "why": "Pattern of pemphigus vulgaris (desmoglein 3)."
+   },
+   {
+    "t": "Granular IgA in the dermal papillae",
+    "ok": false,
+    "why": "Dermatitis herpetiformis."
+   },
+   {
+    "t": "Suprabasal acantholysis",
+    "ok": false,
+    "why": "Pemphigus vulgaris; BP is subepidermal."
+   },
+   {
+    "t": "Full-thickness epidermal necrosis",
+    "ok": false,
+    "why": "SJS/TEN."
+   }
+  ],
+  "flip": "Elderly + tense itchy blisters, mucosa spared = BP: subepidermal split, linear IgG/C3 at BMZ.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Dermatitis Herpetiformis",
+  "stem": "A 28-year-old man has intensely itchy grouped vesicles and excoriations over his elbows, knees and buttocks. Anti-tissue transglutaminase IgA is markedly raised. What is the most appropriate first-line treatment for rapid relief of itch while other measures take effect?",
+  "opts": [
+   {
+    "t": "Dapsone",
+    "ok": true,
+    "why": "Gives rapid symptomatic control in DH; check G6PD first."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Not the treatment of choice for DH."
+   },
+   {
+    "t": "Topical tacrolimus",
+    "ok": false,
+    "why": "Not first line for DH."
+   },
+   {
+    "t": "Methotrexate",
+    "ok": false,
+    "why": "No role in DH."
+   },
+   {
+    "t": "Oral aciclovir",
+    "ok": false,
+    "why": "DH is not viral despite its name."
+   }
+  ],
+  "flip": "DH: gluten-free diet is the long-term treatment; dapsone for rapid itch control (check G6PD).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Dermatomyositis",
+  "stem": "A 58-year-old woman presents with a violaceous rash over her upper eyelids, scaly papules over the knuckles and proximal muscle weakness. Creatine kinase is raised. Which investigation is most important next, given the association of this condition in her age group?",
+  "opts": [
+   {
+    "t": "Screening for underlying malignancy (e.g. CT chest/abdomen/pelvis)",
+    "ok": true,
+    "why": "Adult dermatomyositis is associated with malignancy, notably ovarian, lung, breast and GI."
+   },
+   {
+    "t": "Serum ACE",
+    "ok": false,
+    "why": "Sarcoidosis marker."
+   },
+   {
+    "t": "Anti-dsDNA antibodies",
+    "ok": false,
+    "why": "SLE-specific."
+   },
+   {
+    "t": "Thyroid function tests alone",
+    "ok": false,
+    "why": "Does not address the key association."
+   },
+   {
+    "t": "Nerve conduction studies",
+    "ok": false,
+    "why": "Myopathy, not neuropathy."
+   }
+  ],
+  "flip": "Heliotrope rash + Gottron papules + proximal weakness in an adult: screen for cancer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Acne Vulgaris",
+  "stem": "A 19-year-old woman with moderate acne starts oral isotretinoin under dermatology supervision. Which of the following is mandatory before and during treatment?",
+  "opts": [
+   {
+    "t": "Enrolment in a pregnancy prevention programme with highly effective contraception",
+    "ok": true,
+    "why": "Isotretinoin is highly teratogenic."
+   },
+   {
+    "t": "Baseline audiometry",
+    "ok": false,
+    "why": "Not required."
+   },
+   {
+    "t": "Routine ECG",
+    "ok": false,
+    "why": "Not required."
+   },
+   {
+    "t": "Concurrent oral tetracycline",
+    "ok": false,
+    "why": "Contraindicated: risk of benign intracranial hypertension."
+   },
+   {
+    "t": "Annual chest X-ray",
+    "ok": false,
+    "why": "Not required."
+   }
+  ],
+  "flip": "Isotretinoin: teratogenic (pregnancy prevention), monitor lipids/LFTs and mood; avoid with tetracyclines.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Basal Cell Carcinoma",
+  "stem": "A 70-year-old man has a 6 mm pearly papule with rolled edges and telangiectasia at the medial canthus of his left eye. Biopsy confirms basal cell carcinoma. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Mohs micrographic surgery",
+    "ok": true,
+    "why": "High-risk facial site where tissue sparing and margin control matter."
+   },
+   {
+    "t": "Topical imiquimod",
+    "ok": false,
+    "why": "For superficial BCC at low-risk sites."
+   },
+   {
+    "t": "Cryotherapy",
+    "ok": false,
+    "why": "Unsuitable for a high-risk periocular nodular BCC."
+   },
+   {
+    "t": "Observation only",
+    "ok": false,
+    "why": "BCC is locally destructive."
+   },
+   {
+    "t": "Oral vismodegib",
+    "ok": false,
+    "why": "Reserved for locally advanced/metastatic disease."
+   }
+  ],
+  "flip": "BCC at high-risk face sites (e.g. medial canthus): Mohs surgery.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Psoriasis",
+  "stem": "A 17-year-old girl develops the eruption shown on her back two weeks after a sore throat. The photograph shows numerous small, drop-like, salmon-pink scaly papules and plaques. What is the most likely diagnosis?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image45.webp",
+  "opts": [
+   {
+    "t": "Guttate psoriasis",
+    "ok": true,
+    "why": "Small drop-like scaly plaques on the trunk after streptococcal throat infection."
+   },
+   {
+    "t": "Pityriasis rosea",
+    "ok": false,
+    "why": "Herald patch and oval lesions along skin cleavage lines; collarette scale."
+   },
+   {
+    "t": "Secondary syphilis",
+    "ok": false,
+    "why": "Copper-coloured macules often involving palms and soles."
+   },
+   {
+    "t": "Tinea corporis",
+    "ok": false,
+    "why": "Few annular lesions with active scaly edge and central clearing."
+   },
+   {
+    "t": "Discoid eczema",
+    "ok": false,
+    "why": "Fewer, larger coin-shaped exudative plaques, often on limbs."
+   }
+  ],
+  "flip": "Guttate psoriasis: shower of drop-like plaques 2-4 weeks after streptococcal pharyngitis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Psoriasis",
+  "stem": "A 35-year-old man has the lesion shown over his knee. The photograph shows a well-demarcated erythematous plaque on the extensor surface covered with thick silvery-white scale. Which nail finding would most support the diagnosis?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image90.webp",
+  "opts": [
+   {
+    "t": "Pitting and onycholysis",
+    "ok": true,
+    "why": "Classic psoriatic nail changes."
+   },
+   {
+    "t": "Koilonychia",
+    "ok": false,
+    "why": "Iron deficiency."
+   },
+   {
+    "t": "Beau's lines",
+    "ok": false,
+    "why": "Transient arrest of nail growth after systemic illness."
+   },
+   {
+    "t": "Splinter haemorrhages alone",
+    "ok": false,
+    "why": "Non-specific; trauma or endocarditis."
+   },
+   {
+    "t": "Pterygium of the nail",
+    "ok": false,
+    "why": "Lichen planus."
+   }
+  ],
+  "flip": "Chronic plaque psoriasis: extensor plaques with silvery scale; nails show pitting, onycholysis, oil spots.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Herpes Zoster",
+  "stem": "A 72-year-old man has a 3-day history of burning pain followed by the rash shown. The photograph shows clusters of vesicles on an erythematous base in a band across one side of the upper chest, not crossing the midline. Which is the most appropriate management?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image57.webp",
+  "opts": [
+   {
+    "t": "Oral aciclovir started within 72 hours of rash onset",
+    "ok": true,
+    "why": "Antivirals reduce acute pain and may reduce post-herpetic neuralgia, especially in older patients."
+   },
+   {
+    "t": "Topical corticosteroid",
+    "ok": false,
+    "why": "Not indicated and may worsen infection."
+   },
+   {
+    "t": "Oral flucloxacillin",
+    "ok": false,
+    "why": "Only if secondary bacterial infection."
+   },
+   {
+    "t": "Reassurance only, no treatment",
+    "ok": false,
+    "why": "Antivirals recommended for patients over 50."
+   },
+   {
+    "t": "Oral prednisolone alone",
+    "ok": false,
+    "why": "Steroid monotherapy is not recommended."
+   }
+  ],
+  "flip": "Shingles: unilateral dermatomal vesicles; start oral aciclovir/valaciclovir within 72 h, especially if over 50.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Rosacea",
+  "stem": "A 60-year-old man has had flushing for years and now has the facial appearance shown. The photograph shows marked bulbous, lobulated thickening of the nose with dilated pores and erythema of the cheeks. What is the most appropriate treatment for the nasal change?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image80.webp",
+  "opts": [
+   {
+    "t": "Referral for surgical or laser debulking",
+    "ok": true,
+    "why": "Rhinophyma is fibrotic tissue hypertrophy; it needs physical removal."
+   },
+   {
+    "t": "Topical metronidazole",
+    "ok": false,
+    "why": "Helps papulopustular rosacea, not established rhinophyma."
+   },
+   {
+    "t": "Topical brimonidine",
+    "ok": false,
+    "why": "Reduces transient erythema only."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Steroids worsen rosacea."
+   },
+   {
+    "t": "Topical hydrocortisone",
+    "ok": false,
+    "why": "Steroids worsen rosacea."
+   }
+  ],
+  "flip": "Rhinophyma (phymatous rosacea): refer for surgery or ablative laser.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Rosacea",
+  "stem": "A 55-year-old woman has the facial rash shown. The photograph shows central facial erythema over the nose and cheeks with scattered papules and pustules, without comedones. What is the most appropriate first-line topical treatment for mild disease?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image38.webp",
+  "opts": [
+   {
+    "t": "Ivermectin cream",
+    "ok": true,
+    "why": "First-line topical for papulopustular rosacea (alternatives: azelaic acid, metronidazole)."
+   },
+   {
+    "t": "Topical clobetasol",
+    "ok": false,
+    "why": "Steroids worsen rosacea and can cause steroid rosacea."
+   },
+   {
+    "t": "Topical benzoyl peroxide with adapalene",
+    "ok": false,
+    "why": "Acne treatment; irritant in rosacea."
+   },
+   {
+    "t": "Topical fusidic acid",
+    "ok": false,
+    "why": "Not a recommended treatment for rosacea and promotes resistance."
+   },
+   {
+    "t": "Topical tacrolimus",
+    "ok": false,
+    "why": "Not first line."
+   }
+  ],
+  "flip": "Rosacea: no comedones; mild papulopustular disease treated with topical ivermectin; avoid steroids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Basal Cell Carcinoma",
+  "stem": "A 74-year-old retired farmer has the slowly enlarging lesion shown below his eye. The photograph shows a pink, shiny, pearly papule with a rolled edge and fine surface telangiectasia. What is the most likely diagnosis?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image108.webp",
+  "opts": [
+   {
+    "t": "Nodular basal cell carcinoma",
+    "ok": true,
+    "why": "Pearly papule with rolled edge and telangiectasia on sun-exposed face."
+   },
+   {
+    "t": "Seborrhoeic keratosis",
+    "ok": false,
+    "why": "Waxy, stuck-on, warty brown lesion."
+   },
+   {
+    "t": "Actinic keratosis",
+    "ok": false,
+    "why": "Rough scaly macule or papule, not pearly."
+   },
+   {
+    "t": "Amelanotic melanoma",
+    "ok": false,
+    "why": "Less likely; no rolled pearly edge, usually changes quickly."
+   },
+   {
+    "t": "Sebaceous hyperplasia",
+    "ok": false,
+    "why": "Small yellowish papules with central dell."
+   }
+  ],
+  "flip": "Nodular BCC: pearly papule, rolled edge, telangiectasia; locally invasive, rarely metastasises.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Leprosy",
+  "stem": "A 50-year-old man from India has the hand changes shown. The photograph shows shortening and resorption of several fingers with ulcers over the fingertips. He has glove-distribution loss of sensation and thickened ulnar nerves. Which treatment regimen is most appropriate for multibacillary disease?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image106.webp",
+  "opts": [
+   {
+    "t": "Rifampicin, dapsone and clofazimine",
+    "ok": true,
+    "why": "WHO multidrug therapy for multibacillary leprosy."
+   },
+   {
+    "t": "Rifampicin and isoniazid",
+    "ok": false,
+    "why": "Not a leprosy regimen."
+   },
+   {
+    "t": "Dapsone alone",
+    "ok": false,
+    "why": "Monotherapy leads to resistance."
+   },
+   {
+    "t": "Ciprofloxacin alone",
+    "ok": false,
+    "why": "Not used."
+   },
+   {
+    "t": "Intravenous benzylpenicillin",
+    "ok": false,
+    "why": "Treatment for syphilis."
+   }
+  ],
+  "flip": "Leprosy: anaesthesia leads to injury and digit resorption; MDT = rifampicin + dapsone + clofazimine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Benign Skin Lesions",
+  "stem": "A 68-year-old man asks about the lesion shown on his back. The photograph shows a well-circumscribed, raised, greyish-brown lesion with a cracked, warty surface that looks 'stuck on' to the skin. What is the most likely diagnosis?",
+  "img": "./packs/notes/pashtaste1/img/dermatology/image61.webp",
+  "opts": [
+   {
+    "t": "Seborrhoeic keratosis",
+    "ok": true,
+    "why": "Benign stuck-on warty lesion common in older adults."
+   },
+   {
+    "t": "Nodular melanoma",
+    "ok": false,
+    "why": "Rapidly growing, smooth, often bleeding dark nodule."
+   },
+   {
+    "t": "Pigmented basal cell carcinoma",
+    "ok": false,
+    "why": "Pearly edge with telangiectasia."
+   },
+   {
+    "t": "Dermatofibroma",
+    "ok": false,
+    "why": "Firm papule that dimples on lateral pressure."
+   },
+   {
+    "t": "Actinic keratosis",
+    "ok": false,
+    "why": "Rough scaly lesion on sun-exposed skin, not stuck-on."
+   }
+  ],
+  "flip": "Seborrhoeic keratosis: benign, stuck-on, warty; sudden eruption of many = Leser-Trelat sign.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Acanthosis Nigricans and Palmaris",
+  "stem": "A 45-year-old woman with obesity and polycystic ovary syndrome has velvety, hyperpigmented thickening of the skin in her axillae and on the back of her neck. What is the most likely underlying mechanism?",
+  "opts": [
+   {
+    "t": "Insulin resistance with hyperinsulinaemia",
+    "ok": true,
+    "why": "High insulin stimulates IGF-1 receptors on keratinocytes and fibroblasts."
+   },
+   {
+    "t": "Excess ACTH",
+    "ok": false,
+    "why": "Causes generalised pigmentation, not velvety plaques."
+   },
+   {
+    "t": "Autoimmune melanocyte destruction",
+    "ok": false,
+    "why": "Vitiligo."
+   },
+   {
+    "t": "Iron deposition",
+    "ok": false,
+    "why": "Haemochromatosis gives bronze pigmentation."
+   },
+   {
+    "t": "Vitamin B3 deficiency",
+    "ok": false,
+    "why": "Pellagra gives photosensitive dermatitis."
+   }
+  ],
+  "flip": "Acanthosis nigricans: usually insulin resistance; sudden extensive onset suggests gastric adenocarcinoma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Contact Dermatitis",
+  "stem": "A 30-year-old hairdresser develops itchy eczema on her hands. Patch testing is positive to paraphenylenediamine. Which type of hypersensitivity reaction is responsible?",
+  "opts": [
+   {
+    "t": "Type IV (delayed, T cell-mediated)",
+    "ok": true,
+    "why": "Allergic contact dermatitis is cell-mediated."
+   },
+   {
+    "t": "Type I (IgE-mediated)",
+    "ok": false,
+    "why": "Immediate urticaria/anaphylaxis."
+   },
+   {
+    "t": "Type II (antibody against cell-surface antigen)",
+    "ok": false,
+    "why": "E.g. pemphigus."
+   },
+   {
+    "t": "Type III (immune complex)",
+    "ok": false,
+    "why": "E.g. serum sickness."
+   },
+   {
+    "t": "Irritant, non-immune",
+    "ok": false,
+    "why": "Irritant dermatitis is not detected by patch testing."
+   }
+  ],
+  "flip": "Allergic contact dermatitis = type IV; diagnose with patch testing (prick testing is for type I).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Erythema Multiforme",
+  "stem": "A 24-year-old man develops target lesions with three concentric zones on his palms and the backs of his hands, with minimal mucosal involvement, a week after a cold sore. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Erythema multiforme minor",
+    "ok": true,
+    "why": "Typical targets on extremities; herpes simplex is the commonest trigger."
+   },
+   {
+    "t": "Stevens-Johnson syndrome",
+    "ok": false,
+    "why": "Atypical flat targets, marked mucosal involvement, usually drug-induced."
+   },
+   {
+    "t": "Urticaria",
+    "ok": false,
+    "why": "Wheals resolve within 24 hours."
+   },
+   {
+    "t": "Erythema nodosum",
+    "ok": false,
+    "why": "Tender nodules on the shins."
+   },
+   {
+    "t": "Bullous pemphigoid",
+    "ok": false,
+    "why": "Tense blisters in the elderly."
+   }
+  ],
+  "flip": "EM: typical targets on acral skin, commonest trigger HSV; recurrent EM can be prevented with aciclovir.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Drug-Induced Rashes",
+  "stem": "A 45-year-old woman develops fever, painful skin with flaccid blisters and erosions affecting 40% of her body surface area, with oral and conjunctival erosions, 2 weeks after starting carbamazepine. Nikolsky sign is positive. Which is the most important immediate step?",
+  "opts": [
+   {
+    "t": "Stop carbamazepine and transfer to a burns/intensive care unit",
+    "ok": true,
+    "why": "TEN (>30% BSA): withdraw the culprit and give supportive care in a specialist unit."
+   },
+   {
+    "t": "Start high-dose oral prednisolone and discharge",
+    "ok": false,
+    "why": "Needs specialist inpatient care."
+   },
+   {
+    "t": "Switch to phenytoin",
+    "ok": false,
+    "why": "Aromatic anticonvulsants may cross-react."
+   },
+   {
+    "t": "Oral antihistamine",
+    "ok": false,
+    "why": "Inadequate."
+   },
+   {
+    "t": "Prophylactic oral antibiotics",
+    "ok": false,
+    "why": "Not routine; treat proven infection."
+   }
+  ],
+  "flip": "TEN: >30% BSA detachment; stop drug, burns unit/ITU, SCORTEN for prognosis. HLA-B*1502 links carbamazepine with SJS/TEN.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Dermatitis Herpetiformis",
+  "stem": "Which HLA genotype is most strongly associated with dermatitis herpetiformis?",
+  "opts": [
+   {
+    "t": "HLA-DQ2",
+    "ok": true,
+    "why": "Shared with coeliac disease (also DQ8)."
+   },
+   {
+    "t": "HLA-B27",
+    "ok": false,
+    "why": "Spondyloarthropathies."
+   },
+   {
+    "t": "HLA-B51",
+    "ok": false,
+    "why": "Behcet disease."
+   },
+   {
+    "t": "HLA-DR4",
+    "ok": false,
+    "why": "Rheumatoid arthritis, pemphigus vulgaris."
+   },
+   {
+    "t": "HLA-Cw6",
+    "ok": false,
+    "why": "Psoriasis."
+   }
+  ],
+  "flip": "DH and coeliac disease: HLA-DQ2/DQ8.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Behçet Syndrome",
+  "stem": "A 30-year-old Turkish man has recurrent painful oral ulcers, genital ulcers and anterior uveitis. A sterile pustule develops 48 hours after a needle prick to his forearm. Which HLA allele is most associated with this condition?",
+  "opts": [
+   {
+    "t": "HLA-B51",
+    "ok": true,
+    "why": "Behcet syndrome; positive pathergy test."
+   },
+   {
+    "t": "HLA-B27",
+    "ok": false,
+    "why": "Reactive arthritis, ankylosing spondylitis."
+   },
+   {
+    "t": "HLA-DQ2",
+    "ok": false,
+    "why": "Coeliac disease."
+   },
+   {
+    "t": "HLA-DR3",
+    "ok": false,
+    "why": "SLE, type 1 diabetes."
+   },
+   {
+    "t": "HLA-B5801",
+    "ok": false,
+    "why": "Allopurinol hypersensitivity."
+   }
+  ],
+  "flip": "Behcet: oral + genital ulcers + uveitis, pathergy, HLA-B51; common along the Silk Road.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-dermatology-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "dermatology",
+  "topic": "Arterial Ulcer",
+  "stem": "A 74-year-old smoker has a painful, punched-out ulcer over his lateral malleolus. The foot is cool and pale with absent pedal pulses, and pain is worse at night when the leg is elevated. Which investigation should be performed first?",
+  "opts": [
+   {
+    "t": "Ankle-brachial pressure index",
+    "ok": true,
+    "why": "ABPI <0.9 suggests peripheral arterial disease and guides management."
+   },
+   {
+    "t": "Wound swab for culture",
+    "ok": false,
+    "why": "Does not establish the cause."
+   },
+   {
+    "t": "Venous duplex for reflux",
+    "ok": false,
+    "why": "Venous ulcers are typically medial and less painful."
+   },
+   {
+    "t": "Skin biopsy",
+    "ok": false,
+    "why": "Only for atypical or non-healing ulcers."
+   },
+   {
+    "t": "Nerve conduction studies",
+    "ok": false,
+    "why": "Neuropathic ulcers are painless and on pressure points."
+   }
+  ],
+  "flip": "Arterial ulcer: painful, punched-out, lateral malleolus/toes; check ABPI. Never apply compression if ABPI is low.",
+  "check": false
+ }
 ]

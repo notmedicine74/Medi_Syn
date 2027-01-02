@@ -1,782 +1,782 @@
 [
-  {
-    "id": "mrcp1g-psychiatry-4a-01",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 34-year-old man with schizophrenia started haloperidol 2 weeks ago. He also takes clarithromycin for a chest infection. He has a brief syncopal episode. ECG shows sinus rhythm 64/min with a corrected QT interval (QTc) of 540 ms. Serum potassium is 3.2 mmol/L. Which is the most appropriate immediate action?",
-    "opts": [
-      {
-        "t": "Stop haloperidol and clarithromycin, correct potassium and magnesium, and monitor on cardiac telemetry",
-        "ok": true,
-        "why": "QTc >500 ms with syncope: remove all QT-prolonging drugs, correct electrolytes, monitor for torsades."
-      },
-      {
-        "t": "Continue haloperidol and repeat ECG in 1 month",
-        "ok": false,
-        "why": "QTc >500 ms with syncope needs urgent action, not routine review."
-      },
-      {
-        "t": "Switch haloperidol to intramuscular haloperidol",
-        "ok": false,
-        "why": "Same drug, same QT risk; IM route does not reduce it."
-      },
-      {
-        "t": "Start oral amiodarone",
-        "ok": false,
-        "why": "Amiodarone further prolongs QT."
-      },
-      {
-        "t": "Add a second antipsychotic at low dose",
-        "ok": false,
-        "why": "Combining antipsychotics increases QT risk."
-      }
-    ],
-    "flip": "QTc >500 ms on an antipsychotic: stop QT-prolonging drugs, correct K+/Mg2+, telemetry.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-02",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 52-year-old woman on long-term lithium for bipolar disorder is started on a new drug by her GP. Ten days later she has coarse tremor, vomiting, diarrhoea and ataxia. Serum lithium (12 hours post-dose) is 2.1 mmol/L (previously 0.7 mmol/L). Creatinine has risen from 78 to 128 micromol/L. Which drug is the most likely cause?",
-    "opts": [
-      {
-        "t": "Bendroflumethiazide",
-        "ok": true,
-        "why": "Thiazides reduce renal lithium clearance and are a classic precipitant of toxicity."
-      },
-      {
-        "t": "Amlodipine",
-        "ok": false,
-        "why": "Calcium-channel blockers do not usually raise lithium levels significantly."
-      },
-      {
-        "t": "Paracetamol",
-        "ok": false,
-        "why": "Paracetamol does not interact with lithium clearance."
-      },
-      {
-        "t": "Theophylline",
-        "ok": false,
-        "why": "Theophylline increases lithium excretion, lowering levels."
-      },
-      {
-        "t": "Doxazosin",
-        "ok": false,
-        "why": "Alpha-blockers do not raise lithium levels."
-      }
-    ],
-    "flip": "Thiazides, ACE inhibitors/ARBs and NSAIDs raise lithium levels; check level 12 h post-dose.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-03",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 41-year-old man with bipolar disorder is being started on lithium. Which set of baseline tests is most appropriate before starting treatment?",
-    "opts": [
-      {
-        "t": "Renal function (U&E/eGFR), thyroid function, ECG if cardiac risk factors, weight/BMI and calcium",
-        "ok": true,
-        "why": "Lithium is renally cleared and causes hypothyroidism, hypercalcaemia and ECG changes."
-      },
-      {
-        "t": "Liver function tests and amylase only",
-        "ok": false,
-        "why": "Hepatotoxicity/pancreatitis monitoring is for valproate, not lithium."
-      },
-      {
-        "t": "Full blood count weekly for 18 weeks",
-        "ok": false,
-        "why": "Weekly FBC monitoring is for clozapine (agranulocytosis)."
-      },
-      {
-        "t": "HLA-B*1502 genotyping",
-        "ok": false,
-        "why": "HLA-B*1502 is screened before carbamazepine in some Asian populations."
-      },
-      {
-        "t": "Serum prolactin and visual fields",
-        "ok": false,
-        "why": "Prolactin relevance is for antipsychotics, not lithium."
-      }
-    ],
-    "flip": "Lithium baseline: U&E/eGFR, TFTs, calcium, weight, ECG if cardiac risk; then levels every 3 months in year 1.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-04",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 27-year-old man with treatment-resistant schizophrenia started clozapine 3 weeks ago. He presents with sore throat and fever of 38.6 C. Full blood count: haemoglobin 142 g/L, white cell count 2.1 x10^9/L, neutrophils 0.9 x10^9/L, platelets 210 x10^9/L. What is the most appropriate management?",
-    "opts": [
-      {
-        "t": "Stop clozapine immediately and treat as neutropenic sepsis",
-        "ok": true,
-        "why": "Neutrophils <1.5 x10^9/L on clozapine (red result) mandates stopping and urgent infection management."
-      },
-      {
-        "t": "Continue clozapine and repeat FBC in 1 week",
-        "ok": false,
-        "why": "A red result requires immediate cessation."
-      },
-      {
-        "t": "Halve the clozapine dose",
-        "ok": false,
-        "why": "Dose reduction does not prevent agranulocytosis progression."
-      },
-      {
-        "t": "Add lithium to raise the neutrophil count and continue clozapine",
-        "ok": false,
-        "why": "Not appropriate in acute neutropenia with fever."
-      },
-      {
-        "t": "Switch to carbamazepine as an adjunct",
-        "ok": false,
-        "why": "Carbamazepine also causes marrow suppression; contraindicated with clozapine."
-      }
-    ],
-    "flip": "Clozapine + fever/sore throat: urgent FBC; neutrophils <1.5 = stop and manage as possible neutropenic sepsis.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-05",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Anorexia Nervosa",
-    "stem": "A 19-year-old woman with anorexia nervosa (BMI 13.2 kg/m^2) is admitted. ECG shows sinus bradycardia 38/min and QTc 490 ms. Bloods: potassium 2.9 mmol/L, phosphate 0.9 mmol/L, magnesium 0.7 mmol/L. Which complication is she at greatest risk of during the first week of nutritional replacement?",
-    "opts": [
-      {
-        "t": "Refeeding syndrome with hypophosphataemia",
-        "ok": true,
-        "why": "Insulin surge on refeeding drives phosphate, potassium and magnesium into cells, causing arrhythmia and heart failure."
-      },
-      {
-        "t": "Hypercalcaemia",
-        "ok": false,
-        "why": "Not a feature of refeeding."
-      },
-      {
-        "t": "Hyperkalaemia",
-        "ok": false,
-        "why": "Refeeding causes hypokalaemia, not hyperkalaemia."
-      },
-      {
-        "t": "Diabetic ketoacidosis",
-        "ok": false,
-        "why": "Not expected in anorexia refeeding."
-      },
-      {
-        "t": "Hypernatraemia",
-        "ok": false,
-        "why": "Sodium and fluid retention occur, but hypernatraemia is not the key risk."
-      }
-    ],
-    "flip": "Refeeding: falling phosphate, K+, Mg2+ in first days; start low and supplement electrolytes and thiamine.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-06",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychogenic Polydipsia",
-    "stem": "A 38-year-old man with schizophrenia on olanzapine has a seizure on the ward. He has been seen drinking from taps repeatedly. Bloods: sodium 119 mmol/L, plasma osmolality 248 mOsm/kg. Urine osmolality is 70 mOsm/kg. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Psychogenic polydipsia",
-        "ok": true,
-        "why": "Hyponatraemia with maximally dilute urine (<100 mOsm/kg) indicates water excess with appropriate ADH suppression."
-      },
-      {
-        "t": "SIADH secondary to olanzapine",
-        "ok": false,
-        "why": "SIADH gives inappropriately concentrated urine (>100 mOsm/kg)."
-      },
-      {
-        "t": "Cranial diabetes insipidus",
-        "ok": false,
-        "why": "DI causes high-normal sodium and high plasma osmolality."
-      },
-      {
-        "t": "Addison's disease",
-        "ok": false,
-        "why": "Urine would not be maximally dilute; expect hyperkalaemia and raised urine sodium."
-      },
-      {
-        "t": "Lithium-induced nephrogenic diabetes insipidus",
-        "ok": false,
-        "why": "He is not on lithium and DI does not cause hyponatraemia."
-      }
-    ],
-    "flip": "Low sodium + urine osmolality <100 mOsm/kg = primary polydipsia, not SIADH.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-07",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 45-year-old woman has taken lithium for 12 years. She reports passing large volumes of urine and constant thirst. Serum lithium is 0.6 mmol/L, sodium 146 mmol/L, glucose 5.1 mmol/L. After water deprivation, urine osmolality remains 180 mOsm/kg and does not rise after desmopressin. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Lithium-induced nephrogenic diabetes insipidus",
-        "ok": true,
-        "why": "Lithium impairs collecting-duct response to ADH; no rise after desmopressin confirms a renal cause."
-      },
-      {
-        "t": "Cranial diabetes insipidus",
-        "ok": false,
-        "why": "Cranial DI concentrates urine after desmopressin."
-      },
-      {
-        "t": "Psychogenic polydipsia",
-        "ok": false,
-        "why": "Urine would concentrate with water deprivation and sodium would be low-normal."
-      },
-      {
-        "t": "Lithium toxicity",
-        "ok": false,
-        "why": "Level 0.6 mmol/L is within the therapeutic range."
-      },
-      {
-        "t": "Type 2 diabetes mellitus",
-        "ok": false,
-        "why": "Glucose is normal."
-      }
-    ],
-    "flip": "Lithium polyuria unresponsive to desmopressin = nephrogenic DI.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-08",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 23-year-old man with first-episode psychosis is started on olanzapine. Which monitoring is most appropriate at 12 weeks?",
-    "opts": [
-      {
-        "t": "Weight, waist circumference, fasting glucose or HbA1c, lipid profile and blood pressure",
-        "ok": true,
-        "why": "Olanzapine has high metabolic risk; NICE advises metabolic review at 12 weeks."
-      },
-      {
-        "t": "Weekly full blood count",
-        "ok": false,
-        "why": "Weekly FBC is a clozapine requirement."
-      },
-      {
-        "t": "Serum drug level every 3 months",
-        "ok": false,
-        "why": "Routine levels are for lithium, not olanzapine."
-      },
-      {
-        "t": "Annual thyroid function only",
-        "ok": false,
-        "why": "Thyroid monitoring relates to lithium."
-      },
-      {
-        "t": "Echocardiogram",
-        "ok": false,
-        "why": "Not routine; myocarditis screening is associated with clozapine."
-      }
-    ],
-    "flip": "Antipsychotics: weight weekly for 6 weeks, then metabolic bloods at 12 weeks, 1 year, then annually.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-09",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 31-year-old woman started risperidone 4 months ago. She reports amenorrhoea and galactorrhoea. Pregnancy test is negative. Serum prolactin is 2,400 mU/L (normal <500). What is the most likely mechanism?",
-    "opts": [
-      {
-        "t": "D2 receptor blockade in the tuberoinfundibular pathway",
-        "ok": true,
-        "why": "Dopamine tonically inhibits prolactin; D2 blockade removes this inhibition."
-      },
-      {
-        "t": "5-HT2A antagonism in the frontal cortex",
-        "ok": false,
-        "why": "This relates to reduced EPS and negative symptoms, not prolactin."
-      },
-      {
-        "t": "D2 blockade in the nigrostriatal pathway",
-        "ok": false,
-        "why": "Nigrostriatal blockade causes extrapyramidal side-effects."
-      },
-      {
-        "t": "Muscarinic antagonism",
-        "ok": false,
-        "why": "Causes anticholinergic effects, not hyperprolactinaemia."
-      },
-      {
-        "t": "H1 antagonism",
-        "ok": false,
-        "why": "Causes sedation and weight gain."
-      }
-    ],
-    "flip": "Risperidone and amisulpride are most prolactin-raising; aripiprazole lowers prolactin.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-10",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 29-year-old man was given intramuscular haloperidol 2 days ago. He now has temperature 39.8 C, rigidity, confusion, BP 168/104 mmHg and pulse 124/min. Creatine kinase is 18,000 U/L. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Neuroleptic malignant syndrome",
-        "ok": true,
-        "why": "Hyperthermia, lead-pipe rigidity, autonomic instability and very high CK after a D2 antagonist."
-      },
-      {
-        "t": "Serotonin syndrome",
-        "ok": false,
-        "why": "Typically clonus and hyperreflexia after serotonergic drugs, onset within hours."
-      },
-      {
-        "t": "Acute dystonia",
-        "ok": false,
-        "why": "No fever or high CK; causes sustained muscle spasm."
-      },
-      {
-        "t": "Malignant hyperthermia",
-        "ok": false,
-        "why": "Follows volatile anaesthetics or suxamethonium."
-      },
-      {
-        "t": "Tardive dyskinesia",
-        "ok": false,
-        "why": "Late involuntary movements, no fever."
-      }
-    ],
-    "flip": "NMS: fever, rigidity, autonomic instability, high CK; stop antipsychotic, cool, dantrolene/bromocriptine.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-11",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Bulimia Nervosa",
-    "stem": "A 22-year-old woman presents with palpitations and weakness. She has bilateral parotid swelling and calluses on the dorsum of her right hand. ECG shows sinus rhythm with flattened T waves, prominent U waves and a prolonged QT interval. Which blood result is most likely?",
-    "opts": [
-      {
-        "t": "Hypokalaemic metabolic alkalosis",
-        "ok": true,
-        "why": "Self-induced vomiting loses H+ and Cl-, with renal K+ loss; low K+ causes U waves."
-      },
-      {
-        "t": "Hyperkalaemic metabolic acidosis",
-        "ok": false,
-        "why": "Vomiting does not cause hyperkalaemia; ECG would show peaked T waves."
-      },
-      {
-        "t": "Hypercalcaemia",
-        "ok": false,
-        "why": "Hypercalcaemia shortens the QT interval."
-      },
-      {
-        "t": "Normal anion gap acidosis with hypokalaemia",
-        "ok": false,
-        "why": "Seen with laxative abuse/diarrhoea, not vomiting."
-      },
-      {
-        "t": "Hypernatraemia",
-        "ok": false,
-        "why": "Does not explain the ECG or examination findings."
-      }
-    ],
-    "flip": "Bulimia with vomiting: hypokalaemic hypochloraemic metabolic alkalosis, U waves on ECG.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-12",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Suicide",
-    "stem": "A 36-year-old woman is brought in 3 hours after an overdose of amitriptyline. GCS 11, pulse 128/min, BP 88/54 mmHg. ECG shows sinus tachycardia with QRS duration 140 ms and a prominent terminal R wave in aVR. Arterial pH is 7.29. What is the most appropriate first-line treatment?",
-    "opts": [
-      {
-        "t": "Intravenous sodium bicarbonate",
-        "ok": true,
-        "why": "Alkalinisation and sodium load reverse TCA sodium-channel blockade, narrowing QRS and reducing arrhythmia risk."
-      },
-      {
-        "t": "Intravenous flumazenil",
-        "ok": false,
-        "why": "Contraindicated: may precipitate seizures in TCA overdose."
-      },
-      {
-        "t": "Intravenous amiodarone",
-        "ok": false,
-        "why": "Class III antiarrhythmics worsen QT and are avoided."
-      },
-      {
-        "t": "Intravenous flecainide",
-        "ok": false,
-        "why": "Class Ic sodium-channel blocker worsens TCA cardiotoxicity."
-      },
-      {
-        "t": "Activated charcoal alone",
-        "ok": false,
-        "why": "Charcoal is not adequate treatment for established cardiotoxicity."
-      }
-    ],
-    "flip": "TCA overdose with QRS >100 ms or acidosis: IV sodium bicarbonate.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-13",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Generalised Anxiety Disorder",
-    "stem": "A 68-year-old man with generalised anxiety disorder is considered for an SSRI. He takes omeprazole and has a baseline ECG showing QTc 470 ms. Which SSRI is most important to avoid or use only at restricted dose because of dose-dependent QT prolongation?",
-    "opts": [
-      {
-        "t": "Citalopram",
-        "ok": true,
-        "why": "MHRA advises dose-dependent QT prolongation; max 20 mg in over-65s; omeprazole raises levels."
-      },
-      {
-        "t": "Sertraline",
-        "ok": false,
-        "why": "Sertraline has low QT risk and is the preferred SSRI in cardiac disease."
-      },
-      {
-        "t": "Fluoxetine",
-        "ok": false,
-        "why": "Less QT risk; main issues are long half-life and interactions."
-      },
-      {
-        "t": "Paroxetine",
-        "ok": false,
-        "why": "Main issues are discontinuation symptoms, not QT."
-      },
-      {
-        "t": "Fluvoxamine",
-        "ok": false,
-        "why": "Not the SSRI with the specific QT safety warning."
-      }
-    ],
-    "flip": "Citalopram/escitalopram prolong QT: avoid with long QT; sertraline preferred in cardiac disease.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-14",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Attention Deficit Hyperactivity Disorder",
-    "stem": "A 9-year-old boy is diagnosed with ADHD and methylphenidate is planned. His older brother died suddenly aged 19 of a suspected cardiac cause. Examination is normal. Which assessment is most important before starting treatment?",
-    "opts": [
-      {
-        "t": "ECG and cardiology review",
-        "ok": true,
-        "why": "Sudden cardiac death in a first-degree relative under 40 warrants ECG and cardiology review before a stimulant (NICE NG87)."
-      },
-      {
-        "t": "EEG",
-        "ok": false,
-        "why": "Not routinely required before stimulants."
-      },
-      {
-        "t": "MRI brain",
-        "ok": false,
-        "why": "No indication."
-      },
-      {
-        "t": "Thyroid function tests",
-        "ok": false,
-        "why": "Not mandated before methylphenidate."
-      },
-      {
-        "t": "Liver function tests",
-        "ok": false,
-        "why": "Atomoxetine carries hepatotoxicity warnings; not the key test here."
-      }
-    ],
-    "flip": "Before ADHD stimulants: height, weight, BP, HR; ECG if cardiac history or family history of sudden death.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-15",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 48-year-old man with bipolar disorder on lithium for 6 years has routine monitoring. Serum lithium 0.7 mmol/L, TSH 9.8 mU/L (0.4-4.0), free T4 9 pmol/L (10-22), adjusted calcium 2.75 mmol/L. ECG shows sinus rhythm with T-wave flattening. What is the most appropriate next step for his thyroid result?",
-    "opts": [
-      {
-        "t": "Start levothyroxine and continue lithium",
-        "ok": true,
-        "why": "Lithium-induced hypothyroidism is treated with levothyroxine; lithium need not be stopped."
-      },
-      {
-        "t": "Stop lithium immediately",
-        "ok": false,
-        "why": "Hypothyroidism alone is not an indication to stop effective lithium."
-      },
-      {
-        "t": "Start carbimazole",
-        "ok": false,
-        "why": "Carbimazole treats hyperthyroidism."
-      },
-      {
-        "t": "Reduce lithium dose to achieve a level of 0.2 mmol/L",
-        "ok": false,
-        "why": "Subtherapeutic; does not treat hypothyroidism."
-      },
-      {
-        "t": "No action; repeat in 12 months",
-        "ok": false,
-        "why": "Overt hypothyroidism (low T4) needs treatment."
-      }
-    ],
-    "flip": "Lithium: hypothyroidism (treat with levothyroxine), hyperparathyroidism/hypercalcaemia, benign T-wave flattening.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-16",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 44-year-old woman with schizophrenia has been taking haloperidol. A routine ECG shows sinus rhythm 72/min with QTc 485 ms; electrolytes are normal. She remains psychotic and needs ongoing antipsychotic treatment. Which antipsychotic is the most appropriate switch to minimise QT risk?",
-    "opts": [
-      {
-        "t": "Aripiprazole",
-        "ok": true,
-        "why": "Aripiprazole has minimal QT-prolonging effect and is preferred when QTc is borderline."
-      },
-      {
-        "t": "Pimozide",
-        "ok": false,
-        "why": "High QT risk; ECG monitoring mandatory."
-      },
-      {
-        "t": "Sertindole",
-        "ok": false,
-        "why": "Marked QT prolongation; restricted use."
-      },
-      {
-        "t": "Intravenous haloperidol",
-        "ok": false,
-        "why": "IV haloperidol carries the greatest QT/torsades risk."
-      },
-      {
-        "t": "Quetiapine at high dose combined with citalopram",
-        "ok": false,
-        "why": "Combining QT-prolonging drugs increases risk."
-      }
-    ],
-    "flip": "Low QT risk antipsychotics: aripiprazole (also lurasidone); high risk: pimozide, sertindole, IV haloperidol.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-17",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 60-year-old woman on lithium presents confused with myoclonic jerks. Serum lithium 3.8 mmol/L, eGFR 22 mL/min/1.73m^2. She has stopped vomiting after IV fluids but remains drowsy. What is the most appropriate management?",
-    "opts": [
-      {
-        "t": "Haemodialysis",
-        "ok": true,
-        "why": "Severe lithium toxicity with neurological features and renal impairment is an indication for haemodialysis."
-      },
-      {
-        "t": "Activated charcoal",
-        "ok": false,
-        "why": "Charcoal does not bind lithium."
-      },
-      {
-        "t": "Oral sodium bicarbonate",
-        "ok": false,
-        "why": "Not an effective treatment for lithium toxicity."
-      },
-      {
-        "t": "Forced diuresis with furosemide",
-        "ok": false,
-        "why": "Loop diuretics can worsen sodium depletion and lithium retention."
-      },
-      {
-        "t": "Intravenous dantrolene",
-        "ok": false,
-        "why": "Used for NMS/malignant hyperthermia, not lithium toxicity."
-      }
-    ],
-    "flip": "Lithium toxicity: stop lithium, IV fluids; haemodialysis if severe neuro features or renal failure. Charcoal ineffective.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-18",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Narcolepsy",
-    "stem": "A 21-year-old student has excessive daytime sleepiness and episodes of sudden knee buckling when laughing. Which investigation finding most strongly supports type 1 narcolepsy?",
-    "opts": [
-      {
-        "t": "Low CSF hypocretin (orexin)",
-        "ok": true,
-        "why": "CSF hypocretin deficiency is characteristic of narcolepsy with cataplexy."
-      },
-      {
-        "t": "Raised CSF protein",
-        "ok": false,
-        "why": "Not a feature of narcolepsy."
-      },
-      {
-        "t": "Prolonged mean sleep latency (>15 min) on MSLT",
-        "ok": false,
-        "why": "Narcolepsy shows short sleep latency (≤8 min) with ≥2 SOREMPs."
-      },
-      {
-        "t": "Oxygen desaturation index >30/hour",
-        "ok": false,
-        "why": "Indicates obstructive sleep apnoea."
-      },
-      {
-        "t": "Absence of HLA-DQB1*06:02",
-        "ok": false,
-        "why": "Type 1 narcolepsy is strongly associated with HLA-DQB1*06:02."
-      }
-    ],
-    "flip": "Narcolepsy type 1: cataplexy, low CSF orexin, HLA-DQB1*06:02, MSLT short latency + SOREMPs.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-19",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Anorexia Nervosa",
-    "stem": "A 17-year-old girl with anorexia nervosa has BMI 14 kg/m^2. Which finding is most consistent with her diagnosis rather than an alternative cause of weight loss?",
-    "opts": [
-      {
-        "t": "Raised cortisol with low LH and FSH",
-        "ok": true,
-        "why": "Anorexia causes hypercortisolaemia and hypogonadotrophic hypogonadism."
-      },
-      {
-        "t": "Raised free T4 with suppressed TSH",
-        "ok": false,
-        "why": "Suggests hyperthyroidism; anorexia gives low T3/sick euthyroid."
-      },
-      {
-        "t": "High LH and FSH",
-        "ok": false,
-        "why": "Gonadotrophins are low in anorexia."
-      },
-      {
-        "t": "Low cortisol with raised ACTH",
-        "ok": false,
-        "why": "Suggests Addison's disease."
-      },
-      {
-        "t": "Raised HbA1c",
-        "ok": false,
-        "why": "Suggests diabetes."
-      }
-    ],
-    "flip": "Anorexia: high cortisol and GH; low LH/FSH, T3, oestrogen; bradycardia and hypokalaemia.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-psychiatry-4a-20",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "psychiatry",
-    "topic": "Psychosis",
-    "stem": "A 32-year-old man with schizophrenia had haloperidol increased 3 days ago. He now has sustained upward deviation of the eyes and neck twisting. Observations are normal and CK is normal. What is the most appropriate treatment?",
-    "opts": [
-      {
-        "t": "Intramuscular procyclidine",
-        "ok": true,
-        "why": "Acute dystonia responds rapidly to an anticholinergic."
-      },
-      {
-        "t": "Oral propranolol",
-        "ok": false,
-        "why": "Used for akathisia."
-      },
-      {
-        "t": "Intravenous dantrolene",
-        "ok": false,
-        "why": "For NMS, which has fever and raised CK."
-      },
-      {
-        "t": "Tetrabenazine",
-        "ok": false,
-        "why": "Used for tardive dyskinesia/chorea."
-      },
-      {
-        "t": "Increase haloperidol dose",
-        "ok": false,
-        "why": "Worsens extrapyramidal side-effects."
-      }
-    ],
-    "flip": "Acute dystonia (oculogyric crisis) within days of antipsychotic: procyclidine.",
-    "check": false
-  }
+ {
+  "id": "mrcp1g-psychiatry-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 34-year-old man with schizophrenia started haloperidol 2 weeks ago. He also takes clarithromycin for a chest infection. He has a brief syncopal episode. ECG shows sinus rhythm 64/min with a corrected QT interval (QTc) of 540 ms. Serum potassium is 3.2 mmol/L. Which is the most appropriate immediate action?",
+  "opts": [
+   {
+    "t": "Stop haloperidol and clarithromycin, correct potassium and magnesium, and monitor on cardiac telemetry",
+    "ok": true,
+    "why": "QTc >500 ms with syncope: remove all QT-prolonging drugs, correct electrolytes, monitor for torsades."
+   },
+   {
+    "t": "Continue haloperidol and repeat ECG in 1 month",
+    "ok": false,
+    "why": "QTc >500 ms with syncope needs urgent action, not routine review."
+   },
+   {
+    "t": "Switch haloperidol to intramuscular haloperidol",
+    "ok": false,
+    "why": "Same drug, same QT risk; IM route does not reduce it."
+   },
+   {
+    "t": "Start oral amiodarone",
+    "ok": false,
+    "why": "Amiodarone further prolongs QT."
+   },
+   {
+    "t": "Add a second antipsychotic at low dose",
+    "ok": false,
+    "why": "Combining antipsychotics increases QT risk."
+   }
+  ],
+  "flip": "QTc >500 ms on an antipsychotic: stop QT-prolonging drugs, correct K+/Mg2+, telemetry.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 52-year-old woman on long-term lithium for bipolar disorder is started on a new drug by her GP. Ten days later she has coarse tremor, vomiting, diarrhoea and ataxia. Serum lithium (12 hours post-dose) is 2.1 mmol/L (previously 0.7 mmol/L). Creatinine has risen from 78 to 128 micromol/L. Which drug is the most likely cause?",
+  "opts": [
+   {
+    "t": "Bendroflumethiazide",
+    "ok": true,
+    "why": "Thiazides reduce renal lithium clearance and are a classic precipitant of toxicity."
+   },
+   {
+    "t": "Amlodipine",
+    "ok": false,
+    "why": "Calcium-channel blockers do not usually raise lithium levels significantly."
+   },
+   {
+    "t": "Paracetamol",
+    "ok": false,
+    "why": "Paracetamol does not interact with lithium clearance."
+   },
+   {
+    "t": "Theophylline",
+    "ok": false,
+    "why": "Theophylline increases lithium excretion, lowering levels."
+   },
+   {
+    "t": "Doxazosin",
+    "ok": false,
+    "why": "Alpha-blockers do not raise lithium levels."
+   }
+  ],
+  "flip": "Thiazides, ACE inhibitors/ARBs and NSAIDs raise lithium levels; check level 12 h post-dose.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 41-year-old man with bipolar disorder is being started on lithium. Which set of baseline tests is most appropriate before starting treatment?",
+  "opts": [
+   {
+    "t": "Renal function (U&E/eGFR), thyroid function, ECG if cardiac risk factors, weight/BMI and calcium",
+    "ok": true,
+    "why": "Lithium is renally cleared and causes hypothyroidism, hypercalcaemia and ECG changes."
+   },
+   {
+    "t": "Liver function tests and amylase only",
+    "ok": false,
+    "why": "Hepatotoxicity/pancreatitis monitoring is for valproate, not lithium."
+   },
+   {
+    "t": "Full blood count weekly for 18 weeks",
+    "ok": false,
+    "why": "Weekly FBC monitoring is for clozapine (agranulocytosis)."
+   },
+   {
+    "t": "HLA-B*1502 genotyping",
+    "ok": false,
+    "why": "HLA-B*1502 is screened before carbamazepine in some Asian populations."
+   },
+   {
+    "t": "Serum prolactin and visual fields",
+    "ok": false,
+    "why": "Prolactin relevance is for antipsychotics, not lithium."
+   }
+  ],
+  "flip": "Lithium baseline: U&E/eGFR, TFTs, calcium, weight, ECG if cardiac risk; then levels every 3 months in year 1.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 27-year-old man with treatment-resistant schizophrenia started clozapine 3 weeks ago. He presents with sore throat and fever of 38.6 C. Full blood count: haemoglobin 142 g/L, white cell count 2.1 x10^9/L, neutrophils 0.9 x10^9/L, platelets 210 x10^9/L. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Stop clozapine immediately and treat as neutropenic sepsis",
+    "ok": true,
+    "why": "Neutrophils <1.5 x10^9/L on clozapine (red result) mandates stopping and urgent infection management."
+   },
+   {
+    "t": "Continue clozapine and repeat FBC in 1 week",
+    "ok": false,
+    "why": "A red result requires immediate cessation."
+   },
+   {
+    "t": "Halve the clozapine dose",
+    "ok": false,
+    "why": "Dose reduction does not prevent agranulocytosis progression."
+   },
+   {
+    "t": "Add lithium to raise the neutrophil count and continue clozapine",
+    "ok": false,
+    "why": "Not appropriate in acute neutropenia with fever."
+   },
+   {
+    "t": "Switch to carbamazepine as an adjunct",
+    "ok": false,
+    "why": "Carbamazepine also causes marrow suppression; contraindicated with clozapine."
+   }
+  ],
+  "flip": "Clozapine + fever/sore throat: urgent FBC; neutrophils <1.5 = stop and manage as possible neutropenic sepsis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Anorexia Nervosa",
+  "stem": "A 19-year-old woman with anorexia nervosa (BMI 13.2 kg/m^2) is admitted. ECG shows sinus bradycardia 38/min and QTc 490 ms. Bloods: potassium 2.9 mmol/L, phosphate 0.9 mmol/L, magnesium 0.7 mmol/L. Which complication is she at greatest risk of during the first week of nutritional replacement?",
+  "opts": [
+   {
+    "t": "Refeeding syndrome with hypophosphataemia",
+    "ok": true,
+    "why": "Insulin surge on refeeding drives phosphate, potassium and magnesium into cells, causing arrhythmia and heart failure."
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Not a feature of refeeding."
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Refeeding causes hypokalaemia, not hyperkalaemia."
+   },
+   {
+    "t": "Diabetic ketoacidosis",
+    "ok": false,
+    "why": "Not expected in anorexia refeeding."
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Sodium and fluid retention occur, but hypernatraemia is not the key risk."
+   }
+  ],
+  "flip": "Refeeding: falling phosphate, K+, Mg2+ in first days; start low and supplement electrolytes and thiamine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychogenic Polydipsia",
+  "stem": "A 38-year-old man with schizophrenia on olanzapine has a seizure on the ward. He has been seen drinking from taps repeatedly. Bloods: sodium 119 mmol/L, plasma osmolality 248 mOsm/kg. Urine osmolality is 70 mOsm/kg. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Psychogenic polydipsia",
+    "ok": true,
+    "why": "Hyponatraemia with maximally dilute urine (<100 mOsm/kg) indicates water excess with appropriate ADH suppression."
+   },
+   {
+    "t": "SIADH secondary to olanzapine",
+    "ok": false,
+    "why": "SIADH gives inappropriately concentrated urine (>100 mOsm/kg)."
+   },
+   {
+    "t": "Cranial diabetes insipidus",
+    "ok": false,
+    "why": "DI causes high-normal sodium and high plasma osmolality."
+   },
+   {
+    "t": "Addison's disease",
+    "ok": false,
+    "why": "Urine would not be maximally dilute; expect hyperkalaemia and raised urine sodium."
+   },
+   {
+    "t": "Lithium-induced nephrogenic diabetes insipidus",
+    "ok": false,
+    "why": "He is not on lithium and DI does not cause hyponatraemia."
+   }
+  ],
+  "flip": "Low sodium + urine osmolality <100 mOsm/kg = primary polydipsia, not SIADH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 45-year-old woman has taken lithium for 12 years. She reports passing large volumes of urine and constant thirst. Serum lithium is 0.6 mmol/L, sodium 146 mmol/L, glucose 5.1 mmol/L. After water deprivation, urine osmolality remains 180 mOsm/kg and does not rise after desmopressin. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Lithium-induced nephrogenic diabetes insipidus",
+    "ok": true,
+    "why": "Lithium impairs collecting-duct response to ADH; no rise after desmopressin confirms a renal cause."
+   },
+   {
+    "t": "Cranial diabetes insipidus",
+    "ok": false,
+    "why": "Cranial DI concentrates urine after desmopressin."
+   },
+   {
+    "t": "Psychogenic polydipsia",
+    "ok": false,
+    "why": "Urine would concentrate with water deprivation and sodium would be low-normal."
+   },
+   {
+    "t": "Lithium toxicity",
+    "ok": false,
+    "why": "Level 0.6 mmol/L is within the therapeutic range."
+   },
+   {
+    "t": "Type 2 diabetes mellitus",
+    "ok": false,
+    "why": "Glucose is normal."
+   }
+  ],
+  "flip": "Lithium polyuria unresponsive to desmopressin = nephrogenic DI.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 23-year-old man with first-episode psychosis is started on olanzapine. Which monitoring is most appropriate at 12 weeks?",
+  "opts": [
+   {
+    "t": "Weight, waist circumference, fasting glucose or HbA1c, lipid profile and blood pressure",
+    "ok": true,
+    "why": "Olanzapine has high metabolic risk; NICE advises metabolic review at 12 weeks."
+   },
+   {
+    "t": "Weekly full blood count",
+    "ok": false,
+    "why": "Weekly FBC is a clozapine requirement."
+   },
+   {
+    "t": "Serum drug level every 3 months",
+    "ok": false,
+    "why": "Routine levels are for lithium, not olanzapine."
+   },
+   {
+    "t": "Annual thyroid function only",
+    "ok": false,
+    "why": "Thyroid monitoring relates to lithium."
+   },
+   {
+    "t": "Echocardiogram",
+    "ok": false,
+    "why": "Not routine; myocarditis screening is associated with clozapine."
+   }
+  ],
+  "flip": "Antipsychotics: weight weekly for 6 weeks, then metabolic bloods at 12 weeks, 1 year, then annually.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 31-year-old woman started risperidone 4 months ago. She reports amenorrhoea and galactorrhoea. Pregnancy test is negative. Serum prolactin is 2,400 mU/L (normal <500). What is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "D2 receptor blockade in the tuberoinfundibular pathway",
+    "ok": true,
+    "why": "Dopamine tonically inhibits prolactin; D2 blockade removes this inhibition."
+   },
+   {
+    "t": "5-HT2A antagonism in the frontal cortex",
+    "ok": false,
+    "why": "This relates to reduced EPS and negative symptoms, not prolactin."
+   },
+   {
+    "t": "D2 blockade in the nigrostriatal pathway",
+    "ok": false,
+    "why": "Nigrostriatal blockade causes extrapyramidal side-effects."
+   },
+   {
+    "t": "Muscarinic antagonism",
+    "ok": false,
+    "why": "Causes anticholinergic effects, not hyperprolactinaemia."
+   },
+   {
+    "t": "H1 antagonism",
+    "ok": false,
+    "why": "Causes sedation and weight gain."
+   }
+  ],
+  "flip": "Risperidone and amisulpride are most prolactin-raising; aripiprazole lowers prolactin.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 29-year-old man was given intramuscular haloperidol 2 days ago. He now has temperature 39.8 C, rigidity, confusion, BP 168/104 mmHg and pulse 124/min. Creatine kinase is 18,000 U/L. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Neuroleptic malignant syndrome",
+    "ok": true,
+    "why": "Hyperthermia, lead-pipe rigidity, autonomic instability and very high CK after a D2 antagonist."
+   },
+   {
+    "t": "Serotonin syndrome",
+    "ok": false,
+    "why": "Typically clonus and hyperreflexia after serotonergic drugs, onset within hours."
+   },
+   {
+    "t": "Acute dystonia",
+    "ok": false,
+    "why": "No fever or high CK; causes sustained muscle spasm."
+   },
+   {
+    "t": "Malignant hyperthermia",
+    "ok": false,
+    "why": "Follows volatile anaesthetics or suxamethonium."
+   },
+   {
+    "t": "Tardive dyskinesia",
+    "ok": false,
+    "why": "Late involuntary movements, no fever."
+   }
+  ],
+  "flip": "NMS: fever, rigidity, autonomic instability, high CK; stop antipsychotic, cool, dantrolene/bromocriptine.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Bulimia Nervosa",
+  "stem": "A 22-year-old woman presents with palpitations and weakness. She has bilateral parotid swelling and calluses on the dorsum of her right hand. ECG shows sinus rhythm with flattened T waves, prominent U waves and a prolonged QT interval. Which blood result is most likely?",
+  "opts": [
+   {
+    "t": "Hypokalaemic metabolic alkalosis",
+    "ok": true,
+    "why": "Self-induced vomiting loses H+ and Cl-, with renal K+ loss; low K+ causes U waves."
+   },
+   {
+    "t": "Hyperkalaemic metabolic acidosis",
+    "ok": false,
+    "why": "Vomiting does not cause hyperkalaemia; ECG would show peaked T waves."
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Hypercalcaemia shortens the QT interval."
+   },
+   {
+    "t": "Normal anion gap acidosis with hypokalaemia",
+    "ok": false,
+    "why": "Seen with laxative abuse/diarrhoea, not vomiting."
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Does not explain the ECG or examination findings."
+   }
+  ],
+  "flip": "Bulimia with vomiting: hypokalaemic hypochloraemic metabolic alkalosis, U waves on ECG.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Suicide",
+  "stem": "A 36-year-old woman is brought in 3 hours after an overdose of amitriptyline. GCS 11, pulse 128/min, BP 88/54 mmHg. ECG shows sinus tachycardia with QRS duration 140 ms and a prominent terminal R wave in aVR. Arterial pH is 7.29. What is the most appropriate first-line treatment?",
+  "opts": [
+   {
+    "t": "Intravenous sodium bicarbonate",
+    "ok": true,
+    "why": "Alkalinisation and sodium load reverse TCA sodium-channel blockade, narrowing QRS and reducing arrhythmia risk."
+   },
+   {
+    "t": "Intravenous flumazenil",
+    "ok": false,
+    "why": "Contraindicated: may precipitate seizures in TCA overdose."
+   },
+   {
+    "t": "Intravenous amiodarone",
+    "ok": false,
+    "why": "Class III antiarrhythmics worsen QT and are avoided."
+   },
+   {
+    "t": "Intravenous flecainide",
+    "ok": false,
+    "why": "Class Ic sodium-channel blocker worsens TCA cardiotoxicity."
+   },
+   {
+    "t": "Activated charcoal alone",
+    "ok": false,
+    "why": "Charcoal is not adequate treatment for established cardiotoxicity."
+   }
+  ],
+  "flip": "TCA overdose with QRS >100 ms or acidosis: IV sodium bicarbonate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Generalised Anxiety Disorder",
+  "stem": "A 68-year-old man with generalised anxiety disorder is considered for an SSRI. He takes omeprazole and has a baseline ECG showing QTc 470 ms. Which SSRI is most important to avoid or use only at restricted dose because of dose-dependent QT prolongation?",
+  "opts": [
+   {
+    "t": "Citalopram",
+    "ok": true,
+    "why": "MHRA advises dose-dependent QT prolongation; max 20 mg in over-65s; omeprazole raises levels."
+   },
+   {
+    "t": "Sertraline",
+    "ok": false,
+    "why": "Sertraline has low QT risk and is the preferred SSRI in cardiac disease."
+   },
+   {
+    "t": "Fluoxetine",
+    "ok": false,
+    "why": "Less QT risk; main issues are long half-life and interactions."
+   },
+   {
+    "t": "Paroxetine",
+    "ok": false,
+    "why": "Main issues are discontinuation symptoms, not QT."
+   },
+   {
+    "t": "Fluvoxamine",
+    "ok": false,
+    "why": "Not the SSRI with the specific QT safety warning."
+   }
+  ],
+  "flip": "Citalopram/escitalopram prolong QT: avoid with long QT; sertraline preferred in cardiac disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Attention Deficit Hyperactivity Disorder",
+  "stem": "A 9-year-old boy is diagnosed with ADHD and methylphenidate is planned. His older brother died suddenly aged 19 of a suspected cardiac cause. Examination is normal. Which assessment is most important before starting treatment?",
+  "opts": [
+   {
+    "t": "ECG and cardiology review",
+    "ok": true,
+    "why": "Sudden cardiac death in a first-degree relative under 40 warrants ECG and cardiology review before a stimulant (NICE NG87)."
+   },
+   {
+    "t": "EEG",
+    "ok": false,
+    "why": "Not routinely required before stimulants."
+   },
+   {
+    "t": "MRI brain",
+    "ok": false,
+    "why": "No indication."
+   },
+   {
+    "t": "Thyroid function tests",
+    "ok": false,
+    "why": "Not mandated before methylphenidate."
+   },
+   {
+    "t": "Liver function tests",
+    "ok": false,
+    "why": "Atomoxetine carries hepatotoxicity warnings; not the key test here."
+   }
+  ],
+  "flip": "Before ADHD stimulants: height, weight, BP, HR; ECG if cardiac history or family history of sudden death.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 48-year-old man with bipolar disorder on lithium for 6 years has routine monitoring. Serum lithium 0.7 mmol/L, TSH 9.8 mU/L (0.4-4.0), free T4 9 pmol/L (10-22), adjusted calcium 2.75 mmol/L. ECG shows sinus rhythm with T-wave flattening. What is the most appropriate next step for his thyroid result?",
+  "opts": [
+   {
+    "t": "Start levothyroxine and continue lithium",
+    "ok": true,
+    "why": "Lithium-induced hypothyroidism is treated with levothyroxine; lithium need not be stopped."
+   },
+   {
+    "t": "Stop lithium immediately",
+    "ok": false,
+    "why": "Hypothyroidism alone is not an indication to stop effective lithium."
+   },
+   {
+    "t": "Start carbimazole",
+    "ok": false,
+    "why": "Carbimazole treats hyperthyroidism."
+   },
+   {
+    "t": "Reduce lithium dose to achieve a level of 0.2 mmol/L",
+    "ok": false,
+    "why": "Subtherapeutic; does not treat hypothyroidism."
+   },
+   {
+    "t": "No action; repeat in 12 months",
+    "ok": false,
+    "why": "Overt hypothyroidism (low T4) needs treatment."
+   }
+  ],
+  "flip": "Lithium: hypothyroidism (treat with levothyroxine), hyperparathyroidism/hypercalcaemia, benign T-wave flattening.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 44-year-old woman with schizophrenia has been taking haloperidol. A routine ECG shows sinus rhythm 72/min with QTc 485 ms; electrolytes are normal. She remains psychotic and needs ongoing antipsychotic treatment. Which antipsychotic is the most appropriate switch to minimise QT risk?",
+  "opts": [
+   {
+    "t": "Aripiprazole",
+    "ok": true,
+    "why": "Aripiprazole has minimal QT-prolonging effect and is preferred when QTc is borderline."
+   },
+   {
+    "t": "Pimozide",
+    "ok": false,
+    "why": "High QT risk; ECG monitoring mandatory."
+   },
+   {
+    "t": "Sertindole",
+    "ok": false,
+    "why": "Marked QT prolongation; restricted use."
+   },
+   {
+    "t": "Intravenous haloperidol",
+    "ok": false,
+    "why": "IV haloperidol carries the greatest QT/torsades risk."
+   },
+   {
+    "t": "Quetiapine at high dose combined with citalopram",
+    "ok": false,
+    "why": "Combining QT-prolonging drugs increases risk."
+   }
+  ],
+  "flip": "Low QT risk antipsychotics: aripiprazole (also lurasidone); high risk: pimozide, sertindole, IV haloperidol.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 60-year-old woman on lithium presents confused with myoclonic jerks. Serum lithium 3.8 mmol/L, eGFR 22 mL/min/1.73m^2. She has stopped vomiting after IV fluids but remains drowsy. What is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Haemodialysis",
+    "ok": true,
+    "why": "Severe lithium toxicity with neurological features and renal impairment is an indication for haemodialysis."
+   },
+   {
+    "t": "Activated charcoal",
+    "ok": false,
+    "why": "Charcoal does not bind lithium."
+   },
+   {
+    "t": "Oral sodium bicarbonate",
+    "ok": false,
+    "why": "Not an effective treatment for lithium toxicity."
+   },
+   {
+    "t": "Forced diuresis with furosemide",
+    "ok": false,
+    "why": "Loop diuretics can worsen sodium depletion and lithium retention."
+   },
+   {
+    "t": "Intravenous dantrolene",
+    "ok": false,
+    "why": "Used for NMS/malignant hyperthermia, not lithium toxicity."
+   }
+  ],
+  "flip": "Lithium toxicity: stop lithium, IV fluids; haemodialysis if severe neuro features or renal failure. Charcoal ineffective.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Narcolepsy",
+  "stem": "A 21-year-old student has excessive daytime sleepiness and episodes of sudden knee buckling when laughing. Which investigation finding most strongly supports type 1 narcolepsy?",
+  "opts": [
+   {
+    "t": "Low CSF hypocretin (orexin)",
+    "ok": true,
+    "why": "CSF hypocretin deficiency is characteristic of narcolepsy with cataplexy."
+   },
+   {
+    "t": "Raised CSF protein",
+    "ok": false,
+    "why": "Not a feature of narcolepsy."
+   },
+   {
+    "t": "Prolonged mean sleep latency (>15 min) on MSLT",
+    "ok": false,
+    "why": "Narcolepsy shows short sleep latency (≤8 min) with ≥2 SOREMPs."
+   },
+   {
+    "t": "Oxygen desaturation index >30/hour",
+    "ok": false,
+    "why": "Indicates obstructive sleep apnoea."
+   },
+   {
+    "t": "Absence of HLA-DQB1*06:02",
+    "ok": false,
+    "why": "Type 1 narcolepsy is strongly associated with HLA-DQB1*06:02."
+   }
+  ],
+  "flip": "Narcolepsy type 1: cataplexy, low CSF orexin, HLA-DQB1*06:02, MSLT short latency + SOREMPs.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Anorexia Nervosa",
+  "stem": "A 17-year-old girl with anorexia nervosa has BMI 14 kg/m^2. Which finding is most consistent with her diagnosis rather than an alternative cause of weight loss?",
+  "opts": [
+   {
+    "t": "Raised cortisol with low LH and FSH",
+    "ok": true,
+    "why": "Anorexia causes hypercortisolaemia and hypogonadotrophic hypogonadism."
+   },
+   {
+    "t": "Raised free T4 with suppressed TSH",
+    "ok": false,
+    "why": "Suggests hyperthyroidism; anorexia gives low T3/sick euthyroid."
+   },
+   {
+    "t": "High LH and FSH",
+    "ok": false,
+    "why": "Gonadotrophins are low in anorexia."
+   },
+   {
+    "t": "Low cortisol with raised ACTH",
+    "ok": false,
+    "why": "Suggests Addison's disease."
+   },
+   {
+    "t": "Raised HbA1c",
+    "ok": false,
+    "why": "Suggests diabetes."
+   }
+  ],
+  "flip": "Anorexia: high cortisol and GH; low LH/FSH, T3, oestrogen; bradycardia and hypokalaemia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-psychiatry-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "psychiatry",
+  "topic": "Psychosis",
+  "stem": "A 32-year-old man with schizophrenia had haloperidol increased 3 days ago. He now has sustained upward deviation of the eyes and neck twisting. Observations are normal and CK is normal. What is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Intramuscular procyclidine",
+    "ok": true,
+    "why": "Acute dystonia responds rapidly to an anticholinergic."
+   },
+   {
+    "t": "Oral propranolol",
+    "ok": false,
+    "why": "Used for akathisia."
+   },
+   {
+    "t": "Intravenous dantrolene",
+    "ok": false,
+    "why": "For NMS, which has fever and raised CK."
+   },
+   {
+    "t": "Tetrabenazine",
+    "ok": false,
+    "why": "Used for tardive dyskinesia/chorea."
+   },
+   {
+    "t": "Increase haloperidol dose",
+    "ok": false,
+    "why": "Worsens extrapyramidal side-effects."
+   }
+  ],
+  "flip": "Acute dystonia (oculogyric crisis) within days of antipsychotic: procyclidine.",
+  "check": false
+ }
 ]

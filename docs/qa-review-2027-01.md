@@ -1,0 +1,491 @@
+# Final Prof Q&A review, January 2027
+
+Made by the review agents. Nothing here is shown in the app.
+
+## Needs your decision (not changed)
+
+- **p1-c01-0012**: second list (Particulars of the patient ... Follow up) is the history-taking outline of the next section, stuck to the good-prescribing answer without a heading
+- **p1-c01-0049**: last 4 items (PVD, thromboembolism, atherosclerosis, coarctation) have lost their heading, probably absent/reduced peripheral pulses
+- **p1-c01-0050**: raised local temperature listed for TB and lymphoma nodes; classically only acute pyogenic nodes are warm
+- **p1-c01-0052**: prominent 'y' descent listed for pericardial effusion; tamponade typically has absent y descent, prominent y is constriction (the cited textbook table may print it this way)
+- **p1-c01-0055**: continued fever defined as fluctuation <2 C; most texts say not more than about 1 C in 24 h
+- **p1-c01-0060**: Ringer lactate for gastric outlet obstruction: normal saline is the usual choice (hypochloraemic alkalosis)
+- **p1-c01-0062**: removed remnant of an unrelated JVP MCQ (no stem, 3 of 5 options) that was stuck to this answer; recover from source if wanted
+- **p1-c01-0072**: e) pericardial effusion keyed F, but a significant effusion/tamponade raises JVP and p1-c01-0052 lists it as elevated
+- **p1-c01-0073**: incomplete MCQ: only 2 options and no key
+- **p1-c01-0074**: cyanosis keyed F for SVC obstruction here but T in p1-c01-0077; cyanosis is a recognised feature
+- **p1-c02-0005**: transferrin is a negative acute phase reactant (falls in inflammation), listed as rising
+- **p1-c02-0007**: transferrin listed as raised in inflammation; it normally falls
+- **p1-c02-0018**: emergency management of anaphylaxis omits IM adrenaline, the first-line treatment (p1-c02-0017 has it); needs an addition decided by the owner
+- **p1-c02-0040**: two MCQs were fused; its last 2 options and key were found in p1-c02-0036 and moved back. Dropped options IgA/IgD/IgE/IgG/IgM (key c = IgE) belong to a separate SBA whose stem is lost
+- **p1-c03-0001**: therapeutic radiotherapy -> medullary thyroid cancer: radiation classically causes papillary thyroid cancer (may be printed this way in the source)
+- **p1-c04-0004**: qSOFA systolic BP criterion is <=100 mmHg; written as <100
+- **p1-c04-0005**: PaCO2 line: usual wording is >8 kPa, or >2 kPa (15 mmHg) above the normal value with acidosis; "above normal" has been lost
+- **p1-c05-0010**: heat stroke said to occur only in hot non-humid weather, but it also occurs in hot humid conditions (this very question stem says hot humid) and sweating may persist in exertional heat stroke
+- **p1-c06-0009**: second list (MS, MR, TR, AS, AR, PS auscultatory findings) belongs to another question whose heading is lost
+- **p1-c06-0021**: patient age "5years" has lost a digit (probably 45, 50 or 55)
+- **p1-c06-0054**: Thin 35-year-old with sudden breathlessness and left chest pain is the classic picture of spontaneous pneumothorax; answer says acute LVF due to acute MI
+- **p1-c06-0074**: One-month history of swelling and breathlessness 6 months after MI fits chronic (congestive) heart failure rather than acute LVF
+- **p1-c06-0139**: Routine high-flow oxygen in acute MI: current guidance gives oxygen only if hypoxaemic
+- **p1-c06-0143**: List after the ECG figure is the complications of acute MI, whose question/heading is missing
+- **p1-c06-0151**: Question is late management of MI but the answer is the streptokinase note (0150); late management is at 0141
+- **p1-c06-0157**: ST resolution > 70% at 90 min; successful reperfusion is usually taken as > 50%
+- **p1-c06-0158**: Says streptokinase may be repeated after 6 months; standard advice is not to re-administer it after previous exposure
+- **p1-c06-0159**: Antistreptokinase antibodies can persist far longer than 6 months
+- **p1-c06-0163**: Answer is the risk-factor assessment (0138), not management and complications of anterior STEMI
+- **p1-c06-0178**: Question text truncated after "ECG shows pathological"
+- **p1-c06-0205**: Male patient, but answer has "drugs used in pregnancy", which the question does not ask
+- **p1-c06-0206**: Male patient, but answer has "drugs used in pregnancy", which the question does not ask
+- **p1-c06-0258**: Answer is empty.
+- **p1-c06-0265**: Stray last line 'Aortic stenosis.' looks like the answer to a lost viva question.
+- **p1-c06-0288**: Second half of the answer is the atrial septal defect topic; its own question was lost.
+- **p1-c06-0290**: Answer is only the stray word 'Viva'; the real answer is missing.
+- **p1-c06-0300**: A second MCQ (apparently causes of secondary hypertension) is attached without its stem.
+- **p1-c06-0304**: Option c (paralysis, paraesthesia) keyed F although both are among the classic 6 Ps of acute limb ischaemia.
+- **p1-c06-0321**: Nephrotic syndrome keyed F here and in 0326 but T in 0338 as a cause of secondary hypertension.
+- **p1-c06-0329**: Streptococcus bovis keyed F, but it is classically associated with endocarditis in older patients with bowel disease.
+- **p1-c06-0344**: A second MCQ (apparently causes of ST elevation) is attached without its stem.
+- **p1-c06-0352**: Remnant of another question (perindopril / thiazide diuretic, Ans. b) is attached without its stem.
+- **p1-c06-0361**: Two SBAs merged: options after diltiazem and the key (d = ASD) belong to another question; the correct key for this one is missing.
+- **p1-c07-0021**: Answer is empty (same topic answered in 0022).
+- **p1-c07-0031**: Answer is empty.
+- **p1-c07-0058**: Question says 'left lower zone of the right lung' - impossible as written; side unclear.
+- **p1-c07-0092**: PEF threshold for rescue steroids given as below 75% of personal best; standard texts usually state 60%.
+- **p1-c07-0118**: "Definite treatment: heart-lung transplantation" for emphysema; standard is lung transplantation / lung volume reduction in selected cases
+- **p1-c07-0120**: Target "above 90%"; current guidance in COPD with hypercapnia risk is SaO2 88-92%
+- **p1-c07-0142**: Source cells were shifted; the bacterial "Pain" cell is lost (left blank in the rebuilt table)
+- **p1-c07-0160**: Question garbled: "chest X-ray of a 34 year sided consolidation" (words lost: age/sex/side)
+- **p1-c07-0174**: Answer holds only the next section heading "Nosocomial / Hospital acquired pneumonia"; misleading for a community acquired pneumonia case
+- **p1-c07-0198**: "MDR TB treatment at least two years" is older; current regimens are 6-9 months (shorter) or 18-20 months
+- **p1-c07-0199**: XDR definition is the pre-2021 one; WHO 2021: MDR/RR + fluoroquinolone + bedaquiline or linezolid
+- **p1-c07-0250**: Staging table had merged cells lost; N0-N3 columns were rebuilt from TNM 8th edition grouping, please verify
+- **p1-c07-0260**: "T4M1bN3": supraclavicular node is N3, not M1b, and no data support T4/M1b; order should be T-N-M
+- **p1-c07-0298**: Myasthenia gravis marked F; respiratory muscle paralysis does cause type II failure
+- **p1-c07-0299**: Cyanosis marked F in SVC obstruction; facial/upper body cyanosis is a described feature
+- **p1-c07-0304**: Rifampicin - renal failure marked F, but interstitial nephritis/acute renal failure is a recognised rare effect (listed in 0209)
+- **p1-c07-0312**: Polyarteritis nodosa marked F for haemoptysis; vasculitis is listed as a cause in some textbooks
+- **p1-c07-0335**: Blood urea 10 mmol/L is also a poor prognostic (CURB-65) feature, so e) is arguable as well as d)
+- **p1-c08-0101**: NSAID mechanism "direct cytotoxicity of the glomerular epithelium" is doubtful; usual second mechanism is acute interstitial nephritis / tubular injury
+- **p1-c08-0044**: Answer headings (organism, risk factors, two antimicrobials) do not match the questions (investigate, treat, advice)
+- **p1-c08-0155**: MRI as "confirmatory test" for polycystic kidney disease is doubtful; ultrasound criteria are usually diagnostic, genetic test if in doubt
+- **p1-c08-0166**: Generalized oedema marked False for nephritic syndrome, but another answer lists oedema and generalized fluid retention as a cardinal feature of AGN
+- **p1-c09-0001**: Average Mg2+ 1.5 mmol/L lies outside its own range 0.75-1.25 (probably meq/L); average HCO3- 28 is at the top of its range (usual 24)
+- **p1-c09-0002**: Average Mg2+ 1.5 mmol/L lies outside its own range 0.75-1.25 (probably meq/L); average HCO3- 28 is at the top of its range (usual 24)
+- **p1-c09-0023**: Answer was only the stray word "Viva"; the real answer (pontine myelinolysis) sits under the next question, p1-c09-0024
+- **p1-c09-0057**: Refeeding syndrome explained only by hypokalaemia; the hallmark is hypophosphataemia
+- **p1-c09-0063**: Short note / case on hyperkalaemia (also 0064) has only the ECG answer; likely wrong answer attached
+- **p1-c09-0109**: Hyperthyroidism marked false for hypokalaemia, though thyrotoxic periodic paralysis causes it
+- **p1-c10-0058**: Says ophthalmopathy is more common in men; it is commoner in women overall, though more severe in men
+- **p1-c10-0069**: Stopping propylthiouracil 4 weeks before EDD and lactation as carbimazole contraindication are older advice
+- **p1-c10-0073**: Waiting at least 10 weeks before repeating TFT after levothyroxine; usual advice is about 6 weeks
+- **p1-c10-0154**: Says hands/feet and jaw do not enlarge in gigantism; they usually do (large hands and feet are typical)
+- **p1-c11-0004**: 2-hour criterion is given as after breakfast; the WHO criterion is 2 h after 75 g oral glucose (OGTT)
+- **p1-c11-0039**: Answer is only the stray word "Viva"; effectively empty
+- **p1-c11-0041**: DPP-4 inhibitors are labelled "incretin mimetics"; strictly they are incretin enhancers (GLP-1 agonists are the mimetics)
+- **p1-c11-0043**: "Hepatotoxicity especially with Rosiglitazone": the notably hepatotoxic glitazone was troglitazone
+- **p1-c11-0083**: Gives glucose/juice via NG tube to an undifferentiated coma; IV dextrose (as in 0089) is the usual first step
+- **p1-c11-0084**: Answer does not match the question (asks for clinical signs with interpretation in unconscious diabetic)
+- **p1-c11-0103**: Anaphylaxis marked F; it is a rare but recognised reaction to insulin
+- **p1-c12-0027**: 60 mg elemental zinc twice daily is a high dose; check whether 60 mg refers to the salt or total
+- **p1-c12-0038**: Sibutramine is a serotonin-noradrenaline reuptake inhibitor (not a receptor agonist) and was withdrawn in 2010 for cardiovascular risk
+- **p1-c12-0042**: Short note on obesity is answered with the BMI sum of another case (90 kg, 1.32 m); wrong answer attached
+- **p1-c12-0045**: Answer is the BMI sum of another case (90 kg, 1.32 m = 51.65), but this girl has BMI 30; medical causes and treatment plan not answered
+- **p1-c12-0053**: Classification refers to 0052 (BMI 41, morbid obesity), but this patient has BMI 38 (Class II)
+- **p1-c12-0058**: Statins listed first for predominant hypertriglyceridaemia; 0056 lists only fibrates and n-3 fatty acids
+- **p1-c13-0022**: Transfusion at Hb <10 g/dL is the older liberal threshold; current practice is about 7-8 g/dL (same in 0027)
+- **p1-c13-0067**: Diabetes insipidus is not a usual cause of significant weight loss
+- **p1-c13-0116**: Intestinal TB treatment "should last 1 year": current guidance is 6 months for uncomplicated abdominal TB
+- **p1-c13-0126**: Note implies sacroiliitis / ankylosing spondylitis is confined to Crohn's disease; it also occurs in ulcerative colitis
+- **p1-c13-0141**: Grey Turner's sign is from tracking of retroperitoneal haemorrhage to the flanks; 'haemorrhagic ascites' is imprecise
+- **p1-c13-0152**: Answer stops after clinical features: investigations and treatment asked for are missing
+- **p1-c13-0160**: 'Occasional vomiting' keyed True as an alarm feature: usually persistent/recurrent vomiting
+- **p1-c14-0001**: Last list (anti-TB drugs, anticonvulsants, ethanol, griseofulvin) has lost its heading, probably drugs raising GGT (enzyme inducers)
+- **p1-c14-0004**: Gilbert syndrome is mainly impaired conjugation (UGT1A1), not just reduced uptake; 'chloride' as a hepatic poison is probably chloroform; obstructive type is missing from the clinico-pathological list
+- **p1-c14-0026**: Nephrotic syndrome (and kwashiorkor) normally give a LOW SAAG (<11 g/L), SBP in cirrhosis and hypothyroidism a high one; source equates SAAG with transudate/exudate
+- **p1-c14-0054**: Protein restriction is no longer advised in hepatic encephalopathy / liver failure, and gentamicin is nephrotoxic and generally avoided in acute liver failure
+- **p1-c14-0067**: 'increased concentration of systemic circulation' is garbled: a word such as neurotoxins/ammonia is missing
+- **p1-c14-0127**: Outcome of chronic hepatitis is given as 'spontaneous recovery'; spontaneous recovery is uncommon in chronic hepatitis
+- **p1-c14-0131**: Three differential diagnoses asked, only two listed (third missing)
+- **p1-c14-0152**: Question asks for HBV infection but the answer given is about hepatitis A virus (wrong answer attached)
+- **p1-c14-0182**: States three layers but only the outer layer is listed; answer incomplete
+- **p1-c14-0198**: MCQ has only two options and no answer key
+- **p1-c15-0048**: Ferrous sulphate 200 mg bd/tds given as 120 mg elemental iron/day; p1-c15-0042 gives 195 mg/day for tds (65 mg per tablet), so bd would be 130 mg
+- **p1-c15-0088**: Stray questions ("What is the clinical diagnosis?", "How will you investigate and treat her?") and a second short answer from another case are left inside this answer.
+- **p1-c15-0098**: Main heading for extracorpuscular/extrinsic group (immune, non-immune, miscellaneous) seems missing from source; only the intracorpuscular heading exists.
+- **p1-c15-0100**: Principle paragraph says HDN patients "produce autoantibody" that does not cause haemolysis; in HDN it is maternal alloantibody and haemolysis does occur.
+- **p1-c15-0104**: Iron-profile table is flattened and the ferritin and TIBC rows have only 3 values for 4 columns, so cells cannot be assigned safely; rebuild from source.
+- **p1-c15-0105**: Target Hb 8-9 g/dl for hypertransfusion looks low; commonly quoted as keeping pre-transfusion Hb above 10 g/dl (super: above 12).
+- **p1-c15-0108**: Answer (splenectomy preparation and iron chelation) does not answer this question (investigation and management of probable thalassaemia).
+- **p1-c15-0125**: BCG and interleukin-2 as "newer agents" is outdated.
+- **p1-c15-0172**: Last rows were shifted ("Bed." read as "Bad."); non-Hodgkin value for leukaemic transformation is missing in source. Itching/systemic features "Absent" in NHL conflicts with 0169.
+- **p1-c15-0176**: Marrow plasma cells > 30% is the old major criterion; current is 10% or more. Last list ("This drug has anti-angiogenic effects...") is about thalidomide but its heading is lost.
+- **p1-c15-0196**: Last marrow line ("Immature WBC especially blast cells...") describes acute leukaemia, which is not in the D/D; its label is lost.
+- **p1-c15-0203**: Question asks for ITP but the whole answer is haemophilia (same as 0219); ITP content is at 0201/0204/0205.
+- **p1-c15-0205**: Chronic ITP as > 6 weeks conflicts with > 6 months in 0201 (current definition is over 12 months).
+- **p1-c15-0227**: Anticoagulation for 6 weeks to 6 months is older advice; minimum is now usually 3 months.
+- **p1-c15-0231**: Question asks for DVT but the answer is TRALI (same as 0240); DVT content is at 0227-0230.
+- **p1-c16-0043**: Third list (micturition difficulty, saddle anaesthesia etc.) is cauda equina syndrome but its heading is lost.
+- **p1-c16-0051**: Quoted 93% specificity / 90% sensitivity is uncertain; 1987 ARA criteria are usually given as about 89% and 91%.
+- **p1-c16-0054**: Heading calls all biologics "monoclonal antibodies", but etanercept and abatacept are receptor fusion proteins and anakinra is a receptor antagonist
+- **p1-c16-0074**: Hydroxychloroquine "irreversible ototoxicity": only rare reports; the classical adverse effects are retinopathy, rash and GI upset
+- **p1-c16-0092**: Lists 4 differentials for 3 asked, and axial spondyloarthropathy includes ankylosing spondylitis itself
+- **p1-c16-0126**: Answer contains the sub-questions and answers of another case whose stem is missing
+- **p1-c16-0149**: Ocular involvement "absent" in SLE is doubtful (sicca, retinal vasculopathy); reducible deformities (Jaccoud) also occur in SLE
+- **p2-c17-0009**: "a clinician with particular etc." is truncated, words missing (probably training/expertise)
+- **p2-c17-0010**: "Examples" are of polygenic inheritance, unrelated to karyotype; misplaced from another answer
+- **p2-c17-0043**: Turner daughter of a haemophilic father is haemophilic only if her single X is paternal; in most 45,X the retained X is maternal, so she would usually be unaffected
+- **p2-c18-0016**: Lavage "useful within 3 hours" conflicts with the same answer (poor recovery after 2 h) and with the usual 1-hour limit, also used in p2-c18-0018
+- **p2-c18-0062**: Gastric lavage in adults / induced emesis in children are no longer recommended in paracetamol poisoning; older guideline practice
+- **p2-c18-0072**: Lists only arrhythmias; typical ECG is sinus tachycardia with broad QRS / prolonged QT (broad QRS is mentioned only in the figure note)
+- **p2-c18-0075**: "Photo hot with confused state with rise of laborious respiration" is garbled; original wording unsure
+- **p2-c18-0075**: Prostigmine said to be more effective than physostigmine in datura poisoning: it does not cross the blood-brain barrier, so doubtful
+- **p2-c18-0078**: Question asks the permissible level in Bangladesh (national standard 50 µg/L = 0.05 mg/L); answer gives only the WHO guideline value
+- **p2-c18-0089**: Lesions "since birth" argue against chronic arsenicosis, yet answer says yes; zinc pyrithione is doubtful as a keratolytic
+- **p2-c18-0095**: Tourniquet for cobra/sea snake bite is no longer recommended (only pressure immobilisation); older guideline
+- **p2-c18-0096**: From "After, 2 hours she developed swelling" onward is the tail of another case question whose stem is lost
+- **p2-c18-0111**: No answer key given
+- **p2-c19-0002**: Continued fever fluctuation is usually given as not more than 1°C (here less than 2°C)
+- **p2-c19-0031**: Chronic diarrhoea defined as more than 6 weeks here but more than 4 weeks in p2-c19-0034; inflammatory diarrhoea (UC, Crohn) is labelled secretory
+- **p2-c19-0044**: Nipah mortality around 30% is low; WHO gives 40-75% and Bangladesh outbreaks about 70%
+- **p2-c19-0057**: "Hypoxia (SpO2" is cut off; the "<" value is lost and unsure
+- **p2-c19-0059**: "Steroid – Any moderate case on treatment": probably "on oxygen treatment"; wording lost
+- **p2-c19-0063**: "SpO2 50% within 24-48 hours" has lost text; probably SpO2 ≤93% and lung infiltrates >50% within 24-48 hours
+- **p2-c19-0064**: Nasal cannula 4-6 L/min giving FiO2 50% is high; usually about 36-44%
+- **p2-c19-0082**: "No licensed vaccine available" is outdated globally (dengue vaccines are licensed in several countries); may still hold for Bangladesh
+- **p2-c19-0118**: "antibody detection by PCR" for rickettsia: PCR detects DNA, not antibody; probably "antibody detection, PCR"
+- **p2-c19-0129**: Foscarnet in immunocompromised hosts is for aciclovir-resistant HSV, not first line
+- **p2-c19-0138**: Post-exposure prophylaxis is listed under treatment of established disease, where it is of no value
+- **p2-c19-0139**: Half RIG at wound/half IM and the 6-dose schedule are older; WHO now advises maximal wound infiltration and 4-5 doses
+- **p2-c19-0146**: Bacterial index "6 or more" for multibacillary leprosy is doubtful (index runs 0-6; likely confused with the lesion count)
+- **p2-c19-0198**: Heading says 3 sputum samples but only 2 are described (day 1 spot, day 2 morning)
+- **p2-c19-0216**: P. malariae "invades normoblasts" - generally stated as ageing/senescent red cells, but some undergraduate texts print normoblasts
+- **p2-c19-0226**: Artesunate maintenance 1.2 mg/kg is the older schedule; current WHO is 2.4 mg/kg at 0, 12, 24 h then daily, and artesunate is preferred over quinine
+- **p2-c20-0019**: Trichomoniasis labelled most common cause of vaginal discharge; most texts give bacterial vaginosis (or candidiasis)
+- **p2-c20-0035**: Last list (infectious mononucleosis, chicken pox, malaria, pregnancy) has lost its heading; probably causes of false positive non-treponemal tests
+- **p2-c20-0048**: "May be positive in late latent stage" is listed as a disadvantage; likely meant "may be negative"
+- **p2-c20-0050**: Ceftriaxone 250 mg and oral ciprofloxacin/ofloxacin/amoxicillin are older regimens; current is ceftriaxone 500 mg-1 g IM (0023 gives 1 g)
+- **p2-c20-0073**: Significant weight loss + generalized lymphadenopathy after multiple unsafe exposures suggests HIV/AIDS (also TB, lymphoma); answer gives primary syphilis and chancroid
+- **p2-c20-0078**: Epidemiology figures date from 2003-2005; outdated as "present situation"
+- **p2-c20-0111**: Pneumococcal pneumonia marked T: only recurrent bacterial pneumonia is AIDS-defining
+- **p2-c20-0118**: Gentamicin marked F, but it is an accepted alternative regimen for gonorrhoea
+- **p2-c21-0012**: Answer (same as 0010, genetic skin diseases) does not answer the question on causes of pruritus; should match 0011
+- **p2-c21-0044**: "Box 27.33" and "Box 27.34" are dead textbook references with no drug list
+- **p2-c21-0064**: Describes irritant/eczema lesion sequence; type IV (T-cell) sensitisation mechanism of allergic contact dermatitis is absent
+- **p2-c21-0092**: Remaining answer text ("Types of the disease") appears to belong to 0091 (psoriasis), whose answer is empty
+- **p2-c21-0166**: Indolent whitish buccal plaque at 50 years more typically suggests leukoplakia, which is not in the differential
+- **p2-c21-0175**: Option "TNF-alpha" is not a drug; probably anti-TNF/interferon-alpha intended
+- **p2-c22-0018**: Duration "less than 6 hours to 3 days": standard criterion is 4 – 72 hours
+- **p2-c22-0022**: PCO2 target 25 – 30 (no unit): current guidance favours about 30 – 35 mmHg and only short-term hyperventilation
+- **p2-c22-0057**: Pure tabes dorsalis gives flexor plantars; absent jerks with extensor plantar is taboparesis.
+- **p2-c22-0091**: Age cut-off given as 20 years here but 16 years in p2-c22-0103 (current textbook value 16).
+- **p2-c22-0115**: Embedded question asks four drugs for treatment but answer lists four drugs causing parkinsonism; clozapine/quetiapine are the atypicals least likely to cause it.
+- **p2-c22-0151**: Edrophonium is normally supplied as the chloride; text says bromide.
+- **p2-c22-0154**: Meningitis onset given only as subacute or chronic; pyogenic and viral meningitis are acute.
+- **p2-c22-0164**: Listeria: ampicillin is usually 2 g 4-hourly (not qds) and gentamicin weight-based; doses given are low.
+- **p2-c22-0185**: Onset of pyogenic meningitis is usually acute and tubercular subacute/chronic; table says subacute and chronic.
+- **p2-c22-0198**: Item a) marked true, but syncope is due to global, not part-of-brain, hypoperfusion.
+- **p2-c23-0030**: Answer repeats 0029: says DM although patient is not stated diabetic, and does not address the risk-factor history asked.
+- **p2-c23-0045**: Only 3 causes given for "4 important causes"; investigations and questions parts unanswered; sub-questions sit in the answer.
+- **p2-c24-0009**: Trailing list (post-partum blues/depression/puerperal psychosis) does not belong to delirium vs dementia.
+- **p2-c24-0017**: "Confined to mentally ill and drug abuser" is oversimplified; hypnagogic hallucinations are normal (p2-c24-0016).
+- **p2-c24-0026**: Routine immediate counselling/debriefing of all trauma survivors is not recommended by current guidance.
+- **p2-c24-0034**: Text under Management (phobic response to venepuncture) is not management; management content missing.
+- **p2-c24-0078**: Hypomania is asked but its definition is missing; sub-questions sit in the answer.
+- **p2-c24-0088**: Cardiotoxicity, sedation and anticholinergic effects listed for SSRIs as a class: SSRIs are notably less so than TCAs (cf. p2-c24-0093); also in p2-c24-0099.
+- **p2-c24-0091**: "No 1st pass metabolism" for fluoxetine and "3 / 2 benzene rings" are doubtful.
+- **p2-c24-0120**: Brain damage as a side effect of ECT is not supported by evidence.
+- **p2-c24-0140**: List "Bipolar disorder, borderline personality disorder, schizoaffective disorder" and mood stabilisers belong to a separate lost question (uses of mood stabilisers).
+- **p2-c24-0150**: Text from "What is the most likely diagnosis?" onwards belongs to a separate case whose question stem is lost.
+- **p2-c24-0165**: Belief that people are talking about him is arguably delusion of reference rather than persecution.
+- **p2-c24-0170**: Onset "usually after 40 years" is doubtful; paranoid type starts later than other types, typically late 20s-30s.
+- **p2-c24-0175**: Auditory hallucination is already in the vignette, though criteria other than those mentioned are asked.
+- **p2-c24-0199**: Yaba is usually methamphetamine plus caffeine; answer gives methamphetamine only.
+- **p2-c24-0201**: "(SAV, MCV...)" after hepatic encephalopathy is unclear/garbled.
+- **p2-c24-0204**: HIV and post-encephalitic dementia are not usually fully reversible.
+- **p2-c24-0205**: Alzheimer's disease, the commonest cause of dementia, is not among the 3 common causes.
+- **p2-c24-0218**: "Late age" for hysterical fit is doubtful; usually adolescents/young adults (same in p2-c24-0219).
+- **p2-c24-0220**: Antipsychotics for hypochondriasis: SSRI antidepressants plus CBT are the usual treatment.
+- **p2-c24-0221**: History taking list and "Treatment: Please see above" belong to a separate lost question (management of somatoform disorder).
+- **p2-c25-0001**: Question asks physiological changes of aging but the answer lists investigations in acute illness (answer belongs to p2-c25-0002)
+- **p2-c26-0020**: 'Sits momentarily with support' at 6 months is probably 'without support'
+- **p2-c26-0022**: Milestones after 'Please see above' (walking unsteadily, 2-3 words, drinks from cup) are those of about 12-15 months and belong to a different, lost question, not to this 3-year-old
+- **p2-c26-0024**: Question asks gross motor at 3, 6, 12 and 18 months but the answer is the 9-month milestone list
+- **p2-c26-0029**: 'Higher calories' and suiting the preterm baby describes preterm milk; colostrum has fewer calories than mature milk
+- **p2-c26-0054**: 33-week, 1400 g baby with severe distress at 6 hours fits respiratory distress syndrome rather than perinatal asphyxia; question asks 2 complications but answer gives investigations
+- **p2-c26-0056**: Second half of the answer (likely diagnosis, resuscitation, immediate and delayed complications) belongs to another question whose stem is lost
+- **p2-c26-0057**: 33-week, 1400 g baby with respiratory distress at 6 hours fits respiratory distress syndrome rather than perinatal asphyxia
+- **p2-c26-0069**: Answer stops at the heading 'Four immediate complications'; complications and management are missing
+- **p2-c26-0081**: Second half of the answer (question list, diagnosis, investigations, treatment) belongs to another question whose stem is lost
+- **p2-c26-0089**: Baby is 5 days old with onset on about day 3; labelled early onset here but late onset in the near-identical p2-c26-0080 and 0088
+- **p2-c26-0109**: Daily cut-off of 10 mg/dl/day is unusual; standard texts use a rise of >5 mg/dl/day (also in p2-c26-0116)
+- **p2-c26-0134**: Second half (possible causes, history, complications of phototherapy) belongs to another question whose stem is lost
+- **p2-c26-0149**: Trailing list (carbohydrate, protein, lipid, minerals, vitamins, water, fiber) belongs to a different question on nutrients
+- **p2-c26-0153**: 1 SD = (median - 5th percentile)/1.8: 5th percentile lies 1.65 SD below the median (3rd percentile is 1.88 SD), so percentile or divisor is probably wrong
+- **p2-c26-0158**: 'Nephritic syndrome' is probably meant to be 'nephrotic syndrome' (oedematous, relapsing) in question and answer
+- **p2-c26-0160**: Cut-off for weight for length Z score in children < 6 months was lost in extraction (should be < -3 SD)
+- **p2-c26-0162**: Step 1: number lost before 'ml/kg of 10% glucose IV' (usually 5 ml/kg; some guidelines 2 ml/kg)
+- **p2-c26-0179**: Trailing list of three questions is leftover question text from another case
+- **p2-c26-0202**: S. creatinine listed as high in RTA; usually normal in isolated RTA
+- **p2-c26-0208**: From the three-question list onwards the text belongs to another case
+- **p2-c26-0222**: Metronidazole 35-50 mg/kg/day for 10 days is the amoebiasis dose; giardiasis usually 15 mg/kg/day for 5-7 days
+- **p2-c26-0234**: Second half (three-question list onwards) belongs to another case
+- **p2-c26-0248**: Answer (organisms, complications) does not match the question on clinical signs of dehydration
+- **p2-c26-0257**: Question: '1 months old child weighing 10 kg' is implausible; digit probably lost
+- **p2-c26-0263**: Cyanosis listed as a feature of large VSD (only after shunt reversal); RV enlargement sentence in pathophysiology is garbled; 'Dacron Patch' stray in surgical indications
+- **p2-c26-0268**: Ebstein heart sounds given as S1 normal, S2 loud; textbooks describe loud/widely split S1 and soft or split S2
+- **p2-c26-0269**: Chest X-ray 'Normal in PDA' is true only for small PDA; p2-c26-0261 gives cardiomegaly and plethora
+- **p2-c26-0325**: Parenteral amoxicillin 60 mg/kg 8 hourly (180 mg/kg/day) looks high; usual 50 mg/kg per dose or less
+- **p2-c26-0327**: Auscultation row (crepitation / rhonchi / coarse crepitation) is scrambled; cannot tell which value belongs to bacterial or viral
+- **p2-c26-0359**: Fever 102°F with bilateral crepitation and no wheeze/runny nose fits pneumonia better than bronchiolitis
+- **p2-c26-0393**: 'No licensed vaccine available' is outdated globally (CYD-TDV, TAK-003 licensed), though none in routine use in Bangladesh
+- **p2-c26-0400**: 'Focal aware' and 'Impaired awareness tonic clonic' sit under motor types; ILAE lists awareness separately and 'focal to bilateral tonic-clonic'
+- **p2-c26-0414**: Last section gives rectal diazepam 0.2-0.3 mg/kg; that is the IV dose, rectal is 0.5 mg/kg as stated earlier in the same answer
+- **p2-c26-0421**: Fever and vomiting for 4 days with 2 convulsions suggests acute meningitis rather than febrile convulsion
+- **p2-c26-0428**: Several seizures over 3 days of fever with chronic otitis media suggests pyogenic meningitis/brain abscess, not (simple) febrile convulsion
+- **p2-c26-0432**: High fever, headache, vomiting, recurrent convulsions for 3 days with chronic otitis media indicates acute bacterial meningitis (or brain abscess), not febrile convulsion; listed 'physical findings' are also history
+- **p2-c26-0455**: This answer belongs to the previous question (p2-c26-0454, which is empty). Rectal diazepam 0.2-0.3 mg/kg is the IV dose (rectal 0.5 mg/kg); IV quinine is older than artesunate for cerebral malaria
+- **p2-c26-0457**: Cerebral malaria usually has normal/low WBC, not polymorphonuclear leukocytosis; rectal diazepam 0.2-0.3 mg/kg is the IV dose (rectal 0.5 mg/kg)
+- **p2-c26-0461**: Question says eleven YEAR old boy with bulged fontanel; fontanelle is closed by then, probably eleven month old
+- **p2-c26-0484**: Table says jerks are present in hypokalaemia; in hypokalaemic paralysis they are usually reduced or absent
+- **p2-c26-0493**: CIDP is chronic (progresses over >8 weeks), so a poor fit for sudden weakness of 2 days (also in p2-c26-0497)
+- **p2-c26-0522**: 3.5 gm/day is the adult nephrotic cut-off; in a 4 year old it is >1 gm/m²/day (>40 mg/m²/hr), as given in p2-c26-0515
+- **p2-c26-0569**: Bladder catheter 'if suspected PUJ obstruction': catheterisation relieves bladder outlet obstruction (posterior urethral valve), not PUJ obstruction; probably PUV intended
+- **p2-c26-0588**: Rubella and pneumococcal infection are listed as non-EPI diseases although MR and PCV are in the EPI schedule table of the same answer; p2-c26-0598 also omits them
+- **p2-c26-0599**: Prevention says measles vaccine at 12-15 months; Bangladesh EPI gives MR at 9 and 15 months (p2-c26-0588, 0614)
+- **p2-c26-0639**: Says 3 sputum samples but only 2 (spot, early morning) are described; number or third sample unclear.
+- **p2-c26-0651**: Diabetes mellitus (type-1): diabetes presenting in the neonatal period is usually monogenic neonatal diabetes, not autoimmune type 1.
+- **p2-c26-0704**: 'For 4-8 weeks' beside DMARDs probably belongs to the NSAID trial; DMARDs are long term. Aspirin as NSAID of choice is outdated (naproxen/ibuprofen preferred).
+- **p2-c26-0707**: 'SF: serum glucose (mg/dl): 30' seems to be the synovial-serum glucose difference; lower WBC limit 200 also looks doubtful.
+- **p2-c26-0735**: Hepatitis A vaccine is not part of the Bangladesh EPI schedule (hepatitis B is).
+- **p2-c26-0739**: Hepatitis E virus (very common cause in Bangladesh) is missing from the aetiology list though Anti-HEV IgM is listed.
+- **p2-c26-0761**: Definition calls haemolytic anaemia a spectrum of genetically determined disorders, but the classification below includes acquired causes.
+- **p2-c26-0763**: Osmotic fragility is increased in hereditary spherocytosis but decreased in thalassaemia and sickle cell disease; the blanket 'Increased' is doubtful.
+- **p2-c26-0768**: Strict avoidance of iron-containing food is advice for thalassaemia major/intermedia; not usually needed in thalassaemia trait.
+- **p2-c26-0826**: 'Smear cells are present in ALL' - smear (smudge) cells are characteristic of CLL.
+- **p2-c26-0831**: PBF in aplastic anaemia given as 'Normal' (also in p2-c26-0838); should read pancytopenia with normal morphology.
+- **p2-c26-0844**: Age is missing from the question stem ('A years old').
+
+## Factual corrections made
+
+- **p1-c01-0010**: at its 3rd general assembly → at its 2nd general assembly (WMA Declaration of Geneva was adopted by the 2nd General Assembly, Geneva, September 1948)
+- **p1-c01-0025**: Yellowish: Anaemia. → Yellowish: Jaundice. (Yellow palms indicate jaundice; anaemia gives pallor (previous line duplicated))
+- **p1-c01-0052**: JVP is raised &amp; non-pulsatile. → JVP is raised &amp; pulsatile. (In heart failure the raised JVP remains pulsatile; non-pulsatile elevation is the sign of SVC obstruction (next line))
+- **p1-c01-0060**: Shock. →  (5% dextrose in aqua is effectively free water and is not a fluid for shock; listed as an indication it is dangerous)
+- **p1-c01-0065**: d) F → d) T (Acute glomerulonephritis causes salt/water retention and circulatory overload, so JVP rises; the same item is keyed T in p1-c01-0084)
+- **p1-c06-0046**: Metabolic acidosis. → Metabolic alkalosis. (Loop diuretics cause hypokalaemic metabolic alkalosis, not acidosis)
+- **p1-c06-0082**: 15 compressions to 2 breaths → 30 compressions to 2 breaths (Adult BLS ratio is 30:2; 15:2 is superseded in adults (two-rescuer paediatric ratio))
+- **p1-c06-0115**: Type-1 personality → Type A personality (The coronary-prone behaviour pattern is Type A, not "Type-1")
+- **p1-c06-0138**: Type-I personality → Type A personality (The coronary-prone behaviour pattern is Type A, not "Type-I")
+- **p1-c06-0180**: ≥ 140 mm Hg and diastolic → ≥ 140 mm Hg and/or diastolic (Either raised value is enough; the table in the same answer lists isolated systolic hypertension with diastolic < 90)
+- **p1-c06-0198**: dizziness. Electrolyte imbalance → dizziness. Thiazide diuretics Electrolyte imbalance (Hypokalaemia, hyponatraemia, hypercalcaemia, alkalosis, gout, hyperglycaemia and raised LDL are thiazide effects, not calcium channel blocker effects; the row label was lost)
+- **p1-c06-0214**: Hypertensive emergency. Hypertensive urgency. Severe elevation of BP &gt; 180/120 mm of Hg complicated by evidence of target organ damage. They require immediate reduction of BP (not necessarily to no → Hypertensive emergency. Severe elevation of BP &gt; 180/120 mm of Hg complicated by evidence of target organ damage. They require immediate reduction of BP (not necessarily to normal). Hypertensive urgency. (Target organ damage and need for immediate BP reduction define hypertensive emergency, not urgency)
+- **p1-c06-0222**: → Retention of Na⁺ → → ↓ Retention of Na⁺ (Less aldosterone reduces sodium and water retention; the down arrow was lost, reversing the meaning)
+- **p1-c06-0223**: (Type I, AT2) → (Type I, AT1) (ARBs block the type 1 (AT1) receptor, not AT2)
+- **p1-c06-0245**: given as benzyl penicillin 1.2 million IU → given as benzathine penicillin 1.2 million IU (Monthly IM secondary prophylaxis uses long-acting benzathine penicillin; benzylpenicillin is short-acting (0237 states it correctly))
+- **p1-c06-0248**: and restoration of normal rhythm by digoxin → and control of ventricular rate by digoxin (Digoxin, beta-blockers and rate-limiting CCBs control ventricular rate in AF; they do not restore sinus rhythm)
+- **p1-c06-0293**: b) F → b) T (Third heart sound is a recognised sign of mitral regurgitation (guide's own 0263 lists apical S3))
+- **p1-c06-0308**: d) F → d) T (WPW syndrome is a recognised cause of sudden cardiac death (pre-excited AF degenerating to VF))
+- **p1-c06-0310**: c) F → c) T (Severe sepsis is a standard non-MI cause of raised troponin)
+- **p1-c06-0342**: b) T → b) F (Beta-blockers are contraindicated in complete heart block)
+- **p1-c06-0343**: a) T, b) T, f) C, t) d) T, e) T. → a) T, b) F, c) T, d) T, e) T. (Key is garbled; Addison's disease causes hypotension, phaeochromocytoma is an endocrine cause of hypertension)
+- **p1-c06-0346**: e) T → e) F (ACE inhibitors raise potassium and are contraindicated/avoided in hyperkalaemia)
+- **p1-c07-0107**: Aclidinium bromide (twice daily dosing). →  (Aclidinium is a long-acting muscarinic antagonist (LAMA, 12-hourly), not a short-acting agent)
+- **p1-c07-0107**: Long acting (once daily dosing) muscarinic antagonist (LAMA): → Long acting muscarinic antagonist (LAMA) (once daily dosing, except aclidinium): Aclidinium bromide (twice daily dosing). (Aclidinium is a long-acting muscarinic antagonist (LAMA, 12-hourly), not a short-acting agent)
+- **p1-c07-0150**: Respiratory rate &gt; 30/min → Respiratory rate ≥ 30/min (CURB-65 criterion is respiratory rate ≥ 30/min)
+- **p1-c07-0150**: diastolic &lt; 60 mmHg → diastolic ≤ 60 mmHg (CURB-65 criterion is diastolic BP ≤ 60 mmHg)
+- **p1-c07-0150**: Age &gt; 65 years → Age ≥ 65 years (CURB-65 criterion is age ≥ 65 years)
+- **p1-c07-0107**: Dupilumab. → Anti-IL-4 receptor therapy: Dupilumab. (Dupilumab blocks the IL-4 receptor alpha subunit (IL-4/IL-13); it is not an anti-IL-5 agent)
+- **p1-c07-0183**: weighing 60 kg → weighing 43 kg (Question is a 43 kg patient; weight band 38-54 kg takes 3 FDC tablets daily (as in p1-c07-0184). Answer was copied from a 60 kg case)
+- **p1-c07-0183**: 4 tablets per day (as weight &gt; 55 kg) → 3 tablets per day (as weight 38 – 54 kg) (Question is a 43 kg patient; weight band 38-54 kg takes 3 FDC tablets daily (as in p1-c07-0184). Answer was copied from a 60 kg case)
+- **p1-c07-0183**: Tab. 2 FDC (Rifampicin + isoniazid), 4 tablets → Tab. 2 FDC (Rifampicin + isoniazid), 3 tablets (Question is a 43 kg patient; weight band 38-54 kg takes 3 FDC tablets daily (as in p1-c07-0184). Answer was copied from a 60 kg case)
+- **p1-c07-0212**: Pyrazinamide (400 gm) → Pyrazinamide (400 mg) (4-FDC tablet contains pyrazinamide 400 mg, not grams)
+- **p1-c07-0249**: &gt; Squamous … without producing symptoms. → Adenocarcinoma is peripheral carcinoma → grows largely without producing symptoms. (Adenocarcinoma is the typical peripheral lung cancer; squamous cell (and small cell) carcinoma is typically central)
+- **p1-c07-0250**: IIB (26%) IIIC → IIIB (26%) IIIC (TNM 8th edition: T4N2 (26% survival) is stage IIIB, not IIB; IIB is 53% in the same table)
+- **p1-c07-0285**: b) F → b) T (Eosinophilia is a recognised non-metastatic (paraneoplastic) manifestation of lung cancer, listed as such in p1-c07-0255)
+- **p1-c07-0289**: c) d) F → c) T , d) F (Answer for c) was lost; tuberculosis is a cause of peripheral (pleural) chest pain, pericarditis is central)
+- **p1-c08-0025**: About 150 mg of albumin → About 150 mg of protein (Normal total urinary PROTEIN is up to ~150 mg/day; normal albumin is <30 mg/day (as in the answer on orthostatic proteinuria))
+- **p1-c08-0026**: 3.5 gm albumin → 3.5 gm protein (Nephrotic-range proteinuria is defined by total protein >3.5 g/24 h, not albumin)
+- **p1-c08-0094**: 1gm/kg body weight → 1mg/kg body weight (Oral prednisolone for AIN is 1 mg/kg/day; 1 g/kg is a 1000-fold overdose)
+- **p1-c08-0117**: 5 gm/dl → 5 mg/dl (Serum creatinine is measured in mg/dl; 5 g/dl is impossible)
+- **p1-c09-0001**: Ca2+ (Free) 2.5 mmol/L → Ca2+ (Free) 1.2 mmol/L (Average free (ionised) calcium is ~1.2 mmol/L, matching the stated range 1.05-1.3; 2.5 is total calcium)
+- **p1-c09-0002**: Ca2+ (Free) 2.5 mmol/L → Ca2+ (Free) 1.2 mmol/L (Average free (ionised) calcium is ~1.2 mmol/L, matching the stated range 1.05-1.3; 2.5 is total calcium)
+- **p1-c09-0033**: 0.6 × 60 × 15 → 0.6 × 60 × 17 (126 - 109 = 17, and 0.6 x 60 x 17 = 612 as stated; 15 is wrong)
+- **p1-c09-0099**: complication of respiratory acidosis: Tetany → complication of respiratory alkalosis: Tetany (Item is on respiratory alkalosis; tetany arises from alkalosis (reduced ionised calcium), not acidosis)
+- **p1-c10-0015**: pituitary adenoma ➢ Choriocarcinoma and hydatidiform mole ➢ Follicular carcinoma ± metastases. → pituitary adenoma Choriocarcinoma and hydatidiform mole Follicular carcinoma ± metastases. (Follicular carcinoma causes thyrotoxicosis by autonomous hormone production, not by TSH; it is a separate cause, not TSH-induced)
+- **p1-c10-0126**: Increased plasma T3 &amp; T4 → Decreased plasma T3 &amp; T4 (Myxoedema is severe hypothyroidism: plasma T3 and T4 are decreased, not increased)
+- **p1-c10-0153**: if above tests are normal → if above tests are abnormal (Pituitary MRI is done to localise the adenoma once GH/GTT/IGF-1 are abnormal, not when they are normal)
+- **p1-c10-0159**: Some exogenous anabolic steroids, e.g. diethylstilbestrol. → Some exogenous anabolic steroids, and oestrogens e.g. diethylstilbestrol. (Diethylstilbestrol is a synthetic non-steroidal oestrogen, not an anabolic steroid)
+- **p1-c10-0160**: Polycystic ovarian syndrome (95% 21-hydroxylase deficiency) → Polycystic ovarian syndrome (21-hydroxylase deficiency is the cause of 95% of congenital adrenal hyperplasia, not of PCOS (pair with next line))
+- **p1-c10-0160**: Congenital adrenal hyperplasia → Congenital adrenal hyperplasia (95% 21-hydroxylase deficiency) (The 95% 21-hydroxylase deficiency label belongs to CAH; it was attached to PCOS in the same answer)
+- **p1-c11-0004**: &gt; 6.5%. One abnormal laboratory value is diagnostic in symptomatic individuals; two values are needed in asymptomatic people. → ≥ 6.5%. One abnormal laboratory value is diagnostic in symptomatic individuals; two values are needed in asymptomatic people. (WHO/ADA diagnostic cut-off is HbA1c 6.5% or above (>=), not only above 6.5% (the value note is also un-nested))
+- **p1-c11-0011**: (&gt; 126 mg/dL) → (≥ 126 mg/dL) (Diabetes cut-off is ≥126 mg/dL, matching ≥7.0 mmol/L in the same cell)
+- **p1-c11-0011**: (&gt; 200 mg/dL) → (≥ 200 mg/dL) (Diabetes cut-off is ≥200 mg/dL, matching ≥11.1 mmol/L in the same cell)
+- **p1-c11-0013**: &gt; 6.5% is considered → ≥ 6.5% is considered (Diagnostic HbA1c threshold is ≥6.5% (48 mmol/mol), inclusive)
+- **p1-c11-0041**: Glibenclamide (in USA) or Glyburide (outside USA) → Glibenclamide (outside USA) or Glyburide (in USA) (Names reversed: glyburide is the US name, glibenclamide the name elsewhere)
+- **p1-c11-0041**: activation of a cAMP-regulated kinase → activation of an AMP-regulated kinase (Metformin activates AMP-activated protein kinase (AMPK), not a cAMP-regulated kinase)
+- **p1-c11-0041**: DPP4 enzyme that catalyze glucagon like peptides → DPP4 enzyme that breaks down glucagon like peptides (DPP4 degrades GLP-1; "catalyze glucagon like peptides" is wrong/meaningless)
+- **p1-c11-0043**: Lactic acidosis. That’s why it is not used now. → Lactic acidosis. That’s why phenformin is not used now. (Metformin is first-line and in use; the biguanide withdrawn for lactic acidosis is phenformin (as 0041 says))
+- **p1-c11-0043**: ( i.e. dyslipidaemia) occurs → occurs (Lower triglyceride with higher HDL is an improved lipid profile, not dyslipidaemia)
+- **p1-c11-0047**: precipitation of DKA may be followed by- → DKA may be precipitated by- (Cause/effect reversed: the listed infection, MI and missed insulin precede and precipitate DKA)
+- **p1-c11-0065**: pH &gt;7.3 Bicarbonate pH 7.0–7.3 → pH &gt;7.3 Bicarbonate &lt;15 pH 7.0–7.3 (Lost "<15" for DKA bicarbonate; DKA criterion in 0047 is venous bicarbonate <15 mmol/L)
+- **p1-c11-0067**: (600 mg/dL) → (540 mg/dL) (30 mmol/L × 18 = 540 mg/dL (as in 0066))
+- **p1-c11-0067**: (60/6 = 10) = 308 + 30 + 10 = 348 mmol/L → (60/2.8 = 21) = 308 + 30 + 21 = 359 mmol/L (Value given is BUN in mg/dL, converted to mmol/L of urea by ÷2.8; ÷6 applies to urea mg/dL)
+- **p1-c11-0096**: Tricyclic antidepressants (amitriptyline, duloxetine) → Tricyclic antidepressants (amitriptyline), duloxetine (Duloxetine is an SNRI, not a tricyclic)
+- **p1-c11-0099**: c) T , d) T , e) T → c) T , d) F , e) F (DKA has absolute insulin deficiency and glucose usually >11.1 mmol/L; relative deficiency and >30 mmol/L are HHS (guide's own table in 0065))
+- **p1-c11-0106**: c) T , d) T , e) T → c) T , d) F , e) T (Addison's disease (cortisol deficiency) causes hypoglycaemia, not DM; 0105 also marks adrenal hormone deficiency F for hyperglycaemia)
+- **p1-c12-0003**: (calcitriol or vitamin D3) → (calcitriol) (Vitamin D3 is cholecalciferol, not calcitriol (1,25-dihydroxycholecalciferol))
+- **p1-c12-0026**: 800-1600 IU daily (10-20 µg) → 800-1600 IU daily (20-40 µg) (40 IU = 1 µg vitamin D, so 800-1600 IU = 20-40 µg)
+- **p1-c12-0036**: &gt; 30.0 → ≥ 30.0 (Obesity is BMI ≥30.0 (as in 0035))
+- **p1-c12-0036**: &gt; 40.0 → ≥ 40.0 (Class III obesity is BMI ≥40.0)
+- **p1-c12-0047**: Class of obesity: Morbid obesity. → Class of obesity: Class II obesity. (BMI 38 falls in Class II (35.0-39.9) in the guide's own table (0036); Class III/morbid is ≥40)
+- **p1-c13-0051**: Passage of loose stool more than three times a day → Passage of loose stool three or more times a day (WHO definition is three or more loose stools per day)
+- **p1-c13-0073**: Peptic ulcer → Perforation / rupture: Peptic ulcer (Heading B lost (list ran A, C, D): ruptured/perforated ulcer, diverticulum, ovarian cyst and aneurysm are not inflammation)
+- **p1-c13-0102**: Family history of gastric ulcer. → Family history of gastric cancer. (Recognised indication is family history of gastric cancer, not ulcer)
+- **p1-c13-0102**: Emergency: → Indications for surgery in peptic ulcer: Emergency: (Heading lost: perforation/haemorrhage/outflow obstruction are indications for ulcer surgery, here they read as indications about H. pylori eradication)
+- **p1-c14-0001**: Anti-nuclear cytoplasmic antibodies (ANCA) → Anti-neutrophil cytoplasmic antibodies (ANCA) (ANCA stands for anti-neutrophil cytoplasmic antibodies)
+- **p1-c14-0071**: 25 gm/dl → 25 gm/L (Serum albumin is 35-50 g/L (3.5-5 g/dL); 25 g/dL is impossible, 25 g/L is the intended low value)
+- **p1-c14-0196**: Ans. a) F … e) T . → Ans. a) T , b) F , c) T , d) T , e) F . (NSAIDs, statins and co-amoxiclav cause cholestatic hepatitis; methotrexate causes fibrosis and isoniazid acute (hepatocellular) hepatitis, as the guide's own table in p1-c14-0164 states)
+- **p1-c15-0043**: Jejunum. → Duodenum and upper jejunum. (Iron is absorbed mainly in the duodenum, with some in the proximal jejunum; jejunum alone is wrong)
+- **p1-c15-0053**: 25-year-old man presented with menorrhagia → 25-year-old woman presented with menorrhagia (Menorrhagia occurs only in females and the next sentence says 'She'; duplicate questions 0055/0056 say 'lady')
+- **p1-c15-0081**: Cytotoxic drugs: Idiosyncratic. … Azathioprine. → Cytotoxic drugs. Idiosyncratic: Antibiotics: Chloramphenicol, sulphonamides. Anti-rheumatic agents: Penicillamine, gold, phenylbutazone, Indometacin. Antithyroid drugs. Anticonvulsants. Immunosuppressive therapy: Azathioprine. (Cytotoxic drugs cause predictable dose-related marrow aplasia; 'Idiosyncratic' is the heading for the antibiotic, anti-rheumatic, antithyroid and anticonvulsant group)
+- **p1-c15-0100**: anti-human immuno-globulin to serum causes agglutination → anti-human immuno-globulin to the patient's RBC causes agglutination (Direct Coombs test detects antibody already bound to red cells, so the reagent is added to washed patient red cells, not serum.)
+- **p1-c15-0157**: CD38 expression, mutations of IgVH genes, → CD38 expression, unmutated IgVH genes, (In CLL, unmutated IgVH (IGHV) genes carry the poorer prognosis; mutated genes carry a better one.)
+- **p1-c15-0217**: Haemophilus influenza – yearly. → Influenza – yearly. (Annual revaccination after splenectomy is for influenza virus, not Haemophilus influenzae type b; matches 0107 (influenza vaccine repeated annually).)
+- **p1-c15-0231**: within 6-24 hrs of transfusion → within 6 hrs of transfusion (TRALI is by definition acute lung injury with onset within 6 hours of transfusion.)
+- **p1-c15-0240**: within 6-24 hrs of transfusion → within 6 hrs of transfusion (TRALI is by definition acute lung injury with onset within 6 hours of transfusion.)
+- **p1-c16-0004**: Joint fluid aspiration. Intra-articular steroid. → Joint fluid aspiration. (Intra-articular steroid is contraindicated in an infected (tubercular) joint.)
+- **p1-c16-0050**: &gt; 6 weeks → ≥ 6 weeks (2010 ACR/EULAR criteria score 1 for symptom duration of 6 weeks or more.)
+- **p1-c16-0054**: Sarilumab Anakinra → Sarilumab Anti-IL1: Anakinra (Anakinra is an IL-1 receptor antagonist, not an anti-IL-6 agent)
+- **p1-c16-0055**: C-reactive protein &gt; 20 gm/dl → C-reactive protein &gt; 20 mg/L (CRP is measured in mg/L; 20 g/dL is physiologically impossible)
+- **p1-c16-0071**: RA, seronegative arthritis Common side effects: → RA, seronegative arthritis Important side effects: (Agranulocytosis and Stevens-Johnson syndrome are rare but serious effects of sulfasalazine, not common ones)
+- **p1-c16-0121**: In renal impairment, allopurinol is contraindicated. In that case febuxostat to be given. → In renal impairment, allopurinol should be given in reduced dose; febuxostat may be given as an alternative. (Renal impairment is not a contraindication to allopurinol; it is started at a low dose and titrated, with febuxostat as an alternative)
+- **p2-c17-0033**: Any significant gain or loss of autosomal chromosomal material is known → Any gain or loss of whole chromosomes is known (Aneuploidy is an abnormal number of chromosomes and includes sex chromosomes (e.g. Turner, Klinefelter), not only autosomes)
+- **p2-c17-0033**: Absence of chromosome is called → Absence of a part of chromosome is called (Deletion is loss of a chromosome segment; absence of a whole chromosome is monosomy)
+- **p2-c18-0013**: Cerebellar signs: some convulsants → Cerebellar signs: some anticonvulsants (Anticonvulsants (e.g. phenytoin, carbamazepine) cause cerebellar signs in overdose, not convulsants)
+- **p2-c18-0015**: charcoal absorbs toxins → charcoal adsorbs toxins (Charcoal acts by adsorption (surface binding), not absorption)
+- **p2-c18-0018**: which activates acetylcholinesterase → which reactivates acetylcholinesterase (Oximes reactivate the OP-inhibited enzyme; they do not activate it)
+- **p2-c18-0056**: OPC poisoning. → Benzodiazepine (diazepam) poisoning. (Patient took diazepam tablets, not organophosphorus; answer belongs to another question)
+- **p2-c18-0085**: OPC poisoning. → Arsenicosis. (Truncal hypo/hypermelanosis with palmoplantar punctate hyperkeratosis is chronic arsenicosis, not OPC poisoning)
+- **p2-c18-0103**: Ans. a) F → Ans. a) T (Muscarinic hypersalivation in OPC poisoning makes the tongue moist; dry tongue is an atropine feature)
+- **p2-c19-0031**: more than three times a day → three or more times a day (WHO definition is three or more loose stools per day)
+- **p2-c19-0048**: Prolactin - Normal → Procalcitonin - Normal (The marker used in COVID-19 work-up is procalcitonin (normal unless bacterial co-infection); prolactin has no role)
+- **p2-c19-0058**: CrCl &lt;30 → CrCl &gt;30 (Enoxaparin 40 mg once daily prophylaxis is for CrCl above 30 ml/min; below 30 the dose is reduced or unfractionated heparin used)
+- **p2-c19-0084**: Platelet count ≥ 100000 → Platelet count ≤ 100000 (Admission is indicated by a low platelet count (100000 or below) with weakness/poor appetite; sign reversed)
+- **p2-c19-0125**: in person with pre-existing liver → in person without pre-existing liver (Full-dose paracetamol 4 g/day is for those without liver or kidney disease; meaning reversed)
+- **p2-c19-0197**: Old age →  (Old age causes false NEGATIVE tuberculin test (waning immunity); the next answer lists elderly under false negative)
+- **p2-c19-0198**: 200 cells/ml → 200 cells/µl (CD4 threshold is 200 cells per microlitre (mm3), not per ml)
+- **p2-c19-0203**: Therapeutic aspiration of pleural fluid: Sometimes needed to reduce respiratory distress (not more than 1.5L at a time). → Therapeutic aspiration of pericardial fluid: Sometimes needed if pericardial tamponade develops or moderate to severe effusion. (Question is pericardial effusion; pleural tap text (1.5 L) was wrongly placed. Replacement is the guide's own line from p2-c19-0211)
+- **p2-c19-0226**: (&lt; 2 episodes in 24 hours) → (&gt; 2 episodes in 24 hours) (Severe malaria criterion is more than two convulsions in 24 hours; sign reversed)
+- **p2-c19-0226**: Loading dose: 2.4 mg/kg IV. → Or, Artesunate: Loading dose: 2.4 mg/kg IV. (Drug name lost: 2.4 mg/kg IV then 1.2 mg/kg is artesunate, but it reads as a second quinine loading dose)
+- **p2-c19-0278**: Lyposomal amphotericin B: → Amphotericin-B deoxycholate: (1 mg/kg daily for 20 days is the conventional deoxycholate regimen (as in p2-c19-0260), not the liposomal one)
+- **p2-c19-0283**: N. americanas sucks blood - 0.3 ml → N. americanus sucks blood - 0.03 ml (N. americanus takes about 0.03 ml/worm/day, far less than A. duodenale (0.15-0.2 ml); decimal error)
+- **p2-c20-0009**: Ureaplasma genitalicum → Ureaplasma urealyticum (No such species as U. genitalicum; the urethritis pathogen is Ureaplasma urealyticum)
+- **p2-c20-0031**: (4-30 mm) → (4-30 µm) (Treponemes are micrometres long, not millimetres)
+- **p2-c20-0032**: Incubation period → Primary lesion (Chancre) (within 2-6 weeks) → (9-90 days) Heal → → Incubation period (9-90 days) → Primary lesion (Chancre) → (within 2-6 weeks) Heal → (Labels displaced: 9-90 days is the incubation period and 2-6 weeks is the time for the chancre to heal (as in 0034 and 0036))
+- **p2-c20-0056**: PID. →  (Patient is male; pelvic inflammatory disease cannot occur)
+- **p2-c20-0058**: Bartholin's gland abscess. → Urethral stricture. (Bartholin's glands are female only; question asks complications in the male. Replacement is from the guide's own list in p2-c20-0051)
+- **p2-c20-0065**: Lymphogranuloma venerum (LGV) → Genital herpes (LGV ulcer is painless and transient; the two painful ulcerative STDs are chancroid and genital herpes)
+- **p2-c20-0074**: Lymphogranulomainguinale → Granuloma inguinale ("Lymphogranuloma inguinale" as a separate item from LGV is a mix-up; the disease is granuloma inguinale)
+- **p2-c20-0082**: Cryptococcosis, chronic (&gt;1 month) → Cryptosporidiosis, chronic (&gt;1 month) (The ">1 month/chronic" AIDS-defining criterion belongs to intestinal cryptosporidiosis, not cryptococcosis)
+- **p2-c20-0115**: Ans. a) F , b) T , c) T , d) F , e) F . → Ans. a) T , b) T , c) F , d) F . (Key has 5 answers for 4 options (first option lost) so it is shifted: regional lymphadenopathy and painless ulcer are features of primary syphilis; urethral discharge and uveitis are not)
+- **p2-c21-0001**: Consists of dermal papilla, connective tissue → Consists of adipose tissue, connective tissue (Dermal papillae are part of the papillary dermis; the subcutis is composed of adipose (fatty) tissue)
+- **p2-c21-0033**: within 24 hour) → within 72 hours) (Antiviral therapy in herpes zoster is indicated if started within 72 hours of rash onset)
+- **p2-c21-0043**: In female, it is called melasma. In male, it is called chloasma. → Melasma and chloasma are names of the same condition. In pregnancy, it is called chloasma. (The terms are synonymous and not sex-based; chloasma is the term used especially for melasma of pregnancy)
+- **p2-c21-0075**: Severe Variable itching → Variable itching Severe (Columns reversed: itch is the cardinal, severe symptom of eczema; it is variable/often mild in psoriasis)
+- **p2-c21-0092**: Provisional diagnosis: Psoriasis. → Provisional diagnosis: Lichen planus. (Violaceous itchy papules on flexor surfaces are classic lichen planus, not psoriasis)
+- **p2-c21-0099**: Provisional diagnosis: Psoriasis. → Provisional diagnosis: Arsenicosis. (Punctate palmoplantar keratosis with patchy truncal pigmentation in a farmer is classic chronic arsenicosis)
+- **p2-c21-0099**: Arsenicosis → Psoriasis (Swapped with the diagnosis: psoriasis is the differential)
+- **p2-c21-0099**: Topical corticosteroid → Topical salicylic acid (Arsenical keratosis is treated with topical keratolytics, not steroid (follows corrected diagnosis))
+- **p2-c21-0099**: Methotrexate → Retinoid (Methotrexate is a psoriasis drug and not a treatment of arsenicosis; oral retinoid is used for arsenical keratosis)
+- **p2-c21-0124**: line of Hebra → circle of Hebra (The eponym for the sites of scabies is the circle of Hebra (as used elsewhere in this chapter))
+- **p2-c21-0152**: Wood light examination. → Microscopic examination of skin scraping (with KOH solution). (Tinea corporis usually does not fluoresce under Wood light; KOH microscopy of scrapings confirms the diagnosis)
+- **p2-c21-0159**: Cryptococcosis (fluconazole, echinocandins) → Cryptococcosis (fluconazole) (Echinocandins have no useful activity against Cryptococcus)
+- **p2-c21-0160**: Itraconazole → Clotrimazole (Itraconazole is an oral/i.v. agent, not a commonly used topical antifungal; clotrimazole is (as in the classification answer))
+- **p2-c21-0179**: d) F, e) F. → d) F, e) T. (The wrist is one of the classic sites of adult scabies)
+- **p2-c22-0008**: Anti-acetylcholine antibody → Anti-acetylcholine receptor antibody (Myasthenia gravis antibodies are against the acetylcholine receptor, not acetylcholine)
+- **p2-c22-0010**: Medication overdose (chronic daily headache) → Medication overuse (chronic daily headache) (Chronic daily headache results from medication overuse, not overdose)
+- **p2-c22-0019**: 24 – 72 hours → 4 – 72 hours (Diagnostic criteria for migraine: attack lasts 4–72 hours)
+- **p2-c22-0042**: Intact. → Impaired. (Delirium is global cognitive impairment; recent/immediate memory is impaired, not intact.)
+- **p2-c22-0112**: Bradykinesia (slowness of gait) → Bradykinesia (slowness of movement) (Bradykinesia means slowness of movement in general, not of gait.)
+- **p2-c22-0121**: Degenerative disease e.g. multiple sclerosis → Demyelinating disease e.g. multiple sclerosis (Multiple sclerosis is an inflammatory demyelinating disease, not degenerative.)
+- **p2-c22-0165**: Vancomycin 1 g i.v. 12-hourly OR Rifampicin 600 mg i.v. 12-hourly → Ampicillin 2 g i.v. 4-hourly (This is the >60 y/suspected Listeria regimen: cephalosporins do not cover Listeria and the essential added drug is ampicillin 2 g 4-hourly; vancomycin/rifampicin belongs to the penicillin-resistant pneumococcus group already listed above.)
+- **p2-c22-0187**: 50 – 5000 /L → 50 – 5000 /mm³ (CSF cell counts of this size are per mm³ (= ×10⁶/L); per litre is wrong by a factor of a million.)
+- **p2-c22-0187**: 10 – 2000 /L → 10 – 2000 /mm³ (CSF cell counts of this size are per mm³ (= ×10⁶/L); per litre is wrong by a factor of a million.)
+- **p2-c22-0196**: b) T → b) F (Bradykinesia is an extrapyramidal (parkinsonian) sign, not a feature of a cerebellar lesion.)
+- **p2-c23-0002**: Anticoagulant therapy (including aspirin) → Antithrombotic therapy (including aspirin) (Aspirin is an antiplatelet, not an anticoagulant; antithrombotic covers both.)
+- **p2-c24-0008**: Aphasia →  (Aphasia is a language disorder, not a perceptual disturbance)
+- **p2-c24-0027**: Acute stress disorder. → Dissociative (Conversion) disorder. (Loss of personal identity with wandering away from home after stress, no organic cause = dissociative disorder (fugue); guide gives this for the same case in p2-c24-0225)
+- **p2-c24-0045**: agoraphobia → social phobia (Irrational fear of negative evaluation with avoidance of social situations = social phobia, not agoraphobia)
+- **p2-c24-0048**: Agoraphobia → Social phobia (Irrational fear of negative evaluation with avoidance of social situations = social phobia, not agoraphobia)
+- **p2-c24-0049**: Agoraphobia → Social phobia (Irrational fear of negative evaluation with avoidance of social situations = social phobia, not agoraphobia)
+- **p2-c24-0059**: Psychiatric feature → Psychotic feature (Neuroses are psychiatric disorders; the feature present in psychosis and absent in neurosis is psychotic features)
+- **p2-c24-0087**: specific serotonergic inhibitor → specific serotonergic antidepressant (Mirtazapine is a noradrenergic and specific serotonergic antidepressant (NaSSA); it enhances, not inhibits, transmission)
+- **p2-c24-0091**: NA &amp; 5-HT receptors → NA &amp; 5-HT re-uptake (TCAs act by blocking NA and 5-HT re-uptake, not their receptors)
+- **p2-c24-0091**: only 5-HT receptors → only 5-HT re-uptake (SSRIs block 5-HT re-uptake, not the receptor)
+- **p2-c24-0091**: So it has adrenergic adverse → So it has anti-adrenergic adverse (Alpha-blockade gives anti-adrenergic effects (postural hypotension))
+- **p2-c24-0095**: Depressive disorder. → Social phobia (Phobic anxiety disorder). (Lifelong shyness and shaking when speaking to strangers/classmates = social phobia; no depressive features)
+- **p2-c24-0095**: Hypothyroidism Cerebral tumor Management: → Panic disorder Generalized anxiety disorder Management: (Other disorders of the same (anxiety) category are asked; hypothyroidism and cerebral tumour are not)
+- **p2-c24-0095**: the treatment of depression → the treatment of anxiety disorder (Lifelong shyness and shaking when speaking to strangers/classmates = social phobia; no depressive features)
+- **p2-c24-0099**: Fluoxetine. →  (Fluoxetine is an SSRI, not an atypical antidepressant)
+- **p2-c24-0128**: Dibenzothiazepines → Dibenzothiazepines* (Quetiapine is a second-generation antipsychotic (as listed in p2-c24-0130) but lacks the asterisk)
+- **p2-c24-0138**: For anticholinergic side effect cholinergic drugs → For extrapyramidal side effect anticholinergic drugs (Procyclidine is an anticholinergic used for extrapyramidal effects; it would worsen anticholinergic effects)
+- **p2-c24-0151**: Schizophrenia. → Mania. (Grandiosity, continuous talking, overspending and aggression for 1 week = manic episode, as in p2-c24-0122 and 0127)
+- **p2-c24-0161**: Schizophrenia. → Schizophreniform disorder. (Same picture lasting 1-6 months (three months) is schizophreniform disorder)
+- **p2-c24-0161**: Schizoaffective disorder. → Schizophrenia. (Three years of withdrawal, poor self-care, hallucinatory behaviour and persecutory fear without mood episode = schizophrenia)
+- **p2-c24-0162**: Delusional perception, passivity of thought. → Auditory hallucination, persecutory delusion. (Vignette has voices calling his name (auditory hallucination) and belief of being followed (persecutory delusion); no delusional perception or passivity)
+- **p2-c24-0196**: benzodiazepine &amp; opioid withdrawal → benzodiazepine withdrawal (Listed features (seizures, ataxia, heightened perception, hallucinations) are of benzodiazepine withdrawal, not opioid withdrawal)
+- **p2-c24-0198**: benzodiazepine &amp; opioid withdrawal → benzodiazepine withdrawal (Listed features (seizures, ataxia, heightened perception, hallucinations) are of benzodiazepine withdrawal, not opioid withdrawal)
+- **p2-c24-0204**: Extra duralhaematoma → Subdural haematoma (Chronic subdural haematoma is the reversible cause of dementia (as in p2-c24-0203); extradural haematoma is an acute emergency)
+- **p2-c24-0233**: Conversion disorder. → Dissociative disorder (dissociative fugue). (Sudden travel away from home with inability to recall identity and no organic cause is dissociative fugue, not conversion disorder (which is motor/sensory/seizure symptoms))
+- **p2-c24-0235**: Provisional diagnosis: Conversion disorder. → Provisional diagnosis: Dissociative disorder (dissociative amnesia). (Stress-related loss of autobiographical memory with retained ability to learn new information is dissociative amnesia, not conversion disorder)
+- **p2-c26-0042**: (pH &gt; 7) → (pH &lt; 7) (Profound acidaemia in perinatal asphyxia is umbilical arterial pH below 7.0; sign reversed)
+- **p2-c26-0055**: Perinatal asphyxia with preterm low birth weight. → Respiratory distress syndrome with preterm low birth weight. (Respiratory distress at 6 hours in a 33-week, 1400 g baby with no delayed cry is surfactant-deficient RDS, not perinatal asphyxia)
+- **p2-c26-0055**: Please see management of perinatal asphyxia and → Please see management of respiratory distress syndrome and (Follows the corrected diagnosis (RDS))
+- **p2-c26-0056**: Perinatal asphyxia with preterm low birth weight. → Respiratory distress syndrome with preterm low birth weight. (Respiratory distress in a 32-week, 1300 g baby with no delayed cry is surfactant-deficient RDS, not perinatal asphyxia)
+- **p2-c26-0056**: Please see management of perinatal asphyxia and → Please see management of respiratory distress syndrome and (Follows the corrected diagnosis (RDS))
+- **p2-c26-0076**: &gt; 6 mg/dl. → &gt; 6 mg/L. (CRP cut-off in neonatal sepsis screen is about 6-10 mg/L (1 mg/dl); 6 mg/dl is ten-fold too high)
+- **p2-c26-0104**: Neonatal sepsis. → Neonatal tetanus. (Excessive crying, difficulty in sucking and convulsion (spasm) provoked by touch in a neonate is the classic picture of tetanus neonatorum)
+- **p2-c26-0109**: Rapidly. Rise of bilirubin less than → Rapidly. Rise of bilirubin more than (Pathological jaundice rises faster than the cut-off; 'less than' is a copy of the physiological column and contradicts p2-c26-0116)
+- **p2-c26-0117**: which are hardly excreted → which are readily excreted (Photoisomers are polar and water soluble, so they are easily excreted in bile, stool and urine; 'hardly' reverses the mechanism)
+- **p2-c26-0134**: baby A, B or AB positive → baby A or B positive (A group O mother cannot have a group AB baby; ABO incompatibility is mother O with baby A or B)
+- **p2-c26-0149**: 17 per 1000 live birth (in 2021). → 25 per 1000 live birth. (The cited Demographic and Health Survey 2022 gives infant mortality 25 per 1000; 17 per 1000 is the UN neonatal (not infant) mortality estimate for 2021)
+- **p2-c26-0151**: (&lt; 85%) severe wasting → (&lt; 85%) severe stunting (Low height for age is stunting; wasting is low weight for height)
+- **p2-c26-0159**: &lt; 125 → &lt; 115 (WHO MUAC cut-off for SAM is <115 mm; 115 to <125 mm is MAM (the guide itself says <115 in p2-c26-0160))
+- **p2-c26-0255**: Acute watery diarrhoea with some sign of dehydration. → Acute watery diarrhoea with severe dehydration. (Lethargy plus skin pinch going back very slowly are two IMCI signs of SEVERE dehydration)
+- **p2-c26-0256**: Acute watery diarrhoea with some sign of dehydration. → Acute watery diarrhoea with severe dehydration. (Lethargy plus sunken eyes = two IMCI signs of SEVERE dehydration)
+- **p2-c26-0261**: Respiratory rate: Tachycardia → Respiratory rate: Tachypnoea (Raised respiratory rate is tachypnoea; tachycardia is heart rate)
+- **p2-c26-0263**: (usually 0.05 cm²) → (usually &lt;0.5 cm²) (Small restrictive VSD is defined as <0.5 cm²; '<' lost and decimal misplaced)
+- **p2-c26-0269**: Cardiomegaly. Enlargement of main pulmonary artery, LA and LV, with increased pulmonary vascular markings. → Cardiomegaly. Enlargement of main pulmonary artery, LA and LV, with increased pulmonary vascular markings. (LA and LV enlargement belongs to VSD, not ASD (RA/RV); VSD cell was left empty by column slip)
+- **p2-c26-0290**: Decrease left to right shunt across the VSD → Decrease right to left shunt across the VSD (In TOF the spell is due to right-to-left shunting; raised SVR from squatting reduces right-to-left shunt)
+- **p2-c26-0396**: 2.5% solution → 2.25% solution (Racemic epinephrine for nebulisation is a 2.25% solution)
+- **p2-c26-0398**: Traits Croup Acute epiglottitis … Muffled Harsh → Traits Acute epiglottitis Croup Onset Over hours Over days Preceding coryza No Yes Cough Slight / absent Severe barking Look Toxic Unwell Fever High grade Low grade Drooling Present Absent Stridor Soft Harsh Voice / cry Muffled Harsh (Column headings were swapped: rapid onset, toxic look, drooling, muffled voice are epiglottitis; barking cough and coryza are croup)
+- **p2-c26-0400**: Automatic → Autonomic (ILAE focal non-motor onset includes autonomic; automatisms are a motor type)
+- **p2-c26-0403**: Causes of recurrent convulsion in children: → Causes of neonatal convulsion: (Question and list (HIE 50-65%, IVH in preterm, TORCH) are about neonatal convulsion)
+- **p2-c26-0414**: Oral clobazam 1 ml/kg/day → Oral clobazam 1 mg/kg/day (Clobazam prophylaxis is dosed in mg/kg/day, not ml/kg/day)
+- **p2-c26-0449**: mannitol (0.5 mg/kg/IV infusion) → mannitol (0.5 g/kg/IV infusion) (Mannitol dose for raised ICP is 0.25-1 g/kg, not mg/kg (1000-fold error))
+- **p2-c26-0515**: Relapse: Urine protein: creatinine ratio of &lt; 0.2 or 2+ protein → Relapse: Urine protein: creatinine ratio of &gt; 2 or ≥ 3+ protein (Ratio <0.2 is the remission criterion; relapse is ratio >2 or >=3+ for 3 consecutive days, as the same answer states under 'Relapse attack')
+- **p2-c26-0515**: or more than relapses in any twelve months → or more than three relapses in any twelve months (Number lost; standard definition is >=2 relapses in 6 months or >3 (>=4) in any 12 months)
+- **p2-c26-0520**: Proteinuria: 10-20%. → Proteinuria: 100%. (Minimal change disease presents with nephrotic-range proteinuria in all cases; 10-20% is the haematuria figure repeated by mistake)
+- **p2-c26-0545**: Serum C3, C4: Low → Serum C3: Low, C4: Normal (Post-streptococcal GN activates the alternative pathway: C3 is low, C4 is typically normal (low C4 suggests lupus/cryoglobulinaemia))
+- **p2-c26-0557**: Serum C3, C4: Low → Serum C3: Low, C4: Normal (Post-streptococcal GN activates the alternative pathway: C3 is low, C4 is typically normal)
+- **p2-c26-0560**: Nephritic syndrome &gt; Acute glomerulonephritis → Nephrotic syndrome Acute glomerulonephritis (The two differentials of generalised oedema are nephrotic syndrome and AGN; nephritic syndrome is the same thing as AGN)
+- **p2-c26-0572**: Hypocalcaemia, hypophosphataemia, raised ALP → Hypocalcaemia, hyperphosphataemia, raised ALP (CKD causes phosphate retention, i.e. hyperphosphataemia (as stated in p2-c26-0571))
+- **p2-c26-0583**: Vesico-urethral reflux → Vesico-ureteral reflux (VUR is reflux from bladder into ureter; the UTI risk factor is vesico-ureteral, not vesico-urethral)
+- **p2-c26-0583**: Uncircumcised testes → Uncircumcised penis (Circumcision concerns the penis, not the testes; uncircumcised male is the UTI risk factor)
+- **p2-c26-0585**: refrigerator at 40°C → refrigerator at 4°C (Urine for culture is refrigerated at 4°C; 40°C is a lost degree-sign/zero OCR error and would promote growth)
+- **p2-c26-0594**: Lupus vulgaris (10 – 15%). → Lupus vulgaris. (Lupus vulgaris after BCG is very rare (about 1 per 100,000 or fewer vaccinations), not 10-15%)
+- **p2-c26-0654**: 6 months- 3 years Every 3 weeks → 6 months- 3 years Every 3 months (Thyroid function follow-up in congenital hypothyroidism is every 1-2 months in the first 6 months, then every 3-4 months until 3 years; interval cannot shorten to 3 weeks with age.)
+- **p2-c26-0654**: &gt;3 years Every 3 weeks → &gt;3 years Every 6 months (After 3 years FT4/TSH are checked every 6-12 months, not every 3 weeks.)
+- **p2-c26-0704**: ≥ of the following Limitation of range of motion Tenderness or pain on motion Increased temperature. → ≥ 2 of the following: Limitation of range of motion Tenderness or pain on motion Increased temperature. (Number lost in print: arthritis = swelling/effusion, or 2 or more of limited motion, tenderness/pain on motion, increased heat (ACR/JRA definition).)
+- **p2-c26-0729**: All disease shows neutrophilic leucocytosis. → All except viral hepatitis show neutrophilic leucocytosis. (Uncomplicated acute viral hepatitis gives normal or low WBC count with relative lymphocytosis, not neutrophilic leucocytosis.)
+- **p2-c26-0744**: (usually of → (usually of &lt; 8 weeks duration) (Text lost after '<'; paediatric acute liver failure definition is acute liver injury usually of less than 8 weeks duration.)
+- **p2-c26-0747**: Combination of INF-α and Ribavirine → IFN-α (Ribavirin has no role in hepatitis B; IFN-α plus ribavirin was the hepatitis C regimen. Chronic HBV is treated with IFN-α or a nucleos(t)ide analogue.)
+- **p2-c26-0759**: Diagnosis: Aplastic anaemia. → Diagnosis: Idiopathic thrombocytopenic purpura. (Otherwise healthy child, 2-day history of epistaxis and purpura, non-specific febrile illness 2 weeks back, no pallor, nodes or organomegaly = acute ITP, not aplastic anaemia ('febrile' in the stem is probably a misprint for afebrile).)
+- **p2-c26-0764**: due to deletion of β-globin gene → due to mutation of β-globin gene (β-thalassaemia is mainly caused by point mutations; gene deletion is the usual mechanism of α-thalassaemia. The same answer's table says 'mutation'.)
+- **p2-c26-0769**: Normal / increased; Normal → Normal Reduced Normal (One cell is lost and 'increased' is wrong: TIBC is increased only in iron deficiency; it is reduced in anaemia of chronic disease and normal in thalassaemia and sideroblastic anaemia.)
+- **p2-c26-0812**: Moderate (1 – → Moderate (1 – 5%) (Upper limit lost in print; moderate haemophilia is factor level 1-5% and mild starts at 5% in the next line.)
+- **p2-c26-0812**: Vaccination against hepatitis B, C and HIV → Vaccination against hepatitis B (No vaccine exists for hepatitis C or HIV.)
+- **p2-c26-0829**: Erythropoiesis Depressed Normal → Erythropoiesis Depressed Depressed (In acute leukaemia blasts replace normal marrow so erythropoiesis is depressed (as stated in the ALL answers).)
+- **p2-c26-0829**: Megakaryopoiesis Depressed Normal → Megakaryopoiesis Depressed Depressed (In acute leukaemia megakaryocytes are reduced, hence thrombocytopenia (as stated in the ALL answers).)
+- **p2-c26-0831**: Kala azr: Normal. → Kala azar: Increased. (ESR is raised in kala azar (marked hypergammaglobulinaemia and anaemia); other answers in this chapter also say raised.)
+- **p2-c26-0895**: α1-antitrypsin deficiency. → Some autosomal recessive disorders: α1-antitrypsin deficiency. (α1-antitrypsin deficiency, cystic fibrosis, haemochromatosis, Wilson's disease, CAH, sickle cell disease, thalassaemia and SMA are not causes of tall stature; they are the autosomal recessive disorder list whose heading was lost (next item is the autosomal dominant list).)

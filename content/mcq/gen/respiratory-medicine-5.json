@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-respiratory-medicine-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 29-year-old woman with acute severe asthma has received repeated salbutamol and ipratropium nebulisers with oxygen, plus oral prednisolone 40 mg. After 40 minutes PEF is 38% of best and SpO2 94%.\nWhat is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Intravenous magnesium sulfate as a single infusion",
+    "ok": true,
+    "why": "Recommended when response to initial bronchodilators and steroid is poor in acute severe asthma."
+   },
+   {
+    "t": "Nebulised magnesium sulfate alone",
+    "ok": false,
+    "why": "Nebulised magnesium is not recommended for acute asthma in adults."
+   },
+   {
+    "t": "Intravenous co-amoxiclav",
+    "ok": false,
+    "why": "Antibiotics are not routine without evidence of bacterial infection."
+   },
+   {
+    "t": "Oral montelukast",
+    "ok": false,
+    "why": "Has no established role as rescue therapy in the acute attack."
+   },
+   {
+    "t": "Non-invasive ventilation on the ward",
+    "ok": false,
+    "why": "Not a ward treatment for a failing asthmatic and may delay intubation."
+   }
+  ],
+  "flip": "Poor response to nebulisers and steroid in acute asthma: give IV magnesium and involve critical care.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 61-year-old man with asthma takes modified-release theophylline. Four days after starting an antibiotic for a urinary infection he has nausea, tremor and palpitations; ECG shows an atrial tachycardia.\nWhich antibiotic was most likely prescribed?",
+  "opts": [
+   {
+    "t": "Trimethoprim",
+    "ok": false,
+    "why": "Affects renal potassium and creatinine handling, not theophylline clearance."
+   },
+   {
+    "t": "Nitrofurantoin",
+    "ok": false,
+    "why": "Does not meaningfully alter theophylline metabolism."
+   },
+   {
+    "t": "Fosfomycin",
+    "ok": false,
+    "why": "Has no clinically relevant cytochrome P450 interaction."
+   },
+   {
+    "t": "Cefalexin",
+    "ok": false,
+    "why": "Renally excreted with no relevant effect on theophylline levels."
+   },
+   {
+    "t": "Ciprofloxacin",
+    "ok": true,
+    "why": "Inhibits CYP1A2, reducing theophylline clearance and causing toxicity."
+   }
+  ],
+  "flip": "Ciprofloxacin and some macrolides raise theophylline levels; check levels or choose another drug.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Asthma",
+  "stem": "A 38-year-old non-smoker has had four courses of oral prednisolone in a year despite high-dose inhaled therapy with good adherence. Blood eosinophils are 0.8 x10^9/L, skin-prick tests are negative and total IgE is 22 kU/L (<100).\nWhich add-on biological agent is most appropriate?",
+  "opts": [
+   {
+    "t": "Secukinumab",
+    "ok": false,
+    "why": "IL-17A blockade is not effective in eosinophilic asthma."
+   },
+   {
+    "t": "Rituximab",
+    "ok": false,
+    "why": "B-cell depletion is not a treatment for asthma."
+   },
+   {
+    "t": "Omalizumab",
+    "ok": false,
+    "why": "Anti-IgE therapy needs allergic sensitisation to a perennial allergen."
+   },
+   {
+    "t": "Mepolizumab",
+    "ok": true,
+    "why": "Anti-IL-5 antibody for severe eosinophilic asthma with frequent exacerbations."
+   },
+   {
+    "t": "Infliximab",
+    "ok": false,
+    "why": "Anti-TNF therapy has no role in asthma."
+   }
+  ],
+  "flip": "Severe eosinophilic, non-allergic asthma: target the IL-5 pathway.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chronic Obstructive Pulmonary Disease",
+  "stem": "A 67-year-old man with COPD (FEV1 38% predicted) and chronic productive cough has had three exacerbations in a year despite optimised triple inhaled therapy. A specialist starts roflumilast.\nWhat is the mechanism of action of this drug?",
+  "opts": [
+   {
+    "t": "Blockade of adenosine receptors",
+    "ok": false,
+    "why": "This is one action of theophylline rather than roflumilast."
+   },
+   {
+    "t": "Inhibition of phosphodiesterase-4",
+    "ok": true,
+    "why": "Raises cAMP in inflammatory cells, reducing exacerbations in severe bronchitic COPD."
+   },
+   {
+    "t": "Inhibition of 5-lipoxygenase",
+    "ok": false,
+    "why": "This is the action of zileuton, not used for COPD."
+   },
+   {
+    "t": "Antagonism of muscarinic M3 receptors",
+    "ok": false,
+    "why": "This is how LAMAs such as tiotropium act."
+   },
+   {
+    "t": "Inhibition of phosphodiesterase-5",
+    "ok": false,
+    "why": "This is the action of sildenafil, used in some pulmonary hypertension."
+   }
+  ],
+  "flip": "Roflumilast is a PDE4 inhibitor; diarrhoea, weight loss and mood disturbance are key adverse effects.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Chronic Obstructive Pulmonary Disease",
+  "stem": "A 63-year-old ex-smoker with emphysema remains very limited after pulmonary rehabilitation. FEV1 is 32% predicted and residual volume 210% predicted. CT shows marked upper-lobe emphysema with intact interlobar fissures.\nWhat is the most appropriate next step?",
+  "opts": [
+   {
+    "t": "Start nightly continuous positive airway pressure",
+    "ok": false,
+    "why": "CPAP treats sleep apnoea, not hyperinflation from emphysema."
+   },
+   {
+    "t": "Start long-term oral prednisolone",
+    "ok": false,
+    "why": "Maintenance oral steroids cause harm with little benefit in COPD."
+   },
+   {
+    "t": "Refer for assessment for lung volume reduction",
+    "ok": true,
+    "why": "Heterogeneous emphysema with hyperinflation may benefit from valves or surgery."
+   },
+   {
+    "t": "Start inhaled dornase alfa",
+    "ok": false,
+    "why": "A mucolytic for cystic fibrosis that does not help emphysema."
+   },
+   {
+    "t": "Arrange bronchial thermoplasty",
+    "ok": false,
+    "why": "A procedure developed for severe asthma, not emphysema."
+   }
+  ],
+  "flip": "Hyperinflated, upper-lobe emphysema despite rehabilitation: consider lung volume reduction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pneumothorax",
+  "stem": "A 24-year-old man has fully recovered from his first primary spontaneous pneumothorax, treated by aspiration. He is a keen recreational scuba diver and asks when he can dive again.\nWhat is the most appropriate advice?",
+  "opts": [
+   {
+    "t": "He may dive after 12 months without recurrence",
+    "ok": false,
+    "why": "Recurrence risk persists and an event at depth can be fatal."
+   },
+   {
+    "t": "He should not dive unless he has had definitive bilateral surgery",
+    "ok": true,
+    "why": "Gas expansion on ascent risks tension pneumothorax; only definitive bilateral pleural surgery may permit return."
+   },
+   {
+    "t": "He may dive after 6 weeks without symptoms",
+    "ok": false,
+    "why": "Time alone does not make diving safe."
+   },
+   {
+    "t": "He may dive one week after a normal chest X-ray",
+    "ok": false,
+    "why": "A normal film does not remove the recurrence risk under water."
+   },
+   {
+    "t": "He may dive provided his spirometry is normal",
+    "ok": false,
+    "why": "Normal spirometry does not exclude subpleural blebs."
+   }
+  ],
+  "flip": "Previous spontaneous pneumothorax is a lasting contraindication to diving without bilateral definitive surgery.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pleural Effusion",
+  "stem": "A 55-year-old man with lymphoma has a large left pleural effusion. The aspirate is milky and does not clear on centrifugation. Pleural triglyceride is 4.1 mmol/L.\nDisruption of which structure best explains this?",
+  "opts": [
+   {
+    "t": "Pancreatic duct",
+    "ok": false,
+    "why": "A fistula gives a very high pleural amylase."
+   },
+   {
+    "t": "Azygos vein",
+    "ok": false,
+    "why": "Injury would cause haemothorax rather than a milky effusion."
+   },
+   {
+    "t": "Bronchial artery",
+    "ok": false,
+    "why": "Bleeding causes haemoptysis or haemothorax."
+   },
+   {
+    "t": "Oesophagus",
+    "ok": false,
+    "why": "Perforation gives a low-pH, amylase-rich effusion."
+   },
+   {
+    "t": "Thoracic duct",
+    "ok": true,
+    "why": "Leakage of chyle, commonly from lymphoma or surgery, produces a triglyceride-rich effusion."
+   }
+  ],
+  "flip": "Milky fluid with high triglyceride is chylothorax; think lymphoma or thoracic surgery.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pleural Effusion",
+  "stem": "A 72-year-old woman with metastatic breast cancer has a recurrent symptomatic right pleural effusion. After drainage the lung fails to re-expand fully. She wishes to spend as little time in hospital as possible.\nWhat is the most appropriate management?",
+  "opts": [
+   {
+    "t": "Repeated therapeutic aspiration in hospital",
+    "ok": false,
+    "why": "Means repeated attendances and is best kept for very short prognosis."
+   },
+   {
+    "t": "Long-term oral furosemide",
+    "ok": false,
+    "why": "Diuretics do little for a malignant exudate."
+   },
+   {
+    "t": "Talc slurry pleurodesis via a chest drain",
+    "ok": false,
+    "why": "Pleurodesis usually fails when the pleural surfaces cannot appose."
+   },
+   {
+    "t": "Pleurectomy by thoracotomy",
+    "ok": false,
+    "why": "Too invasive for a palliative setting."
+   },
+   {
+    "t": "Insert an indwelling pleural catheter",
+    "ok": true,
+    "why": "Allows drainage at home and works when the lung is non-expandable."
+   }
+  ],
+  "flip": "Non-expandable lung with malignant effusion: an indwelling pleural catheter is preferred.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Interstitial Lung Disease",
+  "stem": "A 70-year-old man with idiopathic pulmonary fibrosis starts nintedanib. Three weeks later he reports a troublesome adverse effect typical of this drug.\nWhich is it most likely to be?",
+  "opts": [
+   {
+    "t": "Photosensitive rash",
+    "ok": false,
+    "why": "Characteristic of pirfenidone rather than nintedanib."
+   },
+   {
+    "t": "Diarrhoea",
+    "ok": true,
+    "why": "The commonest adverse effect of this tyrosine kinase inhibitor."
+   },
+   {
+    "t": "Orange discoloration of urine",
+    "ok": false,
+    "why": "Typical of rifampicin."
+   },
+   {
+    "t": "Blue-grey skin discoloration",
+    "ok": false,
+    "why": "A feature of long-term amiodarone."
+   },
+   {
+    "t": "Gingival hyperplasia",
+    "ok": false,
+    "why": "Seen with ciclosporin, phenytoin and some calcium channel blockers."
+   }
+  ],
+  "flip": "Nintedanib causes diarrhoea and liver enzyme rise; pirfenidone causes photosensitivity and nausea.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Hypersensitivity Pneumonitis",
+  "stem": "A 49-year-old dairy farmer has fever, dry cough and breathlessness 6 hours after forking mouldy hay in winter. Crackles are heard and there is no wheeze.\nWhich organism is the most likely source of the responsible antigen?",
+  "opts": [
+   {
+    "t": "Aspergillus clavatus",
+    "ok": false,
+    "why": "Associated with malt worker's lung."
+   },
+   {
+    "t": "Saccharopolyspora rectivirgula",
+    "ok": true,
+    "why": "Thermophilic actinomycete in mouldy hay that causes farmer's lung."
+   },
+   {
+    "t": "Mycobacterium avium complex",
+    "ok": false,
+    "why": "Associated with hot tub lung."
+   },
+   {
+    "t": "Thermoactinomyces sacchari",
+    "ok": false,
+    "why": "Associated with bagassosis from mouldy sugar cane."
+   },
+   {
+    "t": "Penicillium casei",
+    "ok": false,
+    "why": "Associated with cheese washer's lung."
+   }
+  ],
+  "flip": "Farmer's lung: thermophilic actinomycetes, with type III and IV hypersensitivity.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Mesothelioma and Other Asbestos Related Conditions",
+  "stem": "A 69-year-old former lagger has pleural thickening with an effusion. Thoracoscopic biopsy shows malignant epithelioid cells, and the differential is mesothelioma or metastatic lung adenocarcinoma.\nWhich immunohistochemical result most favours mesothelioma?",
+  "opts": [
+   {
+    "t": "Positive TTF-1 with negative calretinin",
+    "ok": false,
+    "why": "This pattern favours primary lung adenocarcinoma."
+   },
+   {
+    "t": "Positive chromogranin with positive synaptophysin",
+    "ok": false,
+    "why": "These indicate neuroendocrine differentiation."
+   },
+   {
+    "t": "Positive calretinin with negative TTF-1",
+    "ok": true,
+    "why": "Calretinin marks mesothelium while TTF-1 marks lung adenocarcinoma."
+   },
+   {
+    "t": "Positive S100 with positive Melan-A",
+    "ok": false,
+    "why": "This pattern indicates melanoma."
+   },
+   {
+    "t": "Positive CD20 with positive CD79a",
+    "ok": false,
+    "why": "These are B-cell lymphoma markers."
+   }
+  ],
+  "flip": "Mesothelioma: calretinin, WT1 and CK5/6 positive; TTF-1 and CEA negative.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Obstructive Sleep Apnoea",
+  "stem": "A 54-year-old woman with BMI 47 kg/m2 has morning headaches and somnolence. Awake arterial gas on air: pH 7.37, PaCO2 7.4 kPa (4.7-6.0), PaO2 8.4 kPa, bicarbonate 32 mmol/L. Spirometry shows no airflow obstruction.\nWhat is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Obesity hypoventilation syndrome",
+    "ok": true,
+    "why": "Obesity with daytime hypercapnia and no other cause defines it."
+   },
+   {
+    "t": "Chronic thromboembolic pulmonary hypertension",
+    "ok": false,
+    "why": "Usually causes hypoxaemia with a low or normal PaCO2."
+   },
+   {
+    "t": "Central sleep apnoea due to heart failure",
+    "ok": false,
+    "why": "This typically causes a low or normal PaCO2."
+   },
+   {
+    "t": "Chronic hyperventilation syndrome",
+    "ok": false,
+    "why": "This lowers PaCO2 rather than raising it."
+   },
+   {
+    "t": "Uncomplicated obstructive sleep apnoea",
+    "ok": false,
+    "why": "Simple sleep apnoea does not explain persistent daytime hypercapnia."
+   }
+  ],
+  "flip": "Obesity plus awake hypercapnia and raised bicarbonate: think obesity hypoventilation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Respiratory Failure",
+  "stem": "A 58-year-old man with extensive right-sided pneumonia has PaO2 6.8 kPa on air and 8.9 kPa despite breathing nearly 100% oxygen.\nWhich mechanism predominantly explains his hypoxaemia?",
+  "opts": [
+   {
+    "t": "Increased physiological dead space",
+    "ok": false,
+    "why": "Mainly impairs carbon dioxide elimination."
+   },
+   {
+    "t": "Low inspired oxygen tension",
+    "ok": false,
+    "why": "Would be fully corrected by giving oxygen."
+   },
+   {
+    "t": "Mildly low ventilation-perfusion ratio",
+    "ok": false,
+    "why": "Usually improves substantially with supplemental oxygen."
+   },
+   {
+    "t": "Alveolar hypoventilation",
+    "ok": false,
+    "why": "Raises PaCO2 and corrects readily with supplemental oxygen."
+   },
+   {
+    "t": "Right-to-left shunt",
+    "ok": true,
+    "why": "Blood through unventilated consolidated lung never meets the added oxygen."
+   }
+  ],
+  "flip": "Hypoxaemia refractory to high-concentration oxygen indicates shunt.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Eosinophilic Granulomatosis with Polyangiitis",
+  "stem": "A 47-year-old man with eosinophilic granulomatosis with polyangiitis develops breathlessness and chest pain. Eosinophils are 6.2 x10^9/L and troponin is raised; coronary arteries are normal.\nWhat is the most likely cause?",
+  "opts": [
+   {
+    "t": "Acute aortic dissection",
+    "ok": false,
+    "why": "Not a characteristic complication of this vasculitis."
+   },
+   {
+    "t": "Eosinophilic myocarditis",
+    "ok": true,
+    "why": "Cardiac infiltration is a major cause of death, especially in ANCA-negative disease."
+   },
+   {
+    "t": "Pulmonary alveolar haemorrhage",
+    "ok": false,
+    "why": "Would cause haemoptysis and anaemia rather than a myocardial troponin rise."
+   },
+   {
+    "t": "Infective endocarditis",
+    "ok": false,
+    "why": "Eosinophilia with this presentation is not explained by infection."
+   },
+   {
+    "t": "Constrictive pericarditis",
+    "ok": false,
+    "why": "A chronic process causing venous congestion, not acute myocardial injury."
+   }
+  ],
+  "flip": "In EGPA, look actively for cardiac involvement; it drives mortality.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Polyarteritis Nodosa",
+  "stem": "A 44-year-old man has fever, mononeuritis multiplex and hypertension. Mesenteric angiography shows multiple microaneurysms. Hepatitis B surface antigen and HBV DNA are positive.\nWhat is the most appropriate treatment strategy?",
+  "opts": [
+   {
+    "t": "Long-term high-dose prednisolone alone",
+    "ok": false,
+    "why": "Prolonged immunosuppression promotes viral replication."
+   },
+   {
+    "t": "Cyclophosphamide and prednisolone for 12 months without antivirals",
+    "ok": false,
+    "why": "Leaves the driving infection untreated and enhances replication."
+   },
+   {
+    "t": "Antiviral therapy deferred until vasculitis has resolved",
+    "ok": false,
+    "why": "The virus is the cause, so delay perpetuates disease."
+   },
+   {
+    "t": "Short course of prednisolone, then antiviral therapy with plasma exchange",
+    "ok": true,
+    "why": "Controls inflammation briefly, then clears immune complexes while suppressing virus."
+   },
+   {
+    "t": "Rituximab monotherapy",
+    "ok": false,
+    "why": "Risks severe hepatitis B reactivation."
+   }
+  ],
+  "flip": "HBV-associated PAN: treat the virus, limit steroids, consider plasma exchange.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Upper Respiratory Tract Infections",
+  "stem": "A 19-year-old rugby player has fever, exudative pharyngitis, posterior cervical lymphadenopathy and a palpable spleen tip. A heterophile antibody test is positive.\nWhich advice is most important?",
+  "opts": [
+   {
+    "t": "Take a 10-day course of amoxicillin",
+    "ok": false,
+    "why": "Amoxicillin commonly provokes a rash and does not treat the virus."
+   },
+   {
+    "t": "Take oral aciclovir for 2 weeks",
+    "ok": false,
+    "why": "Antivirals do not improve clinical outcome."
+   },
+   {
+    "t": "Avoid contact sport and heavy lifting for at least a month",
+    "ok": true,
+    "why": "Reduces the risk of splenic rupture in infectious mononucleosis."
+   },
+   {
+    "t": "Stay isolated at home until the antibody test is negative",
+    "ok": false,
+    "why": "Exclusion is unnecessary and antibodies persist."
+   },
+   {
+    "t": "Arrange urgent tonsillectomy",
+    "ok": false,
+    "why": "Not indicated for uncomplicated glandular fever."
+   }
+  ],
+  "flip": "Glandular fever with splenomegaly: warn about splenic rupture.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Silicosis",
+  "stem": "A 52-year-old stone worktop cutter has progressive breathlessness after heavy exposure to silica dust.\nWhich process is central to initiating the lung fibrosis?",
+  "opts": [
+   {
+    "t": "Inherited deficiency of alpha-1 antitrypsin",
+    "ok": false,
+    "why": "This causes emphysema and is unrelated to dust."
+   },
+   {
+    "t": "IgE-mediated mast cell degranulation",
+    "ok": false,
+    "why": "This underlies immediate allergic disease, not pneumoconiosis."
+   },
+   {
+    "t": "Eosinophil infiltration driven by interleukin-5",
+    "ok": false,
+    "why": "Typical of eosinophilic airway disease."
+   },
+   {
+    "t": "Anti-basement membrane antibody binding",
+    "ok": false,
+    "why": "This causes Goodpasture disease."
+   },
+   {
+    "t": "Inflammasome activation in alveolar macrophages",
+    "ok": true,
+    "why": "Ingested silica damages lysosomes and triggers interleukin-1 beta release and fibroblast activation."
+   }
+  ],
+  "flip": "Silica injures macrophages, which drive inflammation and fibrosis.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Pleural Effusion",
+  "stem": "Regarding pleural fluid analysis:",
+  "items": [
+   {
+    "t": "A pleural fluid pH below 7.2 in parapneumonic effusion supports chest drainage.",
+    "ok": true,
+    "why": "Acidosis indicates complicated infection."
+   },
+   {
+    "t": "Pulmonary embolism can cause a pleural effusion.",
+    "ok": true,
+    "why": "Usually small and most often exudative."
+   },
+   {
+    "t": "Diuretic therapy can make a transudate appear exudative by Light's criteria.",
+    "ok": true,
+    "why": "Diuresis concentrates pleural protein and LDH."
+   },
+   {
+    "t": "A low pleural glucose is typical of effusion due to heart failure.",
+    "ok": false,
+    "why": "Transudates have glucose similar to serum."
+   },
+   {
+    "t": "A raised pleural amylase occurs with oesophageal rupture.",
+    "ok": true,
+    "why": "Salivary amylase leaks into the pleural space."
+   }
+  ],
+  "flip": "Interpret Light's criteria with the clinical picture; pH guides drainage.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Obstructive Sleep Apnoea",
+  "stem": "Regarding obstructive sleep apnoea:",
+  "items": [
+   {
+    "t": "An apnoea-hypopnoea index of 5 to 14 per hour indicates mild disease.",
+    "ok": true,
+    "why": "Moderate is 15 to 30 and severe above 30."
+   },
+   {
+    "t": "Hypothyroidism is a recognised contributing condition.",
+    "ok": true,
+    "why": "Tissue deposition and weight gain narrow the airway."
+   },
+   {
+    "t": "Alcohol before bed reduces the frequency of apnoeas.",
+    "ok": false,
+    "why": "It relaxes pharyngeal muscles and worsens apnoeas."
+   },
+   {
+    "t": "It is associated with resistant hypertension.",
+    "ok": true,
+    "why": "Recurrent arousals raise sympathetic drive."
+   },
+   {
+    "t": "The Epworth score objectively measures the severity of airway obstruction.",
+    "ok": false,
+    "why": "It is a subjective measure of sleepiness."
+   }
+  ],
+  "flip": "Severity is defined by sleep study indices; Epworth reflects symptoms.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-respiratory-medicine-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "respiratory-medicine",
+  "topic": "Interstitial Lung Disease",
+  "stem": "Regarding idiopathic pulmonary fibrosis:",
+  "items": [
+   {
+    "t": "Spirometry typically shows a reduced FVC with a preserved or raised FEV1/FVC ratio.",
+    "ok": true,
+    "why": "This is a restrictive pattern."
+   },
+   {
+    "t": "Gas transfer is typically reduced.",
+    "ok": true,
+    "why": "The alveolar-capillary membrane is damaged."
+   },
+   {
+    "t": "High-dose prednisolone with azathioprine is first-line therapy.",
+    "ok": false,
+    "why": "This combination increases harm."
+   },
+   {
+    "t": "HRCT typically shows basal, subpleural honeycombing.",
+    "ok": true,
+    "why": "This is the usual interstitial pneumonia pattern."
+   },
+   {
+    "t": "Antifibrotic drugs reverse established fibrosis.",
+    "ok": false,
+    "why": "They only slow the decline in lung function."
+   }
+  ],
+  "flip": "Antifibrotics slow IPF; immunosuppression harms.",
+  "check": false
+ }
+]

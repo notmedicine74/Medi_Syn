@@ -11,7 +11,7 @@
      "q": [
       "What are the differences between innate & adaptive immunity?"
      ],
-     "a": "<p><b>Differences between innate &amp; acquired immunity:</b></p>\n<p>Traits Innate (non-specific) immunity Acquired (specific) immunity</p>\n<ul><li>Time of development Present form birth Acquired after birth upon contact with antigens</li><li>Specificity Non-specific Specific</li><li>Time from exposure to action Rapidacts within minutes Slow-requires several days</li><li>Response to subsequent exposure of antigen Initial and subsequent responses are same Primary and secondary responses differ qualitatively and quantitatively</li><li>Immunological memory No immunological memory There is always immunological memory</li><li>Present in Both vertebrates and invertebrates Only in vertebrates.</li><li>Mechanical barrier Present (skin, mucous membrane) Absent.</li><li>Cells involved Macrophages, polymorphonuclear leukocytes, natural killer cells. Predominantly T &amp; B-lymphocytes.</li><li>Example of humoral protein Complement Antibodies</li></ul>\n<p><i>Ref: LANGE review / 17th / 493 + M.R. Choudhury / 5th / 98</i></p>",
+     "a": "<p><b>Differences between innate &amp; acquired immunity:</b></p>\n<table><thead><tr><th>Traits</th><th>Innate (non-specific) immunity</th><th>Acquired (specific) immunity</th></tr></thead><tbody><tr><td>Time of development</td><td>Present from birth</td><td>Acquired after birth upon contact with antigens</td></tr><tr><td>Specificity</td><td>Non-specific</td><td>Specific</td></tr><tr><td>Time from exposure to action</td><td>Rapid: acts within minutes</td><td>Slow: requires several days</td></tr><tr><td>Response to subsequent exposure of antigen</td><td>Initial and subsequent responses are same</td><td>Primary and secondary responses differ qualitatively and quantitatively</td></tr><tr><td>Immunological memory</td><td>No immunological memory</td><td>There is always immunological memory</td></tr><tr><td>Present in</td><td>Both vertebrates and invertebrates</td><td>Only in vertebrates.</td></tr><tr><td>Mechanical barrier</td><td>Present (skin, mucous membrane)</td><td>Absent.</td></tr><tr><td>Cells involved</td><td>Macrophages, polymorphonuclear leukocytes, natural killer cells.</td><td>Predominantly T &amp; B-lymphocytes.</td></tr><tr><td>Example of humoral protein</td><td>Complement</td><td>Antibodies</td></tr></tbody></table>\n<p><i>Ref: LANGE review / 17th / 493 + M.R. Choudhury / 5th / 98</i></p>",
      "tags": [],
      "topics": []
     },
@@ -40,7 +40,7 @@
      "q": [
       "What are the warning signs of immunodeficiency?"
      ],
-     "a": "<p>Warning signs of primary immunodeficiency:</p>\n<p><b>In children:</b></p>\n<ul><li>≥ 4 new ear infections within 1 year.</li><li>≥ 2 serious sinus infections within 1 year.</li><li>≥ 2 months on antibiotics with little effect.</li><li>≥ 2 pneumonias within 1 year.</li><li>Failure of an infant to gain weight or grow normally.</li><li>Recurrent deep skin or organ abscesses.</li><li>Persistent thrush in mouth or elsewhere on skin after infancy.</li><li>Need for intravenous antibiotics to clear infections.</li><li>≥ 2 deep-seated infections such as sepsis, meningitis or cellulitis.</li><li>A family history of primary immune deficiency.</li></ul>\n<p><b>In adults:</b></p>\n<ul><li>≥ 2 new ear infections within 1 year.</li><li>≥ 2 new sinus infections within 1 year, in the absence of allergy.</li><li>Recurrent viral infections.</li><li>≥ 1 pneumonia per year for more than 1 year.</li><li>Chronic diarrhoea with weight loss.</li><li>Recurrent deep skin or organ abscesses.</li><li>Persistent thrush in mouth or elsewhere on skin after infancy.</li><li>Recurrent need for intravenous antibiotics to clear infections.</li><li>Infection with atypical mycobacteria.</li><li>A family history of primary immune deficiency.</li></ul>\n\n<p>Acute Phase Reaction</p>",
+     "a": "<p>Warning signs of primary immunodeficiency:</p>\n<p><b>In children:</b></p>\n<ul><li>≥ 4 new ear infections within 1 year.</li><li>≥ 2 serious sinus infections within 1 year.</li><li>≥ 2 months on antibiotics with little effect.</li><li>≥ 2 pneumonias within 1 year.</li><li>Failure of an infant to gain weight or grow normally.</li><li>Recurrent deep skin or organ abscesses.</li><li>Persistent thrush in mouth or elsewhere on skin after infancy.</li><li>Need for intravenous antibiotics to clear infections.</li><li>≥ 2 deep-seated infections such as sepsis, meningitis or cellulitis.</li><li>A family history of primary immune deficiency.</li></ul>\n<p><b>In adults:</b></p>\n<ul><li>≥ 2 new ear infections within 1 year.</li><li>≥ 2 new sinus infections within 1 year, in the absence of allergy.</li><li>Recurrent viral infections.</li><li>≥ 1 pneumonia per year for more than 1 year.</li><li>Chronic diarrhoea with weight loss.</li><li>Recurrent deep skin or organ abscesses.</li><li>Persistent thrush in mouth or elsewhere on skin after infancy.</li><li>Recurrent need for intravenous antibiotics to clear infections.</li><li>Infection with atypical mycobacteria.</li><li>A family history of primary immune deficiency.</li></ul>\n\n",
      "tags": [],
      "topics": []
     },
@@ -58,7 +58,7 @@
      "q": [
       "Write down some conditions associated with abnormal CRP and ESR."
      ],
-     "a": "<p><b>Conditions associated with abnormal CRP and ESR:</b></p>\n<p>ConditionEffect on CRPEffect on ESR</p>\n<ul><li>Acute bacterial, fungal or viral infection Increased (range 50-150 mg/L; in severe infections may be &gt; 300 mg/L) Increased</li><li>Necrotizing bacterial infection Increased +++ (may be &gt; 300 mg/L) Increased</li><li>Acute inflammatory diseases; <i>e.g.</i> Crohn's disease, polymyalgia rheumatic. Increased (range 50-150 mg/L) Increased</li><li>Chronic bacterial or fungal infection; <i>e.g.</i> localized abscess, bacterial endocarditis or tuberculosis Increased (range 50-150 mg/L) Increased disproportionate to CRP</li><li>SLE, Sjögren's syndrome Normal (paradoxically) Increased</li><li>Multiple myeloma Normal Increased</li><li>Pregnancy, old age, end-stage renal disease Normal Moderately increased</li></ul>\n<p><b>CRP:</b> Normal range &lt; 10 mg /L.</p>\n<p><b>ESR:</b> Normal range: adult males &lt; 10 mm/hr, adult females &lt; 20 mm/hr.</p>",
+     "a": "<p><b>Conditions associated with abnormal CRP and ESR:</b></p>\n<table><thead><tr><th>Condition</th><th>Effect on CRP</th><th>Effect on ESR</th></tr></thead><tbody><tr><td>Acute bacterial, fungal or viral infection</td><td>Increased (range 50-150 mg/L; in severe infections may be &gt; 300 mg/L)</td><td>Increased</td></tr><tr><td>Necrotizing bacterial infection</td><td>Increased +++ (may be &gt; 300 mg/L)</td><td>Increased</td></tr><tr><td>Acute inflammatory diseases; <i>e.g.</i> Crohn's disease, polymyalgia rheumatica.</td><td>Increased (range 50-150 mg/L)</td><td>Increased</td></tr><tr><td>Chronic bacterial or fungal infection; <i>e.g.</i> localized abscess, bacterial endocarditis or tuberculosis</td><td>Increased (range 50-150 mg/L)</td><td>Increased disproportionate to CRP</td></tr><tr><td>SLE, Sjögren's syndrome</td><td>Normal (paradoxically)</td><td>Increased</td></tr><tr><td>Multiple myeloma</td><td>Normal</td><td>Increased</td></tr><tr><td>Pregnancy, old age, end-stage renal disease</td><td>Normal</td><td>Moderately increased</td></tr></tbody></table>\n<p><b>CRP:</b> Normal range &lt; 10 mg/L.</p>\n<p><b>ESR:</b> Normal range: adult males &lt; 10 mm/hr, adult females &lt; 20 mm/hr.</p>",
      "tags": [],
      "topics": []
     }
@@ -99,7 +99,7 @@
       "Name four autoimmune diseases.",
       "Name 3 autoimmune diseases."
      ],
-     "a": "<p>Autoimmune diseases:</p>\n<ul><li>Organ-specific (Immune response directed against localised antigens)<ul><li>Grave's disease.</li><li>Hashimoto's thyroiditis.</li><li>Addison's disease.</li><li>Pernicious anaemia.</li><li>Type 1 diabetes.</li><li>Sympathetic ophthalmoplegia.</li><li>Goodpasture's syndrome.</li><li>Pemphigus vulgaris.</li><li>Bullous pemphigoid.</li><li>Idiopathic thrombocytopenic purpura.</li><li>Autoimmune haemolytic anaemia.</li><li>Myasthenia gravis.</li><li>Rheumatoid arthritis.</li><li>Dermatomyositis.</li><li>Primary biliary cirrhosis.</li><li>Autoimmune hepatitis.</li><li>Sjögren's syndrome.</li></ul></li><li>Multisystem (Immune response directed to widespread target antigens):<ul><li>Systemic sclerosis.</li><li>Mixed connective tissue disease.</li><li>SLE.</li></ul></li></ul>",
+     "a": "<p>Autoimmune diseases:</p>\n<ul><li>Organ-specific (Immune response directed against localised antigens)<ul><li>Graves' disease.</li><li>Hashimoto's thyroiditis.</li><li>Addison's disease.</li><li>Pernicious anaemia.</li><li>Type 1 diabetes.</li><li>Sympathetic ophthalmia.</li><li>Goodpasture's syndrome.</li><li>Pemphigus vulgaris.</li><li>Bullous pemphigoid.</li><li>Idiopathic thrombocytopenic purpura.</li><li>Autoimmune haemolytic anaemia.</li><li>Myasthenia gravis.</li><li>Rheumatoid arthritis.</li><li>Dermatomyositis.</li><li>Primary biliary cirrhosis.</li><li>Autoimmune hepatitis.</li><li>Sjögren's syndrome.</li></ul></li><li>Multisystem (Immune response directed to widespread target antigens):<ul><li>Systemic sclerosis.</li><li>Mixed connective tissue disease.</li><li>SLE.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -118,7 +118,7 @@
       "Mention the mechanism of autoimmune disease.",
       "Write the pathogenesis of autoimmunity."
      ],
-     "a": "<p>Mechanism / causes of autoimmunity:</p>\n<p>Loss of self-tolerance: It may happen when there is defect in the following processes of self tolerance-</p>\n<ul><li>Self-reactive T-lymphocytes are deleted in the thymus.</li><li>Self-reactive T-cells may be deleted in the periphery.</li><li>Self-reacting T-cells may be hypofunctioning or non-functioning in the periphery.</li><li>Escape of tolerance at B-cell level.</li></ul>\n<p>Cross reactivity:</p>\n<ul><li>Immune response against a self-antigen by virtue of a similar structures of the foreign and self-antigens.</li></ul>\n<p>Molecular mimicry:</p>\n<ul><li>There is identical sequences of amino acids between many foreign antigens and self-antigens, <i>e.g.</i> retroviral proteins. The situation is called molecular mimicry.</li></ul>\n<p>Idiotypic interactions:</p>\n<ul><li>Idiotype constitutes a normal self-interaction.</li><li><b>Super antigens:</b> Antigens that are able to interact with all of the T cells bearing a particular β chain outside the normal antigenic groove are called super antigens. Such antigens may give rise to autoimmune phenomenon <i>e.g.</i> Staphylococcus aureus toxin is responsible for Toxic shock syndrome.</li><li><b>Alteration of normal proteins:</b> Drugs can bind to normal proteins and make them immunogenic. Procainamide induced systemic lupus erythematosus is an example of this mechanism.</li><li><b>Release of sequestered antigens:</b> Certain tissues (<i>e.g.</i>, sperm, central nervous system, and the lens and uveal tract of the eye) are sequestered so that their antigens are not exposed to the immune system. These are known as immunologically privileged sites. When such antigens enter the circulation accidentally (<i>e.g.</i>, after damage), they elicit both humoral and cellular responses, producing aspermatogenesis, encephalitis, or endophthalmitis, respectively.</li><li><b>Epitope spreading:</b> Epitope spreading is the term used to describe the new exposure of sequestered autoantigens as a result of damage to cells caused by viral infection. These newly exposed autoantigens stimulate autoreactive T cells, and autoimmune disease results.</li></ul>\n<p><i>Ref: Prof. Akram / 5th / 227 + LANGE review / 17th</i></p>",
+     "a": "<p>Mechanism / causes of autoimmunity:</p>\n<p>Loss of self-tolerance: It may happen when there is defect in the following processes of self tolerance-</p>\n<ul><li>Self-reactive T-lymphocytes are deleted in the thymus.</li><li>Self-reactive T-cells may be deleted in the periphery.</li><li>Self-reacting T-cells may be hypofunctioning or non-functioning in the periphery.</li><li>Escape of tolerance at B-cell level.</li></ul>\n<p>Cross reactivity:</p>\n<ul><li>Immune response against a self-antigen by virtue of similar structures of the foreign and self-antigens.</li></ul>\n<p>Molecular mimicry:</p>\n<ul><li>There are identical sequences of amino acids between many foreign antigens and self-antigens, <i>e.g.</i> retroviral proteins. The situation is called molecular mimicry.</li></ul>\n<p>Idiotypic interactions:</p>\n<ul><li>Idiotype constitutes a normal self-interaction.</li><li><b>Super antigens:</b> Antigens that are able to interact with all of the T cells bearing a particular β chain outside the normal antigenic groove are called super antigens. Such antigens may give rise to autoimmune phenomenon <i>e.g.</i> Staphylococcus aureus toxin is responsible for Toxic shock syndrome.</li><li><b>Alteration of normal proteins:</b> Drugs can bind to normal proteins and make them immunogenic. Procainamide induced systemic lupus erythematosus is an example of this mechanism.</li><li><b>Release of sequestered antigens:</b> Certain tissues (<i>e.g.</i>, sperm, central nervous system, and the lens and uveal tract of the eye) are sequestered so that their antigens are not exposed to the immune system. These are known as immunologically privileged sites. When such antigens enter the circulation accidentally (<i>e.g.</i>, after damage), they elicit both humoral and cellular responses, producing aspermatogenesis, encephalitis, or endophthalmitis, respectively.</li><li><b>Epitope spreading:</b> Epitope spreading is the term used to describe the new exposure of sequestered autoantigens as a result of damage to cells caused by viral infection. These newly exposed autoantigens stimulate autoreactive T cells, and autoimmune disease results.</li></ul>\n<p><i>Ref: Prof. Akram / 5th / 227 + LANGE review / 17th</i></p>",
      "tags": [],
      "topics": []
     },
@@ -127,7 +127,7 @@
      "q": [
       "Name two drugs for treating autoimmune diseases."
      ],
-     "a": "<p>Some drugs to treat autoimmune diseases:</p>\n<p>DrugDisease Infliximab, adalimumab, etanercept Rheumatoid arthritis. Psoriasis, inflammatory bowel disease. Anti-thymocyte globulin Graft-versus host disease, aplastic anaemia.</p>\n<p>Rituximab CD20 positive non-Hodgkin lymphoma, rheumatoid arthritis, CLL.</p>\n<p>Omalizumab IgE mediated bronchial asthma.</p>",
+     "a": "<p>Some drugs to treat autoimmune diseases:</p>\n<table><thead><tr><th>Drug</th><th>Disease</th></tr></thead><tbody><tr><td>Infliximab, adalimumab, etanercept</td><td>Rheumatoid arthritis. Psoriasis, inflammatory bowel disease.</td></tr><tr><td>Anti-thymocyte globulin</td><td>Graft-versus-host disease, aplastic anaemia.</td></tr><tr><td>Rituximab</td><td>CD20 positive non-Hodgkin lymphoma, rheumatoid arthritis, CLL.</td></tr><tr><td>Omalizumab</td><td>IgE mediated bronchial asthma.</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -153,7 +153,7 @@
       "Write down types of hypersensitivity reactions with example of each type.",
       "Write short note on: Type-III hypersensitivity disease."
      ],
-     "a": "<p>Types of hypersensitivity: (Gell and Coomb's classification) Type Mechanism Example of disease in response to exogenous agent Example of autoimmune disease Type I (Immediate hypersensitivity) IgE-mediated mast cell degranulation Allergic disease None described.</p>\n<p>Type II (Antibody mediated) Binding of cytotoxic IgG or IgM antibodies to cell surface causes cell killing ABO blood transfusion reaction.</p>\n<p>Hyperacute transplant rejection Autoimmune haemolytic anaemia.</p>\n<p>ITP Goodpasture's syndrome Type III (Immune complex-mediated) IgG or IgM bind soluble antigen to form immune complexes which trigger classical complement pathway activation Serum sickness.</p>\n<p>Farmer's lung Type IV (Delayed type) Activated T cells, NK cells and phagocytes Acute cellular rejection. Nickel hypersensitivity Type 1 diabetes Hashimoto's thyroiditis</p>",
+     "a": "<p>Types of hypersensitivity: (Gell and Coombs classification)</p><table><thead><tr><th>Type</th><th>Mechanism</th><th>Example of disease in response to exogenous agent</th><th>Example of autoimmune disease</th></tr></thead><tbody><tr><td><b>Type I</b> (Immediate hypersensitivity)</td><td>IgE-mediated mast cell degranulation</td><td>Allergic disease</td><td>None described.</td></tr><tr><td><b>Type II</b> (Antibody mediated)</td><td>Binding of cytotoxic IgG or IgM antibodies to cell surface causes cell killing</td><td>ABO blood transfusion reaction.<br>Hyperacute transplant rejection</td><td>Autoimmune haemolytic anaemia.<br>ITP<br>Goodpasture's syndrome</td></tr><tr><td><b>Type III</b> (Immune complex-mediated)</td><td>IgG or IgM bind soluble antigen to form immune complexes which trigger classical complement pathway activation</td><td>Serum sickness.<br>Farmer's lung</td><td></td></tr><tr><td><b>Type IV</b> (Delayed type)</td><td>Activated T cells, NK cells and phagocytes</td><td>Acute cellular rejection.<br>Nickel hypersensitivity</td><td>Type 1 diabetes<br>Hashimoto's thyroiditis</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -172,7 +172,7 @@
       "Define anaphylaxis.",
       "What are the causes of anaphylaxis?"
      ],
-     "a": "<p>Anaphylaxis (IgE-mediated mast cell degranulation):</p>\n<p>Anaphylaxis is a potentially life-threatening, systemic allergic reaction characterised by circulatory collapse, bronchospasm, laryngeal stridor, often associated with angioedema, and urticaria.</p>\n<p><b>Common causes:</b></p>\n<ul><li><b>Foods:</b><ul><li><b>Nuts:</b> Peanuts, cashew nuts.</li><li><b>Shellfish:</b> Shrimp, lobster.</li><li>Dairy products.</li><li>Egg.</li><li>More recentlycitrus fruits, mango, strawberry, tomato.</li></ul></li><li><b>Venoms:</b><ul><li>Bee venom</li><li>Wasp venom</li></ul></li><li><b>Medication:</b><ul><li>Antisera (tetanus, diphtheria).</li><li>Dextran.</li><li>Latex.</li><li>Some antibiotics.</li></ul></li></ul>",
+     "a": "<p>Anaphylaxis (IgE-mediated mast cell degranulation):</p>\n<p>Anaphylaxis is a potentially life-threatening, systemic allergic reaction characterised by circulatory collapse, bronchospasm, laryngeal stridor, often associated with angioedema, and urticaria.</p>\n<p><b>Common causes:</b></p>\n<ul><li><b>Foods:</b><ul><li><b>Nuts:</b> Peanuts, cashew nuts.</li><li><b>Shellfish:</b> Shrimp, lobster.</li><li>Dairy products.</li><li>Egg.</li><li>More recently citrus fruits, mango, strawberry, tomato.</li></ul></li><li><b>Venoms:</b><ul><li>Bee venom</li><li>Wasp venom</li></ul></li><li><b>Medication:</b><ul><li>Antisera (tetanus, diphtheria).</li><li>Dextran.</li><li>Latex.</li><li>Some antibiotics.</li></ul></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -190,9 +190,9 @@
     {
      "id": "p1-c02-0018",
      "q": [
-      "What are the emergency management of anaphylaxis?"
+      "What is the emergency management of anaphylaxis?"
      ],
-     "a": "<p>Emergency management of anaphylaxis:</p>\n<ul><li><b>Stopping the exposure of source of anaphylaxis:</b> <i>e.g.</i> stopping the drug or blood transfusion.</li><li><b>Corticosteroid:</b> Inj. Hydrocortisone / Dexamethasone.</li><li><b>Anti-histamine:</b> Inj. Promethazine, Chlorpheniramine.</li></ul>",
+     "a": "<p>Emergency management of anaphylaxis:</p>\n<ul><li><b>Stopping the exposure of source of anaphylaxis:</b> <i>e.g.</i> stopping the drug or blood transfusion.</li><li><b>Corticosteroid:</b> Inj. Hydrocortisone / Dexamethasone.</li><li><b>Anti-histamine:</b> Inj. Promethazine, Chlorpheniramine.</li></ul>\n<p><a data-see=\"p1-c02-0017\" href=\"#\">See the answer: Write down management of anaphylaxis in short.</a></p>",
      "tags": [],
      "topics": []
     },
@@ -230,10 +230,10 @@
      "q": [
       "A 30-year-old man suddenly developed collapse and respiratory distress just after giving intravenous ceftriaxone. Physical examination revealed blood pressure non-recordable and there was bilateral wheeze on chest auscultation.",
       "What is the most likely diagnosis?",
-      "Mention other features those may be found in this case.",
+      "Mention other features that may be found in this case.",
       "How would you manage such case?"
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> <a data-see=\"p1-c02-0023\" href=\"#\">See the answer: A 22-year-old university student suddenly became collapsed and developed respir…</a></li><li><b>Management:</b> <a data-see=\"p1-c02-0026\" href=\"#\">See the answer: A 25-years-old male having history of insect bite presented with generalized oe…</a></li><li>What is your diagnosis?</li><li>What immediate measures should be taken to treat the patient?</li><li>What is the underlying mechanism of the clinical scenario?</li><li>List 2 important complications of the same.</li><li>How will you treat this patient?</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> <a data-see=\"p1-c02-0023\" href=\"#\">See the answer: A 22-year-old university student suddenly became collapsed and developed respir…</a></li><li><b>Management:</b> <a data-see=\"p1-c02-0026\" href=\"#\">See the answer: A 25-years-old male having history of insect bite presented with generalized oe…</a></li></ul>",
      "tags": [
       "DU",
       "23M"
@@ -294,12 +294,12 @@
     {
      "id": "p1-c02-0027",
      "q": [
-      "A 35 years old gardener was brought to the hospital emergency with complaints of sudden onset of swelling of lips, eyes along with flushing, sweating, respiratory distress and intense urticarial lesions all over the body for last 2 hours. He had history of wasp bite just before that. On examination you found pulse- 120/min, low volume, BP- 80/40 mmHg and breath sound vesicular with prolong expiration + ronchi.",
+      "A 35 years old gardener was brought to the hospital emergency with complaints of sudden onset of swelling of lips, eyes along with flushing, sweating, respiratory distress and intense urticarial lesions all over the body for last 2 hours. He had history of wasp bite just before that. On examination you found pulse- 120/min, low volume, BP- 80/40 mmHg and breath sound vesicular with prolonged expiration + rhonchi.",
       "What is the most likely diagnosis?",
       "Mention 3 primary measures you should take after receiving this patient.",
       "Name 3 important drugs you have to use in this patient."
      ],
-     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>3 primary measures:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>3 drugs:</b> <a data-see=\"p1-c02-0012\" href=\"#\">See the answer: Name two drugs for treating autoimmune diseases.</a></li></ul>",
+     "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>3 primary measures:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li><li><b>3 drugs:</b> <a data-see=\"p1-c02-0017\" href=\"#\">See the answer: Write down management of anaphylaxis in short.</a></li></ul>",
      "tags": [],
      "topics": []
     },
@@ -308,7 +308,7 @@
      "q": [
       "A 30 year old man suddenly develops collapse and respiratory distress just after giving intravenous ceftriaxone. Physical examination reveals blood pressure is unrecordable and there is bilateral wheeze on chest auscultation.",
       "What is the most likely diagnosis?",
-      "Mention other features that may have in such case.",
+      "Mention other features that may be found in such case.",
       "How would you manage such case?"
      ],
      "a": "<ul><li><b>Most likely diagnosis:</b> Anaphylaxis.</li><li><b>Other features:</b> <a data-see=\"p1-c02-0023\" href=\"#\">See the answer: A 22-year-old university student suddenly became collapsed and developed respir…</a></li><li><b>Management:</b> <a data-see=\"p1-c02-0026\" href=\"#\">See the answer: A 25-years-old male having history of insect bite presented with generalized oe…</a></li></ul>",
@@ -344,9 +344,9 @@
     {
      "id": "p1-c02-0031",
      "q": [
-      "A patient admitted in medicine ward with itching, urticarial, dyspnoea with flushing and sweating."
+      "A patient admitted in medicine ward with itching, urticaria, dyspnoea with flushing and sweating. What is your probable diagnosis? Write down the pathogenesis of this condition. Discuss the treatment outline."
      ],
-     "a": "<ul><li>What is your probable diagnosis?</li><li>Write down the pathogenesis of this condition.</li><li>Discuss the treatment outline.</li></ul>\n\n<ul><li><b>Probable diagnosis:</b> Anaphylaxis.</li><li><b>Pathogenesis:</b> <a data-see=\"p1-c02-0030\" href=\"#\">See the answer: A 15 years old female developed severe itching and respiratory distress after i…</a></li><li><b>Treatment outline:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n<p>Graft rejection</p>",
+     "a": "\n\n<ul><li><b>Probable diagnosis:</b> Anaphylaxis.</li><li><b>Pathogenesis:</b> <a data-see=\"p1-c02-0030\" href=\"#\">See the answer: A 15 years old female developed severe itching and respiratory distress after i…</a></li><li><b>Treatment outline:</b> <span class=\"see-miss\">(covered earlier in this chapter)</span></li></ul>\n",
      "tags": [],
      "topics": []
     },
@@ -355,7 +355,7 @@
      "q": [
       "What are the types of graft rejection?"
      ],
-     "a": "<p>Types of graft rejection:</p>\n<p>On the basis of timing, morphology and underlying mechanism, graft rejection is classified as: Types of graft rejection Time of occurrence Mechanism</p>\n<ul><li>Hyperacute rejection Within minutes after transplantation. Mediated by preformed antibody against the transplanted MHC antigen.</li><li>Acute rejection Within days. Cell mediated response predominate over the humoral immune response.</li><li>Chronic rejection Progressive over a period of 4 – 6 months. Both humoral &amp; cell mediated immune response play important role.</li></ul>\n<p>Angioedema</p>",
+     "a": "<p>Types of graft rejection:</p>\n<p>On the basis of timing, morphology and underlying mechanism, graft rejection is classified as: </p><table><thead><tr><th>Types of graft rejection</th><th>Time of occurrence</th><th>Mechanism</th></tr></thead><tbody><tr><td>Hyperacute rejection</td><td>Within minutes after transplantation.</td><td>Mediated by preformed antibody against the transplanted MHC antigen.</td></tr><tr><td>Acute rejection</td><td>Within days.</td><td>Cell mediated response predominates over the humoral immune response.</td></tr><tr><td>Chronic rejection</td><td>Progressive over a period of 4 – 6 months.</td><td>Both humoral &amp; cell mediated immune response play important role.</td></tr></tbody></table>",
      "tags": [],
      "topics": []
     },
@@ -364,7 +364,7 @@
      "q": [
       "Write short note on: Angioedema."
      ],
-     "a": "<p>Angioedema:</p>\n<p>Angioedema is the episodic, localized, non-pitting swelling of submucous or subcutaneous tissues. It may occur alone or in conjunction with urticaria.</p>\n<p><b>Mechanism:</b></p>\n<ul><li>In most cases, degranulation of mast cells.</li><li>May occasionally be mediated by increased local bradykinin concentration.</li></ul>\n<p><b>Site:</b></p>\n<ul><li>Most commonly affecting the face</li><li>Extremities</li><li>Genitalia</li><li>Larynx</li><li>Tongue</li></ul>\n<p><b>Types:</b></p>\n<ul><li>Allergic reaction to specific trigger.</li><li>Idiopathic angioedema.</li><li>Hereditary angioedema.</li><li>ACE-inhibitor associated angioedema.</li></ul>\n<p><b>Aetiology:</b></p>\n<ul><li>Physical stimuli such as heat, cold or vigorous exercise</li><li>Drug-induced (common, frequently associated with ACE inhibitors, aspirin and non-steroidal anti-inflammatory agents (both topical and systemic), radiocontrast media, opiates and antibiotics) Clinical feature:</li><li>Localized soft tissue oedema.</li><li>Involvement of the larynx or tongue may cause life-threatening respiratory tract obstruction.</li><li>Oedema of the intestine may cause abdominal pain and distension.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Skin prick tests or specific IgE tests.</li><li>Investigation to exclude hypothyroidism and underlying infection (if idiopathic angioedema because these condition can precipitate it).</li><li>Full blood count.</li><li>CRP.</li><li>Liver function tests.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Management depends on the underlying cause.</li><li>Angioedema associated with allergen exposure generally responds to antihistamines and glucocorticoids.</li><li>Following acute management of angioedema secondary to drug therapy, drug withdrawal should prevent further attacks, although ACE inhibitor-induced angioedema can continue for a limited period post drug withdrawal.</li></ul>\n<p><b>Advice:</b> Seek urgent medical attention if experience tongue or throat swelling, as this may cause fatal airway obstruction.</p>",
+     "a": "<p>Angioedema:</p>\n<p>Angioedema is the episodic, localized, non-pitting swelling of submucous or subcutaneous tissues. It may occur alone or in conjunction with urticaria.</p>\n<p><b>Mechanism:</b></p>\n<ul><li>In most cases, degranulation of mast cells.</li><li>May occasionally be mediated by increased local bradykinin concentration.</li></ul>\n<p><b>Site:</b></p>\n<ul><li>Most commonly affecting the face</li><li>Extremities</li><li>Genitalia</li><li>Larynx</li><li>Tongue</li></ul>\n<p><b>Types:</b></p>\n<ul><li>Allergic reaction to specific trigger.</li><li>Idiopathic angioedema.</li><li>Hereditary angioedema.</li><li>ACE-inhibitor associated angioedema.</li></ul>\n<p><b>Aetiology:</b></p>\n<ul><li>Physical stimuli such as heat, cold or vigorous exercise</li><li>Drug-induced (common, frequently associated with ACE inhibitors, aspirin and non-steroidal anti-inflammatory agents (both topical and systemic), radiocontrast media, opiates and antibiotics)</li></ul><p><b>Clinical feature:</b></p><ul><li>Localized soft tissue oedema.</li><li>Involvement of the larynx or tongue may cause life-threatening respiratory tract obstruction.</li><li>Oedema of the intestine may cause abdominal pain and distension.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Skin prick tests or specific IgE tests.</li><li>Investigation to exclude hypothyroidism and underlying infection (if idiopathic angioedema because these conditions can precipitate it).</li><li>Full blood count.</li><li>CRP.</li><li>Liver function tests.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Management depends on the underlying cause.</li><li>Angioedema associated with allergen exposure generally responds to antihistamines and glucocorticoids.</li><li>Following acute management of angioedema secondary to drug therapy, drug withdrawal should prevent further attacks, although ACE inhibitor-induced angioedema can continue for a limited period post drug withdrawal.</li></ul>\n<p><b>Advice:</b> Seek urgent medical attention if experience tongue or throat swelling, as this may cause fatal airway obstruction.</p>",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -375,7 +375,7 @@
      "q": [
       "Write short notes on: Hereditary angioedema."
      ],
-     "a": "<p>Hereditary angioedema: Hereditary angioedema (HAE), also known as inherited C1 inhibitor deficiency, is an autosomal dominant disorder caused by decreased production or activity of C1 inhibitor protein.</p>\n<p><b>Clinical features:</b></p>\n<ul><li>May be spontaneous or triggered by local trauma or infection.</li><li>Multiple parts of the body may be involved, especially the face, extremities, upper airway and gastrointestinal tract.</li><li>Oedema of the intestinal wall causes severe abdominal pain and many patients with undiagnosed HAE undergo exploratory laparotomy.</li><li>The most important complication is laryngeal obstruction, often associated with minor dental procedures, which can be fatal. Episodes of angioedema are self-limiting and usually resolve within 48 hours. Patients with HAE generally present in adolescence but may go undiagnosed for many years.</li><li>A family history can be identified in 80% of cases.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Complement C4 - Invariably low in acute attacks.</li><li>C1 inhibitor levels.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Severe acute attacks- Plasma-derived or recombinant C1 inhibitor or the bradykinin receptor antagonist icatibant.</li><li>Anabolic steroids, such as danazol, can be used to prevent attacks, but is limited by treatment toxicity.</li><li>Tranexamic acid can be helpful as prophylaxis in some patients.</li><li>C1 inhibitor concentrate can also be used as prophylaxis, for example for surgical or dental intervention.</li><li>A humanised monoclonal antibody which inhibits plasma kallikrein activity, limiting the production of bradykinin, has been developed for the prevention of recurrent attacks.</li></ul>\n\n\n<p>to the following questions: [SUST-23M]</p>\n<ul><li>What do you mean by angioedema?</li><li>What are the different types of angioedema?</li><li>Outline the management of angioedema.</li></ul>\n\n<p>Please see above.</p>",
+     "a": "<p>Hereditary angioedema: Hereditary angioedema (HAE), also known as inherited C1 inhibitor deficiency, is an autosomal dominant disorder caused by decreased production or activity of C1 inhibitor protein.</p>\n<p><b>Clinical features:</b></p>\n<ul><li>May be spontaneous or triggered by local trauma or infection.</li><li>Multiple parts of the body may be involved, especially the face, extremities, upper airway and gastrointestinal tract.</li><li>Oedema of the intestinal wall causes severe abdominal pain and many patients with undiagnosed HAE undergo exploratory laparotomy.</li><li>The most important complication is laryngeal obstruction, often associated with minor dental procedures, which can be fatal. Episodes of angioedema are self-limiting and usually resolve within 48 hours. Patients with HAE generally present in adolescence but may go undiagnosed for many years.</li><li>A family history can be identified in 80% of cases.</li></ul>\n<p><b>Investigations:</b></p>\n<ul><li>Complement C4 - Invariably low in acute attacks.</li><li>C1 inhibitor levels.</li></ul>\n<p><b>Treatment:</b></p>\n<ul><li>Severe acute attacks- Plasma-derived or recombinant C1 inhibitor or the bradykinin receptor antagonist icatibant.</li><li>Anabolic steroids, such as danazol, can be used to prevent attacks, but are limited by treatment toxicity.</li><li>Tranexamic acid can be helpful as prophylaxis in some patients.</li><li>C1 inhibitor concentrate can also be used as prophylaxis, for example for surgical or dental intervention.</li><li>A humanised monoclonal antibody which inhibits plasma kallikrein activity, limiting the production of bradykinin, has been developed for the prevention of recurrent attacks.</li></ul>\n\n\n",
      "tags": [],
      "topics": [
       "P1-oedema"
@@ -391,7 +391,7 @@
      "q": [
       "Write short note on: Immunosuppressive therapy."
      ],
-     "a": "<p>Immunosuppressive therapy:</p>\n<p>These are the treatment options to protect the body from harmful immunological reactions. Immunosuppressant drugs:</p>\n<ul><li><b>Inhibitors of cytokine (IL-2) production or action:</b><ul><li>Cyclosporine</li><li>Tacrolimus</li></ul></li><li><b>Inhibitors of cytokine gene expression:</b><ul><li>Corticosteroids</li></ul></li><li>Cytotoxic drugs<ul><li>Inhibitors of purine or pyrimidine synthesis (Antimetabolites):</li><li>➤ Methotrexate</li><li>➤ Azathioprine</li><li>➤ Myclophenolate Mofetil</li><li>➤ Leflunomide</li><li><b>Alkylating agents:</b></li><li>➤ Cyclophosphamide</li></ul></li><li><b>Immunosuppressive antibodies:</b> That block T cell surface molecules involved in signaling immunoglobulins.<ul><li>Antilymphocyte globulins (ALG).</li><li>Antithymocyte globulins (ATG).</li></ul></li><li>Interferon.</li><li>Thalidomide.</li></ul>\n<p><b>Indications of immunosuppressive therapy:</b></p>\n<ul><li>Organ transplantation.</li><li>Autoimmune diseases (SLE, rheumatoid arthritis, ITP, myasthenia gravis, autoimmune hepatitis <i>etc.</i>).</li><li>Graft-versus-host disease.</li><li>Psoriasis.</li><li>Atopic dermatitis.</li><li>Nephrotic syndrome.</li><li><b>Inflammatory bowel disease:</b> Crohn's disease &amp; ulcerative colitis.</li><li>Seronegative arthritis.</li></ul>\n<p><b>Adverse effects of immunosuppressive therapy:</b></p>\n<ul><li><b>GI upset:</b> Nausea, vomiting, diarrhoea.</li><li>Bone marrow suppression.</li><li>Nephrotoxicity.</li><li>Hepatotoxicity.</li><li>Flare-up of dormant infection <i>e.g.</i> tuberculosis.</li><li><b>Fluid &amp; electrolyte disturbances:</b> Hypertension, oedema, hypokalaemic alkalosis.</li><li><b>Increased susceptibility to infections:</b> Septicaemia, fungal infections, reactivation of TB, skin infections <i>etc.</i> due to suppression of immunity.</li><li>Osteoporosis.</li><li>Proximal myopathy.</li></ul>\n<p>Multiple Choice Question (MCQ)</p>",
+     "a": "<p>Immunosuppressive therapy:</p>\n<p>These are the treatment options to protect the body from harmful immunological reactions.</p><p><b>Immunosuppressant drugs:</b></p><ul><li><b>Inhibitors of cytokine (IL-2) production or action:</b><ul><li>Cyclosporine</li><li>Tacrolimus</li></ul></li><li><b>Inhibitors of cytokine gene expression:</b><ul><li>Corticosteroids</li></ul></li><li><b>Cytotoxic drugs:</b><ul><li><b>Inhibitors of purine or pyrimidine synthesis (Antimetabolites):</b><ul><li>Methotrexate</li><li>Azathioprine</li><li>Mycophenolate mofetil</li><li>Leflunomide</li></ul></li><li><b>Alkylating agents:</b><ul><li>Cyclophosphamide</li></ul></li></ul></li><li><b>Immunosuppressive antibodies:</b> That block T cell surface molecules involved in signaling immunoglobulins.<ul><li>Antilymphocyte globulins (ALG).</li><li>Antithymocyte globulins (ATG).</li></ul></li><li>Interferon.</li><li>Thalidomide.</li></ul><p><b>Indications of immunosuppressive therapy:</b></p><ul><li>Organ transplantation.</li><li>Autoimmune diseases (SLE, rheumatoid arthritis, ITP, myasthenia gravis, autoimmune hepatitis <i>etc.</i>).</li><li>Graft-versus-host disease.</li><li>Psoriasis.</li><li>Atopic dermatitis.</li><li>Nephrotic syndrome.</li><li><b>Inflammatory bowel disease:</b> Crohn's disease &amp; ulcerative colitis.</li><li>Seronegative arthritis.</li></ul><p><b>Adverse effects of immunosuppressive therapy:</b></p><ul><li><b>GI upset:</b> Nausea, vomiting, diarrhoea.</li><li>Bone marrow suppression.</li><li>Nephrotoxicity.</li><li>Hepatotoxicity.</li><li>Flare-up of dormant infection <i>e.g.</i> tuberculosis.</li><li><b>Fluid &amp; electrolyte disturbances:</b> Hypertension, oedema, hypokalaemic alkalosis.</li><li><b>Increased susceptibility to infections:</b> Septicaemia, fungal infections, reactivation of TB, skin infections <i>etc.</i> due to suppression of immunity.</li><li>Osteoporosis.</li><li>Proximal myopathy.</li></ul>",
      "tags": [],
      "topics": []
     },
@@ -400,7 +400,7 @@
      "q": [
       "Following are autoimmune diseases:"
      ],
-     "a": "<ul><li>pernicious anaemia</li><li>Grave's disease</li><li>phaeochromocytoma</li><li>type-1 diabetes mellitus</li><li>De Quervain's thyroiditis</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>T</b>, c) <b>F</b>, d) <b>T</b>, e) <b>F</b>.</p>\n<ul><li>Heat stroke</li><li>Scabies</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
+     "a": "<ul><li>pernicious anaemia</li><li>Graves' disease</li><li>phaeochromocytoma</li><li>type-1 diabetes mellitus</li><li>De Quervain's thyroiditis</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>T</b>, c) <b>F</b>, d) <b>T</b>, e) <b>F</b>.</p>\n",
      "tags": [
       "DU",
       "24N"
@@ -410,9 +410,9 @@
     {
      "id": "p1-c02-0037",
      "q": [
-      "Followings are autoimmune diseases:"
+      "Following are autoimmune diseases:"
      ],
-     "a": "<ul><li>Addisonian pernicious anaemia</li><li>Vitiligo</li><li>Hashimoto's thyroiditis</li><li>De Quairvain's thyroiditis</li><li>AIDS</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>T</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
+     "a": "<ul><li>Addisonian pernicious anaemia</li><li>Vitiligo</li><li>Hashimoto's thyroiditis</li><li>De Quervain's thyroiditis</li><li>AIDS</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>T</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
      "tags": [
       "DU",
       "15J"
@@ -424,7 +424,7 @@
      "q": [
       "Common microorganisms that cause infection in complement deficiency are-"
      ],
-     "a": "<ul><li>Haemophilus influenza</li><li>Mycobacterium tuberculosis</li><li>Neisseria gonorrhoeae</li><li>Staphylococcus aureus</li><li>Streptococcus pneumoniae</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>F</b>, e) <b>T</b>.</p>",
+     "a": "<ul><li>Haemophilus influenzae</li><li>Mycobacterium tuberculosis</li><li>Neisseria gonorrhoeae</li><li>Staphylococcus aureus</li><li>Streptococcus pneumoniae</li></ul>\n<p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>F</b>, e) <b>T</b>.</p>",
      "tags": [
       "DU",
       "23M"
@@ -434,9 +434,9 @@
     {
      "id": "p1-c02-0039",
      "q": [
-      "Followings are autoimmune disease."
+      "Following are autoimmune diseases."
      ],
-     "a": "<ul><li>Pernicious anaemia.</li><li>Grave's disease.</li><li>Pheochromocytoma.</li><li>Type-1 DM.</li><li>Astrocytoma.</li></ul>\n<p>Ans. a) T, b) T, c) F, d) T, e) F.</p>",
+     "a": "<ul><li>Pernicious anaemia.</li><li>Graves' disease.</li><li>Pheochromocytoma.</li><li>Type-1 DM.</li><li>Astrocytoma.</li></ul>\n<p>Ans. a) T, b) T, c) F, d) T, e) F.</p>",
      "tags": [
       "DU",
       "13J"
@@ -448,7 +448,7 @@
      "q": [
       "D/D of anaphylaxis-"
      ],
-     "a": "<ul><li>Cardiogenic shock</li><li>Pulmonary embolism</li><li>Status asthmaticus</li><li>IgA</li><li>IgD</li><li>IgE</li><li>IgG</li><li>IgM</li></ul>\n<p>Ans. c) <b>T</b>.</p>",
+     "a": "<ul><li>Cardiogenic shock</li><li>Pulmonary embolism</li><li>Status asthmaticus</li><li>Heat stroke</li><li>Scabies</li></ul><p>Ans. a) <b>T</b>, b) <b>F</b>, c) <b>T</b>, d) <b>F</b>, e) <b>F</b>.</p>",
      "tags": [],
      "topics": []
     },

@@ -1,0 +1,782 @@
+[
+ {
+  "id": "mrcp1g-haematology-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "An 82-year-old woman with heart failure and CKD becomes breathless 3 hours into her second unit of red cells. BP 178/98 mmHg (pre-transfusion 132/76), JVP is raised, SpO2 86% on air, temperature 36.9 C and there are bibasal crackles.\nWhat is the most appropriate immediate management?",
+  "opts": [
+   {
+    "t": "Stop the transfusion and give IM adrenaline",
+    "ok": false,
+    "why": "No wheeze, angioedema or hypotension to suggest anaphylaxis"
+   },
+   {
+    "t": "Stop the transfusion and start broad-spectrum antibiotics",
+    "ok": false,
+    "why": "Apyrexia and hypertension argue against bacterial contamination"
+   },
+   {
+    "t": "Stop the transfusion and give IV methylprednisolone",
+    "ok": false,
+    "why": "Steroids do not treat overload or established lung injury"
+   },
+   {
+    "t": "Stop the transfusion and give oxygen and IV furosemide",
+    "ok": true,
+    "why": "Hypertension and a raised JVP indicate circulatory overload"
+   },
+   {
+    "t": "Slow the transfusion and give IV chlorphenamine",
+    "ok": false,
+    "why": "Antihistamines treat urticaria, not fluid overload"
+   }
+  ],
+  "flip": "Breathlessness with hypertension and raised JVP during transfusion is circulatory overload: stop, oxygen, diuretic.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "A 61-year-old man with AML develops rigors 20 minutes into a platelet transfusion. Temperature 39.8 C, pulse 134/min, BP 76/40 mmHg. His urine is clear and chest examination is normal.\nWhich feature of this component's handling best explains the most likely cause?",
+  "opts": [
+   {
+    "t": "Removal of leucocytes before storage",
+    "ok": false,
+    "why": "Leucodepletion reduces febrile reactions and does not cause sepsis"
+   },
+   {
+    "t": "Irradiation before release",
+    "ok": false,
+    "why": "Irradiation prevents graft-versus-host disease and does not introduce bacteria"
+   },
+   {
+    "t": "Storage at 4 C for up to 35 days",
+    "ok": false,
+    "why": "This describes red cells, which carry a lower bacterial risk"
+   },
+   {
+    "t": "Storage frozen at below -25 C",
+    "ok": false,
+    "why": "This describes plasma components"
+   },
+   {
+    "t": "Storage at about 22 C with agitation",
+    "ok": true,
+    "why": "Room temperature storage favours bacterial growth"
+   }
+  ],
+  "flip": "Platelets are kept at room temperature, so they are the component most prone to bacterial contamination.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "A 66-year-old woman who has had three pregnancies develops widespread purpura and epistaxis 8 days after a red cell transfusion. Platelets are 6 x10^9/L (150-400), previously 230; coagulation screen is normal and she has had no heparin.\nWhat is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Plasma exchange with plasma replacement as for TTP",
+    "ok": false,
+    "why": "No haemolysis or organ features to suggest TTP"
+   },
+   {
+    "t": "Rituximab",
+    "ok": false,
+    "why": "Too slow and not first-line"
+   },
+   {
+    "t": "Random donor platelet transfusions",
+    "ok": false,
+    "why": "These are usually destroyed rapidly and are not definitive"
+   },
+   {
+    "t": "IV immunoglobulin",
+    "ok": true,
+    "why": "First-line for post-transfusion purpura"
+   },
+   {
+    "t": "Urgent splenectomy",
+    "ok": false,
+    "why": "Not indicated in a self-limiting alloimmune process"
+   }
+  ],
+  "flip": "Severe thrombocytopenia 5-12 days after transfusion suggests anti-HPA-1a post-transfusion purpura: give IVIg.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Blood Products and Transfusion Reactions",
+  "stem": "A 54-year-old woman was transfused 9 days ago after surgery. She now has mild jaundice and fever. Hb has fallen from 104 to 82 g/L, bilirubin 48 umol/L (<21), LDH raised.\nWhich test is most likely to confirm the cause?",
+  "opts": [
+   {
+    "t": "Direct antiglobulin test and repeat antibody screen",
+    "ok": true,
+    "why": "Shows antibody-coated donor cells and a newly boosted alloantibody"
+   },
+   {
+    "t": "Serum IgA concentration",
+    "ok": false,
+    "why": "Relevant to anaphylaxis, not delayed haemolysis"
+   },
+   {
+    "t": "Flow cytometry for CD55 and CD59",
+    "ok": false,
+    "why": "Tests for paroxysmal nocturnal haemoglobinuria, not a post-transfusion reaction"
+   },
+   {
+    "t": "Blood cultures from the patient",
+    "ok": false,
+    "why": "The delayed haemolytic picture does not suggest sepsis"
+   },
+   {
+    "t": "Anti-HLA antibody screen",
+    "ok": false,
+    "why": "HLA antibodies do not cause red cell haemolysis"
+   }
+  ],
+  "flip": "Delayed haemolytic reactions are an anamnestic alloantibody response, detected by DAT and antibody screen.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Heparin",
+  "stem": "A 72-year-old man with diabetes and CKD stage 3 has received prophylactic dalteparin for 2 weeks. Potassium has risen from 4.6 to 6.1 mmol/L (3.5-5.3) with stable creatinine. He takes no new drugs.\nWhat is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "Inhibition of renin release from juxtaglomerular cells",
+    "ok": false,
+    "why": "This is typical of NSAIDs and beta-blockers"
+   },
+   {
+    "t": "Suppression of adrenal aldosterone synthesis",
+    "ok": true,
+    "why": "Heparins inhibit aldosterone production in the zona glomerulosa"
+   },
+   {
+    "t": "Blockade of the collecting duct epithelial sodium channel",
+    "ok": false,
+    "why": "This is the action of amiloride and trimethoprim"
+   },
+   {
+    "t": "Shift of potassium out of cells",
+    "ok": false,
+    "why": "Heparin does not drive transcellular shift"
+   },
+   {
+    "t": "Antagonism of the mineralocorticoid receptor",
+    "ok": false,
+    "why": "This is how spironolactone acts"
+   }
+  ],
+  "flip": "Heparins, including LMWH, can cause hyperkalaemia by suppressing aldosterone.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Heparin",
+  "stem": "A 70-year-old woman on treatment-dose enoxaparin has a major gastrointestinal haemorrhage 3 hours after her last dose. Protamine is given.\nWhich statement best describes the expected effect?",
+  "opts": [
+   {
+    "t": "The effect depends on restoring antithrombin concentrations",
+    "ok": false,
+    "why": "Protamine binds heparin directly"
+   },
+   {
+    "t": "Both anti-Xa and anti-IIa activities are completely neutralised",
+    "ok": false,
+    "why": "Complete reversal is seen with unfractionated heparin"
+   },
+   {
+    "t": "Anti-Xa activity is fully neutralised but anti-IIa activity persists",
+    "ok": false,
+    "why": "The pattern is the reverse"
+   },
+   {
+    "t": "Anti-IIa activity is neutralised but anti-Xa activity only partly",
+    "ok": true,
+    "why": "Short LMWH chains bind protamine poorly"
+   },
+   {
+    "t": "Neither activity is affected",
+    "ok": false,
+    "why": "Protamine does give partial reversal"
+   }
+  ],
+  "flip": "Protamine only partially reverses LMWH, mainly because anti-Xa activity persists.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thrombophilia",
+  "stem": "A 30-year-old man with an unprovoked DVT is found to be heterozygous for factor V Leiden.\nWhat is the molecular consequence of this variant?",
+  "opts": [
+   {
+    "t": "Factor V binds von Willebrand factor with greater affinity",
+    "ok": false,
+    "why": "Factor V is not carried by von Willebrand factor"
+   },
+   {
+    "t": "Activated factor V resists cleavage by activated protein C",
+    "ok": true,
+    "why": "Arg506Gln removes a key cleavage site"
+   },
+   {
+    "t": "Antithrombin binds poorly to heparan sulphate",
+    "ok": false,
+    "why": "This is a type of antithrombin deficiency"
+   },
+   {
+    "t": "Hepatic synthesis of prothrombin is increased",
+    "ok": false,
+    "why": "This describes the prothrombin G20210A variant"
+   },
+   {
+    "t": "Protein S circulates in reduced amounts",
+    "ok": false,
+    "why": "This is protein S deficiency"
+   }
+  ],
+  "flip": "Factor V Leiden causes activated protein C resistance.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Thrombophilia",
+  "stem": "A 27-year-old man with an extensive mesenteric vein thrombosis is given IV unfractionated heparin. Despite 45,000 units in 24 hours the APTT ratio remains 1.1. His father had recurrent DVTs.\nDeficiency of which protein best explains this?",
+  "opts": [
+   {
+    "t": "Antithrombin",
+    "ok": true,
+    "why": "Heparin needs antithrombin to inhibit thrombin and factor Xa"
+   },
+   {
+    "t": "Protein S",
+    "ok": false,
+    "why": "A protein C cofactor that heparin does not require"
+   },
+   {
+    "t": "Tissue factor pathway inhibitor",
+    "ok": false,
+    "why": "Its deficiency is not a recognised cause of heparin resistance"
+   },
+   {
+    "t": "Protein C",
+    "ok": false,
+    "why": "Predisposes to thrombosis but heparin still works"
+   },
+   {
+    "t": "Plasminogen",
+    "ok": false,
+    "why": "Involved in fibrinolysis, not heparin action"
+   }
+  ],
+  "flip": "Heparin resistance with familial thrombosis suggests antithrombin deficiency.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Essential Thrombocytosis",
+  "stem": "A 57-year-old woman with essential thrombocythaemia has recurrent epistaxis and easy bruising. Platelets 1850 x10^9/L (150-400), PT and APTT normal. She takes no antiplatelet drugs.\nWhat is the most likely cause of bleeding?",
+  "opts": [
+   {
+    "t": "Acquired von Willebrand syndrome",
+    "ok": true,
+    "why": "Very high platelet counts clear large von Willebrand multimers"
+   },
+   {
+    "t": "Transformation to myelofibrosis causing liver failure",
+    "ok": false,
+    "why": "Would not usually give this picture with such a high count"
+   },
+   {
+    "t": "Disseminated intravascular coagulation",
+    "ok": false,
+    "why": "Would lower platelets and prolong clotting times"
+   },
+   {
+    "t": "Acquired factor VIII inhibitor",
+    "ok": false,
+    "why": "Would prolong the APTT"
+   },
+   {
+    "t": "Vitamin K deficiency",
+    "ok": false,
+    "why": "Would prolong the PT"
+   }
+  ],
+  "flip": "Extreme thrombocytosis can cause bleeding through acquired von Willebrand syndrome.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Essential Thrombocytosis",
+  "stem": "A 74-year-old man treated for 4 years for essential thrombocythaemia develops a painful non-healing ulcer over the medial malleolus. Foot pulses are normal and there is no venous disease. MCV is 112 fL.\nWhich drug is the most likely cause?",
+  "opts": [
+   {
+    "t": "Interferon alfa",
+    "ok": false,
+    "why": "Typical effects are flu-like symptoms and mood change"
+   },
+   {
+    "t": "Ruxolitinib",
+    "ok": false,
+    "why": "Causes cytopenias and infections rather than this picture"
+   },
+   {
+    "t": "Hydroxycarbamide",
+    "ok": true,
+    "why": "Causes macrocytosis and painful malleolar ulcers"
+   },
+   {
+    "t": "Anagrelide",
+    "ok": false,
+    "why": "Typical effects are headache, palpitations and fluid retention"
+   },
+   {
+    "t": "Aspirin",
+    "ok": false,
+    "why": "Causes gastrointestinal bleeding, not macrocytosis"
+   }
+  ],
+  "flip": "Macrocytosis plus leg ulcers points to hydroxycarbamide.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Methaemoglobinaemia",
+  "stem": "A 25-year-old man of West African origin with known G6PD deficiency is cyanosed and breathless after using a recreational nitrite. Methaemoglobin is 32% (<1.5%).\nWhich specific treatment is most appropriate?",
+  "opts": [
+   {
+    "t": "IV hydroxocobalamin",
+    "ok": false,
+    "why": "Antidote for cyanide"
+   },
+   {
+    "t": "IV acetylcysteine",
+    "ok": false,
+    "why": "Antidote for paracetamol poisoning"
+   },
+   {
+    "t": "IV sodium nitrite",
+    "ok": false,
+    "why": "Would increase methaemoglobin"
+   },
+   {
+    "t": "IV methylthioninium chloride",
+    "ok": false,
+    "why": "Needs NADPH and can precipitate haemolysis in G6PD deficiency"
+   },
+   {
+    "t": "IV ascorbic acid",
+    "ok": true,
+    "why": "A reducing agent that does not depend on NADPH"
+   }
+  ],
+  "flip": "Avoid methylene blue in G6PD deficiency; use ascorbic acid, with exchange transfusion if severe.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Haemolytic Uraemic Syndrome",
+  "stem": "A 23-year-old woman has anaemia with schistocytes, platelets 38 x10^9/L and creatinine 410 umol/L. There is no diarrhoea, ADAMTS13 activity is normal and her sister had a similar illness. Eculizumab is planned.\nWhich vaccination is most important to give?",
+  "opts": [
+   {
+    "t": "BCG vaccine",
+    "ok": false,
+    "why": "Mycobacterial defence is cell mediated"
+   },
+   {
+    "t": "Hepatitis B vaccine",
+    "ok": false,
+    "why": "Defence does not depend mainly on terminal complement"
+   },
+   {
+    "t": "Human papillomavirus vaccine",
+    "ok": false,
+    "why": "Unrelated to complement inhibition"
+   },
+   {
+    "t": "Varicella vaccine",
+    "ok": false,
+    "why": "Live vaccine and not the key risk with C5 blockade"
+   },
+   {
+    "t": "Meningococcal vaccines",
+    "ok": true,
+    "why": "C5 blockade prevents membrane attack complex defence against Neisseria"
+   }
+  ],
+  "flip": "Complement-mediated HUS is treated with C5 inhibitors, which demand meningococcal vaccination and antibiotic cover.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Acute Lymphoblastic Leukaemia",
+  "stem": "A 48-year-old man is diagnosed with precursor B-cell acute lymphoblastic leukaemia. Cytogenetics show t(9;22)(q34;q11).\nWhich targeted drug should be added to his chemotherapy?",
+  "opts": [
+   {
+    "t": "All-trans retinoic acid",
+    "ok": false,
+    "why": "Used for t(15;17) promyelocytic leukaemia"
+   },
+   {
+    "t": "Midostaurin",
+    "ok": false,
+    "why": "Used for FLT3-mutated AML"
+   },
+   {
+    "t": "Venetoclax",
+    "ok": false,
+    "why": "BCL2 inhibitor that does not target this fusion"
+   },
+   {
+    "t": "Imatinib",
+    "ok": true,
+    "why": "Inhibits the BCR-ABL1 tyrosine kinase"
+   },
+   {
+    "t": "Ibrutinib",
+    "ok": false,
+    "why": "BTK inhibitor used in mature B-cell cancers"
+   }
+  ],
+  "flip": "Philadelphia-positive ALL needs a BCR-ABL tyrosine kinase inhibitor with chemotherapy.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Acute Myeloid Leukaemia",
+  "stem": "A 59-year-old woman is 10 days after induction chemotherapy for AML. Temperature 38.6 C, BP 104/66 mmHg, neutrophils 0.1 x10^9/L. Her Hickman line site looks clean and she has no drug allergies.\nWhat is the most appropriate immediate step after taking cultures?",
+  "opts": [
+   {
+    "t": "Oral ciprofloxacin with co-amoxiclav",
+    "ok": false,
+    "why": "Only for selected low-risk patients"
+   },
+   {
+    "t": "IV piperacillin with tazobactam",
+    "ok": true,
+    "why": "Recommended empirical monotherapy for neutropenic sepsis"
+   },
+   {
+    "t": "Await culture results before antibiotics",
+    "ok": false,
+    "why": "Delay greatly increases mortality"
+   },
+   {
+    "t": "IV vancomycin alone",
+    "ok": false,
+    "why": "Misses Gram-negative organisms"
+   },
+   {
+    "t": "IV liposomal amphotericin B",
+    "ok": false,
+    "why": "Antifungals are considered for persistent fever"
+   }
+  ],
+  "flip": "Suspected neutropenic sepsis: IV piperacillin-tazobactam within one hour.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Anaemia of Chronic Kidney Disease",
+  "stem": "A 66-year-old man on haemodialysis has received subcutaneous epoetin for 10 months. Hb falls from 112 to 66 g/L despite dose increases. Reticulocytes 4 x10^9/L (25-100); white cells, platelets, ferritin and B12 are normal.\nWhat is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Secondary hyperparathyroidism",
+    "ok": false,
+    "why": "Causes gradual ESA resistance, not this abrupt collapse"
+   },
+   {
+    "t": "Antibodies against erythropoietin causing pure red cell aplasia",
+    "ok": true,
+    "why": "Abrupt ESA resistance with near-absent reticulocytes and normal other lines"
+   },
+   {
+    "t": "Aplastic anaemia",
+    "ok": false,
+    "why": "Would also lower white cells and platelets"
+   },
+   {
+    "t": "Occult gastrointestinal blood loss",
+    "ok": false,
+    "why": "Would raise the reticulocyte count and lower ferritin"
+   },
+   {
+    "t": "Functional iron deficiency",
+    "ok": false,
+    "why": "Does not usually abolish reticulocytes with normal ferritin"
+   }
+  ],
+  "flip": "Sudden loss of ESA response with reticulocytopenia: check anti-erythropoietin antibodies and stop the ESA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Renal Transplantation",
+  "stem": "A 39-year-old man has fever, weight loss and enlarged cervical nodes 8 months after a renal transplant. He was EBV seronegative before transplant from a seropositive donor. Biopsy shows a CD20-positive lymphoproliferation.\nWhat is the most appropriate initial management?",
+  "opts": [
+   {
+    "t": "Increase tacrolimus and add methylprednisolone",
+    "ok": false,
+    "why": "Further T-cell suppression would worsen the disorder"
+   },
+   {
+    "t": "Arrange immediate graft nephrectomy",
+    "ok": false,
+    "why": "Not first-line for nodal disease"
+   },
+   {
+    "t": "Treat with IV ganciclovir alone",
+    "ok": false,
+    "why": "Latently infected proliferating B cells respond poorly"
+   },
+   {
+    "t": "Give antithymocyte globulin",
+    "ok": false,
+    "why": "Depletes T cells and worsens it"
+   },
+   {
+    "t": "Reduce immunosuppression and consider rituximab",
+    "ok": true,
+    "why": "Restores T-cell control of EBV-driven B cells"
+   }
+  ],
+  "flip": "Post-transplant lymphoproliferative disorder is usually EBV driven: reduce immunosuppression first.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Hodgkin’s Lymphoma",
+  "stem": "A 34-year-old woman was cured of Hodgkin lymphoma with chemotherapy and mediastinal radiotherapy at age 19. She is well.\nWhich additional surveillance is most important?",
+  "opts": [
+   {
+    "t": "Annual bone marrow biopsy",
+    "ok": false,
+    "why": "Not useful without cytopenias"
+   },
+   {
+    "t": "Annual cervical MRI",
+    "ok": false,
+    "why": "Not a recognised late effect"
+   },
+   {
+    "t": "Annual colonoscopy",
+    "ok": false,
+    "why": "The bowel was outside the radiation field"
+   },
+   {
+    "t": "Annual breast MRI",
+    "ok": true,
+    "why": "Chest irradiation in young women greatly raises breast cancer risk; MRI is the screening test at this age"
+   },
+   {
+    "t": "Annual PET-CT",
+    "ok": false,
+    "why": "Routine surveillance scanning is not advised in long remission"
+   }
+  ],
+  "flip": "Women given chest radiotherapy when young need early breast screening.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-18",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Heparin",
+  "stem": "Regarding heparins:",
+  "items": [
+   {
+    "t": "Unfractionated heparin acts by potentiating antithrombin",
+    "ok": true,
+    "why": "Accelerates inhibition of thrombin and Xa"
+   },
+   {
+    "t": "LMWH has relatively greater anti-Xa than anti-IIa activity",
+    "ok": true,
+    "why": "Shorter chains cannot bridge antithrombin to thrombin"
+   },
+   {
+    "t": "LMWH is cleared mainly by the kidneys",
+    "ok": true,
+    "why": "Accumulates in renal impairment"
+   },
+   {
+    "t": "Unfractionated heparin crosses the placenta",
+    "ok": false,
+    "why": "It is a large charged molecule that does not cross"
+   },
+   {
+    "t": "Long-term unfractionated heparin can cause osteoporosis",
+    "ok": true,
+    "why": "Risk is lower with LMWH"
+   }
+  ],
+  "flip": "LMWH is mainly anti-Xa and renally cleared; neither heparin crosses the placenta.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Acute Lymphoblastic Leukaemia",
+  "stem": "Regarding acute lymphoblastic leukaemia:",
+  "items": [
+   {
+    "t": "It is the commonest childhood leukaemia",
+    "ok": true,
+    "why": "Peak incidence is in early childhood"
+   },
+   {
+    "t": "Auer rods are a characteristic finding",
+    "ok": false,
+    "why": "Auer rods indicate myeloid disease"
+   },
+   {
+    "t": "CNS-directed therapy is a routine part of treatment",
+    "ok": true,
+    "why": "The CNS is a sanctuary site"
+   },
+   {
+    "t": "Asparaginase increases the risk of venous thrombosis",
+    "ok": true,
+    "why": "It lowers hepatic synthesis of anticoagulant proteins such as antithrombin"
+   },
+   {
+    "t": "The Philadelphia chromosome predicts a better outlook in children than hyperdiploidy",
+    "ok": false,
+    "why": "Hyperdiploidy is favourable and Philadelphia positivity is higher risk"
+   }
+  ],
+  "flip": "ALL needs CNS prophylaxis; hyperdiploidy is good and Philadelphia positivity is higher risk.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-haematology-5-20",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "haematology",
+  "topic": "Microangiopathic Haemolytic Anaemia",
+  "stem": "Regarding microangiopathic haemolytic anaemia:",
+  "items": [
+   {
+    "t": "Schistocytes on the blood film are typical",
+    "ok": true,
+    "why": "Red cells are sheared in damaged small vessels"
+   },
+   {
+    "t": "The direct antiglobulin test is usually positive",
+    "ok": false,
+    "why": "Haemolysis is mechanical, not antibody mediated"
+   },
+   {
+    "t": "Accelerated hypertension is a recognised cause",
+    "ok": true,
+    "why": "Arteriolar injury fragments red cells"
+   },
+   {
+    "t": "PT and APTT are typically prolonged in TTP",
+    "ok": false,
+    "why": "They are usually normal, unlike in DIC"
+   },
+   {
+    "t": "Disseminated adenocarcinoma is a recognised cause",
+    "ok": true,
+    "why": "Particularly mucin-secreting tumours"
+   }
+  ],
+  "flip": "MAHA is DAT-negative fragmentation; clotting is normal in TTP but deranged in DIC.",
+  "check": false
+ }
+]

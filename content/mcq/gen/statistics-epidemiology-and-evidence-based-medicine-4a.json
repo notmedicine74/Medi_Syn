@@ -1,22 +1,787 @@
 [
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-01","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A new faecal biomarker for colorectal cancer is evaluated in 400 symptomatic patients, all of whom undergo colonoscopy. 100 have cancer. The test is positive in 90 of the patients with cancer and in 30 of the patients without cancer. What is the positive predictive value of the test in this population?","opts":[{"t":"75%","ok":true,"why":"PPV = TP/(TP+FP) = 90/(90+30) = 75%."},{"t":"90%","ok":false,"why":"This is the sensitivity (90/100) and also the specificity (270/300)."},{"t":"96%","ok":false,"why":"This is the NPV = 270/(270+10) = 96.4%."},{"t":"25%","ok":false,"why":"This is the proportion of positive results that are false positives (30/120)."},{"t":"30%","ok":false,"why":"Total test positives (120) as a proportion of all tested; not a predictive value."}],"flip":"PPV = TP/(TP+FP); read across the test-positive row, and it falls as prevalence falls.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-02","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A point-of-care troponin assay has a sensitivity of 80% and a specificity of 95% for myocardial infarction. What is the positive likelihood ratio of the test?","opts":[{"t":"16","ok":true,"why":"LR+ = sensitivity/(1 - specificity) = 0.80/0.05 = 16."},{"t":"0.21","ok":false,"why":"This is the LR- = (1 - sensitivity)/specificity = 0.20/0.95."},{"t":"4","ok":false,"why":"Incorrectly divides 0.80 by 0.20 (sensitivity / false negative rate)."},{"t":"1.19","ok":false,"why":"Incorrectly divides specificity by sensitivity."},{"t":"19","ok":false,"why":"Incorrectly divides specificity by (1 - specificity)."}],"flip":"LR+ = sens/(1 - spec); LR- = (1 - sens)/spec; LR+ >10 strongly rules in.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-03","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Epidemiology and Public Health","stem":"In a randomised controlled trial of a new SGLT2 inhibitor in heart failure, hospitalisation over 2 years occurred in 12% of the placebo group and 8% of the treatment group. How many patients need to be treated for 2 years to prevent one hospitalisation?","opts":[{"t":"25","ok":true,"why":"ARR = 12% - 8% = 4%; NNT = 1/0.04 = 25."},{"t":"33","ok":false,"why":"Relative risk reduction is 33%; this is not the NNT."},{"t":"12","ok":false,"why":"Uses 1/0.08 (treatment event rate) rather than 1/ARR."},{"t":"8","ok":false,"why":"Uses 1/0.12 (control event rate) rather than 1/ARR."},{"t":"4","ok":false,"why":"This is the absolute risk reduction (4%), not the NNT."}],"flip":"NNT = 1/ARR (as a decimal), always rounded up and quoted with a time frame.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-04","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Case-Control Studies","stem":"A case-control study investigates occupational solvent exposure and bladder cancer. Of 100 cases, 60 report exposure; of 100 controls, 30 report exposure. What is the odds ratio for bladder cancer associated with solvent exposure?","opts":[{"t":"3.5","ok":true,"why":"OR = (60 x 70)/(40 x 30) = 4200/1200 = 3.5."},{"t":"2.0","ok":false,"why":"Ratio of exposure proportions (60%/30%); not the odds ratio."},{"t":"0.29","ok":false,"why":"Inverted odds ratio (1/3.5)."},{"t":"1.5","ok":false,"why":"Ratio of odds of exposure in cases (1.5) only, ignoring controls."},{"t":"30","ok":false,"why":"Difference in exposure percentages, not a ratio measure."}],"flip":"Case-control studies give odds ratios = ad/bc; relative risk cannot be calculated directly.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-05","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Categorical Data","stem":"The two distribution curves shown are taken from a teaching handout. The right-hand curve has a long tail extending to the right. Which statement about the right-hand distribution is correct?","img":"./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image5.webp","opts":[{"t":"Mean > median > mode","ok":true,"why":"Positive (right) skew pulls the mean towards the long right tail."},{"t":"Mode > median > mean","ok":false,"why":"This order describes negative (left) skew, the left-hand curve."},{"t":"Mean = median = mode","ok":false,"why":"Only true for a symmetrical (e.g. normal) distribution."},{"t":"It is best summarised by mean and standard deviation","ok":false,"why":"Skewed data are better summarised by median and interquartile range."},{"t":"It should be compared between two groups using an unpaired t-test","ok":false,"why":"Skewed data need a non-parametric test (Mann-Whitney U) or transformation."}],"flip":"Positive skew: mean > median > mode (alphabetical order); negative skew reverses it.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-06","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A D-dimer assay is evaluated in 500 outpatients with suspected pulmonary embolism, 50 of whom have PE on CT pulmonary angiography. The test is positive in 48 patients with PE and in 225 patients without PE. What is the negative predictive value of the test?","opts":[{"t":"99%","ok":true,"why":"NPV = TN/(TN+FN) = 225/(225+2) = 99.1%."},{"t":"96%","ok":false,"why":"This is the sensitivity (48/50)."},{"t":"50%","ok":false,"why":"This is the specificity (225/450)."},{"t":"18%","ok":false,"why":"This is the PPV (48/273 = 17.6%)."},{"t":"10%","ok":false,"why":"This is the prevalence (50/500)."}],"flip":"A highly sensitive test with a high NPV is used to rule out (SnNout), e.g. D-dimer.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-07","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Regression","stem":"The scatter plot shown displays a continuous outcome (y-axis) against a continuous predictor (x-axis) in 100 subjects, with a straight line fitted through the points. Which method was most likely used to fit the line and estimate y from x?","img":"./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image11.webp","opts":[{"t":"Simple linear regression (least squares)","ok":true,"why":"Fits y = a + bx minimising squared residuals; used to predict y from x."},{"t":"Spearman rank correlation","ok":false,"why":"Quantifies strength of monotonic association; does not produce a prediction line."},{"t":"Logistic regression","ok":false,"why":"Used for a binary outcome, not a continuous one."},{"t":"Cox proportional hazards regression","ok":false,"why":"Used for time-to-event data."},{"t":"Chi-squared test","ok":false,"why":"Compares categorical proportions; not for two continuous variables."}],"flip":"Correlation measures association (r); linear regression gives an equation (y = a + bx) to predict y.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-08","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Meta-analysis and Systematic Review","stem":"The diagram shown ranks study designs by quality of evidence. According to this hierarchy, which design lies immediately above the case-control study?","img":"./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image8.webp","opts":[{"t":"Cohort study","ok":true,"why":"Cohort studies sit above case-control studies and below RCTs."},{"t":"Cross-sectional study","ok":false,"why":"Sits immediately below case-control studies."},{"t":"Randomised controlled trial","ok":false,"why":"Sits above cohort studies, just below meta-analysis of RCTs."},{"t":"Case series","ok":false,"why":"Sits below cross-sectional studies."},{"t":"Meta-analysis of RCTs","ok":false,"why":"At the apex of the pyramid."}],"flip":"Hierarchy: meta-analysis of RCTs > RCT > cohort > case-control > cross-sectional > case series > expert opinion/case report.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-09","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Epidemiology and Public Health","stem":"A cohort study follows 400 night-shift workers and 1600 day workers for 5 years. Type 2 diabetes develops in 40 night-shift workers and 64 day workers. What is the attributable risk (risk difference) of diabetes associated with night-shift work?","opts":[{"t":"6 per 100 over 5 years","ok":true,"why":"Risk exposed 40/400 = 10%; unexposed 64/1600 = 4%; difference = 6%."},{"t":"2.5","ok":false,"why":"This is the relative risk (10%/4%)."},{"t":"2.67","ok":false,"why":"This is the odds ratio ((40 x 1536)/(360 x 64))."},{"t":"60%","ok":false,"why":"This is the attributable fraction among the exposed ((10-4)/10)."},{"t":"17 per 100 over 5 years","ok":false,"why":"Roughly the NNH (1/0.06), not the risk difference."}],"flip":"Attributable risk = risk in exposed - risk in unexposed; 1/AR = number needed to harm.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-10","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A patient has a pre-test probability of deep vein thrombosis of 20%. A compression ultrasound result has a positive likelihood ratio of 8. What is the approximate post-test probability of DVT after a positive result?","opts":[{"t":"67%","ok":true,"why":"Pre-test odds 0.2/0.8 = 0.25; x 8 = 2; probability = 2/3 = 67%."},{"t":"100%","ok":false,"why":"Wrongly multiplies the probability (not odds) by LR: 20% x 8 = 160%."},{"t":"28%","ok":false,"why":"Wrongly adds LR to the pre-test percentage."},{"t":"89%","ok":false,"why":"Corresponds to post-test odds of 8 (ignores the pre-test odds)."},{"t":"2.5%","ok":false,"why":"Wrongly divides the pre-test probability by the LR."}],"flip":"Post-test odds = pre-test odds x LR; convert odds back to probability = odds/(1 + odds).","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-11","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Correlation Coefficient","stem":"The scatter plots shown illustrate different values of the correlation coefficient. In the panel labelled +1 all points lie exactly on a shallow line. Which statement is correct?","img":"./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image3.webp","opts":[{"t":"The coefficient reflects how closely points fit a straight line, not the steepness of its slope","ok":true,"why":"r = +1 whenever all points lie on a rising line, however shallow."},{"t":"A coefficient of +1 proves that x causes y","ok":false,"why":"Correlation never establishes causation."},{"t":"A coefficient of 0 excludes any relationship between the variables","ok":false,"why":"r = 0 excludes only a linear relationship; a curved relationship may exist."},{"t":"A coefficient of -1 indicates a weaker association than +1","ok":false,"why":"-1 is a perfect negative linear association, equally strong."},{"t":"The coefficient is expressed in the units of the y variable","ok":false,"why":"r is dimensionless, ranging from -1 to +1."}],"flip":"r measures strength/direction of linear association (-1 to +1), not slope and not causation.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-12","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Epidemiology and Public Health","stem":"In a trial of a new antifibrotic agent, 1-year mortality was 30% with placebo and 24% with active treatment. What is the relative risk reduction?","opts":[{"t":"20%","ok":true,"why":"RRR = (30 - 24)/30 = 0.20 = 20%."},{"t":"6%","ok":false,"why":"This is the absolute risk reduction."},{"t":"80%","ok":false,"why":"This is the relative risk (24/30 = 0.8)."},{"t":"17%","ok":false,"why":"This is the NNT (1/0.06 = 16.7, i.e. 17), not a percentage."},{"t":"25%","ok":false,"why":"Wrongly divides the ARR by the treatment event rate (6/24)."}],"flip":"RRR = ARR / control event rate = 1 - RR; it overstates benefit when baseline risk is low.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-13","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A screening test with sensitivity 90% and specificity 90% is applied to 10 000 asymptomatic adults in whom the prevalence of the disease is 1%. Approximately what proportion of positive results will be true positives?","opts":[{"t":"8%","ok":true,"why":"TP = 90; FP = 10% of 9900 = 990; PPV = 90/1080 = 8.3%."},{"t":"90%","ok":false,"why":"Sensitivity, which does not change with prevalence; PPV does."},{"t":"50%","ok":false,"why":"PPV would only approach this at a prevalence of 10%."},{"t":"99%","ok":false,"why":"This is approximately the NPV (8910/8920 = 99.9%)."},{"t":"1%","ok":false,"why":"This is the prevalence, not the PPV."}],"flip":"At low prevalence even a good test has a low PPV, because false positives from the large healthy group dominate.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-14","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Confidence Interval","stem":"In a sample of 400 adults with type 2 diabetes, the mean HbA1c is 60 mmol/mol with a standard deviation of 10 mmol/mol. What is the approximate 95% confidence interval for the population mean HbA1c?","opts":[{"t":"59.0 to 61.0 mmol/mol","ok":true,"why":"SE = 10/sqrt(400) = 0.5; 60 +/- 1.96 x 0.5 = 59.0 to 61.0."},{"t":"40.4 to 79.6 mmol/mol","ok":false,"why":"Uses SD not SE: this is the range containing ~95% of individuals."},{"t":"59.5 to 60.5 mmol/mol","ok":false,"why":"Mean +/- 1 SE: approximately a 68% confidence interval."},{"t":"50 to 70 mmol/mol","ok":false,"why":"Mean +/- 1 SD."},{"t":"59.95 to 60.05 mmol/mol","ok":false,"why":"Wrongly divides SD by n rather than sqrt(n)."}],"flip":"95% CI = mean +/- 1.96 x SE, where SE = SD/sqrt(n).","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-15","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A clinical decision rule for subarachnoid haemorrhage has a sensitivity of 98% and a specificity of 60%. What is its negative likelihood ratio?","opts":[{"t":"0.03","ok":true,"why":"LR- = (1 - 0.98)/0.60 = 0.02/0.60 = 0.033."},{"t":"2.45","ok":false,"why":"This is the LR+ = 0.98/0.40."},{"t":"0.02","ok":false,"why":"This is the false negative rate (1 - sensitivity), not the LR-."},{"t":"0.41","ok":false,"why":"Wrongly divides (1 - specificity) by sensitivity."},{"t":"1.63","ok":false,"why":"Wrongly divides sensitivity by specificity."}],"flip":"LR- = (1 - sens)/spec; LR- <0.1 makes a negative result strongly rule out disease.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-16","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Epidemiology and Public Health","stem":"In a trial of a new oral anticoagulant, major bleeding occurred in 2% of the placebo group and 7% of the treatment group over 1 year. What is the number needed to harm?","opts":[{"t":"20","ok":true,"why":"Absolute risk increase = 7% - 2% = 5%; NNH = 1/0.05 = 20."},{"t":"3.5","ok":false,"why":"This is the relative risk (7/2)."},{"t":"14","ok":false,"why":"Uses 1/0.07 (treatment event rate)."},{"t":"50","ok":false,"why":"Uses 1/0.02 (placebo event rate)."},{"t":"5","ok":false,"why":"This is the absolute risk increase expressed as a percentage."}],"flip":"NNH = 1/absolute risk increase; compare with NNT to weigh benefit against harm.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-17","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Epidemiology and Public Health","stem":"A chronic inflammatory disease has a stable incidence of 50 per 100 000 per year and a mean disease duration of 10 years. Assuming a steady state, what is the approximate prevalence?","opts":[{"t":"500 per 100 000","ok":true,"why":"Prevalence = incidence x mean duration = 50 x 10."},{"t":"5 per 100 000","ok":false,"why":"Wrongly divides incidence by duration."},{"t":"50 per 100 000","ok":false,"why":"This is the annual incidence, not the prevalence."},{"t":"60 per 100 000","ok":false,"why":"Wrongly adds incidence and duration."},{"t":"5000 per 100 000","ok":false,"why":"Ten-fold overestimate from a calculation error."}],"flip":"Prevalence = incidence x duration; longer survival with disease raises prevalence without changing incidence.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-18","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Screening Tests and Screening Statistics","stem":"A urine dipstick for urinary tract infection is compared with culture in 1250 women. 250 have a positive culture, of whom 200 have a positive dipstick. Of the 1000 with negative culture, 920 have a negative dipstick. What are the sensitivity and specificity of the dipstick?","opts":[{"t":"Sensitivity 80%, specificity 92%","ok":true,"why":"Sens = 200/250 = 80%; spec = 920/1000 = 92%."},{"t":"Sensitivity 92%, specificity 80%","ok":false,"why":"Values transposed."},{"t":"Sensitivity 71%, specificity 95%","ok":false,"why":"These are the PPV (200/280) and NPV (920/970)."},{"t":"Sensitivity 80%, specificity 8%","ok":false,"why":"8% is the false positive rate (1 - specificity)."},{"t":"Sensitivity 20%, specificity 92%","ok":false,"why":"20% is the false negative rate (1 - sensitivity)."}],"flip":"Sensitivity = TP/(all with disease); specificity = TN/(all without disease); both independent of prevalence.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-19","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Correlation Coefficient","stem":"The formula shown is used in a study relating two continuous, normally distributed variables measured in the same subjects. Which statistic does it calculate?","img":"./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image4.webp","opts":[{"t":"Pearson's product-moment correlation coefficient","ok":true,"why":"Covariance of x and y divided by the product of their standard deviations."},{"t":"Spearman's rank correlation coefficient","ok":false,"why":"Uses ranks of the data, for non-normal or ordinal data."},{"t":"The slope of the linear regression line","ok":false,"why":"Slope b = sum of cross-products / sum of squares of x only (no square root)."},{"t":"The coefficient of determination","ok":false,"why":"This is r squared, the proportion of variance explained."},{"t":"The chi-squared statistic","ok":false,"why":"Sum of (O - E) squared / E for categorical data."}],"flip":"Pearson r: parametric, linear association of two normally distributed continuous variables; Spearman for ranks.","check":false},
-{"id":"mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-20","type":"SBA","exam":["MRCP1"],"subject":"statistics-epidemiology-and-evidence-based-medicine","topic":"Statistical Significance Tests","stem":"A trial is designed with a significance level of 0.05 and a type II error rate of 10%. What is the statistical power of the trial?","opts":[{"t":"90%","ok":true,"why":"Power = 1 - beta = 1 - 0.10 = 90%."},{"t":"95%","ok":false,"why":"This is 1 - alpha, not power."},{"t":"10%","ok":false,"why":"This is beta, the type II error rate."},{"t":"5%","ok":false,"why":"This is alpha, the type I error rate."},{"t":"85%","ok":false,"why":"Wrongly subtracts both alpha and beta from 1."}],"flip":"Power = 1 - beta = probability of detecting a true effect; increased by larger sample size or effect size.","check":false}
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A new faecal biomarker for colorectal cancer is evaluated in 400 symptomatic patients, all of whom undergo colonoscopy. 100 have cancer. The test is positive in 90 of the patients with cancer and in 30 of the patients without cancer. What is the positive predictive value of the test in this population?",
+  "opts": [
+   {
+    "t": "75%",
+    "ok": true,
+    "why": "PPV = TP/(TP+FP) = 90/(90+30) = 75%."
+   },
+   {
+    "t": "90%",
+    "ok": false,
+    "why": "This is the sensitivity (90/100) and also the specificity (270/300)."
+   },
+   {
+    "t": "96%",
+    "ok": false,
+    "why": "This is the NPV = 270/(270+10) = 96.4%."
+   },
+   {
+    "t": "25%",
+    "ok": false,
+    "why": "This is the proportion of positive results that are false positives (30/120)."
+   },
+   {
+    "t": "30%",
+    "ok": false,
+    "why": "Total test positives (120) as a proportion of all tested; not a predictive value."
+   }
+  ],
+  "flip": "PPV = TP/(TP+FP); read across the test-positive row, and it falls as prevalence falls.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A point-of-care troponin assay has a sensitivity of 80% and a specificity of 95% for myocardial infarction. What is the positive likelihood ratio of the test?",
+  "opts": [
+   {
+    "t": "16",
+    "ok": true,
+    "why": "LR+ = sensitivity/(1 - specificity) = 0.80/0.05 = 16."
+   },
+   {
+    "t": "0.21",
+    "ok": false,
+    "why": "This is the LR- = (1 - sensitivity)/specificity = 0.20/0.95."
+   },
+   {
+    "t": "4",
+    "ok": false,
+    "why": "Incorrectly divides 0.80 by 0.20 (sensitivity / false negative rate)."
+   },
+   {
+    "t": "1.19",
+    "ok": false,
+    "why": "Incorrectly divides specificity by sensitivity."
+   },
+   {
+    "t": "19",
+    "ok": false,
+    "why": "Incorrectly divides specificity by (1 - specificity)."
+   }
+  ],
+  "flip": "LR+ = sens/(1 - spec); LR- = (1 - sens)/spec; LR+ >10 strongly rules in.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "In a randomised controlled trial of a new SGLT2 inhibitor in heart failure, hospitalisation over 2 years occurred in 12% of the placebo group and 8% of the treatment group. How many patients need to be treated for 2 years to prevent one hospitalisation?",
+  "opts": [
+   {
+    "t": "25",
+    "ok": true,
+    "why": "ARR = 12% - 8% = 4%; NNT = 1/0.04 = 25."
+   },
+   {
+    "t": "33",
+    "ok": false,
+    "why": "Relative risk reduction is 33%; this is not the NNT."
+   },
+   {
+    "t": "12",
+    "ok": false,
+    "why": "Uses 1/0.08 (treatment event rate) rather than 1/ARR."
+   },
+   {
+    "t": "8",
+    "ok": false,
+    "why": "Uses 1/0.12 (control event rate) rather than 1/ARR."
+   },
+   {
+    "t": "4",
+    "ok": false,
+    "why": "This is the absolute risk reduction (4%), not the NNT."
+   }
+  ],
+  "flip": "NNT = 1/ARR (as a decimal), always rounded up and quoted with a time frame.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Case-Control Studies",
+  "stem": "A case-control study investigates occupational solvent exposure and bladder cancer. Of 100 cases, 60 report exposure; of 100 controls, 30 report exposure. What is the odds ratio for bladder cancer associated with solvent exposure?",
+  "opts": [
+   {
+    "t": "3.5",
+    "ok": true,
+    "why": "OR = (60 x 70)/(40 x 30) = 4200/1200 = 3.5."
+   },
+   {
+    "t": "2.0",
+    "ok": false,
+    "why": "Ratio of exposure proportions (60%/30%); not the odds ratio."
+   },
+   {
+    "t": "0.29",
+    "ok": false,
+    "why": "Inverted odds ratio (1/3.5)."
+   },
+   {
+    "t": "1.5",
+    "ok": false,
+    "why": "Ratio of odds of exposure in cases (1.5) only, ignoring controls."
+   },
+   {
+    "t": "30",
+    "ok": false,
+    "why": "Difference in exposure percentages, not a ratio measure."
+   }
+  ],
+  "flip": "Case-control studies give odds ratios = ad/bc; relative risk cannot be calculated directly.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Categorical Data",
+  "stem": "The two distribution curves shown are taken from a teaching handout. The right-hand curve has a long tail extending to the right. Which statement about the right-hand distribution is correct?",
+  "img": "./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image5.webp",
+  "opts": [
+   {
+    "t": "Mean > median > mode",
+    "ok": true,
+    "why": "Positive (right) skew pulls the mean towards the long right tail."
+   },
+   {
+    "t": "Mode > median > mean",
+    "ok": false,
+    "why": "This order describes negative (left) skew, the left-hand curve."
+   },
+   {
+    "t": "Mean = median = mode",
+    "ok": false,
+    "why": "Only true for a symmetrical (e.g. normal) distribution."
+   },
+   {
+    "t": "It is best summarised by mean and standard deviation",
+    "ok": false,
+    "why": "Skewed data are better summarised by median and interquartile range."
+   },
+   {
+    "t": "It should be compared between two groups using an unpaired t-test",
+    "ok": false,
+    "why": "Skewed data need a non-parametric test (Mann-Whitney U) or transformation."
+   }
+  ],
+  "flip": "Positive skew: mean > median > mode (alphabetical order); negative skew reverses it.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A D-dimer assay is evaluated in 500 outpatients with suspected pulmonary embolism, 50 of whom have PE on CT pulmonary angiography. The test is positive in 48 patients with PE and in 225 patients without PE. What is the negative predictive value of the test?",
+  "opts": [
+   {
+    "t": "99%",
+    "ok": true,
+    "why": "NPV = TN/(TN+FN) = 225/(225+2) = 99.1%."
+   },
+   {
+    "t": "96%",
+    "ok": false,
+    "why": "This is the sensitivity (48/50)."
+   },
+   {
+    "t": "50%",
+    "ok": false,
+    "why": "This is the specificity (225/450)."
+   },
+   {
+    "t": "18%",
+    "ok": false,
+    "why": "This is the PPV (48/273 = 17.6%)."
+   },
+   {
+    "t": "10%",
+    "ok": false,
+    "why": "This is the prevalence (50/500)."
+   }
+  ],
+  "flip": "A highly sensitive test with a high NPV is used to rule out (SnNout), e.g. D-dimer.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Regression",
+  "stem": "The scatter plot shown displays a continuous outcome (y-axis) against a continuous predictor (x-axis) in 100 subjects, with a straight line fitted through the points. Which method was most likely used to fit the line and estimate y from x?",
+  "img": "./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image11.webp",
+  "opts": [
+   {
+    "t": "Simple linear regression (least squares)",
+    "ok": true,
+    "why": "Fits y = a + bx minimising squared residuals; used to predict y from x."
+   },
+   {
+    "t": "Spearman rank correlation",
+    "ok": false,
+    "why": "Quantifies strength of monotonic association; does not produce a prediction line."
+   },
+   {
+    "t": "Logistic regression",
+    "ok": false,
+    "why": "Used for a binary outcome, not a continuous one."
+   },
+   {
+    "t": "Cox proportional hazards regression",
+    "ok": false,
+    "why": "Used for time-to-event data."
+   },
+   {
+    "t": "Chi-squared test",
+    "ok": false,
+    "why": "Compares categorical proportions; not for two continuous variables."
+   }
+  ],
+  "flip": "Correlation measures association (r); linear regression gives an equation (y = a + bx) to predict y.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Meta-analysis and Systematic Review",
+  "stem": "The diagram shown ranks study designs by quality of evidence. According to this hierarchy, which design lies immediately above the case-control study?",
+  "img": "./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image8.webp",
+  "opts": [
+   {
+    "t": "Cohort study",
+    "ok": true,
+    "why": "Cohort studies sit above case-control studies and below RCTs."
+   },
+   {
+    "t": "Cross-sectional study",
+    "ok": false,
+    "why": "Sits immediately below case-control studies."
+   },
+   {
+    "t": "Randomised controlled trial",
+    "ok": false,
+    "why": "Sits above cohort studies, just below meta-analysis of RCTs."
+   },
+   {
+    "t": "Case series",
+    "ok": false,
+    "why": "Sits below cross-sectional studies."
+   },
+   {
+    "t": "Meta-analysis of RCTs",
+    "ok": false,
+    "why": "At the apex of the pyramid."
+   }
+  ],
+  "flip": "Hierarchy: meta-analysis of RCTs > RCT > cohort > case-control > cross-sectional > case series > expert opinion/case report.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A cohort study follows 400 night-shift workers and 1600 day workers for 5 years. Type 2 diabetes develops in 40 night-shift workers and 64 day workers. What is the attributable risk (risk difference) of diabetes associated with night-shift work?",
+  "opts": [
+   {
+    "t": "6 per 100 over 5 years",
+    "ok": true,
+    "why": "Risk exposed 40/400 = 10%; unexposed 64/1600 = 4%; difference = 6%."
+   },
+   {
+    "t": "2.5",
+    "ok": false,
+    "why": "This is the relative risk (10%/4%)."
+   },
+   {
+    "t": "2.67",
+    "ok": false,
+    "why": "This is the odds ratio ((40 x 1536)/(360 x 64))."
+   },
+   {
+    "t": "60%",
+    "ok": false,
+    "why": "This is the attributable fraction among the exposed ((10-4)/10)."
+   },
+   {
+    "t": "17 per 100 over 5 years",
+    "ok": false,
+    "why": "Roughly the NNH (1/0.06), not the risk difference."
+   }
+  ],
+  "flip": "Attributable risk = risk in exposed - risk in unexposed; 1/AR = number needed to harm.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A patient has a pre-test probability of deep vein thrombosis of 20%. A compression ultrasound result has a positive likelihood ratio of 8. What is the approximate post-test probability of DVT after a positive result?",
+  "opts": [
+   {
+    "t": "67%",
+    "ok": true,
+    "why": "Pre-test odds 0.2/0.8 = 0.25; x 8 = 2; probability = 2/3 = 67%."
+   },
+   {
+    "t": "100%",
+    "ok": false,
+    "why": "Wrongly multiplies the probability (not odds) by LR: 20% x 8 = 160%."
+   },
+   {
+    "t": "28%",
+    "ok": false,
+    "why": "Wrongly adds LR to the pre-test percentage."
+   },
+   {
+    "t": "89%",
+    "ok": false,
+    "why": "Corresponds to post-test odds of 8 (ignores the pre-test odds)."
+   },
+   {
+    "t": "2.5%",
+    "ok": false,
+    "why": "Wrongly divides the pre-test probability by the LR."
+   }
+  ],
+  "flip": "Post-test odds = pre-test odds x LR; convert odds back to probability = odds/(1 + odds).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Correlation Coefficient",
+  "stem": "The scatter plots shown illustrate different values of the correlation coefficient. In the panel labelled +1 all points lie exactly on a shallow line. Which statement is correct?",
+  "img": "./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image3.webp",
+  "opts": [
+   {
+    "t": "The coefficient reflects how closely points fit a straight line, not the steepness of its slope",
+    "ok": true,
+    "why": "r = +1 whenever all points lie on a rising line, however shallow."
+   },
+   {
+    "t": "A coefficient of +1 proves that x causes y",
+    "ok": false,
+    "why": "Correlation never establishes causation."
+   },
+   {
+    "t": "A coefficient of 0 excludes any relationship between the variables",
+    "ok": false,
+    "why": "r = 0 excludes only a linear relationship; a curved relationship may exist."
+   },
+   {
+    "t": "A coefficient of -1 indicates a weaker association than +1",
+    "ok": false,
+    "why": "-1 is a perfect negative linear association, equally strong."
+   },
+   {
+    "t": "The coefficient is expressed in the units of the y variable",
+    "ok": false,
+    "why": "r is dimensionless, ranging from -1 to +1."
+   }
+  ],
+  "flip": "r measures strength/direction of linear association (-1 to +1), not slope and not causation.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "In a trial of a new antifibrotic agent, 1-year mortality was 30% with placebo and 24% with active treatment. What is the relative risk reduction?",
+  "opts": [
+   {
+    "t": "20%",
+    "ok": true,
+    "why": "RRR = (30 - 24)/30 = 0.20 = 20%."
+   },
+   {
+    "t": "6%",
+    "ok": false,
+    "why": "This is the absolute risk reduction."
+   },
+   {
+    "t": "80%",
+    "ok": false,
+    "why": "This is the relative risk (24/30 = 0.8)."
+   },
+   {
+    "t": "17%",
+    "ok": false,
+    "why": "This is the NNT (1/0.06 = 16.7, i.e. 17), not a percentage."
+   },
+   {
+    "t": "25%",
+    "ok": false,
+    "why": "Wrongly divides the ARR by the treatment event rate (6/24)."
+   }
+  ],
+  "flip": "RRR = ARR / control event rate = 1 - RR; it overstates benefit when baseline risk is low.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A screening test with sensitivity 90% and specificity 90% is applied to 10 000 asymptomatic adults in whom the prevalence of the disease is 1%. Approximately what proportion of positive results will be true positives?",
+  "opts": [
+   {
+    "t": "8%",
+    "ok": true,
+    "why": "TP = 90; FP = 10% of 9900 = 990; PPV = 90/1080 = 8.3%."
+   },
+   {
+    "t": "90%",
+    "ok": false,
+    "why": "Sensitivity, which does not change with prevalence; PPV does."
+   },
+   {
+    "t": "50%",
+    "ok": false,
+    "why": "PPV would only approach this at a prevalence of 10%."
+   },
+   {
+    "t": "99%",
+    "ok": false,
+    "why": "This is approximately the NPV (8910/8920 = 99.9%)."
+   },
+   {
+    "t": "1%",
+    "ok": false,
+    "why": "This is the prevalence, not the PPV."
+   }
+  ],
+  "flip": "At low prevalence even a good test has a low PPV, because false positives from the large healthy group dominate.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Confidence Interval",
+  "stem": "In a sample of 400 adults with type 2 diabetes, the mean HbA1c is 60 mmol/mol with a standard deviation of 10 mmol/mol. What is the approximate 95% confidence interval for the population mean HbA1c?",
+  "opts": [
+   {
+    "t": "59.0 to 61.0 mmol/mol",
+    "ok": true,
+    "why": "SE = 10/sqrt(400) = 0.5; 60 +/- 1.96 x 0.5 = 59.0 to 61.0."
+   },
+   {
+    "t": "40.4 to 79.6 mmol/mol",
+    "ok": false,
+    "why": "Uses SD not SE: this is the range containing ~95% of individuals."
+   },
+   {
+    "t": "59.5 to 60.5 mmol/mol",
+    "ok": false,
+    "why": "Mean +/- 1 SE: approximately a 68% confidence interval."
+   },
+   {
+    "t": "50 to 70 mmol/mol",
+    "ok": false,
+    "why": "Mean +/- 1 SD."
+   },
+   {
+    "t": "59.95 to 60.05 mmol/mol",
+    "ok": false,
+    "why": "Wrongly divides SD by n rather than sqrt(n)."
+   }
+  ],
+  "flip": "95% CI = mean +/- 1.96 x SE, where SE = SD/sqrt(n).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A clinical decision rule for subarachnoid haemorrhage has a sensitivity of 98% and a specificity of 60%. What is its negative likelihood ratio?",
+  "opts": [
+   {
+    "t": "0.03",
+    "ok": true,
+    "why": "LR- = (1 - 0.98)/0.60 = 0.02/0.60 = 0.033."
+   },
+   {
+    "t": "2.45",
+    "ok": false,
+    "why": "This is the LR+ = 0.98/0.40."
+   },
+   {
+    "t": "0.02",
+    "ok": false,
+    "why": "This is the false negative rate (1 - sensitivity), not the LR-."
+   },
+   {
+    "t": "0.41",
+    "ok": false,
+    "why": "Wrongly divides (1 - specificity) by sensitivity."
+   },
+   {
+    "t": "1.63",
+    "ok": false,
+    "why": "Wrongly divides sensitivity by specificity."
+   }
+  ],
+  "flip": "LR- = (1 - sens)/spec; LR- <0.1 makes a negative result strongly rule out disease.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "In a trial of a new oral anticoagulant, major bleeding occurred in 2% of the placebo group and 7% of the treatment group over 1 year. What is the number needed to harm?",
+  "opts": [
+   {
+    "t": "20",
+    "ok": true,
+    "why": "Absolute risk increase = 7% - 2% = 5%; NNH = 1/0.05 = 20."
+   },
+   {
+    "t": "3.5",
+    "ok": false,
+    "why": "This is the relative risk (7/2)."
+   },
+   {
+    "t": "14",
+    "ok": false,
+    "why": "Uses 1/0.07 (treatment event rate)."
+   },
+   {
+    "t": "50",
+    "ok": false,
+    "why": "Uses 1/0.02 (placebo event rate)."
+   },
+   {
+    "t": "5",
+    "ok": false,
+    "why": "This is the absolute risk increase expressed as a percentage."
+   }
+  ],
+  "flip": "NNH = 1/absolute risk increase; compare with NNT to weigh benefit against harm.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Epidemiology and Public Health",
+  "stem": "A chronic inflammatory disease has a stable incidence of 50 per 100 000 per year and a mean disease duration of 10 years. Assuming a steady state, what is the approximate prevalence?",
+  "opts": [
+   {
+    "t": "500 per 100 000",
+    "ok": true,
+    "why": "Prevalence = incidence x mean duration = 50 x 10."
+   },
+   {
+    "t": "5 per 100 000",
+    "ok": false,
+    "why": "Wrongly divides incidence by duration."
+   },
+   {
+    "t": "50 per 100 000",
+    "ok": false,
+    "why": "This is the annual incidence, not the prevalence."
+   },
+   {
+    "t": "60 per 100 000",
+    "ok": false,
+    "why": "Wrongly adds incidence and duration."
+   },
+   {
+    "t": "5000 per 100 000",
+    "ok": false,
+    "why": "Ten-fold overestimate from a calculation error."
+   }
+  ],
+  "flip": "Prevalence = incidence x duration; longer survival with disease raises prevalence without changing incidence.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Screening Tests and Screening Statistics",
+  "stem": "A urine dipstick for urinary tract infection is compared with culture in 1250 women. 250 have a positive culture, of whom 200 have a positive dipstick. Of the 1000 with negative culture, 920 have a negative dipstick. What are the sensitivity and specificity of the dipstick?",
+  "opts": [
+   {
+    "t": "Sensitivity 80%, specificity 92%",
+    "ok": true,
+    "why": "Sens = 200/250 = 80%; spec = 920/1000 = 92%."
+   },
+   {
+    "t": "Sensitivity 92%, specificity 80%",
+    "ok": false,
+    "why": "Values transposed."
+   },
+   {
+    "t": "Sensitivity 71%, specificity 95%",
+    "ok": false,
+    "why": "These are the PPV (200/280) and NPV (920/970)."
+   },
+   {
+    "t": "Sensitivity 80%, specificity 8%",
+    "ok": false,
+    "why": "8% is the false positive rate (1 - specificity)."
+   },
+   {
+    "t": "Sensitivity 20%, specificity 92%",
+    "ok": false,
+    "why": "20% is the false negative rate (1 - sensitivity)."
+   }
+  ],
+  "flip": "Sensitivity = TP/(all with disease); specificity = TN/(all without disease); both independent of prevalence.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Correlation Coefficient",
+  "stem": "The formula shown is used in a study relating two continuous, normally distributed variables measured in the same subjects. Which statistic does it calculate?",
+  "img": "./packs/notes/pashtaste1/img/statistics-epidemiology-and-evidence-based-medicine/image4.webp",
+  "opts": [
+   {
+    "t": "Pearson's product-moment correlation coefficient",
+    "ok": true,
+    "why": "Covariance of x and y divided by the product of their standard deviations."
+   },
+   {
+    "t": "Spearman's rank correlation coefficient",
+    "ok": false,
+    "why": "Uses ranks of the data, for non-normal or ordinal data."
+   },
+   {
+    "t": "The slope of the linear regression line",
+    "ok": false,
+    "why": "Slope b = sum of cross-products / sum of squares of x only (no square root)."
+   },
+   {
+    "t": "The coefficient of determination",
+    "ok": false,
+    "why": "This is r squared, the proportion of variance explained."
+   },
+   {
+    "t": "The chi-squared statistic",
+    "ok": false,
+    "why": "Sum of (O - E) squared / E for categorical data."
+   }
+  ],
+  "flip": "Pearson r: parametric, linear association of two normally distributed continuous variables; Spearman for ranks.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-statistics-epidemiology-and-evidence-based-medicine-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "statistics-epidemiology-and-evidence-based-medicine",
+  "topic": "Statistical Significance Tests",
+  "stem": "A trial is designed with a significance level of 0.05 and a type II error rate of 10%. What is the statistical power of the trial?",
+  "opts": [
+   {
+    "t": "90%",
+    "ok": true,
+    "why": "Power = 1 - beta = 1 - 0.10 = 90%."
+   },
+   {
+    "t": "95%",
+    "ok": false,
+    "why": "This is 1 - alpha, not power."
+   },
+   {
+    "t": "10%",
+    "ok": false,
+    "why": "This is beta, the type II error rate."
+   },
+   {
+    "t": "5%",
+    "ok": false,
+    "why": "This is alpha, the type I error rate."
+   },
+   {
+    "t": "85%",
+    "ok": false,
+    "why": "Wrongly subtracts both alpha and beta from 1."
+   }
+  ],
+  "flip": "Power = 1 - beta = probability of detecting a true effect; increased by larger sample size or effect size.",
+  "check": false
+ }
 ]

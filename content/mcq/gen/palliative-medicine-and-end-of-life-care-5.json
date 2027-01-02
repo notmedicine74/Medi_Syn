@@ -1,0 +1,587 @@
+[
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 62-year-old man with head and neck cancer takes methadone for complex pain under specialist care. Clarithromycin is started for a chest infection. Two days later he has a blackout. ECG shows a corrected QT interval of 540 ms (<450).\nWhich rhythm is the most likely cause of his blackout?",
+  "opts": [
+   {
+    "t": "Complete heart block",
+    "ok": false,
+    "why": "QT prolongation does not indicate AV conduction failure."
+   },
+   {
+    "t": "Torsades de pointes",
+    "ok": true,
+    "why": "Methadone prolongs QT and clarithromycin inhibits its metabolism, adding further QT prolongation."
+   },
+   {
+    "t": "Atrial flutter with block",
+    "ok": false,
+    "why": "This is not a consequence of QT prolongation."
+   },
+   {
+    "t": "Supraventricular tachycardia",
+    "ok": false,
+    "why": "This re-entrant rhythm is not provoked by a long QT."
+   },
+   {
+    "t": "Junctional bradycardia",
+    "ok": false,
+    "why": "This is not the typical arrhythmia with these drugs."
+   }
+  ],
+  "flip": "Methadone has a long, variable half-life and prolongs QT; check ECG and interactions.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 76-year-old woman with end-stage kidney disease (eGFR 9 mL/min/1.73 m²), not for dialysis, is dying and can no longer swallow. She needs a strong opioid by continuous subcutaneous infusion for pain.\nWhich opioid is most appropriate?",
+  "opts": [
+   {
+    "t": "Codeine phosphate",
+    "ok": false,
+    "why": "It depends on conversion to morphine and accumulates."
+   },
+   {
+    "t": "Morphine sulfate",
+    "ok": false,
+    "why": "Active glucuronide metabolites accumulate in renal failure."
+   },
+   {
+    "t": "Diamorphine",
+    "ok": false,
+    "why": "It is converted to morphine and its renally cleared metabolites."
+   },
+   {
+    "t": "Alfentanil",
+    "ok": true,
+    "why": "It is mainly hepatically cleared with no clinically important active metabolites."
+   },
+   {
+    "t": "Pethidine",
+    "ok": false,
+    "why": "Norpethidine accumulates and causes seizures."
+   }
+  ],
+  "flip": "Severe renal failure with a syringe driver: alfentanil.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Pain Relief - Palliative Care",
+  "stem": "A 69-year-old man with cancer on long-term modified-release morphine took extra doses. He is barely rousable, respiratory rate 6 breaths/min and SpO2 84% on air. He wishes to have active treatment.\nWhat is the most appropriate way to give naloxone?",
+  "opts": [
+   {
+    "t": "Oral tablets repeated every four hours",
+    "ok": false,
+    "why": "Oral naloxone has negligible systemic availability."
+   },
+   {
+    "t": "Small intravenous increments titrated to breathing",
+    "ok": true,
+    "why": "Careful titration reverses respiratory depression without precipitating severe pain and withdrawal."
+   },
+   {
+    "t": "Subcutaneous infusion as the only initial dose",
+    "ok": false,
+    "why": "Onset is too slow for immediate respiratory depression."
+   },
+   {
+    "t": "One large intravenous bolus to full alertness",
+    "ok": false,
+    "why": "This causes a pain crisis and acute withdrawal."
+   },
+   {
+    "t": "One intramuscular dose with no further monitoring",
+    "ok": false,
+    "why": "Naloxone is short acting and toxicity can recur."
+   }
+  ],
+  "flip": "In opioid-treated palliative patients titrate low-dose naloxone, monitor, and consider an infusion for modified-release opioids.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 56-year-old man with newly diagnosed amyotrophic lateral sclerosis is started on riluzole.\nWhich blood test requires regular monitoring during treatment?",
+  "opts": [
+   {
+    "t": "Serum corrected calcium",
+    "ok": false,
+    "why": "Riluzole does not affect calcium."
+   },
+   {
+    "t": "Serum magnesium",
+    "ok": false,
+    "why": "Magnesium disturbance is not a recognised effect."
+   },
+   {
+    "t": "Serum thyroid-stimulating hormone",
+    "ok": false,
+    "why": "Riluzole does not affect thyroid function."
+   },
+   {
+    "t": "Serum alanine aminotransferase",
+    "ok": true,
+    "why": "Riluzole can cause hepatotoxicity, so liver tests are checked regularly."
+   },
+   {
+    "t": "Serum creatine kinase",
+    "ok": false,
+    "why": "This does not monitor riluzole toxicity."
+   }
+  ],
+  "flip": "Riluzole reduces glutamate excitotoxicity; monitor liver tests and check a blood count if febrile.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 44-year-old man has 3 years of slowly progressive weakness of the right hand with little wasting. Finger extension is weak in a single nerve distribution. There are no upper motor neurone signs or sensory loss. Nerve conduction studies show motor conduction block away from entrapment sites.\nWhat is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Oral riluzole",
+    "ok": false,
+    "why": "This is for amyotrophic lateral sclerosis."
+   },
+   {
+    "t": "Intravenous immunoglobulin",
+    "ok": true,
+    "why": "Multifocal motor neuropathy is a treatable immune mimic of motor neurone disease."
+   },
+   {
+    "t": "Surgical cervical decompression",
+    "ok": false,
+    "why": "Conduction block is not explained by cord compression."
+   },
+   {
+    "t": "Intrathecal tofersen",
+    "ok": false,
+    "why": "This is for SOD1-related motor neurone disease."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "Steroids are ineffective and may worsen this neuropathy."
+   }
+  ],
+  "flip": "Asymmetric, pure motor weakness with conduction block (often anti-GM1): give IVIg.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "A 48-year-old man has gradual proximal limb weakness, tongue and perioral fasciculations, reduced reflexes and gynaecomastia. His maternal uncle had similar problems.\nWhat is the most likely genetic abnormality?",
+  "opts": [
+   {
+    "t": "Missense variant in the SOD1 gene",
+    "ok": false,
+    "why": "This causes familial ALS without gynaecomastia."
+   },
+   {
+    "t": "CTG repeat expansion in the DMPK gene",
+    "ok": false,
+    "why": "Myotonic dystrophy causes myotonia and distal weakness."
+   },
+   {
+    "t": "CAG repeat expansion in the androgen receptor gene",
+    "ok": true,
+    "why": "This X-linked spinal and bulbar muscular atrophy combines lower motor neurone signs with androgen insensitivity."
+   },
+   {
+    "t": "Deletion of exon 7 in the SMN1 gene",
+    "ok": false,
+    "why": "This autosomal recessive cause of spinal muscular atrophy does not fit the inheritance."
+   },
+   {
+    "t": "Hexanucleotide repeat expansion in the C9orf72 gene",
+    "ok": false,
+    "why": "This causes autosomal dominant motor neurone disease and frontotemporal dementia."
+   }
+  ],
+  "flip": "Kennedy disease: X-linked, lower motor neurone, gynaecomastia.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 60-year-old man with cirrhosis takes furosemide. He becomes confused. Potassium is 2.6 mmol/L (3.5-5.0) and bicarbonate 33 mmol/L (22-29). There is no infection or bleeding.\nHow has hypokalaemia contributed to his confusion?",
+  "opts": [
+   {
+    "t": "It increases binding of ammonia to albumin",
+    "ok": false,
+    "why": "Ammonia is not carried bound to albumin."
+   },
+   {
+    "t": "It increases ammonia production by the kidney",
+    "ok": true,
+    "why": "Hypokalaemia stimulates renal ammoniagenesis, and alkalosis favours diffusible NH3."
+   },
+   {
+    "t": "It reduces ammonia uptake by gut bacteria",
+    "ok": false,
+    "why": "This is not the relevant action of potassium."
+   },
+   {
+    "t": "It increases ammonia production by the spleen",
+    "ok": false,
+    "why": "The spleen is not a meaningful source of ammonia."
+   },
+   {
+    "t": "It reduces glutamate release from the neurones",
+    "ok": false,
+    "why": "This is not how hypokalaemia precipitates encephalopathy."
+   }
+  ],
+  "flip": "Diuretic hypokalaemic alkalosis precipitates encephalopathy: stop the diuretic and replace potassium.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Hepatic Encephalopathy",
+  "stem": "A 57-year-old woman with cirrhosis has recurrent variceal bleeding despite band ligation and a beta-blocker. A transjugular intrahepatic portosystemic shunt is inserted. One week later she is drowsy and has asterixis; haemoglobin is stable.\nWhat is the most likely mechanism?",
+  "opts": [
+   {
+    "t": "Portal hypertension increasing after the procedure",
+    "ok": false,
+    "why": "The shunt lowers portal pressure."
+   },
+   {
+    "t": "Acute obstruction of both main bile ducts",
+    "ok": false,
+    "why": "This would cause jaundice and pain rather than this."
+   },
+   {
+    "t": "Increased urea synthesis by hepatocytes",
+    "ok": false,
+    "why": "Greater urea synthesis would lower ammonia."
+   },
+   {
+    "t": "Reduced production of ammonia in the colon",
+    "ok": false,
+    "why": "This would improve encephalopathy."
+   },
+   {
+    "t": "Portal blood bypassing hepatic detoxification",
+    "ok": true,
+    "why": "The shunt delivers gut-derived ammonia directly to the systemic circulation."
+   }
+  ],
+  "flip": "Encephalopathy is a major complication of TIPS.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 38-year-old woman has lifelong straining, a sense of incomplete evacuation and uses digital pressure to pass stool. Laxatives have not helped. Colonic transit is normal. Anorectal manometry shows a rise in anal sphincter pressure during attempted defaecation.\nWhat is the most appropriate treatment?",
+  "opts": [
+   {
+    "t": "Subtotal colectomy",
+    "ok": false,
+    "why": "Surgery does not treat outlet dysfunction."
+   },
+   {
+    "t": "Long-term stimulant laxative",
+    "ok": false,
+    "why": "This does not correct the outlet incoordination."
+   },
+   {
+    "t": "Oral prucalopride",
+    "ok": false,
+    "why": "A prokinetic targets slow colonic transit."
+   },
+   {
+    "t": "High-dose bulk-forming laxative",
+    "ok": false,
+    "why": "More stool bulk can worsen symptoms of obstructed defaecation."
+   },
+   {
+    "t": "Anorectal biofeedback therapy",
+    "ok": true,
+    "why": "Dyssynergic defaecation responds to retraining of pelvic floor coordination."
+   }
+  ],
+  "flip": "Paradoxical sphincter contraction means dyssynergia: biofeedback.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Constipation",
+  "stem": "A 66-year-old man with advanced cancer has opioid-induced constipation that has not responded to optimised oral and rectal laxatives. A subcutaneous injection of methylnaltrexone is considered.\nWhy does this drug relieve constipation without reversing analgesia?",
+  "opts": [
+   {
+    "t": "It poorly crosses the blood-brain barrier",
+    "ok": true,
+    "why": "As a charged quaternary compound it blocks mainly peripheral mu receptors."
+   },
+   {
+    "t": "It stimulates enteric serotonin 5-HT4 receptors",
+    "ok": false,
+    "why": "This describes prucalopride."
+   },
+   {
+    "t": "It opens intestinal type 2 chloride channels",
+    "ok": false,
+    "why": "This describes lubiprostone."
+   },
+   {
+    "t": "It selectively blocks spinal kappa receptors",
+    "ok": false,
+    "why": "It acts mainly as a peripheral mu antagonist."
+   },
+   {
+    "t": "It is fully removed by first-pass metabolism",
+    "ok": false,
+    "why": "It is injected and acts systemically in the periphery."
+   }
+  ],
+  "flip": "Methylnaltrexone is a peripherally acting mu antagonist; avoid in bowel obstruction.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "A 71-year-old man is found lying on his back after a seizure, having vomited. Two days later he has fever and focal crackles posteriorly.\nWhich lung segment is most likely to be affected by aspiration in this position?",
+  "opts": [
+   {
+    "t": "Anterior segment of the right upper lobe",
+    "ok": false,
+    "why": "This is non-dependent when supine."
+   },
+   {
+    "t": "Superior segment of the right lower lobe",
+    "ok": true,
+    "why": "Supine aspiration gravitates to posterior segments, favouring the straighter right bronchus."
+   },
+   {
+    "t": "Medial segment of the right middle lobe",
+    "ok": false,
+    "why": "The middle lobe bronchus runs anteriorly."
+   },
+   {
+    "t": "Anterior segment of the left upper lobe",
+    "ok": false,
+    "why": "This is non-dependent and on the less favoured side."
+   },
+   {
+    "t": "Inferior segment of the left lingula",
+    "ok": false,
+    "why": "The lingula is anterior and left sided."
+   }
+  ],
+  "flip": "Supine aspiration: superior lower lobe or posterior upper lobe, more often right.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Aspiration Pneumonia",
+  "stem": "A 26-year-old woman vomits during induction of anaesthesia for emergency surgery. Within 2 hours she is hypoxaemic and wheezy with bilateral infiltrates on chest X-ray. Temperature is 37.4 °C.\nWhat is the primary process causing her lung injury?",
+  "opts": [
+   {
+    "t": "Allergic reaction to the induction agent",
+    "ok": false,
+    "why": "Anaphylaxis would typically cause hypotension and rash."
+   },
+   {
+    "t": "Embolism of fat from the bone marrow",
+    "ok": false,
+    "why": "This follows long bone fracture."
+   },
+   {
+    "t": "Hydrostatic oedema from heart failure",
+    "ok": false,
+    "why": "There is no evidence of cardiac disease."
+   },
+   {
+    "t": "Chemical burn from acidic gastric contents",
+    "ok": true,
+    "why": "Mendelson syndrome is an acute chemical pneumonitis appearing within hours."
+   },
+   {
+    "t": "Bacterial infection with oral anaerobes",
+    "ok": false,
+    "why": "Infection develops later and is not the initial injury."
+   }
+  ],
+  "flip": "Early after witnessed aspiration, injury is chemical; antibiotics are not automatically needed.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "A 68-year-old man with bipolar disorder, stable on lithium, starts bendroflumethiazide. Two weeks later he has coarse tremor and ataxia. Serum lithium is 1.9 mmol/L (0.4-1.0).\nWhat explains the rise in lithium concentration?",
+  "opts": [
+   {
+    "t": "Increased proximal tubular lithium reabsorption",
+    "ok": true,
+    "why": "Thiazide-induced volume depletion increases proximal reabsorption of sodium and lithium."
+   },
+   {
+    "t": "Reduced hepatic oxidation of lithium",
+    "ok": false,
+    "why": "Lithium is not metabolised."
+   },
+   {
+    "t": "Blocked tubular secretion of lithium",
+    "ok": false,
+    "why": "Lithium is not handled by active secretion."
+   },
+   {
+    "t": "Reduced lithium uptake into red cells",
+    "ok": false,
+    "why": "This does not account for the accumulation."
+   },
+   {
+    "t": "Reduced binding of lithium to albumin",
+    "ok": false,
+    "why": "Lithium is not protein bound."
+   }
+  ],
+  "flip": "Thiazides, NSAIDs and ACE inhibitors raise lithium levels.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Renal Elimination of Drugs",
+  "stem": "A 45-year-old woman takes trimethoprim for a urinary infection. Serum creatinine rises from 72 to 94 µmol/L (45-90) and returns to baseline after the course. Urea and urine output are unchanged.\nWhat is the most likely explanation?",
+  "opts": [
+   {
+    "t": "Acute interstitial nephritis",
+    "ok": false,
+    "why": "This usually has systemic or urinary features."
+   },
+   {
+    "t": "Inhibition of tubular creatinine secretion",
+    "ok": true,
+    "why": "Trimethoprim blocks organic cation transport, raising creatinine without lowering true filtration."
+   },
+   {
+    "t": "Reduced glomerular filtration pressure",
+    "ok": false,
+    "why": "There is no haemodynamic cause."
+   },
+   {
+    "t": "Acute tubular necrosis",
+    "ok": false,
+    "why": "This would not be expected with unchanged urea and prompt reversal."
+   },
+   {
+    "t": "Increased muscle creatinine release",
+    "ok": false,
+    "why": "Trimethoprim does not cause muscle breakdown."
+   }
+  ],
+  "flip": "Trimethoprim and cimetidine raise creatinine by blocking secretion.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-palliative-medicine-and-end-of-life-care-5-19",
+  "type": "MTF",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "palliative-medicine-and-end-of-life-care",
+  "topic": "Motor Neurone Disease",
+  "stem": "Regarding features and investigation of amyotrophic lateral sclerosis:",
+  "items": [
+   {
+    "t": "Thenar wasting with relative hypothenar sparing is a recognised pattern",
+    "ok": true,
+    "why": "This 'split hand' pattern is characteristic of ALS."
+   },
+   {
+    "t": "A cerebrospinal fluid protein above 2 g/L is typical",
+    "ok": false,
+    "why": "Cerebrospinal fluid is usually normal or near normal; a marked rise suggests another diagnosis such as an inflammatory neuropathy."
+   },
+   {
+    "t": "Electromyography shows active denervation with chronic reinnervation",
+    "ok": true,
+    "why": "This supports lower motor neurone involvement across regions."
+   },
+   {
+    "t": "A normal brain MRI excludes the diagnosis",
+    "ok": false,
+    "why": "MRI is mainly used to exclude mimics and is often normal."
+   },
+   {
+    "t": "Tongue wasting with fasciculation indicates an upper motor neurone lesion",
+    "ok": false,
+    "why": "These are lower motor neurone (bulbar) signs; a spastic tongue and brisk jaw jerk are upper motor neurone signs."
+   }
+  ],
+  "flip": "ALS: split hand, wasted fasciculating tongue (LMN), brisk jaw jerk (UMN), denervation on EMG; MRI and CSF mainly exclude mimics.",
+  "check": false
+ }
+]

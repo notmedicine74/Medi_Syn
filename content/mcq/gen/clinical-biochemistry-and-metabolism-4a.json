@@ -1,782 +1,782 @@
 [
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-01",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Renal Tubular Acidosis",
-    "stem": "A 32-year-old woman with Sjogren syndrome presents with weakness and recurrent renal colic. Results: Na+ 139 mmol/L, K+ 2.9 mmol/L, Cl- 116 mmol/L, HCO3- 13 mmol/L, urea 4.8 mmol/L, creatinine 72 umol/L. ABG: pH 7.28, pCO2 3.6 kPa. Early morning urine pH is 6.4. Abdominal X-ray shows nephrocalcinosis. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Distal (type 1) renal tubular acidosis",
-        "ok": true,
-        "why": "Normal anion gap (10) hypokalaemic acidosis with urine pH >5.5 and nephrocalcinosis; associated with Sjogren."
-      },
-      {
-        "t": "Proximal (type 2) renal tubular acidosis",
-        "ok": false,
-        "why": "Urine can be acidified (<5.5) once bicarbonate falls below threshold; stones uncommon."
-      },
-      {
-        "t": "Type 4 renal tubular acidosis",
-        "ok": false,
-        "why": "Causes hyperkalaemia (hypoaldosteronism), not hypokalaemia."
-      },
-      {
-        "t": "Diabetic ketoacidosis",
-        "ok": false,
-        "why": "Raised anion gap acidosis."
-      },
-      {
-        "t": "Primary hyperaldosteronism",
-        "ok": false,
-        "why": "Causes hypokalaemic metabolic alkalosis."
-      }
-    ],
-    "flip": "Normal-AG acidosis + low K+ + urine pH >5.5 + nephrocalcinosis = distal (type 1) RTA.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-02",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Chronic Kidney Disease",
-    "stem": "A 68-year-old man with CKD stage 4 taking ramipril and spironolactone is brought in feeling weak. K+ 7.4 mmol/L (non-haemolysed). ECG shows tall peaked T waves, flattened P waves and a QRS duration of 150 ms. Blood pressure is 128/74 mmHg. What is the most appropriate immediate treatment?",
-    "opts": [
-      {
-        "t": "30 mL 10% calcium gluconate IV",
-        "ok": true,
-        "why": "Stabilises the myocardium within minutes when ECG changes are present; does not lower K+."
-      },
-      {
-        "t": "10 units soluble insulin with glucose IV",
-        "ok": false,
-        "why": "Shifts K+ into cells but should follow cardiac membrane stabilisation."
-      },
-      {
-        "t": "Nebulised salbutamol 10 mg",
-        "ok": false,
-        "why": "Adjunct to shift K+; not first priority with ECG changes."
-      },
-      {
-        "t": "Oral sodium zirconium cyclosilicate",
-        "ok": false,
-        "why": "Removes K+ over hours; not for immediate cardioprotection."
-      },
-      {
-        "t": "IV sodium bicarbonate 8.4%",
-        "ok": false,
-        "why": "Not routine first-line; reserved for selected acidotic patients."
-      }
-    ],
-    "flip": "Hyperkalaemia with ECG changes: IV calcium first, then insulin-glucose, then remove K+.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-03",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
-    "stem": "A 71-year-old woman with squamous cell lung carcinoma presents with confusion, polyuria and constipation. Adjusted calcium is 3.62 mmol/L, PTH 0.6 pmol/L (1.6-6.9). Which ECG finding is most likely?",
-    "opts": [
-      {
-        "t": "Shortened QT interval",
-        "ok": true,
-        "why": "Hypercalcaemia shortens the ST segment and so the QT interval."
-      },
-      {
-        "t": "Prolonged QT interval",
-        "ok": false,
-        "why": "Characteristic of hypocalcaemia."
-      },
-      {
-        "t": "Tall peaked T waves",
-        "ok": false,
-        "why": "Typical of hyperkalaemia."
-      },
-      {
-        "t": "Prominent U waves",
-        "ok": false,
-        "why": "Typical of hypokalaemia."
-      },
-      {
-        "t": "Low-voltage QRS complexes",
-        "ok": false,
-        "why": "Seen with pericardial effusion or hypothyroidism, not hypercalcaemia."
-      }
-    ],
-    "flip": "High Ca2+ = short QT; low Ca2+ = long QT.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-04",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Sodium Balance",
-    "stem": "A 64-year-old smoker with a hilar mass is found to be confused. He is clinically euvolaemic. Na+ 119 mmol/L, K+ 4.1 mmol/L, serum osmolality 248 mOsm/kg, urine osmolality 520 mOsm/kg, urine Na+ 48 mmol/L. TSH and 9 am cortisol are normal. He takes no medications. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Syndrome of inappropriate ADH secretion",
-        "ok": true,
-        "why": "Euvolaemic hypotonic hyponatraemia with inappropriately concentrated urine and urine Na+ >30, likely ectopic ADH from small cell carcinoma."
-      },
-      {
-        "t": "Primary polydipsia",
-        "ok": false,
-        "why": "Urine would be maximally dilute (<100 mOsm/kg)."
-      },
-      {
-        "t": "Diuretic-induced hyponatraemia",
-        "ok": false,
-        "why": "No medications."
-      },
-      {
-        "t": "Hypovolaemic hyponatraemia from vomiting",
-        "ok": false,
-        "why": "Patient is euvolaemic and urine Na+ would be low."
-      },
-      {
-        "t": "Pseudohyponatraemia",
-        "ok": false,
-        "why": "Serum osmolality would be normal, not low."
-      }
-    ],
-    "flip": "SIADH: low serum osm, urine osm >100, urine Na+ >30, euvolaemic, normal thyroid/adrenal.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-05",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Refeeding Syndrome",
-    "stem": "A 23-year-old woman with anorexia nervosa (BMI 13 kg/m2) is started on nasogastric feeding. On day 3 she develops weakness, breathlessness and ankle oedema. Which biochemical abnormality is the hallmark of her likely condition?",
-    "opts": [
-      {
-        "t": "Hypophosphataemia",
-        "ok": true,
-        "why": "Insulin-driven intracellular phosphate shift is the hallmark of refeeding syndrome."
-      },
-      {
-        "t": "Hypernatraemia",
-        "ok": false,
-        "why": "Sodium and water retention occur, but hypernatraemia is not the hallmark."
-      },
-      {
-        "t": "Hyperkalaemia",
-        "ok": false,
-        "why": "Potassium falls as it shifts into cells."
-      },
-      {
-        "t": "Hypermagnesaemia",
-        "ok": false,
-        "why": "Magnesium falls, not rises."
-      },
-      {
-        "t": "Hypercalcaemia",
-        "ok": false,
-        "why": "Not a feature of refeeding."
-      }
-    ],
-    "flip": "Refeeding syndrome: low phosphate (plus low K+, low Mg2+, thiamine deficiency).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-06",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Hyperparathyroidism",
-    "stem": "A 45-year-old asymptomatic man has adjusted calcium 2.78 mmol/L, phosphate 0.74 mmol/L, PTH 7.4 pmol/L (1.6-6.9), 25-OH vitamin D 68 nmol/L, eGFR >90. His mother had similar results and a parathyroidectomy that did not cure her. Which test best distinguishes the likely diagnoses?",
-    "opts": [
-      {
-        "t": "Urinary calcium:creatinine clearance ratio",
-        "ok": true,
-        "why": "A ratio <0.01 suggests familial hypocalciuric hypercalcaemia rather than primary hyperparathyroidism."
-      },
-      {
-        "t": "Sestamibi parathyroid scan",
-        "ok": false,
-        "why": "Localisation only after the biochemical diagnosis of primary HPT is secure."
-      },
-      {
-        "t": "Serum ACE",
-        "ok": false,
-        "why": "For sarcoidosis, which suppresses PTH."
-      },
-      {
-        "t": "PTH-related peptide",
-        "ok": false,
-        "why": "For humoral hypercalcaemia of malignancy, where PTH is suppressed."
-      },
-      {
-        "t": "DEXA scan",
-        "ok": false,
-        "why": "Assesses end-organ effect, not cause."
-      }
-    ],
-    "flip": "Raised Ca2+ with non-suppressed PTH: check urine Ca:Cr clearance ratio to exclude FHH (<0.01).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-07",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
-    "stem": "Two days after total thyroidectomy, a 39-year-old woman reports perioral tingling and carpopedal spasm. Adjusted calcium is 1.78 mmol/L. Which ECG change is most likely?",
-    "opts": [
-      {
-        "t": "Prolonged QT interval",
-        "ok": true,
-        "why": "Hypocalcaemia lengthens the ST segment and QT interval."
-      },
-      {
-        "t": "Shortened QT interval",
-        "ok": false,
-        "why": "Seen in hypercalcaemia."
-      },
-      {
-        "t": "Delta waves",
-        "ok": false,
-        "why": "Wolff-Parkinson-White pattern."
-      },
-      {
-        "t": "J (Osborn) waves",
-        "ok": false,
-        "why": "Typical of hypothermia."
-      },
-      {
-        "t": "Sine-wave QRS pattern",
-        "ok": false,
-        "why": "Pre-terminal severe hyperkalaemia."
-      }
-    ],
-    "flip": "Post-thyroidectomy hypoparathyroidism: low Ca2+, Chvostek/Trousseau, long QT.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-08",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Fluid Balance and Fluid Replacement Therapy",
-    "stem": "A 58-year-old man with high-output ileostomy losses is weak. K+ 2.4 mmol/L, Mg2+ 0.48 mmol/L. ECG shows sinus rhythm with ST depression, T-wave flattening and prominent waves after the T wave in V2-V3. What do the waves after the T wave represent?",
-    "opts": [
-      {
-        "t": "U waves of hypokalaemia",
-        "ok": true,
-        "why": "Prominent U waves with ST depression and flat T waves are classic hypokalaemia."
-      },
-      {
-        "t": "Delta waves of pre-excitation",
-        "ok": false,
-        "why": "Delta waves slur the QRS upstroke."
-      },
-      {
-        "t": "J waves of hypothermia",
-        "ok": false,
-        "why": "J waves are at the QRS-ST junction."
-      },
-      {
-        "t": "Epsilon waves of ARVC",
-        "ok": false,
-        "why": "Small notches after the QRS in V1-V3."
-      },
-      {
-        "t": "Peaked T waves of hyperkalaemia",
-        "ok": false,
-        "why": "Potassium is low."
-      }
-    ],
-    "flip": "Low K+: ST depression, flat T, U waves, long QU; correct Mg2+ too.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-09",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Osteomalacia and Rickets",
-    "stem": "A 52-year-old housebound woman who wears full body covering has proximal muscle weakness and bone pain. Which biochemical pattern is most likely?",
-    "opts": [
-      {
-        "t": "Calcium low, phosphate low, ALP raised, PTH raised",
-        "ok": true,
-        "why": "Vitamin D deficiency osteomalacia with secondary hyperparathyroidism."
-      },
-      {
-        "t": "Calcium normal, phosphate normal, ALP normal, PTH normal",
-        "ok": false,
-        "why": "Pattern of osteoporosis."
-      },
-      {
-        "t": "Calcium normal, phosphate normal, ALP markedly raised, PTH normal",
-        "ok": false,
-        "why": "Pattern of Paget disease."
-      },
-      {
-        "t": "Calcium high, phosphate low, ALP normal or raised, PTH raised",
-        "ok": false,
-        "why": "Primary hyperparathyroidism."
-      },
-      {
-        "t": "Calcium low, phosphate high, ALP raised, PTH raised",
-        "ok": false,
-        "why": "CKD-mineral bone disease (phosphate retention)."
-      }
-    ],
-    "flip": "Osteomalacia: low/normal Ca2+, low PO4, high ALP, high PTH, low 25-OH vitamin D.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-10",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Multiple Myeloma",
-    "stem": "A 70-year-old man has back pain and fatigue. Hb 92 g/L, adjusted calcium 2.95 mmol/L, ALP 88 IU/L (30-130), total protein 98 g/L, albumin 31 g/L, creatinine 186 umol/L, ESR 104 mm/h. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Multiple myeloma",
-        "ok": true,
-        "why": "Hypercalcaemia, anaemia, renal impairment with raised globulin gap and normal ALP (osteoclastic lesions without osteoblastic response)."
-      },
-      {
-        "t": "Primary hyperparathyroidism",
-        "ok": false,
-        "why": "Would not explain anaemia, high globulins or high ESR."
-      },
-      {
-        "t": "Prostate cancer with bone metastases",
-        "ok": false,
-        "why": "Sclerotic metastases usually raise ALP."
-      },
-      {
-        "t": "Paget disease of bone",
-        "ok": false,
-        "why": "Markedly raised ALP with normal calcium."
-      },
-      {
-        "t": "Sarcoidosis",
-        "ok": false,
-        "why": "Possible hypercalcaemia but marked anaemia and globulin gap with back pain point to myeloma."
-      }
-    ],
-    "flip": "Hypercalcaemia + high globulin + normal ALP + anaemia + AKI = think myeloma.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-11",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Congenital Adrenal Hyperplasia",
-    "stem": "A 10-day-old baby girl with clitoromegaly and fused labia presents with vomiting and poor feeding. Na+ 122 mmol/L, K+ 7.1 mmol/L, glucose 2.4 mmol/L. Which result is most likely to confirm the diagnosis?",
-    "opts": [
-      {
-        "t": "Raised serum 17-hydroxyprogesterone",
-        "ok": true,
-        "why": "21-hydroxylase deficiency causes accumulation of 17-OH progesterone; salt-wasting crisis at 1-3 weeks."
-      },
-      {
-        "t": "Raised 11-deoxycorticosterone",
-        "ok": false,
-        "why": "Seen in 11-beta-hydroxylase deficiency, which causes hypertension and hypokalaemia."
-      },
-      {
-        "t": "Low plasma renin activity",
-        "ok": false,
-        "why": "Renin is high in salt-wasting CAH."
-      },
-      {
-        "t": "Raised serum cortisol",
-        "ok": false,
-        "why": "Cortisol is low."
-      },
-      {
-        "t": "Low ACTH",
-        "ok": false,
-        "why": "ACTH is raised due to lost negative feedback."
-      }
-    ],
-    "flip": "Virilised female + salt wasting (low Na+, high K+) = 21-hydroxylase deficiency; high 17-OHP.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-12",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Renal Tubular Acidosis",
-    "stem": "A 41-year-old woman has had profuse watery diarrhoea for 6 days. Na+ 138 mmol/L, K+ 3.1 mmol/L, Cl- 115 mmol/L, HCO3- 13 mmol/L, glucose 5.6 mmol/L, lactate 1.1 mmol/L. Urine Na+ 20, K+ 15, Cl- 60 mmol/L. Which interpretation is correct?",
-    "opts": [
-      {
-        "t": "Normal anion gap acidosis with negative urinary anion gap, indicating GI bicarbonate loss",
-        "ok": true,
-        "why": "Serum AG = 138-(115+13) = 10; urine AG = 20+15-60 = -25, showing intact renal NH4+ excretion."
-      },
-      {
-        "t": "Raised anion gap acidosis due to lactic acidosis",
-        "ok": false,
-        "why": "Anion gap 10 and lactate normal."
-      },
-      {
-        "t": "Normal anion gap acidosis with positive urinary anion gap, indicating distal RTA",
-        "ok": false,
-        "why": "Urinary anion gap is negative here."
-      },
-      {
-        "t": "Metabolic alkalosis due to potassium loss",
-        "ok": false,
-        "why": "Bicarbonate is low."
-      },
-      {
-        "t": "Mixed raised anion gap acidosis and metabolic alkalosis",
-        "ok": false,
-        "why": "Anion gap is normal."
-      }
-    ],
-    "flip": "Normal-AG acidosis: negative urine AG = gut loss; positive urine AG = renal (RTA).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-13",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Acute Intermittent Porphyria",
-    "stem": "A 26-year-old woman started on the combined oral contraceptive presents with severe abdominal pain, anxiety, tachycardia and proximal limb weakness. Abdominal examination and CT are unremarkable. Na+ 124 mmol/L. Her urine darkens on standing. Which test is most appropriate to confirm the diagnosis during the attack?",
-    "opts": [
-      {
-        "t": "Urinary porphobilinogen",
-        "ok": true,
-        "why": "Markedly raised urinary PBG during an attack of acute intermittent porphyria."
-      },
-      {
-        "t": "Plasma porphyrin fluorescence scan",
-        "ok": false,
-        "why": "Useful in cutaneous porphyrias; usually normal in AIP."
-      },
-      {
-        "t": "Faecal protoporphyrin",
-        "ok": false,
-        "why": "Raised in variegate porphyria and EPP, not AIP."
-      },
-      {
-        "t": "Erythrocyte uroporphyrinogen decarboxylase",
-        "ok": false,
-        "why": "Relates to porphyria cutanea tarda."
-      },
-      {
-        "t": "Serum ferritin",
-        "ok": false,
-        "why": "Relevant to PCT associations, not AIP."
-      }
-    ],
-    "flip": "AIP: abdo pain + neuropsychiatric + low Na+, no skin signs; raised urinary PBG.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-14",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Hyperparathyroidism",
-    "stem": "A 55-year-old man received a renal transplant 18 months ago after 9 years on haemodialysis. He now has adjusted calcium 2.86 mmol/L, phosphate 0.70 mmol/L, PTH 68 pmol/L (1.6-6.9), creatinine 112 umol/L. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Tertiary hyperparathyroidism",
-        "ok": true,
-        "why": "Autonomous PTH secretion after long-standing secondary HPT, with hypercalcaemia."
-      },
-      {
-        "t": "Secondary hyperparathyroidism",
-        "ok": false,
-        "why": "Calcium would be low or normal."
-      },
-      {
-        "t": "Familial hypocalciuric hypercalcaemia",
-        "ok": false,
-        "why": "PTH only mildly raised; no CKD history link."
-      },
-      {
-        "t": "Milk-alkali syndrome",
-        "ok": false,
-        "why": "PTH would be suppressed."
-      },
-      {
-        "t": "Humoral hypercalcaemia of malignancy",
-        "ok": false,
-        "why": "PTH would be suppressed."
-      }
-    ],
-    "flip": "Tertiary HPT: high Ca2+, very high PTH after chronic secondary HPT (CKD/transplant).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-15",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Sodium Balance",
-    "stem": "A 49-year-old man on long-term lithium has polyuria of 5 L/day. Na+ 149 mmol/L, serum osmolality 304 mOsm/kg, urine osmolality 160 mOsm/kg. After water deprivation and desmopressin, urine osmolality is 190 mOsm/kg. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Nephrogenic diabetes insipidus",
-        "ok": true,
-        "why": "Dilute urine with no response to desmopressin; lithium is a classic cause."
-      },
-      {
-        "t": "Cranial diabetes insipidus",
-        "ok": false,
-        "why": "Urine would concentrate after desmopressin."
-      },
-      {
-        "t": "Primary polydipsia",
-        "ok": false,
-        "why": "Sodium would be low-normal and urine would concentrate with deprivation."
-      },
-      {
-        "t": "Hyperglycaemic hyperosmolar state",
-        "ok": false,
-        "why": "Would cause osmotic diuresis with raised glucose."
-      },
-      {
-        "t": "SIADH",
-        "ok": false,
-        "why": "Causes hyponatraemia with concentrated urine."
-      }
-    ],
-    "flip": "Fails to concentrate even after desmopressin = nephrogenic DI (lithium, hypercalcaemia, hypokalaemia).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-16",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Paget’s Disease",
-    "stem": "A 74-year-old man has aching in his right tibia, which is bowed and warm. Adjusted calcium 2.38 mmol/L, phosphate 1.05 mmol/L, ALP 640 IU/L (30-130), GGT 28 IU/L, PTH normal. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Paget disease of bone",
-        "ok": true,
-        "why": "Isolated markedly raised bone ALP with normal calcium and phosphate."
-      },
-      {
-        "t": "Osteomalacia",
-        "ok": false,
-        "why": "Calcium and phosphate would be low with raised PTH."
-      },
-      {
-        "t": "Osteoporosis",
-        "ok": false,
-        "why": "Bone biochemistry is normal."
-      },
-      {
-        "t": "Primary hyperparathyroidism",
-        "ok": false,
-        "why": "Calcium would be high."
-      },
-      {
-        "t": "Cholestatic liver disease",
-        "ok": false,
-        "why": "GGT is normal, so ALP is bone-derived."
-      }
-    ],
-    "flip": "Paget: isolated high ALP, normal Ca2+/PO4 (unless immobilised).",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-17",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Cushing Syndrome",
-    "stem": "A 61-year-old smoker has 6 weeks of weight loss, proximal weakness, oedema and new hypertension. Na+ 146 mmol/L, K+ 2.3 mmol/L, HCO3- 36 mmol/L, glucose 13.2 mmol/L. ABG pH 7.53. Which diagnosis best explains these results?",
-    "opts": [
-      {
-        "t": "Ectopic ACTH secretion from small cell lung carcinoma",
-        "ok": true,
-        "why": "Very high cortisol overwhelms 11-beta-HSD2, causing mineralocorticoid effect: hypokalaemic alkalosis, rapid onset with weight loss."
-      },
-      {
-        "t": "Pituitary Cushing disease",
-        "ok": false,
-        "why": "Usually slower onset with weight gain and less severe hypokalaemia."
-      },
-      {
-        "t": "Conn syndrome",
-        "ok": false,
-        "why": "Does not explain hyperglycaemia, weight loss or myopathy."
-      },
-      {
-        "t": "Distal renal tubular acidosis",
-        "ok": false,
-        "why": "Causes metabolic acidosis."
-      },
-      {
-        "t": "Addison disease",
-        "ok": false,
-        "why": "Causes low Na+ and high K+."
-      }
-    ],
-    "flip": "Rapid weight loss + severe hypokalaemic alkalosis + hyperglycaemia = ectopic ACTH.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-18",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Hypertriglyceridaemia",
-    "stem": "A 44-year-old man with poorly controlled diabetes and alcohol excess has epigastric pain. Lipaemic serum is noted. Na+ 127 mmol/L (indirect ISE), measured serum osmolality 291 mOsm/kg, glucose 7.0 mmol/L, urea 5.0 mmol/L, triglycerides 42 mmol/L. What is the most likely explanation for the sodium result?",
-    "opts": [
-      {
-        "t": "Pseudohyponatraemia",
-        "ok": true,
-        "why": "Lipid displaces plasma water, giving falsely low Na+ by indirect ISE with normal measured osmolality."
-      },
-      {
-        "t": "SIADH from pancreatitis",
-        "ok": false,
-        "why": "Osmolality would be low."
-      },
-      {
-        "t": "Hyperglycaemic (translocational) hyponatraemia",
-        "ok": false,
-        "why": "Glucose is only 7.0 mmol/L."
-      },
-      {
-        "t": "Alcohol-related beer potomania",
-        "ok": false,
-        "why": "True hypotonic hyponatraemia with low osmolality."
-      },
-      {
-        "t": "Mannitol-induced hyponatraemia",
-        "ok": false,
-        "why": "No mannitol given."
-      }
-    ],
-    "flip": "Low Na+ with normal osmolality + lipaemia/paraprotein = pseudohyponatraemia; use direct ISE.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-19",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Jaundice",
-    "stem": "A 20-year-old man notices yellow eyes during a viral illness after fasting. Bilirubin 58 umol/L (conjugated 6 umol/L), ALT 22 IU/L, ALP 80 IU/L, Hb 151 g/L, reticulocytes 1.0%, LDH normal, haptoglobin normal. What is the most likely diagnosis?",
-    "opts": [
-      {
-        "t": "Gilbert syndrome",
-        "ok": true,
-        "why": "Isolated unconjugated hyperbilirubinaemia with fasting/illness, normal LFTs and no haemolysis (reduced UGT1A1)."
-      },
-      {
-        "t": "Hereditary spherocytosis",
-        "ok": false,
-        "why": "Haemolysis markers would be abnormal."
-      },
-      {
-        "t": "Dubin-Johnson syndrome",
-        "ok": false,
-        "why": "Conjugated hyperbilirubinaemia."
-      },
-      {
-        "t": "Crigler-Najjar type 1",
-        "ok": false,
-        "why": "Severe neonatal jaundice with kernicterus."
-      },
-      {
-        "t": "Acute viral hepatitis",
-        "ok": false,
-        "why": "ALT would be markedly raised."
-      }
-    ],
-    "flip": "Unconjugated bilirubin up, normal LFTs, no haemolysis, worse with fasting = Gilbert.",
-    "check": false
-  },
-  {
-    "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-20",
-    "type": "SBA",
-    "exam": [
-      "MRCP1"
-    ],
-    "subject": "clinical-biochemistry-and-metabolism",
-    "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
-    "stem": "A 66-year-old woman with metastatic breast cancer is drowsy and dehydrated. Adjusted calcium 3.71 mmol/L, creatinine 142 umol/L, urea 14.8 mmol/L. ECG shows a short QT interval. What is the most appropriate first step in management?",
-    "opts": [
-      {
-        "t": "IV 0.9% sodium chloride rehydration",
-        "ok": true,
-        "why": "Volume repletion restores calciuresis and is the first step; bisphosphonate follows."
-      },
-      {
-        "t": "IV zoledronic acid alone",
-        "ok": false,
-        "why": "Given after rehydration; takes 2-4 days to act."
-      },
-      {
-        "t": "IV furosemide",
-        "ok": false,
-        "why": "Only after full rehydration if fluid overloaded; worsens dehydration."
-      },
-      {
-        "t": "Oral prednisolone",
-        "ok": false,
-        "why": "For vitamin D-mediated causes (sarcoid, lymphoma), not first step here."
-      },
-      {
-        "t": "Subcutaneous calcitonin alone",
-        "ok": false,
-        "why": "Short-lived effect with tachyphylaxis; adjunct only."
-      }
-    ],
-    "flip": "Severe hypercalcaemia: IV saline first, then IV bisphosphonate.",
-    "check": false
-  }
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-01",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Renal Tubular Acidosis",
+  "stem": "A 32-year-old woman with Sjogren syndrome presents with weakness and recurrent renal colic. Results: Na+ 139 mmol/L, K+ 2.9 mmol/L, Cl- 116 mmol/L, HCO3- 13 mmol/L, urea 4.8 mmol/L, creatinine 72 umol/L. ABG: pH 7.28, pCO2 3.6 kPa. Early morning urine pH is 6.4. Abdominal X-ray shows nephrocalcinosis. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Distal (type 1) renal tubular acidosis",
+    "ok": true,
+    "why": "Normal anion gap (10) hypokalaemic acidosis with urine pH >5.5 and nephrocalcinosis; associated with Sjogren."
+   },
+   {
+    "t": "Proximal (type 2) renal tubular acidosis",
+    "ok": false,
+    "why": "Urine can be acidified (<5.5) once bicarbonate falls below threshold; stones uncommon."
+   },
+   {
+    "t": "Type 4 renal tubular acidosis",
+    "ok": false,
+    "why": "Causes hyperkalaemia (hypoaldosteronism), not hypokalaemia."
+   },
+   {
+    "t": "Diabetic ketoacidosis",
+    "ok": false,
+    "why": "Raised anion gap acidosis."
+   },
+   {
+    "t": "Primary hyperaldosteronism",
+    "ok": false,
+    "why": "Causes hypokalaemic metabolic alkalosis."
+   }
+  ],
+  "flip": "Normal-AG acidosis + low K+ + urine pH >5.5 + nephrocalcinosis = distal (type 1) RTA.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-02",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Chronic Kidney Disease",
+  "stem": "A 68-year-old man with CKD stage 4 taking ramipril and spironolactone is brought in feeling weak. K+ 7.4 mmol/L (non-haemolysed). ECG shows tall peaked T waves, flattened P waves and a QRS duration of 150 ms. Blood pressure is 128/74 mmHg. What is the most appropriate immediate treatment?",
+  "opts": [
+   {
+    "t": "30 mL 10% calcium gluconate IV",
+    "ok": true,
+    "why": "Stabilises the myocardium within minutes when ECG changes are present; does not lower K+."
+   },
+   {
+    "t": "10 units soluble insulin with glucose IV",
+    "ok": false,
+    "why": "Shifts K+ into cells but should follow cardiac membrane stabilisation."
+   },
+   {
+    "t": "Nebulised salbutamol 10 mg",
+    "ok": false,
+    "why": "Adjunct to shift K+; not first priority with ECG changes."
+   },
+   {
+    "t": "Oral sodium zirconium cyclosilicate",
+    "ok": false,
+    "why": "Removes K+ over hours; not for immediate cardioprotection."
+   },
+   {
+    "t": "IV sodium bicarbonate 8.4%",
+    "ok": false,
+    "why": "Not routine first-line; reserved for selected acidotic patients."
+   }
+  ],
+  "flip": "Hyperkalaemia with ECG changes: IV calcium first, then insulin-glucose, then remove K+.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-03",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+  "stem": "A 71-year-old woman with squamous cell lung carcinoma presents with confusion, polyuria and constipation. Adjusted calcium is 3.62 mmol/L, PTH 0.6 pmol/L (1.6-6.9). Which ECG finding is most likely?",
+  "opts": [
+   {
+    "t": "Shortened QT interval",
+    "ok": true,
+    "why": "Hypercalcaemia shortens the ST segment and so the QT interval."
+   },
+   {
+    "t": "Prolonged QT interval",
+    "ok": false,
+    "why": "Characteristic of hypocalcaemia."
+   },
+   {
+    "t": "Tall peaked T waves",
+    "ok": false,
+    "why": "Typical of hyperkalaemia."
+   },
+   {
+    "t": "Prominent U waves",
+    "ok": false,
+    "why": "Typical of hypokalaemia."
+   },
+   {
+    "t": "Low-voltage QRS complexes",
+    "ok": false,
+    "why": "Seen with pericardial effusion or hypothyroidism, not hypercalcaemia."
+   }
+  ],
+  "flip": "High Ca2+ = short QT; low Ca2+ = long QT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-04",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "A 64-year-old smoker with a hilar mass is found to be confused. He is clinically euvolaemic. Na+ 119 mmol/L, K+ 4.1 mmol/L, serum osmolality 248 mOsm/kg, urine osmolality 520 mOsm/kg, urine Na+ 48 mmol/L. TSH and 9 am cortisol are normal. He takes no medications. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Syndrome of inappropriate ADH secretion",
+    "ok": true,
+    "why": "Euvolaemic hypotonic hyponatraemia with inappropriately concentrated urine and urine Na+ >30, likely ectopic ADH from small cell carcinoma."
+   },
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Urine would be maximally dilute (<100 mOsm/kg)."
+   },
+   {
+    "t": "Diuretic-induced hyponatraemia",
+    "ok": false,
+    "why": "No medications."
+   },
+   {
+    "t": "Hypovolaemic hyponatraemia from vomiting",
+    "ok": false,
+    "why": "Patient is euvolaemic and urine Na+ would be low."
+   },
+   {
+    "t": "Pseudohyponatraemia",
+    "ok": false,
+    "why": "Serum osmolality would be normal, not low."
+   }
+  ],
+  "flip": "SIADH: low serum osm, urine osm >100, urine Na+ >30, euvolaemic, normal thyroid/adrenal.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-05",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Refeeding Syndrome",
+  "stem": "A 23-year-old woman with anorexia nervosa (BMI 13 kg/m2) is started on nasogastric feeding. On day 3 she develops weakness, breathlessness and ankle oedema. Which biochemical abnormality is the hallmark of her likely condition?",
+  "opts": [
+   {
+    "t": "Hypophosphataemia",
+    "ok": true,
+    "why": "Insulin-driven intracellular phosphate shift is the hallmark of refeeding syndrome."
+   },
+   {
+    "t": "Hypernatraemia",
+    "ok": false,
+    "why": "Sodium and water retention occur, but hypernatraemia is not the hallmark."
+   },
+   {
+    "t": "Hyperkalaemia",
+    "ok": false,
+    "why": "Potassium falls as it shifts into cells."
+   },
+   {
+    "t": "Hypermagnesaemia",
+    "ok": false,
+    "why": "Magnesium falls, not rises."
+   },
+   {
+    "t": "Hypercalcaemia",
+    "ok": false,
+    "why": "Not a feature of refeeding."
+   }
+  ],
+  "flip": "Refeeding syndrome: low phosphate (plus low K+, low Mg2+, thiamine deficiency).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-06",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hyperparathyroidism",
+  "stem": "A 45-year-old asymptomatic man has adjusted calcium 2.78 mmol/L, phosphate 0.74 mmol/L, PTH 7.4 pmol/L (1.6-6.9), 25-OH vitamin D 68 nmol/L, eGFR >90. His mother had similar results and a parathyroidectomy that did not cure her. Which test best distinguishes the likely diagnoses?",
+  "opts": [
+   {
+    "t": "Urinary calcium:creatinine clearance ratio",
+    "ok": true,
+    "why": "A ratio <0.01 suggests familial hypocalciuric hypercalcaemia rather than primary hyperparathyroidism."
+   },
+   {
+    "t": "Sestamibi parathyroid scan",
+    "ok": false,
+    "why": "Localisation only after the biochemical diagnosis of primary HPT is secure."
+   },
+   {
+    "t": "Serum ACE",
+    "ok": false,
+    "why": "For sarcoidosis, which suppresses PTH."
+   },
+   {
+    "t": "PTH-related peptide",
+    "ok": false,
+    "why": "For humoral hypercalcaemia of malignancy, where PTH is suppressed."
+   },
+   {
+    "t": "DEXA scan",
+    "ok": false,
+    "why": "Assesses end-organ effect, not cause."
+   }
+  ],
+  "flip": "Raised Ca2+ with non-suppressed PTH: check urine Ca:Cr clearance ratio to exclude FHH (<0.01).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-07",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+  "stem": "Two days after total thyroidectomy, a 39-year-old woman reports perioral tingling and carpopedal spasm. Adjusted calcium is 1.78 mmol/L. Which ECG change is most likely?",
+  "opts": [
+   {
+    "t": "Prolonged QT interval",
+    "ok": true,
+    "why": "Hypocalcaemia lengthens the ST segment and QT interval."
+   },
+   {
+    "t": "Shortened QT interval",
+    "ok": false,
+    "why": "Seen in hypercalcaemia."
+   },
+   {
+    "t": "Delta waves",
+    "ok": false,
+    "why": "Wolff-Parkinson-White pattern."
+   },
+   {
+    "t": "J (Osborn) waves",
+    "ok": false,
+    "why": "Typical of hypothermia."
+   },
+   {
+    "t": "Sine-wave QRS pattern",
+    "ok": false,
+    "why": "Pre-terminal severe hyperkalaemia."
+   }
+  ],
+  "flip": "Post-thyroidectomy hypoparathyroidism: low Ca2+, Chvostek/Trousseau, long QT.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-08",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Fluid Balance and Fluid Replacement Therapy",
+  "stem": "A 58-year-old man with high-output ileostomy losses is weak. K+ 2.4 mmol/L, Mg2+ 0.48 mmol/L. ECG shows sinus rhythm with ST depression, T-wave flattening and prominent waves after the T wave in V2-V3. What do the waves after the T wave represent?",
+  "opts": [
+   {
+    "t": "U waves of hypokalaemia",
+    "ok": true,
+    "why": "Prominent U waves with ST depression and flat T waves are classic hypokalaemia."
+   },
+   {
+    "t": "Delta waves of pre-excitation",
+    "ok": false,
+    "why": "Delta waves slur the QRS upstroke."
+   },
+   {
+    "t": "J waves of hypothermia",
+    "ok": false,
+    "why": "J waves are at the QRS-ST junction."
+   },
+   {
+    "t": "Epsilon waves of ARVC",
+    "ok": false,
+    "why": "Small notches after the QRS in V1-V3."
+   },
+   {
+    "t": "Peaked T waves of hyperkalaemia",
+    "ok": false,
+    "why": "Potassium is low."
+   }
+  ],
+  "flip": "Low K+: ST depression, flat T, U waves, long QU; correct Mg2+ too.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-09",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Osteomalacia and Rickets",
+  "stem": "A 52-year-old housebound woman who wears full body covering has proximal muscle weakness and bone pain. Which biochemical pattern is most likely?",
+  "opts": [
+   {
+    "t": "Calcium low, phosphate low, ALP raised, PTH raised",
+    "ok": true,
+    "why": "Vitamin D deficiency osteomalacia with secondary hyperparathyroidism."
+   },
+   {
+    "t": "Calcium normal, phosphate normal, ALP normal, PTH normal",
+    "ok": false,
+    "why": "Pattern of osteoporosis."
+   },
+   {
+    "t": "Calcium normal, phosphate normal, ALP markedly raised, PTH normal",
+    "ok": false,
+    "why": "Pattern of Paget disease."
+   },
+   {
+    "t": "Calcium high, phosphate low, ALP normal or raised, PTH raised",
+    "ok": false,
+    "why": "Primary hyperparathyroidism."
+   },
+   {
+    "t": "Calcium low, phosphate high, ALP raised, PTH raised",
+    "ok": false,
+    "why": "CKD-mineral bone disease (phosphate retention)."
+   }
+  ],
+  "flip": "Osteomalacia: low/normal Ca2+, low PO4, high ALP, high PTH, low 25-OH vitamin D.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-10",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Multiple Myeloma",
+  "stem": "A 70-year-old man has back pain and fatigue. Hb 92 g/L, adjusted calcium 2.95 mmol/L, ALP 88 IU/L (30-130), total protein 98 g/L, albumin 31 g/L, creatinine 186 umol/L, ESR 104 mm/h. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Multiple myeloma",
+    "ok": true,
+    "why": "Hypercalcaemia, anaemia, renal impairment with raised globulin gap and normal ALP (osteoclastic lesions without osteoblastic response)."
+   },
+   {
+    "t": "Primary hyperparathyroidism",
+    "ok": false,
+    "why": "Would not explain anaemia, high globulins or high ESR."
+   },
+   {
+    "t": "Prostate cancer with bone metastases",
+    "ok": false,
+    "why": "Sclerotic metastases usually raise ALP."
+   },
+   {
+    "t": "Paget disease of bone",
+    "ok": false,
+    "why": "Markedly raised ALP with normal calcium."
+   },
+   {
+    "t": "Sarcoidosis",
+    "ok": false,
+    "why": "Possible hypercalcaemia but marked anaemia and globulin gap with back pain point to myeloma."
+   }
+  ],
+  "flip": "Hypercalcaemia + high globulin + normal ALP + anaemia + AKI = think myeloma.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-11",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Congenital Adrenal Hyperplasia",
+  "stem": "A 10-day-old baby girl with clitoromegaly and fused labia presents with vomiting and poor feeding. Na+ 122 mmol/L, K+ 7.1 mmol/L, glucose 2.4 mmol/L. Which result is most likely to confirm the diagnosis?",
+  "opts": [
+   {
+    "t": "Raised serum 17-hydroxyprogesterone",
+    "ok": true,
+    "why": "21-hydroxylase deficiency causes accumulation of 17-OH progesterone; salt-wasting crisis at 1-3 weeks."
+   },
+   {
+    "t": "Raised 11-deoxycorticosterone",
+    "ok": false,
+    "why": "Seen in 11-beta-hydroxylase deficiency, which causes hypertension and hypokalaemia."
+   },
+   {
+    "t": "Low plasma renin activity",
+    "ok": false,
+    "why": "Renin is high in salt-wasting CAH."
+   },
+   {
+    "t": "Raised serum cortisol",
+    "ok": false,
+    "why": "Cortisol is low."
+   },
+   {
+    "t": "Low ACTH",
+    "ok": false,
+    "why": "ACTH is raised due to lost negative feedback."
+   }
+  ],
+  "flip": "Virilised female + salt wasting (low Na+, high K+) = 21-hydroxylase deficiency; high 17-OHP.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-12",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Renal Tubular Acidosis",
+  "stem": "A 41-year-old woman has had profuse watery diarrhoea for 6 days. Na+ 138 mmol/L, K+ 3.1 mmol/L, Cl- 115 mmol/L, HCO3- 13 mmol/L, glucose 5.6 mmol/L, lactate 1.1 mmol/L. Urine Na+ 20, K+ 15, Cl- 60 mmol/L. Which interpretation is correct?",
+  "opts": [
+   {
+    "t": "Normal anion gap acidosis with negative urinary anion gap, indicating GI bicarbonate loss",
+    "ok": true,
+    "why": "Serum AG = 138-(115+13) = 10; urine AG = 20+15-60 = -25, showing intact renal NH4+ excretion."
+   },
+   {
+    "t": "Raised anion gap acidosis due to lactic acidosis",
+    "ok": false,
+    "why": "Anion gap 10 and lactate normal."
+   },
+   {
+    "t": "Normal anion gap acidosis with positive urinary anion gap, indicating distal RTA",
+    "ok": false,
+    "why": "Urinary anion gap is negative here."
+   },
+   {
+    "t": "Metabolic alkalosis due to potassium loss",
+    "ok": false,
+    "why": "Bicarbonate is low."
+   },
+   {
+    "t": "Mixed raised anion gap acidosis and metabolic alkalosis",
+    "ok": false,
+    "why": "Anion gap is normal."
+   }
+  ],
+  "flip": "Normal-AG acidosis: negative urine AG = gut loss; positive urine AG = renal (RTA).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-13",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Acute Intermittent Porphyria",
+  "stem": "A 26-year-old woman started on the combined oral contraceptive presents with severe abdominal pain, anxiety, tachycardia and proximal limb weakness. Abdominal examination and CT are unremarkable. Na+ 124 mmol/L. Her urine darkens on standing. Which test is most appropriate to confirm the diagnosis during the attack?",
+  "opts": [
+   {
+    "t": "Urinary porphobilinogen",
+    "ok": true,
+    "why": "Markedly raised urinary PBG during an attack of acute intermittent porphyria."
+   },
+   {
+    "t": "Plasma porphyrin fluorescence scan",
+    "ok": false,
+    "why": "Useful in cutaneous porphyrias; usually normal in AIP."
+   },
+   {
+    "t": "Faecal protoporphyrin",
+    "ok": false,
+    "why": "Raised in variegate porphyria and EPP, not AIP."
+   },
+   {
+    "t": "Erythrocyte uroporphyrinogen decarboxylase",
+    "ok": false,
+    "why": "Relates to porphyria cutanea tarda."
+   },
+   {
+    "t": "Serum ferritin",
+    "ok": false,
+    "why": "Relevant to PCT associations, not AIP."
+   }
+  ],
+  "flip": "AIP: abdo pain + neuropsychiatric + low Na+, no skin signs; raised urinary PBG.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-14",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hyperparathyroidism",
+  "stem": "A 55-year-old man received a renal transplant 18 months ago after 9 years on haemodialysis. He now has adjusted calcium 2.86 mmol/L, phosphate 0.70 mmol/L, PTH 68 pmol/L (1.6-6.9), creatinine 112 umol/L. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Tertiary hyperparathyroidism",
+    "ok": true,
+    "why": "Autonomous PTH secretion after long-standing secondary HPT, with hypercalcaemia."
+   },
+   {
+    "t": "Secondary hyperparathyroidism",
+    "ok": false,
+    "why": "Calcium would be low or normal."
+   },
+   {
+    "t": "Familial hypocalciuric hypercalcaemia",
+    "ok": false,
+    "why": "PTH only mildly raised; no CKD history link."
+   },
+   {
+    "t": "Milk-alkali syndrome",
+    "ok": false,
+    "why": "PTH would be suppressed."
+   },
+   {
+    "t": "Humoral hypercalcaemia of malignancy",
+    "ok": false,
+    "why": "PTH would be suppressed."
+   }
+  ],
+  "flip": "Tertiary HPT: high Ca2+, very high PTH after chronic secondary HPT (CKD/transplant).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-15",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Sodium Balance",
+  "stem": "A 49-year-old man on long-term lithium has polyuria of 5 L/day. Na+ 149 mmol/L, serum osmolality 304 mOsm/kg, urine osmolality 160 mOsm/kg. Glucose and adjusted calcium are normal. After desmopressin, urine osmolality is 190 mOsm/kg. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Nephrogenic diabetes insipidus",
+    "ok": true,
+    "why": "Dilute urine with no response to desmopressin; lithium is a classic cause."
+   },
+   {
+    "t": "Cranial diabetes insipidus",
+    "ok": false,
+    "why": "Urine would concentrate after desmopressin."
+   },
+   {
+    "t": "Primary polydipsia",
+    "ok": false,
+    "why": "Plasma sodium and osmolality would be low or low-normal, not raised."
+   },
+   {
+    "t": "Hyperglycaemic hyperosmolar state",
+    "ok": false,
+    "why": "Glucose is normal, so there is no glucose-driven osmotic diuresis."
+   },
+   {
+    "t": "SIADH",
+    "ok": false,
+    "why": "Causes hyponatraemia with concentrated urine."
+   }
+  ],
+  "flip": "Fails to concentrate even after desmopressin = nephrogenic DI (lithium, hypercalcaemia, hypokalaemia).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-16",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Paget’s Disease",
+  "stem": "A 74-year-old man has aching in his right tibia, which is bowed and warm. Adjusted calcium 2.38 mmol/L, phosphate 1.05 mmol/L, ALP 640 IU/L (30-130), GGT 28 IU/L, PTH normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Paget disease of bone",
+    "ok": true,
+    "why": "Isolated markedly raised bone ALP with normal calcium and phosphate."
+   },
+   {
+    "t": "Osteomalacia",
+    "ok": false,
+    "why": "Calcium and phosphate would be low with raised PTH."
+   },
+   {
+    "t": "Osteoporosis",
+    "ok": false,
+    "why": "Bone biochemistry is normal."
+   },
+   {
+    "t": "Primary hyperparathyroidism",
+    "ok": false,
+    "why": "Calcium would be high."
+   },
+   {
+    "t": "Cholestatic liver disease",
+    "ok": false,
+    "why": "GGT is normal, so ALP is bone-derived."
+   }
+  ],
+  "flip": "Paget: isolated high ALP, normal Ca2+/PO4 (unless immobilised).",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-17",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Cushing Syndrome",
+  "stem": "A 61-year-old smoker has 6 weeks of weight loss, proximal weakness, oedema and new hypertension. Na+ 146 mmol/L, K+ 2.3 mmol/L, HCO3- 36 mmol/L, glucose 13.2 mmol/L. ABG pH 7.53. Which diagnosis best explains these results?",
+  "opts": [
+   {
+    "t": "Ectopic ACTH secretion from small cell lung carcinoma",
+    "ok": true,
+    "why": "Very high cortisol overwhelms 11-beta-HSD2, causing mineralocorticoid effect: hypokalaemic alkalosis, rapid onset with weight loss."
+   },
+   {
+    "t": "Pituitary Cushing disease",
+    "ok": false,
+    "why": "Usually slower onset with weight gain and less severe hypokalaemia."
+   },
+   {
+    "t": "Conn syndrome",
+    "ok": false,
+    "why": "Does not explain hyperglycaemia, weight loss or myopathy."
+   },
+   {
+    "t": "Distal renal tubular acidosis",
+    "ok": false,
+    "why": "Causes metabolic acidosis."
+   },
+   {
+    "t": "Addison disease",
+    "ok": false,
+    "why": "Causes low Na+ and high K+."
+   }
+  ],
+  "flip": "Rapid weight loss + severe hypokalaemic alkalosis + hyperglycaemia = ectopic ACTH.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-18",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Hypertriglyceridaemia",
+  "stem": "A 44-year-old man with poorly controlled diabetes and alcohol excess has epigastric pain. Lipaemic serum is noted. Na+ 127 mmol/L (indirect ISE), measured serum osmolality 291 mOsm/kg, glucose 7.0 mmol/L, urea 5.0 mmol/L, triglycerides 42 mmol/L. What is the most likely explanation for the sodium result?",
+  "opts": [
+   {
+    "t": "Pseudohyponatraemia",
+    "ok": true,
+    "why": "Lipid displaces plasma water, giving falsely low Na+ by indirect ISE with normal measured osmolality."
+   },
+   {
+    "t": "SIADH from pancreatitis",
+    "ok": false,
+    "why": "Osmolality would be low."
+   },
+   {
+    "t": "Hyperglycaemic (translocational) hyponatraemia",
+    "ok": false,
+    "why": "Glucose is only 7.0 mmol/L."
+   },
+   {
+    "t": "Alcohol-related beer potomania",
+    "ok": false,
+    "why": "True hypotonic hyponatraemia with low osmolality."
+   },
+   {
+    "t": "Mannitol-induced hyponatraemia",
+    "ok": false,
+    "why": "No mannitol given."
+   }
+  ],
+  "flip": "Low Na+ with normal osmolality + lipaemia/paraprotein = pseudohyponatraemia; use direct ISE.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-19",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Jaundice",
+  "stem": "A 20-year-old man notices yellow eyes during a viral illness after fasting. Bilirubin 58 umol/L (conjugated 6 umol/L), ALT 22 IU/L, ALP 80 IU/L, Hb 151 g/L, reticulocytes 1.0%, LDH normal, haptoglobin normal. What is the most likely diagnosis?",
+  "opts": [
+   {
+    "t": "Gilbert syndrome",
+    "ok": true,
+    "why": "Isolated unconjugated hyperbilirubinaemia with fasting/illness, normal LFTs and no haemolysis (reduced UGT1A1)."
+   },
+   {
+    "t": "Hereditary spherocytosis",
+    "ok": false,
+    "why": "Haemolysis markers would be abnormal."
+   },
+   {
+    "t": "Dubin-Johnson syndrome",
+    "ok": false,
+    "why": "Conjugated hyperbilirubinaemia."
+   },
+   {
+    "t": "Crigler-Najjar type 1",
+    "ok": false,
+    "why": "Severe neonatal jaundice with kernicterus."
+   },
+   {
+    "t": "Acute viral hepatitis",
+    "ok": false,
+    "why": "ALT would be markedly raised."
+   }
+  ],
+  "flip": "Unconjugated bilirubin up, normal LFTs, no haemolysis, worse with fasting = Gilbert.",
+  "check": false
+ },
+ {
+  "id": "mrcp1g-clinical-biochemistry-and-metabolism-4a-20",
+  "type": "SBA",
+  "exam": [
+   "MRCP1"
+  ],
+  "subject": "clinical-biochemistry-and-metabolism",
+  "topic": "Calcium Homeostasis, Vitamin D and Hypercalcaemia",
+  "stem": "A 66-year-old woman with metastatic breast cancer is drowsy and dehydrated. Adjusted calcium 3.71 mmol/L, creatinine 142 umol/L, urea 14.8 mmol/L. ECG shows a short QT interval. What is the most appropriate first step in management?",
+  "opts": [
+   {
+    "t": "IV 0.9% sodium chloride rehydration",
+    "ok": true,
+    "why": "Volume repletion restores calciuresis and is the first step; bisphosphonate follows."
+   },
+   {
+    "t": "IV zoledronic acid alone",
+    "ok": false,
+    "why": "Given after rehydration; takes 2-4 days to act."
+   },
+   {
+    "t": "IV furosemide",
+    "ok": false,
+    "why": "Only after full rehydration if fluid overloaded; worsens dehydration."
+   },
+   {
+    "t": "Oral prednisolone",
+    "ok": false,
+    "why": "For vitamin D-mediated causes (sarcoid, lymphoma), not first step here."
+   },
+   {
+    "t": "Subcutaneous calcitonin alone",
+    "ok": false,
+    "why": "Short-lived effect with tachyphylaxis; adjunct only."
+   }
+  ],
+  "flip": "Severe hypercalcaemia: IV saline first, then IV bisphosphonate.",
+  "check": false
+ }
 ]

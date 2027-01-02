@@ -366,7 +366,7 @@
     "why": "PSC carries a markedly increased lifetime risk (~10-20%) of cholangiocarcinoma."
    },
    {
-    "t": "Hepatocellular carcinoma as the main malignancy",
+    "t": "Hepatocellular carcinoma",
     "ok": false,
     "why": "HCC risk exists with cirrhosis but cholangiocarcinoma is the characteristic PSC malignancy."
    },
@@ -660,7 +660,7 @@
    }
   ],
   "flip": "Alcoholic hepatitis: AST:ALT >2, Maddrey DF ≥32 = severe; consider prednisolone after excluding infection and GI bleeding.",
-  "check": true
+  "check": false
  },
  {
   "id": "mrcp1g-gastroenterology-and-hepatology-4a-18",
